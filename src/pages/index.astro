@@ -40,7 +40,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
       <span class="kick">{tr('Cover story')} · {tr('Ultra high-end')} · {CATS[cover.data.category].name}</span>
       <h1>{cover.data.title.split(': ')[0]}{cover.data.title.includes(': ') && <em>{cover.data.title.split(': ').slice(1).join(': ')}</em>}</h1>
       <p class="dek">{cover.data.dek}</p>
-      <div class="by"><b>{tr('The Reveal panel')}</b><span>·</span><span>{cover.data.readMinutes} {tr('min read')}</span>{cover.data.price && <><span>·</span><span>{cover.data.price}</span></>}</div>
+      <div class="by"><b>{tr('The Reveal panel')}</b><span>·</span><span>{cover.data.readMinutes} {tr('min read')}</span>{cover.data.price && <><span>·</span><span>{tr('Ref. price')} {cover.data.price}</span></>}</div>
       <div class="cta"><a class="btn" href={url(cover)}>{tr('Read the review')}</a>{vs && <a class="btn ghost" href={url(vs)}>{tr('Head to head')}</a>}</div>
     </div>
     <Stage img={coverPic(cover)} tone="graphite" seal={cover.data.award} eager credit sizes="(max-width: 860px) 100vw, 50vw" {...plate(cover.data)} />
@@ -77,7 +77,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
 
   <section class="band stone">
     <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('Compare with ease')}</span><h2>{tr('Across the tiers')}</h2><p>{tr('Form, engineering and price side by side: from the finest hi-end to the summit, and what each step truly buys.')}</p></div><a class="btn" href="/compare/">{tr('Open the comparator')}</a></div>
+      <div class="sh"><div><span class="kick">{tr('Compare with ease')}</span><h2>{tr('Across the tiers')}</h2><p>{tr('Form, engineering and reference price side by side: from the finest hi-end to the summit, and what each step truly buys.')}</p></div><a class="btn" href="/compare/">{tr('Open the comparator')}</a></div>
       <div class="grid">{segs.slice(0, 2).map((e) => <Card e={e} />)}{vs && <Card e={vs} />}</div>
     </div>
   </section>
@@ -98,7 +98,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
 
   <section class="band" id="method">
     <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('How we listen')}</span><h2>{tr('One verdict, many ears')}</h2><p>{tr('No single reviewer hears everything. We gather the published press and the long, patient experience of owners, then distil it into one honest page.')}</p></div></div>
+      <div class="sh"><div><span class="kick">{tr('How we work')}</span><h2>{tr('One verdict, many ears')}</h2><p>{tr('No single reviewer hears everything. We gather the published press and the long, patient experience of owners, then distil it into one honest page.')}</p></div></div>
       <div class="steps">
         <div><h3>{tr('We gather')}</h3><p>{tr('Respected journals for measurements and context; owner forums across continents for life with the component, months after the honeymoon.')}</p></div>
         <div><h3>{tr('We weigh')}</h3><p>{tr('Every opinion is read, sorted and weighed. Where listeners agree we say so plainly; where they part ways we show you why.')}</p></div>

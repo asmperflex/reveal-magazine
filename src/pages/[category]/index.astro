@@ -26,11 +26,11 @@ const hp = list.map((e) => pic(e.data)).find(Boolean);
         <div class="chips" id="cType" role="group" aria-label={tr('Filter by kind')}>
           <button type="button" data-t="all" aria-pressed="true">{tr('Everything')}</button><button type="button" data-t="review" aria-pressed="false">{tr('Reviews')}</button><button type="button" data-t="compare" aria-pressed="false">{tr('Head to head')}</button><button type="button" data-t="essay" aria-pressed="false">{tr('Essays')}</button><button type="button" data-t="profile" aria-pressed="false">{tr('Profiles')}</button>
         </div>
-        <label class="sel" for="cSort">{tr('Order by')} <select id="cSort"><option value="date">{tr('Newest first')}</option><option value="score">{tr('Highest consensus')}</option><option value="price">{tr('Price, highest first')}</option></select></label>
+        <label class="sel" for="cSort">{tr('Order by')} <select id="cSort"><option value="date">{tr('Newest first')}</option><option value="score">{tr('Highest consensus')}</option><option value="price">{tr('Ref. price, highest first')}</option></select></label>
       </div>
       <p id="cCount" class="meta" style="margin:0 0 22px" data-name={c.name}>{list.length} {list.length === 1 ? tr('piece') : tr('pieces')} {tr('in')} {c.name}</p>
       <div class="grid" id="cGrid">{list.map((e) => <Card e={e} />)}<div class="empty" id="cEmpty" hidden><h3>{tr('Nothing here yet')}</h3><p>{tr('New pieces for this section arrive each morning.')}</p></div></div>
-      <p class="sample" style="margin-top:24px">{tr('Prices are published list prices and vary by market.')}</p>
+      <p class="sample" style="margin-top:24px">{tr('All prices are reference prices only: they vary by market, date, finish and dealer, and are not offers of sale.')}</p>
     </div>
   </section>
 </Base>

@@ -44,7 +44,8 @@ Profiles (kind profile): open reference page, no cut. Sections `## The design`, 
 
 ## Sourcing and honesty
 - Every claim of the form "owners say / report / describe" must be traceable to a forum source in `sources`. Name the forum ("on What's Best Forum…"). Quote usernames only if the page shows them; never invent a username, a quote, a room size or a pairing.
-- Prices: publisher-stated list prices with year and market. Specs: maker or press. If unknown, leave it out.
+- Prices are **reference prices** only (owner's rule, 2026-12-18): give the source, year and market ("$48,900 / pair (US, Stereophile 2024)"). The site labels every price "Ref. price"; never write that a product "sells for" or invite a purchase. Specs: maker or press, and the page reminds readers that official information is the manufacturer's. If unknown, leave it out.
+- Every page carries the reference-only notice (template) and links to /legal/.
 - Source labels say what the source is: `"What's Best Forum: Sasha V owners' thread"`, `"Stereophile: Sasha V review (2024)"`.
 - `consensus` bars are allowed only with `consensusBasis` (e.g. "14 owner posts and 5 reviews read, Dec 2026"); each number = share of those sources praising the quality, rounded.
 - No affiliate links, no dealer promotion, no "where to buy".
@@ -52,5 +53,5 @@ Profiles (kind profile): open reference page, no cut. Sections `## The design`, 
 ## Photos
 Real photographs of the actual product from the maker's press material or a press review, credited in `credit`. Never another product, never a drawing. Detail crops are welcome. Dark-ground photos `tone: graphite`; light-ground `studio`/`white`.
 
-## Vietnamese edition
+## Vietnamese edition (paused by the owner on 2026-12-18; existing VI files stay, no new VI work)
 Each piece has `src/content/vi/<slug>.md` overriding title, dek, summary, scoreNote, pros, cons, specs labels, image alt, and the full body in Vietnamese with the same structure and cut marker. Natural, elegant Vietnamese; product names, brand names and technical terms (class A, DAC, jitter, crossover) stay in their usual form. Length roughly matches the English (Vietnamese runs 1.1–1.5 × the English word count). Never machine-literal.
