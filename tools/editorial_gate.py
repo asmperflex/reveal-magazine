@@ -32,6 +32,9 @@ H_EN = ["The rooms and systems", "Where owners agree", "The caveats", "System sy
 H_VI = ["Phòng nghe và hệ thống", "Điều chủ sở hữu đồng thuận", "Mặt trái", "Phối ghép"]
 MIN = {'review': (900, 4), 'compare': (700, 3), 'essay': (700, 2), 'philosophy': (700, 2), 'segment': (600, 2), 'profile': (280, 1)}
 CUT = '<!-- cut -->'
+# Vietnamese edition paused by the owner (2026-12-18): a missing VI file is not an error unless REVEAL_REQUIRE_VI=1.
+# VI files that exist are still checked.
+REQUIRE_VI = os.environ.get('REVEAL_REQUIRE_VI') == '1'
 
 def split(t):
     m = re.match(r'---\n(.*?)\n---\n?(.*)', t, re.S)
@@ -87,7 +90,8 @@ def check(slug):
         if hs != H_EN: errs.append(f'review sections {hs} != {H_EN}')
     # Vietnamese edition
     vp = os.path.join(VI, slug + '.md')
-    if not os.path.exists(vp): errs.append('VI: missing')
+    if not os.path.exists(vp):
+        if REQUIRE_VI: errs.append('VI: missing')
     else:
         vfm, vbody = split(open(vp).read())
         if not vbody.strip(): errs.append('VI: no body')

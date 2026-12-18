@@ -9,7 +9,7 @@ const reviews = (await getCollection('articles', (e) => e.data.kind === 'review'
 const rows = await Promise.all(reviews.map(async (e) => {
   const d = e.data; const p = d.image ?? d.thumb;
   const img = p ? await getImage({ src: p.src, width: 520, format: 'webp', quality: 78 }) : undefined;
-  return { id: e.id, c: d.category, n: d.product ?? d.title, b: brandName(d.brand) ?? '', u: url(e), pr: d.price ?? tr('Price on application'), usd: d.priceUsd ?? 0, s: d.score ?? 0, t: d.type ?? '', tier: d.tier, i: img?.src ?? '', f: p?.fit ?? 'contain', w: p?.tone === 'white' ? 1 : 0, sp: d.specs ?? [] };
+  return { id: e.id, c: d.category, n: d.product ?? d.title, b: brandName(d.brand) ?? '', u: url(e), pr: d.price ?? tr('On application'), usd: d.priceUsd ?? 0, s: d.score ?? 0, t: d.type ?? '', tier: d.tier, i: img?.src ?? '', f: p?.fit ?? 'contain', w: p?.tone === 'white' ? 1 : 0, sp: d.specs ?? [] };
 }));
 const cats = (Object.keys(CATS) as Cat[]).filter((k) => rows.filter((r) => r.c === k).length >= 2);
 const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare' || e.data.kind === 'segment')).sort(tierFirst);
@@ -18,7 +18,7 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare'
   <section class="wrap">
     <div class="crumbs"><a href="/">{tr('Home')}</a> / {tr('Compare')}</div>
     <div class="lhead" style="grid-template-columns:minmax(0,1fr)">
-      <div class="rise"><span class="kick">{tr('The comparator')}</span><h1>{tr('Compare, side by side')}</h1><p class="dek" style="max-width:44ch;margin:16px 0 0">{tr('Choose up to three components and see them together: the form, the engineering, the consensus and the price.')}</p></div>
+      <div class="rise"><span class="kick">{tr('The comparator')}</span><h1>{tr('Compare, side by side')}</h1><p class="dek" style="max-width:44ch;margin:16px 0 0">{tr('Choose up to three components and see them together: the form, the engineering, the consensus and the reference price.')}</p></div>
     </div>
   </section>
   <section class="band" style="padding-top:8px">
@@ -28,7 +28,7 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare'
       </div>
       <div class="pickers" id="kPick">{[0, 1, 2].map((i) => <label class="sel"><span class="sr">{tr('Component')} {i + 1}</span><select data-i={i}></select></label>)}</div>
       <div class="ktbl" id="kOut" aria-live="polite"></div>
-      <p class="cite">{tr('Specifications are as published by the manufacturers; prices are indicative and vary by market. Consensus ratings are the editors’ synthesis of owner reports and published reviews.')}</p>
+      <p class="cite">{tr('Specifications as published by the manufacturers, for reference only: consult the manufacturer’s official documentation. All prices are reference prices and vary by market. Consensus ratings are the editors’ synthesis of owner reports and published reviews.')}</p>
     </div>
   </section>
   <section class="band stone">
@@ -63,7 +63,7 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare'
     const cells = (f: (r: R) => string) => chosen.map((r) => `<td>${f(r)}</td>`).join('');
     const top = Math.max(...chosen.map((r) => r.s)); const uniq = chosen.filter((r) => r.s === top).length === 1;
     out.innerHTML = `<table class="kt n${chosen.length}"><thead><tr><th><span class="sr">${T['Component']}</span></th>${chosen.map((r) => `<th scope="col"><a href="${r.u}"><span class="stage ph fit-${r.f}${r.w ? ' white' : ' graphite'}">${r.i ? `<img src="${r.i}" alt="${esc(r.n)}" loading="lazy" decoding="async">` : ''}</span><small>${esc(r.b)}</small><b>${esc(r.n.replace(r.b, '').trim() || r.n)}</b></a></th>`).join('')}</tr></thead><tbody>`
-      + `<tr class="pr"><th scope="row">${T['Price']}</th>${cells((r) => esc(r.pr))}</tr>`
+      + `<tr class="pr"><th scope="row">${T['Ref. price']}</th>${cells((r) => esc(r.pr))}</tr>`
       + `<tr><th scope="row">${T['Tier']}</th>${cells((r) => (r.tier === 'ultra' ? T['Ultra high-end'] : T['High-end']))}</tr>`
       + `<tr><th scope="row">${T['Consensus rating']}</th>${cells((r) => (r.s ? `<span class="${r.s === top && uniq && chosen.length > 1 ? 'best' : ''}">${r.s} / 5</span>` : '—'))}</tr>`
       + (chosen.some((r) => r.t) ? `<tr><th scope="row">${T['Type']}</th>${cells((r) => esc(r.t || '—'))}</tr>` : '')
