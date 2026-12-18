@@ -1,44 +1,66 @@
 ---
-title: "TechDAS Air Force III Premium: the summit, scaled down"
-seoTitle: "TechDAS Air Force III Premium review"
+title: "TechDAS Air Force III Premium: the flagship idea, within reach"
+seoTitle: "TechDAS Air Force III Premium review: what owners report"
 brand: "techdas"
 kind: "review"
 tier: "high"
 category: "analogue"
 product: "TechDAS Air Force III Premium"
 stage: "graphite"
-dek: "A 29 kg gunmetal platter, separate pumps for air and vacuum, and much of the flagship’s calm for a fraction of its price."
-summary: "Air bearing, vacuum hold-down and a gunmetal platter for just under £29,000: HiFi News found the gap to the costlier TechDAS models narrower than ever."
+dek: "A 29 kg gunmetal platter, separate pumps for air and vacuum, and an owner who reports not one small problem since 2018. Another wants a better motor."
+summary: "Hi-Fi News framed the costlier TechDAS decks as diminishing returns and measured 0.02% wow; What's Best Forum owners report silent pumps, long reliability and a motor some would still improve."
 date: "2026-12-05"
-readMinutes: 6
+updated: "2026-12-18"
+readMinutes: 5
 score: 4.6
 scoreLabel: "Highly esteemed"
-scoreNote: "Praised for stability, smoothness, deeper bass and a quieter background than the standard Air Force III. The motor wants careful positioning, ideally by a dealer."
-price: "£28,998 (UK)"
+scoreNote: "Hi-Fi News heard greater stability, smoother sound, deeper bass and quieter running than the standard Air Force III; owners report pumps that make no noise and years of trouble-free use. Motor placement is critical, and one owner wants lower wow and flutter."
+price: "£28,998 (UK, Hi-Fi News)"
 type: "Turntable"
 typeNote: "air bearing, belt drive, vacuum hold-down"
-specs: [["Platter", "29 kg gunmetal (9 kg aluminium on the standard III)"], ["Bearing", "air bearing, uprated for the heavier platter"], ["Pumps", "two: one for the bearing, one for vacuum"], ["Drive", "outboard motor, non-flexible polyurethane belt, automatic tensioning"], ["Also new", "power supply and larger air condenser"]]
-specSource: "As described by HiFi News."
-consensus: [["Silence", 93], ["Bass extension", 90], ["Stability", 94], ["Build & finish", 94], ["Ease of set-up", 60], ["Value", 80]]
-pros: ["Stability, smoothness and quiet that embarrass costlier decks", "Deeper bass than the standard III", "The TechDAS air-and-vacuum system at its most accessible"]
-cons: ["Motor positioning wants a dealer’s hand", "Pumps and power supply take shelf space", "Tonearm and cartridge extra, as ever"]
-sources: [{"label": "HiFi News: Air Force III Premium", "url": "https://hifinews.com/content/techdas-air-force-iii-premium-turntable"}, {"label": "TechDAS: Air Force III Premium", "url": "https://techdas.jp/2026/pages/air-force-iii-premium/"}]
-image: {"src": "../../assets/photos/techdas-af3p-arm.jpg", "alt": "TechDAS Air Force III Premium with its gunmetal platter and a record", "fit": "cover", "tone": "studio", "credit": "TechDAS"}
+specs: [["Platter", "29 kg gunmetal (9 kg aluminium on the standard III)"], ["Bearing and suspension", "air bearing, both uprated for the heavier platter"], ["Pumps", "two: one for the air bearing, one for vacuum hold-down"], ["Air condenser", "double the capacity of the standard III"], ["Drive", "outboard motor, non-flexible polyurethane fibre belt, tension set via the display controls"], ["Power supply", "new, described by TechDAS as almost equivalent to the Air Force One’s"], ["Chassis", "21 kg; minimum footprint 564 × 413 mm"], ["Dimensions / weight", "473 × 170 × 363 mm (WHD) / 55 kg"], ["Speed error", "+0.012% at 33⅓ rpm (measured)"], ["Wow & flutter", "0.02% / 0.03% peak weighted (measured)"], ["Rumble", "−74.0 dB through bearing, −70.8 dB through groove, DIN B weighted (measured)"], ["Power consumption", "30–40 W (20 W idle)"]]
+specSource: "As described and measured by Hi-Fi News."
+pros: ["Hi-Fi News: increased stability, smoother sound, deeper bass and quieter running than the standard III", "Owners report pumps that make no audible noise and years without faults", "Measured wow of 0.02% and through-groove rumble of −70.8 dB (Hi-Fi News lab)"]
+cons: ["Motor position is critical for speed accuracy; dealer set-up advised", "The Premium upgrades cannot be retrofitted to a standard III", "One owner wants a better motor and recommends an isolation base"]
+sources: [{"label": "Hi-Fi News: TechDAS Air Force III Premium review", "url": "https://hifinews.com/content/techdas-air-force-iii-premium-turntable"}, {"label": "Hi-Fi News: Air Force III Premium lab report (measurements)", "url": "https://www.hifinews.com/content/techdas-air-force-iii-premium-turntable-lab-report"}, {"label": "What's Best Forum: Anyone have a TechDAS Air Force III or III Premium? (owner thread)", "url": "https://www.whatsbestforum.com/goto/post?id=774333"}, {"label": "What's Best Forum: AF3 Premium (owner thread)", "url": "https://www.whatsbestforum.com/goto/post?id=514098"}]
+image: {"src": "../../assets/photos/techdas-af3p-arm.jpg", "alt": "TechDAS Air Force III Premium with its gunmetal platter, a record and two tonearms", "fit": "cover", "tone": "studio", "credit": "TechDAS"}
 thumb: {"src": "../../assets/photos/techdas-af3p-console.jpg", "alt": "The control console of the TechDAS Air Force III Premium glowing beside the platter", "fit": "cover", "tone": "graphite"}
 ---
 
-## The verdict
+The Air Force III Premium poses an awkward question to TechDAS’s own range. If a deck at £28,998 brings a 29 kg gunmetal platter, an air bearing, vacuum hold-down and a power supply its maker calls "almost equivalent" to the Air Force One’s, what exactly does the larger machine still buy? Hi-Fi News put the question directly and answered it with some reluctance, framing what the costlier decks add as a case of diminishing returns. Asked whether that made the Premium a bargain, its reviewer replied, "Afraid so."
 
-The Air Force III was TechDAS’s first step down from its towering flagships. The Premium closes much of the distance back up. In place of a 9 kg aluminium platter it carries 29 kg of gunmetal; in place of a single pump it has two, one feeding the air bearing and one holding the record by vacuum. The suspension and bearing were uprated to carry the extra mass, and the power supply and air condenser are new.
+The changes from the standard Air Force III are substantial rather than cosmetic. The 9 kg aluminium platter becomes 29 kg of gunmetal, chosen, TechDAS says, for its sound velocity. The single pump that served both bearing and vacuum is split into two, one for each job. The air condenser doubles in capacity; the bearing and suspension are uprated to carry the extra mass; the motor electronics are revised for more torque, faster start-up and better speed accuracy. None of it can be retrofitted to a standard III.
 
-## What reviewers hear
+Owners on What's Best Forum are, on the whole, quieter in their praise than in their technical notes. In a thread devoted to the III and III Premium, one owner reports "since 2018 never one small problem"; another, in the same thread, says the motor could be better. Between those two posts lies most of what a prospective owner needs to know.
 
-HiFi News heard exactly what the changes promise: greater stability, a smoother sound, more bass extension and quieter operation. Its verdict was that the hierarchy of TechDAS models remains, but that the gaps between them have narrowed, enough to soften the sting of not affording the costlier decks. The result is a calm, grounded presentation in which pitch is simply never in question.
+The bench gives a third voice. Hi-Fi News’s lab report measured the Premium against the standard III and found lower flutter, a quieter groove with the vacuum engaged, and a faster start despite twenty extra kilograms on the bearing. Whether those numbers answer the owner who still wants a better motor is the argument this review follows.
 
-## Where opinions part
+<!-- cut -->
 
-Like all TechDAS turntables, the III Premium is happiest set up by a dealer. Its outboard motor must be placed precisely, and the deck tensions its belt automatically once it is. The pumps and power supply need their own shelf.
+## The rooms and systems
 
-## Who it is for
+Owner discussion is concentrated in two What's Best Forum threads. In "Anyone have a TechDAS Air Force III or III Premium?", an owner confirms the 29 kg platter against the standard model’s 9 kg and notes that the plinth "can put 4 tonearm[s]". Another simply writes that they "love my AF3P". A member, shakti, set it against a Micro Seiki SX-8000II, a deck from Hideaki Nishikawa’s earlier career, and found the TechDAS had "more detail" and was "a little more vibrant", while the Micro Seiki played "bottom up with more substance".
 
-The serious vinyl listener who wants the TechDAS combination of air bearing and vacuum, the most effective cure for warps and resonance we know, without the price of the One or the Zero.
+The earlier "AF3 Premium" thread records the deck arriving in systems. The member gian60 was awaiting delivery, writing "Hope is good in my system". An unnamed owner reported the AF3P had been "playing since some weeks, very enjoyable". In the same thread a member describes a system built around a Boulder 2008 phono stage, used for three cartridges, a Koda K10 preamplifier, a Boulder 1060 amplifier and Maxx 3 loudspeakers, though the post does not make clear that the turntable sits in it. A separate post compares an Air Force One Premium carrying a Coralstone cartridge with an AF3 and Lyra Etna pairing, calling the latter "really nice too".
+
+Hi-Fi News describes the installation: the outboard motor sits to the left of the plinth, located by a white plastic spacer, and the magazine cites DS Audio’s DS-E1 optical cartridge as a point of comparison.
+
+## Where owners agree
+
+Silence and dependability recur. One owner states that the pump makes "absolutly no noise"; Hi-Fi News, in its own words, found that the pump "barely makes a whisper". The report of no faults since 2018 is notable for a machine with two pumps, an air bearing and a vacuum system: owners of the larger Air Force One have, at times, sent pumps and control boxes back for repair.
+
+The sound, in owners’ shorthand, is "very very good". Hi-Fi News is more specific, citing "increased stability, smoother sound, increased bass extension and quieter operation" relative to the standard III. The lab report singles out through-groove rumble, −70.8 dB with vacuum hold-down against −68.6 dB for the standard III, as the clearest measured sign of the Premium’s advantage. shakti’s comparison with the SX-8000II suggests where the character lies: more detail and energy than the classic Micro Seiki, a little less weight from the bottom up.
+
+## The caveats
+
+The motor is the deck’s most discussed weakness. One owner on What's Best Forum argues that it could be better, with lower wow and flutter, and that the turntable needs a good isolation base. The bench data put that complaint in proportion. Hi-Fi News measured a speed error of +0.012%, wow of 0.02% and flutter of 0.03%, down from 0.04% on the standard III, and described the wow figure as close to the limits of both engineering and measurement. Its lab also found the main bearing mode moved from 36 Hz to 40 Hz and fell by 5–6 dB, and start-up time dropped from about 12 to 8 seconds despite the heavier platter. Owners have answered with their own fixes: an active isolation platform, a small Artesania damper on the motor housing, and a longer MS SF-1L belt. These are owner modifications, not TechDAS recommendations, and they suggest that the drive system leaves headroom.
+
+Hi-Fi News adds the practical warning: motor position is critical for speed accuracy, so dealer installation is advised. Once positioned, the deck sets belt tension through its display controls, with an adjuster by the pulley.
+
+Space is the third consideration. The 21 kg chassis needs at least 564 × 413 mm, before the outboard motor, two pumps, air condenser and power supply are housed. And because the Premium changes cannot be retrofitted, a buyer of a used standard III has no upgrade path to this model.
+
+## System synergy
+
+The Air Force III Premium suits a listener who wants the TechDAS air-bearing and vacuum system without the cost, weight and service exposure of the [Air Force One Premium](/analogue/techdas-air-force-one-premium/), and who has a dealer willing to set the motor precisely. Its four arm positions make it a natural platform for comparing cartridges; one member’s system list includes Boulder’s 2008 phono stage, and another post praises an AF3 with a Lyra Etna.
+
+Plan for an isolation base from the start, as owners advise, and for shelf space for the outboard units. Avoid it if you expect to buy a standard III now and upgrade later: Hi-Fi News is clear that the Premium hardware does not retrofit. Listeners with the room and budget for the flagship should read our [Air Force Zero](/analogue/techdas-air-force-zero/) review, but the magazine’s "Afraid so" is the more useful sentence for most.

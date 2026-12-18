@@ -1,44 +1,66 @@
 ---
-title: "Nordost Valhalla 2: speed, light and silver"
-seoTitle: "Nordost Valhalla 2 speaker cable review"
+title: "Nordost Valhalla 2: lean or exact?"
+seoTitle: "Nordost Valhalla 2 speaker cable review: owners, press and caveats"
 brand: "nordost"
 kind: "review"
 tier: "high"
 category: "cables"
 product: "Nordost Valhalla 2"
 stage: "studio"
-dek: "Twenty-eight silver-plated conductors, each wound with a monofilament spiral: the cable that made Nordost’s name, refined."
-summary: "Valhalla 2 speaker cable: 28 solid-core conductors, 97% velocity of propagation and HOLO:PLUG terminations, at $14,849.99 for a 3 m pair."
+dek: "The same Audiogon thread calls it warm in the bass and lean in the body. Owners, Stereophile and The Absolute Sound on the cable that carries Nordost’s reputation, and its arguments."
+summary: "Valhalla 2 speaker cable, read through Audiogon and What’s Best Forum owners and reviews in Stereophile and The Absolute Sound: transparency and speed are agreed; body, burn-in and price are not."
 date: "2026-12-09"
+updated: "2026-12-18"
 readMinutes: 5
-score: 4.5
-scoreLabel: "Highly esteemed"
-scoreNote: "Admired for speed, air and transparency, and for getting out of the way of the music. In a system already lean or bright it can tip the balance further."
-price: "$14,849.99 / 3 m pair"
+score: 4.3
+scoreLabel: "Highly regarded, divisive"
+scoreNote: "Owners and reviewers agree on speed, detail and a cable that seems to leave no signature. A steady minority hears it as lean, and owners report hundreds of hours of break-in before the treble settles."
+price: "$14,849.99 / 3 m pair (US list, 2016)"
 priceUsd: 14850
 type: "Speaker cable"
 typeNote: "Reference range, one step below Odin 2"
-specs: [["Conductors", "28 × 22 AWG solid core, in four groups of seven"], ["Material", "99.999999% OFC, 85 µm silver plating"], ["Construction", "Dual Mono-Filament wrap"], ["Insulation", "class 1.1 extruded FEP"], ["Capacitance", "10.9 pF/ft"], ["Inductance", "0.125 µH/ft"], ["Velocity of propagation", "97%"], ["Terminations", "HOLO:PLUG spades or Z-plug bananas"]]
-specSource: "Specifications from Nordost; price as listed by Stereophile."
-consensus: [["Transparency", 93], ["Speed", 95], ["Tonal weight", 72], ["Build & finish", 92], ["Value", 56]]
-pros: ["Speed, air and a sense of the system disappearing", "Very low capacitance and inductance", "Precision HOLO:PLUG terminations"]
-cons: ["Can expose a bright or lean system", "Expensive per metre", "A delicate geometry that needs careful routing"]
-sources: [{"label": "Nordost: Valhalla 2 speaker cable", "url": "https://nordost.com/valhalla-reference/speaker-cable.php"}, {"label": "Stereophile: Valhalla 2 specifications and prices", "url": "https://www.stereophile.com/content/nordost-valhalla-2-reference-cables-specifications"}, {"label": "The Absolute Sound: Valhalla 2", "url": "https://www.theabsolutesound.com/articles/nordost-valhalla-2-reference-interconnect-speaker-cable-and-power-cable/"}]
-image: {"src": "../../assets/photos/nordost-valhalla2-spades.jpg", "alt": "A coiled pair of Nordost Valhalla 2 speaker cables with HOLO:PLUG spades", "fit": "contain", "tone": "white", "credit": "Nordost"}
+specs: [["Conductors", "28 × 22 AWG solid core, in four groups of seven"], ["Material", "99.999999% OFC, 85 µm silver plating"], ["Construction", "Dual Mono-Filament wrap; mechanically tuned spacing and length"], ["Insulation", "Class 1.1 extruded FEP"], ["Capacitance", "10.9 pF/ft"], ["Inductance", "0.125 µH/ft"], ["Velocity of propagation", "97%"], ["Terminations", "HOLO:PLUG spades or low-mass Z-plug bananas"]]
+specSource: "Specifications from Nordost. Price as listed by Stereophile (2016): $14,849.99 per 3 m pair, $1,500 per additional 0.5 m."
+pros: ["Owners and Stereophile report detail and speed without an audible signature of its own", "Clearly fuller and less edgy than the 2001 Valhalla, per The Absolute Sound", "Low capacitance and inductance on paper"]
+cons: ["Heard as lean by a vocal minority of owners", "Owners report 100–400 hours of break-in, and a bright first impression", "Expensive, and Nordost recommends one family throughout"]
+sources: [{"label": "Nordost: Valhalla 2 speaker cable specifications", "url": "https://nordost.com/valhalla-reference/speaker-cable.php"}, {"label": "Stereophile: Valhalla 2 Reference cables review, Brian Damkroger (2016)", "url": "https://www.stereophile.com/content/nordost-valhalla-2-reference-cables"}, {"label": "Stereophile: Valhalla 2 specifications and prices", "url": "https://www.stereophile.com/content/nordost-valhalla-2-reference-cables-specifications"}, {"label": "The Absolute Sound: Valhalla 2 review, Jacob Heilbrunn (2015)", "url": "https://www.theabsolutesound.com/articles/nordost-valhalla-2-reference-interconnect-speaker-cable-and-power-cable/"}, {"label": "Audiogon forum: Nordost Valhalla 2 speaker cables, owner thread (2022)", "url": "https://forum.audiogon.com/posts/2394425"}, {"label": "Audiogon forum: Nordost Valhalla 2 speaker cable, owner thread (2025)", "url": "https://forum.audiogon.com/posts/2814682"}, {"label": "Audiogon forum: same 2025 thread, later posts on break-in", "url": "https://forum.audiogon.com/posts/2816857"}, {"label": "What's Best Forum: thread post on Valhalla 2 and brightness", "url": "https://whatsbestforum.com/goto/post?id=826457"}]
+image: {"src": "../../assets/photos/nordost-valhalla2-spades.jpg", "alt": "A coiled pair of Nordost Valhalla 2 speaker cables with wooden damping blocks and HOLO:PLUG spades", "fit": "contain", "tone": "white", "credit": "Nordost"}
 ---
 
-## The verdict
+In May 2022 an Audiogon member who goes by nyev replaced Clarus Crimson biwire cables with Nordost Valhalla 2, between a Gryphon Diablo 300 integrated amplifier and Bowers & Wilkins 803 D2 loudspeakers, and reported “crisp quickness of detail”, “nothing fatiguing or bright” and “lots of bass warmth”. Within a day another member, yoyoyaya, answered in the same thread that the cable is “not ‘bright’” but “lean sounding”, trading “a broader harmonic architecture” for “rapid fire leading-edge detail”.
 
-The original Valhalla made Nordost famous: a flat, silver-plated cable that sounded faster and more open than anything its listeners had heard. Valhalla 2 keeps the idea and refines every part of it. Twenty-eight solid-core conductors, each plated with silver and wrapped in a monofilament spiral so that almost nothing but air touches the wire, carry the signal with a velocity close to the speed of light in a vacuum.
+Both cannot be the whole truth, and that is the question every prospective owner faces. Valhalla 2 is the cable on which Nordost’s reputation rests, and the reputation has two halves: speed and transparency to admirers, thinness to sceptics. The 2001 original earned both. Jacob Heilbrunn of The Absolute Sound, who ran it for years with Magnepan 20.1 loudspeakers, wrote in 2015 that its speed felt like “too much of a good thing”, that it lacked body and truncated bass, and that it could edge the treble on vocals.
 
-## What reviewers hear
+Nordost’s answer was a rebuilt cable. Valhalla 2 uses 28 solid-core 22 AWG conductors of eight-nines copper in four groups of seven, with silver plating thickened from 60 to 85 µm, each conductor spiralled in Dual Mono-Filament so that, per Stereophile, only about 15% of its surface touches the dielectric. The maker lists 10.9 pF/ft and a 97% velocity of propagation. Whether that fixed the old character, or only moved it, is what the forums still argue.
 
-The words that recur are speed, air and transparency. Transients start and stop cleanly, the space around instruments opens, and the system seems to step back from the music. Reviewers comparing it with Nordost’s lower ranges describe a sense of the last veil lifting.
+The stakes are not small. At Stereophile’s 2016 list price of $14,849.99 for a 3 m pair, Valhalla 2 is priced like a serious amplifier, and Nordost’s advice to keep one cable family throughout multiplies that figure. An owner who hears it as lean has little room to fix the balance elsewhere, so the disagreement between nyev and yoyoyaya is the one worth settling first, before any talk of speed.
 
-## Where opinions part
+<!-- cut -->
 
-Nordost’s critics hear the same qualities and call them lean. In a system already bright, with metal-dome tweeters and a hard room, Valhalla 2 may tip the balance. In a warm or full-bodied system it can be exactly the missing light. As always with cables, listen at home before you buy.
+## The rooms and systems
 
-## Who it is for
+The best-documented owner system is nyev’s: Gryphon Diablo 300, B&W 803 D2, and a shoot-out in which top cables from Nordost, AudioQuest and Transparent were tried before Valhalla 2 won. nyev paid extra for a run on Nordost’s break-in machine and said the change from Clarus was “like upgrading my speakers”.
 
-The listener whose system is tonally rich but wants more air and speed, and who prefers the cable to reveal rather than to flavour. Those who want everything Nordost knows should look one step up, to the Odin 2.
+A second Audiogon thread, opened in June 2025 by couger4u, began with a purchase from Upscale Audio, which asked to run the cable through a Vidar cable cooker before shipping. In replies, beach2mtn describes Valhalla 2 speaker cables, power cords and interconnects throughout one system, and reports that a Crystal Cable Van Gogh interconnect at $22,500 sounded “about the same” as the Nordost. audphile1 runs a mixed loom of Nordost Frey 2 power cords, Tyr 2 XLR interconnects and Audience FrontRow speaker cables. None of these posts names the room.
+
+The reviewers give more detail. Heilbrunn used Valhalla 2 with Balanced Audio Technology Rex II, Jadis JA88S and Ypsilon SET 100 Ultimate electronics. Brian Damkroger at Stereophile wired his entire reference system with it in 2016, with only two power cords supplied.
+
+## Where owners agree
+
+Transparency is the shared word. beach2mtn says the cables let the system “sing”; orthomead, in the 2025 thread, uses the same phrase. mgrif104 found an AudioQuest interconnect “grating and unnatural” beside Nordost Tyr 2 and Valhalla 2, which sounded smoother. On What’s Best Forum, a member who had avoided Nordost as bright reports that friends who own Valhalla 2 hear it as “not bright sounding”, and that Nordost “changed a lot in version 2”.
+
+The press agrees, more strongly. Damkroger found Valhalla 2 “so dramatically better” than the 2001 cable that he “would never have thought they were the same product line”, and could attribute no sonic signature to it. He hedged with care: to call the cables perfect or soundless would be “hyperbole”, he wrote, yet that is how they seemed to him. It is the strongest claim in the record and also the least testable, since no review or owner post offers a measurement beyond Nordost’s own capacitance and inductance figures. Heilbrunn called it “considerably upgraded”, said it “never fatigues”, and judged that it offers “much of Odin’s performance”, though he heard the first-generation Odin as “clearly superior” in openness.
+
+## The caveats
+
+Leanness first. yoyoyaya’s verdict is not isolated: rsf507, in the same 2022 thread, spent three weeks with Valhalla interconnects and found them “just too lean with no meat on the bones”, without saying which generation. nyev also warned that the “rapid fire leading-edge detail may not be to everyone’s liking”.
+
+Break-in is the second. gbmcleod, a former Valhalla owner now on Tyr 2, puts Nordost break-in at 300 to 400 hours and says a new cable was so bright before it settled that a Supremes recording became painful. orthomead estimated a further hundred hours even after factory burn-in, and Upscale Audio suggested another week and a half. Anyone auditioning a new pair is hearing an unfinished cable.
+
+Price is the third. Stereophile lists $14,849.99 for a 3 m pair and $1,500 per extra half-metre; nyev called it “stupidly expensive to an absurd degree”. mgrif104 adds that Nordost cables do not always mix well with other brands, which pushes buyers towards a full loom. And sceptics remain: roadcykler proposed a blind test with one speaker on each cable, a suggestion daveteauk dismissed as “THE most dumb suggestion” in the thread. No owner in these threads reports doing it.
+
+## System synergy
+
+The evidence points to electronics with body. Heilbrunn’s Jadis and Ypsilon pairing and nyev’s Gryphon driving B&W’s diamond tweeters both drew praise, the second notable because nyev asked aloud whether the cable might make bright electronics worse.
+
+Avoid it in a system already lean in the midrange or a hard, lively room, where the minority view is most likely to apply. Budget several weeks of playing time before judging, as couger4u chose to do in 2025, letting the system run the cable in at home rather than paying for a second cooker session. A dealer loan long enough to pass the break-in period is worth more than any show demonstration, where Nordost and Cardas looms are, as akg_ca notes, a fixture. Above it sits [Odin 2](/cables/nordost-odin-2/), which the press hears as more open; below it, a What’s Best Forum member puts Tyr at about a third of the Valhalla price, and gbmcleod calls Tyr 2 “fantastic”.

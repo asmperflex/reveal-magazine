@@ -12,6 +12,6 @@ const d = e.data;
     <h3>{d.title}</h3>
     <p>{d.summary}</p>
     {d.price && <p class="pp">{d.price}</p>}
-    <div class="ft"><span>{d.readMinutes} {tr('min read')}</span>{d.score ? <b>{tr('Reveal rating')} {d.score} / 5</b> : <span>{KIND[d.kind]}</span>}</div>
+    <div class="ft"><span>{d.readMinutes} {tr('min read')}</span>{d.score ? <b>{tr('Consensus rating')} {d.score} / 5</b> : <span>{KIND[d.kind]}</span>}</div>
   </div>
 </a>

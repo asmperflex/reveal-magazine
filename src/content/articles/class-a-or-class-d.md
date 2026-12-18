@@ -2,29 +2,50 @@
 title: "Class A or class D: the warm argument"
 kind: "essay"
 category: "amplification"
-dek: "Two philosophies, one goal. Heat, weight and sweetness against efficiency and grip. Owners of both explain what they hear."
-summary: "Heat, weight and sweetness against efficiency and grip. Owners of both explain what they hear."
+dek: "One topology wins the prestige and the electricity bill, the other wins the measurements. What owners who switched, and owners who refused, actually report."
+summary: "Heat, idle draw and low-level purity against grip, efficiency and switching artefacts: Audiogon owners, a SoundStage! comparison and a Stereophile power reading, weighed."
 art: "amp"
 date: "2026-12-14"
-readMinutes: 3
+updated: "2026-12-18"
+readMinutes: 4
+image: {"src": "../../assets/photos/ch-m10-inside.jpg", "alt": "Inside the CH Precision M10 linear power amplifier: transformers, capacitor banks and heatsinks", "fit": "contain", "tone": "white", "credit": "CH Precision"}
+sources: [{"label": "Audiogon forum: \"Ditching Class A Amps due to Heat – Sort of a Poll\"", "url": "https://forum.audiogon.com/posts/2484555"}, {"label": "Audiogon forum: \"Has anyone switched from Class AB/A to Class D?\"", "url": "https://forum.audiogon.com/posts/2802622"}, {"label": "SoundStage! Hi-Fi: Mola Mola Kaluga mono amplifiers review (2016)", "url": "https://soundstagehifi.com/index.php/equipment-reviews/972-mola-mola-kaluga-mono-amplifiers"}, {"label": "Stereophile: PS Audio DirectStream Power Plant 20 review, page 2 (amplifier power draw)", "url": "https://stereophile.com/content/ps-audio-directstream-power-plant-20-ac-regenerator-page-2"}]
 ---
 
-In a class A amplifier the output transistors conduct all the time, whether the music asks for current or not. Most of the power drawn from the wall becomes heat, so the chassis is large, the heatsinks are deep, and a pair of monoblocks can warm a small room by themselves. In a class D amplifier the output devices switch fully on and fully off hundreds of thousands of times a second, and a filter turns those pulses back into a smooth wave. Very little is lost as heat, so the casework can be compact and the power almost limitless.
+On Audiogon, in a thread titled "Ditching Class A Amps due to Heat – Sort of a Poll", the most striking answer came from a poster signing as atmasphere, who says he has built and run class A tube amplifiers for decades. He never liked the heat, he wrote, but heat was not why he left. After about five years of development work he moved to a class D design at home: "I went from class A to class D on account of the sound, nothing else."
 
-## Why owners still pay for heat
+The thread's original poster, brianh61, read the replies the other way, putting the tally at "about 5 to 1 that people are not ditching Class A." Another long-standing member, mlsstl, has owned two Bel Canto class D amplifiers and a Hypex-based VTV unit, and still runs a class A amplifier in his main system and an EL34 integrated in his second.
 
-The case for class A is about the smallest signals. Because the transistors never switch off, there is no crossover point where one device hands over to another, and so no crossover distortion at low level. Listeners describe this as ease: the quiet decay of a piano note, the breath before a phrase, the texture of a bow on a string. Many of the most admired amplifiers of the last forty years run in class A, or in class AB biased so that the first watts, the ones that matter most at normal volume, are pure class A.
+That is the paradox of the argument in 2026. The topology with the prestige, the deep heatsinks and the electricity bill is defended mostly by listeners who have heard both. The topology that wins on the test bench is often adopted by people who expected to dislike it.
 
-The cost is real. Class A amplifiers are heavy, expensive to build and hot to live with. Their power ratings look modest on paper, and a demanding loudspeaker can ask for more current than they can comfortably give.
+The physics is not in dispute. In class A the output devices conduct through the whole cycle, so there is no hand-over between transistors and no crossover distortion at low level. The price is idle dissipation: a Stereophile reviewer, listing the draw of amplifiers he had used, noted that a Pass Labs XA60.8 draws about 300 W from the wall at all times. In class D the devices switch fully on and off at high frequency and an output filter rebuilds the waveform; very little is wasted, and the chassis shrinks.
 
-## Why class D is no longer the compromise
+<!-- cut -->
 
-Early switching amplifiers earned a reputation for hard, grainy treble and a sound that changed with the loudspeaker connected. Modern designs have moved a long way. Better output filters, higher switching frequencies and more careful feedback have produced amplifiers that measure superbly and hold even difficult loads with an iron grip. Several respected high-end houses now build their own class D modules or use the best licensed ones, and some reviewers have placed them alongside traditional designs in their reference systems.
+## What the switchers report
 
-What owners praise in good class D is control: bass that starts and stops exactly, and a sense that the loudspeaker is finally being told what to do. What some still miss is the bloom and the sense of air that they associate with linear designs.
+The Audiogon thread "Has anyone switched from Class AB/A to Class D?" began with a member, dman777, who had heard a Lyngdorf class D amplifier and wanted to live with one for months before deciding. The clearest first-hand answer came from nitrobob, who replaced an AT 6007 Signature Series amplifier with Legacy Audio V:I class D amplification and moved from a Marantz 8805 processor to a Lyngdorf MP-40 with Room Perfect.
 
-## What it means for you
+His report is the one class D owners tend to give. The new amplifier weighs far less, "but does it ever pack a punch"; it runs cool, with no buzz or hiss. "I love the combo," he wrote, and he did not go back. Grip, silence and the freedom to leave the amplifier on are the recurring themes.
 
-Choose with the loudspeaker in mind, not the topology. A sensitive loudspeaker of 92 dB or more will reward the finesse of a class A design and rarely needs its limits. A large, low-impedance loudspeaker that falls below 3 ohms may sound freer with the current reserves of a strong class AB or class D amplifier.
+## The case the class A camp keeps making
 
-Then listen at your own volume, in your own room, for longer than one afternoon. The differences that matter at this level are about fatigue and engagement, and those reveal themselves over evenings, not minutes. Ask the dealer for a home loan of both kinds; at these prices, a serious dealer will say yes.
+The sharpest dissent in the same thread came from westcoastaudiophile, who uses class D amplifiers in an 80 kW professional PA system and keeps class AB and class A at home. His objections are specific: "too much harmonics at low output level", radio-frequency noise, and what he called a "weird" pulse response.
+
+Those are the right objections to raise, because they concern the first watt, the one most music lives in at domestic levels. mlsstl, for his part, says heat is a non-issue in his room; the only advantage he concedes to class D is that it can stay switched on, and he does not find switching a class A amplifier on and off much of a burden.
+
+## What the reviewers measured and heard
+
+The most useful press comparison is Peter Roth's 2016 SoundStage! Hi-Fi review of the Mola Mola Kaluga, a Bruno Putzeys design built on a modified Ncore module with discrete input buffers, a redesigned output filter and a switch-mode supply. Mola Mola claims 400 W into 8 ohms, 700 W into 4 and 1200 W into 2, from a box 7.8 inches wide weighing 15.4 pounds; the pair was listed at $16,500 in the US.
+
+Roth set it against his Ayre MX-R Twenty class AB monoblocks. The Kaluga won on bass control and quietness. He could still relax into the music more through the Ayres, though he suspected familiarity played its part, and he called the result an "equality of excellence."
+
+On running costs, the same Stereophile power-regenerator review that logged the Pass figure also noted that PS Audio's BHK 300 monoblocks use about twice the energy they deliver. A linear amplifier left idling through an evening is a space heater with a volume control.
+
+## Choosing by load, not by label
+
+Read together, the sources point away from topology and towards the loudspeaker. A class D design with a stiff power supply makes most sense where the load is hard and the bass is large; a low-bias class A design makes most sense where the loudspeaker is sensitive and the first watt is everything.
+
+The owners also agree on method. hbarrel's reply in the switching thread is the one most often repeated across forums: the only final test is the amplifier in your own system. dman777's plan to live with a loan for months, not an afternoon, is the sensible form of it. Ask for a home trial of each kind, at your volume and in your room, and listen for fatigue over evenings rather than for detail over minutes.
+
+For the linear side of the argument at its most extreme, see the [CH Precision M10](/amplification/ch-precision-m10/) and the [CH Precision M1.1](/amplification/ch-precision-m1-1/).

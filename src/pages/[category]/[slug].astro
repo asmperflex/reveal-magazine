@@ -52,13 +52,13 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
       </div>
     </div>
   </section>
-  <section class="band">
+  {d.character && <section class="band">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Character')}</span><h2>{tr('How listeners describe them')}</h2><p>{tr('How strongly each quality is praised across the published reviews, as weighed by Reveal.')}</p></div><p style="display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:0">{d.products!.map((p, i) => <span class={`k${i + 1}`}>● {p.short}</span>)}</p></div>
       <div class="trio">{d.character!.map(([k, vs]) => <div class="q"><h3>{k}</h3>{vs.map((v, i) => <div class="r"><span>{short[i]}</span><span class="t"><i class={`c${i + 1}`} data-w={v}></i></span><span class={`n k${i + 1}`}>{(v / 10).toFixed(1)}</span></div>)}</div>)}</div>
       {d.sample && <p class="sample" style="margin-top:20px">{tr('Sample values for layout review.')}</p>}
     </div>
-  </section>
+  </section>}
   <section class="band stone">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Specifications')}</span><h2>{tr('The numbers, side by side')}</h2></div></div>
@@ -92,7 +92,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
     {(d.kind === 'review' || d.kind === 'profile') && (
       <div class="wrap">
         <div class="facts">
-          {d.score && <div class="score"><div class="ring"><svg viewBox="0 0 96 96" width="92" height="92" aria-hidden="true"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--line)" stroke-width="5"/><circle class="v" data-score={d.score} cx="48" cy="48" r="42" fill="none" stroke="var(--rose)" stroke-width="5" stroke-linecap="round"/></svg><b aria-label={`${tr('Reveal rating')} ${d.score} / 5`}>{d.score}</b></div><div><small>{tr('Reveal rating')}</small><b>{d.scoreLabel}</b></div></div>}
+          {d.score && <div class="score"><div class="ring"><svg viewBox="0 0 96 96" width="92" height="92" aria-hidden="true"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--line)" stroke-width="5"/><circle class="v" data-score={d.score} cx="48" cy="48" r="42" fill="none" stroke="var(--rose)" stroke-width="5" stroke-linecap="round"/></svg><b aria-label={`${tr('Consensus rating')} ${d.score} / 5`}>{d.score}</b></div><div><small>{tr('Consensus rating')}</small><b>{d.scoreLabel}</b></div></div>}
           {d.price && <div><small>{tr('Price')}</small><b>{priceMain}</b><div class="meta">{priceNote}</div></div>}
           {d.type && <div><small>{tr('Category')}</small><b>{d.type}</b><div class="meta">{d.typeNote}</div></div>}
           {outlets.length > 0 && <div><small>{tr('Sources weighed')}</small><b>{outlets.length}</b><div class="meta">{outlets.join(' · ')}</div></div>}
@@ -128,7 +128,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
         </div>
         <aside>
           {d.specs && <div class="box"><h3>{tr('At a glance')}</h3><dl>{d.specs.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>{d.specSource && <p class="cite">{d.specSource}</p>}</div>}
-          {d.consensus && <div class="box"><h3>{tr('The consensus')}</h3><div class="bars">{d.consensus.map(([k, v]) => <div class="r"><span>{k}</span><span class="t"><i data-w={v}></i></span><span class="n">{(v / 10).toFixed(1)}</span></div>)}</div><p class="cite">{tr('How strongly each quality is praised across the published reviews, as weighed by Reveal.')}{d.sample && ' ' + tr('Sample values.')}</p></div>}
+          {d.consensus && <div class="box"><h3>{tr('The consensus')}</h3><div class="bars">{d.consensus.map(([k, v]) => <div class="r"><span>{k}</span><span class="t"><i data-w={v}></i></span><span class="n">{(v / 10).toFixed(1)}</span></div>)}</div><p class="cite">{tr('Share of the sources read that praise each quality.')}{d.consensusBasis && ' ' + d.consensusBasis}</p></div>}
           {brand && <div class="box"><h3>{brand.data.name}</h3><p class="meta">{brand.data.origin}{brand.data.founded && ` · ${tr('since')} ${brand.data.founded}`}. {brand.data.dek}</p><a class="more" href={`/brands/${brand.id}/`}>{tr('Everything on')} {brand.data.name}</a></div>}
           {rivals && <div class="box"><h3>{tr('Within its class')}</h3><p class="meta">{rivals.data.summary}</p><a class="btn" href={url(rivals)}>{tr('Compare')}</a></div>}
         </aside>
