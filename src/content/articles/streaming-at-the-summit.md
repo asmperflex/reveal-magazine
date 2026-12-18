@@ -3,30 +3,46 @@ title: "Streaming at the summit: does the source still matter?"
 kind: "essay"
 category: "digital"
 stage: "graphite"
-dek: "The best recordings now arrive over a network cable. Here is what a high-end streaming front end does, and where the money is best spent."
-summary: "Files, services, renderers, noise and clocks: a calm guide to building a streaming source worthy of a summit DAC."
+dek: "The data is only numbers, yet reviewers hear renderers differ and owners spend thousands on network switches. What the press heard, what the forums can and cannot show, and where the money is best spent."
+summary: "Renderers, clocks, switches and software: Stereophile on the dCS Network Bridge, Audiogon and Pink Fish Media members on whether a switch can reach a DAC, and the order in which to spend."
 date: "2026-12-05"
-readMinutes: 5
+updated: "2026-12-18"
+readMinutes: 4
 houses: ["dcs", "ch-precision", "msb-technology"]
 image: {"src": "../../assets/photos/dcs-bartok-apex-detail.jpg", "alt": "Front panel detail of the dCS Bartók Apex", "fit": "cover", "tone": "white", "credit": "dCS, via Moon Audio"}
+sources: [{"label": "Stereophile: dCS Network Bridge network player review, Jason Victor Serinus (2017)", "url": "https://stereophile.com/content/dcs-network-bridge-network-player"}, {"label": "Audiogon forum: \"Network Switches\" thread", "url": "https://forum.audiogon.com/posts/1824971"}, {"label": "Pink Fish Media forum: \"Audiophile network switches for streaming, really?\" thread, page 43", "url": "https://pinkfishmedia.net/forum/threads/audiophile-network-switches-for-streaming-really.268756/page-43"}]
 ---
 
-## The library has moved
+A streamed file arrives as packets of numbers, checked and re-sent if anything goes wrong. In principle the box that receives them should not matter. In 2017, Stereophile's Jason Victor Serinus put a $4,250 dCS Network Bridge in front of a $35,999 dCS Vivaldi DAC and heard otherwise: on a 24/96 Bach trio recording, Chris Thile's mandolin fingering was "more cleanly articulated than through the Rossini", his $23,999 reference, and instrumental textures were "far more palpable." The Rossini has a network renderer of its own, so the comparison was between two dCS approaches to the same job, not between a dedicated streamer and a laptop.
 
-For many listeners, the record shelf has become a streaming service with tens of millions of tracks, many in high resolution. The question is no longer whether streaming can sound excellent, but how to make it sound its best.
+The forums are less certain. On Pink Fish Media, in a thread on audiophile network switches that has run past forty pages, a member signing as chiily asks for the one thing the debate rarely produces: "there is no evidence, measured that is, of in band noise." The proposed test is simple: take a switch, measure the DAC's output, change the switch, plot the result on a log graph.
 
-## Three roles, one chain
+That is the paradox of the summit streaming source. Reviewers report differences between renderers in some of the most resolving systems made; the network refinements sold alongside them are argued about in the language of plausibility, not results. Both deserve a careful reading before the money goes anywhere.
 
-A streaming source has three jobs. A library or service supplies the music. A renderer, or network player, receives the data and turns it into a stream the DAC can use. The DAC converts it to analogue. Many summit DACs, such as dCS's Vivaldi and Rossini or the Bartók, build the renderer in; others, like the CH Precision C1.2 or MSB, offer it as a module; some systems use a separate dedicated server.
+<!-- cut -->
 
-## Noise is the enemy
+## Three jobs in one chain
 
-The data is just numbers, and errors are rare. What does change the sound is electrical noise travelling from computers, routers and switches into the sensitive converter, and timing jitter at the point of conversion. That is why the best streamers isolate their network inputs, use clean power supplies and accept external clocks.
+A streaming source does three things. A library or service supplies the music. A renderer receives the data and turns it into a stream a DAC can use. The DAC converts it to analogue. Many summit DACs, such as dCS's Vivaldi, Rossini and Bartók, now build the renderer in; CH Precision offers it as a module for the C1.2; others leave it to a separate player.
+
+The Network Bridge shows what a dedicated renderer at this level carries. Serinus listed Ethernet, AirPlay and USB data inputs, two BNC word-clock inputs and a third clock output, two AES/EBU and three S/PDIF outputs, PCM to 24/384 and DSD64 and DSD128. It was Roon Ready with UPnP, controlled by an iOS-only app, and its Wi-Fi was limited to 24/96.
+
+## What the press heard, and its limits
+
+Serinus heard larger images, deeper impact and the cleanest bass pitches he had heard from those files. He also noted that the equipment was not fully warmed up, and the comparison was sighted, inside one maker's family of products. That does not make it wrong; it makes it a report from one room.
+
+## The switch argument
+
+The Audiogon thread "Network Switches" shows how owners approach the next step. The original poster, david_ten, listed three candidates: the Melco S100, the SOtM sNH-10G and The Linear Solution Reference Audio Switch. grannyring, running an Innuos server with a SOtM switch fitted with two SFP ports, asked whether optical Ethernet through a Sonore module would bring "lower noise through optical isolation."
+
+The most careful replies came from members without a product to defend. almarg judged switch-related differences "not beyond the bounds of technical plausibility", while doubting the simpler claim that Cat-6 or Cat-7 cable sounds better, since faster edges can mean more noise injected. atdavid, citing industrial Ethernet experience, thought variance in cables and transformers might make careful matching pointless, and expected edge softening rather than ringing at the receiver. No poster on the visible pages reports a before-and-after listening result.
+
+chiily's position on Pink Fish Media is narrower than it first sounds. They cite a Music First Audio Baby Reference passive preamplifier as a component change that was clearly audible in their own system; the objection is not to listening, but to claims that a switch can reach through a well-designed DAC without anyone measuring what arrives at its output.
 
 ## Where to spend first
 
-Begin with the DAC: it determines most of the sound. Then make sure the renderer is well engineered and well supported with software updates. Only then look at network refinements, such as a quality switch, careful cabling and an external clock, which can bring a final measure of calm. Our pieces on [master clocks](/digital/what-a-master-clock-really-does/) and [whether a separate DAC is a luxury](/digital/is-the-separate-dac-a-luxury/) go further.
+The sources point to an order. The DAC determines most of the sound, and at this level it often includes the renderer. Then the renderer's engineering and its clocking: the Network Bridge's word-clock inputs exist because timing at the point of conversion matters more than the route the packets took. Network refinements come last, and they are the one place where an owner can run chiily's test, or at least a level-matched comparison, before buying. For the clock question, see [What a master clock really does](/digital/what-a-master-clock-really-does/).
 
 ## The software is part of the product
 
-An app that is pleasant to use and a manufacturer that keeps updating it matter more than many realise. Ask which services are supported, whether Roon and other platforms are, and how long the company has supported older models.
+Serinus's review also recorded what was missing at launch: RS-232 control and a USB audio output for USB DACs were still to come by software update, and control was iOS only. A streaming source is a promise of future firmware as much as a box. Before buying, ask which services and platforms are supported, whether Roon is, and how long the maker has kept older models current.

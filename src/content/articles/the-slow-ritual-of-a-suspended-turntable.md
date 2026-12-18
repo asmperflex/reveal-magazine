@@ -2,33 +2,46 @@
 title: "The slow ritual of a suspended turntable"
 kind: "essay"
 category: "analogue"
-dek: "Some rituals are worth the time they take. Owners describe a calm, an unhurried weight to the music. We ask whether physics agrees."
-summary: "Owners describe a calm, an unhurried weight to the music. We ask whether physics agrees."
+dek: "A suspended deck asks for springs, patience and a dealer with a jig. Owners on StereoNET still argue whether it is the only way to hear a record properly, or an elegant answer to a problem a heavy rigid deck never has."
+summary: "Springs, bounce and the Linn LP12's long evolution, set against owners' arguments on StereoNET and TechDAS's air-suspended alternative: what suspension filters, what it costs in set-up, and when it matters."
 art: "tt"
 date: "2026-12-18"
+updated: "2026-12-18"
 readMinutes: 3
+image: {"src": "../../assets/photos/techdas-af1p-motor.jpg", "alt": "The separate motor unit and the air-suspended main chassis of the TechDAS Air Force One Premium turntable", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+sources: [{"label": "StereoNET forums: Suspended vs non-suspended turntables (owners' thread, page 1)", "url": "https://www.stereonet.com/forums/topic/40168-suspended-vs-non-suspended-turntables/"}, {"label": "Hi-Fi News: Linn Sondek LP12 SE review, Andrew Harrison and Paul Miller (March 2009)", "url": "https://www.hifinews.com/content/linn-sondek-lp12-se-%C2%A39550"}, {"label": "TechDAS: Air Force One Premium product page (air suspension)", "url": "https://techdas.jp/2026/pages/air-force-one-premium/"}]
 ---
 
-A suspended turntable floats. Its platter and tonearm sit on a sub-chassis that rests on springs, isolated from the plinth and the surface beneath it. Touch it and it sways gently, then settles. Owners speak of a calm that comes into the music, and of the ritual of using it. The question is whether the physics supports the feeling.
+Few rituals in audio are as specific as the bounce. A correctly tuned suspended turntable, Hi-Fi News wrote of the Linn Sondek LP12 in 2009, has a platter and arm that "sit precisely level and will bounce evenly up and down when tapped by the finger at the subassembly's centre of gravity." Getting there took a Linn-trained technician about an hour for a rebuild, and the final tuning of springs and the arm cable "can often double that time." The magazine called the process "a dark art", "somewhere between alchemy and necromancy."
 
-## Why isolation matters
+Owners still argue about whether the ritual is worth it. On a StereoNET forum thread comparing suspended and non-suspended decks, Young Skywalker, who owns a suspended Basis Audio 2800, wrote that a non-suspended deck "will never be right or show the full potential of recordings." The member who started the thread had used a rigid Rega Planar 3 for about twenty years and worried instead about belt-driven pitch problems and cantilever flex on a deck that moves.
 
-A stylus reads movements smaller than a thousandth of a millimetre. Anything else that moves the arm or the record relative to each other is read as signal: footsteps, vibration from loudspeakers travelling through the floor and the rack, even motor noise. A well-designed suspension sets a very low resonant frequency, typically a few hertz, below the range the cartridge responds to. Above that frequency, vibration from outside is greatly reduced before it reaches the stylus.
+The paradox is that the most famous suspended turntable spent more than three decades refining the parts that were supposed to be imperfect.
 
-This is real and measurable. Suspended designs from Linn, SME and others have earned loyal followings for exactly this reason, and many of the finest modern turntables use suspension in some form, whether springs, elastomers or air.
+<!-- cut -->
 
-## The alternatives
+## What suspension is for
 
-Not every great turntable floats. Mass-loaded designs use very heavy platters and plinths to sink vibration rather than isolate it. Air-bearing designs, such as TechDAS, float the platter itself on a thin film of air. Each approach has strengths, and each has superb examples. What they share is the same aim: to let the stylus read only the groove.
+A stylus reads groove modulations measured in microns, so anything that moves the record and arm relative to each other becomes signal: footfall, a door closing, the loudspeakers' own energy travelling through floor and rack. A suspended deck mounts platter and arm on a sub-chassis that rides on springs, forming a mechanical low-pass filter. Below its resonance, energy passes; above it, energy is increasingly blocked. Chill3, who has owned both an LP12 and a heavy Yamaha GT-2000 direct-drive, put it simply on StereoNET: the suspension is a filter, and a well set-up deck should bounce only when touched.
 
-## The ritual
+The rigid school answers with mass and a separate support. proftournesol, in the same thread, argued that a heavy deck on an isolation stand is effectively suspended anyway, and warned that arm mass and unipivot arms complicate a sprung design. GregWormald's reply is the most quoted in the thread for a reason: "it all depends on the implementation rather than the general category."
 
-A suspended turntable asks for care. It must be levelled precisely, its springs adjusted so that the sub-chassis bounces evenly, and the arm set up with patience. Owners who enjoy this tend to describe it as part of the pleasure, like tuning an instrument before a performance. A well set-up suspension stays stable for months; a poorly set-up one can sound worse than a simple rigid design.
+## Three decades of tuning a compromise
 
-## What owners hear
+The LP12 has looked almost the same since 1973, but Hi-Fi News lists the changes beneath the lid: the Nirvana kit of 1981 with new springs, grommets and fasteners; the Cirkus bearing of the late 1980s; the Lingo power supply of 1991. In 2007 came the most radical step, the Keel, a sub-chassis and armboard machined from one piece of aircraft-grade aluminium.
 
-The descriptions are consistent: a quieter background, steadier pitch on sustained notes, more natural bass and an unhurried quality that makes long sides easy to listen to. Most of these are exactly what improved isolation from vibration would predict.
+That matters because Linn had long defended a "lossy coupling" between armboard and sub-chassis, held by three small wood screws, and warned that stiffening it made the sound harder and brighter. Yet the reviewers found the Keel deck "leaner and tighter", with a wider stage and better-defined bass, and noted that it had taken "some of the remaining bloom and mellowness" from the classic sound. That, they predicted, "may divide die-hard Sondek users the most." The suspended deck's famous warmth was partly a property of its compromises.
 
-## What it means for you
+## The caveats owners mention
 
-Consider where the turntable will sit. On a suspended floor or near large loudspeakers, a suspended design can help greatly. Plan for expert set-up, and for a rigid, level support. Then enjoy the ritual: the slowness is part of the reward.
+Set-up dependence is the first. Greenspeed, who owns a suspended Orbe, called it fiddly but added: "I haven't had to reset it once it's been set up." proftournesol claimed a well-designed suspended deck such as a Pink Triangle "needs no complex setup or regular fine tuning." The Hi-Fi News account suggests the LP12 is the more demanding case, with a jig and a specialist at each stage.
+
+Cost is the second. In 2009 the bare Sondek cost £1,540, but it needed a £990 Lingo supply, a £2,950 Ekos SE arm, a £1,980 Akiva cartridge, a £140 Trampolin base and the £1,950 Keel: £9,550 as reviewed.
+
+## Air instead of springs
+
+TechDAS shows a third way. The Air Force One combines an air bearing, vacuum hold-down and what the maker calls "full air suspension"; the Premium version monitors the air level continuously and refills it with its own pump, so the owner no longer reaches for the manual pump the original required. The filtering principle is the same as a spring's; only the medium and the maintenance have changed.
+
+## Who it suits
+
+A suspended deck makes most sense on a suspended wooden floor, near the loudspeakers, or on furniture that cannot be made rigid, which is exactly where a rigid deck is most exposed. On a concrete floor with a dedicated wall shelf, the argument weakens. betty boop, happy with a rigid Rega P9, gave the advice that closes the thread best: audition both.

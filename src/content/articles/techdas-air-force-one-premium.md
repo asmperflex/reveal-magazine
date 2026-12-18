@@ -1,45 +1,69 @@
 ---
-title: "TechDAS Air Force One Premium: floating on air"
-seoTitle: "TechDAS Air Force One Premium review"
+title: "TechDAS Air Force One Premium: the quiet machine and its noisy boxes"
+seoTitle: "TechDAS Air Force One Premium review: what owners report"
 brand: "techdas"
 kind: "review"
 tier: "ultra"
 category: "analogue"
 product: "TechDAS Air Force One Premium"
 stage: "graphite"
-dek: "An air-bearing platter, vacuum hold-down and a 19 kg heart of forged stainless steel: Hideaki Nishikawa’s classic, perfected."
-summary: "Air bearing, vacuum clamping and a forged stainless platter crowned in duralumin or titanium: the turntable for those who stop one step short of the Zero."
+dek: "An air-bearing platter, vacuum hold-down and a 19 kg forged stainless heart. Owners praise the silence; some of them have also sent controllers and pumps back to Japan."
+summary: "What What's Best Forum owners and Stereophile report about Hideaki Nishikawa’s Air Force One Premium: the black backgrounds, the upper-platter debate, and the outboard boxes that need watching."
 date: "2026-12-11"
-readMinutes: 7
-score: 4.8
+updated: "2026-12-18"
+readMinutes: 5
+score: 4.7
 scoreLabel: "Reference"
-scoreNote: "Admired for jet-black backgrounds, serene stability and a smooth, neutral voice that flatters nothing yet hides nothing. Its pump and air units need space and a quiet home."
-price: "About $145,000"
-priceUsd: 145000
+scoreNote: "Stereophile heard dramatically blacker backgrounds than a VPI HW-40 and preferred it to a Continuum Caliburn; owners agree on the silence. Forum reports of a vibrating controller, an overheating unit and pumps sent for repair temper the picture."
+price: "About 10× the $15,000 VPI HW-40 (US, 2020, per Stereophile)"
+priceUsd: 150000
 type: "Turntable"
 typeNote: "air bearing, belt drive, vacuum hold-down"
-specs: [["Main platter", "19 kg forged SUS316L stainless steel"], ["Upper platter", "A7075 duralumin (4 kg) or titanium (6 kg)"], ["Bearing", "air bearing"], ["Record clamping", "vacuum, double-capacity air condenser"], ["Drive", "AC synchronous motor, flat polyurethane belt"], ["Speeds", "33⅓ and 45 rpm, fine adjustment"], ["Wow & flutter", "below 0.03% WRMS"], ["Weight", "73 kg (turntable)"]]
-specSource: "Specifications from TechDAS; price indicative of US retail."
-consensus: [["Silence", 97], ["Speed stability", 96], ["Neutrality", 92], ["Build & finish", 97], ["Ease of set-up", 55], ["Value", 52]]
-pros: ["Silent backgrounds and a serene, stable image", "Vacuum hold-down flattens every record", "Machined and finished like precision instruments"]
-cons: ["Separate pump and air units need a home", "The pump wants a quiet installation", "A price within sight of a house"]
-sources: [{"label": "TechDAS: Air Force One Premium", "url": "https://techdas.jp/pages/air-force-one-premium/"}, {"label": "Stereophile: Analog Corner #294", "url": "https://stereophile.com/content/analog-corner-294-techdas-air-force-one-premium-turntable-graham-engineering-elite-0"}]
-image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "TechDAS Air Force One Premium with a record on the platter, in shadow", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+specs: [["Main platter", "19 kg forged SUS316L non-magnetic stainless steel"], ["Upper platter", "A7075 super duralumin (4 kg) or pure titanium (6 kg)"], ["Bearing", "air bearing"], ["Record clamping", "vacuum, air condenser of double the original capacity (4 kg)"], ["Drive", "AC synchronous motor, DC amplifier speed control, polished polyurethane flat belt"], ["Speeds", "33⅓ and 45 rpm, fine adjustment"], ["Wow & flutter", "below 0.03% WRMS"], ["Footprint", "680 × 480 mm minimum"], ["Weight", "73 kg (turntable); power supply and pump unit 10 kg, 60 W"]]
+specSource: "Specifications from TechDAS; price as implied by Stereophile (2020)."
+pros: ["Stereophile: dramatically blacker backgrounds and more precise transients than a VPI HW-40", "Vacuum hold-down and air bearing: owners report a tapped record produces nothing from the speakers", "Once set up, it stays set up (Stereophile)"]
+cons: ["Owners report a controller that vibrates on the rack, an overheating unit, and pumps and control boxes returned for repair", "Separate pump, power and air-condenser boxes need space and isolation", "Upper-platter choice changes the sound, and owners disagree which is right"]
+sources: [{"label": "Stereophile: Analog Corner #294, Air Force One Premium and Graham Phantom Elite (Jon Iverson, 2020)", "url": "https://stereophile.com/content/analog-corner-294-techdas-air-force-one-premium-turntable-graham-engineering-elite-0"}, {"label": "TechDAS: Air Force One Premium specifications", "url": "https://techdas.jp/pages/air-force-one-premium/"}, {"label": "What's Best Forum: Air Force 1 Premium, New Flagship (owner thread, set-up and controller)", "url": "https://whatsbestforum.com/goto/post?id=497805"}, {"label": "What's Best Forum: Air Force 1 Premium, New Flagship (owner thread, surge tank and upper platters)", "url": "https://whatsbestforum.com/goto/post?id=684012"}, {"label": "What's Best Forum: A Pilgrimage to Ground ZERO (owner visit to TechDAS)", "url": "https://whatsbestforum.com/goto/post?id=449386"}, {"label": "What's Best Forum: My journey to Zero (owner who replaced an Air Force One Premium)", "url": "https://whatsbestforum.com/goto/post?id=758119"}]
+image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "TechDAS Air Force One Premium with a record on the platter, tonearm and control panel, in shadow", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 thumb: {"src": "../../assets/photos/techdas-af1p-motor.jpg", "alt": "The machined motor housing of the TechDAS Air Force One", "fit": "cover", "tone": "graphite"}
 ---
 
-## The verdict
+The Air Force One Premium is admired for one quality above all, silence, and its owners spend a surprising share of their forum time talking about noise of another kind: the boxes. The turntable floats a 19 kg forged stainless main platter on an air bearing and holds each record flat by vacuum, drawn by an air condenser with twice the capacity of the original Air Force One. That air has to come from somewhere. A separate 10 kg power supply and pump unit, drawing 60 W, and a 4 kg air condenser sit outside the 73 kg deck, connected by tubing and cable.
 
-Hideaki Nishikawa spent decades at Micro Seiki before founding TechDAS, and the Air Force One gathered everything he had learned into one machine. The platter floats on a thin film of air, so no ball or sleeve bearing adds its own rumble. A vacuum draws each record flat against the platter, so warps and resonances are tamed. The Premium version deepens the idea with a 19 kg forged stainless main platter and a choice of duralumin or titanium on top, fed by a double-capacity air condenser.
+The press verdict on the platform is unequivocal. In Stereophile’s Analog Corner #294, Jon Iverson set it against a $15,000 VPI HW-40 and heard "dramatically blacker backgrounds" and more precise transients from the TechDAS, a deck he put at roughly ten times the VPI’s price. He also preferred it to his own reference of some 14 years, a Continuum Caliburn, for smoothness, sophistication and the blackness of its backgrounds, and found the table "physically quiet (including the pumps)".
 
-## What reviewers hear
+Owners on What's Best Forum broadly agree about the sound. What divides them is the hardware around it: one owner advises moving the controller off the rack because it vibrates, another reports a unit that overheated and slowed, a third had to send an air pump and a motor control box back for repair. The question this deck poses is less "how good is it?" than "how much attention will it ask of its owner?"
 
-Stereophile’s Analog Corner found the Premium mechanically very quiet, with blacker backgrounds than a highly regarded rival and transients that were more precise and subtle. The voice is smooth, serene and neutral, with a creamy ease on vocals, but it does not flatter: a harsh recording stays harsh. Images are stable and the recording space feels natural.
+There is a second question for anyone who already owns the original Air Force One. TechDAS offers a functional upgrade to Premium specification, and at least one What's Best Forum member paid for it rather than buy new. The Premium’s changes are physical, not cosmetic: the heavier forged main platter, the titanium or super-duralumin top, and the doubled air condenser. Owners’ accounts of what that buys are the core of what follows.
 
-## Where opinions part
+<!-- cut -->
 
-Air bearing and vacuum mean a pump and an air unit, each in its own box, connected by tubes. They should live somewhere quiet, ideally out of the listening room. Set-up is a job for an experienced dealer, and the choice of tonearm and cartridge becomes all the more decisive on a platform this revealing.
+## The rooms and systems
 
-## Who it is for
+The deepest owner thread is "Air Force 1 Premium, New Flagship" on What's Best Forum. The member Tang describes an Air Force One Premium with the titanium upper platter, a Graham Phantom Elite fitted with the upgrade titanium armwand, a tungsten stabiliser, an Opus-1 cartridge and a custom HRS isolation base; later in the thread his main arm is a SAT carrying an MSL Platinum. Another owner, Francisco, came to it from an SME 30. A member named Jack paid for TechDAS’s functional upgrade from the original Air Force One to Premium specification.
 
-The collector with thousands of records who wants each one to sound as quiet and stable as it can, and who appreciates a machine built with the obsessive precision of a fine camera or watch.
+JackD201, posting from Manila, documented a visit to TechDAS in Japan in "A Pilgrimage to Ground ZERO". He owns an original Air Force One "already fully upgraded including the control cable", had titanium-specification parts in an Air Force One Premium under assembly, and had taken an air pump and a motor control box in for repair. In Hong Kong, the owner who wrote "My journey to Zero" ran an Air Force One Premium before replacing it with TechDAS’s flagship.
+
+Stereophile’s test system paired the deck with the Graham Phantom Elite, at $13,500, in both standard and optional titanium armwands, the latter about $4,000, with an Ortofon Anna D cartridge. Iverson noted the difficulty of separating arm from table with an arm he had not used before.
+
+## Where owners agree
+
+Silence is the common ground. JackD201, describing a TechDAS deck during his factory visit, reports that tapping the record produced "nothing from the speakers", and TechDAS describes the vacuum chamber in the platter as a damper. Tang calls the deck "very good and involving" on Scheherazade. Iverson’s comparison with the VPI and the Continuum puts the same quality in press terms: blacker backgrounds, cleaner transients, a smoother overall character.
+
+Owners also agree that the deck rewards experimentation with its upper platter. A long-time owner of "the AF1 and its siblings" reports that steel, duralumin and titanium tops each change the sound. Another member tried a larger surge tank and a longer air pipe, with TechDAS’s agreement, and after testing several volumes "ended up with the original factory settings", a small vote of confidence in the factory’s choices.
+
+Stereophile adds operational praise owners rarely contradict: once set up, "it remains set up"; a status screen confirms when the platter is locked at speed; pitch adjusts in 0.1% steps; and standby shuts down the compressor and lowers the platter.
+
+## The caveats
+
+The outboard hardware is where the owner record turns critical. Tang found that the controller box vibrates on the equipment rack and advises owners to move it off; he also questioned whether the controller and compressor are adequate, and why the design changed so little despite the added box. The Hong Kong owner who moved to the Zero writes that his Air Force One Premium "had a tendency to overheat" and slow down. JackD201 had a pump and motor control box in for repair. None of these posts suggests a widespread failure, but together they describe a machine whose support equipment needs ventilation, isolation and occasional service from Japan.
+
+Not every listener is persuaded by the sound either. A member who signs as Peter, and who heard one owner’s Air Force One Premium twice in the same system, reported "an absence of ambient information around the musicians". JackD201 notes that some owners find the Air Force One "TOO dynamic". These are minority views, but they are specific, and they recur in a thread largely written by enthusiasts.
+
+Finally, the upper-platter debate cuts both ways: the choice between 4 kg duralumin and 6 kg titanium is made at purchase, and owners report it matters. Stereophile found that even belt-tension extremes made only minor audible differences, which suggests the platter material, not the drive, is where owners will hear change.
+
+## System synergy
+
+The Air Force One Premium suits a listener with a dedicated rack position for the deck and a separate, isolated place for the pump, power and condenser boxes; Tang’s advice to move the controller off the rack is the first set-up note any owner should read. The minimum footprint, by TechDAS’s figure, is 680 × 480 mm before those boxes.
+
+Owners pair it with serious arms: Graham Phantom Elite and SAT appear repeatedly, and TechDAS offers extra arm bases in stainless steel, titanium or aluminium. Choose the upper platter with the cartridge in mind, and plan dealer installation. Listeners who want the same principles with fewer boxes and less weight should read our [Air Force III Premium](/analogue/techdas-air-force-iii-premium/) review; those who have outgrown this deck have one step left, the [Air Force Zero](/analogue/techdas-air-force-zero/).

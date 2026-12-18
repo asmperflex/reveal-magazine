@@ -4,28 +4,39 @@ kind: "segment"
 tier: "ultra"
 category: "rooms"
 stage: "graphite"
-dek: "Before the next amplifier, the room and the mains. Where to spend on the parts of a system that you cannot see."
+dek: "Room modes can swing the bass by more than 25 dB; a dedicated mains line can cost under $300. Where to spend on the parts of a system you cannot see, and where owners disagree."
 summary: "Acoustic treatment, clean power and isolation, from the first panels to a dedicated room and the Shunyata Everest-X."
 date: "2026-12-09"
-readMinutes: 5
+updated: "2026-12-18"
+readMinutes: 3
 houses: ["shunyata", "nordost"]
-tiers: [{"name": "The room first", "band": "Hundreds to a few thousand", "examples": "Placement, rugs and curtains, first-reflection panels, bass traps in the corners.", "gains": "The largest improvement per dollar in high-end audio: clearer imaging, tighter bass and less fatigue.", "slugs": ["your-room-is-the-last-component"]}, {"name": "Clean power and support", "band": "$3,000 – $25,000", "examples": "Power conditioners and distribution from specialist houses; dedicated mains circuits; rigid racks and isolation feet.", "gains": "A lower noise floor, calmer treble and a blacker background, especially in cities with noisy mains.", "slugs": ["clean-power-calm-music", "the-quiet-case-for-a-good-power-cord"]}, {"name": "The summit", "band": "$25,000 and beyond", "examples": "Shunyata Everest-X (on application), a dedicated listening room designed by an acoustician.", "gains": "A system that finally sounds the same every evening, at every hour, in a space built for it.", "slugs": ["shunyata-everest-x"]}]
-sources: []
+tiers: [{"name": "The room first", "band": "Hundreds to a few thousand", "examples": "Placement, rugs and curtains, first-reflection panels, bass traps in the corners.", "gains": "Placement and treatment act on the range below about 300 Hz, where room modes can swing the level by more than 25 dB.", "slugs": ["your-room-is-the-last-component"]}, {"name": "Clean power and support", "band": "$3,000 – $25,000", "examples": "Dedicated mains circuits with hospital-grade outlets; power conditioners and distribution from specialist houses; rigid racks and isolation feet.", "gains": "A lower noise floor on shared, noisy circuits; owners also report conditioners that dulled the sound, so trial at home matters.", "slugs": ["clean-power-calm-music", "what-sits-beneath-the-system"]}, {"name": "The summit", "band": "$25,000 and beyond", "examples": "Shunyata Everest-X (on application), a dedicated listening room designed by an acoustician.", "gains": "A purpose-built room and whole-system power distribution; the largest outlay, and the hardest to undo.", "slugs": ["shunyata-everest-x"]}]
+sources: [{"label": "Audiogon forum: 'Dedicated line vs power conditioner' owner discussion (2001)", "url": "https://forum.audiogon.com/discussions/dedicated-line-vs-power-conditioner"}, {"label": "Positive Feedback: 'Bass is always a problem', Norman Varney (2023)", "url": "https://positive-feedback.com/audio-discourse/bass-is-always-a-problem/"}]
 image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Everest-X power distributors", "fit": "cover", "tone": "graphite", "credit": "Shunyata Research"}
 ---
 
-## The room is half the sound
+A power conditioner can lower the noise floor of a system, or it can, in one Audiogon owner's words, suck "the life out" of an amplifier. Both reports come from the same thread. A member signing as garfish (Craig) described installing a four-breaker sub-panel feeding four 20 A Hubbell duplex outlets on dedicated grounds and retiring a Tice E-4 conditioner. The noise floor fell, but the sound turned too bright until better power cords went in; and the Tice, which had helped before the new circuits, had "sucked the life out" of the member's McCormack DNA-2DX amplifier. Another member, ken_martin, said a PS Audio unit "sucked the detail right out" of a friend's loudspeakers, while mcne called a PS Audio PP300 a "huge jump".
 
-A loudspeaker in a room is two instruments playing at once: the loudspeaker itself, and the room’s reflections and resonances. Below about 300 Hz, the room dominates, which is why the same loudspeaker can sound lean in one house and boomy in the next. No component upgrade changes this as much as placement and treatment.
+The room is no less contested, but it is better measured. Norman Varney, writing in Positive Feedback, puts the level differences caused by room modes at more than 25 dB below about 300 Hz. Nobody in the power thread put a number of that size, or any number at all, on a conditioner or a cord.
 
-## Then the mains
+So the cheapest work comes first, and the order matters more than the budget.
 
-In cities, and in apartment buildings especially, the mains carries noise from every switching supply and motor on the circuit. A dedicated line from the consumer unit is the first step. Conditioners and power distributors from specialist houses such as Shunyata and Nordost aim to remove that noise without limiting the current that large amplifiers draw at the peaks of the music.
+<!-- cut -->
 
-## And the support
+## The room first: hundreds to a few thousand
 
-Every component vibrates, and some of that vibration returns to the circuits. Rigid racks, isolation feet and careful cable dressing lower the noise floor in ways that reviewers often describe as more space and blacker backgrounds.
+Varney's order of work is precise: choose the listening position first, then place the loudspeakers, then calibrate any subwoofers, and apply equalisation last and only to cut. His reasoning is the wavelength. A 100 Hz wave is 11.3 feet long and a 20 Hz wave 56.5 feet, so the dimensions of an ordinary room fall squarely inside the bass range. For treatment, he favours diaphragmatic panel absorbers, which work lower than resistive absorbers at a depth of 2.5 inches. His own room, built inside another room, measures 19 ft 2 in by 14 ft by 7 ft 10 in, with reverberation times between 0.25 and 0.4 seconds from about 125 Hz upward. Those are targets a reader can measure against with a free app and a calibrated microphone before buying anything.
 
-## The summit
+## Clean power and support: $3,000 to $25,000
 
-At the top, the room is built for the music, and the mains is treated as carefully as the signal. Our [Shunyata Everest-X](/rooms/shunyata-everest-x/) review explains what a flagship power system does; our essay [Your room is the last component](/rooms/your-room-is-the-last-component/) explains where to begin.
+The Audiogon thread, started in 2001 by a member asking whether dedicated lines or a conditioner was the better upgrade, converged on an order. justlisten reported four dedicated circuits, for amplifiers, digital, analogue front end and preamplifier, with Hubbell 20 A sockets, for under $300. gregm summed it up: "1st you need the juice... so, dedicated line(s). 2nd... you 'clean' it if you need to." Another member, lwin, ran four 10-gauge circuits with hospital-grade outlets and one 20 A circuit for the amplifier alone. Members also suggested cheap tests before any purchase: unplugging other devices on the circuit, borrowing a conditioner from a dealer, or running a 12-gauge extension from a laundry outlet as a rough simulation. One cautioned that unloading a shared circuit would not match a properly engineered dedicated line.
+
+Racks and isolation feet belong in this tier too. Varney's advice to isolate the loudspeaker from the structure, and the structure from the room, is the acoustic side of the same argument.
+
+## The summit: $25,000 and beyond
+
+At the top, a dedicated room is designed with an acoustician, and power is distributed to the whole system from a single unit such as Shunyata's Everest-X, priced on application. The owner reports above argue for caution: a conditioner that suits one amplifier may restrict another, so a home trial in the actual system is the only reliable test.
+
+## How to read the tiers
+
+Measure the room, then fix placement; add dedicated circuits if the building allows it; only then trial conditioning, component by component. Note the date of the Audiogon thread: 2001. The products it names have changed, but the order of work it arrived at has not. Our pages on [Shunyata Everest-X](/rooms/shunyata-everest-x/), [clean power](/rooms/clean-power-calm-music/) and [Your room is the last component](/rooms/your-room-is-the-last-component/) take each step further.

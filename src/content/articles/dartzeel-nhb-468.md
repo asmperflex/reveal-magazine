@@ -1,5 +1,5 @@
 ---
-title: "darTZeel NHB-468: Geneva’s red-and-gold heart"
+title: "darTZeel NHB-468: the amplifier that measures half its rating"
 seoTitle: "darTZeel NHB-468 monoblock review"
 brand: "dartzeel"
 kind: "review"
@@ -7,38 +7,68 @@ tier: "ultra"
 category: "amplification"
 product: "darTZeel NHB-468"
 stage: "graphite"
-dek: "Hervé Delétraz’s flagship monoblocks trade clinical perfection for something rarer: music that breathes."
-summary: "475 watts of Swiss lyricism per side: monoblocks prized for tone, texture and a sound of uncommon life."
+dek: "Rated at 222 watts into 2 ohms, measured by Stereophile at 101. Owners on What’s Best Forum keep buying it anyway, for reasons the lab cannot capture."
+summary: "Hervé Delétraz’s open-loop monoblocks, read through What’s Best Forum owners, Michael Fremer’s review and John Atkinson’s bench: midrange density, a second-harmonic signature and a real limit into low impedances."
 art: "ampD"
 date: "2026-12-18"
-readMinutes: 8
-score: 4.7
+updated: "2026-12-18"
+readMinutes: 4
+score: 4.6
 scoreLabel: "Reference"
-scoreNote: "Admired for its tonal richness and vivid, living presentation. Its power falls at very low impedances, so speaker matching matters."
-price: "$170,000 / pair"
+scoreNote: "Owners and Stereophile describe a gain in texture, flow and stage depth over the NHB-458. The measured output into 2 ohms and Fremer’s note on bass grip define who should look elsewhere."
+price: "$170,000 / pair (Stereophile, 2019)"
 priceUsd: 170000
 type: "Monoblocks"
-typeNote: "solid-state, Geneva-built"
-specs: [["Power, 8 Ω", "475 W (550 W peak)"], ["Power, 4 Ω", "625 W (700 W peak)"], ["Power, 2 Ω", "222 W (300 W peak)"], ["Dimensions", "460 × 277 × 511 mm"], ["Weight", "70 kg each"]]
-specSource: "Specifications as published by Stereophile."
-consensus: [["Tone & texture", 96], ["Liveliness", 95], ["Dynamics", 88], ["Build & finish", 94], ["Low-impedance drive", 62], ["Value", 45]]
-pros: ["Rich, organic tone without softness", "Remarkable sense of life and flow", "Iconic red-and-gold industrial design"]
-cons: ["Output drops into 2 Ω loads", "Each monoblock weighs 70 kg"]
+typeNote: "solid-state, no global feedback, Geneva-built"
+specs: [["Rated power, 8 Ω", "475 W"], ["Rated power, 4 Ω", "625 W"], ["Rated power, 2 Ω", "222 W, “design limited”"], ["Measured clipping (1% THD+N)", "398 W / 8 Ω, 205 W / 4 Ω, 101 W / 2 Ω"], ["Output impedance", "0.3 Ω measured"], ["Global feedback", "none; open-loop output stage"], ["Energy storage", "750 joules"], ["Link to preamplifier", "Zeel 50 Ω connection, or XLR and RCA"]]
+specSource: "Rated figures and design details as reported by Stereophile; measured figures from John Atkinson’s Stereophile measurements (2019)."
+pros: ["Texture, breath and midrange density that owners hear as a step beyond the NHB-458", "Distortion dominated by the second harmonic, with no global feedback", "A low noise floor that owners and Stereophile both remark on"]
+cons: ["Measured 101 W into 2 ohms against a 222 W rating", "Fremer: listeners wanting iron-fisted bass grip “may want to consider a different amplifier”", "Protection engaged soon after clipping on Stereophile’s bench"]
 rivals: "dartzeel-vs-ch-precision"
-sources: [{"label": "Stereophile specifications", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-specifications"}, {"label": "The Absolute Sound: 2022 Golden Ear", "url": "https://www.theabsolutesound.com/articles/2022-golden-ear-dartzeel-nhb-468-monoblock-amplifier/"}, {"label": "Hi-Fi News review", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}]
+sources: [{"label": "Stereophile: NHB-468 review (Michael Fremer, 2019)", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier"}, {"label": "Stereophile: NHB-468 review, listening and comparisons", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-page-2"}, {"label": "Stereophile: NHB-468 measurements (John Atkinson)", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-measurements"}, {"label": "What’s Best Forum: darTZeel NHB-468 mono blocks in my system (first impressions)", "url": "https://www.whatsbestforum.com/goto/post?id=611709"}, {"label": "What’s Best Forum: same thread, the measurement debate", "url": "https://whatsbestforum.com/goto/post?id=648874"}, {"label": "What’s Best Forum: a home trial of the NHB-468", "url": "https://whatsbestforum.com/goto/post?id=755590"}, {"label": "What’s Best Forum: NHB-468 and NHB-18NS Mk2", "url": "https://www.whatsbestforum.com/goto/post?id=857935"}, {"label": "What’s Best Forum: CH Precision L10 & M10 thread, on Swiss amplifier bass", "url": "https://whatsbestforum.com/goto/post?id=730769"}]
 image: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
 cover: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
 ---
 
-## The verdict
+darTZeel rates the NHB-468 at 475 watts into 8 ohms, 625 into 4 and 222 into 2. When John Atkinson measured the review pair for Stereophile in 2019, he found 398, 205 and 101 watts at 1% distortion, with the protection circuit engaging soon after. The manual, he noted, already called the 2-ohm figure "design limited", and the designer had told him the real power was lower than the website suggested.
 
-darTZeel amplifiers have always been about music before measurements, and the NHB-468 is the purest expression of that belief. Reviewers describe tone colours of unusual richness and a presentation that feels alive rather than analysed.
+For most amplifiers at $170,000 a pair, that would end the conversation. For the NHB-468 it started one. On What's Best Forum, in the thread where long-time owner Mike Lavigne documented his new pair, the bench results became the subject of a long exchange. Hervé Delétraz attributed the low readings to a software issue since corrected. Lavigne's reply sets the tone of the darTZeel community: when his "ears tell me one thing, and measurements suggest another, i go with my ears."
 
-## What reviewers hear
+That is the contested question this amplifier poses. Is it a deliberately voiced instrument whose numbers are beside the point, or an expensive amplifier with a real limit that its owners have chosen to forgive? The answer depends almost entirely on the loudspeaker.
 
-Voices gain body and breath; strings have rosin and wood. More than one review describes listening longer and later into the night than intended.
+The design explains why the question exists. Delétraz runs the output stage fully open-loop, with no global negative feedback, in class B "as much as possible", and backs it with 750 joules of stored energy. His patent-pending CP2C circuit, as Stereophile describes it, "mimics a current source with the output impedance of a voltage source", and the amplifier is meant to be driven over darTZeel's 50-ohm Zeel link. Everything about it is optimised for the first watts, not the last.
 
-## Where opinions part
+<!-- cut -->
 
-Its output falls into very low impedances, so it is happiest with speakers that do not dip far below 4 ohms.
+## The rooms and systems
+
+The best-documented owner system belongs to Mike Lavigne, a founding member of What's Best Forum, who moved to the NHB-468 from the earlier NHB-458. In a later thread, a reply signed Mike, in context Lavigne, gives the load: Evolution Acoustics MM7 loudspeakers, rated at 97 dB and 7 ohms. His first-impressions post mentions streaming from Qobuz in high resolution, a Tripoint Troy Signature grounding unit and 20-amp IEC power cords.
+
+A second WBF member, posting as dcc from continental Europe, ran a home trial arranged by the importer with Delétraz present for the day. He replaced a passive bi-amplified set-up of Krell Evolution One monoblocks and a Tenor Audio 175S, kept his Thrax Libra preamplifier, and played vinyl and tape for about four hours. His room is a "little barn"; the amplifiers' meters peaked at 275 watts.
+
+Michael Fremer's review system for Stereophile used Wilson Audio Alexx loudspeakers and darTZeel's own NHB-18NS preamplifier, connected by the house's 50-ohm Zeel link. He had used the NHB-458 for seven years before the 468 arrived.
+
+## Where owners agree
+
+The improvement over the NHB-458 is the common thread. Lavigne heard "textures. breath of life. liquidity," qualities the 458 had "but not like this", with better speed and grip and a noise floor that is "really down there." Writing later, he describes "degrees more timbral nuance and tonal density", "more flow", a "more special first watt", and a sound with "less a sense of reproduction."
+
+Fremer reached the same place from the reviewer's side: "This amp does what the NHB-458 does—just better." He describes a wider and more three-dimensional stage, more supple attack, fuller sustain and greater midrange richness, and found the 458 by comparison flatter, harder in the bass and edgier on cymbals.
+
+The home-trial owner, dcc, called the amplifiers "transparent, fast, dynamic", said they drove his loudspeakers "with ease", and judged them "by far the best I have heard so far." Build quality is praised in every account.
+
+The measurements partly explain the character. Atkinson found the second harmonic dominant, distortion that does not rise with frequency despite the absence of global feedback, and an output impedance of 0.3 ohm, low enough that frequency response stays flat to 20 kHz into 4 ohms. Signal-to-noise measured 87.2 dB A-weighted, referenced to 2.83 volts. Atkinson could find nothing in the results attributable to CP2C itself, which leaves the owners' descriptions, rather than the bench, as the evidence for what that circuit adds.
+
+## The caveats
+
+Low impedances are the first. Power falls below 3 ohms by design, and Stereophile's 101 watts into 2 ohms is less than half the published figure. Lavigne himself was told the 468 does not "measure quite as well in some respects" as the 458.
+
+Bass control is the second, and it comes from the most sympathetic reviewer. Fremer wrote that those who prefer bottom-end "grip" and iron-fisted control "may want to consider a different amplifier", and that the CH Precision M1.1 produces more weight and punch in the bass, as Boulder amplifiers tend to give more overall grip. On WBF, CKKeung, posting in a CH Precision thread, made the parallel point that all-out bass is not the specialty of Swiss amplifiers.
+
+Third, Atkinson's first sample showed high noise, gain about 6 dB too high and clipping just below 2 watts after switching inputs, a fault he suspected was firmware, since both samples showed it. And darTZeel's own interconnect matters: Fremer judged the newer 50-ohm cable a major upgrade over the old one.
+
+## System synergy
+
+The owner evidence points one way: high-sensitivity, benign loads. Lavigne's 97 dB, 7-ohm MM7s are close to the ideal case. Wilson's Alexx worked for Fremer, and dcc's unnamed reflex loudspeakers were driven with ease once their ports were damped.
+
+Pairing with the NHB-18NS over the Zeel link is the house's intended system, and both Lavigne and Fremer use it. Avoid loudspeakers whose impedance falls towards 2 ohms in the bass, and listeners who prize bass slam above texture should hear the [CH Precision M1.1](/amplification/ch-precision-m1-1/) first; our [darTZeel versus CH Precision](/amplification/dartzeel-vs-ch-precision/) comparison sets out that choice.

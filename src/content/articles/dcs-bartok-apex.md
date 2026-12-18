@@ -1,45 +1,67 @@
 ---
 title: "dCS Bartók Apex: the Ring DAC, within reach"
-seoTitle: "dCS Bartók Apex review"
+seoTitle: "dCS Bartók Apex review: what owners and the press report"
 brand: "dcs"
 kind: "review"
 tier: "high"
 category: "digital"
 product: "dCS Bartók Apex"
 stage: "graphite"
-dek: "A streamer, a preamplifier and a class A headphone amplifier in one slim chassis, with the Apex Ring DAC of the Vivaldi at its heart."
-summary: "Stereophile’s Digital Source Component of the Year for 2023: the Apex Ring DAC, a complete streamer and a class A headphone stage, from $22,000."
+dek: "A streamer, a preamplifier and an optional class A headphone amplifier in one chassis, with the Apex Ring DAC at its heart. Owners split on one word: clinical."
+summary: "$20,950, or $22,950 with the headphone amplifier, at launch in 2023. Upgraders on Audiogon call the Apex step significant; a former Bartók owner found it bright and left for Lampizator. The Audio Beat heard a brittle sound that settled only after 100 hours."
 date: "2026-12-10"
-readMinutes: 6
-score: 4.6
+updated: "2026-12-18"
+readMinutes: 5
+score: 4.4
 scoreLabel: "Highly esteemed"
-scoreNote: "Admired for the ease, texture and timing of the Apex Ring DAC at a fraction of a Vivaldi’s price, and for a beautifully complete feature set. The headphone stage is fine rather than definitive."
-price: "$22,000 / $24,100 with headphone amplifier (2026)"
-priceUsd: 22000
+scoreNote: "Upgraders from the original Bartók report a clear gain in body, bass and stage, and the press agrees. The house sound still reads as clinical to some owners, and a new unit needs long running-in before judging it."
+price: "$20,950; $22,950 with headphone amplifier (US, 2023)"
+priceUsd: 20950
 type: "Streaming DAC"
-typeNote: "with preamplifier and class A headphone amplifier"
-specs: [["Converter", "Ring DAC Apex"], ["Streaming", "Roon Ready, AirPlay, Spotify Connect, UPnP; Tidal and Qobuz in the Mosaic app"], ["Inputs", "Ethernet, USB-B, USB-A, 2 × AES/EBU, 2 × S/PDIF, optical, word clock"], ["Headphone output", "class A; 1.4 W into 33 Ω, 0.15 W into 300 Ω"], ["Dimensions", "444 × 432 × 117 mm"], ["Weight", "16.7 kg"]]
-specSource: "Specifications from the US dealer Moon Audio; price from Stereophile’s Recommended Components 2026."
-consensus: [["Resolution", 90], ["Naturalness", 92], ["Features", 96], ["Build & finish", 93], ["Headphone drive", 78], ["Value", 76]]
-pros: ["The Apex Ring DAC’s ease and texture at a fraction of the Vivaldi’s price", "Complete: streamer, preamplifier and headphone amplifier", "A superb app and long software support"]
-cons: ["Headphone stage fine, not the last word for difficult planars", "The price has risen since launch", "A master clock tempts you further up the ladder"]
-sources: [{"label": "Stereophile: 2023 Digital Source Component of the Year", "url": "https://stereophile.com/content/stereophiles-products-2023-digital-source-component-year"}, {"label": "HiFi News: Bartók Apex", "url": "https://hifinews.com/content/dcs-bartók-apex-network-attached-dac"}, {"label": "Moon Audio: Bartók Apex specifications", "url": "https://www.moon-audio.com/products/bartok-apex-dac-headphone-amplifier"}]
-image: {"src": "../../assets/photos/dcs-bartok-apex-black.jpg", "alt": "dCS Bartók Apex in black, its front panel catching a low light", "fit": "cover", "tone": "graphite", "credit": "dCS, via Moon Audio"}
+typeNote: "with preamplifier and optional class A headphone amplifier"
+specs: [["Converter", "Ring DAC Apex"], ["Apex changes", "revised reference supply, summing and filter stages; higher-current output stage; second-harmonic linearity improved by over 12 dB"], ["Upgrade from Bartók 2.0", "$9,000 (US, 2023)"]]
+specSource: "Prices and Apex changes as reported by The Audio Beat (May 2023)."
+pros: ["Owners who upgraded from the original Bartók call the gain significant", "Blacker backgrounds, punchier bass and a wider stage in press and owner reports", "Streamer, DAC, preamplifier and headphone amplifier in one box"]
+cons: ["Some owners find the dCS sound clinical and bright in their systems", "The Audio Beat’s sample sounded brittle and metallic until past 100 hours", "Critics of the brand call the pricing hard to justify"]
+sources: [{"label": "Audiogon forum: Which would you buy, Rossini non-Apex or Bartók Apex? (2025)", "url": "https://forum.audiogon.com/posts/2850626"}, {"label": "Audiogon forum: Bartók Apex vs any similar-priced DAC (owner thread, 2023–24)", "url": "https://forum.audiogon.com/discussions/dcs-bartok-apex-vs-any-similar-priced-dac"}, {"label": "Stereophile: 2023 Digital Source Component of the Year", "url": "https://stereophile.com/content/stereophiles-products-2023-digital-source-component-year"}, {"label": "The Audio Beat: First Sounds, dCS Bartók Apex (Vance Hiner, 2023)", "url": "https://theaudiobeat.com/blog/dcs_bartok_apex.htm"}]
+image: {"src": "../../assets/photos/dcs-bartok-apex-black.jpg", "alt": "The dCS Bartók Apex front panel in black, with its headphone sockets and volume knob in low light", "fit": "cover", "tone": "graphite", "credit": "dCS, via Moon Audio"}
 thumb: {"src": "../../assets/photos/dcs-bartok-apex-detail.jpg", "alt": "The dCS Bartók Apex front panel in silver, in shadow", "fit": "cover", "tone": "graphite"}
 ---
 
-## The verdict
+Ask Bartók Apex owners on Audiogon to describe it and the answers divide on a single word. One owner, running it into Wilson Alexx V loudspeakers, reported a “great soundstage, very musical”. Another, who upgraded from the original Bartók and drives Sonus Faber Il Cremonese, called the improvement “significant” and the pairing “a very satisfying match”. A former Bartók owner in the same thread found the dCS sound too clinical, said it took a lot of work to tame its brightness, and moved to a Lampizator Pac2 for something more analogue and forgiving.
 
-The Bartók has always been the most sensible way into the world of dCS. In Apex form it became something more: the same revised Ring DAC that lifted the flagship Vivaldi, in a single chassis that also streams, controls volume and drives headphones. Stereophile named it Digital Source Component of the Year for 2023, ahead of finalists that included CH Precision’s C1.2 and dCS’s own Vivaldi Apex.
+That split is the question a buyer has to answer. The Apex revision, introduced in 2023, was designed to address exactly the complaint the sceptics make. According to The Audio Beat, dCS reworked the reference power supply and the summing and filter stages, redesigned the output stage to drive more current, isolated the Ring DAC’s summing stage from outside interference, replaced transistors with a compound pair and quietened the analogue board, improving second-harmonic linearity by more than 12 dB. Whether that is enough to turn a sceptic depends, owners suggest, on the system around it.
 
-## What reviewers hear
+The professional verdict is less divided. Stereophile’s writers voted the Bartók Apex their Digital Source Component of the Year for 2023, ahead of finalists that included CH Precision’s C1.2 at $36,000 and dCS’s own Vivaldi Apex at $46,500, which drew considerably fewer votes. Herb Reichert, who reviewed it, wrote that its “most obvious improvement was how much less digital it sounded”, and that switching back to the old Bartók made it sound “less clear and refined”. Less digital is precisely what the sceptics on Audiogon say it is not.
 
-The Apex revision quietened the analogue output stage and lowered distortion, and reviewers describe the change in musical terms: firmer bass, more natural timing and a sense that the music has more room to breathe. The house sound remains: detailed and precise, but never etched, with a fine sense of the space around performers.
+<!-- cut -->
 
-## Where opinions part
+## The rooms and systems
 
-The headphone amplifier runs in class A and drives most dynamic headphones with authority, but demanding planar designs reward a dedicated amplifier. As with every dCS, the temptation to add an external master clock is real, and so is its cost.
+The Bartók Apex sits in two kinds of system. In the first, it is the whole front end: streamer, DAC and preamplifier feeding a power amplifier. The Audiogon owner with Wilson Alexx V loudspeakers and the upgrader with Sonus Faber Il Cremonese both describe it in this role, in both cases with large, revealing floorstanding loudspeakers.
 
-## Who it is for
+In the second, it is a headphone source. Vance Hiner of The Audio Beat used it both ways, with Wilson Audio Sasha 2 loudspeakers and with HiFiMan headphones, and noted that his rack sat in front of the back wall. The optional headphone amplifier adds $2,000 to the $20,950 base price, according to his May 2023 report; owners of an earlier Bartók 2.0 could upgrade for $9,000, with special pricing for units bought after 15 August 2021.
 
-The listener who wants one elegant box between a network and a power amplifier, or a pair of fine headphones, and who wants it to sound like a far costlier system. For many, it is the last DAC they will need.
+The Audiogon thread that collects these reports asked a blunt question: does anything at a similar price beat it? Suggestions included the Mola Mola Tambaqui and Chord’s converters. One member, yoyoyaya, said the Apex was “much better than the previous version” and would favour it over the Chord.
+
+## Where owners agree
+
+The upgraders agree that the Apex step is a large one. kerrybh, who heard the original and the Apex in the same system, called the difference “significant”. Hiner’s list, from his own comparison, overlaps: blacker backgrounds, smoother and more liquid highs, more textured and punchier bass, and a wider soundstage, with bass notes “more extended and believable”.
+
+The second point of agreement is scale and space. The Alexx V owner singled out the soundstage first; Hiner described the presentation as moving in a “Technicolor direction” compared with the Bartók 2.0.
+
+The third is the case against the “unmusical” label. In a 2025 Audiogon thread asking whether to buy a non-Apex Rossini or a Bartók Apex, kerrybh called the Apex upgrade “a big step forward” and found dCS more realistic than Audio Research, which he said “puts a veil over the music”. His advice was to buy the Rossini and upgrade it to Apex, on the grounds that Apex improves both models.
+
+## The caveats
+
+The house sound does not suit everyone. Beyond the former owner who left for Lampizator, another Audiogon member who had heard only pre-Apex dCS units found them “very clinical and digital sounding”. In the 2025 Rossini thread, ghdprentice, who owns an Audio Research Reference CD9 SE and has had a Berkeley Reference Alpha 3P and an Accuphase DC 1000, praised dCS for detail, spatial accuracy and a very low noise floor but called it “too polite”, with less nuanced bass and warmth: “It misses the soul of the music to me.” If a system already leans bright, owners’ reports suggest that the Apex will not fix it.
+
+Running-in matters, and is rarely mentioned at the point of sale. Hiner’s review unit initially sounded brittle in the midrange and metallic in the highs, and lacked dynamic range; the problems faded over roughly 100 hours and improved further over another 200. He also cautioned that his comparison sessions with friends were “by no means scientific”. An owner judging a new unit in its first week may be judging the wrong thing.
+
+Price is the third complaint. In the same Audiogon thread another member, mijostyn, called dCS “horrendously overpriced”. That is an opinion about the brand rather than this model, but it recurs whenever these threads weigh the Bartók against the Mola Mola Tambaqui or a Lampizator at similar money.
+
+## System synergy
+
+The Bartók Apex makes most sense for a listener who wants one box between a network and a power amplifier, and whose loudspeakers and amplification are neutral to warm: the Sonus Faber pairing is the one owners describe most warmly. Owners of the original Bartók have the clearest case; the board upgrade is cheaper than a new converter, and the forum verdict on the gain is consistent.
+
+Listeners who already find their system bright, or who prize tonal density above resolution, should audition a Lampizator or a Mola Mola Tambaqui alongside it, as Audiogon members suggest. For headphone use, the [headphone amplifier essay](/headphones/the-headphone-amplifier-is-half-the-instrument/) explains why the built-in stage deserves the same scrutiny as the DAC. The [Rossini Apex](/digital/dcs-rossini-apex/) is the next step up in the same family.

@@ -1,6 +1,6 @@
 ---
 title: "Living Voice Vox Olympian: the cathedral of horns"
-seoTitle: "Living Voice Vox Olympian review: the monthly special"
+seoTitle: "Living Voice Vox Olympian review: the December special"
 brand: "living-voice"
 kind: "review"
 tier: "ultra"
@@ -8,77 +8,73 @@ category: "loudspeakers"
 product: "Living Voice Vox Olympian"
 stage: "graphite"
 award: "Monthly special"
-dek: "Five ways, a forest of rare veneers and horns of laminated beech: the English loudspeaker that reviewers speak of in a lowered voice."
-summary: "From £270,000 a pair before tax, and £435,000 with its Vox Elysian bass horns: Kevin Scott’s Vox Olympian is the most beautiful argument ever made for the horn."
+dek: "Five ways, rare veneers and horns of laminated beech. Its most celebrated review says it does not sound like a horn; a Munich listener heard bass “a little too thick”. Almost nobody who owns one has said anything at all."
+summary: "From £270,000 a pair before tax, and £435,000 with the Vox Elysian bass horns: Kevin Scott’s horn system, weighed through one long review, two show reports and the forum record, which so far holds listeners rather than owners."
 date: "2026-12-18"
-readMinutes: 12
-score: 4.9
+updated: "2026-12-18"
+readMinutes: 6
+score: 4.7
 scoreLabel: "Reference"
-scoreNote: "Described by The Audio Beat’s Roy Gregory as head and shoulders above anything else he had heard, for coherence, voices and sheer musical reality. It asks for a vast room, a patient installer and amplifiers chosen with care."
-price: "From £270,000 / pair before tax"
+scoreNote: "Roy Gregory of The Audio Beat called it “head and shoulders above anything else I’ve heard”. Show listeners on What’s Best Forum largely agree, with reservations about bass weight and vocal colour. There is no public owner record, it needs a very large room, and amplifier gain must be matched with care."
+price: "From £270,000 / pair before tax (UK, 2014)"
 type: "Horn loudspeaker"
 typeNote: "five-way, part-active, with optional Vox Elysian bass horns"
-specs: [["Configuration", "five-way, part-active horn system"], ["Midrange", "Vitavox S2 compression driver on a 300 Hz exponential horn, to 5 kHz"], ["Treble", "modified TAD 2002 to 15 kHz; TAD ET703 above, to 45 kHz (−3 dB)"], ["Mid-bass", "Vitavox 151 15\" paper cone in a folded horn, about 70 Hz (−3 dB)"], ["Bass (Vox Elysian)", "exponential horns with two 13\" drivers each, driven by a dedicated class B amplifier and crossover"], ["Construction", "laminated beech horns and cabinets, finished by Struik and Hammerslag in Norfolk"], ["Vox Elysian", "from £165,000 / pair before tax"], ["Warranty", "five years, parts and labour"]]
-specSource: "Specifications and UK prices as reported by The Audio Beat. UK prices exclude 20% VAT."
-consensus: [["Coherence", 98], ["Voices", 99], ["Dynamics", 97], ["Craft & finish", 99], ["Ease of installation", 30], ["Value", 40]]
-pros: ["Coherence from top to bottom that few loudspeakers of any kind achieve", "Voices of uncanny presence and truth", "Cabinetry of museum quality, finished to order"]
-cons: ["Needs a very large room, and a second pair of cabinets for the deepest bass", "Very high efficiency makes amplifier gain critical", "Made to order, never off the shelf"]
-sources: [{"label": "The Audio Beat: Vox Olympian and Vox Elysian (Roy Gregory)", "url": "https://theaudiobeat.com/equipment/living_voice_vox_olympian_vox_elysian.htm"}, {"label": "6moons: Living Voice Vox Olympian", "url": "https://6moons.com/industryfeatures/livingvoice2/olympian.html"}, {"label": "Hi-Fi Pig: Living Voice Vox Olympian", "url": "https://hifipig.com/living-voice-vox-olympian"}]
+specs: [["Configuration", "five-way, part-active horn system"], ["Midrange", "Vitavox S2 compression driver, alloy diaphragm, on a 300 Hz exponential beech horn, to 5 kHz"], ["Treble", "modified TAD 2002 (beryllium, alnico) 5–15 kHz; TAD ET703 (beryllium) above, to 45 kHz (−3 dB)"], ["Mid-bass", "Vitavox 151 15\" paper cone, alnico, in a folded horn, about 70 Hz (−3 dB)"], ["Bass (Vox Elysian)", "exponential horn, two 13\" long-throw drivers on a common mouth, dedicated class B amplifier and crossover"], ["Construction", "laminated beech horns and cabinets by Struik and Hammerslag, Norfolk"], ["Vox Elysian", "from £165,000 / pair before tax"], ["Warranty", "five years, parts and labour"]]
+specSource: "Specifications and UK prices as reported by The Audio Beat (2014). UK prices exclude 20% VAT."
+pros: ["Coherence that led Roy Gregory to write “they really don’t sound like horns”", "Show listeners in Munich in 2015 and 2018 describe a natural, unforced presentation", "Cabinetry by a yacht-interior workshop, finished to order"]
+cons: ["No owner has reported on it publicly in the threads read; the record is reviews and shows", "A Munich 2015 listener heard bass “a little too thick” and some “hand cuppieness” on voices", "Preamplifier and power amplifier gain must be matched; interconnect length was audible", "Once finished, the cabinets are too large to move safely"]
+pull: "“They really don’t sound like horns.” Roy Gregory, The Audio Beat"
+image: {"src": "../../assets/photos/living-voice-vox-olympian-munich.jpg", "alt": "Living Voice Vox Olympian horn loudspeakers flanked by tall black Vox Elysian bass horns in Living Voice’s room at High End Munich 2018", "fit": "cover", "tone": "studio", "credit": "Stereophile (Herb Reichert), High End Munich 2018"}
+sources: [{"label": "What's Best Forum: Living Voice Vox Olympian review thread, with Munich 2015 listener reports", "url": "https://www.whatsbestforum.com/goto/post?id=317157"}, {"label": "What's Best Forum: top horn speakers in the world today, Vox Olympian vs Avantgarde Trio (page 26)", "url": "https://whatsbestforum.com/threads/what-are-the-top-horn-speakers-in-the-world-today-vox-olympian-vs-avantgarde-trio-vs.35006/page-26"}, {"label": "The Audio Beat: Vox Olympian and Vox Elysian review, Roy Gregory (2014)", "url": "https://theaudiobeat.com/equipment/living_voice_vox_olympian_vox_elysian.htm"}, {"label": "Stereophile: Herb Reichert's second report from Munich (2018), Living Voice room", "url": "https://stereophile.com/content/herbs-second-report-munich"}]
 featured: true
 ---
 
-Every month, Reveal opens its doors to one component that most of us will only ever read about: a machine so rare, so costly and so completely realised that it becomes a destination in itself. We begin with a loudspeaker that many seasoned listeners regard as the most beautiful object in high-end audio, and some as the most musical: the Living Voice Vox Olympian.
+Roy Gregory reviewed the Living Voice Vox Olympian and its Vox Elysian bass horns at home for The Audio Beat in December 2014, and the line from his review that horn enthusiasts quote most is a backhanded one: “they really don’t sound like horns.” He meant it as the highest praise. He went on to call the system “a wonder, a triumph and proof that life’s not fair”, and “head and shoulders above anything else I’ve heard”.
 
-## A small house with a large idea
+A visitor to the Living Voice room at High End Munich in 2015 heard something more mixed. Posting on What’s Best Forum, that listener found the system “a little too thick in the bass”, “very transparent in the upper mids”, with “some hand cuppieness with vocals” and a top end “soft on the tippy top”. The verdict was “a good solid horn performer”, and on price, “You are paying $$$$$ for exclusivity and workmanship.” Another Munich visitor in the same thread called it “without a doubt the most musically ENGAGING and REAL sound I’ve ever heard!”
 
-Living Voice is not a large company. It was founded in the English Midlands by Kevin Scott, a man better known among music lovers for his ears than for any marketing campaign, and it has spent decades building high-efficiency loudspeakers voiced for one thing above all: the human voice. Its smaller models, the Auditorium and OBX ranges, earned a devoted following among owners of low-powered valve amplifiers. The Vox range is something else again. It is Scott’s attempt to build, without compromise, the loudspeaker he would want to listen to for the rest of his life.
+Between those two positions sits the question that defines this loudspeaker. A five-way system built from compression drivers, paper cones and wooden horns ought, by every rule of the genre, to sound like a committee of horns. The reviews say it does not. The show reports half agree. And the people who could settle it, the owners who live with a pair at home, have so far said almost nothing in public: across the forum threads read for this piece, no poster identifies as one.
 
-At the Munich High End show, the Vox Olympian stopped visitors in the corridor before they had heard a note. Here was a loudspeaker built not like an appliance but like a piece of eighteenth-century furniture, with flowing horns of laminated beech, inlays of rare veneers and metalwork in oxidised silver or gold. The cabinetry is made and finished by Struik and Hammerslag, a bespoke furniture workshop in Norfolk, and each pair is built to its owner’s order.
+That silence is part of the story. Living Voice is a small company based in Nottingham, run by Kevin Scott and better known for its smaller Auditorium loudspeakers. The Vox Olympian is its statement, built to order in cabinets of laminated beech and rare veneers by Struik and Hammerslag, a Dutch-owned workshop in Norfolk whose main business is yacht interiors. The Olympian alone starts at £270,000 a pair before tax; the Elysian bass horns add at least £165,000. In 2014, the pair Gregory reviewed, finished in ebony veneers with gold-plated and silver metalwork, cost £375,000 before tax without the bass horns. Few such systems exist, and their owners are not, on the evidence, forum people.
 
-## Why a horn?
+What follows weighs what can be documented: one long review, two show reports, and a forum record of listeners rather than owners.
 
-The horn is the oldest way of making a small vibration fill a large space. A trumpet’s bell, a gramophone’s flower and the great theatre systems of the 1930s all rely on the same principle: a carefully shaped flare that couples a small diaphragm to the air of the room, so that it moves far less to make the same sound. The result is very high efficiency, very low distortion at normal levels and a quality that horn lovers describe simply as life: the leading edge of a note, the bite of a bow, the breath of a singer arriving with the immediacy of a real event.
+<!-- cut -->
 
-The horn also has its traditional weaknesses: coloration from the flare, uneven tonal balance, and the difficulty of making several horns of different sizes sound like one instrument. The Vox Olympian exists to prove that these weaknesses are not inevitable.
+## The rooms and systems
 
-## The anatomy of an Olympian
+The best-documented system is the one Gregory lived with. Living Voice installed the speakers in his room, then removed the Kondo electronics it had used at Munich: Gakuoh 300B monoblocks, an M77 preamplifier and a Kondo DAC and transport, on Kondo cable throughout. Gregory then rebuilt the system around his own choices. His preferred amplifier was the Engström & Engström Lars 2, fitted with Emission Labs 300B XLS valves; he also used amplifiers from BorderPatrol, Jadis and Berning. His main preamplifier was a Kondo M7, alongside units from Connoisseur and Primary Acoustics. Sources were Connoisseur and Allnic H5000-DHT phono stages and Neodio Origine and Wadia S7i CD players, with Nordost [Odin](/cables/nordost-odin-2/) and [Valhalla 2](/cables/nordost-valhalla-2/) cabling. His Elysians were fabric-wrapped “demonstration mules” rather than finished cabinets. The review gives no room dimensions.
 
-The Olympian is a five-way, part-active system. Its heart is a Vitavox S2 compression driver, a design with roots in the golden age of British cinema sound, mounted on a 300 Hz exponential horn and covering the midrange up to 5 kHz. Above it, a modified TAD 2002 driver carries the treble to 15 kHz, and a TAD ET703 takes over from there, reaching 45 kHz before it begins to fall away. Below the midrange, a 15-inch Vitavox 151 paper cone loads a folded horn and reaches down to about 70 Hz.
+The show systems are Kondo throughout. At Munich in 2015, according to the What’s Best Forum review thread, Kondo Gakuoh amplifiers drove the Olympians and Kondo Kaguras the Elysians, with the Olympian’s external crossover in a flat box behind each speaker. In 2018 Stereophile’s Herb Reichert found the pair in Living Voice’s primary Munich room, driven by Kondo Gakuoh parallel single-ended 300B monoblocks, listed at €85,161 a pair, from a Kondo M77 preamplifier. His photographs from that room show a bank of gel batteries in the room, which fits a claim in a second forum thread that Kevin Scott powers his demonstrations from batteries through an inverter.
 
-That leaves the bottom octaves, and here Living Voice made a choice that defines the system. Rather than squeezing deep bass from the main cabinets, it builds a companion: the Vox Elysian, a pair of large exponential bass horns, each with two 13-inch drivers feeding a common mouth and powered by a dedicated class B amplifier and crossover. The Olympian can be bought alone, from £270,000 a pair before tax. Roy Gregory heard the two as one system, and it is the Elysians that complete it. Together, they start at £435,000 before tax.
+Away from shows, a Nottingham-based What’s Best Forum member reports having seen the speakers only in Living Voice’s own premises, describing them as “large” and beautiful to look at. Another poster reports that four friends heard the system in Living Voice’s room with less amplification than at Munich and liked it.
 
-## What reviewers hear
+## Where owners agree
 
-Roy Gregory of The Audio Beat lived with the full Olympian and Elysian system and did not reach for the usual caution. He found it head and shoulders above anything else he had heard, and wrote that it rewrites the rules. The qualities he returned to are the ones horn enthusiasts dream of and horn sceptics doubt: coherence from the top of the treble to the bottom of the bass, voices of startling presence, and a sense of musical reality that makes the system itself seem to disappear.
+With no owner reports on record, this section reports what the documented listeners share.
 
-The coherence is the surprise. Five ways and several kinds of horn should, by every rule of loudspeaker design, sound like a committee. Reviewers instead describe a single voice, with no audible handover between drivers and no shout or honk from the flares. Large-scale music arrives with the effortless scale that only very efficient loudspeakers achieve, because the drivers are barely working; small-scale music, a voice and a guitar, gains a presence so vivid that listeners speak of the performer standing in the room.
+The first point is coherence. Gregory’s central claim is that five ways and several kinds of horn combine without audible joins; his line about the system not sounding like horns stands for the whole review. Reichert, in a busy show room in 2018, made a related point in different words: the presentation “felt deep full and natural like the ocean—not artificial or mechanical”, a “balanced flowing sound that never drew attention to itself in any negative way.”
 
-## Living with an Olympian
+The second is the voice of the Vitavox S2 compression driver, which carries the midrange from a 300 Hz exponential horn up to 5 kHz. A poster in the What’s Best Forum horn thread names it as the reason the Olympian sounds “very emotional”. Another Munich listener calls the full Olympian and Elysian set-up Kevin Scott’s best, and “absolutely freakin’ incredible”.
 
-None of this comes casually. The Olympian is a loudspeaker for a very large room, and with the Elysians it becomes an architectural project: the bass horns need space, the main cabinets need distance from the walls, and the whole system needs time to be set up by people who know it intimately.
+The third is ambition. Gregory writes that the system “doesn’t just extend existing performance, it totally rewrites the rules”, and he sets it against the Marten Coltrane CS2, the Avantgarde Trio and the Crystal Cable and Siltech Absolute Dream. He had not heard the Magico Ultimate, and says so.
 
-The choice of amplifier matters more than ever, precisely because so little power is needed. With loudspeakers this efficient, the noise floor and gain structure of the electronics are laid bare. Gregory found that push-pull amplifiers gave the most grip and control, and warned that the gain of the preamplifier and power amplifier must be matched with care. The Living Voice team recommends driving the Elysians’ dedicated amplifier from the main amplifier’s speaker terminals, so that the bass carries the same character as the rest of the range.
+## The caveats
 
-## The finish of a lifetime
+The first caveat is the evidence itself. Every documented listening was either a long review in a room set up by Living Voice or a show demonstration. Forum posters describe hearing the speakers at Munich or at the company’s premises; none in the threads read reports owning a pair.
 
-Standard finishes pair contrasting wenge and beech, or walnut and lacewood, in an open-grain satin lacquer with oxidised silver and gunmetal metalwork. They are already beautiful. The pair Gregory heard was finished as it had appeared in Munich: sunburst macassar ebony, amboyna burl, ripple eucalyptus and lacewood stringing under high-gloss lacquer, with gold-plated and silver metalwork. In that form, the Olympians cost £375,000 a pair before tax. Every pair is, in effect, a commission.
+The second is tonal balance under show conditions. The Munich 2015 listener’s reservations, a thick bass, “hand cuppieness” in vocals and a soft extreme top, describe classic horn colourations that Gregory did not hear at home. Another poster in that thread calls the system “way tooo expensive” and warns that it can be a nightmare with heavy metal, so choice of music matters.
 
-## Among the leviathans
+The third is electronics. Gregory writes that the speakers “ruthlessly” reveal any lack of grip or authority in the preamplifier and power amplifier, and that interconnect lengths of 5, 4 and 3 metres sounded audibly different. He did not try solid-state amplification and warns that overall gain must be watched with any amplifier driving speakers this efficient. A poster in the horn thread goes further, suggesting ten amplifier channels, eight for the speakers and two for the bass horns, to make the system “rock”.
 
-It helps to set the Olympian beside the other summits Reveal has covered, because each answers the same question in a different language.
+The fourth is physical. Gregory calls installation “hard work”, and once finished the cabinets are too large to move safely. The Elysians need floor space of their own beside the main cabinets, as the Munich photographs show.
 
-The [Wilson WAMM Master Chronosonic](/loudspeakers/wilson-wamm-master-chronosonic/) is the American answer: a sculpture of composite materials and adjustable modules, aligned to the microsecond, built to reproduce an orchestra at full scale with the authority of a great concert hall. The [Magico M9](/loudspeakers/magico-m9/) is the engineer’s answer: aluminium, carbon and diamond-coated beryllium, sealed and inert, with an external crossover and four channels of amplification, chasing the lowest possible distortion. The [Kharma Enigma Veyron EV-2D](/loudspeakers/kharma-enigma-veyron-ev-2/) is the Dutch answer: diamond tweeters and a curved, lacquered form, voiced for darkness, silence and finesse.
+The fifth is cost, and Gregory addresses it directly. Standard finishes, wenge and beech or walnut and lacewood under open-grain satin lacquer with oxidised silver and gunmetal metalwork, start at £270,000. A sunburst walnut with lacewood lipping cost £325,000 in 2014; his ebony pair £375,000; all before 20% UK VAT, with the Elysians on top. He asks where “value considerations stop”. The warranty runs five years, parts and labour.
 
-The Vox Olympian is the romantic answer, and in some ways the oldest. Its technology is not exotic: compression drivers, paper cones and wooden horns are the tools of the 1930s, refined by a lifetime of listening. What sets it apart is efficiency and coherence. Where the WAMM and the M9 need hundreds of watts to wake, the Olympian is moved by a handful, which lets its owner choose amplifiers for their beauty of tone rather than their muscle, and lets the smallest details of a performance survive intact.
+## System synergy
 
-Prices tell their own story. The WAMM costs $685,000 a pair and the M9 $750,000; the Olympian and Elysian together begin at £435,000 before tax, rising with the finish. None of these is a sensible purchase. Each is a statement about what music should feel like, and the Olympian’s statement is perhaps the most personal of all: that the voice, above everything, must be true.
+Every documented system uses valve amplification of modest power, mostly single-ended 300B designs: Kondo Gakuoh at the shows, Engström & Engström Lars 2 in Gregory’s room. Low-power valve owners will find the Olympian an obvious target; the review’s warning about gain matters most to them, because a 300B amplifier with a high-gain preamplifier will expose noise on a speaker this efficient.
 
-## Who it is for
+The Elysian bass horns use their own class B solid-state amplifier and crossover, with controls for roll-off, phase and upper and lower bass levels. Living Voice recommends feeding it from the main amplifier’s speaker terminals through its high-level inputs, so the bass carries the main amplifier’s character.
 
-The Vox Olympian is for a listener who has already owned great loudspeakers and wants something they could not provide: not more detail, not more bass, but the illusion that music is happening rather than being reproduced. It is for a collector of beautiful objects as much as a collector of recordings. And it is for someone with the room, the patience and the trust in a small English workshop that such a project requires.
-
-## The Reveal view
-
-Ultra high-end audio is full of components that are extraordinary on paper. Very few are extraordinary as objects, as engineering and as musical instruments at once. The Vox Olympian is one of them. It is not the most powerful, the most measured or the most fashionable loudspeaker in the world, and it does not need to be. It is the rare product that makes listeners forget about products altogether.
-
-For the reader who will never own one, it is still worth knowing that it exists. For the reader who might, there is only one sensible step: arrange to hear it, in a room set up by the people who built it, with the music you love most.
+The system suits a listener with a large dedicated room who already favours horns or valves and has heard the Avantgarde alternatives; the [Avantgarde Duo SD iTRON G3](/loudspeakers/avantgarde-duo-sd-itron-3/) is a far smaller step into the same idea. A listener who wants high power, sealed boxes and measured neutrality is better served by the [Magico M9](/loudspeakers/magico-m9/) ($750,000 a pair in the US) or the [Wilson WAMM Master Chronosonic](/loudspeakers/wilson-wamm-master-chronosonic/) ($685,000). The [Kharma Enigma Veyron EV-2D](/loudspeakers/kharma-enigma-veyron-ev-2/) offers a third answer at this level. Before any decision, the only reliable step is to hear the Olympian in a room set up by Living Voice, and then to find an owner willing to talk.

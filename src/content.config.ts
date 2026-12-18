@@ -45,6 +45,7 @@ const articles = defineCollection({
     specs: z.array(z.tuple([z.string(), z.string()])).optional(),
     specSource: z.string().optional(),
     consensus: z.array(z.tuple([z.string(), z.number()])).optional(),
+    consensusBasis: z.string().optional(),
     pros: z.array(z.string()).optional(),
     cons: z.array(z.string()).optional(),
     pull: z.string().optional(),

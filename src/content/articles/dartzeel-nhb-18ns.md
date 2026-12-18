@@ -1,5 +1,5 @@
 ---
-title: "darTZeel NHB-18NS: the preamplifier that runs on batteries"
+title: "darTZeel NHB-18NS: the preamplifier nobody hears alone"
 seoTitle: "darTZeel NHB-18NS preamplifier review"
 brand: "dartzeel"
 kind: "review"
@@ -7,39 +7,63 @@ tier: "ultra"
 category: "amplification"
 product: "darTZeel NHB-18NS"
 stage: "rose"
-dek: "Red and gold, battery-powered and fiercely individual: Hervé Delétraz’s preamplifier makes the signal path as short as conviction allows."
-summary: "Battery power, no relays in the signal path and, in Mk2 form, a moving-coil phono stage: the preamplifier Stereophile’s Michael Fremer chose as his reference."
+dek: "Battery-powered, red and gold, and designed to speak to darTZeel amplifiers over a 50-ohm link. Its best-known owners have never been able to say where the preamplifier ends and the system begins."
+summary: "darTZeel’s battery-powered line and phono preamplifier, read through Michael Fremer’s years with it at Stereophile and the darTZeel owners of What’s Best Forum and Audiogon."
 date: "2026-12-08"
-readMinutes: 6
-score: 4.6
+updated: "2026-12-18"
+readMinutes: 4
+score: 4.5
 scoreLabel: "Highly esteemed"
-scoreNote: "Loved for a rich, smooth and living sound that the Mk2 grips more firmly. The built-in phono stage is good rather than great, and its settings hide on the rear panel."
-price: "About $38,000 (Mk2)"
+scoreNote: "Valued for richness, flow and transparency, gripped more firmly in Mk2 form. The built-in phono stage trails the best standalone units, and the case for it is strongest inside an all-darTZeel system."
+price: "About $38,000 (Mk2, Stereophile, 2017)"
 priceUsd: 38000
 type: "Preamplifier"
-typeNote: "battery-powered, with separate power supply and MC phono"
-specs: [["Power", "rechargeable batteries, charged by an outboard supply"], ["Input switching", "one module per input; no relays or switches in the signal path"], ["Balanced inputs", "active (Mk2)"], ["Phono (Mk2)", "moving coil, 57–72 dB in six steps, adjustable loading"], ["Filters", "subsonic; optional Neumann fourth-pole EQ"], ["Display", "volume shown in dB (Mk2)"]]
-specSource: "Details as reported by Stereophile (Mk2, June 2017)."
-consensus: [["Tone & texture", 95], ["Liveliness", 94], ["Silence", 90], ["Build & finish", 93], ["Phono stage", 72], ["Value", 58]]
-pros: ["Rich, smooth tone, gripped more firmly in Mk2 form", "Battery operation for a deep, quiet background", "A moving-coil phono stage included"]
-cons: ["Built-in phono below the best standalone stages", "Phono settings sit on the rear panel", "The red and gold livery is a matter of taste"]
-sources: [{"label": "Stereophile: NHB-18NS Mk2 (Michael Fremer, 2017)", "url": "https://stereophile.com/content/dartzeel-nhb-18ns-preamplifier-mk2-june-2017"}, {"label": "HiFi News: NHB-18NS and NHB-468", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}]
+typeNote: "battery-powered, with MC phono stage"
+specs: [["Power", "rechargeable batteries, with AC mode as fallback"], ["Balanced inputs and outputs", "active in Mk2; transformer-coupled before"], ["Link to darTZeel amplifiers", "Zeel 50 Ω connection on BNC"], ["Phono (Mk2)", "moving coil, 57–72 dB in six steps, selectable loading"], ["Filters", "subsonic; optional Neumann fourth-pole EQ"], ["Display", "volume in dB (Mk2)"]]
+specSource: "As reported by Stereophile (Michael Fremer, Mk2 review, June 2017)."
+pros: ["Richness and flow that Fremer likened to valves, with firmer grip in Mk2 form", "Mk2 batteries outlast a listening session", "The intended partner for darTZeel amplifiers over the Zeel link"]
+cons: ["Built-in phono less transparent and dynamic than the CH Precision P1 or Ypsilon VPS-100", "Input LEDs hard to read in a rack", "Its contribution is hard to isolate from darTZeel amplifiers and cables"]
+sources: [{"label": "Stereophile: NHB-18NS Mk2 (Michael Fremer, 2017)", "url": "https://stereophile.com/content/dartzeel-nhb-18ns-preamplifier-mk2-june-2017"}, {"label": "Stereophile: NHB-468 review, with the NHB-18NS in the system (Michael Fremer)", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier"}, {"label": "Stereophile: NHB-468 review, on the Zeel interconnect", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-page-2"}, {"label": "Audiogon forum: DarTZeel Preamp, owners’ thread (2005)", "url": "https://forum.audiogon.com/posts/722388"}, {"label": "What’s Best Forum: NHB-468 and NHB-18NS Mk2", "url": "https://www.whatsbestforum.com/goto/post?id=857935"}, {"label": "What’s Best Forum: darTZeel NHB-468 mono blocks in my system", "url": "https://www.whatsbestforum.com/goto/post?id=611709"}, {"label": "What’s Best Forum: a home trial of the NHB-468", "url": "https://whatsbestforum.com/goto/post?id=755590"}]
 image: {"src": "../../assets/photos/dartzeel-nhb18ns-pair.jpg", "alt": "darTZeel NHB-18NS preamplifier in red and gold beside its book-shaped power supply", "fit": "contain", "tone": "white", "credit": "darTZeel"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb18ns-inside.jpg", "alt": "The red circuit boards inside the darTZeel NHB-18NS", "fit": "cover", "tone": "studio"}
 ---
 
-## The verdict
+In October 2005 an Audiogon member opened a thread asking about the darTZeel NHB-18NS. It ran to 132 posts. The most experienced voice in it, mikelavigne, owned a pre-production darTZeel preamplifier driving the company's NHB-108 amplifier, and he admitted something unusual for an enthusiast: he could not isolate what the preamplifier was doing, because the only usable connection between the two was darTZeel's own proprietary link. What he heard, "liquidity", "palpability" and "delicacy", belonged to the whole chain.
 
-Hervé Delétraz builds amplifiers the way a Geneva watchmaker builds a movement: with as few parts as the task allows, each one chosen by ear. The NHB-18NS takes the idea to its logical end. It runs from batteries, so the mains never touches the music, and every input has its own module, so no relay or switch interrupts the signal. The red chassis and gold front are unmistakable, and so is the sound.
+That remains the hard question with the NHB-18NS. It is sold as a preamplifier, but it is designed to talk to darTZeel amplifiers over a 50-ohm "transmission line" on BNC connectors, the Zeel link. Michael Fremer of Stereophile, who bought the original for $23,250 and used it as his reference for years, heard it almost exclusively that way, first with NHB-458 monoblocks and later with the NHB-468. Owners and reviewers alike describe a system sound. Even the price has moved with the system: Fremer paid $23,250 for the original, and Stereophile put the Mk2 at about $38,000.
 
-## What reviewers hear
+So the prospective buyer faces a pairing question before a sonic one. Bought to sit in front of another maker's amplifier, the NHB-18NS is a roughly $38,000 battery-powered line and phono stage with real strengths and documented quirks. Bought as half of a darTZeel system, it is the piece the designer intended, and the one owners rarely try to judge alone. The question this page tries to answer is narrower than a verdict: what do the people who have lived with it actually report, and how much of that belongs to the preamplifier itself?
 
-Critics speak of tone first: voices with flesh on them, strings with rosin, a smoothness that never turns soft. Stereophile’s Michael Fremer, who used the NHB-18NS as his reference, found the Mk2 kept that rich character while gripping the music more firmly, especially with darTZeel’s own NHB-458 monoblocks. The quiet of battery operation lets small details float free of the background.
+<!-- cut -->
 
-## Where opinions part
+## The rooms and systems
 
-The Mk2 adds a moving-coil phono stage with six gain settings and adjustable loading. It is good, and a gift for the listener who plays records occasionally, but the dedicated vinylist will hear that the finest standalone phono stages are more transparent and dynamic. Setting it up means reaching the rear panel, awkward in a crowded rack.
+Fremer's Mk2 review describes the clearest system on record: the NHB-18NS as reference preamplifier, connected over its Zeel BNC jacks to darTZeel NHB-458 monoblocks. When he moved to the NHB-468, he kept the NHB-18NS and drove Wilson Audio Alexx loudspeakers. Over the same years he reviewed other preamplifiers, Boulder's 2110 among them, and still kept the darTZeel as his reference.
 
-## Who it is for
+On What's Best Forum, the thread titled "NHB-468 & NHB-18NS MK2" carries a reply signed Mike describing a 97 dB, 7-ohm pair of MM7 loudspeakers, the Evolution Acoustics design that Mike Lavigne documents elsewhere on the forum with his darTZeel amplifiers. In Lavigne's NHB-468 thread, a member named Francisco recalls hearing the older NHB-458 with an NHB-18NS Mk2 and finding it lacking what Lavigne now describes, which says as much about the amplifier change as the preamplifier.
 
-The listener who wants music to feel alive before it feels analysed, and who would rather own an amplifier with a personality than one without. Paired with a darTZeel power amplifier, it completes one of the most seductive systems in high-end audio.
+The counter-example also comes from WBF. A member posting as dcc trialled NHB-468 monoblocks at home, in a room he calls a "little barn", and kept his Thrax Libra preamplifier in place throughout, with no NHB-18NS in the chain. darTZeel's amplifiers do not require it.
+
+## Where owners agree
+
+The shared vocabulary is richness and flow without blur. In 2005 mikelavigne described the darTZeel sound's liquidity as "a removal of distortion than an added something", heard as more real detail in massed strings and choral works, and set it against single-ended triode amplifiers, which he found liquid at the expense of immediacy, extension and speed.
+
+Fremer's 2017 review used almost the same terms for the Mk2. He found the same tube-like richness and flow as the original, with a firmer grip on the music, and named purity and transparency as the preamplifier's main strengths.
+
+The Mk2 also fixed problems owners of the original lived with. Fremer had been switching inputs blind, with no volume reference; the Mk2 shows volume in decibels. The original's balanced connections had uneven response and were transformer-coupled; the Mk2's are active. Its batteries, which in the original needed frequent charging, never ran down during a session in months of use, so the unit never fell back to AC mode. The Mk2's new operating system also moved balance adjustment to the remote control, and the phono section gained six gain steps from 57 to 72 dB, selectable loading, a subsonic filter and an optional Neumann fourth-pole equalisation curve.
+
+## The caveats
+
+The phono stage is the first. Fremer judged the Mk2's moving-coil stage "sonically far superior to the original", whose RIAA accuracy he called poor, and found no obvious flaws in it. But he heard it as less transparent and dynamic than dedicated phono preamplifiers such as the CH Precision P1 or the Ypsilon VPS-100. For a listener with a serious turntable, it is a convenience rather than the destination.
+
+Price is the second, and it is less fixed than it looks. Stereophile's figure of about $38,000 was derived from the Swiss-franc list price at the exchange rate of the day, so what a buyer pays depends on currency and market as much as on the product.
+
+Ergonomics are the third. The input-selection LEDs are hard to see once the unit is in a rack; Fremer suggests a mirror.
+
+The fourth is the one that runs through every owner account: the NHB-18NS is difficult to evaluate on its own terms. The pre-production owner on Audiogon could not separate it from the amplifiers and cables, and Fremer found darTZeel's newer 50-ohm interconnect a major upgrade over the old one. Changing the cable changed the result, which means the cable belongs in the budget.
+
+## System synergy
+
+The NHB-18NS makes most sense in front of darTZeel amplification, over the Zeel link, with darTZeel's current 50-ohm interconnect. That is how Fremer, Lavigne and the owners in these threads use it, and it is where the reported richness and flow come from.
+
+Owners of other amplifiers should treat it as a well-made line stage with a usable moving-coil input, and audition it over conventional XLR connections before assuming the darTZeel character carries across. Dedicated vinyl listeners should budget for a standalone phono stage. Those weighing darTZeel power amplification will find the system choice set out in our [darTZeel NHB-468](/amplification/dartzeel-nhb-468/) review and the [darTZeel versus CH Precision](/amplification/dartzeel-vs-ch-precision/) comparison.
