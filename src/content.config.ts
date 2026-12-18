@@ -28,7 +28,7 @@ const articles = defineCollection({
     houses: z.array(z.string()).optional(),
     tiers: z.array(z.object({ name: z.string(), band: z.string(), examples: z.string(), gains: z.string(), slugs: z.array(z.string()).default([]) })).optional(),
     readMinutes: z.number().default(5),
-    sample: z.boolean().default(true),
+    sample: z.boolean().default(false),
     featured: z.boolean().default(false),
     // reviews
     brand: z.string().optional(),

@@ -24,7 +24,7 @@ pros: ["Nền nhiễu thấp rõ rệt", "Không nén độ động", "Một thi
 cons: ["Hiệu quả thay đổi theo chất lượng điện nơi ở", "Dây nguồn tương xứng làm tăng chi phí"]
 pull: "Sự tĩnh lặng là thiết bị đầu tiên của mọi hệ thống tuyệt vời."
 sources: [{"label": "Shunyata Research: Everest-X", "url": "https://shunyata.com/product/everest-x/"}, {"label": "The Absolute Sound: Everest-X announced", "url": "https://www.theabsolutesound.com/articles/shunyata-research-announces-the-release-of-the-everest-x/"}, {"label": "The Audio Beat: Everest-X", "url": "https://www.theaudiobeat.com/news/shunyata_research_everest_x.htm"}]
-image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors in black, front and rear", "fit": "cover", "tone": "graphite", "credit": "Shunyata Research"}
+image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors in black, front and rear", "fit": "cover", "tone": "studio", "credit": "Shunyata Research"}
 thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Detail of the Everest-X emblem on the silver tower", "fit": "cover", "tone": "studio"}
 ---
 
@@ -32,7 +32,7 @@ thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Detai
 
 Everest-X là loại thiết bị khách không bao giờ để ý còn chủ nhân không bao giờ bỏ. Shunyata Research đã gom mọi hiểu biết về nhiễu điện lưới vào một bộ phân phối duy nhất nuôi cả hệ thống, và đồng thuận chung là nó hạ nền nhiễu mà không làm cùn độ động như các bộ lọc đời cũ.
 
-## Người nghe nghe thấy gì
+## Điều giới chơi cảm nhận
 
 Nền âm tối hơn, tĩnh hơn; độ động bung tự do hơn; và cảm giác nhịp chắc hơn. Giới phê bình mô tả hiệu quả không như thêm vào điều gì, mà như gỡ đi một lớp sương mù họ chưa từng biết là có.
 

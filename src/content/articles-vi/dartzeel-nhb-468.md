@@ -34,7 +34,7 @@ thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold
 
 Ampli darTZeel luôn đặt âm nhạc trước số đo, và NHB-468 là biểu hiện thuần khiết nhất của niềm tin ấy. Người nghe mô tả những sắc màu âm thanh giàu có khác thường và một cách trình diễn có cảm giác đang sống, chứ không phải đang bị phân tích.
 
-## Người nghe nghe thấy gì
+## Điều giới chơi cảm nhận
 
 Giọng hát có thân và có hơi thở; tiếng dây có nhựa thông và có gỗ. Nhiều chủ nhân kể họ nghe lâu hơn, khuya hơn bao giờ hết.
 

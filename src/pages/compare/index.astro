@@ -28,7 +28,7 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare'
       </div>
       <div class="pickers" id="kPick">{[0, 1, 2].map((i) => <label class="sel"><span class="sr">{tr('Component')} {i + 1}</span><select data-i={i}></select></label>)}</div>
       <div class="ktbl" id="kOut" aria-live="polite"></div>
-      <p class="cite">{tr('Specifications are as published by the manufacturers; prices are indicative and vary by market. Consensus scores are sample values for layout review.')}</p>
+      <p class="cite">{tr('Specifications are as published by the manufacturers; prices are indicative and vary by market. Reveal ratings are the editors’ synthesis of the published reviews.')}</p>
     </div>
   </section>
   <section class="band stone">
@@ -65,7 +65,7 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare'
     out.innerHTML = `<table class="kt n${chosen.length}"><thead><tr><th><span class="sr">${T['Component']}</span></th>${chosen.map((r) => `<th scope="col"><a href="${r.u}"><span class="stage ph fit-${r.f}${r.w ? ' white' : ' graphite'}">${r.i ? `<img src="${r.i}" alt="${esc(r.n)}" loading="lazy" decoding="async">` : ''}</span><small>${esc(r.b)}</small><b>${esc(r.n.replace(r.b, '').trim() || r.n)}</b></a></th>`).join('')}</tr></thead><tbody>`
       + `<tr class="pr"><th scope="row">${T['Price']}</th>${cells((r) => esc(r.pr))}</tr>`
       + `<tr><th scope="row">${T['Tier']}</th>${cells((r) => (r.tier === 'ultra' ? T['Ultra high-end'] : T['High-end']))}</tr>`
-      + `<tr><th scope="row">${T['Consensus']}</th>${cells((r) => (r.s ? `<span class="${r.s === top && uniq && chosen.length > 1 ? 'best' : ''}">${r.s} / 5</span>` : '—'))}</tr>`
+      + `<tr><th scope="row">${T['Reveal rating']}</th>${cells((r) => (r.s ? `<span class="${r.s === top && uniq && chosen.length > 1 ? 'best' : ''}">${r.s} / 5</span>` : '—'))}</tr>`
       + (chosen.some((r) => r.t) ? `<tr><th scope="row">${T['Type']}</th>${cells((r) => esc(r.t || '—'))}</tr>` : '')
       + keys.map((k) => `<tr><th scope="row">${esc(k)}</th>${cells((r) => esc(r.sp.find(([x]) => x === k)?.[1] ?? '—'))}</tr>`).join('')
       + `<tr><th scope="row"><span class="sr">${T['Review']}</span></th>${cells((r) => `<a class="more" href="${r.u}">${T['Read the review']}</a>`)}</tr></tbody></table>`;

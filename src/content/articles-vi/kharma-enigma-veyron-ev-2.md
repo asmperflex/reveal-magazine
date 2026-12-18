@@ -35,7 +35,7 @@ image: {"src": "../../assets/photos/kharma-ev2d.png", "alt": "Kharma Enigma Veyr
 
 Có những cặp loa được thiết kế bằng kỹ thuật; Enigma Veyron được sáng tác. Kharma làm nó ở Breda từ củ loa composite carbon, tweeter kim cương và thùng loa gỗ bulletwood điêu khắc, thắt lại ở eo như cây cello. Theo đồng thuận của những người được nghe nó lắp đặt đúng cách, đây là cặp loa dường như biến mất hoàn toàn, chỉ để lại buổi biểu diễn.
 
-## Người nghe nghe thấy gì
+## Điều giới chơi cảm nhận
 
 Dải cao là điều kỳ diệu đầu tiên: tinh khiết, không gượng ép và như không có giới hạn, món quà của màng kim cương vẫn cứng vững vượt xa dải nghe được. Bên dưới, các củ loa carbon với hệ nam châm neodymium của Kharma cho dải trung mà người nghe gọi là mượt như nước, và tiếng bass có trọng lượng mà không ù.
 

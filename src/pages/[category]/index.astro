@@ -28,7 +28,7 @@ const hp = list.map((e) => pic(e.data)).find(Boolean);
       </div>
       <p id="cCount" class="meta" style="margin:0 0 22px" data-name={c.name}>{list.length} {list.length === 1 ? tr('piece') : tr('pieces')} {tr('in')} {c.name}</p>
       <div class="grid" id="cGrid">{list.map((e) => <Card e={e} />)}<div class="empty" id="cEmpty" hidden><h3>{tr('Nothing here yet')}</h3><p>{tr('New pieces for this section arrive each morning.')}</p></div></div>
-      <p class="sample" style="margin-top:24px">{tr('Sample listing for layout review. Consensus scores are placeholders; prices are published list prices.')}</p>
+      <p class="sample" style="margin-top:24px">{tr('Prices are published list prices and vary by market.')}</p>
     </div>
   </section>
 </Base>
