@@ -1,29 +1,23 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Stage from '../../components/Stage.astro';
-import { CATS, KIND, url, pic, plate, byDate, tr } from '../../lib';
-import { LOCALE } from '../../i18n';
-// The daily archive: every edition, newest first, grouped by morning.
-const all = (await getCollection('articles')).sort(byDate);
-const days = new Map<string, typeof all>();
-all.forEach((e) => { const k = e.data.date.toISOString().slice(0, 10); days.set(k, [...(days.get(k) ?? []), e]); });
-const fmt = (k: string) => new Date(k + 'T00:00:00Z').toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+import ArchiveNav from '../../components/ArchiveNav.astro';
+import ArchiveMonth from '../../components/ArchiveMonth.astro';
+import { tr } from '../../lib';
+import { archive } from '../../lib-archive';
+// The archive's front door: the month chips, then the latest month in full.
+const { all, months } = await archive();
+const keys = [...months.keys()];
+const latest = keys[0];
 ---
-<Base title={tr('The daily archive')} description="Every morning edition of Reveal, newest first: reviews, comparisons, philosophies and essays on high-end and ultra high-end audio." cat="daily">
+<Base title={tr('The archive')} description={tr('Every piece we have published, month by month. Choose a month, then a morning: nothing you meant to read is ever lost.')} cat="daily">
   <section class="wrap">
-    <div class="crumbs"><a href="/">{tr('Home')}</a> / {tr('The daily archive')}</div>
+    <div class="crumbs"><a href="/">{tr('Home')}</a> / {tr('The archive')}</div>
     <div class="lhead" style="grid-template-columns:minmax(0,1fr)">
-      <div class="rise"><span class="kick">{tr('Every morning')}</span><h1>{tr('The daily archive')}</h1><p class="dek" style="max-width:44ch;margin:16px 0 0">{tr('Each morning brings new pieces. Here is every edition, so that nothing you meant to read is ever lost.')}</p><p style="margin-top:18px"><a class="more" href="/rss.xml">{tr('Follow by RSS')}</a></p></div>
+      <div class="rise"><span class="kick">{tr('Every morning')}</span><h1>{tr('The archive')}</h1><p class="dek" style="max-width:46ch;margin:16px 0 0">{tr('Every piece we have published, month by month. Choose a month, then a morning: nothing you meant to read is ever lost.')}</p><p style="margin-top:18px">{all.length} {tr('pieces')} · <a class="more" href="/rss.xml">{tr('Follow by RSS')}</a></p></div>
     </div>
+    <ArchiveNav months={keys.map((k) => [k, months.get(k)!.length])} current={latest} />
   </section>
   <section class="band" style="padding-top:8px">
-    <div class="wrap">
-      {[...days].map(([k, list]) => (
-        <div class="day">
-          <div class="dh"><time datetime={k}>{fmt(k)}</time><span>{list.length} {list.length === 1 ? tr('piece') : tr('pieces')}</span></div>
-          <ol class="res">{list.map((e) => <li><a href={url(e)}><Stage img={pic(e.data)} sizes="110px" widths={[128, 256]} {...plate(e.data)} /><div><span class="k">{KIND[e.data.kind]} · {CATS[e.data.category].name}{e.data.tier === 'ultra' ? ` · ${tr('Ultra high-end')}` : ''}</span><h3>{e.data.title}</h3><p>{e.data.summary}</p></div></a></li>)}</ol>
-        </div>))}
-    </div>
+    <div class="wrap">{latest && <ArchiveMonth k={latest} list={months.get(latest)!} prev={keys[1]} />}</div>
   </section>
 </Base>
