@@ -5,6 +5,9 @@ name: Daily edition (draft 05:00 VN)
 # -> DeepSeek translates the approved English -> format + visual QA per language -> pull request.
 # publish.yml merges the approved pull request at 09:00 Vietnam time and deploys.
 # Needs secrets ANTHROPIC_API_KEY (writer + board) and DEEPSEEK_API_KEY (translation). See docs/DAILY.md.
+# OFF until the owner switches it on: repository variable REVEAL_DAILY_ENABLED = true
+# (Settings > Secrets and variables > Actions > Variables). A manual run (Run workflow) always works, for tests.
+# Every piece must pass the editor-in-chief's charter (docs/editorial/) and tools/editorial_gate.py.
 
 on:
   schedule:
@@ -29,6 +32,7 @@ permissions:
 
 jobs:
   draft:
+    if: github.event_name == 'workflow_dispatch' || vars.REVEAL_DAILY_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -75,6 +79,11 @@ jobs:
       - name: 3. Translate approved English + format review
         if: env.DEEPSEEK_API_KEY != ''
         run: python3 tools/daily/translate.py
+      - name: 3b. Editorial gate (charter)
+        id: gate
+        continue-on-error: true
+        run: |
+          python3 tools/editorial_gate.py --report gate-report.md
       - name: 4. Build both editions + link check
         id: build
         continue-on-error: true
@@ -93,12 +102,15 @@ jobs:
         if: always()
         with:
           name: qa-shots
-          path: qa-shots
+          path: |
+            qa-shots
+            gate-report.md
           if-no-files-found: ignore
           retention-days: 14
       - name: 6. Open the pull request for the board's final look
         env:
           BUILD_OK: ${{ steps.build.outcome == 'success' && '1' || '0' }}
+          EDITORIAL_OK: ${{ steps.gate.outcome == 'success' && '1' || '0' }}
         run: |
           python3 tools/daily/pr_body.py > pr-body.md
           GATE=$(cat gate.txt)
@@ -106,7 +118,7 @@ jobs:
           git config user.name "Reveal editorial bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$B"
-          git add src/content/articles src/content/vi src/assets/photos src/data/site.json pipeline/inbox pipeline/editions pipeline/state/*.json
+          git add src/content/articles src/content/vi src/content/drafts src/assets/photos src/data/site.json pipeline/inbox pipeline/editions pipeline/state/*.json
           if git diff --cached --quiet; then echo "Nothing new today."; cat pr-body.md >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git commit -q -m "Daily edition $REVEAL_DATE"
           git push -f origin "$B"

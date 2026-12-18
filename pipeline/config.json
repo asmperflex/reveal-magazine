@@ -3,10 +3,20 @@
   "timezone": "Asia/Ho_Chi_Minh",
   "draft_time": "05:00",
   "publish_time": "09:00",
-  "words": [
-    600,
-    900
-  ],
+  "words": {
+    "review": [
+      950,
+      1300
+    ],
+    "essay": [
+      750,
+      1050
+    ],
+    "profile": [
+      300,
+      600
+    ]
+  },
   "writer_model": "claude-opus-5-5",
   "reviewer_model": "claude-opus-5-5",
   "translator_model": "deepseek-chat",
@@ -68,12 +78,11 @@
     }
   ],
   "photos": {
-    "_note": "Manufacturer press photos only (never forum photos). Article photo = brand match first, then the category pool.",
+    "_note": "Essays only: a real photo of a relevant product (brand match first, then the category pool). A review or device page must show THAT device: maker press photo first, else a credited magazine/forum/show photo of the same model; never another product. No photo = not published (needs-human / drafts).",
     "by_brand": {
       "magico": [
         "magico-m9-front.jpg",
-        "magico-m9-side.jpg",
-        "magico-m9-carbon.jpg"
+        "magico-m9-side.jpg"
       ],
       "wilson-audio": [
         "wilson-wamm-room.jpg",
@@ -115,8 +124,7 @@
       "loudspeakers": [
         "magico-m9-side.jpg",
         "wilson-wamm-room.jpg",
-        "kharma-ev2d.png",
-        "magico-m9-carbon.jpg"
+        "kharma-ev2d.png"
       ],
       "amplification": [
         "ch-m11-mono-stack.jpg",
@@ -159,7 +167,7 @@
   },
   "max_product_pages_per_day": 4,
   "special_words": [
-    1400,
+    1300,
     2200
   ],
   "monthly_specials": {

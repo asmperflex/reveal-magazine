@@ -19,7 +19,7 @@ typeNote: "hai khối, ngõ ra đèn và bán dẫn, có phono"
 specs: [["Ngõ ra", "tầng đèn và tầng bán dẫn riêng"], ["Đèn", "12AX7A và 12AT7"], ["Ngõ vào", "sáu cân bằng, bốn đơn, hai phono (MM/MC)"], ["Khác", "ngõ tai nghe"]]
 specSource: "Chi tiết và giá theo Recommended Components 2026 của Stereophile; lịch sử hãng theo Hi-Fi News."
 sources: [{"label": "Hi-Fi News: McIntosh MA252 review, sidebar on McIntosh’s hybrid history", "url": "https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier-sidebar-hybrid-history"}, {"label": "Hi-Fi News: McIntosh MA252 review (12AX7 and 12AT7 preamp stage)", "url": "https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier"}, {"label": "Stereophile: Recommended Components 2026, preamplifiers", "url": "https://stereophile.com/content/recommended-components-2026-edition-preamplifiers"}]
-image: {"src": "../../assets/photos/mcintosh-c12000-photo.jpg", "alt": "Bộ điều khiển và preamp đèn McIntosh C12000 trên kệ tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
+image: {"src": "../../assets/photos/mcintosh-c12000-photo.jpg", "alt": "Bộ điều khiển và preamp đèn McIntosh C12000 trên kệ tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)", "pos": "50% 20%"}
 ---
 
 ## Thiết kế

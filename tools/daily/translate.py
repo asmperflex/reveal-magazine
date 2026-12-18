@@ -14,6 +14,8 @@ Usage: python3 translate.py [slug ...]   (no slug = all English articles that ne
 import hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import ART, PIPE, ROOT, STATE, cfg, deepseek_json, dump_md, load_json, log, read_article, save_json, split_md, parse_fm
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import editorial_gate as G
 
 FIELDS = ['title', 'seoTitle', 'dek', 'summary', 'pull', 'pros', 'cons', 'scoreLabel', 'scoreNote', 'type', 'typeNote', 'price', 'rivals', 'specs', 'specSource', 'award']
 LIMITS = {'title': (1.45, 80), 'seoTitle': (1.5, 75), 'dek': (1.5, 230), 'summary': (1.5, 200)}
@@ -43,6 +45,16 @@ def format_review(lang, en_meta, en_body, tr):
         if len(marks.findall(para)) < len(para) / 60:
             p.append(f'paragraph left in English: "{para[:60]}…"')
             break
+    if ('<!-- cut -->' in en_body) != ('<!-- cut -->' in body):
+        p.append('keep the line <!-- cut --> exactly where it is in the English')
+    if lang == 'vi':
+        heads = dict(zip(G.H_EN, G.H_VI))
+        for en_h, vi_h in heads.items():
+            if f'## {en_h}' in en_body and f'## {vi_h}' not in body:
+                p.append(f'translate the heading "## {en_h}" exactly as "## {vi_h}"')
+        b = G.banned(json.dumps(tr, ensure_ascii=False), G.BANNED_VI)
+        if b:
+            p.append('banned Vietnamese phrases (sales or hype): ' + ', '.join(b))
     if len(body) > 1.6 * len(en_body):
         p.append('translation far longer than the original; tighten')
     for k in ('pros', 'cons'):
@@ -63,7 +75,10 @@ def translate_one(lang, slug, glossary):
               f"Terms to keep in English: {', '.join(glossary.get('keep', []))}.\n"
               f"Preferred renderings: {json.dumps(glossary.get('use', {}), ensure_ascii=False)}.\n"
               "Never translate brand names, product names, people, publications or forum names. Keep Markdown, headings (##), links and URLs exactly. "
-              "Keep headlines as short and punchy as the English. Return a JSON object with exactly the same keys.")
+              "Keep headlines as short as the English. Keep the line <!-- cut --> exactly where it is. "
+              "Reveal's voice is neutral, calm and precise: never add praise, hype or sales language. "
+              + ("Translate these review headings exactly: " + "; ".join(f"'{e}' -> '{v}'" for e, v in zip(G.H_EN, G.H_VI)) + ". " if lang == 'vi' else '')
+              + "Return a JSON object with exactly the same keys.")
     notes = ''
     for attempt in range(2):
         tr = deepseek_json(system, (f'Fix these problems from the format review:\n{notes}\n\n' if notes else '') + json.dumps(src, ensure_ascii=False))

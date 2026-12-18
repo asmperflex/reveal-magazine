@@ -2,15 +2,16 @@
 
 For each missing device (at most `max_product_pages_per_day`), Claude researches it on the web
 (manufacturer site first, then established press and owner forums), and writes an introduction page:
-what the maker says, key specifications, price where published, what owners and critics praise,
-and the honest caveats. Same house rules and the same three-voice editorial board as the daily pieces.
+what the maker says, key specifications, price where published, what owners report and the caveats,
+in the neutral curator's voice of docs/editorial/TON-CHI.md. No real photo of THIS device = the page goes to
+src/content/drafts (not published) and the pull request asks a human for a photo. Same house rules and the same three-voice editorial board as the daily pieces.
 Afterwards today's pieces are re-linked so every mention points to its page.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import ART, PIPE, cfg, dump_md, load_json, log, read_article, save_json, slugify, today, words
 from links import has_page, product_index, relink
-from rules import brand_ids, check
+from rules import brand_ids, check, word_range_for
 import write as W
 
 RESEARCH = W.STYLE + """
@@ -21,28 +22,34 @@ reputable reviews (Stereophile, The Absolute Sound, SoundStage, Hi-Fi News, 6moo
 forums (What's Best Forum, Audiogon, Head-Fi...). Take specifications and prices only from what you actually read.
 Readers are wealthy buyers comparing six-figure systems: be specific and complete (topology, drivers or circuits, materials,
 power, dimensions and weight, finishes, price by region where published, notable rivals at the same level, partnering advice).
-Present the device at its best, as the maker and its admirers see it, while staying truthful.
+Stay strictly neutral: describe, attribute, never promote. A device page is an open reference page with no cut marker.
 
 When you are done, answer with ONE JSON object only (no prose around it) with these keys:
 title (<= 68 chars), seoTitle (<= 60), dek (<= 180), summary (<= 160), tier ("ultra" or "high"), type (e.g. "Floorstanding loudspeaker"),
 typeNote (short), price (as published, with currency and year, or "" if not found), priceUsd (number or null),
 specs (list of [label, value], 5-8 rows, only verified), specSource (one line naming where the specs come from),
-pros (3-5), cons (1-2, framed as considerations), pull (one sentence from the body),
-body (Markdown, 650-850 words, at least three ## sections: the maker's idea, the engineering, how it sounds by consensus, who it is for),
+pros (3-5, concrete), cons (1-3, real caveats), pull (one sentence from the body),
+body (Markdown, 320-550 words, sections exactly "## The design", "## Where it sits" and, only if you actually read owner threads,
+"## What owners report" with the forum named; no hook, no cut marker),
 sources (list of {label, url}, only pages you actually opened or found in search results),
 maker (the manufacturer's name as it styles itself),
-image_url (direct URL of the manufacturer's own product photograph of THIS device, from its site or press kit; "" if none; never a forum or dealer photo),
+image_url (direct URL of a real photograph of THIS exact device: the maker's own press photo first; if the maker has none reachable,
+a photo of the same model from a press review, a show report or an owner's forum post; "" if none; never a render of another model,
+never a different product),
+image_credit (who took or published it, e.g. "Magico" or "Gryphon, via Stereophile" or "Stereophile, High End Munich 2025"),
 skip (true if the device is below the magazine's level, discontinued without a following, or you found too little to write truthfully)."""
 
 
-SPECIAL = RESEARCH.replace('650-850 words, at least three ## sections: the maker\'s idea, the engineering, how it sounds by consensus, who it is for',
-    '1500-2000 words, six to eight ## sections: the legend and the people behind it, the idea, the engineering in depth, '
-    'the materials and the craft, the system and room it demands, how it sounds by the consensus of owners and critics, '
-    'living with it, and the verdict') + """
+SPECIAL = RESEARCH.replace("""body (Markdown, 320-550 words, sections exactly "## The design", "## Where it sits" and, only if you actually read owner threads,
+"## What owners report" with the forum named; no hook, no cut marker),""",
+    """body (Markdown, 1300-2000 words: THE HOOK with no heading, about one third of the body, opening on the paradox or the most contested
+owner opinion about this flagship; then a line containing exactly <!-- cut --> (between 25% and 40% of the words); then exactly these
+four ## sections in order: "## The rooms and systems", "## Where owners agree", "## The caveats", "## System synergy".
+At least two owner-forum threads and one press review in sources. If almost nobody owns it, say so plainly.),""") + """
 
-This is Reveal's MONTHLY SPECIAL ISSUE: one statement "dinosaur", a flagship at the very summit of the art, presented as
-the event of the month. Long-form, cinematic, reverent and richly detailed, like a cover story in a luxury magazine.
-Celebrate it fully while staying truthful; every fact still comes only from what you read."""
+This is Reveal's MONTHLY SPECIAL ISSUE: one statement "dinosaur", a flagship at the very summit of the art, the long read of the month.
+Long-form and richly detailed, yet in the same neutral curator's voice as every other page: the scale of the subject comes from facts,
+history and owner testimony, never from adjectives. Every fact still comes only from what you read."""
 
 
 def research(name, brand, cat, floor, system=RESEARCH):
@@ -145,7 +152,7 @@ def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=No
         if rnd == c['max_review_rounds']:
             return {'product': name, 'status': 'rejected', 'rules': problems, 'board': verdict}
         notes = ('House rules failed:\n- ' + '\n- '.join(problems)) if problems else '\n'.join(f"{w}: {verdict[w]['notes']}" for w in ('audiophile', 'editor', 'pm'))
-        lo, hi = word_range or c['words']
+        lo, hi = word_range or word_range_for(kind)
         fix = W.llm_json(system, f'Revise this {label} page for {name}. Keep every fact; add nothing you did not research; body {lo}-{hi} words.\n'
                          f'Notes:\n{notes}\n\nDraft (JSON):\n' + json.dumps(r, ensure_ascii=False), REVISE, effort='high')
         r.update(fix)
@@ -154,18 +161,16 @@ def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=No
     if os.path.exists(os.path.join(ART, slug + '.md')):
         slug = f'{slug}-{date}'
     own = fetch_photo(r.get('image_url'), slug, urls)
-    if own:
-        img = {'src': f'../../assets/photos/{own}', 'alt': f'{name}, manufacturer photograph', 'credit': r.get('maker') or 'Manufacturer'}
-    else:  # never show another maker's product on this device's page: same brand's press photo, or none
-        pool = c['photos']['by_brand'].get(meta['brand'] or '', [])
-        credit = next((v for k, v in c['photos']['credit_by_file_prefix'].items() if pool and pool[0].startswith(k)), None)
-        img = {'src': f'../../assets/photos/{pool[0]}', 'alt': f'{credit}, manufacturer photograph', 'credit': credit} if pool and credit else None
-    if img:
-        meta = {'image': {**img, 'fit': 'contain', 'tone': 'studio'}, **meta}
-    meta['readMinutes'] = max(3, round(words(r['body']) / 220))
-    open(os.path.join(ART, slug + '.md'), 'w').write(dump_md({k: v for k, v in meta.items() if v not in (None, [], '')}, r['body']))
-    return {'product': name, 'status': 'approved', 'slug': slug, 'category': cat, 'title': meta['title'], 'rounds': rnd + 1, 'board': verdict,
-            'photo': 'own' if own else ('brand' if img else 'missing')}
+    if own:  # only a photo of THIS device; never another product of the brand
+        meta = {'image': {'src': f'../../assets/photos/{own}', 'alt': name, 'credit': r.get('image_credit') or r.get('maker') or 'Manufacturer',
+                          'fit': 'contain', 'tone': 'studio'}, **meta}
+    meta['readMinutes'] = max(2, round(words(r['body']) / 220))
+    # Charter: no real photo, no publication. The page waits in src/content/drafts for a human to add one.
+    dest = ART if own else os.path.join(os.path.dirname(ART), 'drafts')
+    os.makedirs(dest, exist_ok=True)
+    open(os.path.join(dest, slug + '.md'), 'w').write(dump_md({k: v for k, v in meta.items() if v not in (None, [], '')}, r['body']))
+    return {'product': name, 'status': 'approved' if own else 'needs-photo', 'slug': slug if own else None, 'draft': None if own else slug,
+            'category': cat, 'title': meta['title'], 'rounds': rnd + 1, 'board': verdict, 'photo': 'own' if own else 'missing'}
 
 
 def monthly_special(date, idx):

@@ -1,6 +1,38 @@
 {
   "_note": "Vietnamese house terms, as Vietnamese audiophiles actually say them. Keep: never translate. Use: preferred rendering.",
-  "keep": ["DAC", "streamer", "class A", "class AB", "class D", "tweeter", "woofer", "subwoofer", "crossover", "tonearm", "cartridge", "MC", "MM", "phono", "jitter", "master clock", "upsampling", "DSD", "PCM", "Roon", "Tidal", "Qobuz", "monoblock", "bias", "damping factor", "soundstage", "imaging", "PRaT", "hi-end", "ultra hi-end", "high-end"],
+  "keep": [
+    "DAC",
+    "streamer",
+    "class A",
+    "class AB",
+    "class D",
+    "tweeter",
+    "woofer",
+    "subwoofer",
+    "crossover",
+    "tonearm",
+    "cartridge",
+    "MC",
+    "MM",
+    "phono",
+    "jitter",
+    "master clock",
+    "upsampling",
+    "DSD",
+    "PCM",
+    "Roon",
+    "Tidal",
+    "Qobuz",
+    "monoblock",
+    "bias",
+    "damping factor",
+    "soundstage",
+    "imaging",
+    "PRaT",
+    "hi-end",
+    "ultra hi-end",
+    "high-end"
+  ],
   "use": {
     "loudspeaker": "loa",
     "floorstanding loudspeaker": "loa cây",
@@ -29,5 +61,5 @@
     "owner": "chủ nhân",
     "audition": "nghe thử"
   },
-  "tone": "Sang trọng, trau chuốt, giàu hình ảnh như tạp chí đồng hồ hay rượu vang cao cấp; câu văn tự nhiên như người Việt viết, không dịch word-by-word; xưng hô trung tính (không dùng 'bạn' quá nhiều). Giá giữ USD, viết số kiểu Việt Nam (75.000 USD)."
+  "tone": "Trang nhã, mạch lạc, chính xác, trung lập như một cuốn sách tham khảo đắt tiền; không tâng bốc, không ngôn ngữ bán hàng; câu văn tự nhiên như người Việt viết, không dịch word-by-word; xưng hô trung tính (không dùng 'bạn' quá nhiều). Giá giữ USD, viết số kiểu Việt Nam (75.000 USD)."
 }

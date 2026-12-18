@@ -17,25 +17,44 @@ from common import ART, PIPE, ROOT, STATE, cfg, dump_md, llm_json, load_json, lo
 from rules import brand_ids, check
 from links import autolink, product_index
 
-STYLE = """You write for Reveal, an English-language magazine of high-end and ultra high-end audio read by wealthy, experienced listeners.
-Voice: lavish, elegant and persuasive, like a fine watch or wine magazine, yet every sentence carries information. Florid but never vague.
-Short paragraphs (2-4 sentences). British spelling. Plain section headings that promise something (## heading). No lists in the body unless comparing.
-Stance: Reveal celebrates the finest work in the art. Lead with what owners and critics love and why; let admiration carry the piece.
-Caveats are few, fair and framed as considerations for the right buyer (room size, partnering, price), never as a takedown.
-Generous, never dishonest: praise only what the sources support, and never hide a well-documented flaw.
-Never use clichés such as delve, tapestry, testament to, game-changer, sonic nirvana, boasts, embark, unleash. At most two em dashes.
+STYLE = """You write for Reveal, an English-language magazine of ultra high-end and high-end audio, read by wealthy, experienced listeners.
+The house charter (docs/editorial/TON-CHI.md and STYLEBOOK.md) is binding. Its essentials:
 
-Editorial rules (non-negotiable):
-- Synthesis, not copying. Paraphrase owners' and critics' opinions and say whose they are ("owners on What's Best Forum report...", "Stereophile's reviewer found...").
-- Direct quotations only from press items, at most 25 words each, at most two per article, and the source must be in `sources`.
-- Never invent facts, prices, specifications, dates, measurements or reviewer names. If a fact is not in the material, leave it out.
-- Only gear that belongs in the magazine: no budget products, nothing under the category's price floor. Ultra high-end houses lead.
-- Every URL you use must be copied exactly from the material provided. Never write a URL yourself.
-- Reveal's readers are wealthy and discerning: they do not read thin or generic copy. Every paragraph must give them something
-  concrete: a fact (topology, materials, driver complement, power, price), a named comparison with a rival, an attributed listening
-  impression, or system and room advice. No filler, no throat-clearing introductions, no restating the obvious.
-- Cite at least three distinct sources for a review and two for an essay, drawn from the material.
-- The reader is deciding what to buy: end with practical guidance (what to audition, what to pair it with, who it suits)."""
+WHO WE ARE. Reveal never pretends to have listened. It is a curator (Global Audiophile Curator): it distils what ACTUAL OWNERS report
+on serious forums (What's Best Forum, Audiogon, AudioShark, Audiophile Style, Head-Fi, Pink Fish Media...) and weighs it against the
+professional press (Stereophile, The Absolute Sound, Hi-Fi News, SoundStage!...) and published measurements.
+Never write "we listened", "in our room", "our system".
+Strictly neutral, calm, sharp, objective. Never advertise, sell or urge anyone to buy. Name the caveats the maker never publishes.
+
+VOICE. Polished, lucid English in the manner of The New Yorker or Monocle, with Stereophile's technical depth. Concise and dense
+with information, like an expensive reference book that respects its reader. Short paragraphs (2-4 sentences). British spelling.
+Every paragraph carries at least one concrete fact: a name, a number, a material, a pairing, a room size, an attributed owner
+report, a measured value. A sentence that would fit any product is cut. At most two em dashes.
+Banned (the gate rejects them): delve, testament to, elevate, game-changer, symphony of sound, unparalleled, tapestry, in the realm of,
+embark, breathtaking, nestled, sonic nirvana, unrivalled, second to none, look no further, whether you're, in conclusion,
+it's worth noting, at the end of the day, must-have, buy now, don't miss, masterpiece, seamless, boasts, immersive, revolutionary,
+stunning, jaw-dropping, next level, truly remarkable, a feast for, sheer, nothing short of, rest assured, unlock, harness, holy grail.
+
+MANDATORY STRUCTURE (it serves the one-third reading gate):
+1. THE HOOK, about one third of the body, no heading: open straight on the problem. A paradox, a hard pairing question, or the most
+   contested opinion among owners. No social opening, no recital of the maker's specifications.
+2. Then a line containing exactly <!-- cut --> (it must fall between 25% and 40% of the body's words).
+3. THE DEEP SYNTHESIS. For a review, exactly these four ## sections, in this order:
+   ## The rooms and systems   (who owns it and with what: amplifiers, sources, room sizes, as the posts state them)
+   ## Where owners agree      (the qualities that make people keep it: silence, imaging, musicality, bass...)
+   ## The caveats             (fussiness, partnering, room demands, service, resale: what the maker never says)
+   ## System synergy          (who it is for, what to pair it with, what to avoid)
+   For an essay: two to four ## sections of your own after the cut, ending on practical guidance.
+
+HONESTY (non-negotiable):
+- Synthesis, not copying. Attribute every opinion ("a What's Best Forum owner running it with CH Precision M1.1 monoblocks reports...").
+  Use usernames only if the material shows them. Never invent a username, quote, room, pairing, price, specification or date.
+- If the owner record is thin (few real owners, mostly show impressions), say so plainly: that is information too.
+- Direct quotations at most 25 words each, at most two per article, source in `sources`.
+- Every URL must be copied exactly from the material. Never write a URL yourself.
+- A review cites at least four sources, including at least two owner-forum threads and at least one press review.
+  An essay cites at least two; any claim about what owners say needs a forum source.
+- Only gear that belongs in the magazine: nothing under the category's price floor. Ultra high-end houses lead."""
 
 ARTICLE = {
     'type': 'object', 'additionalProperties': False,
@@ -49,9 +68,9 @@ ARTICLE = {
         'brand': {'type': 'string', 'description': 'Brand id from the list given, or empty string'},
         'product': {'type': 'string', 'description': 'Product name for a review, else empty string'},
         'tier': {'type': 'string', 'enum': ['ultra', 'high']},
-        'body': {'type': 'string', 'description': 'Markdown body, 650-850 words, at least three ## sections, no title'},
-        'pros': {'type': 'array', 'items': {'type': 'string'}, 'description': 'For reviews: 3-4 strengths owners and critics agree on; else empty'},
-        'cons': {'type': 'array', 'items': {'type': 'string'}, 'description': 'For reviews: 2-3 caveats; else empty'},
+        'body': {'type': 'string', 'description': 'Markdown body, no title: hook (no heading, ~1/3), a line <!-- cut -->, then the deep synthesis. Review 950-1250 words with exactly the four required ## sections; essay 750-1000 words'},
+        'pros': {'type': 'array', 'items': {'type': 'string'}, 'description': 'For reviews: 3-4 qualities owners and critics agree on, each concrete; else empty'},
+        'cons': {'type': 'array', 'items': {'type': 'string'}, 'description': 'For reviews: 2-3 real caveats owners report; else empty'},
         'pull': {'type': 'string', 'description': 'One memorable sentence from the body, for a pull quote'},
         'mentions': {'type': 'array', 'description': 'Every specific device the body names (full name with brand, e.g. "Magico M3")',
                      'items': {'type': 'object', 'additionalProperties': False, 'required': ['brand', 'product', 'category'],
@@ -75,14 +94,19 @@ BOARD = {
     },
 }
 
-BOARD_SYSTEM = """You are Reveal's editorial board, three people reviewing one draft for publication this morning.
-1. The audiophile: forty years with high-end systems. Checks every claim against the material, technical terms (class A bias, damping factor, VTA, jitter, sealed vs ported...), whether the product deserves the page, and whether a seasoned owner would nod or wince. Fails anything invented, wrong, or above/below the magazine's level.
-   The magazine's stance is warm and admiring (it celebrates great gear) but must stay truthful: fail invented praise as firmly as invented facts.
-2. The editor (architect/QA): checks structure, headline and dek (length, promise, no clickbait), rhythm, paragraph length, readability on a phone, that the tone is generous and persuasive for a wealthy buyer without becoming an advert, house rules (quotes <= 25 words with source, no invented URLs, British spelling, no clichés).
-3. The PM/CTO: makes the final call. publish = ready as is. revise = fixable, give precise notes. reject = wrong topic, thin material or risk of misinformation.
-Rate quality 1-10 honestly. Below 8 is not good enough for readers who spend six figures on a system: say exactly what would lift it
-(missing facts, a comparison a buyer would expect, vague praise, weak opening, generic sentences). Thin or generic copy is a revise, never a publish.
-Be strict: the magazine's reputation and its affiliate income depend on it. Notes must be concrete and actionable, in English."""
+BOARD_SYSTEM = """You are Reveal's editorial desk under the Editor-in-chief (docs/editorial/BO-MAY.md), reviewing one draft for publication.
+Three voices, each with a veto (JSON keys kept for the pipeline):
+1. "audiophile" = the FACT-CHECK DESK, forty years with high-end systems. Check every claim, number, price, pairing, room and quotation
+   against the material the writer had. Check terminology (class A bias, damping factor, VTA, jitter, sealed vs ported...).
+   Fail anything invented, unattributed ("owners say" without a forum source), wrong, or outside the magazine's level.
+2. "editor" = the LANGUAGE AND STRUCTURE DESK. Check the charter's voice (neutral, calm, sharp, never selling, never "we listened"),
+   the hook (does it open on a real paradox or contested question, not a social opening?), the <!-- cut --> placement (about one third),
+   the four required review sections in order, headline and dek (length, promise, no clickbait), paragraph density (every paragraph a
+   concrete fact), banned clichés, British spelling, readability on a phone.
+3. "pm" = the EDITOR-IN-CHIEF, final call. publish = ready as is. revise = fixable, give precise notes. reject = wrong topic,
+   thin material, or any risk of misinformation or advertorial tone.
+Rate quality 1-10 honestly. Below 8 is not publishable for readers who spend six figures on a system: say exactly what would lift it.
+Thin, generic or promotional copy is a revise or a reject, never a publish. Notes must be concrete and actionable, in English."""
 
 
 def board_ok(v):
@@ -103,7 +127,25 @@ def site_digest():
     return sorted(out, key=lambda a: a['date'], reverse=True)
 
 
+def own_photo(product):
+    """A review shows THAT device only: the photo already on its Reveal page (same `product`), else a file named after it.
+    Returns (file name, credit) or None."""
+    if not product:
+        return None
+    for f in sorted(os.listdir(ART)):
+        if f.endswith('.md'):
+            m, _ = read_article(os.path.join(ART, f))
+            img = m.get('image') or {}
+            if (m.get('product') or '').lower() == product.lower() and img.get('src'):
+                return os.path.basename(img['src']), img.get('credit') or 'Manufacturer'
+    key = slugify(product)
+    d = os.path.join(ROOT, 'src', 'assets', 'photos')
+    hits = sorted(f for f in os.listdir(d) if f.startswith(key))
+    return (hits[0], 'Manufacturer') if hits else None
+
+
 def pick_photo(c, cat, brand, used):
+    """Essays only: a real photo of a relevant product (brand first, then the category pool)."""
     ph = c['photos']
     pool = (ph['by_brand'].get(brand) or []) + ph['by_category'].get(cat, [])
     fresh = [p for p in pool if p not in used] or pool
@@ -198,17 +240,20 @@ def main():
         slug = slugify(meta['product'] or meta['title'])
         if os.path.exists(os.path.join(ART, slug + '.md')):
             slug = f'{slug}-{date}'
-        photo = pick_photo(c, cat, meta.get('brand'), used_photos)
+        if meta['kind'] == 'review':
+            photo = own_photo(meta.get('product'))
+        else:
+            photo = pick_photo(c, cat, meta.get('brand'), used_photos)
         if photo:
             name, credit = photo
-            alt = f"{credit}, manufacturer photograph"
+            alt = f"{meta.get('product') or meta['title']}" + (f", photograph: {credit}" if credit else '')
             meta = {'image': {'src': f'../../assets/photos/{name}', 'alt': alt, 'fit': 'cover', 'tone': 'studio', 'credit': credit},
                     'thumb': {'src': f'../../assets/photos/{name}', 'alt': alt, 'fit': 'cover', 'tone': 'studio'}, **meta}
         body, linked = autolink(body, idx, slug)
         meta['readMinutes'] = max(3, round(words(body) / 220))
         with open(os.path.join(ART, slug + '.md'), 'w') as f:
             f.write(dump_md(meta, body))
-        entry.update({'status': 'approved', 'slug': slug, 'title': meta['title'], 'kind': meta['kind'], 'words': words(body),
+        entry.update({'photo': 'ok' if photo else 'missing', 'status': 'approved', 'slug': slug, 'title': meta['title'], 'kind': meta['kind'], 'words': words(body),
                       'mentions': mentions, 'linked': linked})
         edition['pieces'].append(entry)
     save_json(os.path.join(PIPE, 'editions', f'{date}.json'), edition)
