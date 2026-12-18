@@ -43,6 +43,12 @@ Hồ sơ thiết bị (profile) là trang tra cứu mở, không cắt, nhưng v
 
 Ngoài ra: không có số liệu bịa. Thanh "đồng thuận" chỉ được hiện khi có `consensusBasis` ghi rõ đã đọc bao nhiêu nguồn, và con số là tỷ lệ nguồn khen phẩm chất đó.
 
-## 5. Bài không đạt
+## 5. Pháp lý
+
+- Mọi thông tin, thông số, đánh giá trên Reveal chỉ là thông tin tham khảo cho người đọc; thông tin chính thức xin xem tài liệu của hãng. Mỗi trang có dòng nhắc này và liên kết tới trang Miễn trừ trách nhiệm (/legal/).
+- Mọi mức giá là giá tham chiếu, luôn ghi nhãn "Ref. price" và kèm nguồn, năm, thị trường.
+- Bản tiếng Việt tạm dừng theo quyết định của chủ tạp chí (18/12/2026): giữ nguyên nội dung đã có, không làm thêm.
+
+## 6. Bài không đạt
 
 Không đạt chuẩn thì **không lên trang**. Bài bị rút về `src/content/drafts/` cho tới khi được viết lại đạt chuẩn. Không có ngoại lệ vì "trang sẽ mỏng": một trang mỏng mà sạch tốt hơn một trang dày mà rỗng.

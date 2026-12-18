@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import { tr } from '../lib';
+import { LANG } from '../i18n';
+const vi = LANG === 'vi';
+---
+<Base title={tr('Legal notice')} description={vi ? 'Miễn trừ trách nhiệm: mọi thông tin trên Reveal chỉ để tham khảo; mọi mức giá là giá tham chiếu.' : 'Legal notice: everything Reveal publishes is reference information only; all prices are reference prices.'}>
+  <section><div class="wrap rise legalpage" style="padding-block:64px">
+    <span class="kick">Reveal</span>
+    <h1>{tr('Legal notice')}</h1>
+    {vi ? (
+      <>
+        <h2>Chỉ để tham khảo</h2>
+        <p>Mọi nội dung Reveal đăng tải, gồm thông số kỹ thuật, giá, số đo, điểm đồng thuận, chia sẻ của chủ sở hữu, nhận định và so sánh, là thông tin tham khảo cho người đọc. Nội dung được tổng hợp từ tài liệu của nhà sản xuất, báo chí chuyên ngành và thảo luận công khai trên diễn đàn. Đó không phải là tư vấn chuyên môn, tư vấn mua hàng hay cam kết về chất lượng của bất kỳ sản phẩm nào.</p>
+        <p>Reveal không bảo đảm nội dung là chính xác, đầy đủ hay cập nhật, và không chịu trách nhiệm về quyết định hoặc thiệt hại phát sinh từ việc sử dụng thông tin trên trang.</p>
+        <h2>Thông tin chính thức</h2>
+        <p>Thông số, tính năng, bảo hành và giá chính thức là của nhà sản xuất. Trước khi quyết định, xin tham khảo tài liệu chính thức của hãng hoặc hỏi đại lý ủy quyền.</p>
+        <h2>Giá tham chiếu</h2>
+        <p>Mọi mức giá trên Reveal đều là giá tham chiếu, ghi theo nguồn và thời điểm được nêu. Giá thực tế thay đổi theo thị trường, thời điểm, màu hoàn thiện, cấu hình, thuế và đại lý. Reveal không bán hàng và không chào bán.</p>
+        <h2>Nhãn hiệu và hình ảnh</h2>
+        <p>Tên sản phẩm, nhãn hiệu và hình ảnh thuộc về chủ sở hữu tương ứng và được ghi nguồn khi hiển thị. Chủ sở hữu muốn điều chỉnh hoặc gỡ một hình ảnh xin liên hệ ban biên tập.</p>
+      </>
+    ) : (
+      <>
+        <h2>For reference only</h2>
+        <p>Everything Reveal publishes, including specifications, prices, measurements, consensus ratings, owner reports, assessments and comparisons, is reference information for readers. It is compiled from manufacturers’ documentation, the specialist press and public forum discussion. It is not professional advice, purchasing advice or a statement about the quality of any product.</p>
+        <p>Reveal gives no warranty that the content is accurate, complete or current, and accepts no liability for decisions or losses arising from its use.</p>
+        <h2>Official information</h2>
+        <p>Official specifications, features, warranty terms and prices are those of the manufacturer. Before any decision, consult the manufacturer’s own documentation or an authorised dealer.</p>
+        <h2>Reference prices</h2>
+        <p>Every price shown on Reveal is a reference price, given with the source and date stated. Actual prices vary by market, date, finish, configuration, taxes and dealer. Reveal sells nothing and makes no offer of sale.</p>
+        <h2>Trademarks and photographs</h2>
+        <p>Product names, trademarks and photographs belong to their respective owners and are credited where shown. Owners who wish a photograph adjusted or removed may contact the editors.</p>
+      </>
+    )}
+  </div></section>
+</Base>
