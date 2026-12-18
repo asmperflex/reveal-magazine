@@ -34,10 +34,10 @@ thumb: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "Two CH Preci
 
 The M1.1 is less a product than a platform. One chassis can run in stereo, bridged or mono, and its global feedback can be dialled from none to full in ten steps, letting owners shape the balance between control and bloom.
 
-## What listeners hear
+## What reviewers hear
 
 Silence first: a black, utterly quiet background. Then control, as even the most difficult loudspeakers are held with complete authority.
 
 ## Where opinions part
 
-Some listeners hear precision where others want romance. Adjusting the feedback is the reply most owners give.
+Some listeners hear precision where others want romance. Adjusting the feedback is CH Precision’s own reply.

@@ -16,8 +16,8 @@ cons: ["Giá ra mắt đã cũ; hãy kiểm tra giá hiện hành", "Nặng và 
 
 ## Kết luận
 
-M3 mang màng loa phủ graphene và thùng carbon-nhôm vào một chiếc Magico dễ tiếp cận hơn. Nhiều năm sau, chủ nhân vẫn tả nó bằng cùng một chữ: điềm tĩnh.
+M3 mang màng loa phủ graphene và thùng carbon-nhôm vào một chiếc Magico dễ tiếp cận hơn. Nhiều năm sau, nó vẫn được tả bằng cùng một chữ: điềm tĩnh.
 
-## Chủ nhân nghe thấy gì
+## Giới phê bình nghe thấy gì
 
 Ba củ bass bảy inch đẩy rất nhiều không khí mà không ồn ào, và dải trung được mô tả là sạch lạ thường. Nó vẫn là thước đo để các thiết kế mới hơn so sánh.

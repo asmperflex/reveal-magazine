@@ -34,9 +34,9 @@ thumb: {"src": "../../assets/photos/magico-m9-carbon.jpg", "alt": "Detail of the
 
 The M9 is Magico’s answer to the question of what happens when nothing is spared. Each tower stands over two metres tall and weighs close to half a tonne, and its separate crossover lets the woofers be driven by their own amplifiers.
 
-## What listeners hear
+## What reviewers hear
 
-Scale is the headline. Listeners describe orchestral crescendos that simply arrive, without compression or effort, and a bass foundation that is felt as much as heard. Above it, the diamond-coated beryllium tweeter keeps Magico’s signature neutrality.
+Scale is the headline. Reviewers describe orchestral crescendos that simply arrive, without compression or effort, and a bass foundation that is felt as much as heard. Above it, the diamond-coated beryllium tweeter keeps Magico’s signature neutrality.
 
 ## Where opinions part
 

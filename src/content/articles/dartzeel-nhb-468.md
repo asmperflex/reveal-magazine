@@ -33,11 +33,11 @@ thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold
 
 ## The verdict
 
-darTZeel amplifiers have always been about music before measurements, and the NHB-468 is the purest expression of that belief. Listeners describe tone colours of unusual richness and a presentation that feels alive rather than analysed.
+darTZeel amplifiers have always been about music before measurements, and the NHB-468 is the purest expression of that belief. Reviewers describe tone colours of unusual richness and a presentation that feels alive rather than analysed.
 
-## What listeners hear
+## What reviewers hear
 
-Voices gain body and breath; strings have rosin and wood. Several owners speak of listening longer and later into the night than ever before.
+Voices gain body and breath; strings have rosin and wood. More than one review describes listening longer and later into the night than intended.
 
 ## Where opinions part
 
