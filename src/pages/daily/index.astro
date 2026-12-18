@@ -5,7 +5,8 @@ import Stage from '../../components/Stage.astro';
 import { CATS, KIND, url, pic, plate, byDate, tr } from '../../lib';
 import { LOCALE } from '../../i18n';
 // The daily archive: every edition, newest first, grouped by morning.
-const all = (await getCollection('articles')).sort(byDate);
+// Product profiles are the reference library, not daily reading.
+const all = (await getCollection('articles', (e) => e.data.kind !== 'profile')).sort(byDate);
 const days = new Map<string, typeof all>();
 all.forEach((e) => { const k = e.data.date.toISOString().slice(0, 10); days.set(k, [...(days.get(k) ?? []), e]); });
 const fmt = (k: string) => new Date(k + 'T00:00:00Z').toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });

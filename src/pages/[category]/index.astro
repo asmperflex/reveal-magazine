@@ -7,7 +7,9 @@ import { CATS, tierFirst, pic, tr, type Cat } from '../../lib';
 export function getStaticPaths() { return Object.keys(CATS).map((category) => ({ params: { category } })); }
 const cat = Astro.params.category as Cat;
 const c = CATS[cat];
-const list = (await getCollection('articles', (e) => e.data.category === cat)).sort(tierFirst);
+// Reading first, then the library of product profiles.
+const inCat = await getCollection('articles', (e) => e.data.category === cat);
+const list = [...inCat.filter((e) => e.data.kind !== 'profile').sort(tierFirst), ...inCat.filter((e) => e.data.kind === 'profile').sort(tierFirst)];
 const hp = list.map((e) => pic(e.data)).find(Boolean);
 ---
 <Base title={c.name} description={`${c.name}: ${c.dek}`} cat={cat}>
@@ -22,7 +24,7 @@ const hp = list.map((e) => pic(e.data)).find(Boolean);
     <div class="wrap">
       <div class="ctrl">
         <div class="chips" id="cType" role="group" aria-label={tr('Filter by kind')}>
-          <button type="button" data-t="all" aria-pressed="true">{tr('Everything')}</button><button type="button" data-t="review" aria-pressed="false">{tr('Reviews')}</button><button type="button" data-t="compare" aria-pressed="false">{tr('Head to head')}</button><button type="button" data-t="essay" aria-pressed="false">{tr('Essays')}</button>
+          <button type="button" data-t="all" aria-pressed="true">{tr('Everything')}</button><button type="button" data-t="review" aria-pressed="false">{tr('Reviews')}</button><button type="button" data-t="compare" aria-pressed="false">{tr('Head to head')}</button><button type="button" data-t="essay" aria-pressed="false">{tr('Essays')}</button><button type="button" data-t="profile" aria-pressed="false">{tr('Profiles')}</button>
         </div>
         <label class="sel" for="cSort">{tr('Order by')} <select id="cSort"><option value="date">{tr('Newest first')}</option><option value="score">{tr('Highest consensus')}</option><option value="price">{tr('Price, highest first')}</option></select></label>
       </div>

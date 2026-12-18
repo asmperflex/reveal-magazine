@@ -15,8 +15,8 @@ readMinutes: 8
 score: 4.7
 scoreLabel: "Reference"
 scoreNote: "Revered for control, silence and adaptability. Some find it more precise than romantic; its flexibility lets owners tune that balance."
-price: "$54,000 stereo / $104,000 as a mono pair"
-priceUsd: 104000
+price: "$57,000 stereo / $110,000 as a mono pair (2026)"
+priceUsd: 110000
 type: "Power amplifier"
 typeNote: "stereo, bridged or mono"
 specs: [["Power", "350 W per channel into 4 Ω"], ["Mono, 8 Ω", "200 W specified"], ["Mono, 2 Ω", "600 W specified"], ["Feedback", "local only to 100% global, in 10% steps"], ["Storage", "about 240,000 µF per amplifier (mono)"], ["Control", "Ethernet and app, or front panel"]]
