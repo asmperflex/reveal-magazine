@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArchiveNav from '../../components/ArchiveNav.astro';
+import ArchiveMonth from '../../components/ArchiveMonth.astro';
+import { tr } from '../../lib';
+import { archive, monthName } from '../../lib-archive';
+export async function getStaticPaths() {
+  const { months } = await archive();
+  const keys = [...months.keys()];
+  return keys.map((k, i) => ({ params: { month: k }, props: { k, keys, counts: keys.map((x) => [x, months.get(x)!.length]), list: months.get(k)!, next: keys[i - 1], prev: keys[i + 1] } }));
+}
+const { k, counts, list, next, prev } = Astro.props as any;
+const name = monthName(k);
+---
+<Base title={`${tr('The archive')} · ${name}`} description={`${list.length} ${tr('pieces')} · Reveal, ${name}: reviews, comparisons, philosophies and essays on high-end and ultra high-end audio.`} cat="daily">
+  <section class="wrap">
+    <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href="/daily/">{tr('The archive')}</a> / {name}</div>
+    <div class="lhead" style="grid-template-columns:minmax(0,1fr)">
+      <div class="rise"><span class="kick">{tr('The archive')}</span><h1>{name}</h1></div>
+    </div>
+    <ArchiveNav months={counts} current={k} />
+  </section>
+  <section class="band" style="padding-top:8px">
+    <div class="wrap"><ArchiveMonth k={k} list={list} prev={prev} next={next} heading={false} /></div>
+  </section>
+</Base>

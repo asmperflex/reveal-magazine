@@ -1,0 +1,14 @@
+---
+import { tr } from '../lib';
+import { monthName } from '../lib-archive';
+// Year rows of month chips: the fastest way back to any month on a phone.
+interface Props { months: [string, number][]; current?: string }
+const { months, current } = Astro.props;
+const years = new Map<string, [string, number][]>();
+months.forEach(([k, n]) => years.set(k.slice(0, 4), [...(years.get(k.slice(0, 4)) ?? []), [k, n]]));
+---
+<nav class="arch" aria-label={tr('Browse the archive by month')}>
+  {[...years].map(([y, ms]) => (
+    <div class="yr"><b>{y}</b><div class="scroll">{ms.map(([k, n]) => <a href={`/daily/${k}/`} aria-current={k === current ? 'page' : undefined}>{monthName(k, false)}<small>{n}</small></a>)}</div></div>
+  ))}
+</nav>

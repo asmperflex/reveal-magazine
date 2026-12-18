@@ -1,0 +1,19 @@
+---
+import { getEntry } from 'astro:content';
+import ArchiveDays from './ArchiveDays.astro';
+import { url, tr } from '../lib';
+import { byDay, monthName, theme, type Entry } from '../lib-archive';
+// One month of the archive: its theme, a row of day links, then every morning.
+interface Props { k: string; list: Entry[]; prev?: string; next?: string; heading?: boolean }
+const { k, list, prev, next, heading = true } = Astro.props;
+const t = theme(k);
+const piece = t?.piece ? await getEntry('articles', t.piece) : undefined;
+const days = [...byDay(list).keys()];
+---
+<div class="mon">
+  {heading && <div class="mh"><h2>{monthName(k)}</h2><span>{list.length} {list.length === 1 ? tr('piece') : tr('pieces')}</span></div>}
+  {t && <div class="mtheme"><span class="kick">{tr('The theme of the month')}</span><b>{t.title}</b><p>{t.dek}</p>{piece && <a class="more" href={url(piece)}>{tr('Read the essay')}</a>}</div>}
+  <div class="dchips scroll" aria-label={tr('Jump to a day')}>{days.map((d) => <a href={`#d-${d}`}>{Number(d.slice(8))}</a>)}</div>
+  <ArchiveDays list={list} />
+  {(prev || next) && <nav class="mpn">{next ? <a href={`/daily/${next}/`}>← {monthName(next)}</a> : <span />}{prev ? <a href={`/daily/${prev}/`}>{monthName(prev)} →</a> : <span />}</nav>}
+</div>
