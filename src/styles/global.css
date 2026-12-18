@@ -260,7 +260,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--nline)
 .prose{font-size:18px;line-height:1.75;color:#1d1c1a}
 .prose h2{margin:60px 0 18px;font-size:clamp(30px,3.2vw,40px);scroll-margin-top:130px}
 .prose h2:first-child{margin-top:0}
-.prose>h2:first-of-type+p::first-letter{font-family:var(--display);float:left;font-size:5.6em;line-height:.78;padding:8px 12px 0 0;color:var(--rose);font-weight:500}
+.prose>h2:first-child+p::first-letter,.prose>p:first-child::first-letter{font-family:var(--display);float:left;font-size:5.6em;line-height:.78;padding:8px 12px 0 0;color:var(--rose);font-weight:500}
 .prose a{color:var(--rose)}
 .pull{font-family:var(--display);font-style:italic;font-size:clamp(27px,3vw,36px);line-height:1.22;margin:44px 0;padding:28px 0;border-block:1px solid var(--ink);text-align:center}
 aside .box{border-top:1px solid var(--ink);padding:20px 0 28px}
