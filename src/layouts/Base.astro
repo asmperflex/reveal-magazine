@@ -6,7 +6,9 @@ import { SITE_NAME, TAGLINE, LANG } from '../lib';
 import { clientTable } from '../i18n';
 import site from '../data/site.json';
 interface Props { title: string; description: string; cat?: string; masthead?: boolean; type?: 'website' | 'article'; jsonld?: object; progress?: boolean }
-const { title, description, cat, masthead = false, type = 'website', jsonld, progress } = Astro.props;
+const { title, description: rawDesc, cat, masthead = false, type = 'website', jsonld, progress } = Astro.props;
+// Search snippets are cut near 160 characters: end on a whole word.
+const description = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/[\s,;:.\u2013\u2014-]+\S*$/, '') + '…' : rawDesc;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · ${SITE_NAME}`;
 ---

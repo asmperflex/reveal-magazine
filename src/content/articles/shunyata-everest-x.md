@@ -24,7 +24,7 @@ pros: ["A strikingly lower noise floor", "No dynamic compression", "Feeds a comp
 cons: ["Benefit varies with the quality of local mains", "Proper power cords add to the outlay"]
 pull: "Silence is the first component of every great system."
 sources: [{"label": "Shunyata Research: Everest-X", "url": "https://shunyata.com/product/everest-x/"}, {"label": "The Absolute Sound: Everest-X announced", "url": "https://www.theabsolutesound.com/articles/shunyata-research-announces-the-release-of-the-everest-x/"}, {"label": "The Audio Beat: Everest-X", "url": "https://www.theaudiobeat.com/news/shunyata_research_everest_x.htm"}]
-image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors in black, front and rear", "fit": "cover", "tone": "graphite", "credit": "Shunyata Research"}
+image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors in black, front and rear", "fit": "cover", "tone": "studio", "credit": "Shunyata Research"}
 thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Detail of the Everest-X emblem on the silver tower", "fit": "cover", "tone": "studio"}
 ---
 
