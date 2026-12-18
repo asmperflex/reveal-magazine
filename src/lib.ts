@@ -15,7 +15,7 @@ export const CATS = {
 } as const;
 export type Cat = keyof typeof CATS;
 export const MAIN = Object.entries(CATS).filter(([, c]) => c.main) as [Cat, (typeof CATS)[Cat]][];
-export const KIND = { review: tr('Review'), compare: tr('Head to head'), essay: tr('Essay'), philosophy: tr('Philosophy'), segment: tr('Across the tiers') } as const;
+export const KIND = { review: tr('Review'), profile: tr('Profile'), compare: tr('Head to head'), essay: tr('Essay'), philosophy: tr('Philosophy'), segment: tr('Across the tiers') } as const;
 export const VIEWBOX: Record<string, string> = { spk: '0 0 120 300', spkF: '0 0 120 300', spkM: '0 0 120 300', amp: '0 0 300 150', dac: '0 0 300 110', tt: '0 0 300 190', hp: '0 0 220 220', room: '0 0 260 200', cbl: '0 0 300 160' };
 export const TALL = (a: string) => a.startsWith('spk') || a === 'hp';
 export const url = (e: { id: string; data: { category: string } }) => `/${e.data.category}/${e.id}/`;
@@ -26,7 +26,7 @@ const BN: Record<string, string> = Object.fromEntries(brandList.map((b: any) => 
 export const brandName = (id?: string) => (id ? BN[id] : undefined);
 // Text for the typographic nameplate shown when a piece has no photograph.
 export function plate(d: any): { top?: string; name: string } {
-  if (d.kind === 'review') { const b = brandName(d.brand) ?? ''; return { top: b, name: (d.product ?? d.title).replace(b, '').trim() || d.title }; }
+  if (d.kind === 'review' || d.kind === 'profile') { const b = brandName(d.brand) ?? ''; return { top: b, name: (d.product ?? d.title).replace(b, '').trim() || d.title }; }
   if (d.kind === 'compare') return { top: tr('Head to head'), name: (d.products ?? []).map((p: any) => p.short).join(' · ') };
   if (d.kind === 'philosophy') return { top: tr('Philosophy'), name: (d.houses ?? []).map((h: string) => BN[h]).join(' · ') || d.title.split(':')[0] };
   if (d.kind === 'segment') return { top: tr('Across the tiers'), name: CATS[d.category as Cat].name };

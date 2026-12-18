@@ -13,7 +13,7 @@ export const VI: Record<string, string> = {
   'Acoustics, power and support: the invisible components every great system stands upon.': 'Âm học, nguồn điện và kệ máy: những thiết bị vô hình mà mọi hệ thống tuyệt vời đứng trên đó.',
   'A private listening room. Occasional notes on flagship headphones for the hours when the main system must rest.': 'Một phòng nghe riêng. Đôi dòng về tai nghe flagship cho những giờ hệ thống chính phải nghỉ.',
   // kinds
-  'Review': 'Đánh giá', 'Head to head': 'Đối đầu', 'Essay': 'Bài luận', 'Philosophy': 'Triết lý', 'Across the tiers': 'Qua các phân khúc',
+  'Review': 'Đánh giá', 'Profile': 'Giới thiệu', 'Profiles': 'Giới thiệu sản phẩm', 'Head to head': 'Đối đầu', 'Essay': 'Bài luận', 'Philosophy': 'Triết lý', 'Across the tiers': 'Qua các phân khúc',
   // header & footer
   'Daily edition': 'Số báo hằng ngày', 'pieces': 'bài', 'every morning': 'mỗi sáng', 'Six new pieces every morning': 'Sáu bài mới mỗi sáng', 'How we listen': 'Cách chúng tôi nghe', 'Daily': 'Hằng ngày', 'Subscribe': 'Đăng ký', 'Compare': 'So sánh', 'Brands': 'Thương hiệu', 'Search': 'Tìm kiếm', 'Sections': 'Chuyên mục', 'Reveal, home': 'Reveal, trang chủ', 'Language': 'Ngôn ngữ',
   'More editions are being translated and will appear here.': 'Các ấn bản khác đang được dịch và sẽ xuất hiện tại đây.',

@@ -157,19 +157,19 @@
   },
   {
    "m": 12,
-   "title": "The Swiss school",
+   "title": "The leviathans",
    "houses": [
-    "dartzeel",
-    "ch-precision",
-    "soulution",
-    "fm-acoustics",
-    "goldmund",
-    "nagra"
+    "living-voice",
+    "wilson-audio",
+    "magico",
+    "kharma",
+    "techdas",
+    "dcs"
    ],
-   "dek": "Six houses, one small country, and an obsession with the perfect signal.",
-   "piece": "the-swiss-school",
-   "vi_title": "Trường phái Thụy Sĩ",
-   "vi_dek": "Sáu nhà, một đất nước nhỏ, và nỗi ám ảnh về tín hiệu hoàn hảo."
+   "dek": "The monthly special: the rarest, grandest machines in high-end audio, opened with the Living Voice Vox Olympian.",
+   "piece": "living-voice-vox-olympian",
+   "vi_title": "Những gã khổng lồ",
+   "vi_dek": "Số đặc biệt tháng: những cỗ máy hiếm và hoành tráng nhất của làng hi-end, mở đầu bằng Living Voice Vox Olympian."
   }
  ],
  "editions": [

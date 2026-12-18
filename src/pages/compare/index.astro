@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { CATS, url, pic, brandName, tierFirst, tr, type Cat } from '../../lib';
 // Every reviewed component, with its photograph, price and key specifications, for side-by-side comparison.
-const reviews = (await getCollection('articles', (e) => e.data.kind === 'review')).sort(tierFirst);
+const reviews = (await getCollection('articles', (e) => e.data.kind === 'review' || e.data.kind === 'profile')).sort(tierFirst);
 const rows = await Promise.all(reviews.map(async (e) => {
   const d = e.data; const p = d.image ?? d.thumb;
   const img = p ? await getImage({ src: p.src, width: 520, format: 'webp', quality: 78 }) : undefined;

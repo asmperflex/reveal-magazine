@@ -4,10 +4,10 @@ dek: "Một cặp loa đổi sự phô trương lấy niềm tin, và chinh ph�
 summary: "Tầm vóc không gồng gánh và độ liền mạch khiến thùng loa biến mất. Đổi lại, nó đòi một chiếc ampli nghiêm túc."
 scoreLabel: "Rất được trọng vọng"
 scoreNote: "Giới phê bình đồng ý về tầm vóc, độ liền mạch và độ hoàn thiện. Tranh luận nằm ở chiếc ampli nó đòi hỏi."
-price: "48.900 USD / cặp"
+price: "54.600 USD / cặp (2026)"
 type: "Loa cây"
 typeNote: "ba đường, thùng hở"
-specs: [["Kiểu", "loa cây ba đường, thùng hở"], ["Tweeter", "vòm lụa 1\""], ["Trung", "7\" giấy composite QuadraMag"], ["Trầm", "2 × 8\" giấy composite"], ["Đáp tuyến", "20 Hz – 32 kHz ±3 dB"], ["Độ nhạy", "88 dB/W/m"], ["Trở kháng", "4 Ω (tối thiểu 2,36 Ω)"], ["Trọng lượng", "111 kg mỗi chiếc"], ["Chiều cao", "1.145 mm"]]
+specs: [["Kiểu", "loa cây ba đường, thùng hở"], ["Tweeter", "vòm lụa 1\" Convergent Synergy Carbon"], ["Trung", "7\" giấy composite QuadraMag"], ["Trầm", "2 × 8\" giấy composite"], ["Đáp tuyến", "20 Hz – 32 kHz ±3 dB"], ["Độ nhạy", "88 dB/W/m"], ["Trở kháng", "4 Ω (tối thiểu 2,36 Ω)"], ["Trọng lượng", "111 kg mỗi chiếc"], ["Chiều cao", "1.145 mm"]]
 specSource: "Thông số theo Stereophile."
 consensus: [["Tầm vóc", 92], ["Độ liền mạch", 88], ["Tay nghề hoàn thiện", 96], ["Chất lượng bass", 84], ["Dễ kéo", 41], ["Đáng tiền", 63]]
 pros: ["Tầm vóc như thật với độ động điềm tĩnh, không gượng", "Các củ loa hòa quyện liền mạch", "Bass sâu mà vẫn chắc và có nhạc tính", "Hoàn thiện tuyệt hảo, giữ giá tốt"]

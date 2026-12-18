@@ -5,7 +5,8 @@ import site from './data/site.json';
 // The archive, month by month: every published piece, grouped by month and then by morning.
 export type Entry = Awaited<ReturnType<typeof getCollection<'articles'>>>[number];
 export async function archive() {
-  const all = (await getCollection('articles')).sort(byDate);
+  // Product profiles are the reference library, not daily reading.
+  const all = (await getCollection('articles', (e) => e.data.kind !== 'profile')).sort(byDate);
   const months = new Map<string, Entry[]>();
   all.forEach((e) => { const k = e.data.date.toISOString().slice(0, 7); months.set(k, [...(months.get(k) ?? []), e]); });
   return { all, months };

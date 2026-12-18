@@ -7,7 +7,7 @@ import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, dayOfYear, fmtDay, tr
 import { LOCALE } from '../i18n';
 import site from '../data/site.json';
 // The front page is reserved for ultra high-end components; high-end pieces live in their sections and brand pages.
-const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra')).sort(byDate);
+const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra' && e.data.kind !== 'profile')).sort(byDate);
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
 const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
 // The cover changes every morning: the daily build picks one ultra review with a photograph.

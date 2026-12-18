@@ -14,11 +14,11 @@ award: "Editors’ Choice"
 score: 4.6
 scoreLabel: "Highly esteemed"
 scoreNote: "Reviewers agree on its scale, its coherence and its finish. The debate is about the amplifier it demands."
-price: "$48,900 / pair"
-priceUsd: 48900
+price: "$54,600 / pair (2026)"
+priceUsd: 54600
 type: "Floorstanding"
 typeNote: "three-way, ported"
-specs: [["Type", "3-way, ported floorstander"], ["Tweeter", "1\" doped-silk dome"], ["Midrange", "7\" QuadraMag paper composite"], ["Woofers", "2 × 8\" paper composite"], ["Response", "20 Hz – 32 kHz ±3 dB"], ["Sensitivity", "88 dB/W/m"], ["Impedance", "4 Ω (2.36 Ω min.)"], ["Weight", "111 kg (245 lb) each"], ["Height", "1,145 mm"]]
+specs: [["Type", "3-way, ported floorstander"], ["Tweeter", "1\" Convergent Synergy Carbon doped-silk dome"], ["Midrange", "7\" QuadraMag paper composite"], ["Woofers", "2 × 8\" paper composite"], ["Response", "20 Hz – 32 kHz ±3 dB"], ["Sensitivity", "88 dB/W/m"], ["Impedance", "4 Ω (2.36 Ω min.)"], ["Weight", "111 kg (245 lb) each"], ["Height", "1,145 mm"]]
 specSource: "Specifications as published by Stereophile."
 consensus: [["Scale", 92], ["Coherence", 88], ["Build & finish", 96], ["Bass quality", 84], ["Ease of drive", 41], ["Value", 63]]
 pros: ["Life-sized scale with calm, unforced dynamics", "Seamless coherence between drivers", "Bass that is deep yet taut and tuneful", "Superb fit, finish and resale value"]

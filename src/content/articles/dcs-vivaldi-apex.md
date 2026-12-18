@@ -15,8 +15,8 @@ readMinutes: 7
 score: 4.7
 scoreLabel: "Reference"
 scoreNote: "Admired for image stability, timbral purity and bass weight. The full stack is costly and complex."
-price: "$46,500 (DAC)"
-priceUsd: 46500
+price: "$48,800 (DAC, 2026)"
+priceUsd: 48800
 type: "D/A converter"
 typeNote: "part of the four-box Vivaldi stack"
 specs: [["Architecture", "Ring DAC Apex"], ["Role", "D/A converter, part of the Vivaldi system"]]

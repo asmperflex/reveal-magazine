@@ -16,7 +16,7 @@ const articles = defineCollection({
     thumb: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('cover'), tone: z.enum(['studio', 'graphite', 'white']).default('studio'), pos: z.string().optional() }).optional(),
     title: z.string(),
     seoTitle: z.string().optional(),
-    kind: z.enum(['review', 'compare', 'essay', 'philosophy', 'segment']),
+    kind: z.enum(['review', 'profile', 'compare', 'essay', 'philosophy', 'segment']),
     category: z.enum(['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones']),
     tier: z.enum(['ultra', 'high']).default('high'),
     stage: z.enum(['studio', 'graphite', 'rose']).default('studio'),
