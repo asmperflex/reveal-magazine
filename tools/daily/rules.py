@@ -52,8 +52,9 @@ def check(meta, body, allowed_urls=None, word_range=None):
         if len(q.split()) > 30:
             p.append(f'quotation over 30 words: "{q[:50]}…" (quote briefly, paraphrase the rest)')
     srcs = meta.get('sources') or []
-    if not srcs:
-        p.append('no sources listed')
+    need = 3 if meta.get('kind') == 'review' else 2
+    if len({s.get('url') or s.get('label') for s in srcs}) < need:
+        p.append(f'needs at least {need} distinct sources (has {len(srcs)})')
     for s in srcs:
         u = s.get('url')
         if u and allowed_urls is not None and u not in allowed_urls:

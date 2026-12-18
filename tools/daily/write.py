@@ -31,6 +31,10 @@ Editorial rules (non-negotiable):
 - Never invent facts, prices, specifications, dates, measurements or reviewer names. If a fact is not in the material, leave it out.
 - Only gear that belongs in the magazine: no budget products, nothing under the category's price floor. Ultra high-end houses lead.
 - Every URL you use must be copied exactly from the material provided. Never write a URL yourself.
+- Reveal's readers are wealthy and discerning: they do not read thin or generic copy. Every paragraph must give them something
+  concrete: a fact (topology, materials, driver complement, power, price), a named comparison with a rival, an attributed listening
+  impression, or system and room advice. No filler, no throat-clearing introductions, no restating the obvious.
+- Cite at least three distinct sources for a review and two for an essay, drawn from the material.
 - The reader is deciding what to buy: end with practical guidance (what to audition, what to pair it with, who it suits)."""
 
 ARTICLE = {
@@ -62,10 +66,10 @@ ARTICLE = {
 BOARD = {
     'type': 'object', 'additionalProperties': False, 'required': ['audiophile', 'editor', 'pm'],
     'properties': {
-        'audiophile': {'type': 'object', 'additionalProperties': False, 'required': ['pass', 'notes'],
-                       'properties': {'pass': {'type': 'boolean'}, 'notes': {'type': 'string'}}},
-        'editor': {'type': 'object', 'additionalProperties': False, 'required': ['pass', 'notes'],
-                   'properties': {'pass': {'type': 'boolean'}, 'notes': {'type': 'string'}}},
+        'audiophile': {'type': 'object', 'additionalProperties': False, 'required': ['pass', 'quality', 'notes'],
+                       'properties': {'pass': {'type': 'boolean'}, 'quality': {'type': 'integer', 'description': '1-10: depth, accuracy, would a seasoned owner learn something'}, 'notes': {'type': 'string'}}},
+        'editor': {'type': 'object', 'additionalProperties': False, 'required': ['pass', 'quality', 'notes'],
+                   'properties': {'pass': {'type': 'boolean'}, 'quality': {'type': 'integer', 'description': '1-10: writing, structure, luxury-magazine finish'}, 'notes': {'type': 'string'}}},
         'pm': {'type': 'object', 'additionalProperties': False, 'required': ['decision', 'notes'],
                'properties': {'decision': {'type': 'string', 'enum': ['publish', 'revise', 'reject']}, 'notes': {'type': 'string'}}},
     },
@@ -76,7 +80,16 @@ BOARD_SYSTEM = """You are Reveal's editorial board, three people reviewing one d
    The magazine's stance is warm and admiring (it celebrates great gear) but must stay truthful: fail invented praise as firmly as invented facts.
 2. The editor (architect/QA): checks structure, headline and dek (length, promise, no clickbait), rhythm, paragraph length, readability on a phone, that the tone is generous and persuasive for a wealthy buyer without becoming an advert, house rules (quotes <= 25 words with source, no invented URLs, British spelling, no clichés).
 3. The PM/CTO: makes the final call. publish = ready as is. revise = fixable, give precise notes. reject = wrong topic, thin material or risk of misinformation.
-Be strict: the magazine's reputation depends on it. Notes must be concrete and actionable, in English."""
+Rate quality 1-10 honestly. Below 8 is not good enough for readers who spend six figures on a system: say exactly what would lift it
+(missing facts, a comparison a buyer would expect, vague praise, weak opening, generic sentences). Thin or generic copy is a revise, never a publish.
+Be strict: the magazine's reputation and its affiliate income depend on it. Notes must be concrete and actionable, in English."""
+
+
+def board_ok(v):
+    """Publish only what the whole board passes AND both experts rate at or above the bar (config min_quality)."""
+    bar = cfg().get('min_quality', 8)
+    return (v['audiophile']['pass'] and v['editor']['pass'] and v['pm']['decision'] == 'publish'
+            and v['audiophile'].get('quality', 0) >= bar and v['editor'].get('quality', 0) >= bar)
 
 
 def site_digest():
@@ -124,7 +137,7 @@ def write_slot(c, date, slot_cat, kinds, inbox, digest, brands, device_names, ex
     notes, history = '', []
     for rnd in range(1 + c['max_review_rounds']):
         prompt = task + (f"\n\nThe editorial board asked for these changes to your previous draft:\n{notes}\n\nPrevious draft (JSON):\n{json.dumps(history[-1]['draft'], ensure_ascii=False)}" if notes else '')
-        d = llm_json(STYLE, prompt, ARTICLE, effort='high', model=c['writer_model'])
+        d = llm_json(STYLE, prompt, ARTICLE, effort=c.get('writer_effort', 'xhigh'), model=c['writer_model'])
         meta = {'title': d['title'], 'seoTitle': d['seoTitle'], 'kind': d['kind'], 'category': slot_cat, 'tier': d['tier'],
                 'brand': d['brand'] or None, 'product': d['product'] or None, 'dek': d['dek'], 'summary': d['summary'],
                 'date': date, 'ai': True, 'sample': False, 'pros': d['pros'] or None, 'cons': d['cons'] or None,
@@ -144,7 +157,7 @@ def write_slot(c, date, slot_cat, kinds, inbox, digest, brands, device_names, ex
                            BOARD, effort='high', model=c['reviewer_model'])
         history.append({'round': rnd + 1, 'draft': d, 'board': verdict})
         log(f"[{slot_cat}] round {rnd + 1}: board {verdict['pm']['decision']}")
-        ok = verdict['audiophile']['pass'] and verdict['editor']['pass'] and verdict['pm']['decision'] == 'publish'
+        ok = board_ok(verdict)
         if ok:
             meta['_mentions'] = d.get('mentions', [])
             return meta, d['body'], history

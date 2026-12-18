@@ -15,16 +15,16 @@ L = [f'## Số báo sáng {date}', '',
      'Tự động đăng lúc **09:00** giờ Việt Nam nếu mọi cổng kiểm tra đều đạt. '
      'Muốn giữ lại: gắn nhãn `hold` hoặc đóng PR này.', '', '| Chuyên mục | Bài | Loại | Số từ | Vòng duyệt | Kết quả |', '|---|---|---|---|---|---|']
 for p in ed['pieces']:
-    L.append(f"| {p['category']} | {p.get('title', '—')} | {p.get('kind', '')} | {p.get('words', '')} | {p.get('rounds', '')} | {p['status']} |")
+    L.append(f"| {p.get('category', '?')} | {p.get('title', '—')} | {p.get('kind', '')} | {p.get('words', '')} | {p.get('rounds', '')} | {p['status']} |")
 L += ['', '### Ý kiến tổ biên tập (vòng cuối)']
 for p in ed['pieces']:
     last = (p.get('board') or [{}])[-1] or {}
     if 'pm' in last:
-        L.append(f"- **{p['category']}**: Audiophile: {last['audiophile']['notes']} · Biên tập/QA: {last['editor']['notes']} · PM: {last['pm']['decision']}, {last['pm']['notes']}")
+        L.append(f"- **{p.get('category', '?')}**: Audiophile ({last['audiophile'].get('quality', '?')}/10): {last['audiophile']['notes']} · Biên tập/QA ({last['editor'].get('quality', '?')}/10): {last['editor']['notes']} · PM: {last['pm']['decision']}, {last['pm']['notes']}")
     elif p.get('error'):
-        L.append(f"- **{p['category']}**: lỗi kỹ thuật: {p['error']}")
+        L.append(f"- **{p.get('category', '?')}**: lỗi kỹ thuật: {p['error']}")
     elif last.get('rules'):
-        L.append(f"- **{p['category']}**: không qua quy tắc tòa soạn: {'; '.join(last['rules'])}")
+        L.append(f"- **{p.get('category', '?')}**: không qua quy tắc tòa soạn: {'; '.join(last['rules'])}")
 sp = ed.get('special')
 photo_missing = False
 if sp:

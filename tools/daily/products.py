@@ -19,6 +19,8 @@ You are writing a device introduction page: the page a reader lands on when they
 Research it with the web tools. Start with the manufacturer's own product page and press material, then
 reputable reviews (Stereophile, The Absolute Sound, SoundStage, Hi-Fi News, 6moons, Positive Feedback...) and owner
 forums (What's Best Forum, Audiogon, Head-Fi...). Take specifications and prices only from what you actually read.
+Readers are wealthy buyers comparing six-figure systems: be specific and complete (topology, drivers or circuits, materials,
+power, dimensions and weight, finishes, price by region where published, notable rivals at the same level, partnering advice).
 Present the device at its best, as the maker and its admirers see it, while staying truthful.
 
 When you are done, answer with ONE JSON object only (no prose around it) with these keys:
@@ -136,7 +138,7 @@ def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=No
                                  'The writer researched the web; check claims for plausibility and consistency, tone and form.\n\n'
                                  'Draft (JSON):\n' + json.dumps({**r, 'sources_opened': sorted(urls)[:40]}, ensure_ascii=False),
                                  W.BOARD, effort='high', model=c['reviewer_model'])
-            if verdict['audiophile']['pass'] and verdict['editor']['pass'] and verdict['pm']['decision'] == 'publish':
+            if W.board_ok(verdict):
                 break
             if verdict['pm']['decision'] == 'reject':
                 return {'product': name, 'status': 'rejected', 'board': verdict}
