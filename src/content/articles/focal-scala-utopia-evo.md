@@ -1,40 +1,69 @@
 ---
-title: "Focal Scala Utopia Evo: the vivid one"
-seoTitle: "Focal Scala Utopia Evo review"
+title: "Focal Scala Utopia Evo: an easy load on paper, an amplifier argument in practice"
+seoTitle: "Focal Scala Utopia Evo review: what owners report"
 brand: "focal"
 kind: "review"
 category: "loudspeakers"
 product: "Focal Scala Utopia Evo"
-dek: "Beryllium brilliance from Saint-Étienne, with an appetite for life and a kindness to amplifiers."
-summary: "Beryllium brilliance and 92 dB sensitivity: a vivid, effortless speaker for gentler amplifiers."
+dek: "92 dB and 8 ohms suggest any amplifier will do. Owners recommend 200 W or more, disagree about Luxman, and spend most of their time on the beryllium tweeter."
+summary: "Focal's three-way beryllium floorstander, read through Audiogon owners, SoundStage! Ultra and a Stereophile show report: detailed without harshness, but particular about amplification."
 art: "spkF"
 date: "2026-12-16"
-readMinutes: 7
-score: 4.4
+updated: "2026-12-18"
+readMinutes: 5
+score: 4.3
 scoreLabel: "Much admired"
-scoreNote: "Praised for detail, immediacy and an easy load; some find it bright in lively rooms."
-price: "$39,998 / pair"
-priceUsd: 39998
+scoreNote: "Owners and press agree on detail without harshness and weighty bass. They also agree it wants a high-current amplifier, and disagree about which one."
+price: "$53,598 / pair (US, 2022)"
+priceUsd: 53598
 type: "Floorstanding"
-typeNote: "three-way, bass reflex"
-specs: [["Type", "3-way, bass reflex"], ["Tweeter", "1\" pure beryllium inverted dome"], ["Midrange", "6.5\" Power Flower W"], ["Woofer", "11\" W sandwich cone"], ["Response", "27 Hz – 40 kHz ±3 dB"], ["Sensitivity", "92 dB (2.83 V/1 m)"], ["Impedance", "8 Ω (3.2 Ω min.)"], ["Weight", "85 kg (187 lb) each"]]
-specSource: "Specifications as published by eCoustics."
-consensus: [["Detail", 90], ["Dynamics", 80], ["Ease of drive", 82], ["Build & finish", 90], ["Tonal warmth", 58], ["Value", 70]]
-pros: ["Extraordinary resolution from the beryllium tweeter", "Easy 8 Ω load suits tube amplifiers", "Fast, punchy dynamics", "Striking, sculptural cabinet"]
-cons: ["Can sound bright in hard, reflective rooms", "Large woofer needs space to breathe", "Lacquer and wood finishes differ greatly in price"]
-pull: "Reviewers describe it as a window flung open: more light, more air, more of everything."
+typeNote: "three-way, bass reflex (downward port)"
+specs: [["Tweeter", "1.1\" pure beryllium inverted dome"], ["Midrange", "6.5\" W-cone Power Flower, sealed"], ["Woofer", "10⅝\" W-cone"], ["Crossover", "2,400 Hz (mid/tweeter)"], ["Response", "27 Hz – 40 kHz ±3 dB"], ["Sensitivity", "92 dB (2.83 V/1 m)"], ["Impedance", "8 Ω (3.2 Ω min.)"], ["Weight", "85 kg (187 lb) each"], ["Height", "125 cm"]]
+specSource: "Specifications and 2022 US price as published by SoundStage! Ultra (April 2022)."
+pros: ["Detailed and revealing without harshness, say owners and press", "Punchy, weighty bass with enough power", "OPC+ jumpers allow ±1 dB adjustment of bass and mid/treble"]
+cons: ["3.2 Ω minimum: owners recommend 200 W or more", "Beryllium tweeter is sensitive to partnering electronics", "Bass less resolved than some rivals (SoundStage! Ultra)", "Owners disagree on amplifier brands, and home auditions are hard to arrange"]
+pull: "One owner: \"the Be tweeters require the right electronics\"."
 rivals: "three-ways-to-spend-fifty-thousand"
-sources: [{"label": "eCoustics product data", "url": "https://www.ecoustics.com/products/focal-scala-utopia-evo/"}, {"label": "SoundStage! Ultra review", "url": "https://www.soundstageultra.com/index.php/equipment-menu/1092-focal-scala-utopia-evo-loudspeakers"}]
+sources: [{"label": "Audiogon forum: power amp for Focal Scala Utopia Evo (owners, Nov 2025)", "url": "https://forum.audiogon.com/posts/2860257"}, {"label": "Audiogon forum: same thread, later replies (Luxman owner)", "url": "https://forum.audiogon.com/posts/2860524"}, {"label": "Audiogon forum: Focal Maestro 3 vs Scala Evo (2022)", "url": "https://forum.audiogon.com/posts/2440920"}, {"label": "SoundStage! Ultra: Scala Utopia Evo review (2022)", "url": "https://www.soundstageultra.com/index.php/equipment-menu/1092-focal-scala-utopia-evo-loudspeakers"}, {"label": "Stereophile: Focal and Naim show report with Scala Utopia Evo (2024)", "url": "https://www.stereophile.com/content/focal-aria-evo-x-no-4-naim-uniti-nova-power-edition-and-scala-utopia-evo-naim-new-classic"}]
+image: {"src": "../../assets/photos/focal-scala-utopia-evo-show.jpg", "alt": "A pair of Focal Scala Utopia Evo loudspeakers in Eben Blanc finish with Naim New Classic electronics", "fit": "cover", "tone": "studio", "credit": "Stereophile"}
 ---
 
-## The verdict
+On paper the Focal Scala Utopia Evo is the friendly one: 92 dB sensitivity, an 8-ohm nominal impedance and a reputation for running on modest amplifiers. Owners on Audiogon tell a more demanding story. One, posting as 12many, drives a pair with two PS Audio BHK 250 stereo amplifiers in vertical bi-amp and advises "not less than 200 watts", because "you need power (current and voltage) to drive the large woofer". Moving up from a 100 W Benchmark, that owner "went from hearing the bass to feeling the bass".
 
-The Scala Utopia Evo is the extrovert of its class. Where some loudspeakers court you slowly, it greets you at the door with the lights on. Its inverted beryllium tweeter is the star, and the reviews return again and again to the same words: speed, air and detail.
+The amplifier argument then turns contradictory. In the same November 2025 thread, 12many said of Luxman: "would not recommend". A former owner, wswright20, ran the Scalas with a Luxman M-900u power amplifier and C-900u preamplifier and found them "very revealing/detailed but not harsh", adding that Focal itself had recommended Luxman. McIntosh fared worse: 12many called it "a bit soft" and "a bit of a mismatch" for these speakers, and preferred Pass, while wswright20 heard the Luxman as "richer/fuller" than McIntosh.
 
-## What reviewers hear
+Behind the disagreement sits the tweeter. The 1.1-inch pure beryllium inverted dome is the part that owners most want to tame or to show off, and a third Audiogon poster called it a "hot beryllium tweeter" that needs a well-controlled bass to balance it. The other number buyers should know is the 3.2-ohm impedance minimum that sits behind the friendly 8-ohm rating. The question, then, is less whether the Scala is easy to drive than which kind of amplifier keeps that tweeter and the 10⅝-inch woofer below it in balance, and the owners who have tried are still arguing about the answer.
 
-The headline is ease. At 92 dB sensitivity and a friendly 8 ohm load, it sings with amplifiers that would struggle elsewhere, and it is often paired with tubes. Its 11-inch woofer gives real weight, though it rewards a room with some space around it.
+<!-- cut -->
 
-## Where opinions part
+## The rooms and systems
 
-In bright or sparsely furnished rooms, some find the treble a shade too eager. With a little soft furnishing or careful toe-in, the balance usually settles beautifully.
+The owner who opened the Audiogon amplifier thread, darkknight8586, runs a Hifi Rose RS130 streamer, a Gustard R30 DAC and an Octave HP700SE valve preamplifier, with Neotech UP-OCC cabling throughout. With a budget of about $20,000, that owner shortlisted the Pass X350.8, Luxman M-10x, Simaudio Moon 861, McIntosh MC462 and Audia Flight Strumento No. 4 MkII, noting "I am unable to demo these options in my home environment". By the end of the thread the choice had narrowed to the Luxman M-10x or a Pass X260.8.
+
+In an earlier Audiogon thread from August 2022, a Scala owner posting as reg19 described a 20 × 20 ft family room with a 9 ft ceiling, open to a foyer and a living room, and two REL S510 subwoofers. That owner found the Scala "more than sufficient" for the space and reported "great benefit" after moving to a Hegel H30 amplifier.
+
+SoundStage! Ultra's Aron Garrecht reviewed the speaker in April 2022 with Classé Delta Mono amplifiers, an Audio Research Reference 6SE preamplifier, an EMM Labs MA3 DAC fed by Roon, and a Pro-Ject RPM10 Carbon turntable. His room was about 12 ft wide; the speakers sat 2 ft from the side walls, just under 5 ft from the front wall and 7 ft 6 in apart, toed in so the tweeters crossed about 1.5 ft behind his head. At a 2024 show Stereophile heard a pair in a custom Eben Blanc finish, listed at $79,500, on Naim New Classic electronics with NAP 350 monoblocks.
+
+## Where owners agree
+
+Detail without harshness is the common ground. wswright20's "very revealing/detailed but not harsh" matches Garrecht's description of a "smoother, more liquid and relaxed" balance and a speaker that sounds "like a point source", with no driver calling attention to itself. Stereophile's show report described sound that was "clear, dynamic, and tonally balanced" and noted that the speakers "disappeared".
+
+The construction gets credit from owners too. reg19 argued that most of the Utopia character comes from build and materials rather than driver layout, and judged the differences between the Scala V1, V2 and Evo small after hearing an Evo and a V1 side by side at a dealer. Each driver sits in its own enclosure: the 6.5-inch W-cone Power Flower midrange in a sealed box, the 10⅝-inch W-cone woofer in a larger one venting through a downward-firing port. The MDF cabinets carry internal braces up to an inch thick, and the driver angles are fixed to time-align at the listening seat.
+
+Bass weight is the other agreement. Garrecht found it punchier and weightier than the Paradigm Persona 7F he used for comparison, and 12many's account of "feeling the bass" with more power points the same way.
+
+## The caveats
+
+The load is harder than the 8-ohm rating suggests. The published minimum is 3.2 ohms, and the owner reports favour high-current amplification of 200 W or more. A small valve amplifier is not the obvious match the old reputation implies.
+
+The tweeter needs the right partners. 12many wrote that "the Be tweeters require the right electronics" and uses a valve input stage that "helps bring a bit of warmth". wswright20 found a Simaudio amplifier "somewhat fatiguing over time", and preferred the Luxman C-900u to an Audio Research 6SE, which "tends to mask differences between recordings".
+
+Bass resolution and extension have limits. Garrecht found the Focal's bass less resolved and articulate than the Paradigm's, and on one track it rolled off the deepest notes sooner. Focal rates it at 27 Hz to 40 kHz ±3 dB; reg19 uses two subwoofers.
+
+The OPC+ jumpers, which shift bass and mid/treble output by ±1 dB, were needed in Garrecht's system to correct a tonal difference between digital and vinyl. Price has moved: SoundStage! listed $53,598 a pair in 2022, with a five-year warranty, while custom finishes cost much more.
+
+## System synergy
+
+The Scala Utopia Evo suits rooms from about 12 ft wide upward, a seat at a fixed distance for the time-aligned drivers, and solid-state or hybrid amplification with real current. Pass, BHK and Luxman each have owner support, though Luxman has one detractor; Classé and Naim were used by the press.
+
+Avoid amplifiers described by owners as soft or fatiguing, and treat bright source components with care, given the beryllium tweeter. In a large or open-plan room, plan for subwoofers as reg19 did. Buyers who cannot audition at home, like darkknight8586, should ask the dealer which amplifiers it uses to demonstrate the Scala, a step one Audiogon member suggested in the same thread.

@@ -7,23 +7,28 @@ tier: "ultra"
 category: "digital"
 product: "dCS Varèse"
 stage: "graphite"
-dek: "Five chassis, two mono Ring DACs and a price of a supercar: dCS’s most advanced system."
-summary: "dCS Varèse, $226,750: a Core, two mono Ring DACs, a touchscreen and a master clock, linked by the Actus interface."
+dek: "Five chassis, two mono Ring DACs and one cable bus to tie them together: dCS’s most ambitious digital system, and now Hi-Fi News’ reference source."
+summary: "dCS Varèse, £217,500 for five units in the UK (2025): a Core, two Mono DACs, a touchscreen User Interface and a Master Clock, linked by the ACTUS interface. A CD/SACD transport has since joined it."
 date: "2026-12-03"
-readMinutes: 3
-price: "$226,750 (five chassis, 2026)"
-priceUsd: 226750
+updated: "2026-12-18"
+readMinutes: 2
+price: "£217,500 for five units, UK (2025)"
 type: "Digital music system"
 typeNote: "five chassis"
-specs: [["Components", "Core, two mono Ring DAC chassis, touchscreen interface, master clock"], ["Formats", "PCM to 24/384, DSD to DSD512"], ["Technologies", "revised Ring DAC, Tomix clocking, Actus interface"], ["UK prices", "Core £75,000; mono DACs £90,000 / pair; interface £20,000; clock £32,500"], ["Launch", "August 2024"]]
-specSource: "US price from Stereophile (2026); UK prices and launch from What Hi-Fi?"
-sources: [{"label": "Stereophile: Recommended Components 2026, digital processors", "url": "https://stereophile.com/content/recommended-components-2026-edition-digital-processors"}, {"label": "What Hi-Fi?: dCS announces Varèse", "url": "https://www.whathifi.com/news/dcs-announces-its-most-advanced-music-system-yet-and-its-as-expensive-as-it-sounds"}]
+specs: [["Components and UK prices", "Core £75,000; Mono DACs £90,000 / pair; User Interface £20,000; Master Clock £32,500"], ["Interconnect", "ACTUS (Audio Control & Timing Unified System): multipin cables with six twisted pairs carrying audio, control and clock"], ["Converter", "Differential Ring DAC, 2 × 48 resistor current sources per mono DAC"], ["Clock", "Tomix protocol; two OCXOs, at 88.2 kHz and 96 kHz families"], ["Core inputs", "Ethernet, USB-A; three bays for expansion modules"], ["Outputs", "two XLR and two RCA per Mono DAC"], ["Control", "touchscreen, Bluetooth ring remote, Mosaic ACTUS app, Roon Ready"]]
+specSource: "UK prices and specifications from Hi-Fi News (Andrew Everard, lab by Paul Miller, February 2025)."
+sources: [{"label": "Hi-Fi News: dCS Varèse review (2025)", "url": "https://www.hifinews.com/content/dcs-var%C3%A8se-streamerdac"}]
+image: {"src": "../../assets/photos/dcs-varese-stack.jpg", "alt": "dCS Varèse stack: User Interface with black display on top of the sculpted silver Mono DACs, Master Clock and Core", "fit": "contain", "tone": "graphite", "credit": "dCS, via Hi-Fi News"}
 ---
 
 ## The design
 
-Varèse splits a digital front end into its parts: a Core that streams and processes, a mono Ring DAC for each channel, a separate user interface and an optional master clock. dCS calls it the biggest change to its Ring DAC in a decade, with Tomix clocking and an interface called Actus that carries audio, control and timing between the boxes. A CD and SACD transport has since joined the family.
+Varèse takes the functions of a streaming DAC and spreads them across five boxes. The Core does the heavy signal processing and holds the network and USB-A inputs; two Mono DACs carry the newest form of the Ring DAC, now called the Differential Ring DAC, with a matrix of 2 × 48 resistor current sources in each; a User Interface supplies the large touchscreen, Bluetooth for a ring-shaped rechargeable remote, AirPlay and Google Cast; and a Master Clock with two oven-controlled oscillators, one for each family of sample rates, keeps everything in step.
+
+The cabling problem such a stack implies is solved by ACTUS, the Audio Control & Timing Unified System. One run of custom multipin cable, with six twisted copper pairs, carries asynchronous error-corrected audio, control data and the clock signal, timed by dCS’s new Tomix protocol. Hi-Fi News called installation "blessedly simple". The User Interface and Clock have nothing on the back but an ACTUS socket and a mains inlet. The Core has three internal bays for modules; the first, adding AES inputs, USB-B, word clock and S/PDIF outputs and system triggers, was due in early 2025.
+
+In the Hi-Fi News room, with Constellation amplification and Wilson Alexx V SP loudspeakers, Andrew Everard described the effect as "rightness" and wrote that it made other front ends "sound just a bit fake". The magazine has since used Varèse as the source in its reviews of the [CH Precision M10](/amplification/ch-precision-m10/), the [L1](/amplification/ch-precision-l1/) and the [Audio Research Reference 330M](/amplification/audio-research-reference-330m/).
 
 ## Where it sits
 
-Above the Vivaldi Apex reviewed in Reveal: dCS’s new summit.
+Varèse sits above the [Vivaldi Apex](/digital/dcs-vivaldi-apex/), which had been the Hi-Fi News reference before it. dCS says it will be built in limited numbers. Roon Ready status arrived by firmware during the review, and a CD/SACD transport has since joined the family.

@@ -3,33 +3,47 @@ title: "How to audition a six-figure system"
 kind: "essay"
 category: "loudspeakers"
 stage: "graphite"
-dek: "A demonstration room is a stage set. Here is how to see past the lighting and hear what you would actually be taking home."
-summary: "Bring your own music, change one thing at a time, listen quietly as well as loudly, and ask about the room. A practical guide."
+dek: "The largest purchase in the hobby is usually heard in the least representative conditions. What owners on Audiogon and a Stereophile editor learned about hearing past the showroom."
+summary: "Own music, own loudspeakers as a reference, loans longer than a weekend, the used market as a trial, and why measurements belong in the decision: owner advice weighed against Stereophile's case for engineering."
 date: "2026-12-11"
-readMinutes: 5
+updated: "2026-12-18"
+readMinutes: 4
 image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Wilson Audio WAMM Master Chronosonic loudspeakers in a listening room", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+sources: [{"label": "Audiogon forum: \"How to meaningfully audition speakers??\" (2013)", "url": "https://forum.audiogon.com/discussions/how-to-meaningfully-audition-speakers"}, {"label": "Stereophile: \"House Calls\", As We See It, Jim Austin (2004)", "url": "https://stereophile.com/content/house-calls-home-auditions"}]
 ---
 
-## The room is part of the price
+The most expensive decision in the hobby is usually made in a room the buyer does not own, with electronics they will not use, at a volume they will rarely play. That is the paradox every audition has to work around.
 
-A great dealer prepares a demonstration with care: the room is treated, the loudspeakers placed to the centimetre, the system warmed for hours. That is a courtesy, and also a risk. You are hearing the system at its best in a room you do not own. Your task is to hear past it.
+In a 2004 Stereophile column, Jim Austin described the opposite extreme. A shop in Maine, which mostly sold car audio and mid-fi brands, refused to let him take a pair of Vandersteen 2Ce Signature loudspeakers home, and had them set up poorly, in a bad room, with mediocre partners. The nearest dealer with decent service was two hours' drive away. Richard Vandersteen sided with the shop: a well-engineered loudspeaker, he argued, performs well in any well-matched system. Austin bought them unheard.
 
-## Bring your own music
+On Audiogon, in a 2013 thread titled "How to meaningfully audition speakers??", a member signing as xti16 did the reverse. They brought their own loudspeakers to the dealer for a side-by-side comparison, and preferred their own. The dealer, they reported, was glad no sale was made, because returned loudspeakers can leave a shop paying the credit-card charges.
 
-Choose five or six recordings you know intimately, in different genres, including at least one that is not a demonstration favourite: a solo voice, a small string group, a dense orchestral tutti, a well-recorded piano. You know how they sound at home. You will hear quickly what the new system adds, and what it takes away.
+Between those two stories sits most of what owners have learned about auditioning: what to bring, how long to listen, and when to trust a measurement instead of an afternoon.
 
-## Listen quietly first
+<!-- cut -->
 
-Most auditions are played loudly, because big systems impress at volume. But most evenings are spent at moderate levels. Ask to hear your music at the volume you really use. A great system remains vivid and detailed when played softly; a merely impressive one goes flat.
+## Bring a reference, not just a playlist
 
-## Change one thing at a time
+Familiar music is the advice everyone gives; dweller in the Audiogon thread puts it first, alongside learning crossover types and choosing a brand with a record. jedinite24 went further, taking known recordings to shops and working with staff to approximate the layout of their own room. david12 asks dealers for electronics "as similar to yours in quality" as possible, so that the loudspeaker is the only large unknown.
 
-If you are comparing loudspeakers, keep the electronics the same, and vice versa. Ask for level-matched comparisons: a louder system almost always sounds "better" for a few seconds. Write a word or two after each track; memory fades quickly.
+xti16's method is the strictest: a known component as the control. It is also the rarest, because few owners can carry a pair of floor-standers to a showroom. At six figures, where a dealer may set up a demonstration specifically for one client, asking for the client's own amplifier or source in the chain is a reasonable request.
 
-## Ask about your room
+## Time is the variable dealers cannot give
 
-Describe your room's size and shape, its windows and floors. A good dealer will tell you honestly whether the loudspeaker suits it, and many will offer a home demonstration or installation. At this level, setup in your own room is part of what you are buying.
+The thread's most repeated point is duration. lloydc says a legitimate audition needs "a good long period of time." wolf_garcia warns that even after buying, "you still have to settle in with them, and that could take a while." david12 notes that dealers "will loan" loudspeakers to trusted customers, but "a weekend loan is too short."
 
-## Give it time
+Austin's column adds the commercial reality: some high-end shops lend equipment only to established customers who have already spent tens of thousands of dollars. kiddman, a former dealer posting in the thread, confirms the other side of that bargain: they loaned loudspeakers to serious buyers and saw a high rate of sales.
 
-Return a second time, on a different day, with fresher ears. If the system still moves you, and you find yourself listening to whole pieces rather than fragments, you have your answer.
+## The used market as a long audition
+
+Several Audiogon owners treat second-hand buying as a trial. grinnell bought used so that a mistake could be resold, and sold one pair for more than they had paid. rlwainwright suggests buying used models and comparing them side by side at home; kiddman buys used at market value simply to try. Austin reached a similar conclusion in 2004, listing fair price, current design updates, a good warranty and an audition period of 30 days or more as the conditions that make used gear a sensible route.
+
+## Hear widely, then narrowly
+
+mapman's advice is to "find your reference sound by auditioning various good systems at dealers, shows, friends, whatever"; shazam recommends a show such as Rocky Mountain Audio Fest to compare many rooms in one weekend. frogman suggests attending live music beforehand to recalibrate. lak relies on reviews and email exchanges with owners, and nonoise suggests asking the manufacturer for a nearby owner willing to play the loudspeakers at home, while insisting "there's really no comparison. You have to personally audition them."
+
+ngjockey's warning applies most at the top of the market: do not judge a loudspeaker by its type, planar or metal tweeter, and do ask about placement and amplifier demands before the demonstration, not after.
+
+## Where measurements come in
+
+Austin's central argument is that because real home auditions are rare, engineering and measurement deserve more weight than they get. A component with good subjective reviews, solid measurements and a sensible match to the rest of the system is far more likely to work at home. Combined with a well-set-up dealer demonstration, he wrote, that reduces the risk of a major purchase. For one system at the scale this guide addresses, see our review of the [Wilson Audio WAMM Master Chronosonic](/loudspeakers/wilson-wamm-master-chronosonic/).

@@ -2,29 +2,44 @@
 title: "Do cables matter at this level?"
 kind: "essay"
 category: "cables"
-dek: "The most debated metres in high-end audio. Owners of six-figure systems describe what changed, what did not, and what they would buy again."
-summary: "Owners of six-figure systems describe what changed, what did not, and what they would buy again."
+dek: "The most debated metres in high-end audio. Both camps on What's Best Forum agree the system decides; they disagree about which way."
+summary: "A full Nordost Tyr convert, a sceptic with no speaker cables at all, and the Audiogon owners who fixed a bright system with power cords: what the threads establish, and what none of them tested."
 art: "cbl"
 date: "2026-12-18"
-readMinutes: 3
+updated: "2026-12-18"
+readMinutes: 4
+image: {"src": "../../assets/photos/nordost-odin2-spades.jpg", "alt": "A pair of Nordost Odin 2 loudspeaker cables with gold spade terminations", "fit": "contain", "tone": "white", "credit": "Nordost"}
+sources: [{"label": "What's Best Forum: \"The cable conundrum\" thread", "url": "https://whatsbestforum.com/threads/the-cable-conundrum.8737"}, {"label": "What's Best Forum: \"Cables and the Peter Principle\" thread", "url": "https://whatsbestforum.com/goto/post?id=214779"}, {"label": "Audiogon forum: \"Dedicated line vs power conditioner\" (power-cord reports)", "url": "https://forum.audiogon.com/discussions/dedicated-line-vs-power-conditioner"}]
 ---
 
-No subject divides high-end audio like cables. To some owners they are the final touch of tuning; to others they are expensive jewellery. Both camps include experienced listeners with excellent systems, which suggests the truth is more nuanced than either side admits.
+On What's Best Forum, a member opening a thread called "The cable conundrum" described moving his whole system to Nordost Tyr. The result, he wrote, was "a HUGE difference", with benefits "easy to hear even to the uninitiated." Yet in the same post he conceded the sceptics' central point: in an ordinary system, swapping zip cord for expensive cable might change nothing at all. The differences, he argued, show only in highly resolving systems.
 
-## What a cable can change
+In another long WBF thread, "Cables and the Peter Principle", the most active participant, Tim, takes the opposite line from a system with no loudspeaker cables in it: a Mac feeding self-powered loudspeakers with built-in DACs. He has heard differences in shops, he says, but a cable is fine if it costs no more than a Belden or Radio Shack cable of the same specification, and Monster's "business model is based on deceit."
 
-A loudspeaker cable has resistance, inductance and capacitance. Over a few metres these values are small, but not zero. Resistance in series with a loudspeaker changes the damping of the amplifier and can alter the bass, especially with loudspeakers whose impedance dips low. Inductance can roll off the extreme treble slightly over long runs. Interconnects can pick up interference, and the quality of the connectors determines how reliable and how low in resistance the contact is over years.
+The paradox is that the believer and the sceptic agree on the mechanism. Both say the system decides. They disagree only about which systems, and how much the decision is worth at prices where a set of cables can cost as much as a car. The threads are worth reading for what they establish about that mechanism, and at least as much for what none of their posters ever put to a controlled test.
 
-These effects are measurable and real. They are also usually small, and they depend on the particular amplifier and loudspeaker, which explains why the same cable can sound excellent in one system and unremarkable in another.
+<!-- cut -->
 
-## What owners describe
+## What can be measured
 
-Owners who change cables in very resolving systems tend to describe differences in background silence, in the separation of instruments and in the tone of the upper midrange. Some describe the change as the system finally relaxing. Others, after careful comparison, hear little or nothing and spend their money elsewhere. Blind comparisons by enthusiasts have produced mixed results, and anyone who tells you the question is settled in either direction is selling something.
+The Peter Principle thread is at its most useful when it leaves taste aside. Several posters point out that cables have measurable resistance, capacitance and inductance, and that those values interact with the output impedance of the amplifier and the impedance curve of the loudspeaker. "Cable differences HAVE been established both quantitatively and qualitatively," one wrote.
 
-## Where the money is better spent
+Another member, running dual-mono, point-to-point preamplifiers and amplifiers, one of them a 60-year-old design, argued that conductors matter less than what surrounds them: "Good consistent grounding is the foundation for great sound." In his view shielding and grounding outrank exotic metals. Tim's own theory, that poor-sounding cables may suffer from synthetic insulation oxidising the copper, drew a pointed reply asking why oxidation should matter where there is no electrical junction.
 
-At this level, a cable upgrade should come after the room, the placement of the loudspeakers and the power supply have been addressed. A well-treated room and loudspeakers placed to the centimetre will change the sound far more than any wire. Cable looms from the same family across the whole system are often recommended by manufacturers, but the logic is commercial as well as sonic.
+## What owners report changing
 
-## What it means for you
+The first-hand reports are more specific than the slogans. The same dual-mono owner described replacing cables bought in 1990 and hearing a lower noise floor and a change in soundstage width and depth. Mixing brands within the "core" of his chain, he wrote, "collapsed" the soundstage, yet adding inexpensive Gepco cable to slave preamplifiers and long runs caused no loss at all.
 
-Use well-made cables of adequate gauge, with good connectors, and keep runs as short as practical. Before spending a substantial sum, borrow. Most serious dealers and many manufacturers offer home trials, and a cable worth buying should still be worth buying after two weeks of ordinary listening, not just a dramatic first evening. If you cannot hear a difference you would happily pay for, you have saved money and lost nothing.
+Power cords appear in the same light on Audiogon. In the thread "Dedicated line vs power conditioner", garfish installed four 20-amp dedicated circuits, heard the noise floor drop, and then found the system too bright; better power cords, he reported, fixed it. mcne tried Synergistic, Harmonic Tech and Sonic Horizon cords before settling on a Sonic Horizon Silver Moon for his amplifier. In both cases the cable was a correction for a specific imbalance, not a general upgrade.
+
+## The money question
+
+The most persuasive argument in the WBF threads is about proportion rather than audibility. One poster argued that the differences between amplifiers, loudspeakers and cartridges outweigh the differences between cables, and that money spent on expensive cable would buy more by upgrading those components. Another noted that tiered cable lines, each step promising more, look like a marketing device as much as an engineering one.
+
+That does not settle the matter for an owner who has already bought the amplifiers and loudspeakers they intend to keep. At that point the cable is the remaining variable, which is exactly the position the Tyr convert describes: a resolving, settled system in which a change at the margin becomes audible.
+
+## What none of the threads tested
+
+Neither WBF thread reports a blind or level-matched comparison. The Tyr owner's "HUGE difference" and Tim's scepticism are both sighted judgements, and the dual-mono owner's soundstage collapse is a single listener in a single room. That is the honest limit of the owner evidence: consistent enough to say that cables can change a system's balance, never controlled enough to say by how much.
+
+The practical method that follows from it is modest. Change one cable at a time, keep the volume fixed, and go back to the original before deciding. Treat a power cord or loudspeaker cable as a tuning tool for a known problem, as garfish did, before treating it as a step up a manufacturer's ladder. For what the top of one such ladder costs and does, see our review of the [Nordost Odin 2](/cables/nordost-odin-2/).

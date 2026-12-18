@@ -1,45 +1,65 @@
 ---
 title: "CH Precision C10: a ladder to the summit"
-seoTitle: "CH Precision C10 DAC review"
+seoTitle: "CH Precision C10 DAC review: what owners and Stereophile report"
 brand: "ch-precision"
 kind: "review"
 tier: "ultra"
 category: "digital"
 product: "CH Precision C10"
 stage: "graphite"
-dek: "Sixteen R-2R converters, a spline filter of the house’s own invention and a separate power supply: the Swiss statement in digital."
-summary: "$95,000 in base form, eight PCM1704 chips per channel and PEtER upsampling: Stereophile’s Jim Austin gave the C10 his highest recommendation."
+dek: "Sixteen discontinued R-2R chips, a house-made spline filter and a second chassis for power: the Swiss statement in digital, weighed by its owners and by Stereophile’s test bench."
+summary: "$95,000 in base form. Stereophile called it a clear but modest step over the $36,000 C1.2; What’s Best Forum owners describe a quieter, calmer, denser sound, and the second power supply that turns it into three boxes."
 date: "2026-12-14"
-readMinutes: 7
-score: 4.8
+updated: "2026-12-18"
+readMinutes: 4
+score: 4.6
 scoreLabel: "Reference"
-scoreNote: "Stereophile’s highest recommendation for depth, natural transients and ease. The step up from CH’s own C1.2 is clear but modest, and the price reflects ambition more than necessity."
-price: "$95,000 (base, stereo)"
+scoreNote: "Stereophile’s highest recommendation and consistently warm owner reports from C1.2 upgraders. The step over the C1.2 is real but modest, the measured low-level linearity is not exemplary, and firmware on early units was fragile."
+price: "$95,000 (base, stereo, 2025)"
 priceUsd: 95000
 type: "D/A converter"
 typeNote: "with outboard power supply and modular inputs"
-specs: [["Converters", "16 × PCM1704 R-2R, eight per channel"], ["Upsampling", "PEtER spline interpolation to 705.6/768 kHz, then 16× per channel"], ["Processing", "four DSPs, dedicated per channel"], ["Output filter", "single third-order Bessel"], ["Inputs", "AES3, S/PDIF, TosLink, CH-Link HD; optional Ethernet ($6,000) and USB ($3,000)"], ["Streaming", "Roon Ready, Tidal Connect, Qobuz Connect"], ["Finish", "silver; gold or anthracite +$5,000"]]
-specSource: "Specifications and prices as reported by Stereophile (September 2025)."
-consensus: [["Resolution", 95], ["Naturalness", 95], ["Soundstage", 94], ["Build & finish", 97], ["Features", 88], ["Value", 40]]
-pros: ["Depth, width and an ease that feels analogue", "Transients that are natural, never hard", "Modular and upgradeable in the CH tradition"]
-cons: ["Only modestly better than the C1.2 for a large premium", "Options add quickly to the price", "Firmware updates best left to the dealer"]
-sources: [{"label": "Stereophile: C10 review (Jim Austin, 2025)", "url": "https://stereophile.com/content/ch-precision-c10-da-processor"}]
-image: {"src": "../../assets/photos/ch-c10-front.jpg", "alt": "CH Precision C10 converter and power supply in anthracite, stacked against a dark background", "fit": "cover", "tone": "graphite", "credit": "CH Precision"}
+specs: [["Converters", "16 × PCM1704 R-2R, eight per channel"], ["Output level", "selectable; 5 V balanced at full scale on the 5 V setting (measured)"], ["Output impedance", "54 Ω balanced (measured)"], ["Inputs", "AES3, S/PDIF, TosLink, CH-Link HD; optional Ethernet ($6,000) and USB ($3,000)"], ["Streaming", "Qobuz Connect and Tidal Connect; no Spotify at review time"], ["Finish", "silver; gold or anthracite +$5,000"]]
+specSource: "Prices, options and measurements as published by Stereophile (September 2025)."
+pros: ["Owners moving up from the C1.2 report a lower noise floor and a calmer, more natural sound", "Measured jitter and power-supply noise are vanishingly low", "Modular: a second power supply converts it to dual-mono later"]
+cons: ["Stereophile heard only a modest gain over the C1.2, at roughly 2.6 times the price", "Low-level linearity error rises below −80 dBFS on Stereophile’s bench", "A firmware update bricked Stereophile’s pre-release sample"]
+sources: [{"label": "Stereophile: CH Precision C10 review (Jim Austin, 2025)", "url": "https://stereophile.com/content/ch-precision-c10-da-processor"}, {"label": "Stereophile: C10 measurements (John Atkinson, 2025)", "url": "https://stereophile.com/content/ch-precision-c10-da-processor-measurements"}, {"label": "What’s Best Forum: C10 DAC thread, page 2 (owner upgrading from C1.2)", "url": "https://whatsbestforum.com/threads/ch-precision-new-10-series-product-in-2024-c10-dac.38653/page-2"}, {"label": "What’s Best Forum: C10 DAC thread, latest page (second power supply)", "url": "https://whatsbestforum.com/threads/ch-precision-new-10-series-product-in-2024-c10-dac.38653/latest"}, {"label": "What’s Best Forum: C10 DAC thread, Cincy replacing an MSB Cascade", "url": "https://whatsbestforum.com/goto/post?id=1064959"}, {"label": "What’s Best Forum: C10 DAC thread, Cincy’s later upgrade report", "url": "https://www.whatsbestforum.com/posts/1093334"}]
+image: {"src": "../../assets/photos/ch-c10-front.jpg", "alt": "CH Precision C10 converter and its power supply in anthracite, stacked against a dark gradient", "fit": "cover", "tone": "graphite", "credit": "CH Precision"}
 thumb: {"src": "../../assets/photos/ch-c10-detail.jpg", "alt": "The CH Precision C10 in silver, seen from above", "fit": "cover", "tone": "graphite"}
 ---
 
-## The verdict
+The CH Precision C10 poses an awkward question to anyone who already owns its predecessor. Jim Austin of Stereophile, who knew the C1.2 well, gave the C10 his highest recommendation and, in the same review, called it “a clear but modest improvement” over a converter that costs $36,000. The C10 starts at $95,000. His sample, with the optional Ethernet ($6,000) and USB ($3,000) inputs, came to $104,000. The gap between the review’s two sentences is where the whole debate about this converter lives, and it is not a gap that a single afternoon’s demonstration, usually staged in an all-CH system, is likely to settle.
 
-CH Precision did not follow fashion when it designed the C10. Where many rivals have turned to custom FPGA engines or discrete ladders, the Swiss house bought a deep stock of a classic chip, Burr-Brown’s PCM1704, discontinued in 2007, and arranged sixteen of them, eight per channel, in what it calls a phase array. In front of them sits PEtER, a spline-based upsampling filter of CH’s own, run twice; after them, a single gentle analogue filter. The power supply lives in its own chassis.
+The engineering is old-fashioned by design. Where rivals have moved to discrete resistor ladders or proprietary FPGA code, CH bought a deep stock of Burr-Brown’s PCM1704, a 24-bit R-2R chip long out of production, and uses sixteen of them, eight per channel. Ahead of the chips sits PEtER, CH’s own spline-based upsampling filter, which lifts the signal to 705.6 or 768 kHz; after them comes a single gentle analogue filter. The power supply lives in a second chassis, and a further supply can be added later to run the converter as dual mono.
 
-## What reviewers hear
+The owners on What’s Best Forum who have made the jump do not sound modest. One, who came to the C10 from a C1.2 and pairs it with CH’s T10 clock, called it “a marked improvement”, citing an “astonishingly” low noise floor, a “super liquid and natural/organic sound” and “no sign of digital treble artifacts”, after about six hours of use. That enthusiasm, set against a professional verdict of “not dramatically better”, is the paradox a buyer has to resolve.
 
-Stereophile’s Jim Austin heard, against the excellent C1.2, a little more depth and width, more natural transients and a greater sense of ease. These are the qualities that separate good digital from music that simply happens in the room. Reviewers describe a calm, unforced presentation in which the recording venue becomes tangible.
+<!-- cut -->
 
-## Where opinions part
+## The rooms and systems
 
-Austin was candid that the improvement over the C1.2 is clear but modest, and that the extra cost is hard to justify for most buyers. Ethernet and USB inputs are options, so a streaming C10 costs well above its base price. Early firmware was not without incident.
+The C10 lives almost entirely inside CH Precision systems. The What’s Best Forum member posting as Cincy replaced an MSB Cascade DAC with a C10 and T10 clock, feeding CH’s L10 preamplifier and M10 amplification into Rockport loudspeakers, with a Pink Faun server on an HRS rack. Cincy was frank that the switch was not driven by sound quality; the attraction was a single-brand system. Another member replying in the same thread said they had run the C10 in mono configuration since February, in a system of twelve CH chassis in all.
 
-## Who it is for
+The second power supply is a recurring topic. One owner who added it described the result as a three-box converter and said they could not yet afford the next box they wanted. Austin’s own listening took place in a New York City apartment, and he compared the C10 directly with the C1.2 and with his vinyl replay. Of the latter he wrote: “I heard more music information via the C10. It wasn’t close.”
 
-The owner of a CH Precision system who wants the last measure of what digital can do, and who values the house’s modular promise: boards can be added, configurations changed, and the investment protected for years.
+## Where owners agree
+
+Silence comes first. Owners on the thread repeatedly mention the noise floor, and the measurements support them. John Atkinson found no power-supply spurs in the low-frequency noise floor at any of the three output levels, no jitter sidebands with 16-bit J-Test data, and a 24-bit noise floor near −147 dB.
+
+The second shared quality is calm. The owner who added the second supply wrote that “everything is better, more beautiful, calmer”, with more detail and more body to instruments. Cincy described a very wide soundstage, precise placement and a relaxed, saturated “density”, and later reported that “images seem more precise with defined edges” and that backgrounds seemed blacker. Austin’s list, a bit more depth and width, transients “a touch more natural”, a greater sense of ease, overlaps closely.
+
+Owners are less unanimous on scale. Cincy found the MSB Cascade had slightly more soundstage depth, while the C10 had more detail.
+
+## The caveats
+
+The price arithmetic is harsh. Austin, who admired the converter, wrote that even the base C10 “is very expensive”, and the configuration most owners want, with network input and a second supply, sits well above it. Gold or anthracite finishes add $5,000.
+
+The measurements are good but not flawless. Atkinson found linearity error rising below −80 dBFS and rising “significantly below −116 dBFS”, and suggested that the lowest bits may be truncated and that mismatched PCM1704 chips could explain some even-order harmonics. The reconstruction filter is a short, linear-phase type with a slow ultrasonic rolloff: output is down 2.5 dB at 20 kHz with 44.1 kHz material, and a full-scale 19.1 kHz tone leaves an aliased image at 25 kHz at −12 dB. That is a deliberate time-domain choice, and it will not suit every listener’s priorities. Elsewhere the numbers are respectable rather than record-setting: third and fifth harmonics sit just above −100 dB (0.001%) at 50 Hz, the switchable global feedback lowers the second harmonic by 6 dB, and Atkinson’s overall verdict was that the C10 measures “very similar” to the C1.2. Whatever owners hear, the bench offers no dramatic step either.
+
+Software was immature at launch. Austin’s pre-release unit, on firmware v0.7, was bricked by an update and had to go back to a dealer or the factory. At the time of the review the app was Android-only and Spotify was not supported. Owners later reported smoother experiences: Cincy called a dealer-assisted upgrade “unexpectedly easy”.
+
+## System synergy
+
+The natural home is a CH Precision system that already has, or plans, the T10 clock and L10 preamplifier, where CH-Link and the house’s modular upgrade path pay off. For an owner of a fully optioned C1.2, both Stereophile and the forum suggest the gain is real, but Austin’s word “modest” deserves weight before spending another $60,000 or more; the [C1.2 profile](/digital/ch-precision-c1-2/) sets out what is already on the table.
+
+Listeners who prize scale and depth over detail should hear an MSB or a dCS alongside it: one What’s Best Forum member who has heard several dCS units preferred CH’s soundstage but called the choice a matter of taste. Anyone who streams from Spotify, or who lives on iOS, should check the current state of CH’s app first.

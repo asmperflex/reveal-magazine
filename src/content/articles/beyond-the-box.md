@@ -1,36 +1,43 @@
 ---
-title: "Beyond the box: horns, bending waves and the omnidirectional dream"
+title: "Beyond the box: the horn and the omnidirectional dream"
 kind: "philosophy"
 tier: "ultra"
 category: "loudspeakers"
 stage: "graphite"
-dek: "Some of the most coveted loudspeakers on earth reject the cone-in-a-box entirely. Four houses, four heresies, one goal: music that breathes."
-summary: "Living Voice and Avantgarde with horns, MBL with radial drivers, Göbel with bending waves: why they break the rules, and who they suit."
+dek: "Some of the most coveted loudspeakers in the world reject the cone in a box. Measured side by side, the heretics turn out to disagree with each other more than with convention."
+summary: "Living Voice and Avantgarde with horns, MBL with radial drivers: what Hi-Fi News measured, what the designers say, and the rooms and amplifiers each one demands."
 date: "2026-12-08"
-readMinutes: 6
-houses: ["living-voice", "avantgarde", "mbl", "gobel"]
+updated: "2026-12-18"
+readMinutes: 4
+houses: ["living-voice", "avantgarde", "mbl"]
+image: {"src": "../../assets/photos/beyond-the-box-mbl-101e.jpg", "alt": "A pair of MBL 101 E MkII Radialstrahler loudspeakers in black and chrome, the carbon-fibre 'melon' drivers above their bass enclosures", "fit": "contain", "tone": "white", "credit": "MBL, via Hi-Fi News"}
+sources: [{"label": "Hi-Fi News: MBL Radialstrahler 101 E MkII loudspeaker review", "url": "https://www.hifinews.com/content/mbl-radialstrahler-101-e-mkii-loudspeaker"}, {"label": "Hi-Fi News: MBL 101 E MkII lab report", "url": "https://www.hifinews.com/content/mbl-radialstrahler-101-e-mkii-loudspeaker-lab-report"}, {"label": "Hi-Fi News: Avantgarde Duo Primo XD loudspeaker review", "url": "https://www.hifinews.com/content/avantgarde-duo-primo-xd-loudspeaker"}, {"label": "Hi-Fi News: Avantgarde Duo Primo XD lab report", "url": "https://www.hifinews.com/node/130909"}, {"label": "Hi-Fi News: Avantgarde UNO XD sidebar, \"Horns of Plenty\"", "url": "https://www.hifinews.com/content/avantgarde-acoustic-uno-xd-loudspeaker-sidebar-horns-plenty"}, {"label": "Hi-Fi News: Living Voice R80 review, interview with Kevin Scott", "url": "https://www.hifinews.com/content/living-voice-r80-loudspeaker-kevin-scott"}]
 ---
 
-## The case against convention
+Put two of the best-known unconventional loudspeakers through the same laboratory and they land at opposite ends of every scale. Hi-Fi News measured Avantgarde's Duo Primo XD horn at 102.5 dB for 2.83 V, with an impedance that never falls below 7.5 ohms: one of the most sensitive and easiest loads the magazine had recorded. It measured MBL's 101 E MkII Radialstrahler at about 80 dB, with an impedance that dips to 3.6 ohms at 40 Hz. The difference is more than twenty decibels, which in practice means a single-digit-watt valve amplifier on one side and several hundred solid-state watts on the other.
 
-The classic loudspeaker, a few cone drivers in a closed or ported box, is a brilliant compromise. But it remains a compromise: it radiates sound in a narrowing beam, it needs a lot of amplifier power, and it can sound like what it is, a box. A small group of houses has spent decades building alternatives. Their loudspeakers are large, unusual and unforgettable, and for some listeners nothing else will do.
+Both are sold as escapes from the box. Both have devoted owners who will not go back to a conventional tower. Yet they solve opposite problems. The horn narrows directivity and multiplies efficiency, so that the amplifier barely works and the sound arrives with the force of a live event. The Radialstrahler radiates in all directions and trades efficiency for a stage that does not depend on a single chair. Calling them one school is a convenience. They agree only that the cone in a sealed or ported cabinet is a compromise worth escaping, and then they disagree about everything else.
 
-## Living Voice: the horn as heirloom
+<!-- cut -->
 
-In England, Living Voice builds the Vox Olympian, a horn-loaded system with separate bass horns, carved and finished like fine furniture, and the even larger Vox Elysian bass system. Horns are extraordinarily efficient, so a few watts from a small valve amplifier can fill a room. Their admirers speak of immediacy and life: a voice that seems to stand in front of you rather than issue from a box. Our December special issue tells its story in full.
+## Living Voice: the horn as an English craft
 
-## Avantgarde Acoustic: the spherical horn
+Living Voice, in England, is the work of Kevin Scott. In an interview with Hi-Fi News he traced the house's horns to the early 1990s, when he collaborated with Vitavox to evolve that company's historic designs into the Air series, "big three-way systems suited to SET amps". Those led to the Vox series: the Vox Olympian, Vox Elysian, Vox Palladian and Palladian Basso, which he describes as "uber exotic five-way fully horn-loaded systems". Scott's own description of why he began designing loudspeakers is a fair summary of the horn argument: the loudspeaker is "surely the most editorial and blunt instrument in any system".
 
-Germany's Avantgarde has made spherical horns its signature since the early 1990s. Its Duo and Trio systems combine large horns for the midrange and treble with active, powered subwoofers. The result is huge dynamic range from very little amplifier power and a sound that critics describe as explosive and colourful. The spheres also make the speakers instantly recognisable.
+The caveat is the one every five-way horn shares. Crossovers, horn mouths and bass horns of that size need space, careful set-up and, in the Living Voice tradition, small single-ended triode amplifiers whose own character becomes part of the result.
+
+## Avantgarde: the spherical horn and the DSP bass
+
+Germany's Avantgarde follows a tradition Hi-Fi News traces to Klangfilm's Kugelwellentrichter, the spherical-wave horn of the early 1950s. In the Duo Primo XD the 17 cm midrange sits in the throat of a 67 cm horn; the system stands 1.8 m tall, weighs 185 kg per side and cost £79,500 a pair at review. The bass is not horn-loaded in the classic sense: four 30 cm drivers per speaker run from 2,000 W of Class D amplification made by Pascal Audio, with DSP for room equalisation, an active crossover variable from 20 to 500 Hz and a subsonic filter.
+
+That is the modern Avantgarde compromise in one line: antique horn geometry above, active electronics and equalisation below. Avantgarde quotes a minimum room of 20 m² and allows corner placement because the DSP can tame the bass. Hi-Fi News's measurements also show the cost of horn loading: response errors of about ±5 dB with the ripples typical of horns, and, in the UNO XD sidebar, resonances from mouth reflections and cross-modes. The lab still found the Duo Primo XD's decay "remarkably clean for a horn design".
 
 ## MBL: sound in every direction
 
-MBL of Berlin built its reputation on the Radialstrahler, a driver made of curved segments that expand and contract like a breathing sphere, radiating sound in all directions. The 101 E Mk II and the 101 X-treme do not beam sound at the listener: they fill the room with it, creating a holographic stage that can be enjoyed far beyond the central seat.
+MBL's founders, Meletzky, Bieneke and Lehnardt, conceived the Radialstrahler in 1979; chief engineer Jürgen Reis has developed it since. The drivers are pulsating carbon-fibre "melons": 130 µm segments for the treble, with a resonance pushed to 48 kHz, and thicker 200 µm two-layer woven segments for the midrange. A 300 mm aluminium-sandwich woofer in a braced bandpass enclosure handles everything below 90 Hz. The 101 E MkII stands just over 1.5 m, weighs 80 kg and was priced at £51,000 in the UK; the flagship 101 X-treme, two stacked 101 Es plus active bass towers, was quoted at £185,000 to £194,000.
 
-## Göbel: the bending wave
-
-Göbel High End, in Bavaria, uses bending-wave drivers: large, flat panels that are excited so that waves ripple across their surface, reproducing a wide range of frequencies from a single diaphragm. Its Divin Marquis and Divin Majesty combine them with powerful dynamic woofers. Reviewers note the seamless coherence across the midrange and treble that this single-source approach gives.
+The measurements explain both the appeal and the demands. Response is flat within about ±1.1 dB from 200 Hz to 6 kHz, but treble rolls off early, to −6 dB at 15.4 kHz. The grilles cause reflections at 33 cm intervals, which is why even Reis recommends removing the cages to listen. And at roughly 80 dB with a 3.6 ohm minimum, the 101 E needs a powerful amplifier with real current.
 
 ## Who they suit
 
-These designs ask more of their owners: space, careful placement, often an amplifier chosen for them. In return they offer something conventional speakers rarely do, a sense of scale and ease that makes recordings feel like events. If you have heard one and could not forget it, that memory is the best guide.
+The houses ask for different sacrifices. Horns ask for space and a willingness to match a small amplifier to a very sensitive load. MBL asks for a large amplifier with real current, the cages off, and acceptance of a gentle top octave. What none of them offers is a neutral, easy default. The measurements show why: each one has moved the compromise somewhere else rather than abolished it.
