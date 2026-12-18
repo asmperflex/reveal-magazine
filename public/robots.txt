@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reveal-magazine.pages.dev/sitemap-index.xml

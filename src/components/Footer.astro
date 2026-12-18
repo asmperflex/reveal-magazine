@@ -1,0 +1,20 @@
+---
+import { CATS, TAGLINE, tr } from '../lib';
+import site from '../data/site.json';
+import Glyph from './Glyph.astro';
+---
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="wm" href="/">REVEAL</a><p style="margin:10px 0 14px">{TAGLINE}</p><p style="max-width:42ch">{tr('An impartial journal of high-end audio. We distil published reviews and the long experience of owners into one honest verdict.')}</p>
+        <div class="follow"><h4>{tr('Follow Reveal')}</h4><div>
+          {site.social.map((s) => s.url ? <a href={s.url} rel="noopener me" aria-label={s.name} title={s.name}><Glyph id={s.id} size={20} /></a> : <span class="soon" aria-label={`${s.name}, ${tr('coming soon')}`} title={`${s.name}: ${tr('coming soon')}`}><Glyph id={s.id} size={20} /></span>)}
+          <a href="/rss.xml" aria-label={tr('RSS feed')} title={tr('RSS feed')}><Glyph id="rss" size={20} /></a>
+        </div></div>
+      </div>
+      <div><h4>{tr('Sections')}</h4>{Object.entries(CATS).map(([k, c]) => <a href={`/${k}/`}>{c.name}</a>)}</div>
+      <div><h4>{tr('The journal')}</h4><a href="/daily/">{tr('The daily archive')}</a><a href="/compare/">{tr('Compare components')}</a><a href="/brands/">{tr('Brands & philosophies')}</a><a href="/#method">{tr('How we listen')}</a><a href="/search/">{tr('Search')}</a><a href="/rss.xml">{tr('RSS feed')}</a><a href="/sitemap-index.xml">{tr('Sitemap')}</a></div>
+    </div>
+    <p class="legal">© {new Date().getFullYear()} Reveal. {tr('Some links earn us a small commission from retailers. It never shapes a verdict. Product names, photographs and trademarks belong to their owners and are credited where shown.')}</p>
+  </div>
+</footer>

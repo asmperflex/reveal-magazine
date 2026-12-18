@@ -1,0 +1,136 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import Stage from '../components/Stage.astro';
+import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, dayOfYear, fmtDay, tr, LANG } from '../lib';
+import { LOCALE } from '../i18n';
+import site from '../data/site.json';
+// The front page is reserved for ultra high-end components; high-end pieces live in their sections and brand pages.
+const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra')).sort(byDate);
+const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
+const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
+// The cover changes every morning: the daily build picks one ultra review with a photograph.
+const covers = all.filter((e) => e.data.kind === 'review' && e.data.image).sort((a, b) => a.id.localeCompare(b.id));
+const cover = covers[dayOfYear() % covers.length] ?? all[0];
+const vs = all.find((e) => e.data.kind === 'compare');
+const segs = all.filter((e) => e.data.kind === 'segment');
+const pool = all.filter((e) => e.id !== cover.id && e.id !== vs?.id && e.data.kind !== 'segment');
+// The theme of the month: a set of houses and their philosophies.
+const month = site.months.find((m) => m.m === TODAY.getUTCMonth() + 1)!;
+const bAll = await getCollection('brands');
+const mHouses = month.houses.map((h) => bAll.find((b) => b.id === h)).filter(Boolean);
+const mPiece = (month as any).piece ? all.find((e) => e.id === (month as any).piece) : undefined;
+const monthName = TODAY.toLocaleDateString(LOCALE, { month: 'long', timeZone: 'Asia/Ho_Chi_Minh' });
+const lead = pool.find((e) => e.data.category === 'loudspeakers') ?? pool[0];
+const rest = pool.filter((e) => e.id !== lead.id);
+const seconds = rest.slice(0, 2);
+const brief = rest.slice(2, 8);
+const picks = all.filter((e) => e.data.kind === 'review').sort((a, b) => (b.data.score ?? 0) - (a.data.score ?? 0));
+const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'], ['Digital', 30, '$3,000'], ['Analogue', 30, '$3,000']];
+---
+<Base title="Reveal" masthead description="Reveal distils the world's finest audio reviews and the long experience of owners into one impartial, beautifully written verdict on high-end and ultra high-end hi-fi."
+  jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Reveal', url: Astro.site?.href, potentialAction: { '@type': 'SearchAction', target: new URL('/search/', Astro.site).href + '?q={q}', 'query-input': 'required name=q' } }}>
+
+  <div class="coverband"><section class="wrap cover">
+    <div class="rise">
+      <span class="kick">{tr('Cover story')} · {tr('Ultra high-end')} · {CATS[cover.data.category].name}</span>
+      <h1>{cover.data.title.split(': ')[0]}{cover.data.title.includes(': ') && <em>{cover.data.title.split(': ').slice(1).join(': ')}</em>}</h1>
+      <p class="dek">{cover.data.dek}</p>
+      <div class="by"><b>{tr('The Reveal panel')}</b><span>·</span><span>{cover.data.readMinutes} {tr('min read')}</span>{cover.data.price && <><span>·</span><span>{cover.data.price}</span></>}</div>
+      <div class="cta"><a class="btn" href={url(cover)}>{tr('Read the review')}</a>{vs && <a class="btn ghost" href={url(vs)}>{tr('Head to head')}</a>}</div>
+    </div>
+    <Stage img={cover.data.image ?? cover.data.thumb} tone="graphite" seal={cover.data.award} eager credit sizes="(max-width: 860px) 100vw, 50vw" {...plate(cover.data)} />
+  </section>
+
+  </div>
+  <div class="ticker"><div class="wrap scroll"><b>{tr('LATEST')}</b>{all.slice(0, 6).map((e) => <a href={url(e)}>{e.data.title}</a>)}</div></div>
+  <section class="band" style="padding-top:clamp(36px,4vw,56px)">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('Today’s edition')} · {fmtDay(TODAY)}</span><h2>{tr('The summit, this morning')}</h2><p>{tr('Only the rarest components reach the front page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art.')}</p></div><a class="more" href="/daily/">{tr('The daily archive')}</a></div>
+      <div class="front">
+        <Card e={lead} class="lead" hero sizes="(max-width: 700px) 100vw, 45vw" />
+        <div class="seconds">{seconds.map((e) => <Card e={e} />)}</div>
+        <div class="brief"><h2>{tr('The brief')}</h2><ol>{brief.map((e) => <li><a href={url(e)}><Stage img={pic(e.data)} sizes="128px" widths={[128, 256]} {...plate(e.data)} /><div><span>{KIND[e.data.kind]} · {CATS[e.data.category].name}</span><h3>{e.data.title}</h3></div></a></li>)}</ol></div>
+      </div>
+      <p class="sample" style="margin-top:24px">{tr('Sample copy for layout review. Consensus scores are placeholders.')}</p>
+    </div>
+  </section>
+
+  {vs && (
+  <section class="band night">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('Head to head')}</span><h2>{vs.data.title}</h2><p>{vs.data.summary}</p></div><a class="more" href={url(vs)}>{tr('Open the comparison')}</a></div>
+      <div class:list={['vs', `n${vs.data.products?.length}`]}>{vs.data.products?.map((p) => <figure><Stage img={p.image} tone="graphite" top={p.short} name={p.name.replace(p.short, '').trim()} sizes="(max-width: 600px) 50vw, 33vw" /><figcaption>{p.name}<span>{p.price}</span></figcaption></figure>)}</div>
+      <a class="btn" href={url(vs)}>{tr('Compare side by side')}</a>
+    </div>
+  </section>)}
+
+  <section class="band month">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{LANG === 'vi' ? `${tr('The theme of')} ${monthName}` : `The theme of ${monthName}`}</span><h2>{LANG === 'vi' ? month.vi_title : month.title}</h2><p>{LANG === 'vi' ? month.vi_dek : month.dek} {tr('Each month, Reveal follows a family of houses and the beliefs that shape their sound.')}</p></div>{mPiece && <a class="more" href={url(mPiece)}>{tr('Read the essay')}</a>}</div>
+      <div class="creeds">{mHouses.map((b) => <a href={`/brands/${b!.id}/`}><small>{b!.data.origin}</small><b>{b!.data.name}</b><i>“{b!.data.creed}”</i><span>{b!.data.hallmarks.join(' · ')}</span></a>)}</div>
+    </div>
+  </section>
+
+  <section class="band stone">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('Compare with ease')}</span><h2>{tr('Across the tiers')}</h2><p>{tr('Form, engineering and price side by side: from the finest hi-end to the summit, and what each step truly buys.')}</p></div><a class="btn" href="/compare/">{tr('Open the comparator')}</a></div>
+      <div class="grid">{segs.slice(0, 2).map((e) => <Card e={e} />)}{vs && <Card e={vs} />}</div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('Editors’ choice')}</span><h2>{tr('The components we would live with')}</h2><p>{tr('The ultra high-end pieces with the highest consensus of owners and reviewers, ranked.')}</p></div><div class="railnav"><button type="button" id="rp" aria-label={tr('Previous')}>←</button><button type="button" id="rn" aria-label={tr('Next')}>→</button></div></div>
+      <div class="rail" id="rail" tabindex="0" aria-label={tr('Editors’ choice')}>{picks.map((e) => <Card e={e} />)}</div>
+    </div>
+  </section>
+
+  <section class="band stone">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('The sections')}</span><h2>{tr('Explore every section')}</h2><p>{tr('High-end and ultra high-end, side by side, in each section of the magazine.')}</p></div></div>
+      <div class="secs">{MAIN.map(([k, c]) => <a href={`/${k}/`}>{secPic(k) ? <Stage img={secPic(k)} sizes="(max-width: 520px) 50vw, 17vw" widths={[240, 480, 720]} /> : <Stage tone="graphite" top={tr('Section')} name={c.name} />}<span>{c.name}</span></a>)}</div>
+    </div>
+  </section>
+
+  <section class="band" id="method">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('How we listen')}</span><h2>{tr('One verdict, many ears')}</h2><p>{tr('No single reviewer hears everything. We gather the published press and the long, patient experience of owners, then distil it into one honest page.')}</p></div></div>
+      <div class="steps">
+        <div><h3>{tr('We gather')}</h3><p>{tr('Respected journals for measurements and context; owner forums across continents for life with the component, months after the honeymoon.')}</p></div>
+        <div><h3>{tr('We weigh')}</h3><p>{tr('Every opinion is read, sorted and weighed. Where listeners agree we say so plainly; where they part ways we show you why.')}</p></div>
+        <div><h3>{tr('We edit')}</h3><p>{tr('A panel led by veteran audiophiles approves each piece. Quotes stay short and sources are always linked.')}</p></div>
+      </div>
+      <div class="floors">
+        <h3 style="margin-bottom:6px">{tr('The threshold')}</h3>
+        <p class="meta" style="margin:0 0 10px">{tr('We only cover components at or above these prices.')}</p>
+        {floors.map(([n, w, v]) => <div class="r"><span>{tr(n as string)}</span><span class="t"><i data-w={w}></i></span><span class="v">{v}</span></div>)}
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="band rose" id="subscribe">
+    <div class="wrap news">
+      <div><span class="kick">{tr('The morning listen')}</span><h2>{tr('One beautiful email, each morning')}</h2><p style="margin-top:14px;color:var(--mute)">{tr('The day’s pieces, before your first coffee. No noise, ever.')}</p></div>
+      <div>
+        <form id="nf" novalidate><label for="em">{tr('Email address')}</label><input id="em" type="email" placeholder="you@example.com" autocomplete="email"><button class="btn" type="submit">{tr('Subscribe')}</button></form>
+        <p id="ok" role="status"></p>
+      </div>
+    </div>
+  </section>
+</Base>
+<script>
+  const T = new Proxy((window as any).__T || {}, { get: (o, k: string) => o[k] ?? k });
+  const rail = document.getElementById('rail')!;
+  const step = (d: number) => rail.scrollBy({ left: d * (rail.clientWidth * 0.8), behavior: 'smooth' });
+  document.getElementById('rp')!.addEventListener('click', () => step(-1));
+  document.getElementById('rn')!.addEventListener('click', () => step(1));
+  rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  document.getElementById('nf')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = (document.getElementById('em') as HTMLInputElement).value.trim();
+    document.getElementById('ok')!.textContent = /^\S+@\S+\.\S+$/.test(v) ? T['Thank you. Your first morning listen arrives tomorrow. (Preview: the mailing service is not connected yet.)'] : T['Please enter a valid email address.'];
+  });
+</script>

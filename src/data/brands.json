@@ -1,0 +1,474 @@
+[
+ {
+  "id": "wilson-audio",
+  "name": "Wilson Audio",
+  "origin": "Provo, Utah, USA",
+  "founded": 1973,
+  "dek": "Dave Wilson’s family firm, building some of the most recognisable loudspeakers in high-end audio.",
+  "tier": "ultra",
+  "creed": "Time, made audible.",
+  "philosophy": "Dave Wilson built loudspeakers to recreate the scale and impact of live music, and his son Daryl carries the work forward. The house believes each driver should reach the listener at the same instant, so its larger models let the dealer move every module by fractions of a millimetre for the room.",
+  "hallmarks": [
+   "Adjustable, time-aligned driver modules",
+   "Proprietary cabinet composites",
+   "Set-up by trained dealers"
+  ]
+ },
+ {
+  "id": "focal",
+  "name": "Focal",
+  "origin": "Saint-Étienne, France",
+  "founded": 1979,
+  "dek": "French loudspeaker maker known for its beryllium tweeters and sculptural Utopia flagships.",
+  "creed": "French precision, French flair.",
+  "philosophy": "Focal designs and builds its own drivers in Saint-Étienne, including inverted beryllium dome tweeters. Its Utopia flagships combine that engineering with bold, sculptural styling.",
+  "hallmarks": [
+   "Pure beryllium tweeters",
+   "In-house driver manufacture",
+   "Sculptural Utopia design"
+  ]
+ },
+ {
+  "id": "magico",
+  "name": "Magico",
+  "origin": "Hayward, California, USA",
+  "founded": 2004,
+  "dek": "Engineering-led loudspeakers in sealed aluminium enclosures, pursuing the lowest possible coloration.",
+  "tier": "ultra",
+  "creed": "Remove the box from the sound.",
+  "philosophy": "Alon Wolf founded Magico on the belief that a cabinet should add nothing at all. Sealed, braced aluminium enclosures and exotic cone materials chase the lowest possible coloration, an approach closer to aerospace engineering than to furniture.",
+  "hallmarks": [
+   "Sealed aluminium and carbon enclosures",
+   "Graphene and carbon composite cones",
+   "Diamond-coated beryllium tweeters"
+  ]
+ },
+ {
+  "id": "dcs",
+  "name": "dCS",
+  "origin": "Cambridge, England",
+  "founded": 1987,
+  "dek": "Digital specialists whose converters and clocks are a reference in high-end playback.",
+  "tier": "ultra",
+  "creed": "Digital, solved in-house.",
+  "philosophy": "Born in Cambridge as Data Conversion Systems, dCS refused to buy off-the-shelf converter chips and wrote its own: the Ring DAC. Its products are built to be updated by software for many years, so a purchase keeps improving long after it arrives.",
+  "hallmarks": [
+   "The proprietary Ring DAC",
+   "Software-upgradeable platforms",
+   "Master clocking as a system"
+  ]
+ },
+ {
+  "id": "mcintosh",
+  "name": "McIntosh",
+  "origin": "Binghamton, New York, USA",
+  "founded": 1949,
+  "dek": "Blue meters and output transformers: American amplification with a long, loyal following.",
+  "creed": "Blue meters, long lives.",
+  "philosophy": "McIntosh has built amplifiers in Binghamton since 1949, many with output transformers that keep the load steady whatever loudspeaker they drive. Its owners prize longevity and the unmistakable blue meters.",
+  "hallmarks": [
+   "Output transformers",
+   "Blue watt meters",
+   "Decades of service"
+  ]
+ },
+ {
+  "id": "audio-research",
+  "name": "Audio Research",
+  "origin": "Minnesota, USA",
+  "founded": 1970,
+  "dek": "Valve amplification and preamplifiers from one of the founders of modern high-end audio.",
+  "creed": "The glow of the valve.",
+  "philosophy": "Audio Research helped found modern high-end audio with valve preamplifiers and amplifiers. It has remained loyal to tubes for their sense of space and tonal richness.",
+  "hallmarks": [
+   "Valve amplification",
+   "Long American heritage",
+   "Balanced valve circuits"
+  ]
+ },
+ {
+  "id": "accuphase",
+  "name": "Accuphase",
+  "origin": "Yokohama, Japan",
+  "founded": 1972,
+  "dek": "Meticulous Japanese electronics, famed for gold faceplates and extraordinary longevity.",
+  "creed": "Japanese patience.",
+  "philosophy": "Accuphase builds meticulous electronics in Yokohama, with gold faceplates, precise meters and a reputation for lasting for decades. Change comes slowly, and always for a measured reason.",
+  "hallmarks": [
+   "Gold faceplates",
+   "Exceptional longevity",
+   "Precise, quiet circuits"
+  ]
+ },
+ {
+  "id": "linn",
+  "name": "Linn",
+  "origin": "Glasgow, Scotland",
+  "founded": 1972,
+  "dek": "The Sondek LP12 turntable began a story that now spans streaming and complete systems.",
+  "creed": "The source comes first.",
+  "philosophy": "Linn began with the Sondek LP12 turntable and the idea that the source matters most. Today it brings the same principle to streaming, and its LP12 can still be upgraded part by part.",
+  "hallmarks": [
+   "The upgradeable LP12",
+   "Pioneer of network streaming",
+   "Made in Scotland"
+  ]
+ },
+ {
+  "id": "sme",
+  "name": "SME",
+  "origin": "Steyning, England",
+  "founded": 1946,
+  "dek": "Precision engineers whose tonearms and turntables are built to near-industrial tolerances.",
+  "creed": "Engineering for the stylus.",
+  "philosophy": "SME of England made its name with precision tonearms and now builds turntables of the same machined, engineered character. Stability and accurate tracking come first.",
+  "hallmarks": [
+   "Precision tonearms",
+   "Machined turntables",
+   "Long British heritage"
+  ]
+ },
+ {
+  "id": "ch-precision",
+  "name": "CH Precision",
+  "origin": "Préverenges, Switzerland",
+  "dek": "Swiss electronics of modular, almost scientific design, among the most sought-after amplification in the world.",
+  "tier": "ultra",
+  "creed": "Measure everything, hear everything.",
+  "philosophy": "CH Precision builds modular electronics in which almost every board can be added, exchanged or upgraded. The engineers measure obsessively, yet let the owner choose: on its power amplifiers, the amount of global feedback is set by the listener.",
+  "hallmarks": [
+   "Modular, upgradeable boards",
+   "User-adjustable feedback",
+   "Bridged and mono configurations"
+  ]
+ },
+ {
+  "id": "dartzeel",
+  "name": "darTZeel",
+  "origin": "Geneva, Switzerland",
+  "dek": "Hervé Delétraz’s Geneva house, famed for its red-and-gold amplifiers and a sound of uncommon life.",
+  "tier": "ultra",
+  "creed": "Music first, measurements after.",
+  "philosophy": "Hervé Delétraz designed darTZeel amplifiers around the shortest, simplest signal path he could build, with no global negative feedback. The goal is not perfection on the test bench but life, colour and flow in the room; the red-and-gold livery says the same thing.",
+  "hallmarks": [
+   "Very short signal paths",
+   "No global negative feedback",
+   "Gold front panels, red interiors"
+  ]
+ },
+ {
+  "id": "kharma",
+  "name": "Kharma",
+  "origin": "Breda, Netherlands",
+  "dek": "Dutch loudspeakers of diamond tweeters, carbon drivers and sculpted exotic woods, built to a level few attempt.",
+  "tier": "ultra",
+  "creed": "Exotic materials, total silence.",
+  "philosophy": "Charles van Oosterum's Dutch house pairs diamond tweeters and carbon composite drivers with sculpted, almost automotive cabinets. Every Kharma is hand-assembled, and the Enigma Veyron flagships are made to order.",
+  "hallmarks": [
+   "Pure diamond tweeters",
+   "Carbon composite drivers",
+   "Hand-built, made-to-order flagships"
+  ]
+ },
+ {
+  "id": "techdas",
+  "name": "TechDAS",
+  "origin": "Japan",
+  "dek": "Hideaki Nishikawa’s air-bearing turntables, culminating in the monumental Air Force Zero.",
+  "tier": "ultra",
+  "creed": "Float the record on air.",
+  "philosophy": "Hideaki Nishikawa's TechDAS turntables lift the platter on a thin film of air and hold the record flat by vacuum. Removing friction and resonance, the house argues, lets the groove speak without the mechanism's own voice.",
+  "hallmarks": [
+   "Air-bearing platters",
+   "Vacuum record hold-down",
+   "Massive, multi-layer platters"
+  ]
+ },
+ {
+  "id": "gryphon",
+  "name": "Gryphon",
+  "origin": "Denmark",
+  "founded": 1985,
+  "dek": "Flemming Rasmussen’s Danish house of towering Class A amplification, built like architecture and voiced for unflinching control.",
+  "tier": "ultra",
+  "creed": "Power without strain.",
+  "philosophy": "Founded by Flemming E. Rasmussen in Denmark in 1985, Gryphon builds amplifiers with vast power supplies and generous class A bias. The aim is complete control of any loudspeaker, wrapped in a dark, sculptural Scandinavian design.",
+  "hallmarks": [
+   "High-bias class A output stages",
+   "Enormous power supplies",
+   "In-house industrial design"
+  ]
+ },
+ {
+  "id": "soulution",
+  "name": "Soulution",
+  "origin": "Switzerland",
+  "dek": "Swiss electronics of almost clinical silence and speed, engineered by Spemot with the precision of the nation’s watchmakers.",
+  "tier": "ultra",
+  "creed": "Speed and neutrality.",
+  "philosophy": "Soulution electronics are designed for extremely wide bandwidth and very low distortion, so that the amplifier follows the music instantly and adds nothing of its own. The sound is often described as transparent and effortless rather than warm.",
+  "hallmarks": [
+   "Very wide bandwidth",
+   "Low-distortion, fast circuits",
+   "Minimalist Swiss design"
+  ]
+ },
+ {
+  "id": "fm-acoustics",
+  "name": "FM Acoustics",
+  "origin": "Switzerland",
+  "founded": 1973,
+  "dek": "Manuel Huber’s discreet Swiss workshop: hand-built amplifiers and loudspeakers, rarely shown, revered by those who own them.",
+  "tier": "ultra",
+  "creed": "Built once, built for life.",
+  "philosophy": "Manuel Huber's FM Acoustics grew from professional studio work in Switzerland. Products are hand-made in tiny numbers, measured and matched individually, and designed to be serviced for decades. Prices are among the highest in audio, and owners rarely sell.",
+  "hallmarks": [
+   "Studio and broadcast heritage",
+   "Hand-matched components",
+   "Decades-long service life"
+  ]
+ },
+ {
+  "id": "dan-dagostino",
+  "name": "Dan D’Agostino Master Audio Systems",
+  "origin": "Arizona, USA",
+  "founded": 2011,
+  "dek": "Dan D’Agostino’s copper-cooled, watch-faced amplifiers: American power dressed with a horologist’s elegance.",
+  "tier": "ultra",
+  "creed": "Engineering with a watchmaker's eye.",
+  "philosophy": "Dan D'Agostino co-founded Krell before starting his own company in Arizona. His amplifiers combine high current and large power supplies with copper heat sinks and meters inspired by Swiss watches.",
+  "hallmarks": [
+   "High-current amplification",
+   "Copper heat-sink design",
+   "Watch-inspired power meters"
+  ]
+ },
+ {
+  "id": "goldmund",
+  "name": "Goldmund",
+  "origin": "Geneva, Switzerland",
+  "founded": 1978,
+  "dek": "Michel Reverchon’s Geneva house, devoted to mechanical grounding and time-coherent sound since its early turntables.",
+  "tier": "ultra",
+  "creed": "Mechanical grounding.",
+  "philosophy": "Goldmund, in Geneva, believes vibration is as damaging as electrical noise. Its Mechanical Grounding treats every chassis as a path that drains resonance away from the circuit, alongside very fast, wide-bandwidth electronics.",
+  "hallmarks": [
+   "Mechanical Grounding chassis",
+   "Wide-bandwidth circuits",
+   "Integrated active systems"
+  ]
+ },
+ {
+  "id": "mbl",
+  "name": "MBL",
+  "origin": "Berlin, Germany",
+  "founded": 1979,
+  "dek": "Berlin’s Radialstrahler loudspeakers radiate in every direction, dissolving the box into a living, three-dimensional stage.",
+  "tier": "ultra",
+  "creed": "Sound in every direction.",
+  "philosophy": "MBL of Berlin builds Radialstrahler loudspeakers whose pleated drivers radiate through 360 degrees, much as real instruments do. The result is a sense of space unlike conventional box speakers, paired with the company's own electronics.",
+  "hallmarks": [
+   "Omnidirectional Radialstrahler drivers",
+   "Matched in-house electronics",
+   "Chrome and lacquer finish"
+  ]
+ },
+ {
+  "id": "vitus-audio",
+  "name": "Vitus Audio",
+  "origin": "Herning, Denmark",
+  "dek": "Hans-Ole Vitus builds massive, Class A-biased Danish amplification in tiny numbers, prized for density of tone.",
+  "tier": "ultra",
+  "creed": "Danish class A purity.",
+  "philosophy": "Hans-Ole Vitus builds heavy, beautifully finished electronics with a strong preference for class A operation and short signal paths. The house is small, and many of its pieces are made in limited numbers.",
+  "hallmarks": [
+   "Class A amplification",
+   "Short signal paths",
+   "Small-series production"
+  ]
+ },
+ {
+  "id": "boulder",
+  "name": "Boulder Amplifiers",
+  "origin": "Colorado, USA",
+  "dek": "American amplification of monumental scale and measurement, machined from solid aluminium and built to outlive its owner.",
+  "tier": "ultra",
+  "founded": 1984,
+  "creed": "Fully balanced, fully in-house.",
+  "philosophy": "Boulder in Colorado designs fully balanced amplifiers around its own discrete gain modules, and machines its heavy chassis from solid aluminium. The company has roots in professional audio and a reputation for reliability.",
+  "hallmarks": [
+   "Proprietary discrete gain stages",
+   "Fully balanced circuits",
+   "Machined aluminium chassis"
+  ]
+ },
+ {
+  "id": "nagra",
+  "name": "Nagra",
+  "origin": "Switzerland",
+  "dek": "The Kudelski name that recorded the twentieth century, now crafting jewel-like valve and solid-state electronics for the home.",
+  "tier": "ultra",
+  "founded": 1951,
+  "creed": "From film sets to the listening room.",
+  "philosophy": "Nagra made its name with portable tape recorders used on film sets and in broadcasting around the world. Its home electronics keep the same precision, compact form and characteristic modulometer displays.",
+  "hallmarks": [
+   "Professional recording heritage",
+   "Compact, precise engineering",
+   "Valve and solid-state designs"
+  ]
+ },
+ {
+  "id": "msb-technology",
+  "name": "MSB Technology",
+  "origin": "California, USA",
+  "dek": "Californian digital specialists whose modular Select DAC is among the most coveted converters on earth.",
+  "tier": "ultra",
+  "creed": "The ladder DAC, perfected.",
+  "philosophy": "MSB in California builds its own discrete ladder converters rather than using chips, in modular chassis that can be upgraded as the technology moves on. Power supplies and clocks are separate and serious.",
+  "hallmarks": [
+   "Discrete ladder DAC modules",
+   "Upgradeable modular design",
+   "Separate power and clock units"
+  ]
+ },
+ {
+  "id": "wadax",
+  "name": "Wadax",
+  "origin": "Madrid, Spain",
+  "dek": "A young Spanish house whose Atlantis digital reference brings studio-grade engineering and sculpture to the source.",
+  "tier": "ultra",
+  "creed": "Digital as a whole system.",
+  "philosophy": "Wadax of Madrid treats digital playback as one chain, from the server to the converter, and builds everything in-house in heavy, sculpted cases. It is one of the newest and most expensive names in digital.",
+  "hallmarks": [
+   "Proprietary converter design",
+   "Integrated server and DAC",
+   "Sculptural casework"
+  ]
+ },
+ {
+  "id": "kronos-audio",
+  "name": "Kronos Audio",
+  "origin": "Québec, Canada",
+  "dek": "Counter-rotating twin-platter turntables of hypnotic beauty, built in Canada for listeners who hear the groove as architecture.",
+  "tier": "ultra",
+  "creed": "Two platters, no motion lost.",
+  "philosophy": "Louis Desjardins designed Kronos turntables with two platters spinning in opposite directions, so that the forces of one cancel the other. The result is a famously stable, quiet base for the cartridge.",
+  "hallmarks": [
+   "Counter-rotating platters",
+   "Suspended sub-chassis",
+   "Hand-built in Canada"
+  ]
+ },
+ {
+  "id": "gobel",
+  "name": "Göbel High End",
+  "origin": "Germany",
+  "dek": "German bending-wave loudspeakers of breathtaking scale, made in very small numbers for very large rooms.",
+  "tier": "ultra",
+  "creed": "Bending-wave clarity.",
+  "philosophy": "Göbel of Germany builds loudspeakers around bending-wave drivers, large flat panels that radiate differently from a conventional cone. The house aims for coherence and speed across the full range.",
+  "hallmarks": [
+   "Bending-wave drivers",
+   "Very rare, made to order",
+   "Precision German build"
+  ]
+ },
+ {
+  "id": "avantgarde",
+  "name": "Avantgarde Acoustic",
+  "origin": "Germany",
+  "dek": "Spherical horns in jewel colours: German loudspeakers of immense dynamics and an almost startling sense of presence.",
+  "tier": "ultra",
+  "creed": "The romance of the horn.",
+  "philosophy": "Avantgarde Acoustic builds spherical horn loudspeakers of very high sensitivity, which need only a few watts and reproduce dynamics with startling ease. Their colours and shapes are as memorable as their sound.",
+  "hallmarks": [
+   "Spherical horns",
+   "Very high sensitivity",
+   "Active bass systems"
+  ]
+ },
+ {
+  "id": "rockport",
+  "name": "Rockport Technologies",
+  "origin": "Maine, USA",
+  "dek": "Andy Payor’s cast and machined loudspeakers from Maine, built with obsessive mechanical rigour and rarely seen outside private rooms.",
+  "tier": "ultra",
+  "creed": "Mass and silence.",
+  "philosophy": "Andy Payor builds Rockport loudspeakers in Maine with very heavy, heavily damped cabinets and in-house drivers. Production is small, and each pair is a long, careful project.",
+  "hallmarks": [
+   "Inert, heavily damped cabinets",
+   "In-house driver design",
+   "Small, hand-built production"
+  ]
+ },
+ {
+  "id": "yg-acoustics",
+  "name": "YG Acoustics",
+  "origin": "Colorado, USA",
+  "dek": "Aluminium loudspeakers milled in-house, engineered for linearity and a bass of granite composure.",
+  "tier": "ultra",
+  "creed": "Precision from solid metal.",
+  "philosophy": "Yoav Geva founded YG Acoustics in Colorado, and the company machines cabinets and even drivers from solid aluminium in its own factory. Accuracy and measured performance come first.",
+  "hallmarks": [
+   "Billet-aluminium cabinets",
+   "In-house machined drivers",
+   "Measured, neutral voicing"
+  ]
+ },
+ {
+  "id": "stenheim",
+  "name": "Stenheim",
+  "origin": "Valais, Switzerland",
+  "dek": "Swiss loudspeakers in machined aluminium, born from a band of young engineers and built for dynamic truth.",
+  "tier": "ultra",
+  "creed": "Swiss craft, wide sound.",
+  "philosophy": "Stenheim was founded by young engineers in the Swiss Valais. Its loudspeakers are built from aluminium and aim for high sensitivity, easy drive and the scale of live music.",
+  "hallmarks": [
+   "High-sensitivity designs",
+   "Aluminium enclosures",
+   "Hand-built in Switzerland"
+  ]
+ },
+ {
+  "id": "siltech",
+  "name": "Siltech",
+  "origin": "Netherlands",
+  "dek": "Dutch silver-gold conductors and the Triple Crown cables, the jewellery and the jewellers of high-end connection.",
+  "tier": "ultra",
+  "creed": "The metal is the message.",
+  "philosophy": "Siltech of the Netherlands has spent decades researching conductors, especially silver-gold alloys, for cables and its own electronics. The house believes the purity of the metal shapes the purity of the sound.",
+  "hallmarks": [
+   "Silver-gold conductors",
+   "Long conductor research",
+   "Cables and electronics"
+  ]
+ },
+ {
+  "id": "nordost",
+  "name": "Nordost",
+  "origin": "Massachusetts, USA",
+  "dek": "Flat, silver-plated conductors suspended in air: the American cable house whose Odin range sets the reference for speed and silence.",
+  "tier": "ultra",
+  "creed": "Speed in the wire.",
+  "philosophy": "Nordost builds flat and mono-filament cables that keep conductors separated by air as far as possible. The company argues that faster signal propagation means a clearer, more open sound.",
+  "hallmarks": [
+   "Mono-filament conductor spacing",
+   "Silver-plated solid-core wire",
+   "Precision extrusion"
+  ]
+ },
+ {
+  "id": "shunyata",
+  "name": "Shunyata Research",
+  "origin": "Washington, USA",
+  "dek": "Caelin Gabriel’s laboratory of power, where distributors and cords are engineered to lower the noise floor of an entire system.",
+  "tier": "ultra",
+  "creed": "Clean power, quiet music.",
+  "philosophy": "Shunyata Research focuses on power: conditioners, power cords and distribution that lower noise without limiting current. Its thinking began in scientific instrumentation and now serves high-end systems and studios.",
+  "hallmarks": [
+   "Noise reduction without current limiting",
+   "Research-led power products",
+   "Medical and studio applications"
+  ]
+ }
+]

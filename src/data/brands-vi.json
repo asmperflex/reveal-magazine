@@ -1,0 +1,332 @@
+{
+ "wilson-audio": {
+  "creed": "Thời gian, được làm cho nghe thấy.",
+  "dek": "Hãng gia đình của Dave Wilson, chế tạo những cặp loa dễ nhận ra bậc nhất làng hi-end.",
+  "philosophy": "Dave Wilson làm loa để tái hiện tầm vóc và sức va đập của nhạc sống, và con trai ông, Daryl, tiếp nối công việc ấy. Hãng tin rằng mọi củ loa phải đến tai người nghe cùng một khoảnh khắc, nên các mẫu lớn cho phép đại lý dịch từng mô-đun vài phần milimét cho hợp căn phòng.",
+  "hallmarks": [
+   "Mô-đun củ loa căn chỉnh thời gian",
+   "Vật liệu thùng composite độc quyền",
+   "Lắp đặt bởi đại lý được đào tạo"
+  ]
+ },
+ "focal": {
+  "creed": "Chính xác kiểu Pháp, phong thái kiểu Pháp.",
+  "dek": "Nhà sản xuất loa Pháp nổi tiếng với tweeter beryllium và các flagship Utopia đầy tính điêu khắc.",
+  "philosophy": "Focal tự thiết kế và chế tạo củ loa tại Saint-Étienne, kể cả tweeter vòm ngược beryllium. Các flagship Utopia kết hợp kỹ thuật ấy với kiểu dáng táo bạo như tượng.",
+  "hallmarks": [
+   "Tweeter beryllium nguyên chất",
+   "Tự sản xuất củ loa",
+   "Thiết kế Utopia điêu khắc"
+  ]
+ },
+ "magico": {
+  "creed": "Lấy cái thùng ra khỏi âm thanh.",
+  "dek": "Loa thiên kỹ thuật trong thùng nhôm kín, theo đuổi độ nhuộm màu thấp nhất có thể.",
+  "philosophy": "Alon Wolf lập Magico với niềm tin rằng thùng loa không được thêm gì cả. Thùng nhôm kín, gia cố và màng loa vật liệu lạ theo đuổi độ nhuộm màu thấp nhất, một cách làm gần với kỹ thuật hàng không hơn là đồ nội thất.",
+  "hallmarks": [
+   "Thùng nhôm và carbon kín",
+   "Màng graphene và composite carbon",
+   "Tweeter beryllium phủ kim cương"
+  ]
+ },
+ "dcs": {
+  "creed": "Âm thanh số, giải quyết tại nhà.",
+  "dek": "Chuyên gia âm thanh số với bộ giải mã và đồng hồ là chuẩn mực của hi-end.",
+  "philosophy": "Ra đời ở Cambridge với tên Data Conversion Systems, dCS từ chối mua chip giải mã có sẵn và tự viết lấy: Ring DAC. Sản phẩm được thiết kế để cập nhật bằng phần mềm trong nhiều năm, nên món đồ cứ tốt lên mãi sau khi về nhà.",
+  "hallmarks": [
+   "Ring DAC độc quyền",
+   "Nền tảng nâng cấp bằng phần mềm",
+   "Đồng hồ master như một hệ thống"
+  ]
+ },
+ "mcintosh": {
+  "creed": "Đồng hồ xanh, đời bền bỉ.",
+  "dek": "Đồng hồ xanh và biến áp xuất âm: ampli Mỹ với lượng người hâm mộ trung thành lâu năm.",
+  "philosophy": "McIntosh làm ampli ở Binghamton từ năm 1949, nhiều mẫu có biến áp xuất âm giữ tải ổn định với bất kỳ cặp loa nào. Chủ nhân quý độ bền và những chiếc đồng hồ xanh không thể nhầm lẫn.",
+  "hallmarks": [
+   "Biến áp xuất âm",
+   "Đồng hồ công suất màu xanh",
+   "Hàng chục năm phục vụ"
+  ]
+ },
+ "audio-research": {
+  "creed": "Ánh hồng của bóng đèn.",
+  "dek": "Ampli và preamp đèn từ một trong những nhà sáng lập hi-end hiện đại.",
+  "philosophy": "Audio Research góp phần khai sinh hi-end hiện đại với preamp và ampli đèn. Hãng trung thành với bóng đèn vì cảm giác không gian và âm sắc giàu có.",
+  "hallmarks": [
+   "Ampli đèn",
+   "Di sản Mỹ lâu đời",
+   "Mạch đèn cân bằng"
+  ]
+ },
+ "accuphase": {
+  "creed": "Sự kiên nhẫn Nhật Bản.",
+  "dek": "Thiết bị Nhật tỉ mỉ, nổi tiếng với mặt máy vàng và độ bền phi thường.",
+  "philosophy": "Accuphase chế tạo thiết bị tỉ mỉ ở Yokohama, với mặt máy vàng, đồng hồ chính xác và danh tiếng dùng hàng chục năm. Thay đổi đến chậm, và luôn có lý do được cân nhắc.",
+  "hallmarks": [
+   "Mặt máy vàng",
+   "Độ bền phi thường",
+   "Mạch chính xác, êm"
+  ]
+ },
+ "linn": {
+  "creed": "Nguồn phát là trên hết.",
+  "dek": "Mâm Sondek LP12 mở đầu một câu chuyện nay trải dài tới stream và hệ thống trọn bộ.",
+  "philosophy": "Linn bắt đầu với mâm Sondek LP12 và ý tưởng rằng nguồn phát quan trọng nhất. Ngày nay hãng mang cùng nguyên tắc vào stream, và LP12 vẫn nâng cấp được từng bộ phận.",
+  "hallmarks": [
+   "LP12 nâng cấp được",
+   "Tiên phong stream qua mạng",
+   "Làm tại Scotland"
+  ]
+ },
+ "sme": {
+  "creed": "Kỹ thuật vì đầu kim.",
+  "dek": "Kỹ sư chính xác với cần và mâm đĩa làm theo dung sai gần như công nghiệp.",
+  "philosophy": "SME của Anh nổi danh với cần đĩa chính xác và nay làm mâm đĩa cùng tính cách gia công kỹ lưỡng. Ổn định và bám rãnh chính xác là trên hết.",
+  "hallmarks": [
+   "Cần đĩa chính xác",
+   "Mâm gia công",
+   "Di sản Anh lâu đời"
+  ]
+ },
+ "ch-precision": {
+  "creed": "Đo mọi thứ, nghe mọi thứ.",
+  "dek": "Thiết bị Thụy Sĩ thiết kế mô-đun, gần như khoa học, thuộc hàng ampli được săn lùng nhất thế giới.",
+  "philosophy": "CH Precision làm thiết bị mô-đun, gần như mọi bo mạch đều có thể thêm, thay hoặc nâng cấp. Các kỹ sư đo đạc đến ám ảnh, nhưng để chủ nhân tự chọn: trên ampli công suất, mức hồi tiếp tổng do người nghe quyết định.",
+  "hallmarks": [
+   "Bo mạch mô-đun, nâng cấp được",
+   "Hồi tiếp do người dùng chỉnh",
+   "Cấu hình bridge và mono"
+  ]
+ },
+ "dartzeel": {
+  "creed": "Âm nhạc trước, số đo sau.",
+  "dek": "Nhà Geneva của Hervé Delétraz, nổi tiếng với ampli đỏ vàng và chất âm giàu sức sống hiếm có.",
+  "philosophy": "Hervé Delétraz thiết kế ampli darTZeel quanh đường tín hiệu ngắn và đơn giản nhất ông có thể làm, không hồi tiếp âm tổng. Mục tiêu không phải sự hoàn hảo trên bàn đo mà là sự sống, màu sắc và dòng chảy trong căn phòng; bộ áo đỏ vàng nói cùng điều ấy.",
+  "hallmarks": [
+   "Đường tín hiệu rất ngắn",
+   "Không hồi tiếp âm tổng",
+   "Mặt máy vàng, ruột đỏ"
+  ]
+ },
+ "kharma": {
+  "creed": "Vật liệu kỳ lạ, tĩnh lặng tuyệt đối.",
+  "dek": "Loa Hà Lan với tweeter kim cương, củ loa carbon và gỗ quý điêu khắc, làm ở tầm ít ai dám thử.",
+  "philosophy": "Nhà Hà Lan của Charles van Oosterum kết hợp tweeter kim cương và củ loa composite carbon với thùng loa điêu khắc, gần như ô tô. Mỗi chiếc Kharma được lắp ráp bằng tay, và các flagship Enigma Veyron làm theo đơn đặt.",
+  "hallmarks": [
+   "Tweeter kim cương nguyên chất",
+   "Củ loa composite carbon",
+   "Flagship làm tay theo đơn"
+  ]
+ },
+ "techdas": {
+  "creed": "Để đĩa nhạc nổi trên không khí.",
+  "dek": "Mâm đĩa đệm khí của Hideaki Nishikawa, đỉnh điểm là Air Force Zero đồ sộ.",
+  "philosophy": "Mâm TechDAS của Hideaki Nishikawa nâng mâm trên một lớp khí mỏng và giữ đĩa phẳng bằng chân không. Loại bỏ ma sát và cộng hưởng, theo hãng, để rãnh đĩa cất tiếng mà không lẫn giọng của cỗ máy.",
+  "hallmarks": [
+   "Mâm đệm khí",
+   "Hút chân không giữ đĩa",
+   "Mâm nhiều lớp đồ sộ"
+  ]
+ },
+ "gryphon": {
+  "creed": "Sức mạnh không gồng gánh.",
+  "dek": "Nhà Đan Mạch của Flemming Rasmussen: ampli class A sừng sững, dựng như kiến trúc, chỉnh âm để kiểm soát không khoan nhượng.",
+  "philosophy": "Do Flemming E. Rasmussen lập ở Đan Mạch năm 1985, Gryphon làm ampli với bộ nguồn khổng lồ và dòng phân cực class A hào phóng. Mục tiêu là kiểm soát trọn vẹn mọi cặp loa, trong thiết kế Bắc Âu tối màu và điêu khắc.",
+  "hallmarks": [
+   "Tầng ra class A phân cực cao",
+   "Bộ nguồn khổng lồ",
+   "Thiết kế công nghiệp tự làm"
+  ]
+ },
+ "soulution": {
+  "creed": "Tốc độ và sự trung tính.",
+  "dek": "Thiết bị Thụy Sĩ tĩnh lặng và nhanh gần như phòng thí nghiệm, do Spemot chế tạo với sự chính xác của thợ đồng hồ.",
+  "philosophy": "Thiết bị Soulution được thiết kế với băng thông cực rộng và méo cực thấp, để ampli bám theo âm nhạc tức thì và không thêm gì của riêng nó. Chất âm thường được tả là trong suốt và thong dong hơn là ấm.",
+  "hallmarks": [
+   "Băng thông rất rộng",
+   "Mạch nhanh, méo thấp",
+   "Thiết kế Thụy Sĩ tối giản"
+  ]
+ },
+ "fm-acoustics": {
+  "creed": "Làm một lần, dùng cả đời.",
+  "dek": "Xưởng Thụy Sĩ kín tiếng của Manuel Huber: ampli và loa làm tay, hiếm khi trưng bày, được chủ nhân tôn sùng.",
+  "philosophy": "FM Acoustics của Manuel Huber lớn lên từ công việc phòng thu chuyên nghiệp ở Thụy Sĩ. Sản phẩm làm tay với số lượng rất nhỏ, đo và ghép cặp từng chiếc, thiết kế để bảo dưỡng hàng chục năm. Giá thuộc hàng cao nhất làng âm thanh, và chủ nhân hiếm khi bán lại.",
+  "hallmarks": [
+   "Di sản phòng thu và phát thanh",
+   "Linh kiện ghép cặp bằng tay",
+   "Tuổi thọ hàng chục năm"
+  ]
+ },
+ "dan-dagostino": {
+  "creed": "Kỹ thuật qua đôi mắt thợ đồng hồ.",
+  "dek": "Ampli tản nhiệt đồng, mặt đồng hồ của Dan D’Agostino: sức mạnh Mỹ trong vẻ thanh lịch của nghề đồng hồ.",
+  "philosophy": "Dan D'Agostino đồng sáng lập Krell trước khi lập công ty riêng ở Arizona. Ampli của ông kết hợp dòng lớn và bộ nguồn lớn với tản nhiệt bằng đồng và đồng hồ lấy cảm hứng từ đồng hồ Thụy Sĩ.",
+  "hallmarks": [
+   "Ampli dòng cao",
+   "Thiết kế tản nhiệt đồng",
+   "Đồng hồ công suất kiểu đồng hồ đeo tay"
+  ]
+ },
+ "goldmund": {
+  "creed": "Nối đất cơ học.",
+  "dek": "Nhà Geneva của Michel Reverchon, theo đuổi nối đất cơ học và âm thanh nhất quán thời gian từ những chiếc mâm đầu tiên.",
+  "philosophy": "Goldmund ở Geneva tin rằng rung động gây hại không kém nhiễu điện. Mechanical Grounding coi mỗi thân máy là đường dẫn cộng hưởng ra xa mạch, đi cùng thiết bị rất nhanh, băng thông rộng.",
+  "hallmarks": [
+   "Thân máy Mechanical Grounding",
+   "Mạch băng thông rộng",
+   "Hệ thống active tích hợp"
+  ]
+ },
+ "mbl": {
+  "creed": "Âm thanh tỏa mọi hướng.",
+  "dek": "Loa Radialstrahler của Berlin tỏa âm mọi hướng, hòa tan cái thùng thành một sân khấu ba chiều sống động.",
+  "philosophy": "MBL ở Berlin làm loa Radialstrahler với củ loa xếp nếp tỏa âm 360 độ, như nhạc cụ thật. Kết quả là cảm giác không gian khác hẳn loa thùng thông thường, phối cùng thiết bị điện tử của chính hãng.",
+  "hallmarks": [
+   "Củ loa Radialstrahler đa hướng",
+   "Thiết bị điện tử đồng bộ",
+   "Hoàn thiện crôm và sơn mài"
+  ]
+ },
+ "vitus-audio": {
+  "creed": "Sự thuần khiết class A Đan Mạch.",
+  "dek": "Hans-Ole Vitus làm ampli Đan Mạch đồ sộ, phân cực class A, số lượng rất nhỏ, được quý vì âm sắc dày.",
+  "philosophy": "Hans-Ole Vitus làm thiết bị nặng, hoàn thiện đẹp, với sự ưu ái rõ rệt cho class A và đường tín hiệu ngắn. Xưởng nhỏ, và nhiều sản phẩm làm số lượng giới hạn.",
+  "hallmarks": [
+   "Ampli class A",
+   "Đường tín hiệu ngắn",
+   "Sản xuất loạt nhỏ"
+  ]
+ },
+ "boulder": {
+  "creed": "Cân bằng hoàn toàn, tự làm hoàn toàn.",
+  "dek": "Ampli Mỹ tầm vóc và số đo đồ sộ, gia công từ nhôm nguyên khối, làm để sống lâu hơn chủ.",
+  "philosophy": "Boulder ở Colorado thiết kế ampli cân bằng hoàn toàn quanh các mô-đun khuếch đại rời của riêng hãng, và gia công thân máy nặng từ nhôm khối. Hãng có gốc âm thanh chuyên nghiệp và danh tiếng bền bỉ.",
+  "hallmarks": [
+   "Tầng khuếch đại rời độc quyền",
+   "Mạch cân bằng hoàn toàn",
+   "Thân nhôm gia công"
+  ]
+ },
+ "nagra": {
+  "creed": "Từ phim trường đến phòng nghe.",
+  "dek": "Cái tên Kudelski đã ghi âm thế kỷ hai mươi, nay chế tác thiết bị đèn và bán dẫn như trang sức cho gia đình.",
+  "philosophy": "Nagra nổi danh với máy thu băng xách tay dùng ở phim trường và đài phát thanh khắp thế giới. Thiết bị gia dụng giữ nguyên sự chính xác, dáng gọn và đồng hồ modulometer đặc trưng.",
+  "hallmarks": [
+   "Di sản thu âm chuyên nghiệp",
+   "Kỹ thuật gọn, chính xác",
+   "Thiết kế đèn và bán dẫn"
+  ]
+ },
+ "msb-technology": {
+  "creed": "Ladder DAC, hoàn thiện.",
+  "dek": "Chuyên gia âm thanh số California với Select DAC mô-đun thuộc hàng bộ giải mã được thèm muốn nhất.",
+  "philosophy": "MSB ở California tự làm bộ giải mã ladder rời thay vì dùng chip, trong thân máy mô-đun nâng cấp được theo công nghệ. Bộ nguồn và đồng hồ tách riêng, rất nghiêm túc.",
+  "hallmarks": [
+   "Mô-đun ladder DAC rời",
+   "Thiết kế mô-đun nâng cấp được",
+   "Nguồn và đồng hồ tách riêng"
+  ]
+ },
+ "wadax": {
+  "creed": "Âm thanh số như một hệ thống trọn vẹn.",
+  "dek": "Nhà Tây Ban Nha trẻ với Atlantis, chuẩn mực số mang kỹ thuật phòng thu và điêu khắc vào nguồn phát.",
+  "philosophy": "Wadax ở Madrid coi việc phát nhạc số là một chuỗi, từ server đến bộ giải mã, và tự làm tất cả trong vỏ máy nặng, điêu khắc. Đây là một trong những cái tên mới nhất và đắt nhất của âm thanh số.",
+  "hallmarks": [
+   "Bộ giải mã thiết kế riêng",
+   "Server và DAC tích hợp",
+   "Vỏ máy điêu khắc"
+  ]
+ },
+ "kronos-audio": {
+  "creed": "Hai mâm, không mất chuyển động nào.",
+  "dek": "Mâm đĩa hai tầng quay ngược chiều đẹp mê hoặc, làm ở Canada cho người nghe thấy rãnh đĩa như kiến trúc.",
+  "philosophy": "Louis Desjardins thiết kế mâm Kronos với hai mâm quay ngược chiều, để lực của mâm này triệt tiêu mâm kia. Kết quả là một nền móng ổn định, êm nổi tiếng cho đầu kim.",
+  "hallmarks": [
+   "Hai mâm quay ngược chiều",
+   "Khung phụ treo",
+   "Làm tay tại Canada"
+  ]
+ },
+ "gobel": {
+  "creed": "Sự trong trẻo của sóng uốn.",
+  "dek": "Loa sóng uốn Đức tầm vóc ngoạn mục, làm số lượng rất nhỏ cho những căn phòng rất lớn.",
+  "philosophy": "Göbel của Đức làm loa quanh củ loa sóng uốn, những tấm phẳng lớn tỏa âm khác màng nón thông thường. Hãng hướng tới sự nhất quán và tốc độ trên toàn dải.",
+  "hallmarks": [
+   "Củ loa sóng uốn",
+   "Rất hiếm, làm theo đơn",
+   "Chế tác Đức chính xác"
+  ]
+ },
+ "avantgarde": {
+  "creed": "Sự lãng mạn của loa kèn.",
+  "dek": "Loa kèn cầu màu sắc như đá quý: loa Đức độ động mênh mông và cảm giác hiện diện gần như giật mình.",
+  "philosophy": "Avantgarde Acoustic làm loa kèn cầu độ nhạy rất cao, chỉ cần vài watt mà tái hiện độ động dễ dàng đến kinh ngạc. Màu sắc và hình dáng của chúng đáng nhớ như âm thanh.",
+  "hallmarks": [
+   "Kèn hình cầu",
+   "Độ nhạy rất cao",
+   "Hệ bass active"
+  ]
+ },
+ "rockport": {
+  "creed": "Khối lượng và tĩnh lặng.",
+  "dek": "Loa đúc và gia công của Andy Payor ở Maine, làm với sự khắt khe cơ khí và hiếm khi xuất hiện ngoài phòng riêng.",
+  "philosophy": "Andy Payor làm loa Rockport ở Maine với thùng rất nặng, tiêu âm kỹ và củ loa tự thiết kế. Sản lượng nhỏ, mỗi cặp là một dự án dài và cẩn trọng.",
+  "hallmarks": [
+   "Thùng trơ, tiêu âm nặng",
+   "Củ loa tự thiết kế",
+   "Sản xuất nhỏ, làm tay"
+  ]
+ },
+ "yg-acoustics": {
+  "creed": "Chính xác từ kim loại khối.",
+  "dek": "Loa nhôm phay tại xưởng, thiết kế vì độ tuyến tính và tiếng bass điềm tĩnh như đá granite.",
+  "philosophy": "Yoav Geva lập YG Acoustics ở Colorado, và hãng phay thùng loa, thậm chí cả củ loa, từ nhôm khối trong xưởng riêng. Độ chính xác và số đo được đặt lên trước.",
+  "hallmarks": [
+   "Thùng nhôm phay khối",
+   "Củ loa gia công tại xưởng",
+   "Chỉnh âm trung tính, theo số đo"
+  ]
+ },
+ "stenheim": {
+  "creed": "Tay nghề Thụy Sĩ, âm thanh rộng mở.",
+  "dek": "Loa Thụy Sĩ bằng nhôm gia công, ra đời từ một nhóm kỹ sư trẻ và làm vì sự thật của độ động.",
+  "philosophy": "Stenheim do những kỹ sư trẻ lập ở vùng Valais, Thụy Sĩ. Loa làm từ nhôm, hướng tới độ nhạy cao, dễ kéo và tầm vóc của nhạc sống.",
+  "hallmarks": [
+   "Thiết kế độ nhạy cao",
+   "Thùng nhôm",
+   "Làm tay tại Thụy Sĩ"
+  ]
+ },
+ "siltech": {
+  "creed": "Kim loại chính là thông điệp.",
+  "dek": "Dây dẫn bạc-vàng Hà Lan và dòng cáp Triple Crown, vừa là trang sức vừa là thợ kim hoàn của kết nối hi-end.",
+  "philosophy": "Siltech của Hà Lan dành hàng chục năm nghiên cứu vật liệu dẫn, nhất là hợp kim bạc-vàng, cho dây cáp và thiết bị của riêng hãng. Hãng tin độ tinh khiết của kim loại định hình độ tinh khiết của âm thanh.",
+  "hallmarks": [
+   "Dây dẫn bạc-vàng",
+   "Nghiên cứu vật liệu lâu năm",
+   "Cáp và thiết bị điện tử"
+  ]
+ },
+ "nordost": {
+  "creed": "Tốc độ trong sợi dây.",
+  "dek": "Dây dẫn dẹt mạ bạc treo trong không khí: nhà cáp Mỹ với dòng Odin là chuẩn mực về tốc độ và tĩnh lặng.",
+  "philosophy": "Nordost làm cáp dẹt và cáp mono-filament giữ các lõi cách nhau bằng không khí nhiều nhất có thể. Hãng lập luận rằng tín hiệu truyền nhanh hơn cho âm thanh rõ và thoáng hơn.",
+  "hallmarks": [
+   "Giãn cách lõi mono-filament",
+   "Lõi đặc mạ bạc",
+   "Đùn ép chính xác"
+  ]
+ },
+ "shunyata": {
+  "creed": "Điện sạch, nhạc êm.",
+  "dek": "Phòng thí nghiệm điện của Caelin Gabriel, nơi bộ phân phối và dây nguồn được thiết kế để hạ nền nhiễu cả hệ thống.",
+  "philosophy": "Shunyata Research tập trung vào nguồn điện: bộ lọc, dây nguồn và bộ phân phối hạ nhiễu mà không giới hạn dòng. Tư duy của hãng bắt đầu từ thiết bị đo khoa học và nay phục vụ hệ thống hi-end lẫn phòng thu.",
+  "hallmarks": [
+   "Giảm nhiễu không giới hạn dòng",
+   "Sản phẩm nguồn dựa trên nghiên cứu",
+   "Ứng dụng y khoa và phòng thu"
+  ]
+ }
+}

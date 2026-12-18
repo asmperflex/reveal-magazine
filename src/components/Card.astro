@@ -1,0 +1,17 @@
+---
+import Stage from './Stage.astro';
+import { CATS, KIND, url, plate, pic, tr } from '../lib';
+interface Props { e: any; class?: string; tone?: 'studio' | 'graphite' | 'rose'; sizes?: string; eager?: boolean; hero?: boolean }
+const { e, class: cls, tone, sizes, eager, hero } = Astro.props;
+const d = e.data;
+---
+<a class:list={['card', cls, d.tier === 'ultra' && 'ultra']} href={url(e)} data-kind={d.kind === 'segment' ? 'compare' : d.kind === 'philosophy' ? 'essay' : d.kind} data-score={d.score ?? 0} data-price={d.priceUsd ?? 0} data-date={+d.date}>
+  <Stage img={hero ? (d.image ?? d.thumb) : pic(d)} tone={tone ?? d.stage} seal={d.award} sizes={sizes} eager={eager} {...plate(d)} />
+  <div class="tx">
+    <span class="kick">{KIND[d.kind]} · {CATS[d.category].name}</span>
+    <h3>{d.title}</h3>
+    <p>{d.summary}</p>
+    {d.price && <p class="pp">{d.price}</p>}
+    <div class="ft"><span>{d.readMinutes} {tr('min read')}</span>{d.score ? <b>{tr('Consensus')} {d.score} / 5</b> : <span>{KIND[d.kind]}</span>}</div>
+  </div>
+</a>

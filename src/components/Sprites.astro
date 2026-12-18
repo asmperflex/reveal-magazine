@@ -1,0 +1,128 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="gCab" x1="0" x2="1"><stop offset="0" stop-color="#14090b"/><stop offset=".55" stop-color="#4a2029"/><stop offset="1" stop-color="#0d0507"/></linearGradient>
+<linearGradient id="gCabF" x1="0" x2="1"><stop offset="0" stop-color="#1a0b07"/><stop offset=".55" stop-color="#7a3a22"/><stop offset="1" stop-color="#120605"/></linearGradient>
+<linearGradient id="gCabM" x1="0" x2="1"><stop offset="0" stop-color="#22262b"/><stop offset=".5" stop-color="#8b9299"/><stop offset="1" stop-color="#1a1d21"/></linearGradient>
+<linearGradient id="gTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<radialGradient id="gCone" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#5a5550"/><stop offset=".55" stop-color="#1b1716"/><stop offset="1" stop-color="#050404"/></radialGradient>
+<radialGradient id="gDome" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#fff4d6"/><stop offset=".4" stop-color="#c9a865"/><stop offset="1" stop-color="#3a2a12"/></radialGradient>
+<linearGradient id="gAlu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8e2d8"/><stop offset=".5" stop-color="#9d968c"/><stop offset="1" stop-color="#4d4842"/></linearGradient>
+<linearGradient id="gWood" x1="0" x2="1"><stop offset="0" stop-color="#3a2016"/><stop offset=".5" stop-color="#6e3d27"/><stop offset="1" stop-color="#2a150e"/></linearGradient>
+<radialGradient id="gMeter" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#ffe2a0"/><stop offset="1" stop-color="#c9893a"/></radialGradient>
+<radialGradient id="gVinyl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a2524"/><stop offset=".7" stop-color="#0e0c0c"/><stop offset="1" stop-color="#1c1918"/></radialGradient>
+<linearGradient id="gBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9c0" stop-opacity=".38"/><stop offset="1" stop-color="#ffe9c0" stop-opacity="0"/></linearGradient>
+
+<!-- Wilson-style: head module (tweeter + mid) on a woofer cabinet, 120 x 300 -->
+<symbol id="spk" viewBox="0 0 120 300">
+  <ellipse cx="60" cy="294" rx="58" ry="6" fill="#000" opacity=".55"/>
+  <path d="M12 126h96l-4 162H16z" fill="url(#gCab)"/>
+  <path d="M22 16h76l6 106H16z" fill="url(#gCab)"/>
+  <path d="M22 16h76l1 8H21z" fill="url(#gTop)"/><path d="M12 126h96v5H12z" fill="url(#gTop)"/>
+  <rect x="14" y="286" width="92" height="6" rx="2" fill="#0a0506"/>
+  <circle cx="60" cy="42" r="10" fill="#0b0607"/><circle cx="60" cy="42" r="7" fill="url(#gDome)"/>
+  <circle cx="60" cy="88" r="25" fill="#0b0607"/><circle cx="60" cy="88" r="22" fill="url(#gCone)"/><circle cx="60" cy="88" r="7" fill="#2b2624"/>
+  <circle cx="60" cy="176" r="31" fill="#0b0607"/><circle cx="60" cy="176" r="28" fill="url(#gCone)"/><circle cx="60" cy="176" r="9" fill="#2b2624"/>
+  <circle cx="60" cy="244" r="31" fill="#0b0607"/><circle cx="60" cy="244" r="28" fill="url(#gCone)"/><circle cx="60" cy="244" r="9" fill="#2b2624"/>
+  <path d="M97 18l6 102M106 128l-3 156" stroke="#fff" stroke-opacity=".16" stroke-width="1.2"/>
+</symbol>
+<!-- Focal-style: rear-tilted head, one large woofer, 120 x 300 -->
+<symbol id="spkF" viewBox="0 0 120 300">
+  <ellipse cx="60" cy="294" rx="58" ry="6" fill="#000" opacity=".55"/>
+  <path d="M14 140h92c4 50 2 100-4 148H18c-6-48-8-98-4-148z" fill="url(#gCabF)"/>
+  <path d="M30 14h66l8 120H20z" fill="url(#gCabF)"/>
+  <path d="M30 14h66l1 7H29z" fill="url(#gTop)"/><path d="M14 140h92v4H14z" fill="url(#gTop)"/>
+  <rect x="16" y="286" width="88" height="6" rx="2" fill="#0a0506"/>
+  <circle cx="62" cy="40" r="10" fill="#0b0607"/><circle cx="62" cy="40" r="7" fill="#b7b9bd"/><circle cx="62" cy="40" r="3" fill="#6f7276"/>
+  <circle cx="60" cy="92" r="26" fill="#0b0607"/><circle cx="60" cy="92" r="23" fill="#c8ccd0"/><circle cx="60" cy="92" r="23" fill="url(#gCone)" opacity=".45"/><circle cx="60" cy="92" r="6" fill="#2b2624"/>
+  <circle cx="60" cy="208" r="40" fill="#0b0607"/><circle cx="60" cy="208" r="36" fill="url(#gCone)"/><circle cx="60" cy="208" r="11" fill="#2b2624"/>
+  <rect x="44" y="262" width="32" height="10" rx="5" fill="#070304"/>
+</symbol>
+<!-- Magico-style: one sealed curved column, 120 x 300 -->
+<symbol id="spkM" viewBox="0 0 120 300">
+  <ellipse cx="60" cy="294" rx="56" ry="6" fill="#000" opacity=".55"/>
+  <path d="M30 12h60c12 0 18 8 18 20v252H12V32c0-12 6-20 18-20z" fill="url(#gCabM)"/>
+  <path d="M30 12h60c12 0 18 8 18 20v4H12v-4c0-12 6-20 18-20z" fill="url(#gTop)"/>
+  <rect x="14" y="284" width="92" height="8" rx="2" fill="#0a0506"/>
+  <circle cx="60" cy="46" r="10" fill="#0b0607"/><circle cx="60" cy="46" r="7" fill="#e9eef2"/><circle cx="60" cy="46" r="3" fill="#8fa0ad"/>
+  <circle cx="60" cy="96" r="22" fill="#0b0607"/><circle cx="60" cy="96" r="19" fill="#3d4145"/><circle cx="60" cy="96" r="19" fill="url(#gCone)" opacity=".6"/><circle cx="60" cy="96" r="6" fill="#55595e"/>
+  <circle cx="60" cy="196" r="36" fill="#0b0607"/><circle cx="60" cy="196" r="32" fill="#3d4145"/><circle cx="60" cy="196" r="32" fill="url(#gCone)" opacity=".6"/><circle cx="60" cy="196" r="10" fill="#55595e"/>
+  <path d="M105 34v248" stroke="#fff" stroke-opacity=".2" stroke-width="1.2"/>
+</symbol>
+
+<!-- amplifier 300 x 150 -->
+<symbol id="amp" viewBox="0 0 300 150">
+  <ellipse cx="150" cy="140" rx="140" ry="6" fill="#000" opacity=".5"/>
+  <rect x="14" y="30" width="272" height="104" rx="8" fill="url(#gAlu)"/>
+  <rect x="14" y="30" width="272" height="10" rx="5" fill="#fff" opacity=".25"/>
+  <rect x="30" y="50" width="100" height="56" rx="8" fill="#1a0f0b"/>
+  <rect x="170" y="50" width="100" height="56" rx="8" fill="#1a0f0b"/>
+  <g transform="translate(30 50)"><rect x="4" y="4" width="92" height="48" rx="6" fill="url(#gMeter)"/><path d="M18 40a34 34 0 0 1 64 0" fill="none" stroke="#5a3410" stroke-width="1.4" stroke-dasharray="2 4"/><line class="needle" x1="50" y1="46" x2="50" y2="12" stroke="#2a0e06" stroke-width="1.6"/></g>
+  <g transform="translate(170 50)"><rect x="4" y="4" width="92" height="48" rx="6" fill="url(#gMeter)"/><path d="M18 40a34 34 0 0 1 64 0" fill="none" stroke="#5a3410" stroke-width="1.4" stroke-dasharray="2 4"/><line class="needle" style="animation-delay:-.7s" x1="50" y1="46" x2="50" y2="12" stroke="#2a0e06" stroke-width="1.6"/></g>
+  <circle cx="150" cy="78" r="13" fill="#5d574f"/><circle cx="150" cy="78" r="10" fill="url(#gAlu)"/>
+  <rect x="40" y="116" width="220" height="2" fill="#000" opacity=".25"/>
+  <rect x="24" y="134" width="20" height="6" rx="2" fill="#2b2522"/><rect x="256" y="134" width="20" height="6" rx="2" fill="#2b2522"/>
+</symbol>
+
+<!-- turntable 300 x 190 -->
+<symbol id="tt" viewBox="0 0 300 190">
+  <ellipse cx="150" cy="180" rx="140" ry="7" fill="#000" opacity=".5"/>
+  <path d="M10 120h280l-6 48H16z" fill="url(#gWood)"/>
+  <path d="M30 70h240l20 50H10z" fill="#3c2116"/>
+  <path d="M30 70h240l3 6H27z" fill="#fff" opacity=".14"/>
+  <ellipse cx="128" cy="100" rx="96" ry="26" fill="#0a0808"/>
+  <ellipse cx="128" cy="96" rx="92" ry="24" fill="url(#gVinyl)"/>
+  <g transform="translate(128 96) scale(1 .26) translate(-150 -104)"><g class="spin"><path d="M150 104 L240 70 A96 96 0 0 1 244 90Z" fill="#fff" opacity=".08"/><path d="M150 104 L60 138 A96 96 0 0 1 56 118Z" fill="#fff" opacity=".06"/></g></g>
+  <ellipse cx="128" cy="96" rx="26" ry="7" fill="#b2402e"/>
+  <circle cx="250" cy="86" r="9" fill="url(#gAlu)"/>
+  <path d="M250 86L214 60 L176 88" fill="none" stroke="url(#gAlu)" stroke-width="3" stroke-linecap="round"/>
+  <rect x="170" y="85" width="12" height="6" rx="1" fill="#d9b872"/>
+  <rect x="20" y="166" width="24" height="10" rx="3" fill="#1a0f0b"/><rect x="256" y="166" width="24" height="10" rx="3" fill="#1a0f0b"/>
+</symbol>
+
+<!-- headphones 220 x 220 -->
+<symbol id="hp" viewBox="0 0 220 220">
+  <ellipse cx="110" cy="210" rx="80" ry="6" fill="#000" opacity=".5"/>
+  <path d="M40 120 C40 40 180 40 180 120" fill="none" stroke="#120809" stroke-width="16" stroke-linecap="round"/>
+  <path d="M40 120 C40 40 180 40 180 120" fill="none" stroke="url(#gAlu)" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <path d="M52 64 C80 52 140 52 168 64" fill="none" stroke="#6e3d27" stroke-width="10" stroke-linecap="round"/>
+  <rect x="18" y="110" width="50" height="86" rx="25" fill="#16090c"/><rect x="24" y="116" width="40" height="74" rx="20" fill="url(#gAlu)"/><rect x="32" y="126" width="24" height="54" rx="12" fill="#2a1914"/>
+  <rect x="152" y="110" width="50" height="86" rx="25" fill="#16090c"/><rect x="156" y="116" width="40" height="74" rx="20" fill="url(#gAlu)"/><rect x="164" y="126" width="24" height="54" rx="12" fill="#2a1914"/>
+  <path d="M28 128 v50" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+</symbol>
+
+<!-- dac / streamer 300 x 110 -->
+<symbol id="dac" viewBox="0 0 300 110">
+  <ellipse cx="150" cy="102" rx="140" ry="5" fill="#000" opacity=".5"/>
+  <rect x="10" y="28" width="280" height="66" rx="6" fill="#1b1416"/>
+  <rect x="10" y="28" width="280" height="66" rx="6" fill="url(#gTop)" opacity=".6"/>
+  <path d="M10 34h280" stroke="#d9b872" stroke-opacity=".5"/>
+  <rect x="104" y="48" width="92" height="26" rx="3" fill="#06080a"/>
+  <text x="150" y="66" text-anchor="middle" font-family="Manrope,sans-serif" font-size="11" fill="#d9b872">352.8 kHz</text>
+  <circle cx="250" cy="61" r="14" fill="url(#gAlu)"/><circle cx="40" cy="61" r="4" fill="#d9b872"/>
+  <rect x="20" y="94" width="18" height="6" rx="2" fill="#0a0708"/><rect x="262" y="94" width="18" height="6" rx="2" fill="#0a0708"/>
+</symbol>
+
+<!-- room / acoustic panel 260 x 200 -->
+<symbol id="room" viewBox="0 0 260 200">
+  <path d="M0 150h260v50H0z" fill="#2a1410"/>
+  <path d="M0 150h260" stroke="#d9b872" stroke-opacity=".3"/>
+  <g fill="#3d1d24">
+  <rect x="30" y="20" width="16" height="120" rx="2"/><rect x="52" y="20" width="16" height="120" rx="2" fill="#4a242c"/><rect x="74" y="20" width="16" height="120" rx="2"/><rect x="96" y="20" width="16" height="120" rx="2" fill="#4a242c"/>
+  <rect x="148" y="20" width="16" height="120" rx="2"/><rect x="170" y="20" width="16" height="120" rx="2" fill="#4a242c"/><rect x="192" y="20" width="16" height="120" rx="2"/><rect x="214" y="20" width="16" height="120" rx="2" fill="#4a242c"/>
+  </g>
+  <path d="M130 10v170" stroke="#d9b872" stroke-opacity=".5" stroke-dasharray="3 6"/>
+  <ellipse cx="130" cy="176" rx="60" ry="8" fill="#000" opacity=".4"/>
+  <path d="M95 176c10-30 60-30 70 0" fill="#6e3d27"/>
+</symbol>
+
+<!-- interconnect cable 300 x 160 -->
+<symbol id="cbl" viewBox="0 0 300 160">
+  <ellipse cx="150" cy="150" rx="130" ry="6" fill="#000" opacity=".35"/>
+  <path d="M40 60 C 90 150, 140 10, 190 90 S 250 120, 262 70" fill="none" stroke="#141012" stroke-width="16" stroke-linecap="round"/>
+  <path d="M40 60 C 90 150, 140 10, 190 90 S 250 120, 262 70" fill="none" stroke="#5b2c2a" stroke-width="11" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <path d="M40 57 C 90 147, 140 7, 190 87 S 250 117, 262 67" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(14 44) rotate(-20)"><rect x="0" y="0" width="40" height="22" rx="4" fill="url(#gAlu)"/><rect x="-14" y="7" width="16" height="8" rx="2" fill="#c9a865"/><rect x="8" y="0" width="4" height="22" fill="#000" opacity=".2"/></g>
+  <g transform="translate(250 50) rotate(-60)"><rect x="0" y="0" width="40" height="22" rx="4" fill="url(#gAlu)"/><rect x="38" y="7" width="16" height="8" rx="2" fill="#c9a865"/><rect x="28" y="0" width="4" height="22" fill="#000" opacity=".2"/></g>
+</symbol>
+</defs>
+</svg>

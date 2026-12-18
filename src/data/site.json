@@ -1,0 +1,187 @@
+{
+ "_note": "Social accounts: fill in each url once the account exists. Empty url = shown as 'coming soon'.",
+ "social": [
+  {
+   "id": "facebook",
+   "name": "Facebook",
+   "url": ""
+  },
+  {
+   "id": "x",
+   "name": "X",
+   "url": ""
+  },
+  {
+   "id": "instagram",
+   "name": "Instagram",
+   "url": ""
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube",
+   "url": ""
+  }
+ ],
+ "months": [
+  {
+   "m": 1,
+   "title": "The Danish touch",
+   "houses": [
+    "gryphon",
+    "vitus-audio"
+   ],
+   "dek": "Class A heat and Scandinavian restraint.",
+   "vi_title": "Dấu ấn Đan Mạch",
+   "vi_dek": "Hơi ấm class A và sự tiết chế Bắc Âu."
+  },
+  {
+   "m": 2,
+   "title": "The horn revival",
+   "houses": [
+    "avantgarde",
+    "kharma",
+    "gobel"
+   ],
+   "dek": "Loudspeakers that need only a few watts, and loudspeakers that defy the box.",
+   "vi_title": "Loa kèn hồi sinh",
+   "vi_dek": "Những cặp loa chỉ cần vài watt, và những cặp loa thách thức cái thùng."
+  },
+  {
+   "m": 3,
+   "title": "Digital without chips",
+   "houses": [
+    "dcs",
+    "msb-technology",
+    "wadax"
+   ],
+   "dek": "Three houses that wrote their own converters.",
+   "vi_title": "Âm thanh số không cần chip",
+   "vi_dek": "Ba nhà tự viết bộ giải mã của riêng mình."
+  },
+  {
+   "m": 4,
+   "title": "American power",
+   "houses": [
+    "dan-dagostino",
+    "boulder",
+    "wilson-audio"
+   ],
+   "dek": "Scale, current and the sound of a live orchestra.",
+   "vi_title": "Sức mạnh Mỹ",
+   "vi_dek": "Tầm vóc, dòng điện và âm thanh của một dàn nhạc sống."
+  },
+  {
+   "m": 5,
+   "title": "The analogue summit",
+   "houses": [
+    "techdas",
+    "kronos-audio"
+   ],
+   "dek": "Air bearings, vacuum hold-down and counter-rotating platters.",
+   "vi_title": "Đỉnh cao analog",
+   "vi_dek": "Ổ trục khí, hút chân không và mâm quay ngược chiều."
+  },
+  {
+   "m": 6,
+   "title": "Metal and silence",
+   "houses": [
+    "magico",
+    "yg-acoustics",
+    "rockport"
+   ],
+   "dek": "Loudspeakers machined to vanish.",
+   "vi_title": "Kim loại và tĩnh lặng",
+   "vi_dek": "Những cặp loa được gia công để biến mất."
+  },
+  {
+   "m": 7,
+   "title": "The invisible components",
+   "houses": [
+    "nordost",
+    "siltech",
+    "shunyata"
+   ],
+   "dek": "Wire and power, weighed honestly.",
+   "vi_title": "Những thiết bị vô hình",
+   "vi_dek": "Dây dẫn và nguồn điện, được cân nhắc trung thực."
+  },
+  {
+   "m": 8,
+   "title": "Germany in sound",
+   "houses": [
+    "mbl",
+    "avantgarde",
+    "gobel"
+   ],
+   "dek": "Omnidirectional, horn and bending-wave: three German answers.",
+   "vi_title": "Nước Đức trong âm thanh",
+   "vi_dek": "Đa hướng, loa kèn và sóng uốn: ba câu trả lời của người Đức."
+  },
+  {
+   "m": 9,
+   "title": "Measure or listen",
+   "houses": [
+    "ch-precision",
+    "dartzeel",
+    "soulution"
+   ],
+   "dek": "The two creeds that divide the summit.",
+   "piece": "measure-or-listen",
+   "vi_title": "Đo hay nghe",
+   "vi_dek": "Hai tín điều chia đôi đỉnh cao."
+  },
+  {
+   "m": 10,
+   "title": "Made to last a lifetime",
+   "houses": [
+    "fm-acoustics",
+    "nagra",
+    "goldmund"
+   ],
+   "dek": "Swiss houses that build for decades, not seasons.",
+   "vi_title": "Làm để dùng cả đời",
+   "vi_dek": "Những nhà Thụy Sĩ làm cho hàng chục năm, không phải từng mùa."
+  },
+  {
+   "m": 11,
+   "title": "Rare houses",
+   "houses": [
+    "stenheim",
+    "wadax",
+    "vitus-audio",
+    "gobel"
+   ],
+   "dek": "Names whispered on forums, seldom heard in shops.",
+   "vi_title": "Những nhà hiếm",
+   "vi_dek": "Những cái tên được thì thầm trên diễn đàn, hiếm khi nghe trong cửa hàng."
+  },
+  {
+   "m": 12,
+   "title": "The Swiss school",
+   "houses": [
+    "dartzeel",
+    "ch-precision",
+    "soulution",
+    "fm-acoustics",
+    "goldmund",
+    "nagra"
+   ],
+   "dek": "Six houses, one small country, and an obsession with the perfect signal.",
+   "piece": "the-swiss-school",
+   "vi_title": "Trường phái Thụy Sĩ",
+   "vi_dek": "Sáu nhà, một đất nước nhỏ, và nỗi ám ảnh về tín hiệu hoàn hảo."
+  }
+ ],
+ "editions": [
+  {
+   "lang": "en",
+   "name": "English",
+   "url": "https://reveal-magazine.pages.dev/"
+  },
+  {
+   "lang": "vi",
+   "name": "Tiếng Việt",
+   "url": "https://vi.reveal-magazine.pages.dev/"
+  }
+ ]
+}

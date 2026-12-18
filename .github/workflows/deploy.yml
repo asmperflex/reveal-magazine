@@ -1,0 +1,88 @@
+name: Build & deploy (Cloudflare Pages)
+
+# Every push builds both editions and checks internal links.
+# Pushes to main (or a manual run) also deploy:
+#   English    -> https://reveal-magazine.pages.dev      (production)
+#   Vietnamese -> https://vi.reveal-magazine.pages.dev   (branch alias "vi")
+# and tag the commit release-YYYY-MM-DD-HHMM so every published version is kept.
+# Cloudflare also keeps each deployment and allows instant rollback in the dashboard.
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
+  PAGES_PROJECT: reveal-magazine
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run build:all
+      - name: QA - internal links (EN)
+        run: python3 tools/linkcheck.py dist
+      - name: QA - internal links (VI)
+        run: python3 tools/linkcheck.py dist-vi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: |
+            dist
+            dist-vi
+          retention-days: 30
+
+  deploy:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    environment:
+      name: production
+      url: https://reveal-magazine.pages.dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+      - name: Check token secret
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::Missing secret CLOUDFLARE_API_TOKEN (Settings > Secrets and variables > Actions)."; exit 1
+          fi
+      - name: Create Pages project if missing
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4 pages project create "$PAGES_PROJECT" --production-branch main || echo "Project exists (or could not be created); continuing."
+      - name: Deploy English (production)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4 pages deploy dist --project-name "$PAGES_PROJECT" --branch main --commit-hash "$GITHUB_SHA" --commit-dirty=true
+      - name: Deploy Vietnamese (vi alias)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes wrangler@4 pages deploy dist-vi --project-name "$PAGES_PROJECT" --branch vi --commit-hash "$GITHUB_SHA" --commit-dirty=true
+      - name: Tag this release
+        run: |
+          TAG="release-$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d-%H%M)"
+          git tag "$TAG" "$GITHUB_SHA"
+          git push origin "$TAG"
+          echo "Tagged $TAG" >> "$GITHUB_STEP_SUMMARY"

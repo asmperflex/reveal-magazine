@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tr } from '../../lib';
+---
+<Base title={tr('Search')} description="Search every review, comparison and essay in Reveal, the hi-end and ultra hi-end review magazine.">
+  <section>
+    <div class="wrap" style="padding-block:40px 8px">
+      <div class="rise"><span class="kick">{tr('Search the journal')}</span><h1>{tr('What would you like to hear about?')}</h1></div>
+      <form class="sbox" role="search" id="sf" action="/search/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" name="q" type="search" aria-label={tr('Search')} placeholder={tr('A brand, a model, a feeling…')} autocomplete="off" enterkeyhint="search"></form>
+      <div class="sugg chips" id="sugg"><span>{tr('Try')}</span><button type="button">Wilson</button><button type="button">beryllium</button><button type="button">turntable</button><button type="button">amplifier</button><button type="button">room</button></div>
+    </div>
+  </section>
+  <section class="band" style="padding-top:24px">
+    <div class="wrap">
+      <p id="rc" role="status">{tr('Loading the journal…')}</p>
+      <ul class="res" id="res"></ul>
+    </div>
+  </section>
+</Base>
+<script>
+  const T = new Proxy((window as any).__T || {}, { get: (o, k: string) => o[k] ?? k });
+  type Row = { t: string; x: string; u: string; a: string; k: string; c: string; s: string };
+  const esc = (t: string) => t.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const q = document.getElementById('q') as HTMLInputElement;
+  const res = document.getElementById('res')!;
+  const rc = document.getElementById('rc')!;
+  let rows: Row[] = [];
+  const hi = (text: string, w?: string) => {
+    const e = esc(text);
+    if (!w) return e;
+    const r = new RegExp('(' + esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+    return e.replace(r, '<mark>$1</mark>');
+  };
+  const draw = () => {
+    const raw = q.value.trim();
+    const words = raw.toLowerCase().split(/\s+/).filter(Boolean);
+    const list = words.length ? rows.filter((r) => { const h = (r.t + ' ' + r.x + ' ' + r.c + ' ' + r.k + ' ' + r.s).toLowerCase(); return words.every((w) => h.includes(w)); }) : rows.slice(0, 8);
+    rc.textContent = words.length ? (list.length ? `${list.length} ${list.length === 1 ? T['result'] : T['results']} ${T['for']} “${raw}”` : '') : T['Latest pieces'];
+    res.innerHTML = list.length
+      ? list.map((r) => `<li><a href="${esc(r.u)}">${r.i ? `<div class="stage ph fit-${r.f}${r.w ? ' white' : ' graphite'}"><img src="${esc(r.i)}" alt="" loading="lazy" width="240" height="240"></div>` : `<div class="stage plate"><div class="np" aria-hidden="true"><small>${esc(r.p1)}</small><b>${esc(r.p2)}</b></div></div>`}<div><span class="k">${esc(r.k)} · ${esc(r.c)}</span><h3>${hi(r.t, words[0])}</h3><p>${hi(r.x, words[0])}</p></div></a></li>`).join('')
+      : `<li class="empty"><h3>${T['No match for']} “${esc(raw)}”</h3><p>${T['Try a brand, a component or a quality, such as “tube” or “neutral”.']}</p></li>`;
+    const u = new URL(location.href);
+    raw ? u.searchParams.set('q', raw) : u.searchParams.delete('q');
+    history.replaceState(null, '', u);
+  };
+  q.value = new URLSearchParams(location.search).get('q') ?? '';
+  q.addEventListener('input', draw);
+  document.getElementById('sf')!.addEventListener('submit', (e) => { e.preventDefault(); q.blur(); });
+  document.getElementById('sugg')!.addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest('button'); if (!b) return; q.value = b.textContent ?? ''; draw(); q.focus(); });
+  fetch('/search-index.json').then((r) => r.json()).then((d: Row[]) => { rows = d; draw(); }).catch(() => { rc.textContent = T['Search is unavailable right now.']; });
+  if (!q.value) q.focus({ preventScroll: true });
+</script>

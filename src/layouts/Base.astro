@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_NAME, TAGLINE, LANG } from '../lib';
+import { clientTable } from '../i18n';
+import site from '../data/site.json';
+interface Props { title: string; description: string; cat?: string; masthead?: boolean; type?: 'website' | 'article'; jsonld?: object; progress?: boolean }
+const { title, description, cat, masthead = false, type = 'website', jsonld, progress } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · ${SITE_NAME}`;
+---
+<!DOCTYPE html>
+<html lang={LANG}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{full}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<meta name="theme-color" content="#f5f4f1">
+<meta property="og:site_name" content={SITE_NAME}>
+<meta property="og:type" content={type}>
+<meta property="og:title" content={full}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="sitemap" href="/sitemap-index.xml">
+<link rel="alternate" type="application/rss+xml" title="Reveal" href="/rss.xml">
+{site.editions.map((e) => <link rel="alternate" hreflang={e.lang} href={new URL(Astro.url.pathname, e.url).href} />)}
+<script is:inline set:html={`window.__T=${JSON.stringify(clientTable())}`} />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+</head>
+<body>
+{progress && <div id="bar" aria-hidden="true"></div>}
+<a href="#main" class="skip">Skip to content</a>
+<Header cat={cat} masthead={masthead} />
+<main id="main"><slot /></main>
+<Footer />
+<script>
+  const run = () => {
+    document.querySelectorAll<HTMLElement>('i[data-w]').forEach((i) => (i.style.width = i.dataset.w + '%'));
+    document.querySelectorAll<SVGCircleElement>('circle[data-score]').forEach((c) => (c.style.strokeDashoffset = String(264 * (1 - Number(c.dataset.score) / 5))));
+  };
+  requestAnimationFrame(() => requestAnimationFrame(run));
+  // Reveal on scroll: sections, cards and figures surface gently as they enter the view.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const els = Array.from(document.querySelectorAll<HTMLElement>('.sh, .card, .vs figure, .secs a, .steps > div, .floors, .news > div, .brands li, .cmp article, .brief li, .pc, .verdict, .creeds a, .tiers li, .houses a, .day'));
+    els.forEach((el) => { const i = el.parentElement ? Array.from(el.parentElement.children).indexOf(el) : 0; el.style.setProperty('--d', Math.min(i, 6) * 0.08 + 's'); el.classList.add('rv'); });
+    document.documentElement.classList.add('js');
+    let pending = els, ticking = false;
+    const check = () => { ticking = false; const h = innerHeight * 0.94; pending = pending.filter((el) => { const r = el.getBoundingClientRect(); if (r.top < h) { el.classList.add('in'); return false; } return true; }); if (!pending.length) { removeEventListener('scroll', on); removeEventListener('resize', on); clearInterval(iv); } };
+    const on = () => { if (!ticking) { ticking = true; setTimeout(check, 60); } };
+    addEventListener('scroll', on, { passive: true }); addEventListener('resize', on); addEventListener('load', on);
+    // Safety net: even if scroll events are missed (jump links, restored scroll), nothing stays hidden.
+    const iv = setInterval(check, 700); check();
+  }
+  // A soft spotlight follows the pointer across dark stages.
+  document.querySelectorAll<HTMLElement>('.stage.graphite').forEach((st) => {
+    st.addEventListener('pointermove', (ev) => { const r = st.getBoundingClientRect(); st.style.setProperty('--mx', ((ev.clientX - r.left) / r.width) * 100 + '%'); st.style.setProperty('--my', ((ev.clientY - r.top) / r.height) * 100 + '%'); });
+    st.addEventListener('pointerleave', () => { st.style.removeProperty('--mx'); st.style.removeProperty('--my'); });
+  });
+  const bar = document.getElementById('bar');
+  if (bar) addEventListener('scroll', () => { const d = document.documentElement; bar.style.width = (d.scrollTop / (d.scrollHeight - d.clientHeight)) * 100 + '%'; }, { passive: true });
+</script>
+</body>
+</html>

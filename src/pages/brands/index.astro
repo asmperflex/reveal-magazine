@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { tr } from '../../lib';
+const all = (await getCollection('brands')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const groups = [
+  { k: tr('The summit'), h: tr('Ultra high-end houses'), list: all.filter((b) => b.data.tier === 'ultra') },
+  { k: tr('The foothills'), h: tr('High-end houses'), list: all.filter((b) => b.data.tier !== 'ultra') },
+];
+const arts = await getCollection('articles');
+const count = (id: string) => arts.filter((e) => e.data.brand === id || e.data.products?.some((p) => p.brand === id) || e.data.houses?.includes(id)).length;
+---
+<Base title={tr('Brands & philosophies')} description="The philosophies of the high-end and ultra high-end audio makers we cover, from loudspeakers and amplification to digital and analogue sources." cat="brands">
+  <section class="wrap">
+    <div class="crumbs"><a href="/">{tr('Home')}</a> / {tr('Brands')}</div>
+    <div class="lhead" style="grid-template-columns:minmax(0,1fr)">
+      <div class="rise"><span class="kick">{tr('The makers')}</span><h1>{tr('Brands & philosophies')}</h1><p class="dek" style="max-width:44ch;margin:16px 0 0">{tr('Few names, many masterpieces. Every house we cover, the belief that shapes its sound, and everything we have written about it.')}</p></div>
+    </div>
+  </section>
+  <section class="band" style="padding-top:8px">
+    <div class="wrap">
+      {groups.map((g) => (<div class="bgroup">
+      <div class="sh"><div><span class="kick">{g.k}</span><h2>{g.h}</h2></div></div>
+      <ul class="brands">
+        {g.list.map((b) => { const n = count(b.id); return (
+          <li><a href={`/brands/${b.id}/`}>
+            <span class="bn">{b.data.name}</span>
+            <span class="bo">{b.data.origin}{b.data.founded && ` · ${tr('since')} ${b.data.founded}`}</span>
+            <span class="bcr">“{b.data.creed}”</span>
+            <span class="bc">{n ? `${n} ${n === 1 ? tr('piece') : tr('pieces')}` : tr('Coverage begins soon')}</span>
+          </a></li>); })}
+      </ul></div>))}
+    </div>
+  </section>
+</Base>

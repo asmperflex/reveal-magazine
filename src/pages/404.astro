@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import { tr } from '../lib';
+---
+<Base title={tr('Page not found')} description={tr('This page has gone quiet')}>
+  <section><div class="wrap rise" style="padding-block:80px"><span class="kick">404</span><h1>{tr('This page has gone quiet')}</h1><p class="dek" style="margin:16px 0 28px">{tr('The music you were looking for has moved, or never played here.')}</p><div class="cta"><a class="btn" href="/">{tr('Return to the journal')}</a><a class="btn ghost" href="/search/">{tr('Search')}</a></div></div></section>
+</Base>

@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import Stage from '../../components/Stage.astro';
+import { CATS, tierFirst, pic, tr, type Cat } from '../../lib';
+export function getStaticPaths() { return Object.keys(CATS).map((category) => ({ params: { category } })); }
+const cat = Astro.params.category as Cat;
+const c = CATS[cat];
+const list = (await getCollection('articles', (e) => e.data.category === cat)).sort(tierFirst);
+const hp = list.map((e) => pic(e.data)).find(Boolean);
+---
+<Base title={c.name} description={`${c.name}: ${c.dek}`} cat={cat}>
+  <section class="wrap">
+    <div class="crumbs"><a href="/">{tr('Home')}</a> / {c.name}</div>
+    <div class="lhead" style={hp ? undefined : 'grid-template-columns:minmax(0,1fr)'}>
+      <div class="rise"><span class="kick">{c.main ? tr('Section') : tr('Occasional notes')}</span><h1>{c.name}</h1><p class="dek" style="max-width:36ch;margin:16px 0 0">{c.dek}</p></div>
+      {hp && <Stage img={hp} eager sizes="(max-width: 820px) 100vw, 45vw" />}
+    </div>
+  </section>
+  <section class="band" style="padding-top:8px">
+    <div class="wrap">
+      <div class="ctrl">
+        <div class="chips" id="cType" role="group" aria-label={tr('Filter by kind')}>
+          <button type="button" data-t="all" aria-pressed="true">{tr('Everything')}</button><button type="button" data-t="review" aria-pressed="false">{tr('Reviews')}</button><button type="button" data-t="compare" aria-pressed="false">{tr('Head to head')}</button><button type="button" data-t="essay" aria-pressed="false">{tr('Essays')}</button>
+        </div>
+        <label class="sel" for="cSort">{tr('Order by')} <select id="cSort"><option value="date">{tr('Newest first')}</option><option value="score">{tr('Highest consensus')}</option><option value="price">{tr('Price, highest first')}</option></select></label>
+      </div>
+      <p id="cCount" class="meta" style="margin:0 0 22px" data-name={c.name}>{list.length} {list.length === 1 ? tr('piece') : tr('pieces')} {tr('in')} {c.name}</p>
+      <div class="grid" id="cGrid">{list.map((e) => <Card e={e} />)}<div class="empty" id="cEmpty" hidden><h3>{tr('Nothing here yet')}</h3><p>{tr('New pieces for this section arrive each morning.')}</p></div></div>
+      <p class="sample" style="margin-top:24px">{tr('Sample listing for layout review. Consensus scores are placeholders; prices are published list prices.')}</p>
+    </div>
+  </section>
+</Base>
+<script>
+  const T = new Proxy((window as any).__T || {}, { get: (o, k: string) => o[k] ?? k });
+  const grid = document.getElementById('cGrid')!;
+  const sel = document.getElementById('cSort') as HTMLSelectElement;
+  const count = document.getElementById('cCount')!;
+  const empty = document.getElementById('cEmpty')!;
+  const chips = document.getElementById('cType')!;
+  let kind = 'all';
+  const draw = () => {
+    const cards = [...grid.querySelectorAll<HTMLElement>('.card')];
+    const key = sel.value;
+    cards.sort((a, b) => Number(b.dataset[key]) - Number(a.dataset[key])).forEach((c) => grid.insertBefore(c, empty));
+    let n = 0;
+    cards.forEach((c) => { const show = kind === 'all' || c.dataset.kind === kind; c.hidden = !show; if (show) n++; });
+    empty.hidden = n > 0;
+    count.textContent = `${n} ${n === 1 ? T['piece'] : T['pieces']} ${T['in']} ${count.dataset.name}`;
+  };
+  chips.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button');
+    if (!b) return;
+    kind = b.dataset.t!;
+    chips.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    draw();
+  });
+  sel.addEventListener('change', draw);
+</script>

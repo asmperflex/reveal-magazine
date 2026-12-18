@@ -1,0 +1,24 @@
+---
+import Glyph from './Glyph.astro';
+import { tr } from '../lib';
+interface Props { href: string; title: string }
+const { href, title } = Astro.props;
+const u = encodeURIComponent(href), t = encodeURIComponent(title);
+const items = [
+  ['facebook', 'Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`],
+  ['x', 'X', `https://x.com/intent/post?url=${u}&text=${t}`],
+  ['linkedin', 'LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+  ['whatsapp', 'WhatsApp', `https://wa.me/?text=${t}%20${u}`],
+  ['mail', 'Email', `mailto:?subject=${t}&body=${u}`],
+];
+---
+<div class="share" aria-label={tr('Share this piece')}>
+  <span>{tr('Share')}</span>
+  {items.map(([id, name, h]) => <a href={h} target="_blank" rel="noopener nofollow" aria-label={`Share on ${name}`} title={name}><Glyph id={id} /></a>)}
+  <button type="button" class="copy" data-href={href} aria-label={tr('Copy link')} title={tr('Copy link')}><Glyph id="link" /></button>
+</div>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.share .copy').forEach((b) => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.href || location.href); b.classList.add('done'); b.title = ((window as any).__T || {})['Copied'] ?? 'Copied'; setTimeout(() => b.classList.remove('done'), 1600); } catch { /* clipboard unavailable */ }
+  }));
+</script>
