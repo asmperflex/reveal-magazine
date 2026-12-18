@@ -15,8 +15,8 @@ readMinutes: 7
 score: 4.7
 scoreLabel: "Chuẩn mực"
 scoreNote: "Được ngưỡng mộ vì hình ảnh vững, âm sắc tinh khiết và sức nặng dải trầm. Trọn bộ đắt và phức tạp."
-price: "46.500 USD (DAC)"
-priceUsd: 46500
+price: "48.800 USD (DAC, 2026)"
+priceUsd: 48800
 type: "Bộ giải mã D/A"
 typeNote: "một phần của bộ Vivaldi bốn khối"
 specs: [["Kiến trúc", "Ring DAC Apex"], ["Vai trò", "bộ giải mã D/A trong hệ thống Vivaldi"]]

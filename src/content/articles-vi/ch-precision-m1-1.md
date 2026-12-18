@@ -15,8 +15,8 @@ readMinutes: 8
 score: 4.7
 scoreLabel: "Chuẩn mực"
 scoreNote: "Được tôn sùng vì độ kiểm soát, độ tĩnh và tính linh hoạt. Một số người thấy nó chính xác hơn lãng mạn; chính sự linh hoạt cho phép chủ nhân chỉnh lại cán cân ấy."
-price: "54.000 USD bản stereo / 104.000 USD cặp mono"
-priceUsd: 104000
+price: "57.000 USD bản stereo / 110.000 USD cặp mono (2026)"
+priceUsd: 110000
 type: "Ampli công suất"
 typeNote: "stereo, bridge hoặc mono"
 specs: [["Công suất", "350 W mỗi kênh ở 4 Ω"], ["Mono, 8 Ω", "200 W theo công bố"], ["Mono, 2 Ω", "600 W theo công bố"], ["Hồi tiếp", "từ chỉ cục bộ tới 100% tổng, bước 10%"], ["Tụ lọc", "khoảng 240.000 µF mỗi ampli (mono)"], ["Điều khiển", "Ethernet và ứng dụng, hoặc mặt trước"]]
