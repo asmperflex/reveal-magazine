@@ -1,0 +1,56 @@
+name: Publish daily edition (09:00 VN)
+
+# Merges every open daily-edition pull request labelled board-approved (and not hold),
+# tags the edition (edition-YYYY-MM-DD) so every published version is kept,
+# then starts deploy.yml on main (a merge made by the workflow token does not trigger push workflows by itself).
+# A pull request labelled needs-human waits: a person reads it, then adds board-approved
+# and runs this workflow by hand (Actions > Publish daily edition > Run workflow), or waits for tomorrow 09:00.
+
+on:
+  schedule:
+    - cron: '0 2 * * *'   # 09:00 Vietnam time
+  workflow_dispatch:
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge approved editions
+        run: |
+          MERGED=0
+          for N in $(gh pr list --label daily-edition --label board-approved --state open --json number,labels \
+                     -q '.[] | select([.labels[].name] | index("hold") | not) | .number' | sort -n); do
+            if gh pr merge "$N" --squash --delete-branch --subject "$(gh pr view "$N" --json title -q .title)"; then
+              MERGED=$((MERGED+1)); echo "Published PR #$N" >> "$GITHUB_STEP_SUMMARY"
+            else
+              gh pr edit "$N" --add-label needs-human
+              gh pr comment "$N" --body "Không tự merge được (có thể xung đột). Cần người xem."
+            fi
+          done
+          echo "MERGED=$MERGED" >> "$GITHUB_ENV"
+          [ "$MERGED" = 0 ] && echo "No approved edition to publish." >> "$GITHUB_STEP_SUMMARY"; true
+      - name: Tag the edition
+        if: env.MERGED != '0'
+        run: |
+          git fetch origin main && git checkout -q origin/main
+          TAG="edition-$(TZ=Asia/Ho_Chi_Minh date +%F)"
+          git rev-parse -q --verify "refs/tags/$TAG" >/dev/null && TAG="$TAG-$(date +%H%M)"
+          git tag "$TAG" && git push origin "$TAG"
+      - name: Deploy
+        if: env.MERGED != '0'
+        run: gh workflow run deploy.yml --ref main

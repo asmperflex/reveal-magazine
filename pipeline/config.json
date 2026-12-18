@@ -1,0 +1,160 @@
+{
+  "_note": "Daily edition settings. Edit here; no code change needed. Times are Vietnam time (UTC+7).",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "draft_time": "05:00",
+  "publish_time": "09:00",
+  "words": [
+    600,
+    900
+  ],
+  "writer_model": "claude-opus-5-5",
+  "reviewer_model": "claude-opus-5-5",
+  "translator_model": "deepseek-chat",
+  "max_review_rounds": 2,
+  "languages": [
+    "vi"
+  ],
+  "price_floor_usd": {
+    "loudspeakers": 10000,
+    "amplification": 5000,
+    "digital": 3000,
+    "analogue": 3000,
+    "cables": 1000,
+    "rooms": 1000,
+    "headphones": 1500
+  },
+  "slots": [
+    {
+      "category": "loudspeakers",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "amplification",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "digital",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "analogue",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "cables",
+      "kinds": [
+        "essay",
+        "review"
+      ]
+    },
+    {
+      "category": "rooms",
+      "kinds": [
+        "essay"
+      ],
+      "sunday": "headphones"
+    }
+  ],
+  "photos": {
+    "_note": "Manufacturer press photos only (never forum photos). Article photo = brand match first, then the category pool.",
+    "by_brand": {
+      "magico": [
+        "magico-m9-front.jpg",
+        "magico-m9-side.jpg",
+        "magico-m9-carbon.jpg"
+      ],
+      "wilson-audio": [
+        "wilson-wamm-room.jpg",
+        "wilson-wamm-quartz.jpg"
+      ],
+      "kharma": [
+        "kharma-ev2d.png"
+      ],
+      "ch-precision": [
+        "ch-m11-front.jpg",
+        "ch-m11-pair.jpg",
+        "ch-m11-mono-stack.jpg"
+      ],
+      "dartzeel": [
+        "dartzeel-nhb468-front.png",
+        "dartzeel-nhb468-top.png",
+        "dartzeel-nhb468-pair.png"
+      ],
+      "dcs": [
+        "dcs-vivaldi-apex-dac.jpg",
+        "dcs-vivaldi-apex-inside.jpg",
+        "dcs-vivaldi-apex-board.jpg"
+      ],
+      "techdas": [
+        "techdas-afz.jpg",
+        "techdas-afz-platter.jpg",
+        "techdas-afz-display.jpg"
+      ],
+      "nordost": [
+        "nordost-odin2-detail.jpg",
+        "nordost-odin2-spades.jpg"
+      ],
+      "shunyata": [
+        "shunyata-everest-x-pair.jpg",
+        "shunyata-everest-x-badge.jpg"
+      ]
+    },
+    "by_category": {
+      "loudspeakers": [
+        "magico-m9-side.jpg",
+        "wilson-wamm-room.jpg",
+        "kharma-ev2d.png",
+        "magico-m9-carbon.jpg"
+      ],
+      "amplification": [
+        "ch-m11-mono-stack.jpg",
+        "dartzeel-nhb468-top.png",
+        "ch-m11-front.jpg"
+      ],
+      "digital": [
+        "dcs-vivaldi-apex-inside.jpg",
+        "dcs-vivaldi-apex-board.jpg"
+      ],
+      "analogue": [
+        "techdas-afz-platter.jpg",
+        "techdas-afz-display.jpg",
+        "techdas-afz.jpg"
+      ],
+      "cables": [
+        "nordost-odin2-detail.jpg",
+        "shunyata-everest-x-badge.jpg",
+        "nordost-odin2-spades.jpg"
+      ],
+      "rooms": [
+        "wilson-wamm-room.jpg",
+        "magico-m9-side.jpg"
+      ],
+      "headphones": [
+        "dcs-vivaldi-apex-dac.jpg"
+      ]
+    },
+    "credit_by_file_prefix": {
+      "magico": "Magico",
+      "wilson": "Wilson Audio",
+      "kharma": "Kharma",
+      "ch-": "CH Precision",
+      "dartzeel": "darTZeel",
+      "dcs": "dCS",
+      "techdas": "TechDAS",
+      "nordost": "Nordost",
+      "shunyata": "Shunyata Research"
+    }
+  }
+}

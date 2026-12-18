@@ -1,0 +1,42 @@
+"""Builds the daily pull request text (in Vietnamese, for the owner) and decides the gate.
+Prints the body to stdout; writes 'approved' or 'needs-human' to $GATE_FILE (default gate.txt, not committed)."""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from common import PIPE, STATE, load_json, today
+
+date = today()
+ed = load_json(os.path.join(PIPE, 'editions', f'{date}.json'), {'pieces': []})
+tr = load_json(os.path.join(STATE, 'last-translation.json'), {})
+qa = load_json('qa-shots/report.json', {'problems': ['visual QA did not run']})
+build_ok = os.environ.get('BUILD_OK') == '1'
+ok = [p for p in ed['pieces'] if p['status'] == 'approved']
+L = [f'## Số báo sáng {date}', '',
+     f'**{len(ok)}/{len(ed["pieces"])} bài** được tổ biên tập (Audiophile · Kiến trúc/QA · PM/CTO) duyệt. '
+     'Tự động đăng lúc **09:00** giờ Việt Nam nếu mọi cổng kiểm tra đều đạt. '
+     'Muốn giữ lại: gắn nhãn `hold` hoặc đóng PR này.', '', '| Chuyên mục | Bài | Loại | Số từ | Vòng duyệt | Kết quả |', '|---|---|---|---|---|---|']
+for p in ed['pieces']:
+    L.append(f"| {p['category']} | {p.get('title', '—')} | {p.get('kind', '')} | {p.get('words', '')} | {p.get('rounds', '')} | {p['status']} |")
+L += ['', '### Ý kiến tổ biên tập (vòng cuối)']
+for p in ed['pieces']:
+    last = (p.get('board') or [{}])[-1] or {}
+    if 'pm' in last:
+        L.append(f"- **{p['category']}**: Audiophile: {last['audiophile']['notes']} · Biên tập/QA: {last['editor']['notes']} · PM: {last['pm']['decision']}, {last['pm']['notes']}")
+    elif p.get('error'):
+        L.append(f"- **{p['category']}**: lỗi kỹ thuật: {p['error']}")
+    elif last.get('rules'):
+        L.append(f"- **{p['category']}**: không qua quy tắc tòa soạn: {'; '.join(last['rules'])}")
+L += ['', '### Bản dịch và kiểm tra hình thức từng ngôn ngữ']
+bad_tr = False
+for lang, res in tr.items():
+    for r in res:
+        mark = '✅' if r['status'] == 'ok' else '⚠️'
+        bad_tr |= r['status'] != 'ok'
+        L.append(f"- {mark} {lang} · {r['slug']}: {r['status']}" + (f" ({'; '.join(r.get('problems', []))})" if r.get('problems') else ''))
+L += ['', '### Kiểm thử giao diện (iPhone 390px và desktop 1280px, EN + VI)']
+L += [f'- ⚠️ {x}' for x in qa['problems']] or ['- ✅ Không tràn ngang, tiêu đề không quá 4 dòng, ảnh và font tải đủ, không lỗi script.']
+L += ['', 'Ảnh chụp màn hình: tab Actions của lần chạy này, mục *qa-shots*.', '',
+      f"- Build + kiểm tra link: {'✅' if build_ok else '❌'}"]
+gate = 'approved' if ok and build_ok and not bad_tr and not qa['problems'] else 'needs-human'
+L += [f"- Cổng tự động: **{'đạt, sẽ tự đăng 09:00' if gate == 'approved' else 'chưa đạt, cần người xem trước khi đăng'}**"]
+open(os.environ.get('GATE_FILE', 'gate.txt'), 'w').write(gate)
+print('\n'.join(L))

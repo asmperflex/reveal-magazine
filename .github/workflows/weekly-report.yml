@@ -1,0 +1,33 @@
+name: Weekly report (Monday 08:00 VN)
+
+# Traffic (Cloudflare Web Analytics) + affiliate + what was published, in Vietnamese,
+# posted as a GitHub issue labelled weekly-report (GitHub notifies the repository owner).
+
+on:
+  schedule:
+    - cron: '0 1 * * 1'   # Monday 08:00 Vietnam time
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
+      CF_WEB_ANALYTICS_SITE_TAG: ${{ vars.CF_WEB_ANALYTICS_SITE_TAG }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build report
+        run: python3 tools/daily/weekly_report.py > report.md
+      - name: Post as issue
+        run: |
+          gh label create weekly-report --color 1d76db --force >/dev/null 2>&1 || true
+          T="$(head -1 report.md | sed 's/^# //')"
+          gh issue create --title "$T" --body-file report.md --label weekly-report
+          cat report.md >> "$GITHUB_STEP_SUMMARY"

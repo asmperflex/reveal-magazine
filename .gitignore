@@ -2,3 +2,8 @@ node_modules/
 dist/
 .astro/
 dist-vi/
+qa-shots/
+gate.txt
+pr-body.md
+report.md
+__pycache__/

@@ -1,0 +1,120 @@
+name: Daily edition (draft 05:00 VN)
+
+# Every morning: gather news -> AI writes one piece per category -> editorial board reviews
+# -> DeepSeek translates the approved English -> format + visual QA per language -> pull request.
+# publish.yml merges the approved pull request at 09:00 Vietnam time and deploys.
+# Needs secrets ANTHROPIC_API_KEY (writer + board) and DEEPSEEK_API_KEY (translation). See docs/DAILY.md.
+
+on:
+  schedule:
+    - cron: '15 21 * * *'   # 04:15 Vietnam time, so the draft is ready around 05:00
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Edition date YYYY-MM-DD (empty = today, Vietnam time)'
+        required: false
+      slots:
+        description: 'Only these categories, comma-separated (empty = all six)'
+        required: false
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+      REVEAL_SLOTS: ${{ inputs.slots }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Edition date
+        run: |
+          D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=Asia/Ho_Chi_Minh date +%F)
+          echo "REVEAL_DATE=$D" >> "$GITHUB_ENV"
+          if git ls-remote --exit-code --heads origin "daily/$D" >/dev/null; then
+            echo "::warning::daily/$D already exists; this run will replace it."
+          fi
+      - name: Check keys
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ] && [ -z "$DEEPSEEK_API_KEY" ]; then
+            echo "::error::Add secret ANTHROPIC_API_KEY (and DEEPSEEK_API_KEY) in Settings > Secrets and variables > Actions."; exit 1
+          fi
+          [ -z "$ANTHROPIC_API_KEY" ] && echo "::warning::No ANTHROPIC_API_KEY: DeepSeek writes and reviews instead of Claude."
+          [ -z "$DEEPSEEK_API_KEY" ] && echo "::warning::No DEEPSEEK_API_KEY: translations are skipped; the PR will need a human."
+          true
+      - run: npm ci
+      - run: pip install --quiet anthropic
+      - name: 1. Gather press and forum items
+        run: python3 tools/daily/collect.py
+      - name: 2. Write + editorial board
+        run: python3 tools/daily/write.py
+      - name: 3. Translate approved English + format review
+        if: env.DEEPSEEK_API_KEY != ''
+        run: python3 tools/daily/translate.py
+      - name: 4. Build both editions + link check
+        id: build
+        continue-on-error: true
+        run: |
+          npm run build:all
+          python3 tools/linkcheck.py dist
+          python3 tools/linkcheck.py dist-vi
+      - name: 5. Visual QA (iPhone + desktop, every language)
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        run: |
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          node tools/daily/visual-check.mjs "pipeline/editions/$REVEAL_DATE.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qa-shots
+          path: qa-shots
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: 6. Open the pull request for the board's final look
+        env:
+          BUILD_OK: ${{ steps.build.outcome == 'success' && '1' || '0' }}
+        run: |
+          python3 tools/daily/pr_body.py > pr-body.md
+          GATE=$(cat gate.txt)
+          B="daily/$REVEAL_DATE"
+          git config user.name "Reveal editorial bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$B"
+          git add src/content/articles src/content/vi pipeline/inbox pipeline/editions pipeline/state/*.json
+          if git diff --cached --quiet; then echo "Nothing new today."; cat pr-body.md >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git commit -q -m "Daily edition $REVEAL_DATE"
+          git push -f origin "$B"
+          for L in "daily-edition:7a5c2e" "board-approved:1f6f43" "needs-human:b60205" "hold:5c5c5c"; do
+            gh label create "${L%%:*}" --color "${L##*:}" --force >/dev/null 2>&1 || true
+          done
+          N=$(gh pr list --head "$B" --state open --json number -q '.[0].number')
+          if [ -z "$N" ]; then
+            gh pr create --base main --head "$B" --title "Số báo sáng $REVEAL_DATE" --body-file pr-body.md --label daily-edition
+          else
+            gh pr edit "$N" --body-file pr-body.md
+          fi
+          gh pr edit "$B" --remove-label board-approved --remove-label needs-human >/dev/null 2>&1 || true
+          if [ "$GATE" = approved ]; then gh pr edit "$B" --add-label board-approved; else gh pr edit "$B" --add-label needs-human; fi
+          cat pr-body.md >> "$GITHUB_STEP_SUMMARY"
