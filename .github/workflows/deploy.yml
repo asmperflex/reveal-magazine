@@ -80,6 +80,13 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: npx --yes wrangler@4 pages deploy dist-vi --project-name "$PAGES_PROJECT" --branch vi --commit-hash "$GITHUB_SHA" --commit-dirty=true
+      - name: Smoke test live sites
+        run: |
+          for u in https://reveal-magazine.pages.dev/ https://reveal-magazine.pages.dev/compare/ https://reveal-magazine.pages.dev/search-index.json https://vi.reveal-magazine.pages.dev/; do
+            ok=; for i in 1 2 3 4 5 6; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "$u"); [ "$code" = 200 ] && ok=1 && break; sleep 10; done
+            echo "$u -> $code" | tee -a "$GITHUB_STEP_SUMMARY"; [ -n "$ok" ] || exit 1
+          done
       - name: Tag this release
         run: |
           TAG="release-$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d-%H%M)"
