@@ -27,16 +27,17 @@ cons: ["Output drops into 2 Ω loads", "Each monoblock weighs 70 kg"]
 rivals: "dartzeel-vs-ch-precision"
 sources: [{"label": "Stereophile specifications", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-specifications"}, {"label": "The Absolute Sound: 2022 Golden Ear", "url": "https://www.theabsolutesound.com/articles/2022-golden-ear-dartzeel-nhb-468-monoblock-amplifier/"}, {"label": "Hi-Fi News review", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}]
 image: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
+cover: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
 ---
 
 ## The verdict
 
-darTZeel amplifiers have always been about music before measurements, and the NHB-468 is the purest expression of that belief. Listeners describe tone colours of unusual richness and a presentation that feels alive rather than analysed.
+darTZeel amplifiers have always been about music before measurements, and the NHB-468 is the purest expression of that belief. Reviewers describe tone colours of unusual richness and a presentation that feels alive rather than analysed.
 
-## What listeners hear
+## What reviewers hear
 
-Voices gain body and breath; strings have rosin and wood. Several owners speak of listening longer and later into the night than ever before.
+Voices gain body and breath; strings have rosin and wood. More than one review describes listening longer and later into the night than intended.
 
 ## Where opinions part
 

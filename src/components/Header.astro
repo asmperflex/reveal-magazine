@@ -18,7 +18,7 @@ const six = (await getCollection('articles', (e) => !!pic(e.data))).sort(tierFir
 <nav class:list={['nav', !masthead && 'stuck']} id="nav" aria-label={tr('Sections')}>
   <div class="wrap">
     <a class="mini" href="/" aria-label={tr('Reveal, home')} tabindex={masthead ? -1 : undefined}>REVEAL</a>
-    <div class="links scroll">{MAIN.map(([k, c]) => <a href={`/${k}/`} aria-current={cat === k ? 'page' : undefined}>{c.name}</a>)}<a href="/compare/" aria-current={cat === 'compare' ? 'page' : undefined}>{tr('Compare')}</a><a href="/brands/" aria-current={cat === 'brands' ? 'page' : undefined}>{tr('Brands')}</a></div>
+    <div class="links scroll">{MAIN.map(([k, c]) => <a href={`/${k}/`} aria-current={cat === k ? 'page' : undefined}>{c.name}</a>)}<a href="/compare/" aria-current={cat === 'compare' ? 'page' : undefined}>{tr('Compare')}</a><a href="/brands/" aria-current={cat === 'brands' ? 'page' : undefined}>{tr('Brands')}</a><a href="/daily/" aria-current={cat === 'daily' ? 'page' : undefined}>{tr('Archive')}</a></div>
     <a class="icon" href="/search/" aria-label={tr('Search')}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></a>
   </div>
 </nav>

@@ -11,10 +11,12 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: VI ? './src/content/articles-vi' : './src/content/articles' }),
   schema: ({ image }) => z.object({
     image: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('contain'), tone: z.enum(['studio', 'graphite', 'white']).default('studio'), credit: z.string(), pos: z.string().optional() }).optional(),
+    // Home cover: a cut-out (transparent) photograph that floats on the graphite cover band. Only reviews with one rotate on the cover.
+    cover: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('contain'), tone: z.enum(['studio', 'graphite', 'white']).default('graphite'), credit: z.string(), pos: z.string().optional() }).optional(),
     thumb: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('cover'), tone: z.enum(['studio', 'graphite', 'white']).default('studio'), pos: z.string().optional() }).optional(),
     title: z.string(),
     seoTitle: z.string().optional(),
-    kind: z.enum(['review', 'compare', 'essay', 'philosophy', 'segment']),
+    kind: z.enum(['review', 'profile', 'compare', 'essay', 'philosophy', 'segment']),
     category: z.enum(['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones']),
     tier: z.enum(['ultra', 'high']).default('high'),
     stage: z.enum(['studio', 'graphite', 'rose']).default('studio'),
@@ -28,7 +30,7 @@ const articles = defineCollection({
     houses: z.array(z.string()).optional(),
     tiers: z.array(z.object({ name: z.string(), band: z.string(), examples: z.string(), gains: z.string(), slugs: z.array(z.string()).default([]) })).optional(),
     readMinutes: z.number().default(5),
-    sample: z.boolean().default(true),
+    sample: z.boolean().default(false),
     featured: z.boolean().default(false),
     // reviews
     brand: z.string().optional(),

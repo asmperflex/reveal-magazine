@@ -25,7 +25,7 @@ consensus: [["Tầm vóc", 97], ["Độ hội tụ", 94], ["Độ động", 95],
 pros: ["Hình ảnh hội tụ như ba chiều nhờ căn chỉnh micro giây", "Tầm vóc của phòng hòa nhạc", "Đồ sưu tầm: chỉ 70 cặp"]
 cons: ["Cần đại lý được Wilson đào tạo lắp đặt", "Cần phòng rất rộng"]
 sources: [{"label": "Stereophile: Wilson Audio’s ultimate loudspeaker", "url": "https://stereophile.com/content/wilson-audios-ultimate-loudspeaker-wamm-master-chronosonic"}]
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers in red, installed in a listening room", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers in red, installed in a listening room", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic in quartz finish", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 ---
 
@@ -33,6 +33,6 @@ thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audi
 
 WAMM Master Chronosonic là cặp loa cuối cùng Dave Wilson thiết kế, và nó như bản tóm tắt mọi điều ông tin tưởng. Các mô-đun phía trên có thể đặt chính xác đến mức âm thanh từ mỗi củ loa đến tai người nghe chỉ lệch nhau vài micro giây.
 
-## Người nghe nghe thấy gì
+## Giới phê bình nghe thấy gì
 
 Những người may mắn được nghe kể về một âm trường vững chắc đến kinh ngạc và một tầm vóc mà phòng nhỏ đơn giản là không chứa nổi.

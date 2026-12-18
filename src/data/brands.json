@@ -470,5 +470,19 @@
    "Research-led power products",
    "Medical and studio applications"
   ]
+ },
+ {
+  "id": "living-voice",
+  "name": "Living Voice",
+  "origin": "Long Eaton, England",
+  "dek": "English horn loudspeakers of near-mythical stature, built in fine woods and voiced by ear for the human voice.",
+  "tier": "ultra",
+  "creed": "The voice, above all.",
+  "philosophy": "Living Voice, led by Kevin Scott, builds high-efficiency loudspeakers whose summit is the Vox Olympian: a multi-horn system in hand-finished laminated woods, made to order and voiced for the truth of the human voice and the living presence of musicians.",
+  "hallmarks": [
+   "Multi-way horn systems",
+   "Very high sensitivity",
+   "Bespoke cabinetry in rare veneers"
+  ]
  }
 ]

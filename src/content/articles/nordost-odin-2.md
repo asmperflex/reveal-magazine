@@ -13,7 +13,7 @@ date: "2026-12-18"
 readMinutes: 6
 score: 4.6
 scoreLabel: "Reference"
-scoreNote: "Owners and reviewers describe speed, air and an uncannily low noise floor. Some systems find it lean, and the price asks for a system already at the summit."
+scoreNote: "Reviewers describe speed, air and an uncannily low noise floor. Some systems find it lean, and the price asks for a system already at the summit."
 price: "Price on application"
 type: "Loudspeaker cable"
 typeNote: "Supreme Reference range"
@@ -30,9 +30,9 @@ thumb: {"src": "../../assets/photos/nordost-odin2-detail.jpg", "alt": "Detail of
 
 ## The verdict
 
-Odin 2 is Nordost’s answer to a simple question: what would a loudspeaker cable sound like if it added nothing at all? Twenty-six silver-plated solid-core conductors run in a flat ribbon, each wrapped by Nordost’s Dual Mono-Filament so that it floats almost entirely in air. Reviewers and owners describe the result in the same words again and again: speed, silence and space.
+Odin 2 is Nordost’s answer to a simple question: what would a loudspeaker cable sound like if it added nothing at all? Twenty-six silver-plated solid-core conductors run in a flat ribbon, each wrapped by Nordost’s Dual Mono-Filament so that it floats almost entirely in air. Reviewers describe the result in the same words again and again: speed, silence and space.
 
-## What listeners hear
+## What reviewers hear
 
 Transients arrive with startling immediacy, and decays fade into a background so dark that small details step forward unbidden. Images are precise and the soundstage reaches well beyond the loudspeakers.
 

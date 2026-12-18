@@ -4,7 +4,7 @@ dek: "Bộ giải mã flagship của Cambridge, dựng lại quanh một Ring DA
 summary: "Ring DAC được làm lại sâu rộng mang đến nền nhiễu thấp hơn, bass nặng hơn và hình ảnh vững hơn cho flagship của dCS."
 scoreLabel: "Chuẩn mực"
 scoreNote: "Được ngưỡng mộ vì hình ảnh vững, âm sắc tinh khiết và sức nặng dải trầm. Trọn bộ đắt và phức tạp."
-price: "46.500 USD (DAC)"
+price: "48.800 USD (DAC, 2026)"
 type: "Bộ giải mã D/A"
 typeNote: "một phần của bộ Vivaldi bốn khối"
 specs: [["Kiến trúc", "Ring DAC Apex"], ["Vai trò", "bộ giải mã D/A trong hệ thống Vivaldi"]]

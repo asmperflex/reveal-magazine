@@ -26,6 +26,7 @@ pros: ["Độ động và tầm vóc ở cấp giao hưởng", "Bass xuống 18 
 cons: ["Cần hai ampli stereo hoặc bốn ampli mono", "Phân tần và bộ nguồn rời làm thêm thiết bị", "Nửa tấn mỗi chiếc: lắp đặt là cả một sự kiện"]
 sources: [{"label": "The Absolute Sound: Magico introduces the M9", "url": "https://www.theabsolutesound.com/articles/magico-introduces-new-flagship-loudspeaker-the-m9/"}, {"label": "What Hi-Fi?: the M9 at almost £1m", "url": "https://www.whathifi.com/news/magicos-ultra-high-end-m9-flagship-floorstanders-cost-almost-pound1m"}]
 image: {"src": "../../assets/photos/magico-m9-front.jpg", "alt": "Magico M9 loudspeaker in graphite, front three-quarter view", "fit": "cover", "tone": "graphite", "credit": "Magico"}
+cover: {"src": "../../assets/photos/magico-m9-cover.png", "alt": "Magico M9 loudspeaker in graphite, front three-quarter view", "fit": "contain", "tone": "graphite", "credit": "Magico"}
 thumb: {"src": "../../assets/photos/magico-m9-carbon.jpg", "alt": "Detail of the Magico M9 carbon and aluminium enclosure", "fit": "cover", "tone": "graphite"}
 ---
 
@@ -33,9 +34,9 @@ thumb: {"src": "../../assets/photos/magico-m9-carbon.jpg", "alt": "Detail of the
 
 M9 là câu trả lời của Magico cho câu hỏi: điều gì xảy ra khi không tiếc bất cứ thứ gì. Mỗi tháp loa cao hơn hai mét, nặng gần nửa tấn, và bộ phân tần rời cho phép các củ bass được kéo bằng ampli riêng.
 
-## Người nghe nghe thấy gì
+## Giới phê bình nghe thấy gì
 
-Tầm vóc là tiêu điểm. Người nghe kể về những cao trào giao hưởng cứ thế ập đến, không nén, không gắng sức, và một nền bass cảm nhận được bằng cơ thể nhiều như bằng tai. Phía trên, tweeter beryllium phủ kim cương giữ vững sự trung tính đặc trưng của Magico.
+Tầm vóc là tiêu điểm. Giới phê bình kể về những cao trào giao hưởng cứ thế ập đến, không nén, không gắng sức, và một nền bass cảm nhận được bằng cơ thể nhiều như bằng tai. Phía trên, tweeter beryllium phủ kim cương giữ vững sự trung tính đặc trưng của Magico.
 
 ## Nơi ý kiến chia đôi
 

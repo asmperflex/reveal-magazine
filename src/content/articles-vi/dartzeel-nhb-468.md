@@ -27,16 +27,17 @@ cons: ["Công suất giảm với tải 2 Ω", "Mỗi monoblock nặng 70 kg"]
 rivals: "dartzeel-vs-ch-precision"
 sources: [{"label": "Stereophile specifications", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-specifications"}, {"label": "The Absolute Sound: 2022 Golden Ear", "url": "https://www.theabsolutesound.com/articles/2022-golden-ear-dartzeel-nhb-468-monoblock-amplifier/"}, {"label": "Hi-Fi News review", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}]
 image: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
+cover: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
 ---
 
 ## Kết luận
 
-Ampli darTZeel luôn đặt âm nhạc trước số đo, và NHB-468 là biểu hiện thuần khiết nhất của niềm tin ấy. Người nghe mô tả những sắc màu âm thanh giàu có khác thường và một cách trình diễn có cảm giác đang sống, chứ không phải đang bị phân tích.
+Ampli darTZeel luôn đặt âm nhạc trước số đo, và NHB-468 là biểu hiện thuần khiết nhất của niềm tin ấy. Giới phê bình mô tả những sắc màu âm thanh giàu có khác thường và một cách trình diễn có cảm giác đang sống, chứ không phải đang bị phân tích.
 
-## Người nghe nghe thấy gì
+## Giới phê bình nghe thấy gì
 
-Giọng hát có thân và có hơi thở; tiếng dây có nhựa thông và có gỗ. Nhiều chủ nhân kể họ nghe lâu hơn, khuya hơn bao giờ hết.
+Giọng hát có thân và có hơi thở; tiếng dây có nhựa thông và có gỗ. Không chỉ một bài đánh giá kể về việc nghe lâu hơn, khuya hơn dự định.
 
 ## Nơi ý kiến chia đôi
 

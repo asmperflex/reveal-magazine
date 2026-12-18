@@ -25,7 +25,7 @@ consensus: [["Scale", 97], ["Focus", 94], ["Dynamics", 95], ["Build & finish", 9
 pros: ["Holographic focus from microsecond time alignment", "Concert-hall scale", "Collectible: only 70 pairs made"]
 cons: ["Requires expert installation by Wilson-trained dealers", "Very large room needed"]
 sources: [{"label": "Stereophile: Wilson Audio’s ultimate loudspeaker", "url": "https://stereophile.com/content/wilson-audios-ultimate-loudspeaker-wamm-master-chronosonic"}]
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers in red, installed in a listening room", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers in red, installed in a listening room", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic in quartz finish", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 ---
 
@@ -33,6 +33,6 @@ thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audi
 
 The WAMM Master Chronosonic was the last loudspeaker Dave Wilson designed, and it reads like a summary of everything he believed. Its upper modules can be positioned so precisely that each driver’s output reaches the listener within microseconds of the others.
 
-## What listeners hear
+## What reviewers hear
 
 Those fortunate enough to hear one describe a soundstage of startling solidity and a sense of scale that small rooms simply cannot contain.

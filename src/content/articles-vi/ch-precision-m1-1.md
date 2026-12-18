@@ -15,8 +15,8 @@ readMinutes: 8
 score: 4.7
 scoreLabel: "Chuẩn mực"
 scoreNote: "Được tôn sùng vì độ kiểm soát, độ tĩnh và tính linh hoạt. Một số người thấy nó chính xác hơn lãng mạn; chính sự linh hoạt cho phép chủ nhân chỉnh lại cán cân ấy."
-price: "54.000 USD bản stereo / 104.000 USD cặp mono"
-priceUsd: 104000
+price: "57.000 USD bản stereo / 110.000 USD cặp mono (2026)"
+priceUsd: 110000
 type: "Ampli công suất"
 typeNote: "stereo, bridge hoặc mono"
 specs: [["Công suất", "350 W mỗi kênh ở 4 Ω"], ["Mono, 8 Ω", "200 W theo công bố"], ["Mono, 2 Ω", "600 W theo công bố"], ["Hồi tiếp", "từ chỉ cục bộ tới 100% tổng, bước 10%"], ["Tụ lọc", "khoảng 240.000 µF mỗi ampli (mono)"], ["Điều khiển", "Ethernet và ứng dụng, hoặc mặt trước"]]
@@ -34,10 +34,10 @@ thumb: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "Two CH Preci
 
 M1.1 giống một nền tảng hơn là một sản phẩm. Một thân máy có thể chạy stereo, bridge hoặc mono, và hồi tiếp tổng có thể chỉnh từ không đến tối đa qua mười nấc, để chủ nhân tự định cán cân giữa độ kiểm soát và độ nở.
 
-## Người nghe nghe thấy gì
+## Giới phê bình nghe thấy gì
 
 Trước hết là sự tĩnh lặng: một nền âm đen, im phăng phắc. Rồi đến độ kiểm soát, khi cả những cặp loa khó nhất cũng bị nắm trọn trong tay.
 
 ## Nơi ý kiến chia đôi
 
-Có người nghe thấy sự chính xác ở nơi người khác muốn sự lãng mạn. Chỉnh hồi tiếp là câu trả lời mà phần lớn chủ nhân đưa ra.
+Có người nghe thấy sự chính xác ở nơi người khác muốn sự lãng mạn. Chỉnh hồi tiếp là câu trả lời của chính CH Precision.

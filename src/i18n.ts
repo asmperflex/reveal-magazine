@@ -2,7 +2,7 @@
 export const LANG = (process.env.REVEAL_LANG === 'vi' ? 'vi' : 'en') as 'en' | 'vi';
 export const LOCALE = LANG === 'vi' ? 'vi-VN' : 'en-GB';
 export const VI: Record<string, string> = {
-  'Hi-End & Ultra Hi-End Review Magazine': 'Tạp chí đánh giá Hi-End & Ultra Hi-End',
+  'Hi-End & Ultra Hi-End Magazine': 'Tạp chí Hi-End & Ultra Hi-End',
   // categories
   'Loudspeakers': 'Loa', 'Amplification': 'Ampli', 'Digital': 'Âm thanh số', 'Analogue': 'Analog', 'Cables': 'Dây dẫn', 'Rooms & power': 'Phòng nghe & nguồn điện', 'Headphones': 'Tai nghe',
   'The last link in the chain, and the first thing you see. Floorstanders and stand-mounts that turn a room into a concert hall.': 'Mắt xích cuối cùng của hệ thống, và là thứ bạn nhìn thấy đầu tiên. Loa cây và loa bookshelf biến căn phòng thành phòng hòa nhạc.',
@@ -13,11 +13,12 @@ export const VI: Record<string, string> = {
   'Acoustics, power and support: the invisible components every great system stands upon.': 'Âm học, nguồn điện và kệ máy: những thiết bị vô hình mà mọi hệ thống tuyệt vời đứng trên đó.',
   'A private listening room. Occasional notes on flagship headphones for the hours when the main system must rest.': 'Một phòng nghe riêng. Đôi dòng về tai nghe flagship cho những giờ hệ thống chính phải nghỉ.',
   // kinds
-  'Review': 'Đánh giá', 'Head to head': 'Đối đầu', 'Essay': 'Bài luận', 'Philosophy': 'Triết lý', 'Across the tiers': 'Qua các phân khúc',
+  'Review': 'Đánh giá', 'Profile': 'Giới thiệu', 'Profiles': 'Giới thiệu sản phẩm', 'Head to head': 'Đối đầu', 'Essay': 'Bài luận', 'Philosophy': 'Triết lý', 'Across the tiers': 'Qua các phân khúc',
   // header & footer
   'Daily edition': 'Số báo hằng ngày', 'pieces': 'bài', 'every morning': 'mỗi sáng', 'Six new pieces every morning': 'Sáu bài mới mỗi sáng', 'How we listen': 'Cách chúng tôi nghe', 'Daily': 'Hằng ngày', 'Subscribe': 'Đăng ký', 'Compare': 'So sánh', 'Brands': 'Thương hiệu', 'Search': 'Tìm kiếm', 'Sections': 'Chuyên mục', 'Reveal, home': 'Reveal, trang chủ', 'Language': 'Ngôn ngữ',
   'More editions are being translated and will appear here.': 'Các ấn bản khác đang được dịch và sẽ xuất hiện tại đây.',
   'An impartial journal of high-end audio. We distil published reviews and the long experience of owners into one honest verdict.': 'Tạp chí khách quan về âm thanh hi-end. Chúng tôi chắt lọc các bài đánh giá đã công bố và trải nghiệm lâu năm của chủ nhân thành một kết luận trung thực.',
+  'The archive': 'Lưu trữ', 'Archive': 'Lưu trữ', 'Every piece we have published, month by month. Choose a month, then a morning: nothing you meant to read is ever lost.': 'Mọi bài đã đăng, theo từng tháng. Chọn một tháng, rồi một buổi sáng: không bài nào bạn định đọc bị thất lạc.', 'Browse the archive by month': 'Duyệt kho lưu trữ theo tháng', 'The theme of the month': 'Chủ đề của tháng', 'Jump to a day': 'Đến một ngày',
   'Follow Reveal': 'Theo dõi Reveal', 'coming soon': 'sắp ra mắt', 'RSS feed': 'Nguồn tin RSS', 'The journal': 'Tạp chí', 'The daily archive': 'Lưu trữ hằng ngày', 'Compare components': 'So sánh thiết bị', 'Brands & philosophies': 'Thương hiệu & triết lý', 'Sitemap': 'Sơ đồ trang',
   'Some links earn us a small commission from retailers. It never shapes a verdict. Product names, photographs and trademarks belong to their owners and are credited where shown.': 'Một số liên kết mang lại cho chúng tôi khoản hoa hồng nhỏ từ nhà bán lẻ. Điều đó không bao giờ chi phối kết luận. Tên sản phẩm, hình ảnh và nhãn hiệu thuộc về chủ sở hữu và được ghi nguồn khi hiển thị.',
   'Share': 'Chia sẻ', 'Share this piece': 'Chia sẻ bài này', 'Copy link': 'Sao chép link', 'Copied': 'Đã sao chép', 'Photo': 'Ảnh',
@@ -40,7 +41,7 @@ export const VI: Record<string, string> = {
   'Thank you. Your first morning listen arrives tomorrow. (Preview: the mailing service is not connected yet.)': 'Cảm ơn bạn. Bài nghe buổi sáng đầu tiên sẽ đến vào ngày mai. (Bản xem trước: dịch vụ email chưa được kết nối.)', 'Please enter a valid email address.': 'Vui lòng nhập địa chỉ email hợp lệ.',
   // article
   'Home': 'Trang chủ', 'Published': 'Đăng ngày', 'Updated': 'Cập nhật', 'Written by Reveal AI · edited by the panel': 'Viết bởi Reveal AI · biên tập bởi ban biên tập',
-  'Consensus': 'Đồng thuận', 'Price': 'Giá', 'Category': 'Loại', 'Sources weighed': 'Nguồn đã cân nhắc', 'press and owner communities': 'báo chí và cộng đồng chủ nhân',
+  'Consensus': 'Đồng thuận', 'Reveal rating': 'Điểm Reveal', 'How strongly each quality is praised across the published reviews, as weighed by Reveal.': 'Mức độ từng phẩm chất được khen trong các bài đánh giá đã đăng, do Reveal cân nhắc.', 'Prices are published list prices and vary by market.': 'Giá là giá niêm yết đã công bố và thay đổi theo thị trường.', 'Specifications are as published by the manufacturers; prices are indicative and vary by market. Reveal ratings are the editors’ synthesis of the published reviews.': 'Thông số theo công bố của nhà sản xuất; giá mang tính tham khảo và thay đổi theo thị trường. Điểm Reveal là tổng hợp của ban biên tập từ các bài đánh giá đã đăng.', 'Price': 'Giá', 'Category': 'Loại', 'Sources weighed': 'Nguồn đã cân nhắc', 'press and owner communities': 'báo chí và cộng đồng chủ nhân',
   'In this article': 'Trong bài này', 'The tiers': 'Các phân khúc', 'The houses': 'Các nhà sản xuất', 'Praise and caveats': 'Lời khen và lưu ý', 'Sources': 'Nguồn',
   'The Reveal verdict': 'Kết luận của Reveal', 'Praised for': 'Được khen vì', 'Worth knowing': 'Nên biết',
   'This piece was written by Reveal’s AI from the reviews published on this site, then read and approved by the editorial board before publication.': 'Bài này do AI của Reveal viết từ các bài đánh giá đã đăng trên trang, sau đó được ban biên tập đọc và duyệt trước khi đăng.',

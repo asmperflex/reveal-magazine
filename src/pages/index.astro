@@ -7,11 +7,14 @@ import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, dayOfYear, fmtDay, tr
 import { LOCALE } from '../i18n';
 import site from '../data/site.json';
 // The front page is reserved for ultra high-end components; high-end pieces live in their sections and brand pages.
-const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra')).sort(byDate);
+const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra' && e.data.kind !== 'profile')).sort(byDate);
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
 const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
 // The cover changes every morning: the daily build picks one ultra review with a photograph.
-const covers = all.filter((e) => e.data.kind === 'review' && e.data.image).sort((a, b) => a.id.localeCompare(b.id));
+// Only cut-out photographs (transparent ground, frontmatter `cover`) go on the graphite cover,
+// so the product floats on the band with no box or frame around it.
+const coverPic = (e: (typeof all)[number]) => e.data.cover;
+const covers = all.filter((e) => e.data.kind === 'review' && coverPic(e)).sort((a, b) => a.id.localeCompare(b.id));
 const cover = covers[dayOfYear() % covers.length] ?? all[0];
 const vs = all.find((e) => e.data.kind === 'compare');
 const segs = all.filter((e) => e.data.kind === 'segment');
@@ -40,7 +43,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
       <div class="by"><b>{tr('The Reveal panel')}</b><span>·</span><span>{cover.data.readMinutes} {tr('min read')}</span>{cover.data.price && <><span>·</span><span>{cover.data.price}</span></>}</div>
       <div class="cta"><a class="btn" href={url(cover)}>{tr('Read the review')}</a>{vs && <a class="btn ghost" href={url(vs)}>{tr('Head to head')}</a>}</div>
     </div>
-    <Stage img={cover.data.image ?? cover.data.thumb} tone="graphite" seal={cover.data.award} eager credit sizes="(max-width: 860px) 100vw, 50vw" {...plate(cover.data)} />
+    <Stage img={coverPic(cover)} tone="graphite" seal={cover.data.award} eager credit sizes="(max-width: 860px) 100vw, 50vw" {...plate(cover.data)} />
   </section>
 
   </div>
@@ -53,7 +56,6 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
         <div class="seconds">{seconds.map((e) => <Card e={e} />)}</div>
         <div class="brief"><h2>{tr('The brief')}</h2><ol>{brief.map((e) => <li><a href={url(e)}><Stage img={pic(e.data)} sizes="128px" widths={[128, 256]} {...plate(e.data)} /><div><span>{KIND[e.data.kind]} · {CATS[e.data.category].name}</span><h3>{e.data.title}</h3></div></a></li>)}</ol></div>
       </div>
-      <p class="sample" style="margin-top:24px">{tr('Sample copy for layout review. Consensus scores are placeholders.')}</p>
     </div>
   </section>
 
@@ -61,7 +63,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
   <section class="band night">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Head to head')}</span><h2>{vs.data.title}</h2><p>{vs.data.summary}</p></div><a class="more" href={url(vs)}>{tr('Open the comparison')}</a></div>
-      <div class:list={['vs', `n${vs.data.products?.length}`]}>{vs.data.products?.map((p) => <figure><Stage img={p.image} tone="graphite" top={p.short} name={p.name.replace(p.short, '').trim()} sizes="(max-width: 600px) 50vw, 33vw" /><figcaption>{p.name}<span>{p.price}</span></figcaption></figure>)}</div>
+      <div class:list={['vs', `n${vs.data.products?.length}`]}>{vs.data.products?.map((p) => <figure><Stage img={p.image && (p.image.fit === 'contain' ? { ...p.image, tone: p.image.tone === 'graphite' ? 'studio' : p.image.tone } : p.image)} tone="graphite" top={p.short} name={p.name.replace(p.short, '').trim()} sizes="(max-width: 600px) 50vw, 33vw" /><figcaption>{p.name}<span>{p.price}</span></figcaption></figure>)}</div>
       <a class="btn" href={url(vs)}>{tr('Compare side by side')}</a>
     </div>
   </section>)}

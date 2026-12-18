@@ -470,5 +470,19 @@
    "Sản phẩm nguồn dựa trên nghiên cứu",
    "Ứng dụng y khoa và phòng thu"
   ]
+ },
+ {
+  "id": "living-voice",
+  "name": "Living Voice",
+  "origin": "Long Eaton, Anh",
+  "dek": "Loa kèn Anh Quốc với tầm vóc gần như huyền thoại, dựng bằng gỗ quý và được chỉnh âm bằng tai cho giọng người.",
+  "tier": "ultra",
+  "creed": "Trên hết là giọng hát.",
+  "philosophy": "Living Voice, dưới sự dẫn dắt của Kevin Scott, làm những cặp loa hiệu suất cao mà đỉnh cao là Vox Olympian: hệ thống nhiều loa kèn bằng gỗ ghép hoàn thiện thủ công, làm theo đơn đặt hàng và được chỉnh âm cho sự chân thật của giọng người và sự hiện diện sống động của nhạc công.",
+  "hallmarks": [
+   "Hệ thống loa kèn nhiều đường tiếng",
+   "Độ nhạy rất cao",
+   "Thùng loa đặt riêng bằng gỗ hiếm"
+  ]
  }
 ]

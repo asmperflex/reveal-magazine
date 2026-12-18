@@ -22,19 +22,19 @@ specSource: "Specifications as published by eCoustics."
 consensus: [["Detail", 90], ["Dynamics", 80], ["Ease of drive", 82], ["Build & finish", 90], ["Tonal warmth", 58], ["Value", 70]]
 pros: ["Extraordinary resolution from the beryllium tweeter", "Easy 8 Ω load suits tube amplifiers", "Fast, punchy dynamics", "Striking, sculptural cabinet"]
 cons: ["Can sound bright in hard, reflective rooms", "Large woofer needs space to breathe", "Lacquer and wood finishes differ greatly in price"]
-pull: "Listeners describe it as a window flung open: more light, more air, more of everything."
+pull: "Reviewers describe it as a window flung open: more light, more air, more of everything."
 rivals: "three-ways-to-spend-fifty-thousand"
 sources: [{"label": "eCoustics product data", "url": "https://www.ecoustics.com/products/focal-scala-utopia-evo/"}, {"label": "SoundStage! Ultra review", "url": "https://www.soundstageultra.com/index.php/equipment-menu/1092-focal-scala-utopia-evo-loudspeakers"}]
 ---
 
 ## The verdict
 
-The Scala Utopia Evo is the extrovert of its class. Where some loudspeakers court you slowly, it greets you at the door with the lights on. Its inverted beryllium tweeter is the star, and owners return again and again to the same words: speed, air and detail.
+The Scala Utopia Evo is the extrovert of its class. Where some loudspeakers court you slowly, it greets you at the door with the lights on. Its inverted beryllium tweeter is the star, and the reviews return again and again to the same words: speed, air and detail.
 
-## What owners hear
+## What reviewers hear
 
-The headline is ease. At 92 dB sensitivity and a friendly 8 ohm load, it sings with amplifiers that would struggle elsewhere, and many owners pair it with tubes. Its 11-inch woofer gives real weight, though it rewards a room with some space around it.
+The headline is ease. At 92 dB sensitivity and a friendly 8 ohm load, it sings with amplifiers that would struggle elsewhere, and it is often paired with tubes. Its 11-inch woofer gives real weight, though it rewards a room with some space around it.
 
 ## Where opinions part
 
-In bright or sparsely furnished rooms, some listeners find the treble a shade too eager. With a little soft furnishing or careful toe-in, most report the balance settles beautifully.
+In bright or sparsely furnished rooms, some find the treble a shade too eager. With a little soft furnishing or careful toe-in, the balance usually settles beautifully.

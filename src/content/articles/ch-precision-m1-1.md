@@ -15,8 +15,8 @@ readMinutes: 8
 score: 4.7
 scoreLabel: "Reference"
 scoreNote: "Revered for control, silence and adaptability. Some find it more precise than romantic; its flexibility lets owners tune that balance."
-price: "$54,000 stereo / $104,000 as a mono pair"
-priceUsd: 104000
+price: "$57,000 stereo / $110,000 as a mono pair (2026)"
+priceUsd: 110000
 type: "Power amplifier"
 typeNote: "stereo, bridged or mono"
 specs: [["Power", "350 W per channel into 4 Ω"], ["Mono, 8 Ω", "200 W specified"], ["Mono, 2 Ω", "600 W specified"], ["Feedback", "local only to 100% global, in 10% steps"], ["Storage", "about 240,000 µF per amplifier (mono)"], ["Control", "Ethernet and app, or front panel"]]
@@ -34,10 +34,10 @@ thumb: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "Two CH Preci
 
 The M1.1 is less a product than a platform. One chassis can run in stereo, bridged or mono, and its global feedback can be dialled from none to full in ten steps, letting owners shape the balance between control and bloom.
 
-## What listeners hear
+## What reviewers hear
 
 Silence first: a black, utterly quiet background. Then control, as even the most difficult loudspeakers are held with complete authority.
 
 ## Where opinions part
 
-Some listeners hear precision where others want romance. Adjusting the feedback is the reply most owners give.
+Some listeners hear precision where others want romance. Adjusting the feedback is CH Precision’s own reply.

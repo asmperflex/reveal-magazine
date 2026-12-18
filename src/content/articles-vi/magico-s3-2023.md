@@ -22,7 +22,7 @@ specSource: "Thông số theo What Hi-Fi?."
 consensus: [["Độ trung tính", 93], ["Chi tiết", 88], ["Độ động", 78], ["Tay nghề hoàn thiện", 94], ["Dễ kéo", 45], ["Đáng tiền", 60]]
 pros: ["Độ nhuộm màu thấp đáng kinh ngạc", "Bass thùng kín chắc và rành mạch", "Kết cấu nhôm hoàn hảo"]
 cons: ["Cần ampli khỏe và tinh tế", "Một số thấy nó lạnh hoặc thiên phân tích", "Giá tại Anh; giá Mỹ tùy lớp hoàn thiện"]
-pull: "Chủ nhân hiếm khi tả chất âm Magico. Họ tả cảm giác lần đầu nghe thấy chính bản thu."
+pull: "Magico muốn không có chất âm riêng: chỉ còn bản thu, nghe như lần đầu."
 rivals: "three-ways-to-spend-fifty-thousand"
 sources: [{"label": "What Hi-Fi? news", "url": "https://www.whathifi.com/news/magico-reinvents-premium-s3-floorstanders-with-flagship-speaker-technology-costing-millions"}]
 ---
@@ -31,9 +31,9 @@ sources: [{"label": "What Hi-Fi? news", "url": "https://www.whathifi.com/news/ma
 
 S3 là cặp loa của nguyên tắc. Thùng nhôm kín được dựng để biến mất, và tweeter beryllium phủ kim cương mới, thừa hưởng từ những mẫu đắt nhất của Magico, nhắm tới việc không thêm gì cả.
 
-## Chủ nhân nghe thấy gì
+## Các bài viết mô tả gì
 
-Chủ nhân nói về sự tĩnh tại: một nền âm đen, lặng, từ đó nhạc cụ hiện ra với độ chính xác lạ lùng. Bass chắc và có nhạc tính hơn là đồ sộ, chữ ký tự nhiên của thùng kín.
+Những bài viết đầu tiên nói về sự tĩnh tại: một nền âm đen, lặng, từ đó nhạc cụ hiện ra với độ chính xác lạ lùng. Bass chắc và có nhạc tính hơn là đồ sộ, chữ ký tự nhiên của thùng kín.
 
 ## Nơi ý kiến chia đôi
 

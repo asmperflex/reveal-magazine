@@ -26,6 +26,7 @@ pros: ["Dynamics and scale on a symphonic level", "Bass extension to 18 Hz with 
 cons: ["Needs two stereo or four mono amplifiers", "External crossover and power supply add boxes", "Half a tonne per speaker: installation is an event"]
 sources: [{"label": "The Absolute Sound: Magico introduces the M9", "url": "https://www.theabsolutesound.com/articles/magico-introduces-new-flagship-loudspeaker-the-m9/"}, {"label": "What Hi-Fi?: the M9 at almost £1m", "url": "https://www.whathifi.com/news/magicos-ultra-high-end-m9-flagship-floorstanders-cost-almost-pound1m"}]
 image: {"src": "../../assets/photos/magico-m9-front.jpg", "alt": "Magico M9 loudspeaker in graphite, front three-quarter view", "fit": "cover", "tone": "graphite", "credit": "Magico"}
+cover: {"src": "../../assets/photos/magico-m9-cover.png", "alt": "Magico M9 loudspeaker in graphite, front three-quarter view", "fit": "contain", "tone": "graphite", "credit": "Magico"}
 thumb: {"src": "../../assets/photos/magico-m9-carbon.jpg", "alt": "Detail of the Magico M9 carbon and aluminium enclosure", "fit": "cover", "tone": "graphite"}
 ---
 
@@ -33,9 +34,9 @@ thumb: {"src": "../../assets/photos/magico-m9-carbon.jpg", "alt": "Detail of the
 
 The M9 is Magico’s answer to the question of what happens when nothing is spared. Each tower stands over two metres tall and weighs close to half a tonne, and its separate crossover lets the woofers be driven by their own amplifiers.
 
-## What listeners hear
+## What reviewers hear
 
-Scale is the headline. Listeners describe orchestral crescendos that simply arrive, without compression or effort, and a bass foundation that is felt as much as heard. Above it, the diamond-coated beryllium tweeter keeps Magico’s signature neutrality.
+Scale is the headline. Reviewers describe orchestral crescendos that simply arrive, without compression or effort, and a bass foundation that is felt as much as heard. Above it, the diamond-coated beryllium tweeter keeps Magico’s signature neutrality.
 
 ## Where opinions part
 

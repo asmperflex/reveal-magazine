@@ -24,15 +24,15 @@ pros: ["A strikingly lower noise floor", "No dynamic compression", "Feeds a comp
 cons: ["Benefit varies with the quality of local mains", "Proper power cords add to the outlay"]
 pull: "Silence is the first component of every great system."
 sources: [{"label": "Shunyata Research: Everest-X", "url": "https://shunyata.com/product/everest-x/"}, {"label": "The Absolute Sound: Everest-X announced", "url": "https://www.theabsolutesound.com/articles/shunyata-research-announces-the-release-of-the-everest-x/"}, {"label": "The Audio Beat: Everest-X", "url": "https://www.theaudiobeat.com/news/shunyata_research_everest_x.htm"}]
-image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors in black, front and rear", "fit": "cover", "tone": "graphite", "credit": "Shunyata Research"}
+image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors in black, front and rear", "fit": "cover", "tone": "studio", "credit": "Shunyata Research"}
 thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Detail of the Everest-X emblem on the silver tower", "fit": "cover", "tone": "studio"}
 ---
 
 ## The verdict
 
-Everest-X is the kind of component that guests never notice and owners never give up. Shunyata Research has gathered everything it knows about mains noise into a single distributor that feeds a whole system, and the consensus is that it lowers the noise floor without the dulling of dynamics that older filters once brought.
+Everest-X is the kind of component that guests never notice. Shunyata Research has gathered everything it knows about mains noise into a single distributor that feeds a whole system, and the published reports say it lowers the noise floor without the dulling of dynamics that older filters once brought.
 
-## What listeners hear
+## What reviewers hear
 
 A darker, quieter background; dynamics that swell more freely; and a firmer sense of timing. Reviewers describe the effect less as an addition than as the removal of a haze they had not known was there.
 
