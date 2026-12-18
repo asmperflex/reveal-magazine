@@ -11,8 +11,9 @@ const all = (await getCollection('articles', (e) => CATS[e.data.category].main &
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
 const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
 // The cover changes every morning: the daily build picks one ultra review with a photograph.
-// Only dark-ground (graphite) photographs go on the graphite cover, so the picture melts into the band.
-const coverPic = (e: (typeof all)[number]) => [e.data.image, e.data.thumb].find((i) => i && i.tone === 'graphite');
+// Only cut-out photographs (transparent ground, frontmatter `cover`) go on the graphite cover,
+// so the product floats on the band with no box or frame around it.
+const coverPic = (e: (typeof all)[number]) => e.data.cover;
 const covers = all.filter((e) => e.data.kind === 'review' && coverPic(e)).sort((a, b) => a.id.localeCompare(b.id));
 const cover = covers[dayOfYear() % covers.length] ?? all[0];
 const vs = all.find((e) => e.data.kind === 'compare');

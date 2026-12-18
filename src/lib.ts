@@ -36,7 +36,8 @@ export const pic = (d: any) => d.thumb ?? d.image;
 export const tierFirst = (a: any, b: any) => (a.data.tier === b.data.tier ? +b.data.date - +a.data.date : a.data.tier === 'ultra' ? -1 : 1);
 
 // The build runs every morning; these pick what changes by day and by month.
-export const TODAY = new Date();
+// REVEAL_TODAY (YYYY-MM-DD) lets QA build the site as of another day, e.g. to check every rotating cover.
+export const TODAY = process.env.REVEAL_TODAY ? new Date(process.env.REVEAL_TODAY) : new Date();
 export const dayOfYear = (d = TODAY) => Math.floor((+d - Date.UTC(d.getUTCFullYear(), 0, 0)) / 864e5);
 export const fmtDay = (d: Date) => d.toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Ho_Chi_Minh' });
 export const isComparison = (k: string) => k === 'compare' || k === 'segment';

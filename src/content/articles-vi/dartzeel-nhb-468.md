@@ -27,6 +27,7 @@ cons: ["Công suất giảm với tải 2 Ω", "Mỗi monoblock nặng 70 kg"]
 rivals: "dartzeel-vs-ch-precision"
 sources: [{"label": "Stereophile specifications", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-specifications"}, {"label": "The Absolute Sound: 2022 Golden Ear", "url": "https://www.theabsolutesound.com/articles/2022-golden-ear-dartzeel-nhb-468-monoblock-amplifier/"}, {"label": "Hi-Fi News review", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}]
 image: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
+cover: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
 ---
 

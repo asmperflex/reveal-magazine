@@ -26,6 +26,7 @@ pros: ["Essentially no audible speed variation", "Unshakeable bass and dynamics"
 cons: ["Enormous, and needs its own pump and power unit", "Price beyond almost every system"]
 sources: [{"label": "Stereophile review", "url": "https://stereophile.com/content/techdas-air-force-zero-turntable"}]
 image: {"src": "../../assets/photos/techdas-afz.jpg", "alt": "TechDAS Air Force Zero turntable in black and polished metal", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+cover: {"src": "../../assets/photos/techdas-afz-cover.png", "alt": "TechDAS Air Force Zero turntable in black and polished metal", "fit": "contain", "tone": "graphite", "credit": "TechDAS"}
 thumb: {"src": "../../assets/photos/techdas-afz-platter.jpg", "alt": "Detail of the Air Force Zero platter and tonearm", "fit": "cover", "tone": "graphite"}
 ---
 

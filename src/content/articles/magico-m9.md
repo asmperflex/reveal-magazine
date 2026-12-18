@@ -26,6 +26,7 @@ pros: ["Dynamics and scale on a symphonic level", "Bass extension to 18 Hz with 
 cons: ["Needs two stereo or four mono amplifiers", "External crossover and power supply add boxes", "Half a tonne per speaker: installation is an event"]
 sources: [{"label": "The Absolute Sound: Magico introduces the M9", "url": "https://www.theabsolutesound.com/articles/magico-introduces-new-flagship-loudspeaker-the-m9/"}, {"label": "What Hi-Fi?: the M9 at almost £1m", "url": "https://www.whathifi.com/news/magicos-ultra-high-end-m9-flagship-floorstanders-cost-almost-pound1m"}]
 image: {"src": "../../assets/photos/magico-m9-front.jpg", "alt": "Magico M9 loudspeaker in graphite, front three-quarter view", "fit": "cover", "tone": "graphite", "credit": "Magico"}
+cover: {"src": "../../assets/photos/magico-m9-cover.png", "alt": "Magico M9 loudspeaker in graphite, front three-quarter view", "fit": "contain", "tone": "graphite", "credit": "Magico"}
 thumb: {"src": "../../assets/photos/magico-m9-carbon.jpg", "alt": "Detail of the Magico M9 carbon and aluminium enclosure", "fit": "cover", "tone": "graphite"}
 ---
 

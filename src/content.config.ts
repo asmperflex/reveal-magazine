@@ -11,6 +11,8 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: VI ? './src/content/articles-vi' : './src/content/articles' }),
   schema: ({ image }) => z.object({
     image: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('contain'), tone: z.enum(['studio', 'graphite', 'white']).default('studio'), credit: z.string(), pos: z.string().optional() }).optional(),
+    // Home cover: a cut-out (transparent) photograph that floats on the graphite cover band. Only reviews with one rotate on the cover.
+    cover: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('contain'), tone: z.enum(['studio', 'graphite', 'white']).default('graphite'), credit: z.string(), pos: z.string().optional() }).optional(),
     thumb: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']).default('cover'), tone: z.enum(['studio', 'graphite', 'white']).default('studio'), pos: z.string().optional() }).optional(),
     title: z.string(),
     seoTitle: z.string().optional(),

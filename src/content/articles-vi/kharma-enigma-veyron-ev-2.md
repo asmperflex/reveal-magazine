@@ -29,6 +29,7 @@ cons: ["Mức giá xếp nó vào hàng loa hiếm nhất thế giới", "Cần 
 pull: "Chủ nhân ít khi nói về việc nghe một cặp loa, mà nói về căn phòng bỗng đầy những nhạc công."
 sources: [{"label": "Stereophile: Kharma’s Enigma Veyron 2", "url": "https://stereophile.com/content/kharmas-enigma-veyron-2"}, {"label": "HiFi Report: Enigma Veyron 2D review", "url": "https://www.hifireport.com/kharma-enigma-veyron-2d-review/"}, {"label": "StereoNET: the world’s most expensive speakers", "url": "https://www.stereonet.com/zh/features/the-worlds-most-expensive-speakers"}]
 image: {"src": "../../assets/photos/kharma-ev2d.png", "alt": "Kharma Enigma Veyron EV-2D loudspeaker in black lacquer and exotic wood", "fit": "contain", "tone": "graphite", "credit": "Kharma International"}
+cover: {"src": "../../assets/photos/kharma-ev2d.png", "alt": "Kharma Enigma Veyron EV-2D loudspeaker in black lacquer and exotic wood", "fit": "contain", "tone": "graphite", "credit": "Kharma International"}
 ---
 
 ## Kết luận
