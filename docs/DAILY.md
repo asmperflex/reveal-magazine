@@ -2,12 +2,16 @@
 
 ## Một ngày của tòa soạn (giờ Việt Nam)
 
+Giọng văn: tôn vinh thiết bị tốt, khen là chính, lưu ý ít và mang tính tư vấn; nhưng không bịa lời khen, không giấu lỗi đã được nhiều nguồn ghi nhận. Tổ biên tập loại bài khen bịa cũng như bài sai dữ kiện.
+
 | Giờ | Việc | Ai làm | File |
 |---|---|---|---|
 | 04:15 | Gom tin mới từ báo uy tín và diễn đàn (RSS), chỉ giữ tin có hãng hi-end | GitHub Actions | `tools/daily/collect.py`, nguồn ở `pipeline/sources.json` |
 | 04:20 | AI viết 6 bài, mỗi chuyên mục 1 bài, 600-900 từ (Chủ nhật: mục Phòng nghe nhường cho Tai nghe) | Claude | `tools/daily/write.py` |
 | | Kiểm tra quy tắc tòa soạn: độ dài, tiêu đề, trích dẫn ≤ 25 từ có nguồn, cấm URL bịa, cấm sáo ngữ | máy | `tools/daily/rules.py` |
 | | **Tổ biên tập** duyệt từng bài: Audiophile (thuật ngữ, dữ kiện, xứng tầm), Kiến trúc/QA (hình thức), PM/CTO (quyết định đăng / sửa / loại). Sửa tối đa 2 vòng | Claude | trong `write.py` |
+| | **Trang giới thiệu thiết bị**: mọi thiết bị bài nhắc tới đều được gắn link tới trang của nó. Thiết bị chưa có trang thì Claude tra web (trang hãng trước, rồi báo uy tín và diễn đàn), viết trang giới thiệu 650-850 từ có thông số, giá, ưu điểm, lưu ý; qua cùng tổ biên tập. Tối đa 4 trang/ngày | Claude | `tools/daily/products.py`, `tools/daily/links.py` |
+| Ngày 1 hằng tháng | **Số đặc biệt**: một thiết bị "khủng long" đỉnh nhất, bài dài 1500-2000 từ, gắn nhãn *Monthly special*, nổi bật trên trang chủ. Lấy lần lượt trong danh sách `monthly_specials` (bắt đầu: Living Voice Vox Olympian), bỏ qua thiết bị đã có trang. Thiếu ảnh của hãng thì không tự đăng, chờ người thêm ảnh | Claude | `products.py`, danh sách ở `pipeline/config.json` |
 | | Bản EN đã duyệt mới được dịch sang tiếng Việt (DeepSeek), chỉ bài mới hoặc bài đổi | DeepSeek | `tools/daily/translate.py`, thuật ngữ ở `pipeline/glossary-vi.json` |
 | | **Review hình thức từng ngôn ngữ**: độ dài tiêu đề so với bản gốc, giữ nguyên đề mục và link, không sót tiếng Anh, không lỗi ký tự | máy | `translate.py` |
 | | Build cả 2 bản, kiểm tra link, kiểm thử giao diện iPhone 390px + desktop 1280px cho từng ngôn ngữ (tràn ngang, tiêu đề > 4 dòng, ảnh/font hỏng), chụp màn hình | máy | `tools/daily/visual-check.mjs` |
@@ -37,7 +41,7 @@ Mỗi ngày 6 bài × (1-3 lần viết + 1-3 lần duyệt) với Claude Opus 5
 
 ## Chỉnh mà không cần sửa code
 
-- `pipeline/config.json`: giờ, số từ, model, số vòng duyệt, ngôn ngữ, giá sàn từng chuyên mục, ảnh dùng cho từng hãng/chuyên mục.
+- `pipeline/config.json`: danh sách thiết bị cho số đặc biệt hằng tháng, số trang thiết bị tối đa mỗi ngày, giờ, số từ, model, số vòng duyệt, ngôn ngữ, giá sàn từng chuyên mục, ảnh dùng cho từng hãng/chuyên mục.
 - `pipeline/sources.json`: thêm/bớt nguồn RSS (báo: được trích ngắn; diễn đàn: chỉ diễn giải, không lấy ảnh).
 - `pipeline/glossary-vi.json`: thuật ngữ tiếng Việt.
 - `pipeline/affiliate.json`: đối tác và doanh thu affiliate cho báo cáo tuần.

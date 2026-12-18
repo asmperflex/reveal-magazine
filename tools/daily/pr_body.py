@@ -25,6 +25,21 @@ for p in ed['pieces']:
         L.append(f"- **{p['category']}**: lỗi kỹ thuật: {p['error']}")
     elif last.get('rules'):
         L.append(f"- **{p['category']}**: không qua quy tắc tòa soạn: {'; '.join(last['rules'])}")
+sp = ed.get('special')
+photo_missing = False
+if sp:
+    L += ['', '### Số đặc biệt của tháng', f"- **{sp.get('product', '?')}**: {sp['status']}" + (f" · [{sp.get('title')}]" if sp.get('title') else '')
+          + (' · ⚠️ chưa có ảnh của hãng, cần người thêm ảnh trước khi đăng' if sp.get('photo') == 'missing' else '')]
+    photo_missing |= sp.get('photo') == 'missing'
+dp = ed.get('device_pages', [])
+if dp:
+    L += ['', '### Trang giới thiệu thiết bị mới (thiết bị được nhắc trong bài nhưng chưa có trang)']
+    for d in dp:
+        L.append(f"- {d['product']}: {d['status']}" + (' · ⚠️ chưa có ảnh hãng' if d.get('photo') == 'missing' else '')
+                 + (f" ({'; '.join(d.get('rules') or [])})" if d.get('rules') else ''))
+linked = sorted({n for p in ed['pieces'] for n in p.get('linked', [])})
+if linked:
+    L += ['', 'Bài trong số này đã gắn link tới trang thiết bị: ' + ', '.join(linked) + '.']
 L += ['', '### Bản dịch và kiểm tra hình thức từng ngôn ngữ']
 bad_tr = False
 for lang, res in tr.items():
@@ -36,7 +51,7 @@ L += ['', '### Kiểm thử giao diện (iPhone 390px và desktop 1280px, EN + V
 L += [f'- ⚠️ {x}' for x in qa['problems']] or ['- ✅ Không tràn ngang, tiêu đề không quá 4 dòng, ảnh và font tải đủ, không lỗi script.']
 L += ['', 'Ảnh chụp màn hình: tab Actions của lần chạy này, mục *qa-shots*.', '',
       f"- Build + kiểm tra link: {'✅' if build_ok else '❌'}"]
-gate = 'approved' if ok and build_ok and not bad_tr and not qa['problems'] else 'needs-human'
+gate = 'approved' if ok and build_ok and not bad_tr and not qa['problems'] and not photo_missing else 'needs-human'
 L += [f"- Cổng tự động: **{'đạt, sẽ tự đăng 09:00' if gate == 'approved' else 'chưa đạt, cần người xem trước khi đăng'}**"]
 open(os.environ.get('GATE_FILE', 'gate.txt'), 'w').write(gate)
 print('\n'.join(L))

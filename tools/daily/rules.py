@@ -15,9 +15,9 @@ def brand_ids():
     return {b['id'] for b in json.load(open(os.path.join(ROOT, 'src', 'data', 'brands.json')))}
 
 
-def check(meta, body, allowed_urls=None):
+def check(meta, body, allowed_urls=None, word_range=None):
     p = []
-    lo, hi = cfg()['words']
+    lo, hi = word_range or cfg()['words']
     n = words(body)
     if not lo <= n <= hi + 100:
         p.append(f'length {n} words (target {lo}-{hi})')
@@ -61,6 +61,8 @@ def check(meta, body, allowed_urls=None):
     for u in re.findall(r'\]\((https?://[^)]+)\)', body):
         if allowed_urls is not None and u not in allowed_urls:
             p.append(f'link in body not from today\'s inbox: {u}')
+    if meta.get('kind') == 'philosophy' and not meta.get('houses'):
+        p.append('a philosophy piece needs its houses')
     if meta.get('kind') == 'review':
         for k in ('pros', 'cons'):
             if not meta.get(k):

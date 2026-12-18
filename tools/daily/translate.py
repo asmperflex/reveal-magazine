@@ -15,7 +15,7 @@ import hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import ART, PIPE, ROOT, STATE, cfg, deepseek_json, dump_md, load_json, log, read_article, save_json, split_md, parse_fm
 
-FIELDS = ['title', 'seoTitle', 'dek', 'summary', 'pull', 'pros', 'cons', 'scoreLabel', 'scoreNote', 'type', 'typeNote', 'price', 'rivals']
+FIELDS = ['title', 'seoTitle', 'dek', 'summary', 'pull', 'pros', 'cons', 'scoreLabel', 'scoreNote', 'type', 'typeNote', 'price', 'rivals', 'specs', 'specSource', 'award']
 LIMITS = {'title': (1.45, 80), 'seoTitle': (1.5, 75), 'dek': (1.5, 230), 'summary': (1.5, 200)}
 LANG = {'vi': ('Vietnamese', re.compile(r'[ăâđêôơưàảãáạằẳẵắặầẩẫấậèẻẽéẹềểễếệìỉĩíịòỏõóọồổỗốộờởỡớợùủũúụừửữứựỳỷỹýỵ]', re.I))}
 OUT = {'vi': os.path.join(ROOT, 'src', 'content', 'vi')}

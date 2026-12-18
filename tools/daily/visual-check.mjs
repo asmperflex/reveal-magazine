@@ -8,7 +8,7 @@ import { spawn } from 'node:child_process';
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const edition = JSON.parse(readFileSync(process.argv[2], 'utf8'));
-const pieces = edition.pieces.filter((p) => p.status === 'approved');
+const pieces = [...edition.pieces, ...(edition.device_pages || []), edition.special || {}].filter((p) => p.status === 'approved' && p.slug && p.category);
 const sites = [['en', 'dist', 4321], ['vi', 'dist-vi', 4322]];
 const servers = sites.map(([, dir, port]) => spawn('python3', ['-m', 'http.server', String(port), '-d', dir], { stdio: 'ignore' }));
 await new Promise((r) => setTimeout(r, 1500));

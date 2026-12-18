@@ -1,6 +1,7 @@
 name: Daily edition (draft 05:00 VN)
 
 # Every morning: gather news -> AI writes one piece per category -> editorial board reviews
+# -> device introduction pages for devices mentioned but missing (Claude web research), auto-links
 # -> DeepSeek translates the approved English -> format + visual QA per language -> pull request.
 # publish.yml merges the approved pull request at 09:00 Vietnam time and deploys.
 # Needs secrets ANTHROPIC_API_KEY (writer + board) and DEEPSEEK_API_KEY (translation). See docs/DAILY.md.
@@ -63,11 +64,14 @@ jobs:
           [ -z "$DEEPSEEK_API_KEY" ] && echo "::warning::No DEEPSEEK_API_KEY: translations are skipped; the PR will need a human."
           true
       - run: npm ci
-      - run: pip install --quiet anthropic
+      - run: pip install --quiet anthropic pillow
       - name: 1. Gather press and forum items
         run: python3 tools/daily/collect.py
       - name: 2. Write + editorial board
         run: python3 tools/daily/write.py
+      - name: 2b. Device pages for devices mentioned but not yet on Reveal (web research) + links
+        if: env.ANTHROPIC_API_KEY != ''
+        run: python3 tools/daily/products.py
       - name: 3. Translate approved English + format review
         if: env.DEEPSEEK_API_KEY != ''
         run: python3 tools/daily/translate.py
@@ -102,7 +106,7 @@ jobs:
           git config user.name "Reveal editorial bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$B"
-          git add src/content/articles src/content/vi pipeline/inbox pipeline/editions pipeline/state/*.json
+          git add src/content/articles src/content/vi src/assets/photos src/data/site.json pipeline/inbox pipeline/editions pipeline/state/*.json
           if git diff --cached --quiet; then echo "Nothing new today."; cat pr-body.md >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git commit -q -m "Daily edition $REVEAL_DATE"
           git push -f origin "$B"

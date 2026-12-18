@@ -156,5 +156,31 @@
       "nordost": "Nordost",
       "shunyata": "Shunyata Research"
     }
+  },
+  "max_product_pages_per_day": 4,
+  "special_words": [
+    1400,
+    2200
+  ],
+  "monthly_specials": {
+    "_note": "Monthly special issue (1st of each month): one statement 'dinosaur' flagship, long-form. Taken in order; a device that already has a page on Reveal is skipped. Edit freely.",
+    "queue": [
+      "Living Voice Vox Olympian",
+      "MBL 101 X-treme",
+      "Göbel Divin Noblesse",
+      "Avantgarde Trio G3 with Basshorn",
+      "YG Acoustics Sonja XV",
+      "Rockport Technologies Arrakis",
+      "Estelon Extreme Mk II",
+      "Vivid Audio Moya M1",
+      "Focal Grande Utopia EM Evo",
+      "Stenheim Reference Ultime Two",
+      "Gryphon Kodo",
+      "Dan D'Agostino Relentless",
+      "Wadax Atlantis Reference DAC",
+      "MSB Select DAC II",
+      "Kronos Discovery",
+      "Goldmund Apologue Anniversary"
+    ]
   }
 }
