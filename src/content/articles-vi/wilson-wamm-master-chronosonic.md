@@ -33,6 +33,6 @@ thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audi
 
 WAMM Master Chronosonic là cặp loa cuối cùng Dave Wilson thiết kế, và nó như bản tóm tắt mọi điều ông tin tưởng. Các mô-đun phía trên có thể đặt chính xác đến mức âm thanh từ mỗi củ loa đến tai người nghe chỉ lệch nhau vài micro giây.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
 Những người may mắn được nghe kể về một âm trường vững chắc đến kinh ngạc và một tầm vóc mà phòng nhỏ đơn giản là không chứa nổi.

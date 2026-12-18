@@ -3,7 +3,7 @@ title: "Nordost Odin 2: sợi dây biến mất"
 dek: "Hai mươi sáu sợi mạ bạc, mỗi sợi lơ lửng trong ống không khí riêng: flagship của Nordost đòi dây loa phải hoàn toàn đứng sang một bên."
 summary: "Dây loa Supreme Reference của Nordost: 26 lõi đặc mạ bạc, kỹ thuật Dual Mono-Filament và vận tốc truyền 98%."
 scoreLabel: "Chuẩn mực"
-scoreNote: "Chủ nhân và giới phê bình mô tả tốc độ, độ thoáng và nền nhiễu thấp đến lạ. Một số hệ thống thấy nó hơi gầy, và mức giá đòi một hệ thống đã ở đỉnh cao."
+scoreNote: "Giới phê bình mô tả tốc độ, độ thoáng và nền nhiễu thấp đến lạ. Một số hệ thống thấy nó hơi gầy, và mức giá đòi một hệ thống đã ở đỉnh cao."
 price: "Giá theo yêu cầu"
 type: "Dây loa"
 typeNote: "dòng Supreme Reference"
@@ -19,7 +19,7 @@ pull: "Sợi dây bạn ít để ý nhất là sợi đã làm tròn việc nh�
 
 Odin 2 là câu trả lời của Nordost cho một câu hỏi đơn giản: dây loa sẽ nghe ra sao nếu nó không thêm gì cả? Hai mươi sáu lõi đặc mạ bạc chạy song song trong một dải dẹt, mỗi lõi được quấn bằng Dual Mono-Filament để gần như lơ lửng hoàn toàn trong không khí. Giới phê bình và chủ nhân mô tả kết quả bằng những chữ lặp đi lặp lại: tốc độ, tĩnh lặng và không gian.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
 Transient đến tức thì đến giật mình, và âm tắt dần vào một nền tối đến mức chi tiết nhỏ tự bước ra. Hình ảnh chính xác và âm trường vươn xa khỏi hai cặp loa.
 

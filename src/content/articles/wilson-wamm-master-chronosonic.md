@@ -33,6 +33,6 @@ thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audi
 
 The WAMM Master Chronosonic was the last loudspeaker Dave Wilson designed, and it reads like a summary of everything he believed. Its upper modules can be positioned so precisely that each driver’s output reaches the listener within microseconds of the others.
 
-## What listeners hear
+## What reviewers hear
 
 Those fortunate enough to hear one describe a soundstage of startling solidity and a sense of scale that small rooms simply cannot contain.

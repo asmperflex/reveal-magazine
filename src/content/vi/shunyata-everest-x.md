@@ -17,9 +17,9 @@ pull: "Sự tĩnh lặng là thiết bị đầu tiên của mọi hệ thống 
 
 ## Kết luận
 
-Everest-X là loại thiết bị khách không bao giờ để ý còn chủ nhân không bao giờ bỏ. Shunyata Research đã gom mọi hiểu biết về nhiễu điện lưới vào một bộ phân phối duy nhất nuôi cả hệ thống, và đồng thuận chung là nó hạ nền nhiễu mà không làm cùn độ động như các bộ lọc đời cũ.
+Everest-X là loại thiết bị khách không bao giờ để ý. Shunyata Research đã gom mọi hiểu biết về nhiễu điện lưới vào một bộ phân phối duy nhất nuôi cả hệ thống, và đồng thuận chung là nó hạ nền nhiễu mà không làm cùn độ động như các bộ lọc đời cũ.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
 Nền âm tối hơn, tĩnh hơn; độ động bung tự do hơn; và cảm giác nhịp chắc hơn. Giới phê bình mô tả hiệu quả không như thêm vào điều gì, mà như gỡ đi một lớp sương mù họ chưa từng biết là có.
 

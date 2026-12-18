@@ -30,9 +30,9 @@ thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Detai
 
 ## The verdict
 
-Everest-X is the kind of component that guests never notice and owners never give up. Shunyata Research has gathered everything it knows about mains noise into a single distributor that feeds a whole system, and the consensus is that it lowers the noise floor without the dulling of dynamics that older filters once brought.
+Everest-X is the kind of component that guests never notice. Shunyata Research has gathered everything it knows about mains noise into a single distributor that feeds a whole system, and the published reports say it lowers the noise floor without the dulling of dynamics that older filters once brought.
 
-## What listeners hear
+## What reviewers hear
 
 A darker, quieter background; dynamics that swell more freely; and a firmer sense of timing. Reviewers describe the effect less as an addition than as the removal of a haze they had not known was there.
 

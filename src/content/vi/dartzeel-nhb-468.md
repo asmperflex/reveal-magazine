@@ -16,11 +16,11 @@ cons: ["Công suất giảm với tải 2 Ω", "Mỗi monoblock nặng 70 kg"]
 
 ## Kết luận
 
-Ampli darTZeel luôn đặt âm nhạc trước số đo, và NHB-468 là biểu hiện thuần khiết nhất của niềm tin ấy. Người nghe mô tả những sắc màu âm thanh giàu có khác thường và một cách trình diễn có cảm giác đang sống, chứ không phải đang bị phân tích.
+Ampli darTZeel luôn đặt âm nhạc trước số đo, và NHB-468 là biểu hiện thuần khiết nhất của niềm tin ấy. Giới phê bình mô tả những sắc màu âm thanh giàu có khác thường và một cách trình diễn có cảm giác đang sống, chứ không phải đang bị phân tích.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
-Giọng hát có thân và có hơi thở; tiếng dây có nhựa thông và có gỗ. Nhiều chủ nhân kể họ nghe lâu hơn, khuya hơn bao giờ hết.
+Giọng hát có thân và có hơi thở; tiếng dây có nhựa thông và có gỗ. Không chỉ một bài đánh giá kể về việc nghe lâu hơn, khuya hơn dự định.
 
 ## Nơi ý kiến chia đôi
 

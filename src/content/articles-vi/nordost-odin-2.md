@@ -13,7 +13,7 @@ date: "2026-12-18"
 readMinutes: 6
 score: 4.6
 scoreLabel: "Chuẩn mực"
-scoreNote: "Chủ nhân và giới phê bình mô tả tốc độ, độ thoáng và nền nhiễu thấp đến lạ. Một số hệ thống thấy nó hơi gầy, và mức giá đòi một hệ thống đã ở đỉnh cao."
+scoreNote: "Giới phê bình mô tả tốc độ, độ thoáng và nền nhiễu thấp đến lạ. Một số hệ thống thấy nó hơi gầy, và mức giá đòi một hệ thống đã ở đỉnh cao."
 price: "Giá theo yêu cầu"
 type: "Dây loa"
 typeNote: "dòng Supreme Reference"
@@ -32,7 +32,7 @@ thumb: {"src": "../../assets/photos/nordost-odin2-detail.jpg", "alt": "Detail of
 
 Odin 2 là câu trả lời của Nordost cho một câu hỏi đơn giản: dây loa sẽ nghe ra sao nếu nó không thêm gì cả? Hai mươi sáu lõi đặc mạ bạc chạy song song trong một dải dẹt, mỗi lõi được quấn bằng Dual Mono-Filament để gần như lơ lửng hoàn toàn trong không khí. Giới phê bình và chủ nhân mô tả kết quả bằng những chữ lặp đi lặp lại: tốc độ, tĩnh lặng và không gian.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
 Transient đến tức thì đến giật mình, và âm tắt dần vào một nền tối đến mức chi tiết nhỏ tự bước ra. Hình ảnh chính xác và âm trường vươn xa khỏi hai cặp loa.
 

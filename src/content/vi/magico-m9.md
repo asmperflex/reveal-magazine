@@ -18,9 +18,9 @@ cons: ["Cần hai ampli stereo hoặc bốn ampli mono", "Phân tần và bộ n
 
 M9 là câu trả lời của Magico cho câu hỏi: điều gì xảy ra khi không tiếc bất cứ thứ gì. Mỗi tháp loa cao hơn hai mét, nặng gần nửa tấn, và bộ phân tần rời cho phép các củ bass được kéo bằng ampli riêng.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
-Tầm vóc là tiêu điểm. Người nghe kể về những cao trào giao hưởng cứ thế ập đến, không nén, không gắng sức, và một nền bass cảm nhận được bằng cơ thể nhiều như bằng tai. Phía trên, tweeter beryllium phủ kim cương giữ vững sự trung tính đặc trưng của Magico.
+Tầm vóc là tiêu điểm. Giới phê bình kể về những cao trào giao hưởng cứ thế ập đến, không nén, không gắng sức, và một nền bass cảm nhận được bằng cơ thể nhiều như bằng tai. Phía trên, tweeter beryllium phủ kim cương giữ vững sự trung tính đặc trưng của Magico.
 
 ## Nơi ý kiến chia đôi
 

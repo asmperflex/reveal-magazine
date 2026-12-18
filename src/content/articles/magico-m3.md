@@ -27,8 +27,8 @@ sources: [{"label": "The Absolute Sound announcement", "url": "https://www.theab
 
 ## The verdict
 
-The M3 brought graphene-coated cones and a carbon-and-aluminium enclosure into a more attainable Magico. Years on, owners still describe it with the same word: composure.
+The M3 brought graphene-coated cones and a carbon-and-aluminium enclosure into a more attainable Magico. Years on, it is still described with the same word: composure.
 
-## What owners hear
+## What reviewers hear
 
 Three seven-inch woofers move a great deal of air without fuss, and the midrange is described as exceptionally clean. It remains a benchmark against which newer designs are measured.

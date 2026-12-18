@@ -34,10 +34,10 @@ thumb: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "Two CH Preci
 
 M1.1 giống một nền tảng hơn là một sản phẩm. Một thân máy có thể chạy stereo, bridge hoặc mono, và hồi tiếp tổng có thể chỉnh từ không đến tối đa qua mười nấc, để chủ nhân tự định cán cân giữa độ kiểm soát và độ nở.
 
-## Điều giới chơi cảm nhận
+## Giới phê bình nghe thấy gì
 
 Trước hết là sự tĩnh lặng: một nền âm đen, im phăng phắc. Rồi đến độ kiểm soát, khi cả những cặp loa khó nhất cũng bị nắm trọn trong tay.
 
 ## Nơi ý kiến chia đôi
 
-Có người nghe thấy sự chính xác ở nơi người khác muốn sự lãng mạn. Chỉnh hồi tiếp là câu trả lời mà phần lớn chủ nhân đưa ra.
+Có người nghe thấy sự chính xác ở nơi người khác muốn sự lãng mạn. Chỉnh hồi tiếp là câu trả lời của chính CH Precision.
