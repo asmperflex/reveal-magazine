@@ -116,7 +116,7 @@ REVISE = {'type': 'object', 'additionalProperties': False, 'required': ['title',
           'properties': {k: {'type': 'string'} for k in ('title', 'dek', 'summary', 'body')}}
 
 
-def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=None, label='device'):
+def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=None, label='device', kind='profile'):
     """Research one device and write its page if it passes the house rules and the editorial board."""
     c = cfg()
     floor = c['price_floor_usd'].get(cat)
@@ -124,7 +124,7 @@ def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=No
     r, urls = research(name, brand, cat, floor, system)
     if r.get('skip'):
         return {'product': name, 'status': 'skipped'}
-    meta = {'title': r['title'], 'seoTitle': r.get('seoTitle'), 'kind': 'review', 'category': cat, 'tier': r.get('tier', 'high'),
+    meta = {'title': r['title'], 'seoTitle': r.get('seoTitle'), 'kind': kind, 'category': cat, 'tier': r.get('tier', 'high'),
             'brand': brand if brand in brands else None, 'product': name, 'dek': r['dek'],
             'summary': r['summary'], 'date': date, 'ai': True, 'sample': False, 'price': r.get('price') or None,
             'priceUsd': r.get('priceUsd'), 'type': r.get('type') or None, 'typeNote': r.get('typeNote') or None,
@@ -183,7 +183,7 @@ def monthly_special(date, idx):
                                    'category': {'type': 'string', 'enum': sorted(W.ARTICLE['properties']['mentions']['items']['properties']['category']['enum'])}}},
                    effort='low')
     res = make_page(name, q['brand'], q['category'], date, SPECIAL, tuple(c['special_words']),
-                    {'featured': True, 'award': 'Monthly special'}, 'MONTHLY SPECIAL ISSUE')
+                    {'featured': True, 'award': 'Monthly special'}, 'MONTHLY SPECIAL ISSUE', kind='review')
     log(f"[special] {name}: {res['status']}")
     return res
 

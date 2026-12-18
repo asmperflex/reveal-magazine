@@ -7,7 +7,7 @@ from common import ROOT, cfg, words
 CLICHES = ['delve', 'tapestry', 'testament to', 'in conclusion', 'game-changer', 'game changer', 'sonic nirvana', 'elevate your',
            'unleash', 'look no further', 'whether you\'re', 'in today\'s', 'it is worth noting', 'it\'s worth noting', 'embark',
            'symphony of', 'audio nirvana', 'jaw-dropping', 'mind-blowing', 'next level', 'next-level', 'boasts', 'as an ai']
-KINDS = {'review', 'essay'}
+KINDS = {'review', 'essay', 'profile'}
 CATS = {'loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones'}
 
 
