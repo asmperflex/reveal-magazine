@@ -18,7 +18,6 @@ typeNote: "module"
 specs: [["Chip giải mã", "bốn PCM1704 mỗi kênh"], ["Ngõ vào tiêu chuẩn", "AES3, đồng trục, quang"], ["Tùy chọn", "USB 3.000 USD; Ethernet 6.000 USD; ngõ analog 2.500 USD; nguồn rời 20.500 USD; clock rời 24.500 USD"]]
 specSource: "Chi tiết và giá theo Recommended Components 2026 của Stereophile."
 sources: [{"label": "Stereophile: Recommended Components 2026, digital processors", "url": "https://stereophile.com/content/recommended-components-2026-edition-digital-processors"}]
-image: {"src": "../../assets/photos/ch-c10-detail.jpg", "alt": "Một thiết bị số CH Precision màu bạc", "fit": "cover", "tone": "graphite", "credit": "CH Precision"}
 ---
 
 ## Thiết kế

@@ -11,7 +11,7 @@ dek: "Lập luận nặng ký nhất của Đan Mạch cho class A: 200 kg và d
 summary: "Gryphon Apex: class A thuần với dòng phân cực tùy chọn, gần 1.800 W vào 1 Ω ở bản mono, từ 87.500 bảng."
 date: "2026-12-03"
 readMinutes: 3
-price: "87.500 bảng bản stereo; 175.000 bảng / cặp mono (Anh)"
+price: "87.500 bảng bản stereo, Anh (mono 175.000 bảng một cặp)"
 type: "Ampli công suất"
 typeNote: "class A, phân cực chỉnh được, stereo hoặc mono"
 specs: [["Phân cực", "Green Bias: chủ nhân chọn mức class A"], ["Linh kiện công suất (mono)", "64 transistor lưỡng cực mỗi khối"], ["Tụ lọc (mono)", "khoảng 2 farad trên hai khối"], ["Biến áp (mono)", "bốn xuyến 2.000 VA"], ["Công suất mono", "gần 1.800 W vào 1 Ω"], ["Trọng lượng", "khoảng 200 kg (stereo)"]]
