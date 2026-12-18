@@ -2,7 +2,7 @@ import brandList from './data/brands.json';
 import { tr, LOCALE } from './i18n';
 export { tr, LANG } from './i18n';
 export const SITE_NAME = 'Reveal';
-export const TAGLINE = tr('Hi-End & Ultra Hi-End Review Magazine');
+export const TAGLINE = tr('Hi-End & Ultra Hi-End Magazine');
 // main: shown in the navigation and on the home page. Headphones stay a minor section (footer and search only).
 export const CATS = {
   loudspeakers: { name: tr('Loudspeakers'), art: 'spk', main: true, dek: tr('The last link in the chain, and the first thing you see. Floorstanders and stand-mounts that turn a room into a concert hall.') },

@@ -4,7 +4,7 @@ import { url, byDate } from '../lib';
 export async function GET(context: { site: URL }) {
   const all = (await getCollection('articles')).sort(byDate);
   return rss({
-    title: 'Reveal · Hi-End & Ultra Hi-End Review Magazine',
+    title: 'Reveal · Hi-End & Ultra Hi-End Magazine',
     description: 'The morning edition of Reveal: reviews, comparisons and philosophies of high-end and ultra high-end audio.',
     site: context.site,
     items: all.map((e) => ({ title: e.data.title, description: e.data.summary, pubDate: e.data.updated ?? e.data.date, link: url(e) })),

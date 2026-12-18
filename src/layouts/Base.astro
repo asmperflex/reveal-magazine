@@ -1,4 +1,5 @@
 ---
+import '../styles/fonts.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -32,9 +33,8 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <link rel="alternate" type="application/rss+xml" title="Reveal" href="/rss.xml">
 {site.editions.map((e) => <link rel="alternate" hreflang={e.lang} href={new URL(Astro.url.pathname, e.url).href} />)}
 <script is:inline set:html={`window.__T=${JSON.stringify(clientTable())}`} />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/BodoniModa-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
 </head>
 <body>
@@ -52,7 +52,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
   // Reveal on scroll: sections, cards and figures surface gently as they enter the view.
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const els = Array.from(document.querySelectorAll<HTMLElement>('.sh, .card, .vs figure, .secs a, .steps > div, .floors, .news > div, .brands li, .cmp article, .brief li, .pc, .verdict, .creeds a, .tiers li, .houses a, .day'));
-    els.forEach((el) => { const i = el.parentElement ? Array.from(el.parentElement.children).indexOf(el) : 0; el.style.setProperty('--d', Math.min(i, 6) * 0.08 + 's'); el.classList.add('rv'); });
+    els.forEach((el) => { const i = el.parentElement ? Array.from(el.parentElement.children).indexOf(el) : 0; el.style.setProperty('--d', Math.min(i, 4) * 0.05 + 's'); el.classList.add('rv'); });
     document.documentElement.classList.add('js');
     let pending = els, ticking = false;
     const check = () => { ticking = false; const h = innerHeight * 0.94; pending = pending.filter((el) => { const r = el.getBoundingClientRect(); if (r.top < h) { el.classList.add('in'); return false; } return true; }); if (!pending.length) { removeEventListener('scroll', on); removeEventListener('resize', on); clearInterval(iv); } };
