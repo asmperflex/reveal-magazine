@@ -52,3 +52,7 @@ Mỗi ngày 6 bài × (1-3 lần viết + 1-3 lần duyệt) với Claude Opus 5
 - `pipeline/affiliate.json`: đối tác và doanh thu affiliate cho báo cáo tuần.
 
 Thêm ngôn ngữ mới: thêm mã vào `languages`, thêm thư mục nội dung và bảng thuật ngữ, và bổ sung tên ngôn ngữ trong `translate.py` (LANG, OUT). Mỗi ngôn ngữ đi qua cùng bước review hình thức trước khi lên site.
+
+## Cập nhật 19/12/2026
+- Mọi mức giá là giá tham chiếu (nhãn "Ref. price"), ghi nguồn, năm, thị trường; không viết như lời chào bán.
+- Tiếng Việt tạm dừng theo quyết định của chủ báo: `pipeline/config.json` để `"languages": []` (lưu `"languages_paused": ["vi"]`). Khi mở lại, đưa "vi" về `languages` và chạy gate với `REVEAL_REQUIRE_VI=1`.

@@ -21,9 +21,8 @@
   "reviewer_model": "claude-opus-5-5",
   "translator_model": "deepseek-chat",
   "max_review_rounds": 2,
-  "languages": [
-    "vi"
-  ],
+  "languages_paused": ["vi"],
+  "languages": [],
   "price_floor_usd": {
     "loudspeakers": 10000,
     "amplification": 5000,

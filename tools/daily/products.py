@@ -26,7 +26,7 @@ Stay strictly neutral: describe, attribute, never promote. A device page is an o
 
 When you are done, answer with ONE JSON object only (no prose around it) with these keys:
 title (<= 68 chars), seoTitle (<= 60), dek (<= 180), summary (<= 160), tier ("ultra" or "high"), type (e.g. "Floorstanding loudspeaker"),
-typeNote (short), price (as published, with currency and year, or "" if not found), priceUsd (number or null),
+typeNote (short), price (reference price as published, with currency, year and market, or "" if not found; never phrased as an offer), priceUsd (number or null),
 specs (list of [label, value], 5-8 rows, only verified), specSource (one line naming where the specs come from),
 pros (3-5, concrete), cons (1-3, real caveats), pull (one sentence from the body),
 body (Markdown, 320-550 words, sections exactly "## The design", "## Where it sits" and, only if you actually read owner threads,

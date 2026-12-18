@@ -54,7 +54,11 @@ HONESTY (non-negotiable):
 - Every URL must be copied exactly from the material. Never write a URL yourself.
 - A review cites at least four sources, including at least two owner-forum threads and at least one press review.
   An essay cites at least two; any claim about what owners say needs a forum source.
-- Only gear that belongs in the magazine: nothing under the category's price floor. Ultra high-end houses lead."""
+- Only gear that belongs in the magazine: nothing under the category's price floor. Ultra high-end houses lead.
+- Every price is a REFERENCE price: give its source, year and market ("about $48,900 in the US, per Stereophile, 2025").
+  Never write that a product "sells for", "costs" or "is priced at" as an offer; never quote a dealer deal. In frontmatter
+  `price` holds the figure only (the site labels it "Ref. price").
+- Specifications are as the maker publishes them; where it matters, point the reader to the maker's official documentation."""
 
 ARTICLE = {
     'type': 'object', 'additionalProperties': False,
