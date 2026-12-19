@@ -37,10 +37,10 @@ None of this is a defect in the ordinary sense. It is a profile: an amplifier op
 
 **Ultra hi-end, $80,000 and beyond.** Audio Research's Reference 330M valve monoblocks cost £92,000 a pair in the UK; two M1.1s as monoblocks reach about $104,000; the darTZeel pair, $170,000. Here the houses stop chasing neutrality alone and commit to a voice. Lavigne's comparison of the 468 to "ML3'ish territory… but without the darker tones" is the language of character, not of specification.
 
-## Where the evidence thins
+## Where the amplifier evidence runs out
 
 One owner thread and one set of measurements cannot settle what a tier is worth. The WBF thread shows the limits of owner testimony: posters praise the 468's "liquidity" and "textures" without naming loudspeakers or rooms in the visible text, and the one dissenter owned the previous model, not this one. Forum reports are honest about preference and silent about matching, which is exactly where most of the result lies.
 
-## How to read the tiers
+## Reading the amplifier tiers as a buyer
 
 Begin with the loudspeaker's impedance curve, not the amplifier's price. If it stays above 4 ohms, a well-built hi-end amplifier may be where the measurable gains end, and the remaining choice is about voice. If it falls towards 2 ohms, measured clipping power into that load matters more than any review. Above $80,000, the deciding question is whether a house's character, darTZeel's second-harmonic warmth or CH Precision's configurability, suits the rest of the system. Our [darTZeel versus CH Precision](/amplification/dartzeel-vs-ch-precision/) comparison sets the two philosophies side by side.
