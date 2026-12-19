@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: MBL Noble Line N11/N15 review (2022)", "url": "
 image: {"src": "../../assets/photos/mbl-n11-front.jpg", "alt": "MBL Noble Line N11 preamplifier in gloss black with chrome feet and colour display", "fit": "contain", "tone": "white", "credit": "MBL, via Hi-Fi News"}
 ---
 
-## The design
+## A slim Berlin chassis that wakes to a hand
 
 The N11 is a slender object by high-end standards. Hi-Fi News measured the Noble Line casework at 45 cm wide and only 15 cm tall, finished in gloss black or white with control accents in polished gold or “palinux” silver. Like everything MBL sells, it is built by hand at the company’s Berlin factory.
 
@@ -30,9 +30,11 @@ It is an all-analogue line stage run through a large colour display and six “s
 
 Connectivity is generous. There are seven inputs as standard, five on RCA and two on XLR, with the option of a phono card or an extra XLR pair, plus a bypass for a home-theatre processor. Outputs come in two variable groups and a fixed-level pair, and SmartLink sockets on RJ45 let the preamplifier talk to other MBL components. Software updates load from an SD card.
 
+## Unity Gain: switching most of the gain off
+
 The feature that sets it apart is Unity Gain. In standard form the N11 offers +9.8 dB of gain, balanced in and out; engaged from the set-up menu, Unity Gain cuts that to +0.2 dB and turns the preamplifier into a buffered volume control. The Hi-Fi News boxout on the mode argued that most systems carry far more gain than a modern 2 V source needs, and that removing it lets the volume control work across its whole range instead of its least linear corner.
 
-## Where it sits
+## Below the 6010 D, matched to the N15
 
 The Noble Line sits beneath MBL’s Reference range, which is headed by the 6010 D preamplifier: £21,200 in the UK when Hi-Fi News tested the N11 at £11,500 in 2022. Its intended partner is the N15 monoblock, whose +27.9 dB of gain is matched to the N11. Stereophile lists the N11 at $17,700 in 2026.
 

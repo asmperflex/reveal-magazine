@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: Goldmund Telos 2800 review (2025)", "url": "ht
 image: {"src": "../../assets/photos/goldmund-telos-2800-angle.jpg", "alt": "Goldmund Telos 2800 monoblock in silver, three-quarter view with ribbed side, gold badge and black display", "fit": "contain", "tone": "studio", "credit": "Goldmund, via Stereophile"}
 ---
 
-## The design
+## A digital input on a power amplifier
 
 The Telos 2800 carries a feature few power amplifiers offer: an S/PDIF digital input, with a matching output. One cable from a digital source can feed the first monoblock and loop on to the second, and Goldmund argues that keeping the signal digital until it reaches the amplifier avoids extra conversions along the way. Stereophile’s review did not detail the conversion stage inside, so how much of a buyer’s existing DAC this replaces is a question to put to the maker.
 
@@ -30,6 +30,6 @@ Otherwise the design follows Goldmund’s long-standing priorities of speed and 
 
 Jim Austin found the amplifiers "fast, very fast", heard their naturalness as the best he had experienced, and noted that loud music somehow seemed "less loud" through them. His reservations were practical and candid: the price, which he expected some readers to dismiss outright; spade connections that are "slightly tricky" because of the heatsink layout; and Goldmund’s habit of publishing only unloaded distortion figures, which left the verdict on performance to Stereophile’s own measurements.
 
-## Where it sits
+## The smaller statement in the Telos line
 
 Despite the price, the 2800 is not the top of the Telos line. Stereophile cites the larger Telos 8800 at 1,400 W into 8 Ω. The 2800 is the smaller statement, for rooms and loudspeakers that do not need that scale.

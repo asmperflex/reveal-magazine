@@ -21,7 +21,7 @@ sources: [{"label": "Hi-Fi News: dCS Varèse review (2025)", "url": "https://www
 image: {"src": "../../assets/photos/dcs-varese-stack.jpg", "alt": "dCS Varèse stack: User Interface with black display on top of the sculpted silver Mono DACs, Master Clock and Core", "fit": "contain", "tone": "graphite", "credit": "dCS, via Hi-Fi News"}
 ---
 
-## The design
+## Five boxes on one cable
 
 Varèse takes the functions of a streaming DAC and spreads them across five boxes. The Core does the heavy signal processing and holds the network and USB-A inputs; two Mono DACs carry the newest form of the Ring DAC, now called the Differential Ring DAC, with a matrix of 2 × 48 resistor current sources in each; a User Interface supplies the large touchscreen, Bluetooth for a ring-shaped rechargeable remote, AirPlay and Google Cast; and a Master Clock with two oven-controlled oscillators, one for each family of sample rates, keeps everything in step.
 
@@ -29,6 +29,6 @@ The cabling problem such a stack implies is solved by ACTUS, the Audio Control &
 
 In the Hi-Fi News room, with Constellation amplification and Wilson Alexx V SP loudspeakers, Andrew Everard described the effect as "rightness" and wrote that it made other front ends "sound just a bit fake". The magazine has since used Varèse as the source in its reviews of the [CH Precision M10](/amplification/ch-precision-m10/), the [L1](/amplification/ch-precision-l1/) and the [Audio Research Reference 330M](/amplification/audio-research-reference-330m/).
 
-## Where it sits
+## Above the old Hi-Fi News reference
 
 Varèse sits above the [Vivaldi Apex](/digital/dcs-vivaldi-apex/), which had been the Hi-Fi News reference before it. dCS says it will be built in limited numbers. Roon Ready status arrived by firmware during the review, and a CD/SACD transport has since joined the family.

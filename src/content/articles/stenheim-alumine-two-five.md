@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: Recommended Components 2026, loudspeakers", "u
 image: {"src": "../../assets/photos/stenheim-alumine-two-five-photo.jpg", "alt": "A pair of Stenheim Alumine Two.Five loudspeakers", "fit": "contain", "tone": "white", "credit": "Stenheim, via Stereophile"}
 ---
 
-## The design
+## Aluminium, high sensitivity and a 42 Hz port
 
 Stenheim builds its loudspeakers in the Swiss Valais, and its signature is the material most makers avoid for a whole enclosure: aluminium. The Alumine Two.Five is a slender tower whose cabinet is made of it, with a soft-dome tweeter of one inch and two woofers with cellulose cones, loaded by a port that Stereophile’s listing gives as tuned to 42 Hz.
 
@@ -32,6 +32,6 @@ Sensitivity is only half the load question; impedance is the other, and the list
 
 The 42 Hz port tuning sets expectations for bass. It is a speaker for real rooms rather than very large ones, and a rear or front port near a wall will reinforce the lower octaves, so placement will matter more than the slim footprint suggests. No owner discussion was read for this profile.
 
-## Where it sits
+## An accessible way into Stenheim
 
 As its name suggests, the Two.Five sits between Stenheim’s Alumine Two and the larger Alumine models, in a range that rises to the Reference Ultime. Stereophile lists it at $24,900 a pair in 2026, which makes it one of the most accessible ways into the brand’s aluminium construction.

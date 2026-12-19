@@ -21,14 +21,16 @@ sources: [{"label": "Hi-Fi News: dCS Lina system review (2022)", "url": "https:/
 image: {"src": "../../assets/photos/dcs-lina-stack.jpg", "alt": "dCS Lina stack in black: Network DAC with display on top, Master Clock in the middle, Headphone Amplifier with XLR outputs and volume knob below", "fit": "contain", "tone": "white", "credit": "dCS, via Hi-Fi News"}
 ---
 
-## The design
+## One system in three matching boxes
 
 Lina is less a headphone amplifier than a complete playback system in three boxes of identical size, each 22 cm wide in black machined aluminium and about 7 kg. The pieces are meant to be used together, but Hi-Fi News made a point of using them apart: the Network DAC also served as the streaming front end of Andrew Everard’s main system, where he found it "highly accomplished".
 
 The Network DAC runs dCS’s standard Ring DAC, not the newer Apex version that was rolling out across the larger models when Lina launched, because Lina’s development predated it. Streaming relies on the S800 platform from Vienna’s StreamUnlimited, with dCS concentrating on conversion. Inputs cover Ethernet, USB-B, USB-A for drives up to a suggested 32 GB, optical, two S/PDIF and AES/EBU. Owners get selectable upsampling to DXD or DSD, two PCM and four DSD filters, and three crossfeed settings done in DSP, all reached through the Mosaic app. Paul Miller measured jitter at around 20 ps.
 
+## dCS’s first all-analogue amplifier, and a clock
+
 The Headphone Amplifier is dCS’s first all-analogue amplification product. It has a 6.35 mm socket, a balanced XLR and separate left and right XLRs, plus analogue inputs including a buffered option with extra gain. Its output impedance of about 0.7 Ω means only a 0.16 dB loss into a 32 Ω headphone. The Master Clock uses oven-controlled crystal oscillators and can serve other equipment with 44.1 kHz or 48 kHz word-clock inputs.
 
-## Where it sits
+## Below the Bartók, filed under digital
 
 Lina sits below the Bartók, which at £17,750 combined a streamer, DAC and headphone amplifier in one chassis and seeded parts of Lina’s design. Reveal files Lina under digital because its core, the Network DAC with the dCS Ring DAC and the Mosaic streaming platform, is the part that sits at the heart of a loudspeaker system just as easily; the amplifier and the clock are additions to it. The Network DAC has since been revised as Lina Network DAC 2.0.

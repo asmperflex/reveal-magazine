@@ -39,15 +39,15 @@ The listening reports that do exist disagree sharply. Jason Victor Serinus, cove
 
 <!-- cut -->
 
-## The rooms and systems
+## Show rooms, never a home
 
 Every documented system is a demonstration, not a home. At CES 2017 the Enigma Veyron 2 ran on Lamm electronics with Tchernov Audio Ultimate speaker cables and interconnects; Serinus noted that industry chatter in the room hurt the listening. At the March 2023 session reported by HiFi Report, the distributor Wen Hung Audio used its largest room, a Boulder 2120 DAC, 3010 preamplifier and 3050 monoblocks, with Roon and its built-in parametric EQ, and adjusted toe-in during the visit.
 
-On What's Best Forum, one member wrote simply: "Heard the Enigma Veyron 2Ds. Sounded very good with Goldmund electronics." Another post in the same thread shared photographs of a Goldmund and Kharma dealer system at the Hong Kong AV show in August 2021, without listening notes. That thread was opened by a member identifying as a Canadian distributor, Music First, whose opening post begins "Kharma Fanboy here", a context worth keeping in mind.
+On What's Best Forum, one member wrote simply: "Heard the Enigma Veyron 2Ds. Sounded very good with Goldmund electronics." Another post in the same thread shared photographs of a Goldmund and Kharma dealer system at the Hong Kong AV show in August 2021, without listening notes. That thread was opened by a member identifying as a Canadian distributor, whose opening post begins "Kharma Fanboy here", a context worth keeping in mind.
 
 Kharma's own photograph of the EV-2D shows a pair in a Kharma-branded demonstration room beside the company's Enigma Veyron audio rack. Kharma also sells its own MP1000 amplifier and Enigma Veyron cables, which suggests the maker's preferred system is a closed one.
 
-## Where owners agree
+## Diamond treble, and little else agreed
 
 No owner consensus can be reported, because no owner reports were found. What the listeners who have heard it agree on is narrower: the treble. Serinus found the highs "more lively" than the competing room; HiFi Report called them "perfectly balanced". The EV-2D's treble section, a 1-inch diamond concave tweeter flanked by two 2-inch diamond concave tweeters arranged in an X-shaped plate, is the feature Kharma itself emphasises, and the one part of the design no listener has criticised.
 
@@ -55,7 +55,7 @@ Image height is the other recurring note: "fabulous" for Serinus, while HiFi Rep
 
 The specifications, from Kharma: a four-way, seven-driver system with two 7-inch and two 11-inch Omega-F drivers, 24 Hz to 90 kHz, 93 dB sensitivity, 4 ohms nominal with a 3.4-ohm minimum, 500 W continuous power handling and a maximum output of 120 dB. Stereophile reported that the Omega-F drivers use carbon-fibre cones, a carbon voice coil and a neodymium magnet cluster, and that the cabinet is CNC-milled bulletwood. HiFi Report lists the alignment as bass reflex.
 
-## The caveats
+## Thin evidence, contested bass
 
 Evidence is the main caveat. Two press reports, one of them from a session hosted and tuned by the distributor with EQ applied, and one contradicted on bass by the other, are not enough to judge a speaker at this price.
 
@@ -65,7 +65,7 @@ The size is considerable: 1,990 mm tall, 480 mm wide and 810 mm deep. The 93 dB 
 
 Price is opaque. Stereophile's $437,500 dates from 2017; Kharma's site lists no price, and a What's Best Forum reply cited the same figure secondhand from a 2021 directory. Finishes are bespoke: the standard is gloss piano black with Macassar wood panels and gold trim, with options up to aubergine lacquer and rose-gold details. No resale data was found.
 
-## System synergy
+## Hearing it before believing it
 
 On the evidence available, the EV-2D has been shown with Lamm, Boulder and Goldmund amplification, three very different philosophies, and with Kharma's own MP1000 in the company's catalogue. The listeners who liked it most heard it on high-power solid state in large, treated rooms with toe-in and EQ adjusted by the distributor.
 

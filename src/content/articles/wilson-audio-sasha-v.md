@@ -38,7 +38,7 @@ So the question is not whether the Sasha V is better than its predecessor. Almos
 
 <!-- cut -->
 
-## The rooms and systems
+## Valve preamps, Victorian floors and a Centaur
 
 The record of long-term Sasha V owners on the forums is still thin. Most first-hand posts are dealer auditions or reports from owners of earlier Sashas, and they should be read that way.
 
@@ -46,7 +46,7 @@ The most specific chain in the What’s Best Forum thread pairs the speaker with
 
 The press rooms are better documented. Matson’s is the second floor of an 1872 Queen Anne Victorian with no right angles and a bouncy wood floor, driven by a McIntosh MC462 at “a significant fraction of 425Wpc”, with final installation by Chris Forman of Innovative Audio. Ken Kessler used a Constellation Centaur II stereo amplifier for Hi-Fi News.
 
-## Where owners agree
+## What the new midrange changed
 
 The midrange is the consistent theme. The DAW-and-Alexx owner heard a more natural voice; an auditioning listener on the same forum described “enormous transparency and resolution” and a soundstage “finely delineated and dimensioned”, with bass that was “neutral, extended, dynamic, controlled”. Against the Sasha 2, one listener found the older model “too dark and unrevealing”.
 
@@ -54,7 +54,7 @@ Matson’s notes run the same way. Compared with his DAWs he heard more separati
 
 The measurements support the impression of a low-distortion design. Hi-Fi News recorded THD of 0.25% at 100 Hz and 0.12% at 1 kHz at 90 dB, “a low sub-0.3% from 100Hz-10kHz”, bass extension to 30 Hz (−6 dB), and pair matching within 0.75 dB.
 
-## The caveats
+## A 1.1-ohm EPDR and a grille notch
 
 The load is real. Stereophile’s 2.36 Ω minimum at 82 Hz and Hi-Fi News’s 1.1 Ω EPDR at 63 Hz fall exactly where kick drum and bass guitar live. Matson’s summary is plain: “They need juice to sit up and show what they are capable of.” On Audiogon, a Sasha 2 owner running a Naim NAP found it short of detail and power, and a Luxman M900u bass-light and too bright; another member described Wilsons generally as “famous for unforgiving impedance curves”.
 
@@ -62,7 +62,7 @@ The grilles are not neutral. Miller measured a 6 dB notch at 2.7 kHz caused by t
 
 Set-up is physical and fussy. The upper module’s rake and distance are set with calibrated spikes; in Matson’s room the best position sat 16 inches further toward the front wall and 4 inches further toward the side walls than the DAW’s, and a rear wall an inch out of square disturbed the time alignment. He also warns the V is less forgiving of poor recordings. One auditioning What’s Best Forum member heard “a bit more presence” in the upper mids and found the bottom end “missing that last ounce of impact” next to the [Alexia V](/loudspeakers/wilson-alexia-v/).
 
-## System synergy
+## Amplifiers that hold their voltage
 
 The evidence points to amplifiers that hold their voltage into 2 Ω: the McIntosh, Constellation, Gryphon and D’Agostino designs named above all handled it in the reports read. The Audiogon experience with the Sasha 2 suggests a lean, bright amplifier will make the speaker leaner and brighter; one owner there concluded that “the Wilsons in my room need a warm support system”, and the same logic appears to apply to the V, whose upper midrange some listeners already find forward.
 

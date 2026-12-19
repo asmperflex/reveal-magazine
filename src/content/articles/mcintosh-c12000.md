@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: McIntosh MA252 review, sidebar on McIntosh’s 
 image: {"src": "../../assets/photos/mcintosh-c12000-photo.jpg", "alt": "McIntosh C12000 controller and valve preamplifier on a rack at a show", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)", "pos": "50% 20%"}
 ---
 
-## The design
+## Two chassis and a choice of output stage
 
 McIntosh Laboratory has built amplifiers since 1949, and its catalogue has always held both camps: Hi-Fi News names the 75 W-per-channel MC275 valve amplifier as the company’s defining product, while noting that McIntosh now makes solid-state designs of equal standing. The C12000 is the reference preamplifier that refuses to choose. It carries two complete output stages, one built around tubes and one around transistors, and the owner selects between them.
 
@@ -32,6 +32,6 @@ Connectivity follows the McIntosh habit of serving the whole system from the pre
 
 What the dual output stage changes in practice is the open question. The maker presents it as a choice of character to suit the recording; whether owners settle on one stage and leave it there is something that only long-term use would show, and no owner discussion was read for this profile.
 
-## Where it sits
+## Partnering the Autoformer amplifiers
 
 The C12000 is McIntosh’s reference preamplifier, listed by Stereophile at $19,000 in 2026. It is the logical partner for the company’s Autoformer-coupled power amplifiers, among them the stereo [MC462](/amplification/mcintosh-mc462/), for owners who want a McIntosh front end with both valve and transistor voices on tap.

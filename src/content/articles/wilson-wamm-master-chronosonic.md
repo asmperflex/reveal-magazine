@@ -38,13 +38,13 @@ What it sounds like in a private house after the installer leaves is much harder
 
 <!-- cut -->
 
-## The rooms and systems
+## Provo, Lisbon and almost nowhere else
 
 The best-documented system is Wilson’s own. Jason Victor Serinus heard the WAMM for Stereophile on 8 December 2016 in the Wilsons’ living room in Provo, Utah: 39 by 29.5 feet, with a ceiling rising from about 10.5 to 16.5 feet, polycylindrical diffusors, and his seat about 13.5 feet from the speakers. The chain was a Basis Inspiration turntable with Vector 4 arm and Lyra Etna SL cartridge into an Audio Research Reference Phono 2, a Studer A80 tape deck modified by John Curl, and a dCS Vivaldi DAC and transport, through a VTL 7.5 Series III preamplifier to Dan D’Agostino Momentum M400 monoblocks, all on Transparent Opus and Magnum Opus Gen 5 cables, with no power conditioning. He estimates he listened for “an hour or two”.
 
 The most detailed forum account comes from a What’s Best Forum member who heard it at Imacustica, the Wilson distributor in Lisbon, with Master Subsonic woofers. There the WAMMs were driven by D’Agostino Relentless monoblocks from a D’Agostino Momentum preamplifier and a dCS Vivaldi One. Another member in the same thread reports that the Master Subsonics are powered by Parasound Halo amplifiers and use 12-inch drivers.
 
-## Where owners agree
+## What every documented listener heard
 
 No owner in the threads read here describes living with a WAMM, so this section reports what every documented listener agreed on.
 
@@ -52,7 +52,7 @@ Scale and realism come first. The Lisbon listener called it “in most aspects s
 
 Alignment matters as much as Wilson claims. A member familiar with Wilson’s procedure writes that measured distance settings, rather than baseline settings, produced a “large improvement”. Another reports that the WAMM in Wilson’s Music Room produces the same output at 23 Hz as at 1 kHz, a claim made on the forum rather than in a published measurement.
 
-## The caveats
+## Demonstration rooms, Subsonics and size
 
 The first caveat is evidence. Every documented impression was formed in a room prepared by Wilson or its distributor, with the company’s own staff present. Serinus’s audition happened in the company of Dave, Sheryl Lee and Daryl Wilson and John Giolas.
 
@@ -62,7 +62,7 @@ The third is completeness. The Lisbon listener reports that all WAMM customers t
 
 The fourth is size. At about 2.2 metres tall, 26 inches wide and 36.5 inches deep, and with Wilson demonstrating it in a room close to 12 by 9 metres, the WAMM needs space that few private rooms offer. Production was limited to 70 pairs, which keeps the second-hand market small. Wilson’s own WAMM listings page in December 2026 showed four systems, in Quartz, Cranberry Pearl, a custom Intercept White and Imola Red, each sold with two Master Subsonics included and no price published: in every listed system, the subwoofers come with the speakers.
 
-## System synergy
+## The D’Agostino-and-dCS pattern
 
 Every documented WAMM system uses high-power, high-current solid-state amplification: D’Agostino Momentum M400 monoblocks in Provo, D’Agostino Relentless in Lisbon. Sources in both rooms were dCS Vivaldi, with analogue from Basis and Lyra in Wilson’s own house. A buyer would be wise to hear the speaker with a similar chain before departing from it.
 

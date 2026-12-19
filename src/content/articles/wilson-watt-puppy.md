@@ -22,7 +22,7 @@ sources: [{"label": "Wilson Audio: The WATT/Puppy product page", "url": "https:/
 image: {"src": "../../assets/photos/wilson-watt-puppy-blonde.jpg", "alt": "Wilson Audio The WATT/Puppy in Blonde Silver Satin, front three-quarter view without grilles", "fit": "contain", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
-## The design
+## From session monitor to anniversary model
 
 The WATT began as a tool. In 1985 David Wilson, then working as a recording engineer, built a compact monitor to take to recording sessions, and the rod handle on its back was there so he could carry it. The Puppy bass module grew beneath it, and the pair went through eight series between 1986 and 2011, when Series 8 was retired. Wilson notes that early Puppies were built from a laminated high-density fibreboard and early WATTs from PMMA, the acrylic better known as Perspex.
 
@@ -30,6 +30,6 @@ The current model, launched in 2024, Wilson’s 50th-anniversary year, is descri
 
 The enclosure uses three of Wilson’s composites in specific roles: X-Material for the shell and internal bracing, S-Material to couple the midrange to the WATT’s front baffle, and V-Material on top of the Puppy as the damping interface on which the WATT sits. The crossover carries Wilson’s own AudioCapX-WA capacitors, wound in-house by its Reliable Capacitors department, here in a copper version first introduced with the Sasha V. Adjustable spikes and a bubble level are part of the set-up kit, and during 2024 the speaker carried a 50th-anniversary medallion matched to its hardware colour.
 
-## Where it sits
+## Between Sabrina and Sasha
 
 In price the WATT/Puppy sits between the Sabrina V and the Sasha V: Stereophile lists it at $41,500 a pair in standard finish and $45,700 in Premium Pearl in 2026. It shares drivers with both neighbours, so the reason to choose it is the two-box form and its history rather than a different driver set. Wilson’s own gallery sets it beside the WATT P1 and the WP5 of earlier decades, which says plainly what is being sold.

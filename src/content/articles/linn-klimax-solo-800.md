@@ -24,12 +24,12 @@ image: {"src": "../../assets/photos/linn-klimax-solo-800-photo.jpg", "alt": "Lin
 
 The Klimax Solo 800 overturns a habit of the high-end power amplifier: that more watts must mean more weight. Linn rates it at 400 W into 8 Ω, 800 W into 4 Ω and 1.2 kW into 2 Ω, a true doubling as the load halves, yet each monoblock weighs, in Stereophile’s words, “a teeny bit less than 60lb”. Jason Victor Serinus, reviewing it in May 2024, noted that it set a record for price per watt and per pound among the class-AB monoblocks he had reviewed. The paradox rests on one decision that traditionalists still argue over: a switch-mode power supply in a class-AB amplifier.
 
-## The design
+## Adaptive bias and a machined heatsink
 
 The signal path is linear and transistor-based, with a class-AB output stage. What Linn has changed is around it. Adaptive Bias Control uses a digital algorithm to hold the output stage’s bias constant rather than leaving it to drift with temperature. The power supply is a switching design with power factor correction, which, Serinus wrote, makes the amplifier “a much better citizen on your mains network” than a conventional transformer-and-capacitor supply drawing current in peaks.
 
 The heatsink fins are machined from a solid block of aluminium, and Serinus describes the amplifier as relatively compact for its rating and easy to manoeuvre. Linn claims it runs cool without a fan; Stereophile treats that, like several other statements, as the maker’s design claim rather than a measured result. Linn’s engineers told the magazine that their goals were very low distortion, low noise, low output impedance and wide bandwidth, and that they did not tune the amplifier by ear.
 
-## Where it sits
+## A flagship beside the Solo 500
 
 The Solo 800 is the flagship of Linn’s Klimax amplification and a new model, not a replacement: the Klimax Solo 500 remains in production below it. Stereophile reported a US price of $90,000 a pair at the time of review. Two practical points from the review: the amplifier is installed by Linn dealers and was supplied without a printed manual, and the information about it appeared online only after the review period had started. Buyers should expect the relationship with the dealer to be part of ownership.

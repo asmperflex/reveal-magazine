@@ -24,7 +24,7 @@ image: {"src": "../../assets/photos/magico-m2-room.jpg", "alt": "Magico M2 louds
 
 The M2 is Magico’s answer to a domestic problem: how to bring the carbon-fibre construction of its flagships into a loudspeaker that stands 45 inches tall on its base and weighs 165 lb (75 kg). It is the smallest floorstander in the M-Series, and its trick is not size but shape: a curved shell that, Magico says, is 30 per cent smaller outside than an aluminium box of the same internal volume.
 
-## The design
+## A carbon monocoque in a smaller tower
 
 The enclosure is a monocoque laid up from multiple layers of carbon fibre to a total thickness of 3/8 inch, the technique Magico first used on the M6. The maker claims a strength-to-weight ratio 60 times that of machined or extruded aluminium parts and half the weight. Inside, a three-axis matrix and three front-to-back tension rods brace the shell; pairs ordered with the MPOD three-point stand come with a case holding six MPODs and a torque wrench, because the tension rods are meant to be checked periodically. The curved walls are there to break up internal standing waves and avoid edge diffraction outside.
 
@@ -32,6 +32,6 @@ There are four drivers. The 28 mm tweeter is the diamond-coated beryllium unit a
 
 The loudspeaker sits on a three-point stand fitted with MPODs, Magico’s constrained-layer-damping feet, intended to drain vibration while keeping the cabinet firmly coupled to the floor.
 
-## Where it sits
+## The entry to the M-Series
 
 Magico specifies 88 dB sensitivity, a 4 Ω nominal impedance and a minimum of 50 watts. Stereophile lists the M2 at $76,500 a pair with its MPOD bases. Within the M-Series it is the entry, below the [M3](/loudspeakers/magico-m3/), M6, [M7](/loudspeakers/magico-m7/) and [M9](/loudspeakers/magico-m9/). Its nearest alternative in Magico’s own catalogue is the aluminium [S5 (2024)](/loudspeakers/magico-s5-2024/): a larger box with two 10-inch woofers and the same 88 dB sensitivity, but without the carbon shell.

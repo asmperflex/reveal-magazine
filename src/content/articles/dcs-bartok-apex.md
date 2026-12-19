@@ -36,31 +36,31 @@ The professional verdict is less divided. Stereophile’s writers voted the Bart
 
 <!-- cut -->
 
-## The rooms and systems
+## One box before the amplifier, or the headphones
 
 The Bartók Apex sits in two kinds of system. In the first, it is the whole front end: streamer, DAC and preamplifier feeding a power amplifier. The Audiogon owner with Wilson Alexx V loudspeakers and the upgrader with Sonus Faber Il Cremonese both describe it in this role, in both cases with large, revealing floorstanding loudspeakers.
 
 In the second, it is a headphone source. Vance Hiner of The Audio Beat used it both ways, with Wilson Audio Sasha 2 loudspeakers and with HiFiMan headphones, and noted that his rack sat in front of the back wall. The optional headphone amplifier adds $2,000 to the $20,950 base price, according to his May 2023 report; owners of an earlier Bartók 2.0 could upgrade for $9,000, with special pricing for units bought after 15 August 2021.
 
-The Audiogon thread that collects these reports asked a blunt question: does anything at a similar price beat it? Suggestions included the Mola Mola Tambaqui and Chord’s converters. One member, yoyoyaya, said the Apex was “much better than the previous version” and would favour it over the Chord.
+The Audiogon thread that collects these reports asked a blunt question: does anything at a similar price beat it? Suggestions included the Mola Mola Tambaqui and Chord’s converters. One member said the Apex was “much better than the previous version” and would favour it over the Chord.
 
-## Where owners agree
+## The upgraders’ verdict
 
-The upgraders agree that the Apex step is a large one. kerrybh, who heard the original and the Apex in the same system, called the difference “significant”. Hiner’s list, from his own comparison, overlaps: blacker backgrounds, smoother and more liquid highs, more textured and punchier bass, and a wider soundstage, with bass notes “more extended and believable”.
+The upgraders agree that the Apex step is a large one. The Il Cremonese owner, who heard the original and the Apex in the same system, called the difference “significant”. Hiner’s list, from his own comparison, overlaps: blacker backgrounds, smoother and more liquid highs, more textured and punchier bass, and a wider soundstage, with bass notes “more extended and believable”.
 
 The second point of agreement is scale and space. The Alexx V owner singled out the soundstage first; Hiner described the presentation as moving in a “Technicolor direction” compared with the Bartók 2.0.
 
-The third is the case against the “unmusical” label. In a 2025 Audiogon thread asking whether to buy a non-Apex Rossini or a Bartók Apex, kerrybh called the Apex upgrade “a big step forward” and found dCS more realistic than Audio Research, which he said “puts a veil over the music”. His advice was to buy the Rossini and upgrade it to Apex, on the grounds that Apex improves both models.
+The third is the case against the “unmusical” label. In a 2025 Audiogon thread asking whether to buy a non-Apex Rossini or a Bartók Apex, the same Il Cremonese owner called the Apex upgrade “a big step forward” and found dCS more realistic than Audio Research, which he said “puts a veil over the music”. His advice was to buy the Rossini and upgrade it to Apex, on the grounds that Apex improves both models.
 
-## The caveats
+## Clinical, brittle or overpriced?
 
-The house sound does not suit everyone. Beyond the former owner who left for Lampizator, another Audiogon member who had heard only pre-Apex dCS units found them “very clinical and digital sounding”. In the 2025 Rossini thread, ghdprentice, who owns an Audio Research Reference CD9 SE and has had a Berkeley Reference Alpha 3P and an Accuphase DC 1000, praised dCS for detail, spatial accuracy and a very low noise floor but called it “too polite”, with less nuanced bass and warmth: “It misses the soul of the music to me.” If a system already leans bright, owners’ reports suggest that the Apex will not fix it.
+The house sound does not suit everyone. Beyond the former owner who left for Lampizator, another Audiogon member who had heard only pre-Apex dCS units found them “very clinical and digital sounding”. In the 2025 Rossini thread, a member who owns an Audio Research Reference CD9 SE and has had a Berkeley Reference Alpha 3P and an Accuphase DC 1000, praised dCS for detail, spatial accuracy and a very low noise floor but called it “too polite”, with less nuanced bass and warmth: “It misses the soul of the music to me.” If a system already leans bright, owners’ reports suggest that the Apex will not fix it.
 
 Running-in matters, and is rarely mentioned at the point of sale. Hiner’s review unit initially sounded brittle in the midrange and metallic in the highs, and lacked dynamic range; the problems faded over roughly 100 hours and improved further over another 200. He also cautioned that his comparison sessions with friends were “by no means scientific”. An owner judging a new unit in its first week may be judging the wrong thing.
 
-Price is the third complaint. In the same Audiogon thread another member, mijostyn, called dCS “horrendously overpriced”. That is an opinion about the brand rather than this model, but it recurs whenever these threads weigh the Bartók against the Mola Mola Tambaqui or a Lampizator at similar money.
+Price is the third complaint. In the same Audiogon thread another member called dCS “horrendously overpriced”. That is an opinion about the brand rather than this model, but it recurs whenever these threads weigh the Bartók against the Mola Mola Tambaqui or a Lampizator at similar money.
 
-## System synergy
+## Warm partners and what to hear alongside
 
 The Bartók Apex makes most sense for a listener who wants one box between a network and a power amplifier, and whose loudspeakers and amplification are neutral to warm: the Sonus Faber pairing is the one owners describe most warmly. Owners of the original Bartók have the clearest case; the board upgrade is cheaper than a new converter, and the forum verdict on the gain is consistent.
 

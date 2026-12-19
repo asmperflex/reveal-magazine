@@ -41,15 +41,15 @@ What follows weighs what can be documented: one long review, two show reports, a
 
 <!-- cut -->
 
-## The rooms and systems
+## Kondo at the shows, Engström at home
 
-The best-documented system is the one Gregory lived with. Living Voice installed the speakers in his room, then removed the Kondo electronics it had used at Munich: Gakuoh 300B monoblocks, an M77 preamplifier and a Kondo DAC and transport, on Kondo cable throughout. Gregory then rebuilt the system around his own choices. His preferred amplifier was the Engström & Engström Lars 2, fitted with Emission Labs 300B XLS valves; he also used amplifiers from BorderPatrol, Jadis and Berning. His main preamplifier was a Kondo M7, alongside units from Connoisseur and Primary Acoustics. Sources were Connoisseur and Allnic H5000-DHT phono stages and Neodio Origine and Wadia S7i CD players, with Nordost [Odin](/cables/nordost-odin-2/) and [Valhalla 2](/cables/nordost-valhalla-2/) cabling. His Elysians were fabric-wrapped “demonstration mules” rather than finished cabinets. The review gives no room dimensions.
+The best-documented system is the one Gregory lived with. Living Voice installed the speakers in his room, then removed the Kondo electronics it had used at Munich: Gakuoh 300B monoblocks, an M77 preamplifier and a Kondo DAC and transport, on Kondo cable throughout. Gregory then rebuilt the system around his own choices. His preferred amplifier was the Engström & Engström Lars 2, fitted with Emission Labs 300B XLS valves; he also used amplifiers from Border Patrol, Jadis and Berning. His main preamplifier was a Kondo M7, alongside units from Connoisseur and Primary Acoustics. Sources were Connoisseur and Allnic H5000-DHT phono stages and Neodio Origine and Wadia S7i CD players, with Nordost [Odin](/cables/nordost-odin-2/) and [Valhalla 2](/cables/nordost-valhalla-2/) cabling. His Elysians were fabric-wrapped “demonstration mules” rather than finished cabinets. The review gives no room dimensions.
 
 The show systems are Kondo throughout. At Munich in 2015, according to the What’s Best Forum review thread, Kondo Gakuoh amplifiers drove the Olympians and Kondo Kaguras the Elysians, with the Olympian’s external crossover in a flat box behind each speaker. In 2018 Stereophile’s Herb Reichert found the pair in Living Voice’s primary Munich room, driven by Kondo Gakuoh parallel single-ended 300B monoblocks, listed at €85,161 a pair, from a Kondo M77 preamplifier. His photographs from that room show a bank of gel batteries in the room, which fits a claim in a second forum thread that Kevin Scott powers his demonstrations from batteries through an inverter.
 
 Away from shows, a Nottingham-based What’s Best Forum member reports having seen the speakers only in Living Voice’s own premises, describing them as “large” and beautiful to look at. Another poster reports that four friends heard the system in Living Voice’s room with less amplification than at Munich and liked it.
 
-## Where owners agree
+## Five ways that sound like one
 
 With no owner reports on record, this section reports what the documented listeners share.
 
@@ -59,7 +59,7 @@ The second is the voice of the Vitavox S2 compression driver, which carries the 
 
 The third is ambition. Gregory writes that the system “doesn’t just extend existing performance, it totally rewrites the rules”, and he sets it against the Marten Coltrane CS2, the Avantgarde Trio and the Crystal Cable and Siltech Absolute Dream. He had not heard the Magico Ultimate, and says so.
 
-## The caveats
+## Exclusivity, gain and a cabinet that stays put
 
 The first caveat is the evidence itself. Every documented listening was either a long review in a room set up by Living Voice or a show demonstration. Forum posters describe hearing the speakers at Munich or at the company’s premises; none in the threads read reports owning a pair.
 
@@ -71,7 +71,7 @@ The fourth is physical. Gregory calls installation “hard work”, and once fin
 
 The fifth is cost, and Gregory addresses it directly. Standard finishes, wenge and beech or walnut and lacewood under open-grain satin lacquer with oxidised silver and gunmetal metalwork, start at £270,000. A sunburst walnut with lacewood lipping cost £325,000 in 2014; his ebony pair £375,000; all before 20% UK VAT, with the Elysians on top. He asks where “value considerations stop”. The warranty runs five years, parts and labour.
 
-## System synergy
+## 300B owners and the Elysian amplifier
 
 Every documented system uses valve amplification of modest power, mostly single-ended 300B designs: Kondo Gakuoh at the shows, Engström & Engström Lars 2 in Gregory’s room. Low-power valve owners will find the Olympian an obvious target; the review’s warning about gain matters most to them, because a 300B amplifier with a high-gain preamplifier will expose noise on a speaker this efficient.
 

@@ -59,6 +59,7 @@ def banned(text, lst):
 def check(slug):
     errs = []
     fm, body = split(open(os.path.join(EN, slug + '.md')).read())
+    body = re.sub(r'!\[[^\]]*\]\([^)]*\)', '', body)  # image alt text is not reading text
     kind = fmval(fm, 'kind')
     minw, mins = MIN.get(kind, (600, 2))
     has_img = re.search(r'^image:', fm, re.M) or (kind == 'compare' and re.search(r'^thumb:', fm, re.M))
@@ -87,7 +88,10 @@ def check(slug):
             if not 0.25 <= r <= 0.40: errs.append(f'cut at {r:.0%} (needs 25–40%)')
     if kind == 'review':
         hs = re.findall(r'^## (.+?)\s*$', body.split(CUT)[-1], re.M)
-        if hs != H_EN: errs.append(f'review sections {hs} != {H_EN}')
+        # Rule no. 1 (2026-12-19): no fixed template. A review needs at least three sections of its own after the cut,
+        # and must weigh both sides: at least two praised points and two caveats (pros/cons).
+        if len(hs) < 3: errs.append(f'review needs >= 3 ## sections after the cut, has {len(hs)}')
+        if len(fmval(fm, 'pros') or []) < 2 or len(fmval(fm, 'cons') or []) < 2: errs.append('review needs >= 2 pros and >= 2 cons')
     # Vietnamese edition
     vp = os.path.join(VI, slug + '.md')
     if not os.path.exists(vp):

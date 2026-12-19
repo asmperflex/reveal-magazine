@@ -24,7 +24,7 @@ image: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5
 
 The 2024 S5 is the second loudspeaker of Magico’s new-generation S-Series, after the [S3 (2023)](/loudspeakers/magico-s3-2023/), and it was launched for the company’s 20th anniversary. It answers the question S3 owners were bound to ask: what happens to the same curved aluminium recipe at 122 cm, 118 kg (262 lb) and with a pair of 10-inch woofers. Magico’s answer is specific: internal volume up 31 per cent over the previous S5, bass extension 5 Hz deeper to 20 Hz, and sensitivity unchanged at 88 dB.
 
-## The design
+## Measuring the cabinet, changing the midrange
 
 The enclosure is a curved, shaped aluminium cabinet with a curved front baffle to reduce diffraction. Magico used a Polytec laser vibrometer to measure panel vibration and calculate the sound pressure it would generate, and a Klippel near-field scanner to map the on- and off-axis response around the whole cabinet. The S5 stands on a three-footer support system using constrained-layer damping.
 
@@ -32,6 +32,6 @@ The 28 mm tweeter is derived from the M-Series unit: a beryllium diaphragm with 
 
 Finishes come in two families: six Softec colours, a matt, durable coating, and six High Gloss finishes polished under a clear top coat. Stereophile lists the pair at $82,000 in Softec and $91,300 in gloss.
 
-## Where it sits
+## Where the S-Series meets the M-Series
 
 The S5 sits above the S3 and the S2 and below the S7 in the S-Series; in price it overlaps the entry of the M-Series, where the [M2](/loudspeakers/magico-m2/) offers a carbon shell and smaller 7-inch woofers. Magico specifies 4 Ω nominal impedance, 20 Hz – 50 kHz in room, and 50 to 1,000 watts. Magico’s own S5 page quotes Stereophile’s reviewer calling them “the finest-sounding loudspeakers that I have experienced in my listening room”.

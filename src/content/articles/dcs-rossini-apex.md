@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: dCS Rossini Apex review (2022)", "url": "https
 image: {"src": "../../assets/photos/dcs-rossini-apex-front.jpg", "alt": "dCS Rossini DAC in silver, front panel with display, buttons and volume knob", "fit": "contain", "tone": "white", "credit": "dCS, via Stereophile"}
 ---
 
-## The design
+## A rebuilt board and a long list of settings
 
 The Apex upgrade left the Rossini’s case alone and rebuilt what matters inside it. dCS reconfigured the Ring DAC circuit board and fitted an all-new analogue output stage. The reference supply, summing and filter stages were modified, and the discrete transistors in the output were replaced by compound pairs to improve symmetry and linearity. dCS’s own claims, as Stereophile reported them, are that the new board is quieter than earlier versions and "over 12 dB more linear in the second harmonic".
 
@@ -32,6 +32,6 @@ His comparison was demanding: an existing Rossini DAC beside the Apex version, b
 
 Against the earlier Rossini, Serinus heard firmer bass, quieter highs, deeper images and more saturated colour; over Ethernet rather than USB, colours "a mite more differentiated and saturated". Set against an EMM Labs DV2 and his memory of the Vivaldi, he concluded that the Apex "now performs on a level previously exclusive to the Vivaldi DAC". His caveats were small but real: the USB input acts only as a renderer, leaving MQA decoding to software such as Roon, and because the Apex sounds "so natural and unforced", its gains may only register in a direct comparison.
 
-## Where it sits
+## Between Bartók and Vivaldi, and the conversion fee
 
 The Rossini sits in the middle of the dCS range, above the [Bartók Apex](/digital/dcs-bartok-apex/) and below the [Vivaldi Apex](/digital/dcs-vivaldi-apex/), with the [Varèse](/digital/dcs-varese/) now above them all. In 2022 dCS offered existing Rossini DAC owners the Apex conversion for $9,000.

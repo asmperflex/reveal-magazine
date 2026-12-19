@@ -21,7 +21,7 @@ sources: [{"label": "Hi-Fi News: D’Agostino Relentless Preamplifier review (20
 image: {"src": "../../assets/photos/dan-dagostino-relentless-preamplifier-stack.jpg", "alt": "Dan D’Agostino Relentless Preamplifier: three silver chassis with copper trim, two green-lit volume dials and the central control unit", "fit": "contain", "tone": "white", "credit": "Dan D’Agostino, via Hi-Fi News"}
 ---
 
-## The design
+## Dials that are volume controls
 
 The two big dials that look like power-supply meters are the preamplifier itself. The top chassis carries the left channel, the bottom one the right, and the slim unit between them holds the power supply and logic. Each dial, styled after a late-18th-century Breguet pocket watch, is a volume control; turn one and the needle on the other follows. Hold one and turn the other to set balance. The lighting changes colour by function: green by default, red when phase is inverted, flashing red for mute.
 
@@ -31,6 +31,6 @@ Paul Miller’s lab figures on an early sample show the brief kept: a 2.4–2.8 
 
 Ken Kessler heard it with Wilson [Alexx V](/loudspeakers/wilson-alexx-v/) loudspeakers and Relentless monoblocks, and described bass "visceral and free of artifice or grain".
 
-## Where it sits
+## Built for the Relentless monoblocks
 
 This is the summit of the D’Agostino range, built for the Relentless monoblocks, above the Momentum line and its [M400 MxV](/amplification/dan-dagostino-momentum-m400-mxv/). A Digital Streaming Module fits inside the centre chassis, isolated from the analogue circuits, with one DAC per channel and Roon certification. A phono stage was planned but, in 2022, not yet begun.

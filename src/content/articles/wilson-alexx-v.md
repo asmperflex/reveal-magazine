@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: Alexx V specifications", "url": "https://stere
 image: {"src": "../../assets/photos/wilson-alexx-v.jpg", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
 ---
 
-## The design
+## A redesign kept to the same footprint
 
 The Alexx V is a redesign that was not allowed to grow. Wilson says it is only one inch deeper and one inch taller than the original Alexx of 2016, at the same width, yet almost every sub-system was revised. The headline change is the open gantry that first carried the upper modules of the WAMM Master Chronosonic and then the Chronosonic XVX. Wilson argues that it stiffens the whole upper assembly and stops pressure being trapped behind the enclosures, and it leaves the modules easier to reach when the time alignment is adjusted. An illuminated cross-brace at the rear of the gantry, using a light made by the flashlight maker Coolfall, helps with that set-up.
 
@@ -30,6 +30,6 @@ The enclosures are now X-Material throughout, with Wilson’s V-Material damping
 
 Those crossover changes matter to amplifier choice. Wilson quotes the minimum impedance as 2.0 Ω, up from 1.5 Ω on the first Alexx, and the sensitivity as 1 dB higher. Stereophile’s published specification gives 92 dB/W/m, a nominal 4 Ω and a weight of 227 kg a side. A 2 Ω dip is still a demanding load; the change makes the Alexx V easier to drive than its predecessor, not easy. The reversible woofer port borrowed from the XLF lets the bass be tuned to the room, and the independently adjustable modules let the speaker be set for a particular listening distance.
 
-## Where it sits
+## Below the Chronosonic, above the Alexia
 
 In Wilson’s current floorstanding range the Alexx V sits below the Autobiography and the Chronosonic XVX and above the Alexia V, Sasha V, WATT/Puppy and Sabrina V. Hi-Fi News quoted it at £158,000 a pair in the UK; Stereophile lists $164,800 in 2026. It is the most compact Wilson built on the open gantry; below it, the Alexia V adjusts its modules without one.

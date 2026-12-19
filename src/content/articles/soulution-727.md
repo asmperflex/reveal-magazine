@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: Soulution 540 review (2011), brand background",
 image: {"src": "../../assets/photos/soulution-727-photo.jpg", "alt": "Soulution 727 preamplifier front panel", "fit": "contain", "tone": "white", "credit": "Soulution, via Stereophile"}
 ---
 
-## The design
+## The case for a switch-mode supply
 
 Soulution, based in Lyssach near Bern, belongs to the measuring school of high-end audio, and the 727 puts that school’s priorities ahead of one of the hobby’s most persistent beliefs. Many makers of expensive preamplifiers advertise large linear power supplies, with toroidal transformers and banks of capacitors, as a mark of seriousness. The 727 uses a switch-mode supply, according to Stereophile’s listing, and in Stereophile’s measurements it was the quietest preamplifier its reviewer had encountered.
 
@@ -32,6 +32,6 @@ The 727 is a solid-state line preamplifier with an optional phono module, which 
 
 What the published material does not cover is how the 727’s neutrality suits a given system. A preamplifier that adds very little will expose the character of the source and loudspeakers around it, and no owner discussion was read for this profile.
 
-## Where it sits
+## Inside the 7 Series
 
 The 727 belongs to Soulution’s 7 Series, the line that has carried the company’s flagships since at least the 745 player referred to by Hi-Fi News. Stereophile lists it at $89,975 in 2026. A system built around it would usually pair it with Soulution’s own power amplifiers, but nothing in the published material makes that a requirement.

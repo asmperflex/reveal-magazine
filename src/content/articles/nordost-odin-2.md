@@ -39,31 +39,31 @@ The object itself is easy to describe. Each leg carries 26 solid-core 20 AWG con
 
 <!-- cut -->
 
-## The rooms and systems
+## One reviewer’s loom, a few owners’ lists
 
 The most fully documented Odin 2 installation is a reviewer’s, not an owner’s. Mickelson’s list at The Audio Beat covers Wilson Audio Alexia and Sabrina, MartinLogan Aeon and Paradigm Signature S2 v2 loudspeakers; Audio Research Reference 6, Lamm LL1 Signature and VTL TL7.5 Series III preamplifiers; amplifiers from Audio Research, Ayre, Jeff Rowland and VTL; a dCS Vivaldi 2.0 stack; and Grand Prix Audio Monaco 1.5 and TW-Acustic Raven AC turntables with Graham and Tri-Planar arms. He added Odin 2 one link at a time before wiring the whole loom.
 
-Owner posts are less specific. The What’s Best Forum member with the $170,000 loom lists the cables but not the amplifiers or loudspeakers they connect. On AudioShark, the member Frank750 calls Odin “by far the best performer” in his system, after power cords from MIT (MAX SHD), Shunyata (Anaconda Zitron) and Kubala-Sosna (Elation). Another AudioShark member, microstrip, describes auditions with Audio Research, Constellation and darTZeel electronics into Sonus Faber and Wilson loudspeakers, without saying he owns the cable.
+Owner posts are less specific. The What’s Best Forum member with the $170,000 loom lists the cables but not the amplifiers or loudspeakers they connect. On AudioShark, one member calls Odin “by far the best performer” in his system, after power cords from MIT (MAX SHD), Shunyata (Anaconda Zitron) and Kubala-Sosna (Elation). Another AudioShark member describes auditions with Audio Research, Constellation and darTZeel electronics into Sonus Faber and Wilson loudspeakers, without saying he owns the cable.
 
 That gap matters. A buyer of a six-figure loom gets far less owner testimony about real rooms than the buyer of a mid-priced amplifier, and most of what exists concerns the first-generation Odin.
 
-## Where owners agree
+## Balance rather than glare
 
-Where owners do describe the sound, the common thread is balance rather than glare. Frank750 on AudioShark calls his Odin “superbly balanced, smooth with excellent bass performance”, and rockitman says it is not “tipped up” in his system at all. Both posts date from May 2015, and neither says which generation is meant.
+Where owners do describe the sound, they hear an even hand, not an edge. The AudioShark member who called Odin his best performer describes it as “superbly balanced, smooth with excellent bass performance”, and another member says it is not “tipped up” in his system at all. Both posts date from May 2015, and neither says which generation is meant.
 
 The press accounts fill in the detail. Heilbrunn reports fast, taut bass, cleaner timpani and drum-roll transients, deeper layering and an extended, airy treble, and says the first Odin had “a slight thinness of sound”, chiefly in the treble, that Odin 2 corrects. Mickelson heard ambience on James Taylor’s “Dad Loves His Work” that other cables had hidden, found the Jeff Rowland Model 825 “more authoritative and quieter”, and judged the Odin 2 tonearm cable “so much more revealing” than anything he had used; analogue gained most.
 
 The one quality both camps grant is a lower noise floor. It is also the claim hardest to check: neither review publishes a measurement, and no owner in these threads describes a level-matched comparison.
 
-## The caveats
+## Invoices, exposure and counterfeits
 
-Price comes first, because owners put it first. The Absolute Sound lists the speaker cable at $29,999 for a one-metre pair plus $3,999 for each additional half-metre, so a typical 3 m pair runs past $40,000. Frank750 puts the list-price gap between Odin and Odin 2 at 40–50% and calls Nordost’s trade-up policy “a complete rip off”. Another What’s Best Forum member notes that UK insurers usually want items this costly listed individually.
+Price comes first, because owners put it first. The Absolute Sound lists the speaker cable at $29,999 for a one-metre pair plus $3,999 for each additional half-metre, so a typical 3 m pair runs past $40,000. That AudioShark owner puts the list-price gap between Odin and Odin 2 at 40–50% and calls Nordost’s trade-up policy “a complete rip off”. Another What’s Best Forum member notes that UK insurers usually want items this costly listed individually.
 
-Second, transparency cuts both ways. Heilbrunn calls Odin 2 “ruthlessly revealing of equipment upstream” and concedes that rivals may offer more overtones, a silkier background or grander bass. The AudioShark staff member who heard his system go “tipped up” is the cautionary case; a post by vagabundo calling Nordost “fast and clinical” and preferring Siltech Double Crown is the familiar counter-view.
+Second, transparency cuts both ways. Heilbrunn calls Odin 2 “ruthlessly revealing of equipment upstream” and concedes that rivals may offer more overtones, a silkier background or grander bass. The AudioShark staff member who heard his system go “tipped up” is the cautionary case; one member’s post calling Nordost “fast and clinical” and preferring Siltech Double Crown is the familiar counter-view.
 
-Third, the market itself. On AudioShark, microstrip and Myles B. Astor both warn of counterfeit Odin and Siltech cables, which makes provenance and a dealer’s paperwork part of any used purchase. And the Nordost advice to run one cable family throughout, which Mickelson concedes can look like self-promotion from a cable maker, multiplies every one of these costs.
+Third, the market itself. On AudioShark, two members warn of counterfeit Odin and Siltech cables, which makes provenance and a dealer’s paperwork part of any used purchase. And the Nordost advice to run one cable family throughout, which Mickelson concedes can look like self-promotion from a cable maker, multiplies every one of these costs.
 
-## System synergy
+## Where Odin 2 belongs, and where it does not
 
 Odin 2 suits a system whose electronics already carry tonal density, such as the tube preamplifiers and large Wilson loudspeakers in Mickelson’s room, and an owner who wants the cable to subtract rather than add. Analogue front ends appear to benefit most, on the evidence of both reviews.
 

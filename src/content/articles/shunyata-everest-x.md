@@ -31,7 +31,7 @@ thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Detai
 
 Shunyata Research launched Everest-X in June 2025 at $15,000, as the successor to the Everest 8000 and the most elaborate power distributor the Poulsbo company has built. Eighteen months later the product presents an odd problem for anyone who reads before buying: the component that promises to remove a layer of doubt from a system is itself thinly documented. A search of the major English-language press turns up no full review. The Audio Beat’s June 2025 report, by its own framing, repeats company claims with no listening of its own.
 
-The forums fill part of the gap, and that raises a second question. The most detailed account of Everest-X on AudioShark, describing a front end, monoblocks and a step-by-step progression through Shunyata’s range, comes from a member in Boca Raton who discloses being a dealer, and a matching account of the same system appears on What’s Best Forum. A second enthusiastic voice there, Elliot G., also appears to be a dealer. Their reports may be accurate. They are not independent.
+The forums fill part of the gap, though not all of it, and in doing so they raise a second question. The most detailed account of Everest-X on AudioShark, describing a front end, monoblocks and a step-by-step progression through Shunyata’s range, comes from a member in Boca Raton who discloses being a dealer, and a matching account of the same system appears on What’s Best Forum. A second enthusiastic voice in the same What’s Best Forum thread also appears to be a dealer. Their reports may be accurate. They are not independent.
 
 The sceptics are present too. In the What’s Best Forum thread one member writes, “Without an A B X compare, we’re all just giving our subjective opinions,” and another calls much of the reported break-in “confirmation bias”. Neither has published a comparison either.
 
@@ -39,36 +39,36 @@ What Shunyata does publish is specific. The tower carries eight NEMA 5-20R outle
 
 <!-- cut -->
 
-## The rooms and systems
+## A dealer’s front end and two upgraders
 
-The dealer system is the most complete. On AudioShark, BendingWave runs the front end (preamplifier, DAC, server and network switch) from Everest-X, grounded to an Altaira-X hub; the EMM Labs MTRX monoblocks and subwoofers sit outside it, on a Shunyata Typhon T-30 and 20 A wall outlets. Everest-X replaced a Denali paired with a Typhon 2, after earlier years on a Gemini 8.
+The dealer system is the most complete. On AudioShark, the Boca Raton dealer runs the front end (preamplifier, DAC, server and network switch) from Everest-X, grounded to an Altaira-X hub; the EMM Labs MTRX monoblocks and subwoofers sit outside it, on a Shunyata Typhon T-30 and 20 A wall outlets. Everest-X replaced a Denali paired with a Typhon 2, after earlier years on a Gemini 8.
 
-Independent owners give less detail. ack, on AudioShark, runs a Denali 6000/S v2 for lesser components and moved the power feed for ML electrostatic loudspeakers from the Denali to an original Everest, hearing a clear gain in what the post calls a simple A/B, and planned to upgrade to the X. On What’s Best Forum, an original Everest owner who heard a big jump from that unit says they will upgrade too, and is waiting for Sigma X QR power cords for the amplifiers. AudioShark’s staff member Mike ordered a demonstration unit in June 2025.
+Independent owners give less detail. One AudioShark member runs a Denali 6000/S v2 for lesser components and moved the power feed for ML electrostatic loudspeakers from the Denali to an original Everest, hearing a clear gain in what the post calls a simple A/B, and planned to upgrade to the X. On What’s Best Forum, an original Everest owner who heard a big jump from that unit says they will upgrade too, and is waiting for Sigma X QR power cords for the amplifiers. An AudioShark staff member ordered a demonstration unit in June 2025.
 
 Shunyata’s own showcase is a studio. Its product page reports that at Woodland Studios in Nashville, David Rawlings and engineer Brent Bishop measured a reduction “just shy of 3 dBu in the higher frequency range” of their tape machine’s noise floor after moving the mastering chain onto Everest-X. That is a maker-published figure from a customer, not an independent test.
 
-## Where owners agree
+## A quieter floor, heard mostly in one system
 
 The shared observation is a quieter background, but much of the detail comes from the dealer system, posted on both forums. There the Denali-to-Everest-X change was “easy to hear right out of the box”, with most of it in the first four to five days; noise is described as lifting “away from the instruments”; and, with the Altaira-X added and EMM MTRX monoblocks in the chain, “I did not think that a 1000 watt SS amp can do this.”
 
-The independent posts are shorter but point the same way. ack’s move of the electrostatics from Denali to Everest was audible enough to prompt an upgrade plan, and the What’s Best Forum owner of an original Everest reports a large step from it. Elliot G. relays a client’s line from an installation, “like having the group in the room for real”, which is a dealer quoting a customer.
+The independent posts are shorter but point the same way. That AudioShark member’s move of the electrostatics from Denali to Everest was audible enough to prompt an upgrade plan, and the What’s Best Forum owner of an original Everest reports a large step from it. The second voice, apparently also a dealer, relays a client’s line from an installation, “like having the group in the room for real”, which is a dealer quoting a customer.
 
 The second point concerns the old complaint against conditioners. A What’s Best Forum member who does not yet own the X says other conditioners “lean out the sound”, while the Everest gives “more bass heft”: “not lean, not bright.” That matches the maker’s claim of dynamic delivery without compression, but it is one voice, and about the Everest family rather than the X alone.
 
 Beyond that, agreement is narrow because the sample is small. No owner on the thread pages read reports a loss, and none reports a level-matched or measured comparison.
 
-## The caveats
+## Independence, current and the X-series bill
 
 Independence first. Of the posts with full system details, the most complete comes from a disclosed dealer, and dealer enthusiasm should be weighed accordingly. The single press report is a news item, and the only measurement in circulation comes from Shunyata’s own customer page.
 
 Current is the second. Outside North America the rating is 16 A continuous, and the UK version has seven outlets, not eight. Even the dealer system keeps its amplifiers on a Typhon T-30 and its subwoofers on the wall, so Everest-X is in practice a front-end distributor in many systems.
 
-The ecosystem is the third. Owners describe Everest-X alongside Sigma X cords, X-series grounding cables and Altaira-X, which an Australian AudioShark member, brodricj, priced at AU$18,000 and said had priced them out of the market. Break-in reports add time: one What’s Best Forum member gives two to three weeks for Shunyata power cords and about two months for Omega XLR cables.
+The ecosystem is the third. Owners describe Everest-X alongside Sigma X cords, X-series grounding cables and Altaira-X, which an Australian AudioShark member priced at AU$18,000 and said had priced them out of the market. Break-in reports add time: one What’s Best Forum member gives two to three weeks for Shunyata power cords and about two months for Omega XLR cables.
 
-The upgrade, finally, is a factory return. AudioShark members expected it to cost roughly the $5,105 gap between the Everest 8000’s $9,895 list and the X; Mike, asked whether dealers or the factory handle it, wrote “Not sure to be honest.”
+The upgrade, finally, is a factory return. AudioShark members expected it to cost roughly the $5,105 gap between the Everest 8000’s $9,895 list and the X; the staff member, asked whether dealers or the factory handle it, wrote “Not sure to be honest.”
 
-## System synergy
+## Where it fits in a Shunyata system
 
-Everest-X makes most sense for an existing Shunyata owner on an Everest 8000 or Denali, where the factory upgrade or a like-for-like swap gives a clean comparison. Shunyata’s Grant, as relayed by the dealer, positions the cheaper Denali-X for lower-demand systems; the X adds two outlets, a larger engine, a CMode input filter and a second HARP module.
+Everest-X makes most sense for an existing Shunyata owner on an Everest 8000 or Denali, where the factory upgrade or a like-for-like swap gives a clean comparison. A Shunyata representative, as relayed by the dealer, positions the cheaper Denali-X for lower-demand systems; the X adds two outlets, a larger engine, a CMode input filter and a second HARP module.
 
 Plan it for sources, preamplifier and network gear first; check whether high-current amplifiers belong on it or on a dedicated outlet, especially on a 16 A version. A question on What’s Best Forum comparing it with the Puritan 1156 went unanswered, and no owner has published a comparison with other makers’ flagships. For the wider argument about mains, see [Clean power, calm music](/rooms/clean-power-calm-music/).

@@ -23,7 +23,7 @@ image: {"src": "../../assets/photos/magico-m7-side.jpg", "alt": "Magico M7 louds
 
 Magico describes the M7 as Alon Wolf’s brief for “a more accessible version of the semi-active M9”. Accessible is relative: the M7 is 163 cm tall, weighs 239 kg (526 lb) a side and, in the UK, StereoNET reported it at £450,000 a pair. What it removes is the M9’s external electronics. The M7 is entirely passive, so a pair needs one stereo amplifier or two monoblocks rather than the M9’s outboard crossover and four amplifier channels.
 
-## The design
+## Six drivers, one virtual source
 
 The cabinet begins as a monocoque carbon-fibre shell shaped by finite-element modelling. A multi-ply 6061-T6 aluminium front baffle, damped with aerospace composites in a constrained-layer sandwich, is tied to an aluminium rear baffle by front-to-back tensioning rods. Magico says the structure stores so little energy that only a minimal amount of internal damping is needed, and that the baffle shape was refined until almost no diffraction could be measured. A bespoke stand with MPOD feet sets the speaker on the floor; a chrome plate on the back carries Wolf’s signature.
 
@@ -31,6 +31,6 @@ All six drivers are Magico’s own. The 28 mm tweeter is the M9’s: a beryllium
 
 The crossover is Magico’s Elliptical Symmetry network in what the company calls its most advanced and costliest form, using Mundorf and Duelund components, intended to make the six drivers behave as a single virtual point source.
 
-## Where it sits
+## One step below the M9
 
 The M7 sits directly below the [M9](/loudspeakers/magico-m9/) and above the M6, [M3](/loudspeakers/magico-m3/) and [M2](/loudspeakers/magico-m2/). Magico specifies 92 dB sensitivity, 4 Ω nominal impedance, 18 Hz – 50 kHz, and power handling from 50 W to 2,000 W. The higher sensitivity than the 88 dB M2 and S5 widens the amplifier choice, but the size, the weight and a 73 cm depth make it a loudspeaker for large, purpose-built rooms.
