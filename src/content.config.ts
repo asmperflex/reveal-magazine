@@ -27,6 +27,9 @@ const articles = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     ai: z.boolean().default(false),
+    // Daily pieces: the house pen (column) that wrote it and its art direction (rule no. 1: no two pieces look alike).
+    pen: z.string().optional(),
+    layout: z.enum(['classic', 'noir', 'split', 'essay']).default('classic'),
     houses: z.array(z.string()).optional(),
     tiers: z.array(z.object({ name: z.string(), band: z.string(), examples: z.string(), gains: z.string(), slugs: z.array(z.string()).default([]) })).optional(),
     readMinutes: z.number().default(5),

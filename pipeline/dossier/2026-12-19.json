@@ -1,0 +1,706 @@
+{
+ "date": "2026-12-19",
+ "researcher": "claude-sonnet-5-5",
+ "devices": [
+  {
+   "product": "Rockport Technologies Lyra (and Lynx)",
+   "brand": "rockport",
+   "category": "loudspeakers",
+   "tier": "ultra",
+   "buzz": "Lyra owners are waiting out a component-driven delivery delay (Dec 2026) while Stereophile named the smaller Lynx Loudspeaker of the Year and WBF argues Lynx vs Magico S5 and Orion/Lyra sub integration.",
+   "threads_seen": 5,
+   "regions": [
+    "us",
+    "uk",
+    "pt",
+    "hk/sg"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": true,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-lyra.32158/latest",
+     "title": "Rockport Lyra (page 22, posts Dec 8, 2026)",
+     "rooms_and_systems": "John T: Lyras, Gryphon Mephisto Solo, Commander preamp, Taiko Olympus; jbrrp1: Lyras, CH Precision amps/preamp, Esoteric T1",
+     "praise": "Owners say they will wait for delivery and praise the makers",
+     "complaints": "Tangram argues the maker is accountable for a delay caused by a rare component",
+     "quote": "I like both Josh and Jon, they create excellent speakers.",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/goto/post?id=1089455",
+     "title": "Rockport Lyra (page 15, Nov 2025-Feb 2026)",
+     "rooms_and_systems": "Alpha121: Orion with Pass/First Watt; jfrech: Lyra with Nagra; Kris and John T own Lyras",
+     "praise": "RUIN*ish found the Lyra better than the Orion in everything; Kris calls the cabinet the most inert; jfrech has loved his Lyras",
+     "complaints": "Orion sounded coloured next to Lyra (RUIN*ish); one buyer still waiting for delivery",
+     "quote": "The Lyra did a better job in everything",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-orions-with-a-subwoofer.36841/latest",
+     "title": "Rockport Orions with a subwoofer? (page 9, Aug 25-26, 2026)",
+     "rooms_and_systems": "MattK: Lyras in 23'8\" x 19'4\" x 10' room with subs; John T: Lyras, six REL Carbon Specials, Gryphon amps, Taiko Olympus",
+     "praise": "Placement and subwoofer integration for Rockports debated at length",
+     "complaints": "Dispute whether placement can fix room modes; sbo6 says Lyras would benefit from subs",
+     "quote": "",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-lynx-vs-magico-s5-2024.41260/",
+     "title": "Rockport Lynx vs Magico S5 2024 (Aug-Sep 2025)",
+     "rooms_and_systems": "Amamoy2: Magico S5 owner, 18x22 vaulted room; Philb7777: Orion owner who heard Lynx vs S5 at SWAF 2025; two dealers also post",
+     "praise": "Imaging, depth, transparency, smoother top end than S5 (Philb7777); strong scale in rooms up to ~20x25 (dealers)",
+     "complaints": "Possibly too big a bass load for a ballroom-sized room; doubt in a ~10x12 room (sbo6)",
+     "quote": "",
+     "note": "fetched; two of the posters are dealers"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/rockport-technologies-lynx-loudspeaker",
+     "finding": "Rogier van Bakel (Sep 2026): bass scale and pressure for the cabinet size, clear resolution without dissecting; bass can arrive first with a slight wave; 305 lb each."
+    },
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/stereophiles-products-2026-loudspeaker",
+     "finding": "Lynx named Loudspeaker of the Year 2026, narrowly ahead of finalists incl. Wilson Sabrina V and Marten Mingus Septet Statement Edition."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "Lynx: $83,000-$94,000 per pair depending on finish (Stereophile, 2026, US); Lyra price not seen"
+  },
+  {
+   "product": "Soulution 717 monoblock amplifier",
+   "brand": "soulution",
+   "category": "amplification",
+   "tier": "ultra",
+   "buzz": "WBF's most-discussed new flagship amp of 2026: a 106-reply 'my actual experience' thread with delivery delays and blown tweeters on one side, rapturous owner praise on the other, plus a Soulution 330/331 vs Boulder debate.",
+   "threads_seen": 4,
+   "regions": [
+    "us",
+    "nl",
+    "hk/sg",
+    "uk"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": true,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/",
+     "title": "Soulution 717 Amplifier: My actual experience (Feb 2026 on)",
+     "rooms_and_systems": "pk_LA: Horizon 360 > Soulution 727 > two 717s > Rockport Lyra; previously Boulder 3060, Burmester 159; later Goldmund Telos 4800",
+     "praise": "Best amps he had heard; bass definition and drive; perfect midrange",
+     "complaints": "Delayed deliveries; tweeters blew and amps showed 'High Frequency Error'; cause never found, refund taken",
+     "quote": "they were, without question, the best amplifiers these ears had ever heard",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/latest",
+     "title": "Soulution 717 (page 6, latest)",
+     "rooms_and_systems": "MattK (VA): Rockport Lyra; Colekat (MA); QuadDiffuser (HK/SG)",
+     "praise": "Second 717 added 'unlimited headroom', tighter bass, wider imaging (MattK)",
+     "complaints": "Debate whether Lyra is a brutal load",
+     "quote": "",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/soulution-717-truly-special.42772/",
+     "title": "Soulution 717 truly special",
+     "rooms_and_systems": "sweelinck: 717 (previously 700, 701) with Gamut Zodiac speakers",
+     "praise": "Open, direct, immense dynamics and low end",
+     "complaints": "none",
+     "quote": "This new amplifier is an improvement across the board.",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/considering-a-move-from-boulder-865-to-soulution-330-%E2%80%93-thoughts.42125/",
+     "title": "Considering a move from Boulder 865 to Soulution 330 (Mar-Dec 2026)",
+     "rooms_and_systems": "Noctilux: Boulder 865, Ascendo System F; HP_buddy (Brookline MA): Soulution 331 with Zellaton Plural Evo",
+     "praise": "331 praised for bass and soundstage; Boulder for body",
+     "complaints": "Soulution warm-up time; OP kept the Boulder after fixing the room",
+     "quote": "",
+     "note": "fetched; concerns 330/331 more than 717"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "The Absolute Sound",
+     "url": "https://www.theabsolutesound.com/articles/soulution-717-power-amp-review/",
+     "finding": "Tom Martin, Sep 1, 2026. Only the intro was readable (Swiss amps, extreme engineering and pricing); verdict not seen."
+    },
+    {
+     "outlet": "Positive Feedback",
+     "url": "https://positive-feedback.com/high-fidelity/soulution-717-amplifier/",
+     "finding": "Review exists; seen in search results only, not opened."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": ""
+  },
+  {
+   "product": "Magico S5 (2024) (with M7 and A5 threads)",
+   "brand": "magico",
+   "category": "loudspeakers",
+   "tier": "ultra",
+   "buzz": "Magico M7 (988 replies, active Nov 25, 2026) and S5 2024 threads are still running, the S5 won Stereophile's 2025 award per a WBF poster, and Audiogon has a fresh Dec 2026 amp-incompatibility thread.",
+   "threads_seen": 5,
+   "regions": [
+    "us",
+    "au",
+    "ca",
+    "de"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": true,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/threads/magico-s5-2024-in-the-house.39878/page-2",
+     "title": "Magico S5 2024 in the house (to May 2026)",
+     "rooms_and_systems": "exupgh12: Luxman C900u/M900u, Brinkmann Balance; mxk116: WestminsterLab; GSOphile: S3 2023 with Vicoustic panels",
+     "praise": "Upgrade over S3/S2; fills the room; superb bass; looks",
+     "complaints": "M6 offers more scale and headroom (exupgh12)",
+     "quote": "the gateway into the next iteration of the Magico 'house sound.'",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/magico-m7-2023.37665/",
+     "title": "Magico M7 2023 (page 50, Jun-Nov 2026)",
+     "rooms_and_systems": "Whbgarrett: M7, Pilium Olympus/Zeus, Lampi Aphrodite, 26x18.5x10.5 ft room",
+     "praise": "Owner happy with wide, deep stage and warm midrange",
+     "complaints": "Top-tier Crystal/Shunyata gear 'eye watering expensive' (Chanh)",
+     "quote": "there is nothing hard or harsh about the sound in my system",
+     "note": "fetched latest page"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/magico-a5.29505/",
+     "title": "Magico A5? (page 17, Aug 27, 2026)",
+     "rooms_and_systems": "avian: A5 with Boulder 1161",
+     "praise": "Boulder 1161 gave control and authority the A5 lacked",
+     "complaints": "Earlier amps left the A5 lacking",
+     "quote": "breathed life into the A5s",
+     "note": "fetched"
+    },
+    {
+     "forum": "Audiogon",
+     "url": "https://forum.audiogon.com/discussions/magico-s5-s-and-monoblock-amp-incompatibility-issue",
+     "title": "Magico S5's and Monoblock Amp Incompatibility Issue (Dec 13-19, 2026)",
+     "rooms_and_systems": "ttwong: S5 Mk I with SP Audio Gassei Ultima 2800 mkIII, formerly McIntosh MC601",
+     "praise": "Little praise; posters diagnose the amp",
+     "complaints": "Blown fuses and fried tweeters from ultrasonic oscillation",
+     "quote": "Your amps went into oscillation at some ultrasonic frequency and it blew your tweeters.",
+     "note": "fetched; speaker is the Mk I S5"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/magico-s5-2024-loudspeaker",
+     "finding": "John Atkinson, Jul 2025: 'one of the finest-sounding loudspeakers' he has had in his room; no enclosure resonances; 262 lb; $82,000-$91,300/pair."
+    },
+    {
+     "outlet": "Stereophile",
+     "url": "https://stereophile.com/content/stereophiles-products-2025-joint-overall-products-year",
+     "finding": "Seen in search results only (2025 awards), not opened."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "$82,000/pair Softec, $91,300 High Gloss (Stereophile, 2025, US)"
+  },
+  {
+   "product": "Wilson Audio Autobiography",
+   "brand": "wilson-audio",
+   "category": "loudspeakers",
+   "tier": "ultra",
+   "buzz": "Launched Apr 22, 2026 as Wilson's new flagship above the Chronosonic XVX; forums are still at the 'look and listen' stage with price and weight the talking points.",
+   "threads_seen": 2,
+   "regions": [
+    "us",
+    "de"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "AudioShark",
+     "url": "https://www.audioshark.org/threads/wilson-audio-unveils-stunning-new-flagship-speaker.27061/latest",
+     "title": "Wilson Audio Unveils Stunning New Flagship Speaker (page 3, May-Jun 2026)",
+     "rooms_and_systems": "still-one plans to hear it; nicoff and BendingWave argue over price rises",
+     "praise": "No owner praise yet",
+     "complaints": "Pricing blamed on tariffs, freight and currency (BendingWave)",
+     "quote": "It's definitely a look and listen and not a purchase night.",
+     "note": "fetched; no owners yet"
+    },
+    {
+     "forum": "AV Nirvana",
+     "url": "https://www.avnirvana.com/threads/wilson-audio%E2%80%99s-new-giant-lands-just-under-800k-meet-autobiography.16761/latest",
+     "title": "Wilson Audio's New Giant Lands Just Under $800K (Apr 30, 2026)",
+     "rooms_and_systems": "none",
+     "praise": "Called most ambitious launch in company history",
+     "complaints": "821 lb per channel; setup guide suggests 4-5 people",
+     "quote": "",
+     "note": "fetched; forum not on the Reveal list"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/wilson-audios-new-flagship-speaker-marries-sound-clockwork-precision",
+     "finding": "Miguel Barrio, Apr 27, 2026: 'biggest, most holographic, and most tonally accurate' he has heard; about 83.5 in tall; show impression only."
+    },
+    {
+     "outlet": "SoundStage!",
+     "url": "https://www.soundstagenetwork.com/hifi/index.php/opinion/2038-four-weeks-of-wilson-audio-from-the-sabrina-v-to-the-autobiography",
+     "finding": "Seen in search results only, not opened."
+    }
+   ],
+   "maker_url": "https://www.wilsonaudio.com/products/autobiography/autobiography",
+   "reference_price": "About $790,000/pair (AV Nirvana, Apr 2026, US est.); EUR 999,000 (hifi.de, 2026, Germany)"
+  },
+  {
+   "product": "Wilson Audio Alexx V",
+   "brand": "wilson-audio",
+   "category": "loudspeakers",
+   "tier": "ultra",
+   "buzz": "Owners of Alexx V (and prospective XVX buyers) are working out which amps can drive its low-impedance load; the thread ran Oct-Nov 2026 and Alexx V is the benchmark 'hard load' in the Soulution 717 thread.",
+   "threads_seen": 3,
+   "regions": [
+    "us",
+    "pt"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": true,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/help-finding-an-amplifier-for-wilson-alexx-v-and-eventually-chronosonic-xvx-speakers.43060/",
+     "title": "Help finding an amplifier for Wilson Alexx V and eventually Chronosonic XVX (Oct-Nov 2026)",
+     "rooms_and_systems": "Wdh777 (NY): dCS Vivaldi APEX 3 direct to amps; Ron Resnick: Gryphon Pendragon; LL21: Alexandria XLF with Koda",
+     "praise": "Gryphon/Boulder control; Momentum Z 'extraordinary'; Relentless preamp raised pleasure",
+     "complaints": "Relentless price 'crazy'; Koda class A claim questioned",
+     "quote": "",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/latest",
+     "title": "Soulution 717 (latest page)",
+     "rooms_and_systems": "QuadDiffuser compares Rockport Lyra load to Alexx V",
+     "praise": "Alexx V as a benchmark brutal load",
+     "complaints": "amp-matching difficulty",
+     "quote": "",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/threads/alexx-v-arrive-in-nj.32990/page-4",
+     "title": "Alexx V arrive in NJ (2021)",
+     "rooms_and_systems": "marty: Alexx V, previously Soulution 511/701/725, now Parasound JC1+",
+     "praise": "Parasound JC1+ reliability",
+     "complaints": "Soulution amps failed repeatedly; unclear manual",
+     "quote": "",
+     "note": "fetched; dated 2021"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/wilson-audio-specialties-alexx-v-loudspeaker",
+     "finding": "Jim Austin (Nov 2021): open-gantry design from XVX, slightly easier load than Alexx; page 1 only read."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "$135,000-$151,000/pair (Stereophile, 2021, US)"
+  },
+  {
+   "product": "Boulder 866 / 3060 / 1161 amplification",
+   "brand": "boulder",
+   "category": "amplification",
+   "tier": "ultra",
+   "buzz": "Boulder is the incumbent against which owners measure Soulution and Magico A5 matches; recommended for Alexx V control.",
+   "threads_seen": 3,
+   "regions": [
+    "us",
+    "uk"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/considering-a-move-from-boulder-865-to-soulution-330-%E2%80%93-thoughts.42125/",
+     "title": "Boulder 865 to Soulution 330 (Mar-Dec 2026)",
+     "rooms_and_systems": "hexx (UK): Boulder 866 with Focal Sopra No1; Noctilux: 865 kept",
+     "praise": "866 'a beast of an amp'; more body than Soulution",
+     "complaints": "One owner thought 866 lacked body vs Nagra",
+     "quote": "a beast of an amp",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/magico-a5.29505/",
+     "title": "Magico A5? (Aug 2026)",
+     "rooms_and_systems": "avian: A5 with Boulder 1161",
+     "praise": "1161 gave A5 authority",
+     "complaints": "",
+     "quote": "",
+     "note": "fetched"
+    }
+   ],
+   "press": [],
+   "maker_url": "",
+   "reference_price": ""
+  },
+  {
+   "product": "Audio Research Reference 330M monoblock",
+   "brand": "audio-research",
+   "category": "amplification",
+   "tier": "ultra",
+   "buzz": "Stereophile joint Amplification Product of the Year 2026; recommended by owners for Wilson loads, but little hands-on owner testimony found.",
+   "threads_seen": 2,
+   "regions": [
+    "us",
+    "th"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/goto/post?id=983357",
+     "title": "330 monoblocks finally finished (Jul 2024)",
+     "rooms_and_systems": "kach22i heard it at a dealer event; no owner",
+     "praise": "Strong bass, musical, no glaring shortcomings",
+     "complaints": "Price out of reach; tap choices debated",
+     "quote": "sounded real good",
+     "note": "fetched; demo impressions, not owner"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/help-finding-an-amplifier-for-wilson-alexx-v-and-eventually-chronosonic-xvx-speakers.43060/",
+     "title": "Help finding an amplifier for Alexx V/XVX (Oct 2026)",
+     "rooms_and_systems": "Paul1960 recommends 330M",
+     "praise": "Recommendation only",
+     "complaints": "",
+     "quote": "",
+     "note": "fetched; recommendation only"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier",
+     "finding": "Jason Victor Serinus, Nov 2025: 'colorful, rich, and effortless'; $90,000/pair; tested with Alexia V."
+    },
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/stereophiles-products-2026-joint-amplification-products",
+     "finding": "Joint Amplification Product of the Year 2026."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "$90,000/pair (Stereophile, 2025, US)"
+  },
+  {
+   "product": "Gryphon Mephisto / Apex / Diablo 333",
+   "brand": "gryphon",
+   "category": "amplification",
+   "tier": "ultra",
+   "buzz": "Gryphon amps are the owner default for Rockport and Wilson systems; WBF has a Mephisto vs Apex thread and a 9-page 'New Gryphon Amp coming!' thread.",
+   "threads_seen": 2,
+   "regions": [
+    "us",
+    "de"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/threads/gryphon-mephisto-versus-gryphon-apex.39429/page-2",
+     "title": "Gryphon Mephisto Versus Gryphon Apex (Sep 2024-Feb 2025)",
+     "rooms_and_systems": "DasguteOhr (DE): DIY tube/open-baffle system",
+     "praise": "Simple circuit and short signal path praised",
+     "complaints": "",
+     "quote": "",
+     "note": "fetched; dated Feb 2025"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/goto/post?id=1093260",
+     "title": "New Gryphon Amp coming! (Nov-Dec 2025)",
+     "rooms_and_systems": "aangen: Commander, Apex, Ethos, PowerZone, Vivid G1; nonesup: Commander, Antileon Revelation, Rockport Atria",
+     "praise": "Diablo 333 an 'absolute stunner'",
+     "complaints": "Essence bass 'can be lacking a bit' (Ricky64)",
+     "quote": "The 333 was never meant to be a mini Apex.",
+     "note": "fetched"
+    }
+   ],
+   "press": [],
+   "maker_url": "",
+   "reference_price": ""
+  },
+  {
+   "product": "Goldmund Telos 2800 / 4800 monoblocks",
+   "brand": "goldmund",
+   "category": "amplification",
+   "tier": "ultra",
+   "buzz": "Stereophile's Dec 2025 rave ($290,000) feeds owner talk; pk_LA swapped 717s for Telos 4800; a dealer lists 2800 for Alexx V.",
+   "threads_seen": 3,
+   "regions": [
+    "us",
+    "ch"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/",
+     "title": "Soulution 717 Amplifier: My actual experience",
+     "rooms_and_systems": "pk_LA replaced 717s with Telos 4800",
+     "praise": "Chosen as replacement",
+     "complaints": "",
+     "quote": "",
+     "note": "fetched"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/help-finding-an-amplifier-for-wilson-alexx-v-and-eventually-chronosonic-xvx-speakers.43060/",
+     "title": "Help finding an amplifier for Alexx V/XVX",
+     "rooms_and_systems": "Elliot G. (dealer): Goldmund Telos 2800 monos",
+     "praise": "Recommended for low-impedance loads",
+     "complaints": "",
+     "quote": "",
+     "note": "fetched; dealer"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/goldmund-telos-2800-monoblock-power-amplifier",
+     "finding": "Jim Austin, Dec 26, 2025: most natural amps he has heard; $290,000/pair; no output-impedance figure from maker."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "$290,000/pair (Stereophile, 2025, US)"
+  },
+  {
+   "product": "Wadax Atlantis Reference DAC / Reference Transport",
+   "brand": "wadax",
+   "category": "digital",
+   "tier": "ultra",
+   "buzz": "WBF's Wadax forum is long-running; Reference Transport CD/SACD still a talking point in Mike Lavigne's Dec 2026 thread.",
+   "threads_seen": 3,
+   "regions": [
+    "us",
+    "pt",
+    "be"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/goto/post?id=1001029",
+     "title": "WADAX dedicated forum (page 21, to Dec 2024)",
+     "rooms_and_systems": "Audiocrack: full Atlantis Reference with Kondo/Gakuoh",
+     "praise": "Separate PSU made a 'very profound difference'",
+     "complaints": "Price",
+     "quote": "",
+     "note": "fetched; dated 2024"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/goto/post?id=934757",
+     "title": "Anyone Audition the Wadax CD Transport (Dec 2023)",
+     "rooms_and_systems": "Scott W (dealer): Atlantis Transport X and Reference DAC",
+     "praise": "SACD/DSD playback superior to Antipodes Oladra",
+     "complaints": "Reference transport not yet shipped",
+     "quote": "the uptick in performance was massive",
+     "note": "fetched; dated 2023"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "The Audio Beat",
+     "url": "https://theaudiobeat.com/equipment/wadax_atlantis_reference.htm",
+     "finding": "Seen in search results only, not opened."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": ""
+  },
+  {
+   "product": "dCS Varèse",
+   "brand": "dcs",
+   "category": "digital",
+   "tier": "ultra",
+   "buzz": "WBF's 48-page Varèse thread; Stereophile digital finalist 2026 (Varèse Transport $39,950).",
+   "threads_seen": 1,
+   "regions": [
+    "us",
+    "pt"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/threads/dcs-varese-short-review.39573/latest",
+     "title": "dCS Varese short review (page 48, Aug 2025)",
+     "rooms_and_systems": "Lee: Rossini APEX, ARC, Alexia V; still-one: Vivaldi APEX, Magico M3",
+     "praise": "Excellent but still a gap to good vinyl (ationg, quoted)",
+     "complaints": "Cost hard to justify (Paul1960, quoted)",
+     "quote": "excellent nonetheless",
+     "note": "fetched; latest post Aug 2025"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/dcs-var%C3%A8se-transport-cdsacd-transport",
+     "finding": "Digital finalist 2026, Jason Victor Serinus, May 2026; $39,950; text not opened."
+    },
+    {
+     "outlet": "Positive Feedback",
+     "url": "https://positive-feedback.com/reviews/hardware-reviews/dcs-varese-dac-system/",
+     "finding": "Seen in search results only."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "Transport $39,950 (Stereophile, 2026, US)"
+  },
+  {
+   "product": "Esoteric Grandioso T1 turntable",
+   "brand": "",
+   "category": "analogue",
+   "tier": "ultra",
+   "buzz": "Stereophile Analog Source Product of the Year 2026 ($85,000); jbrrp1 uses one with Lyras.",
+   "threads_seen": 2,
+   "regions": [
+    "us"
+   ],
+   "already_reviewed": false,
+   "evidence_ok": false,
+   "owner_reports": [
+    {
+     "forum": "AudioShark",
+     "url": "https://www.audioshark.org/threads/esoteric-grandioso-t1.21026/latest",
+     "title": "Esoteric Grandioso T1 (2023)",
+     "rooms_and_systems": "none stated",
+     "praise": "Defence of design",
+     "complaints": "Power supply chassis mocked",
+     "quote": "just needs a high quality linear regulated power supply for each connection",
+     "note": "fetched; latest post Jun 2023"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-lyra.32158/latest",
+     "title": "Rockport Lyra (Dec 2026)",
+     "rooms_and_systems": "jbrrp1 lists an Esoteric T1",
+     "praise": "signature only",
+     "complaints": "",
+     "quote": "",
+     "note": "fetched; signature only"
+    }
+   ],
+   "press": [
+    {
+     "outlet": "Stereophile",
+     "url": "https://www.stereophile.com/content/stereophiles-products-2026-analog-source-product",
+     "finding": "Analog Source Component of the Year 2026; $85,000 ($92,000 with TA-9D arm)."
+    }
+   ],
+   "maker_url": "",
+   "reference_price": "$85,000 (Stereophile, 2026, US)"
+  }
+ ],
+ "themes": [
+  {
+   "theme": "Delivery delays and reliability at the very top",
+   "why_now": "Soulution 717 delays and blown tweeters, a Rockport Lyra delay discussed Dec 2026, and older Soulution failure stories in the same threads.",
+   "threads": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/",
+     "gist": "pk_LA: late 717s, tweeters blown, refund"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-lyra.32158/latest",
+     "gist": "Lyra owners debate maker accountability for a delay"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://whatsbestforum.com/goto/post?id=1033236",
+     "gist": "Soulution/Zellaton delay and refund argument, Feb 2025"
+    }
+   ]
+  },
+  {
+   "theme": "Amplifier matching for punishing speaker loads",
+   "why_now": "Alexx V, Lyra and Magico S5/A5 threads all turn on amp control and stability.",
+   "threads": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/help-finding-an-amplifier-for-wilson-alexx-v-and-eventually-chronosonic-xvx-speakers.43060/",
+     "gist": "Boulder, Gryphon, Goldmund, Momentum, 330M proposed for Alexx V"
+    },
+    {
+     "forum": "Audiogon",
+     "url": "https://forum.audiogon.com/discussions/magico-s5-s-and-monoblock-amp-incompatibility-issue",
+     "gist": "Ultrasonic oscillation fried S5 tweeters"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/magico-a5.29505/",
+     "gist": "Boulder 1161 transformed A5"
+    }
+   ]
+  },
+  {
+   "theme": "Room size, placement and subwoofers at the speaker flagship level",
+   "why_now": "Rockport Orion/Lyra sub thread Aug 2026 and Lynx vs S5 bass-in-small-rooms debate.",
+   "threads": [
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-orions-with-a-subwoofer.36841/latest",
+     "gist": "Placement vs subs dispute"
+    },
+    {
+     "forum": "What's Best Forum",
+     "url": "https://www.whatsbestforum.com/threads/rockport-lynx-vs-magico-s5-2024.41260/",
+     "gist": "Bass pressurisation by room size"
+    }
+   ]
+  },
+  {
+   "theme": "Six-figure flagships and price escalation",
+   "why_now": "Wilson Autobiography (about $790,000 to EUR 999,000) and tariff blame.",
+   "threads": [
+    {
+     "forum": "AudioShark",
+     "url": "https://www.audioshark.org/threads/wilson-audio-unveils-stunning-new-flagship-speaker.27061/latest",
+     "gist": "Speaker price rises blamed on freight, dollar, tariffs"
+    },
+    {
+     "forum": "AV Nirvana",
+     "url": "https://www.avnirvana.com/threads/wilson-audio%E2%80%99s-new-giant-lands-just-under-800k-meet-autobiography.16761/latest",
+     "gist": "821 lb per channel"
+    }
+   ]
+  }
+ ]
+}

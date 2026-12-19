@@ -9,6 +9,10 @@ Thành lập lại ngày 18/12/2026 theo quyết định của chủ tạp chí.
 
 Các vai trò cũ khác (kiến trúc sư/QA giao diện, audiophile góp ý, chuyên gia tạp chí, nhà thiết kế nghệ thuật) giải thể. Việc góp ý nội dung từ nay thuộc tòa soạn dưới đây.
 
+## Quy tắc số 1 (19/12/2026)
+
+Số báo hằng ngày và số đặc biệt hằng tháng làm đúng theo [QUY-TAC-SO-1.md](QUY-TAC-SO-1.md): Sonnet thu thập, Opus 5.5 viết, Opus 5.5 biên tập 1-3 lượt, Opus 5.5 Tổng biên tập loại 1 trong 5 bài và gửi cả 5 cho chủ báo duyệt. Không ngoại lệ.
+
 ## Tòa soạn
 
 | Vai trò | Nhiệm vụ | Quyền |

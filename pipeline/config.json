@@ -1,0 +1,209 @@
+{
+  "_note": "Daily edition settings (Vietnam time, UTC+7). Rule no. 1 of the project (Cheetah, 2026-12-19): 5 pieces a day, the editor-in-chief drops one and recommends 4, all 5 go to Cheetah; only what he ticks goes live (1-3); no answer by the deadline = only the single best piece. Monthly: 2 specials, Cheetah picks 1, nothing goes live without his OK.",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "draft_time": "05:00",
+  "words": {
+    "review": [
+      950,
+      1300
+    ],
+    "essay": [
+      750,
+      1050
+    ],
+    "profile": [
+      300,
+      600
+    ]
+  },
+  "writer_model": "claude-opus-5-5",
+  "reviewer_model": "claude-opus-5-5",
+  "translator_model": "deepseek-chat",
+  "max_review_rounds": 2,
+  "languages_paused": [
+    "vi"
+  ],
+  "languages": [],
+  "price_floor_usd": {
+    "loudspeakers": 10000,
+    "amplification": 5000,
+    "digital": 3000,
+    "analogue": 3000,
+    "cables": 1000,
+    "rooms": 1000,
+    "headphones": 1500
+  },
+  "slots": [
+    {
+      "category": "loudspeakers",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "amplification",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "digital",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "analogue",
+      "kinds": [
+        "review",
+        "essay"
+      ]
+    },
+    {
+      "category": "cables",
+      "kinds": [
+        "essay",
+        "review"
+      ]
+    },
+    {
+      "category": "rooms",
+      "kinds": [
+        "essay"
+      ],
+      "sunday": "headphones"
+    }
+  ],
+  "photos": {
+    "_note": "Essays only: a real photo of a relevant product (brand match first, then the category pool). A review or device page must show THAT device: maker press photo first, else a credited magazine/forum/show photo of the same model; never another product. No photo = not published (needs-human / drafts).",
+    "by_brand": {
+      "magico": [
+        "magico-m9-front.jpg",
+        "magico-m9-side.jpg"
+      ],
+      "wilson-audio": [
+        "wilson-wamm-room.jpg",
+        "wilson-wamm-quartz.jpg"
+      ],
+      "kharma": [
+        "kharma-ev2d.png"
+      ],
+      "ch-precision": [
+        "ch-m11-front.jpg",
+        "ch-m11-pair.jpg",
+        "ch-m11-mono-stack.jpg"
+      ],
+      "dartzeel": [
+        "dartzeel-nhb468-front.png",
+        "dartzeel-nhb468-top.png",
+        "dartzeel-nhb468-pair.png"
+      ],
+      "dcs": [
+        "dcs-vivaldi-apex-dac.jpg",
+        "dcs-vivaldi-apex-inside.jpg",
+        "dcs-vivaldi-apex-board.jpg"
+      ],
+      "techdas": [
+        "techdas-afz.jpg",
+        "techdas-afz-platter.jpg",
+        "techdas-afz-display.jpg"
+      ],
+      "nordost": [
+        "nordost-odin2-detail.jpg",
+        "nordost-odin2-spades.jpg"
+      ],
+      "shunyata": [
+        "shunyata-everest-x-pair.jpg",
+        "shunyata-everest-x-badge.jpg"
+      ]
+    },
+    "by_category": {
+      "loudspeakers": [
+        "magico-m9-side.jpg",
+        "wilson-wamm-room.jpg",
+        "kharma-ev2d.png"
+      ],
+      "amplification": [
+        "ch-m11-mono-stack.jpg",
+        "dartzeel-nhb468-top.png",
+        "ch-m11-front.jpg"
+      ],
+      "digital": [
+        "dcs-vivaldi-apex-inside.jpg",
+        "dcs-vivaldi-apex-board.jpg"
+      ],
+      "analogue": [
+        "techdas-afz-platter.jpg",
+        "techdas-afz-display.jpg",
+        "techdas-afz.jpg"
+      ],
+      "cables": [
+        "nordost-odin2-detail.jpg",
+        "shunyata-everest-x-badge.jpg",
+        "nordost-odin2-spades.jpg"
+      ],
+      "rooms": [
+        "wilson-wamm-room.jpg",
+        "magico-m9-side.jpg"
+      ],
+      "headphones": [
+        "dcs-vivaldi-apex-dac.jpg"
+      ]
+    },
+    "credit_by_file_prefix": {
+      "magico": "Magico",
+      "wilson": "Wilson Audio",
+      "kharma": "Kharma",
+      "ch-": "CH Precision",
+      "dartzeel": "darTZeel",
+      "dcs": "dCS",
+      "techdas": "TechDAS",
+      "nordost": "Nordost",
+      "shunyata": "Shunyata Research"
+    }
+  },
+  "max_product_pages_per_day": 4,
+  "special_words": [
+    1300,
+    2200
+  ],
+  "monthly_specials": {
+    "_note": "Monthly special issue (1st of each month): one statement 'dinosaur' flagship, long-form. Taken in order; a device that already has a page on Reveal is skipped. Edit freely.",
+    "queue": [
+      "Living Voice Vox Olympian",
+      "MBL 101 X-treme",
+      "Göbel Divin Noblesse",
+      "Avantgarde Trio G3 with Basshorn",
+      "YG Acoustics Sonja XV",
+      "Rockport Technologies Arrakis",
+      "Estelon Extreme Mk II",
+      "Vivid Audio Moya M1",
+      "Focal Grande Utopia EM Evo",
+      "Stenheim Reference Ultime Two",
+      "Gryphon Kodo",
+      "Dan D'Agostino Relentless",
+      "Wadax Atlantis Reference DAC",
+      "MSB Select DAC II",
+      "Kronos Discovery",
+      "Goldmund Apologue Anniversary"
+    ]
+  },
+  "min_quality": 8,
+  "writer_effort": "xhigh",
+  "daily_pieces": 5,
+  "max_publish": 3,
+  "deadline": "12:00",
+  "collector_model": "claude-sonnet-5-5",
+  "editor_model": "claude-opus-5-5",
+  "eic_model": "claude-opus-5-5",
+  "editor_passes": [
+    1,
+    3
+  ],
+  "editor_bar": 9,
+  "monthly_pieces": 2,
+  "_slots_note": "slots/kinds are only a guide for variety: the 5 topics follow the forum dossier (most-discussed devices first), at most 2 per category."
+}

@@ -1,0 +1,22 @@
+{
+  "_note": "Where the daily edition looks for news and owner opinion. RSS/Atom only (fast, polite, stable). 'role': press = may be quoted briefly with a link; forum = owner opinions, paraphrase only, never copy photos. 'region' feeds the local-relevance hint. A feed that fails is skipped, the run continues.",
+  "feeds": [
+    {"name": "Stereophile", "url": "https://www.stereophile.com/rss.xml", "role": "press", "region": "us"},
+    {"name": "The Absolute Sound", "url": "https://www.theabsolutesound.com/feed/", "role": "press", "region": "us"},
+    {"name": "SoundStage! Ultra", "url": "https://www.soundstageultra.com/index.php?format=feed&type=rss", "role": "press", "region": "ca"},
+    {"name": "SoundStage! Simplifi / Network", "url": "https://www.soundstagenetwork.com/index.php?format=feed&type=rss", "role": "press", "region": "ca"},
+    {"name": "Hi-Fi News", "url": "https://www.hifinews.com/rss.xml", "role": "press", "region": "uk"},
+    {"name": "Positive Feedback", "url": "https://positive-feedback.com/feed/", "role": "press", "region": "us"},
+    {"name": "Part-Time Audiophile", "url": "https://parttimeaudiophile.com/feed/", "role": "press", "region": "us"},
+    {"name": "Twittering Machines", "url": "https://twitteringmachines.com/feed/", "role": "press", "region": "us"},
+    {"name": "6moons", "url": "https://6moons.com/feed/", "role": "press", "region": "eu"},
+    {"name": "Fidelity (DE)", "url": "https://www.fidelity-online.de/feed/", "role": "press", "region": "de"},
+    {"name": "What's Best Forum", "url": "https://www.whatsbestforum.com/forums/-/index.rss", "role": "forum", "region": "global"},
+    {"name": "Audiogon Forum", "url": "https://forum.audiogon.com/latest.rss", "role": "forum", "region": "us"},
+    {"name": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss", "role": "forum", "region": "global"},
+    {"name": "Head-Fi", "url": "https://www.head-fi.org/forums/-/index.rss", "role": "forum", "region": "global"},
+    {"name": "Steve Hoffman Forums (Audio Hardware)", "url": "https://forums.stevehoffman.tv/forums/audio-hardware.10/index.rss", "role": "forum", "region": "us"},
+    {"name": "VNAV (Việt Nam)", "url": "https://www.vnav.vn/forums/-/index.rss", "role": "forum", "region": "vn"},
+    {"name": "Tinh tế - Âm thanh (Việt Nam)", "url": "https://tinhte.vn/forums/-/index.rss", "role": "forum", "region": "vn"}
+  ]
+}

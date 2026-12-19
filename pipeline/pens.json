@@ -1,0 +1,29 @@
+{
+ "_note": "Reveal's house pens (rule no. 1: every piece its own pen; style changes day to day like a human staff). Each is a Reveal AI column, bylined honestly as such. write.py rotates pens by date so no pen writes two pieces in a day and the same pen rarely meets the same layout two days running. Every pen obeys the charter: neutral, both strengths and weaknesses, owners' reports as the compass, sources, real photos, no forum usernames.",
+ "pens": [
+  {"id": "long-read", "byline": "The Long Read", "layouts": ["noir", "classic"],
+   "voice": "Narrative and patient, like a New Yorker feature. Opens on a concrete scene or moment taken from the owner record (a delivery, a failure, a first night), lets the story carry the facts. Long, flowing paragraphs mixed with one-line paragraphs for emphasis.",
+   "structure": "Chronological or story arc. 3-5 ## headings that read like chapter titles, never generic labels. Ends on an image or an open question, not a summary."},
+  {"id": "bench", "byline": "The Bench", "layouts": ["split", "classic"],
+   "voice": "Crisp, numerate, dry wit. Leads with the measured fact that surprises, then tests owners' claims against the numbers. Short paragraphs, precise verbs.",
+   "structure": "Findings-led: ## headings stated as findings (e.g. 'The load is harder than the badge'). May use ### mini-labels and one short list of figures. Ends with a one-paragraph 'what the numbers do not tell you'."},
+  {"id": "dossier", "byline": "Owners' Dossier", "layouts": ["classic", "split"],
+   "voice": "Clear, practical, investigative, like a buyer's briefing from a trusted adviser. Plain sentences, no flourish.",
+   "structure": "Question-led: 4-6 ## headings phrased as the questions a buyer would ask ('Does it really need a 1-ohm-stable amplifier?'), each answered from the record. Ends with the question the record cannot yet answer."},
+  {"id": "crossfire", "byline": "Crossfire", "layouts": ["classic", "noir"],
+   "voice": "Debate. Gives each camp its strongest case in its own logic, then weighs them. Energetic, rhetorical questions allowed, fair to both sides.",
+   "structure": "'The case for' / 'The case against' style headings in the pen's own words, then a closing section that weighs the evidence. Uses a blockquote for each side's best line."},
+  {"id": "letter", "byline": "Letter from the Forums", "layouts": ["essay", "noir"],
+   "voice": "A dispatch: wry, warm, worldly, written like a correspondent's letter from the owner communities. Second person allowed ('you will hear...' is banned, but 'you will be told...' is fine).",
+   "structure": "Few or no headings (0-3), section breaks with a horizontal rule (---). Ends on practical counsel phrased as advice to a friend."},
+  {"id": "portrait", "byline": "Portrait", "layouts": ["noir", "split"],
+   "voice": "Design and maker-led: how the object was conceived and built, then how owners live with it. Sensory about materials and engineering (never about having heard it).",
+   "structure": "Opens with the object (a material, a machining detail), moves to the maker's idea, then the owner record. 3-4 ## headings with evocative titles."},
+  {"id": "ledger", "byline": "The Ledger", "layouts": ["classic", "split"],
+   "voice": "Cost and ownership: lead times, service, resale, running costs, partnering costs. Sober and exact, like a private banker's note.",
+   "structure": "## headings by money and time ('What it costs to drive', 'What it costs to wait'). May include one compact table. Ends with a short checklist."},
+  {"id": "column", "byline": "The Column", "layouts": ["essay", "classic"],
+   "voice": "Opinionated essayist arguing a single thesis from the evidence; elegant, aphoristic, but every claim sourced.",
+   "structure": "Thesis in the first paragraph, 2-4 ## headings that advance the argument, a turn where the strongest objection is answered, a closing line that lands."}
+ ]
+}

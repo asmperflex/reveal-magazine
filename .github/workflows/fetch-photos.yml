@@ -1,0 +1,39 @@
+name: Fetch photos (picture desk)
+
+# Downloads the credited photos listed in pipeline/photo-requests.json into pipeline/photo-inbox/ and commits them to the
+# same branch. An editor checks each image (right device, quality) before it is cropped and moved into src/assets/photos.
+on:
+  push:
+    paths: ['pipeline/photo-requests.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          mkdir -p pipeline/photo-inbox
+          python3 - <<'PY'
+          import json, urllib.request
+          for p in json.load(open('pipeline/photo-requests.json'))['photos']:
+              try:
+                  req = urllib.request.Request(p['url'], headers={'User-Agent': 'Mozilla/5.0'})
+                  data = urllib.request.urlopen(req, timeout=60).read()
+                  open('pipeline/photo-inbox/' + p['name'], 'wb').write(data)
+                  print('ok', p['name'], len(data))
+              except Exception as e:
+                  print('FAIL', p['name'], e)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "Reveal picture desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/photo-inbox
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "Picture desk: photos fetched for review"
+          git push -q origin HEAD:${GITHUB_REF_NAME}

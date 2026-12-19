@@ -18,3 +18,7 @@ Static site built with Astro. English content lives in `src/content/articles/*.m
 and tags the commit `release-YYYY-MM-DD-HHMM` (Vietnam time), so every published version stays in git. Cloudflare also keeps every deployment (Pages > reveal-magazine > Deployments > Rollback).
 
 Needs one repository secret: `CLOUDFLARE_API_TOKEN` (Cloudflare API token with Account > Cloudflare Pages > Edit).
+
+## Daily edition
+
+Every morning GitHub Actions gathers news, has Claude write one piece per category, runs the editorial board review, translates with DeepSeek, checks form and layout per language, and opens a pull request (`daily-edition.yml`, ~05:00 Vietnam time). `publish.yml` merges approved editions at 09:00 and deploys; `weekly-report.yml` posts a traffic and affiliate report every Monday. Setup and runbook (Vietnamese): [docs/DAILY.md](docs/DAILY.md).
