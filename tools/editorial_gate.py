@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 EN = os.path.join(ROOT, 'src/content/articles')
-VI = os.path.join(ROOT, 'src/content/vi')
+VI = os.path.join(ROOT, 'src/content/vi')  # Vietnamese edition retired 2026-12-19 (archive/vi); checked only if it returns
 
 BANNED_EN = ["delve", "testament to", "elevate", "game-changer", "game changer", "symphony of sound", "unparalleled", "tapestry",
              "in the realm of", "embark", "breathtaking", "nestled", "sonic nirvana", "unrivalled", "unrivaled", "second to none",

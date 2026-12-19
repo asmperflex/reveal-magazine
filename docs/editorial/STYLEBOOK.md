@@ -53,5 +53,5 @@ Profiles (kind profile): open reference page, no cut. Sections `## The design`, 
 ## Photos
 Real photographs of the actual product from the maker's press material or a press review, credited in `credit`. Never another product, never a drawing. Detail crops are welcome. Dark-ground photos `tone: graphite`; light-ground `studio`/`white`.
 
-## Vietnamese edition (paused by the owner on 2026-12-18; existing VI files stay, no new VI work)
+## Vietnamese edition (retired by the owner on 2026-12-19: Reveal is English only; old VI files kept in archive/vi, not built. Rules below apply only if it returns)
 Each piece has `src/content/vi/<slug>.md` overriding title, dek, summary, scoreNote, pros, cons, specs labels, image alt, and the full body in Vietnamese with the same structure and cut marker. Natural, elegant Vietnamese; product names, brand names and technical terms (class A, DAC, jitter, crossover) stay in their usual form. Length roughly matches the English (Vietnamese runs 1.1–1.5 × the English word count). Never machine-literal.

@@ -31,7 +31,6 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="sitemap" href="/sitemap-index.xml">
 <link rel="alternate" type="application/rss+xml" title="Reveal" href="/rss.xml">
-{site.editions.map((e) => <link rel="alternate" hreflang={e.lang} href={new URL(Astro.url.pathname, e.url).href} />)}
 <script is:inline set:html={`window.__T=${JSON.stringify(clientTable())}`} />
 <link rel="preload" href="/fonts/BodoniModa-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>

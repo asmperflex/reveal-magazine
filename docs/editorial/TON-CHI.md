@@ -47,7 +47,7 @@ Ngoài ra: không có số liệu bịa. Thanh "đồng thuận" chỉ được 
 
 - Mọi thông tin, thông số, đánh giá trên Reveal chỉ là thông tin tham khảo cho người đọc; thông tin chính thức xin xem tài liệu của hãng. Mỗi trang có dòng nhắc này và liên kết tới trang Miễn trừ trách nhiệm (/legal/).
 - Mọi mức giá là giá tham chiếu, luôn ghi nhãn "Ref. price" và kèm nguồn, năm, thị trường.
-- Bản tiếng Việt tạm dừng theo quyết định của chủ tạp chí (18/12/2026): giữ nguyên nội dung đã có, không làm thêm.
+- Bỏ bản tiếng Việt theo quyết định của chủ tạp chí (19/12/2026): Reveal chỉ còn tiếng Anh. Nội dung tiếng Việt cũ lưu ở archive/vi, không build; vi.reveal-magazine.pages.dev chuyển hướng về bản tiếng Anh.
 
 ## 6. Bài không đạt
 
