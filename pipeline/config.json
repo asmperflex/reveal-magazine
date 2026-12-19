@@ -1,8 +1,7 @@
 {
-  "_note": "Daily edition settings. Edit here; no code change needed. Times are Vietnam time (UTC+7).",
+  "_note": "Daily edition settings (Vietnam time, UTC+7). Rule no. 1 of the project (Cheetah, 2026-12-19): 5 pieces a day, the editor-in-chief drops one and recommends 4, all 5 go to Cheetah; only what he ticks goes live (1-3); no answer by the deadline = only the single best piece. Monthly: 2 specials, Cheetah picks 1, nothing goes live without his OK.",
   "timezone": "Asia/Ho_Chi_Minh",
   "draft_time": "05:00",
-  "publish_time": "09:00",
   "words": {
     "review": [
       950,
@@ -21,7 +20,9 @@
   "reviewer_model": "claude-opus-5-5",
   "translator_model": "deepseek-chat",
   "max_review_rounds": 2,
-  "languages_paused": ["vi"],
+  "languages_paused": [
+    "vi"
+  ],
   "languages": [],
   "price_floor_usd": {
     "loudspeakers": 10000,
@@ -191,5 +192,18 @@
     ]
   },
   "min_quality": 8,
-  "writer_effort": "xhigh"
+  "writer_effort": "xhigh",
+  "daily_pieces": 5,
+  "max_publish": 3,
+  "deadline": "12:00",
+  "collector_model": "claude-sonnet-5-5",
+  "editor_model": "claude-opus-5-5",
+  "eic_model": "claude-opus-5-5",
+  "editor_passes": [
+    1,
+    3
+  ],
+  "editor_bar": 9,
+  "monthly_pieces": 2,
+  "_slots_note": "slots/kinds are only a guide for variety: the 5 topics follow the forum dossier (most-discussed devices first), at most 2 per category."
 }

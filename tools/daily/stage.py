@@ -1,0 +1,68 @@
+"""Puts candidates on stage. Candidates live in src/content/drafts/ until Cheetah approves them; this copies them into
+src/content/articles in the working tree only (never committed by the daily run), for two uses:
+
+  python3 stage.py check     run the newsroom's charter gate (tools/editorial_gate.py) on every candidate and profile,
+                             record the result in the edition file, then remove the copies.
+  python3 stage.py preview   stage every candidate, profile and monthly special for the private preview build
+                             (deployed to https://review.reveal-magazine.pages.dev, never to the public site).
+"""
+import os, shutil, sys
+sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+import editorial_gate as G
+from common import ART, PIPE, ROOT, load_json, log, save_json, today
+
+DRAFTS = os.path.join(os.path.dirname(ART), 'drafts')
+
+
+def entries(date):
+    ed = load_json(os.path.join(PIPE, 'editions', f'{date}.json'), {'pieces': []})
+    mon = load_json(os.path.join(PIPE, 'editions', f'monthly-{date[:7]}.json'), {'pieces': []})
+    out = []
+    for e in ed['pieces']:
+        if e.get('slug'):
+            out.append((e, os.path.join(DRAFTS, 'daily', date)))
+    for e in ed.get('device_pages', []):
+        if e.get('slug') and e.get('dir'):
+            out.append((e, os.path.join(ROOT, e['dir'])))
+    for e in mon['pieces']:
+        if e.get('slug') and e.get('dir'):
+            out.append((e, os.path.join(ROOT, e['dir'])))
+    return ed, mon, out
+
+
+def copy_in(items):
+    placed = []
+    for e, d in items:
+        src = os.path.join(d, e['slug'] + '.md')
+        dst = os.path.join(ART, e['slug'] + '.md')
+        if os.path.exists(src) and not os.path.exists(dst):
+            shutil.copy(src, dst)
+            placed.append(dst)
+    return placed
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else 'check'
+    date = today()
+    ed, mon, items = entries(date)
+    placed = copy_in(items)
+    if mode == 'preview':
+        log(f'preview: {len(placed)} candidate pages staged')
+        return
+    try:
+        for e, _ in items:
+            if os.path.join(ART, e['slug'] + '.md') in placed:
+                kind, w, errs = G.check(e['slug'])
+                e['gate'] = errs
+                log(f"[gate] {e['slug']}: {'PASS' if not errs else 'FAIL ' + '; '.join(errs)}")
+    finally:
+        for p in placed:
+            os.remove(p)
+    save_json(os.path.join(PIPE, 'editions', f'{date}.json'), ed)
+    if mon['pieces']:
+        save_json(os.path.join(PIPE, 'editions', f'monthly-{date[:7]}.json'), mon)
+
+
+if __name__ == '__main__':
+    main()

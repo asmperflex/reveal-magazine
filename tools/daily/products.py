@@ -9,8 +9,8 @@ Afterwards today's pieces are re-linked so every mention points to its page.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from common import ART, PIPE, cfg, dump_md, load_json, log, read_article, save_json, slugify, today, words
-from links import has_page, product_index, relink
+from common import ART, PIPE, ROOT, cfg, dump_md, load_json, log, read_article, save_json, slugify, today, words
+from links import autolink, has_page, norm, product_index
 from rules import brand_ids, check, word_range_for
 import write as W
 
@@ -123,7 +123,7 @@ REVISE = {'type': 'object', 'additionalProperties': False, 'required': ['title',
           'properties': {k: {'type': 'string'} for k in ('title', 'dek', 'summary', 'body')}}
 
 
-def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=None, label='device', kind='profile'):
+def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=None, label='device', kind='profile', dest=None):
     """Research one device and write its page if it passes the house rules and the editorial board."""
     c = cfg()
     floor = c['price_floor_usd'].get(cat)
@@ -160,37 +160,46 @@ def make_page(name, brand, cat, date, system=RESEARCH, word_range=None, extra=No
     slug = slugify(name)
     if os.path.exists(os.path.join(ART, slug + '.md')):
         slug = f'{slug}-{date}'
+    dest = dest or os.path.join(os.path.dirname(ART), 'drafts', 'daily', date, 'profiles')
     own = fetch_photo(r.get('image_url'), slug, urls)
     if own:  # only a photo of THIS device; never another product of the brand
         meta = {'image': {'src': f'../../assets/photos/{own}', 'alt': name, 'credit': r.get('image_credit') or r.get('maker') or 'Manufacturer',
                           'fit': 'contain', 'tone': 'studio'}, **meta}
     meta['readMinutes'] = max(2, round(words(r['body']) / 220))
-    # Charter: no real photo, no publication. The page waits in src/content/drafts for a human to add one.
-    dest = ART if own else os.path.join(os.path.dirname(ART), 'drafts')
+    # Rule no. 1: nothing goes live from here. Pages wait in drafts; publish.py moves a profile only together with a piece
+    # Cheetah approved that links to it. Charter: no real photo of THIS device, never publishable (status needs-photo).
     os.makedirs(dest, exist_ok=True)
     open(os.path.join(dest, slug + '.md'), 'w').write(dump_md({k: v for k, v in meta.items() if v not in (None, [], '')}, r['body']))
-    return {'product': name, 'status': 'approved' if own else 'needs-photo', 'slug': slug if own else None, 'draft': None if own else slug,
+    return {'product': name, 'status': 'candidate' if own else 'needs-photo', 'slug': slug, 'dir': os.path.relpath(dest, ROOT),
             'category': cat, 'title': meta['title'], 'rounds': rnd + 1, 'board': verdict, 'photo': 'own' if own else 'missing'}
 
 
-def monthly_special(date, idx):
-    """1st of the month (or REVEAL_SPECIAL=1): the special issue on the next flagship in the queue."""
+def monthly_specials(date, idx):
+    """1st of the month (or REVEAL_SPECIAL=1): rule no. 1, point 7: TWO special-issue candidates on the next two flagships
+    in the queue. The editor-in-chief recommends one; Cheetah chooses; nothing goes live without his OK."""
     if not (date.endswith('-01') or os.environ.get('REVEAL_SPECIAL') == '1'):
-        return None
+        return []
     c = cfg()
-    name = next((n for n in c['monthly_specials']['queue'] if not has_page(idx, n)), None)
-    if not name:
+    names = [n for n in c['monthly_specials']['queue'] if not has_page(idx, n)][:c.get('monthly_pieces', 2)]
+    if not names:
         log('Monthly special: the queue is empty; add flagships to pipeline/config.json.')
-        return None
-    q = W.llm_json('You classify high-end audio devices.', f'Device: {name}. Brand ids: {sorted(brand_ids())}',
-                   {'type': 'object', 'additionalProperties': False, 'required': ['brand', 'category'],
-                    'properties': {'brand': {'type': 'string', 'description': 'brand id from the list or empty'},
-                                   'category': {'type': 'string', 'enum': sorted(W.ARTICLE['properties']['mentions']['items']['properties']['category']['enum'])}}},
-                   effort='low')
-    res = make_page(name, q['brand'], q['category'], date, SPECIAL, tuple(c['special_words']),
-                    {'featured': True, 'award': 'Monthly special'}, 'MONTHLY SPECIAL ISSUE', kind='review')
-    log(f"[special] {name}: {res['status']}")
-    return res
+        return []
+    out = []
+    for name in names:
+        q = W.llm_json('You classify high-end audio devices.', f'Device: {name}. Brand ids: {sorted(brand_ids())}',
+                       {'type': 'object', 'additionalProperties': False, 'required': ['brand', 'category'],
+                        'properties': {'brand': {'type': 'string', 'description': 'brand id from the list or empty'},
+                                       'category': {'type': 'string', 'enum': sorted(W.ARTICLE['properties']['mentions']['items']['properties']['category']['enum'])}}},
+                       effort='low')
+        try:
+            res = make_page(name, q['brand'], q['category'], date, SPECIAL, tuple(c['special_words']),
+                            {'featured': True, 'award': 'Monthly special'}, 'MONTHLY SPECIAL ISSUE', kind='review',
+                            dest=os.path.join(os.path.dirname(ART), 'drafts', 'monthly', date[:7]))
+        except Exception as e:
+            res = {'product': name, 'status': 'error', 'error': str(e)}
+        log(f"[special] {name}: {res['status']}")
+        out.append(res)
+    return out
 
 
 def main():
@@ -203,13 +212,9 @@ def main():
     ed = load_json(ed_path, {'pieces': []})
     idx = product_index()
     made = []
-    try:
-        sp = monthly_special(date, idx)
-    except Exception as e:
-        sp = {'status': 'error', 'error': str(e)}
-    if sp:
-        ed['special'] = sp
-        idx = product_index()
+    specials = monthly_specials(date, idx)
+    if specials:
+        save_json(os.path.join(PIPE, 'editions', f'monthly-{date[:7]}.json'), {'month': date[:7], 'pieces': specials})
     want, seen = [], set()
     for p in ed['pieces']:
         for d in p.get('mentions', []):
@@ -225,8 +230,23 @@ def main():
         log(f"[device] {d['product']}: {made[-1]['status']}")
     ed['device_pages'] = made
     save_json(ed_path, ed)
-    extra = [m['slug'] for m in made + [sp or {}] if m.get('slug')]
-    relink([p['slug'] for p in ed['pieces'] if p.get('slug')] + extra)
+    # link today's candidates to the new profiles too (their URLs exist once both are published together)
+    cand_dir = os.path.join(os.path.dirname(ART), 'drafts', 'daily', date)
+    new = {m['product']: {'url': f"/{m['category']}/{m['slug']}/", 'slug': m['slug']} for m in made if m.get('status') == 'candidate'}
+    for p in ed['pieces']:
+        path = os.path.join(cand_dir, (p.get('slug') or '_') + '.md')
+        if os.path.exists(path):
+            meta, body = read_article(path)
+            body, linked = autolink(body, {**product_index(), **new}, p['slug'])
+            if meta.get('kind') == 'review' and not meta.get('image'):
+                prof = next((m for m in made if m.get('status') == 'candidate' and norm(m['product']) == norm(meta.get('product') or '')), None)
+                if prof:  # the review shows THIS device: the photo its new profile found
+                    pm, _ = read_article(os.path.join(ROOT, prof['dir'], prof['slug'] + '.md'))
+                    if pm.get('image'):
+                        meta = {'image': pm['image'], **meta}
+                        p['photo'] = 'ok'
+            open(path, 'w').write(dump_md(meta, body))
+            p['linked'] = sorted(set(p.get('linked', [])) | set(linked))
 
 
 if __name__ == '__main__':

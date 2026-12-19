@@ -1,24 +1,23 @@
-name: Daily edition (draft 05:00 VN)
+name: Daily edition (candidates 05:00 VN)
 
-# Every morning: gather news -> AI writes one piece per category -> editorial board reviews
-# -> device introduction pages for devices mentioned but missing (Claude web research), auto-links
-# -> DeepSeek translates the approved English -> format + visual QA per language -> pull request.
-# publish.yml merges the approved pull request at 09:00 Vietnam time and deploys.
-# Needs secrets ANTHROPIC_API_KEY (writer + board) and DEEPSEEK_API_KEY (translation). See docs/DAILY.md.
-# OFF until the owner switches it on: repository variable REVEAL_DAILY_ENABLED = true
-# (Settings > Secrets and variables > Actions > Variables). A manual run (Run workflow) always works, for tests.
-# Every piece must pass the editor-in-chief's charter (docs/editorial/) and tools/editorial_gate.py.
+# RULE NO. 1 of the project (Cheetah, 2026-12-19; no exceptions). See docs/DAILY.md and docs/editorial/QUY-TAC-SO-1.md.
+#   1. Claude Sonnet 5.5 searches forums worldwide: which high-end devices owners discuss most (dossier).
+#   2. Claude Opus 5.5, the veteran pen, writes 5 pieces.
+#   3. Claude Opus 5.5, the copy editor, polishes each piece 1-3 times.
+#   4. Claude Opus 5.5, the editor-in-chief, ranks all 5 and drops one; ALL 5 go to Cheetah.
+#   5. Cheetah ticks 1-3 pieces in the pull request (phone). publish.yml puts only those live.
+#      No answer by the deadline (12:00 VN) = only the editor-in-chief's single best piece goes live.
+#   6. On the 1st of the month: 2 special-issue pieces, separate pull request, Cheetah picks 1; never published without his OK.
+# Candidates stay in src/content/drafts/ and are shown on a PRIVATE preview (review.reveal-magazine.pages.dev), never the public site.
+# Needs secret ANTHROPIC_API_KEY. OFF until repository variable REVEAL_DAILY_ENABLED = true; a manual run always works.
 
 on:
   schedule:
-    - cron: '15 21 * * *'   # 04:15 Vietnam time, so the draft is ready around 05:00
+    - cron: '0 21 * * *'   # 04:00 Vietnam time; candidates ready around 05:00-06:00
   workflow_dispatch:
     inputs:
       date:
         description: 'Edition date YYYY-MM-DD (empty = today, Vietnam time)'
-        required: false
-      slots:
-        description: 'Only these categories, comma-separated (empty = all six)'
         required: false
 
 concurrency:
@@ -34,12 +33,11 @@ jobs:
   draft:
     if: github.event_name == 'workflow_dispatch' || vars.REVEAL_DAILY_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-      REVEAL_SLOTS: ${{ inputs.slots }}
       GH_TOKEN: ${{ github.token }}
+      REVEAL_PREVIEW_URL: https://review.reveal-magazine.pages.dev
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,81 +54,75 @@ jobs:
         run: |
           D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=Asia/Ho_Chi_Minh date +%F)
           echo "REVEAL_DATE=$D" >> "$GITHUB_ENV"
-          if git ls-remote --exit-code --heads origin "daily/$D" >/dev/null; then
-            echo "::warning::daily/$D already exists; this run will replace it."
-          fi
-      - name: Check keys
+      - name: Check key
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ] && [ -z "$DEEPSEEK_API_KEY" ]; then
-            echo "::error::Add secret ANTHROPIC_API_KEY (and DEEPSEEK_API_KEY) in Settings > Secrets and variables > Actions."; exit 1
-          fi
-          [ -z "$ANTHROPIC_API_KEY" ] && echo "::warning::No ANTHROPIC_API_KEY: DeepSeek writes and reviews instead of Claude."
-          [ -z "$DEEPSEEK_API_KEY" ] && echo "::warning::No DEEPSEEK_API_KEY: translations are skipped; the PR will need a human."
-          true
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Add secret ANTHROPIC_API_KEY (Settings > Secrets and variables > Actions)."; exit 1; }
       - run: npm ci
       - run: pip install --quiet anthropic pillow
-      - name: 1. Gather press and forum items
+      - name: 0. Press and forum feeds (leads)
         run: python3 tools/daily/collect.py
-      - name: 2. Write + editorial board
+      - name: 1. Sonnet researcher - most-discussed devices worldwide
+        run: python3 tools/daily/dossier.py
+      - name: 2-3. Opus veteran pen writes 5, Opus copy editor polishes 1-3 passes
         run: python3 tools/daily/write.py
-      - name: 2b. Device pages for devices mentioned but not yet on Reveal (web research) + links
-        if: env.ANTHROPIC_API_KEY != ''
+      - name: 3b. Device pages for devices mentioned but missing + monthly specials (1st of month)
         run: python3 tools/daily/products.py
-      - name: 3. Translate approved English + format review
-        if: env.DEEPSEEK_API_KEY != ''
-        run: python3 tools/daily/translate.py
-      - name: 3b. Editorial gate (charter)
-        id: gate
-        continue-on-error: true
-        run: |
-          python3 tools/editorial_gate.py --report gate-report.md
-      - name: 4. Build both editions + link check
+      - name: 3c. Charter gate on every candidate
+        run: python3 tools/daily/stage.py check
+      - name: 4. Opus editor-in-chief ranks, drops one, names the best
+        run: python3 tools/daily/eic.py
+      - name: 5. Private preview build (candidates staged, public site untouched)
         id: build
         continue-on-error: true
         run: |
-          npm run build:all
+          python3 tools/daily/stage.py preview
+          npm run build
           python3 tools/linkcheck.py dist
-          python3 tools/linkcheck.py dist-vi
-      - name: 5. Visual QA (iPhone + desktop, every language)
+      - name: 5b. Visual QA (iPhone + desktop)
         if: steps.build.outcome == 'success'
         continue-on-error: true
         run: |
           npm i --no-save playwright@1
           npx playwright install --with-deps chromium
           node tools/daily/visual-check.mjs "pipeline/editions/$REVEAL_DATE.json"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: qa-shots
-          path: |
-            qa-shots
-            gate-report.md
-          if-no-files-found: ignore
-          retention-days: 14
-      - name: 6. Open the pull request for the board's final look
+      - name: 5c. Deploy the preview to the review alias (noindex)
+        if: steps.build.outcome == 'success'
         env:
-          BUILD_OK: ${{ steps.build.outcome == 'success' && '1' || '0' }}
-          EDITORIAL_OK: ${{ steps.gate.outcome == 'success' && '1' || '0' }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
+        run: npx --yes wrangler@4 pages deploy dist --project-name reveal-magazine --branch review --commit-dirty=true
+      - name: 6. Approval pull requests for Cheetah
         run: |
-          python3 tools/daily/pr_body.py > pr-body.md
-          GATE=$(cat gate.txt)
-          B="daily/$REVEAL_DATE"
+          git checkout -- src/content/articles; git clean -fdq src/content/articles
           git config user.name "Reveal editorial bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$B"
-          git add src/content/articles src/content/vi src/content/drafts src/assets/photos src/data/site.json pipeline/inbox pipeline/editions pipeline/state/*.json
-          if git diff --cached --quiet; then echo "Nothing new today."; cat pr-body.md >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
-          git commit -q -m "Daily edition $REVEAL_DATE"
-          git push -f origin "$B"
-          for L in "daily-edition:7a5c2e" "board-approved:1f6f43" "needs-human:b60205" "hold:5c5c5c"; do
+          for L in "daily-edition:7a5c2e" "monthly-special:8a6d1f"; do
             gh label create "${L%%:*}" --color "${L##*:}" --force >/dev/null 2>&1 || true
           done
-          N=$(gh pr list --head "$B" --state open --json number -q '.[0].number')
-          if [ -z "$N" ]; then
-            gh pr create --base main --head "$B" --title "Số báo sáng $REVEAL_DATE" --body-file pr-body.md --label daily-edition
-          else
-            gh pr edit "$N" --body-file pr-body.md
+          M=$(echo "$REVEAL_DATE" | cut -c1-7)
+          pr() {  # branch title label bodyfile
+            git push -q -f origin "$1"
+            N=$(gh pr list --head "$1" --state open --json number -q '.[0].number')
+            if [ -z "$N" ]; then gh pr create --base main --head "$1" --title "$2" --body-file "$4" --label "$3"; else gh pr edit "$N" --body-file "$4"; fi
+            cat "$4" >> "$GITHUB_STEP_SUMMARY"
+          }
+          # monthly special: its own pull request (Cheetah picks exactly 1, no fallback)
+          if [ -d "src/content/drafts/monthly/$M" ] && [ -f "pipeline/editions/monthly-$M.json" ]; then
+            python3 tools/daily/pr_body.py monthly > /tmp/monthly.md
+            mkdir -p /tmp/mon && cp -r "src/content/drafts/monthly/$M" /tmp/mon/drafts && cp "pipeline/editions/monthly-$M.json" /tmp/mon/
+            PHOTOS=$(grep -ho 'assets/photos/[^"]*' /tmp/mon/drafts/*.md | sed 's#^#src/#' | sort -u)
+            for f in $PHOTOS; do mkdir -p "/tmp/mon/$(dirname "$f")"; cp "$f" "/tmp/mon/$f"; done
+            rm -rf "src/content/drafts/monthly/$M" "pipeline/editions/monthly-$M.json"
           fi
-          gh pr edit "$B" --remove-label board-approved --remove-label needs-human >/dev/null 2>&1 || true
-          if [ "$GATE" = approved ]; then gh pr edit "$B" --add-label board-approved; else gh pr edit "$B" --add-label needs-human; fi
-          cat pr-body.md >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/daily/pr_body.py > /tmp/daily.md
+          git checkout -q -B "daily/$REVEAL_DATE"
+          git add src/content/drafts src/assets/photos pipeline/inbox pipeline/dossier pipeline/editions pipeline/state
+          if git diff --cached --quiet; then echo "No candidates today."
+          else git commit -q -m "Số báo ngày $REVEAL_DATE (chờ duyệt)"; pr "daily/$REVEAL_DATE" "Số báo ngày $REVEAL_DATE (chờ duyệt)" daily-edition /tmp/daily.md; fi
+          if [ -f /tmp/monthly.md ]; then
+            git checkout -q -B "monthly/$M" origin/main
+            mkdir -p "src/content/drafts/monthly"; cp -r /tmp/mon/drafts "src/content/drafts/monthly/$M"
+            cp "/tmp/mon/monthly-$M.json" pipeline/editions/; [ -d /tmp/mon/src ] && cp -r /tmp/mon/src/. src/
+            git add src/content/drafts src/assets/photos pipeline/editions
+            git commit -q -m "Số đặc biệt tháng $M (chờ duyệt)" && pr "monthly/$M" "Số đặc biệt tháng $M (chờ duyệt)" monthly-special /tmp/monthly.md
+          fi
