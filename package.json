@@ -7,8 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "build:vi": "python3 tools/merge-vi.py && REVEAL_LANG=vi astro build",
-    "build:all": "astro build && npm run build:vi"
+    "build:all": "astro build"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

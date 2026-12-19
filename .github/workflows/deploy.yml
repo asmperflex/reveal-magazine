@@ -1,9 +1,10 @@
 name: Build & deploy (Cloudflare Pages)
 
-# Every push builds both editions and checks internal links.
+# Every push builds the site (English only) and checks internal links.
 # Pushes to main (or a manual run) also deploy:
 #   English    -> https://reveal-magazine.pages.dev      (production)
-#   Vietnamese -> https://vi.reveal-magazine.pages.dev   (branch alias "vi")
+#   The old Vietnamese alias https://vi.reveal-magazine.pages.dev now redirects to English
+#   (edition retired 2026-12-19; content kept in archive/vi, not built).
 # and tag the commit release-YYYY-MM-DD-HHMM so every published version is kept.
 # Cloudflare also keeps each deployment and allows instant rollback in the dashboard.
 
@@ -37,16 +38,12 @@ jobs:
         run: python3 tools/editorial_gate.py
       - run: npm ci
       - run: npm run build:all
-      - name: QA - internal links (EN)
+      - name: QA - internal links
         run: python3 tools/linkcheck.py dist
-      - name: QA - internal links (VI)
-        run: python3 tools/linkcheck.py dist-vi
       - uses: actions/upload-artifact@v4
         with:
           name: site
-          path: |
-            dist
-            dist-vi
+          path: dist
           retention-days: 30
 
   deploy:
@@ -78,17 +75,24 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: npx --yes wrangler@4 pages deploy dist --project-name "$PAGES_PROJECT" --branch main --commit-hash "$GITHUB_SHA" --commit-dirty=true
-      - name: Deploy Vietnamese (vi alias)
+      - name: Retire the Vietnamese alias (every path redirects to English)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: npx --yes wrangler@4 pages deploy dist-vi --project-name "$PAGES_PROJECT" --branch vi --commit-hash "$GITHUB_SHA" --commit-dirty=true
+        run: |
+          mkdir -p vi-retired
+          printf '/* https://reveal-magazine.pages.dev/:splat 301\n' > vi-retired/_redirects
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=https://reveal-magazine.pages.dev/"><link rel="canonical" href="https://reveal-magazine.pages.dev/"><title>Reveal</title>\n' > vi-retired/index.html
+          npx --yes wrangler@4 pages deploy vi-retired --project-name "$PAGES_PROJECT" --branch vi --commit-hash "$GITHUB_SHA" --commit-dirty=true
       - name: Smoke test live sites
         run: |
-          for u in https://reveal-magazine.pages.dev/ https://reveal-magazine.pages.dev/compare/ https://reveal-magazine.pages.dev/search-index.json https://vi.reveal-magazine.pages.dev/; do
+          for u in https://reveal-magazine.pages.dev/ https://reveal-magazine.pages.dev/compare/ https://reveal-magazine.pages.dev/search-index.json; do
             ok=; for i in 1 2 3 4 5 6; do
               code=$(curl -s -o /dev/null -w '%{http_code}' "$u"); [ "$code" = 200 ] && ok=1 && break; sleep 10; done
             echo "$u -> $code" | tee -a "$GITHUB_STEP_SUMMARY"; [ -n "$ok" ] || exit 1
           done
+          code=; for i in 1 2 3 4 5 6; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' https://vi.reveal-magazine.pages.dev/legal/); [ "$code" = 301 ] && break; sleep 10; done
+          echo "https://vi.reveal-magazine.pages.dev/legal/ -> $code (expect 301 to English)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Tag this release
         run: |
           TAG="release-$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d-%H%M)"
