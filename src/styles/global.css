@@ -578,3 +578,4 @@ h1,h2{text-wrap:balance}
 .lay-essay .prose>p:first-child::first-letter{font-size:7em}
 .lay-essay .hero-stage{aspect-ratio:3/1;max-height:440px}
 @media(min-width:980px){.lay-split .ahead h1{font-size:clamp(36px,3.6vw,54px)}}
+.by .pen+span{display:none}.by .pen{margin-right:10px}

@@ -59,6 +59,7 @@ def banned(text, lst):
 def check(slug):
     errs = []
     fm, body = split(open(os.path.join(EN, slug + '.md')).read())
+    body = re.sub(r'!\[[^\]]*\]\([^)]*\)', '', body)  # image alt text is not reading text
     kind = fmval(fm, 'kind')
     minw, mins = MIN.get(kind, (600, 2))
     has_img = re.search(r'^image:', fm, re.M) or (kind == 'compare' and re.search(r'^thumb:', fm, re.M))

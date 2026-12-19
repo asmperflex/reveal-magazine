@@ -9,7 +9,7 @@
    "slug": "magico-s5-2024-owners",
    "title": "Magico S5 (2024): superb on the bench, 1.03 ohms at 42 Hz",
    "kind": "review",
-   "words": 1376,
+   "words": 1375,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -21,7 +21,7 @@
    "eic": {
     "rank": 1,
     "score": 9,
-    "verdict": "Bài chắc nhất hôm nay: 7 nguồn (2 luồng chủ sở hữu WBF, Audiogon, 4 nguồn báo gồm phép đo Stereophile và giải Product of the Year 2025 đã kiểm chứng). Cân bằng tốt giữa khen (độ lớn, mật độ âm sắc) và chê (tải 1 ohm, độ nhạy thấp); điểm yếu: chỉ 3 chủ sở hữu, cùng kiểu ampli dòng lớn.",
+    "verdict": "Cây bút The Bench (bố cục tít trái, ảnh phải): mở bằng con số đo gây bất ngờ (tải 1,03 ohm) rồi kiểm chứng lời chủ sở hữu bằng số liệu, có bảng đo. Chắc nhất về nguồn (7 nguồn, giải Stereophile 2025 đã kiểm chứng), đủ khen chê; điểm yếu: chỉ 3 chủ sở hữu.",
     "publishable": true,
     "dropped": false
    },
@@ -33,13 +33,43 @@
    "layout": "split"
   },
   {
+   "category": "amplification",
+   "subject": "Soulution 717",
+   "status": "candidate",
+   "slug": "soulution-717",
+   "title": "Soulution 717: a buyer's file on the first year",
+   "kind": "review",
+   "words": 1427,
+   "photo": "ok",
+   "rules": [],
+   "gate": [],
+   "editor": {
+    "passes": 2,
+    "form": 9,
+    "content": 9
+   },
+   "eic": {
+    "rank": 2,
+    "score": 8.5,
+    "verdict": "Người viết cũ đã bị thay. Cây bút Owners' Dossier viết lại thành hồ sơ hỏi đáp cho người mua: 9 chủ sở hữu, khen chê rõ, chuyện cặp máy đầu tiên làm cháy loa kể công bằng. Bàn ảnh đã lấy được 4 ảnh thật của 717 (đại lý The Audio Association, tạp chí Positive Feedback), đã cắt và chỉnh màu.",
+    "publishable": true,
+    "dropped": false
+   },
+   "language": {
+    "desk": "Opus, độc lập",
+    "check": "PASS"
+   },
+   "pen": "Owners' Dossier",
+   "layout": "classic"
+  },
+  {
    "category": "loudspeakers",
    "subject": "Wilson Audio Alexx V",
    "status": "candidate",
    "slug": "wilson-alexx-v-owners",
    "title": "Wilson Alexx V: the easier Alexx, or the amp's mirror?",
    "kind": "review",
-   "words": 1327,
+   "words": 1323,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -49,9 +79,9 @@
     "content": 8.5
    },
    "eic": {
-    "rank": 2,
+    "rank": 3,
     "score": 8,
-    "verdict": "Câu chuyện rõ: loa “dễ chơi hơn” nhưng đo ra tải 1 ohm, và chủ sở hữu tranh luận chọn ampli nào. Nguồn tốt (Stereophile 3 trang, 5 luồng WBF), có đủ ưu nhược; yếu ở chỗ chỉ 3 người khẳng định sở hữu và một lời kể phòng nhỏ là của khách.",
+    "verdict": "Cây bút Crossfire: tranh luận 'loa dễ chơi hơn' hay 'ampli quyết định tiếng'. Có 4 ảnh chi tiết của hãng xen giữa bài. Yếu ở chỗ chỉ 3 người khẳng định sở hữu.",
     "publishable": true,
     "dropped": false
    },
@@ -69,7 +99,7 @@
    "slug": "rockport-lyra-owners",
    "title": "Rockport Lyra: 1,400 miles, then the long wait",
    "kind": "review",
-   "words": 1324,
+   "words": 1323,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -79,9 +109,9 @@
     "content": 9
    },
    "eic": {
-    "rank": 3,
+    "rank": 4,
     "score": 8,
-    "verdict": "Thời sự nhất: người mua Lyra đang chờ giao hàng (tháng 12/2026) trong khi Lynx nhỏ hơn lại đoạt giải loa của năm. Viết hay, 9 nguồn; nhưng hồ sơ chủ sở hữu mỏng, hệ thống phần lớn lấy từ chữ ký diễn đàn, hai bài nghe của báo là nghe qua đại lý/hãng.",
+    "verdict": "Cây bút The Long Read (bố cục tối, tít trên nền đen): kể chuyện người mua lái 1.400 dặm rồi chờ giao hàng. Văn hay nhất số này nhưng hồ sơ chủ sở hữu mỏng, nhiều chi tiết hệ thống lấy từ chữ ký diễn đàn.",
     "publishable": true,
     "dropped": false
    },
@@ -99,7 +129,7 @@
    "slug": "the-long-wait",
    "title": "A letter from the queue: late amps, blown tweeters",
    "kind": "essay",
-   "words": 1001,
+   "words": 999,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -109,11 +139,11 @@
     "content": 8.5
    },
    "eic": {
-    "rank": 4,
+    "rank": 5,
     "score": 7,
-    "verdict": "Tiểu luận hữu ích cho người mua (nên hỏi gì về thời gian giao, bảo hành, sửa chữa). Nhưng chỉ dựa vào 4 luồng WBF, không có nguồn báo, và trùng câu chuyện pk_LA với bài Soulution 717.",
+    "verdict": "Cây bút Letter from the Forums: lá thư về chuyện chờ máy và hỏng máy, lời khuyên thiết thực. Nhưng chỉ dựa vào diễn đàn, không có nguồn báo, và trùng câu chuyện với bài Soulution 717: TBT loại bài này.",
     "publishable": true,
-    "dropped": false
+    "dropped": true
    },
    "language": {
     "desk": "Opus, độc lập",
@@ -121,40 +151,8 @@
    },
    "pen": "Letter from the Forums",
    "layout": "essay"
-  },
-  {
-   "category": "amplification",
-   "subject": "Soulution 717",
-   "status": "needs-photo",
-   "slug": "soulution-717",
-   "title": "Soulution 717: a buyer's file on the first year",
-   "kind": "review",
-   "words": 1318,
-   "photo": "missing",
-   "rules": [],
-   "gate": [
-    "no photo"
-   ],
-   "editor": {
-    "passes": 2,
-    "form": 9,
-    "content": 9
-   },
-   "eic": {
-    "rank": 5,
-    "score": 8,
-    "verdict": "Đã thay người viết: cây bút Owners' Dossier viết lại theo dạng hỏi đáp cho người mua, đủ khen chê. Ảnh thật của 717 đã tìm ra ở đại lý và tạp chí, chờ anh đồng ý cho bàn ảnh tải về; có ảnh là bài đủ điều kiện đăng.",
-    "publishable": false,
-    "dropped": true
-   },
-   "language": {
-    "desk": "Opus, độc lập",
-    "check": "PASS"
-   },
-   "pen": "Owners' Dossier",
-   "layout": "classic"
   }
  ],
  "best": "magico-s5-2024-owners",
- "eic_summary": "Số đầu tiên theo quy tắc số 1: bốn bài tổng hợp đánh giá và một tiểu luận, đều lấy chủ sở hữu thật trên diễn đàn làm gốc và có đủ ưu nhược. TBT đề xuất Magico S5 (2024) là bài xuất sắc nhất, loại Soulution 717 vì thiếu ảnh thật của đúng thiết bị. Điểm yếu chung hôm nay: dữ liệu chủ sở hữu chủ yếu từ What's Best Forum (tiếng Anh), vì các diễn đàn Đức, Nhật, Trung, Việt chặn truy cập tự động."
+ "eic_summary": "Số mẫu làm lại theo góp ý của anh: 5 cây bút khác nhau, 4 kiểu bố cục, ảnh xen giữa bài có chú thích, đã soát lỗi chữ độc lập và qua máy kiểm 'cấm lặp khuôn'. TBT đề xuất Magico S5 (2024) là bài xuất sắc nhất và loại tiểu luận 'A letter from the queue' vì chỉ dựa vào diễn đàn và trùng chuyện với bài Soulution 717. Hạn chế còn lại: dữ liệu chủ sở hữu chủ yếu từ What's Best Forum."
 }

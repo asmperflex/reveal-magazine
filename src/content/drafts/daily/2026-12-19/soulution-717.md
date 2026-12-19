@@ -9,7 +9,7 @@ dek: "Nine owners on What's Best Forum, two press reviews, one show report and o
 summary: "Soulution's flagship stereo power amplifier, bridgeable to mono, set out as the questions a buyer would ask and answered from three What's Best Forum threads, Positive Feedback and Stereophile: strong owner praise for control and headroom, one failure on the first pair shipped, and a brand repair record owners raise unprompted."
 date: "2026-12-19"
 readMinutes: 6
-price: "$109,975 each (US, Stereophile 2025); 420,000 PLN (Poland, Positive Feedback 2026)"
+price: "$109,975 each (US, Stereophile 2025)"
 priceUsd: 109975
 type: "Stereo power amplifier"
 typeNote: "class AB, bridgeable to mono"
@@ -20,6 +20,8 @@ cons: ["The first pair shipped took out a set of Rockport Lyra tweeters within h
 pull: "The record holds nine owners, one failure and no diagnosis. A buyer is weighing praise from the many against an unanswered question from the one."
 pen: "Owners' Dossier"
 layout: "classic"
+image: {"src": "../../assets/photos/soulution-717-front.jpg", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "cover", "tone": "white", "credit": "Soulution, via The Audio Association"}
+thumb: {"src": "../../assets/photos/soulution-717-front.jpg", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "cover", "tone": "white"}
 sources: [{"label": "What's Best Forum: Soulution 717 Amplifier, my actual experience (owner thread)", "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/"}, {"label": "What's Best Forum: Soulution 717, my actual experience, latest page (owners on one vs two 717s)", "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/latest"}, {"label": "What's Best Forum: Soulution 717 truly special (owner thread)", "url": "https://www.whatsbestforum.com/threads/soulution-717-truly-special.42772/"}, {"label": "What's Best Forum: Zellaton and my ascent to Soulution (owner thread, page 11)", "url": "https://www.whatsbestforum.com/threads/zellaton-and-my-ascent-to-soulution.39411/page-11"}, {"label": "Positive Feedback / High Fidelity: Soulution 717 review (2026)", "url": "https://positive-feedback.com/high-fidelity/soulution-717-amplifier/"}, {"label": "Stereophile: AXPONA 2025 report, Axiss Audio room with Soulution 717", "url": "https://www.stereophile.com/content/axiss-audio-soulution-amplification-telos-power-gear-acoustic-grove-treatments-beauty-brawn"}, {"label": "The Absolute Sound: Soulution 717 review (2026)", "url": "https://www.theabsolutesound.com/articles/soulution-717-power-amp-review/"}, {"label": "6moons: Soulution 717 announcement", "url": "https://6moons.com/newsroom_articles/soulution-717"}]
 ---
 
@@ -39,6 +41,10 @@ The thread about the failed pair ran to 107 posts over six pages, which is why t
 
 One, by design, though most owners on the record use two. The 717 is a stereo amplifier rated by Soulution at 150 W per channel into 8 Ω, 300 W into 4 Ω and 600 W into 2 Ω. It can also run as dual mono or bridged, when the maker gives 600 W into 8 Ω and 2,400 W into 2 Ω. Four of the owners below run a bridged pair.
 
+![The rear panel of a Soulution 717: line inputs at the top, the selector for stereo, dual or mono operation, two pairs of speaker terminals and the mains inlet below](../../assets/photos/soulution-717-rear.jpg)
+
+*The rear panel, where one 717 becomes two: the input block is marked for stereo, dual or bridged mono use. Photo: Positive Feedback / High Fidelity.*
+
 That choice doubles the outlay. Stereophile gave $109,975 each as the US reference price in 2025; Positive Feedback gave 420,000 PLN in Poland in 2026, a figure Pacuła calls steep while awarding the amplifier a Gold Fingerprint. It also doubles the mains load: Soulution's figures are 300 W at idle and 1,600 W at maximum per unit, so up to 3,200 W for a bridged pair. An Italian owner reports that the amplifier runs hot.
 
 ## Who owns one, and with what?
@@ -48,6 +54,10 @@ The systems are high-resolution and often demanding. An owner in Virginia drives
 A Zellaton owners' thread adds two more from September 2025. The Italian owner came from a Pass XA system and uses Focal Scala Utopia speakers with a dCS Rossini Apex DAC and clock. The other replaced Soulution 701 monoblocks, owned for about ten years, in a room of 20 × 33 ft. An owner in Hong Kong and Singapore had just taken delivery when the main thread went quiet.
 
 ## What do owners hear that they did not before?
+
+![Close-up of the Soulution 717's red dot-matrix display reading "Soulution 717, Nature of Sound" on the silver front panel](../../assets/photos/soulution-717-display.jpg)
+
+*The front display at switch-on. Photo: Positive Feedback / High Fidelity.*
 
 Control, first. The Virginia owner says one 717 already gave some of the best-controlled bass in that system and that a second added impact without unwanted bloom, and the Italian owner reports exceptional dynamics and absolute control; asked what changed first with two, the Massachusetts owner answered with a single word, headroom. The Virginia owner's fuller account describes a soundstage reaching past the side walls, likened to moving from the 15th row to the first.
 
@@ -61,7 +71,7 @@ The owner had a Horizon 360 feeding a Soulution 727 preamplifier and two 717s br
 
 ![Front panel of the Soulution 727 preamplifier, a slim silver chassis with a central display](../../assets/photos/soulution-727-photo.jpg)
 
-*This is the Soulution 727 preamplifier, not the 717: it fed the two bridged 717s in the system whose Lyra tweeters failed. No photograph of the 717 itself was available. Photo: Soulution, via Stereophile.*
+*This is the Soulution 727 preamplifier, not the 717: it fed the two bridged 717s in the system whose Lyra tweeters failed. Photo: Soulution, via Stereophile.*
 
 > "without question, the best amplifiers these ears had ever heard"
 >
@@ -70,6 +80,10 @@ The owner had a Horizon 360 feeding a Soulution 727 preamplifier and two 717s br
 After several hours at what the owner calls reasonable levels, the treble dropped out. The Lyra tweeters had blown and the amplifiers showed a high-frequency error. The dealer and two principals of Axiss, Soulution's US distributor, collected the pair in person. The owner declined a replacement, took a refund, and doubts that Axiss knows the cause any better. Goldmund Telos 4800 monoblocks took their place, and Rockport repaired the tweeters through another dealer.
 
 ## Should Soulution's service record weigh on the decision?
+
+![Inside the Soulution 717 with the lid removed: densely populated circuit boards between the side heatsinks](../../assets/photos/soulution-717-inside.jpg)
+
+*Under the lid: Soulution specifies four 600 VA switch-mode supplies for the 717. Photo: Positive Feedback / High Fidelity.*
 
 Owners raise it without being asked. One member reports blowing three Soulution 701s in six months, remains content with a 727 preamplifier, and calls the 717 released prematurely; another reports a friend's 720 away for repair for almost two years. A member running CH Precision M1.1 into Zellaton Stage Klassik speakers notes that speakers sent to Germany for repair can be gone six to nine months.
 

@@ -32,3 +32,5 @@ metre
 litre
 theatre
 programme
+heatsink
+heatsinks
