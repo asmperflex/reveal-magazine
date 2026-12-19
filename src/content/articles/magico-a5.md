@@ -24,7 +24,7 @@ image: {"src": "../../assets/photos/magico-a5-tower.jpg", "alt": "Magico A5 loud
 
 The A5 is the point at which Magico’s cheapest series stops being a compromise on size. It is a three-way, five-driver tower, 44.75 inches (1,137 mm) tall and 180 lb (82 kg) a side, and it is where the company introduced its first 5-inch pure midrange driver. The question it raises is the one every entry range raises: what is left out when a maker famous for machined, multi-part cabinets builds to a price.
 
-## The design
+## Aluminium box, graphene cones
 
 The enclosure is sealed and formed entirely of 6061-T6 aluminium, the alloy and construction method Magico first used in its Q-Series, with internal bracing to stiffen the panels. The finish is brushed black anodised aluminium; grilles are an optional extra. What the A5 does without is the curved, multi-layer cabinet of the S-Series and the carbon-fibre monocoque of the M-Series: its box is a straight-sided column.
 
@@ -32,6 +32,6 @@ The drivers are where the money went. Three 9-inch bass units use an enhanced Gr
 
 The crossover is Magico’s Elliptical Symmetry topology, a 24 dB per octave Linkwitz-Riley network built with Mundorf parts; Magico says the A5 was the first product to use Mundorf’s M-Resist Ultra foil resistors.
 
-## Where it sits
+## The largest A-Series model and the S-Series above
 
 The A5 tops the A-Series, above the A3 and the A1. Magico specifies 88 dB sensitivity, a 4 Ω nominal impedance and 24 Hz – 50 kHz, and recommends 50 to 1,000 watts. Stereophile lists it at $30,800 a pair. Above it, the S-Series begins with the S2 and S3; readers weighing a step up can compare the [Magico S3 (2023)](/loudspeakers/magico-s3-2023/) and the larger [S5 (2024)](/loudspeakers/magico-s5-2024/), which share the 88 dB sensitivity but add the curved cabinet and the diamond-coated tweeter.

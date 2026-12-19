@@ -24,13 +24,13 @@ image: {"src": "../../assets/photos/beyond-the-box-mbl-101e.jpg", "alt": "A pair
 
 The MBL 101 E Mk II is the loudspeaker most often cited when the argument turns to omnidirectional sound, and its specification contains its own contradiction. It radiates through 360 degrees so that the stage does not depend on a single seat, yet it needs more care over placement than most box speakers. And at roughly 80 dB, the figure Stereophile reported, it is, in the magazine’s words, extremely insensitive, so the amplifier has to supply real current.
 
-## The design
+## Petals, lanterns and the Mk II changes
 
 MBL’s Radialstrahler drivers replace cones and domes with segmented ‘petals’ that flex outwards and inwards, a lantern or melon shape that pulses in every direction. The 101 E stacks three of them above its woofer. The lower midrange is a 12-segment melon in an aluminium, magnesium and silicon alloy; above it sit a 12-segment carbon-fibre midrange and a 24-segment carbon-fibre tweeter. Below them, a 12-inch aluminium-cone woofer handles the bass, bandpass-loaded: the front of the woofer fires into a chamber vented through two front ports while the rear is sealed.
 
 Michael Fremer reviewed the original 101 E for Stereophile in 2004 and the Mk II in 2012. The changes he listed are substantial: a shorter, sleeker and better-braced bass cabinet, now built entirely in Germany, with a higher-grade lacquer; a redesigned aluminium-cone woofer and altered box proportions; a reworked lower-midrange melon whose alloy proportions and drying curve were changed, with petals air-cooled for two days; revised carbon-fibre drivers to match; and a new crossover. Designer Jürgen Reis told him the frequency response was unchanged, but that the speaker sounded louder and “easier”.
 
-## Where it sits
+## Placement and partnering in Fremer’s room
 
 The 101 E Mk II sits above the standmount MBL 120 in the Radialstrahler range. Stereophile’s 2026 Recommended Components lists it at $91,000 a pair. In Fremer’s review it was driven by MBL Reference 9011 monoblocks and a Musical Fidelity Titan.
 

@@ -24,7 +24,7 @@ image: {"src": "../../assets/photos/gobel-divin-marquis-photo.jpg", "alt": "Göb
 
 The Divin Marquis is the smaller of Göbel High End’s two large Divin loudspeakers, and “smaller” needs qualifying. Each speaker stands almost four feet tall, is 29 inches deep with its binding posts and weighs 330 lb; John Atkinson’s review pair for Stereophile arrived in two flight cases totalling 836 lb. The price has climbed with it: $80,000 a pair when Stereophile reviewed it in 2020, and $109,995 in standard finish in the magazine’s 2026 Recommended Components. It is a speaker whose logistics, more than its sound, decide whether a room can take it.
 
-## The design
+## An AMT tweeter and a resonator inside
 
 Oliver Göbel, a former Siemens loudspeaker engineer, founded the company in Germany in 2003. The Marquis is a conventional three-way in topology but unusual in detail. The treble comes from an air-motion-transformer (AMT) tweeter, about 3.5 inches tall and 1.5 inches wide, sourced from Mundorf, modified for this speaker and loaded by an aluminium waveguide more than two inches deep; it crosses over at 1.6 kHz. The 8-inch midrange has a Kevlar-impregnated paper cone, a corrugated surround, a neodymium magnet and a copper-coated aluminium voice coil on a glass-fibre former, and it sits in its own sub-enclosure with non-parallel walls.
 
@@ -32,6 +32,6 @@ The 12-inch long-throw woofer, with a carbon-fibre-impregnated treated-paper con
 
 The enclosure is constrained-layer damped, built from a melamine-bonded fibre board of about 1.1 kg per litre, with a 75 mm polyurethane front baffle of a material intended for machine tooling. The crossover lives in its own epoxy-sealed sub-enclosure mounted on silent blocks.
 
-## Where it sits
+## Below the Noblesse, and getting it into the room
 
 Stereophile places the Marquis below Göbel’s Divin Noblesse, which cost $220,000 a pair at the time of the review. The speakers ride on four Delrin coasters, which let them be slid into position before final placement, a practical detail at this weight. Atkinson describes the difficulty of handling the shipment and starting set-up on his own, without a dealer to deliver and install the pair; final positioning was done gradually afterwards.

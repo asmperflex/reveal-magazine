@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: YG Acoustics Cairn review (BilletCore and Forge
 image: {"src": "../../assets/photos/yg-acoustics-sonja-xv-photo.jpg", "alt": "YG Acoustics Sonja XV towers at a show", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
 ---
 
-## The design
+## Ten drivers a side, machined near Denver
 
 YG Acoustics, based outside Denver, Colorado, makes as much of its loudspeakers as it can itself, and the Sonja XV is the fullest statement of that habit. Each side is a pair of towers, a main tower and a woofer tower, assembled from CNC-machined aluminium modules: twelve modules in all, according to The Absolute Sound, with each tower weighing 210 kg and standing about 1,790 mm tall.
 
@@ -30,8 +30,10 @@ Per side there are ten drivers: a BilletDome tweeter, two midranges, three mid-b
 
 The Absolute Sound gives the sensitivity as 88 dB at 2.83 V and 1 m. That is respectable for a system of this size but not high, and twenty drivers per pair behind four-way crossovers make a load to be matched with care; the published figures read for this profile do not include a minimum impedance. Chris Martens, who reviewed it for the magazine, called it the finest loudspeaker he had heard, by a wide margin. No owner discussion was read for this profile.
 
+## A founder’s design under new owners
+
 The caveat a buyer should know is corporate. The Sonja XV was conceived under YG’s founder and chief engineer, Yoav Geva. Hi-Fi News reports that Geva has since left, and that under new ownership the company combines American financial investment with the simulation resources of the UK firm Cambridge Acoustic Sciences, whose co-founder Matthew Webster is now YG’s chief executive. Long-serving staff remain at the Denver plant, and a further $2 million investment has doubled the production space. For a loudspeaker of this price, continuity of service and parts is part of the purchase.
 
-## Where it sits
+## The summit above the Peaks range
 
 The Sonja XV is YG’s summit, listed by The Absolute Sound at $265,900 a pair. A version with two woofers, the Sonja XV Jr, was offered to special order. The new ownership’s first range, Peaks, sits far below it, starting with the Cairn standmount.

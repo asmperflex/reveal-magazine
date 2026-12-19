@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: Accuphase A-300 review (2023)", "url": "https:
 image: {"src": "../../assets/photos/accuphase-a-300-front.jpg", "alt": "Accuphase A-300 monoblock, champagne-gold front panel with power meter reading 125.00 W and Class A badge", "fit": "contain", "tone": "white", "credit": "Accuphase, via Stereophile"}
 ---
 
-## The design
+## Reading the class A figures
 
 Accuphase introduced the A-300 in 2022, its 50th anniversary year, and the headline number is easy to misread. The amplifier is rated at 125 W into 8 Ω, doubling to 250 W into 4 Ω, 500 W into 2 Ω and 1,000 W into 1 Ω. Its class A range, however, halves as the load halves: 125 W into 8 Ω, 62.5 W into 4 Ω, 31.25 W into 2 Ω. With a nominal 4 Ω loudspeaker such as the Wilson Alexia V, which Stereophile used as an example, loud peaks leave class A. John Atkinson described it in the measurements as a "high-bias" class AB design.
 
@@ -32,6 +32,6 @@ The power supply pairs a toroidal transformer, moved farther from the input stag
 
 Stereophile’s reviewer wrote that it inspired "a state of wonder" and that listening sessions became events, and stated no reservations.
 
-## Where it sits
+## Beside the A-250 and the high-power rivals
 
 The A-300 is Accuphase’s class A monoblock, and the company frames its gains against the A-250 before it. Buyers comparing it with high-power solid-state rivals should read the class A figures, not the 1 Ω figure: into real 4 Ω loudspeakers, the share of music played in class A depends on level.

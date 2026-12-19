@@ -24,12 +24,12 @@ image: {"src": "../../assets/photos/focal-diva-utopia-photo.jpg", "alt": "A pair
 
 The Diva Utopia carries the name of Focal’s passive flagships, but it belongs to a different category: it is an active, wireless loudspeaker with its amplifiers, streaming platform and room correction inside the cabinet. That is the question it puts to a Utopia buyer. The beryllium tweeter and hand-lacquered finishes are familiar; the choice of amplifier, source and cable, the variables that define a conventional Utopia system, are removed. Focal says the project took five years and draws on its sister company Naim for the electronics.
 
-## The design
+## Drivers and amplifiers in one cabinet
 
 Each speaker is a three-way bass-reflex design. The 27 mm tweeter is Focal’s IAL2 pure beryllium inverted dome, in an ‘M’ profile, behind a red-and-black grille. Below it, a 6.5-inch ‘W’ sandwich-cone midrange uses the TMD (Tuned Mass Damper) surround and NIC motor found in the passive Utopia models. Bass comes from four 6.5-inch ‘W’ woofers mounted on the cabinet sides in a push-push configuration, hidden behind floating, removable felt panels that also frame a backlit Focal logo. Lacquered side panels in Black, Dune or Off White High Gloss are offered instead of felt.
 
 The amplification is class AB throughout: 250 W for the woofers, 75 W for the midrange and 75 W for the tweeter in each speaker, with a stated consumption of 280 W in normal use. Only the primary speaker carries inputs, HDMI eARC, optical, RCA analogue, USB-A and Ethernet; the secondary takes the signal over an Ultra Wideband wireless link at 24-bit/192 kHz, or over an RJ45 speaker link. Streaming covers Tidal, Qobuz Connect, Spotify Connect, Google Cast and UPnP, with files up to 24-bit/384 kHz and DSD128. Focal’s patented ADAPT function measures the room through the Focal & Naim app and adjusts the output to placement and listener preference.
 
-## Where it sits
+## Specifications, stores and the passive alternative
 
 Focal specifies 27 Hz to 40 kHz at ±3 dB, a −6 dB point of 24 Hz and a peak of 116 dB at one metre for the pair. Each speaker is 121 cm tall, 56 cm deep and weighs 64 kg. It is sold only through Focal Powered by Naim stores; Stereophile lists it at $39,999 a pair. Unlike the Diva, the passive Utopia towers, from the [Scala Utopia Evo](/loudspeakers/focal-scala-utopia-evo/) to the [Maestro](/loudspeakers/focal-maestro-utopia-evo/) and [Grande Utopia EM Evo](/loudspeakers/focal-grande-utopia-em-evo/), still need separate amplification.

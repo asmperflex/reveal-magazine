@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: Boulder 1151 review (2025)", "url": "https://s
 image: {"src": "../../assets/photos/boulder-1151-angle.jpg", "alt": "Boulder 1151 monoblock in silver, three-quarter view showing the contoured front panel and machined heatsink side", "fit": "contain", "tone": "studio", "credit": "Boulder, via Stereophile"}
 ---
 
-## The design
+## A flat rating and Smart Current bias
 
 The 1151 answers a question Boulder’s own range raises: how much of the big amplifiers’ behaviour can a 54 lb monoblock keep? Its rating is unusual on paper. Boulder specifies 250 W continuous into 8, 4 or 2 Ω alike, with peaks of 350 W, 600 W and 750 W into those loads, so the continuous figure is held flat rather than doubled. The design is fully balanced and uses two gain stages and 40 output transistors.
 
@@ -34,6 +34,6 @@ Jason Victor Serinus set the pair on Grand Prix Monza stands and Wilson Audio Pe
 
 With a [dCS Varèse](/digital/dcs-varese/) as source, he heard a sound "open, clear as a bell, vital, and alive", warm rather than dry, against what he called a silent backdrop. The comparisons were more useful than the praise. Against the [D’Agostino Momentum M400 MxV](/amplification/dan-dagostino-momentum-m400-mxv/), $79,950 a pair at the time, the Boulders had less air, a less convincing three-dimensional space, less note definition and fewer dynamics, but were less bright; their colours were "a mite homogenized" and the balance "warmer than neutral". Against an Accuphase monoblock pair, the 1151 gave up some bass weight and midrange body but won on transparency. Serinus also wanted "more bottom" from recorded pianos.
 
-## Where it sits
+## Boulder’s entry monoblock against the Accuphase
 
 The 1151 sits at the entry point of Boulder’s monoblocks, below the 2100 and 3000 Series statement amplifiers. At $47,000 a pair it competes with the [Accuphase A-300](/amplification/accuphase-a-300/), whose rated output doubles into falling loads where the Boulder’s continuous rating stays level.

@@ -21,7 +21,7 @@ sources: [{"label": "Hi-Fi News: D’Agostino M400MxV review (2022)", "url": "ht
 image: {"src": "../../assets/photos/dan-dagostino-momentum-m400-mxv-front.jpg", "alt": "Dan D’Agostino Momentum M400 MxV monoblock: copper heatsink cheeks and green-lit power meter", "fit": "contain", "tone": "white", "credit": "Dan D’Agostino, via Hi-Fi News"}
 ---
 
-## The design
+## Less feedback, more colour
 
 MxV stands for "Mass times Velocity", the definition of momentum, and the update is more thorough than the suffix suggests. Dan D’Agostino carried the input circuitry of his flagship Relentless monoblocks into the Momentum, then revised the power supply, driver and output stages. The company claims a new transformer winding gives more than 50% more current from the same footprint, and a new bias-stability circuit raises operating bias by 50%, extending class A operation.
 
@@ -31,6 +31,6 @@ The measurements explain the sound. Paul Miller recorded 435 W into 8 Ω and 840
 
 Practicalities are simple: one balanced XLR input, sturdy binding posts, a trigger socket, a meter-light switch, and a power button hidden under the front edge. Each chassis weighs 43.1 kg and idles at 77 W, warm but not hot.
 
-## Where it sits
+## Retrofit or buy new
 
 The M400 MxV sits below the Relentless monoblocks in D’Agostino’s range. The MxV changes can be retrofitted at the factory to earlier Momentums, including the S200, S250 and M300; in 2022 Hi-Fi News quoted £29,000 a pair to bring an M400 to MxV status, against roughly £12,000 more than the old M400 for a new pair.

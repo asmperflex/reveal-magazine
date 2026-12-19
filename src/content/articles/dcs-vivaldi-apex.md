@@ -11,6 +11,7 @@ dek: "Cambridge’s flagship converter, rebuilt around a quieter Ring DAC. Upgra
 summary: "Hi-Fi News measured 0.00004% distortion and a 117 dB signal-to-noise ratio. Owners who upgraded report more density and ambience; an auditioner on What’s Best Forum heard reference resolution but a thin, occasionally hard upper midrange."
 art: "stack"
 date: "2026-12-16"
+layout: "split"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6
@@ -37,30 +38,30 @@ The market has delivered its own quiet verdict. When Stereophile chose its Digit
 
 <!-- cut -->
 
-## The rooms and systems
+## Full stacks and a six-way shoot-out
 
 Vivaldi Apex owners on What’s Best Forum tend to run the full stack. One upgrader, using a Vivaldi transport and a Rossini clock, compared the old and new converters back to back on the same CD and SACD selections at matched volume. Another runs the DAC on its own, with no upsampler or network input, straight into the power amplifiers from its balanced outputs at the 6 V setting, with the transport upsampling CD to DXD, Filter 1 for SACD and Filter 4 for CD.
 
 The audition that used the Vivaldi Apex as its reference was fed from a Roon Nucleus over Ethernet, with Transparent Opus Gen 6 cabling and a Transparent Magnum Opus Gen 6 balanced interconnect. Against it the member heard five challengers: a Nagra HD X, an Infigo Method 4, a Wadax Reference, an MSB Select II and a Lampizator Horizon. That is the price bracket in which the Vivaldi is actually cross-shopped, and it is a demanding one.
 
-## Where owners agree
+## More body, less hiss
 
-Body and quiet are the two words that recur. The upgrader with the Rossini clock wrote that the Apex “had much more body and density to the sound of instruments”, more ambient and venue cues, and lower noise, to the point that master-tape hiss on Joe Pass and on Ella Fitzgerald with Joe Pass CDs became less obtrusive. They called the result “even more musical” and confirmed their upgrade order. The direct-to-amplifier owner heard a top end “as smooth as the Vivaldi 2.0, just less noise”, without the hardness they call digititis on organ, brass and voices.
+Body and quiet are the two words that recur. The upgrader with the Rossini clock wrote that the Apex “had much more body and density to the sound of instruments”, more ambient and venue cues, and lower noise, to the point that master-tape hiss on Joe Pass and on Ella Fitzgerald with Joe Pass CDs became less obtrusive. They called the result “even more musical” and confirmed their upgrade order. The direct-to-amplifier owner heard a top end as smooth as the Vivaldi 2.0’s, only quieter, without the hardness they call digititis on organ, brass and voices.
 
 The lab agrees about the noise. Paul Miller measured distortion below 0.00009% through the bass and midrange over the top 20 dB of the dynamic range, 0.0001 to 0.0003% at 20 kHz, channel separation beyond 120 dB, and resolution within ±0.1 dB at −100 dB. His summary of the Apex generation was “small, steady improvements” over the earlier Vivaldi stack.
 
 Transients are the third point of agreement. In the six-way audition, the Nagra and the Infigo struggled more than the dCS on fast material; only the Wadax Reference was judged to handle transients as well.
 
-## The caveats
+## Six filters and a cold reading
 
 Settings change the sound more than many buyers expect. The auditioner warned that the dCS depends heavily on the upsampler filter, the upsampler’s output format, the DAC filter and the mapping. Hi-Fi News documents how different the six filters are: stopband attenuation ranges from 108 dB on Filter 1 to 7.3 dB on Filter 4, Filter 5 is minimum phase with marked post-ringing, and Filter 6 is linear phase with more extended pre- and post-ringing.
 
-Not every listener warms to it. In the same audition thread, a commenter who owned an MSB Select and a Playback Designs converter preferred the MSB and found the dCS “cold to my liking”. By the auditioner’s own summary, the MSB Select II, with “every bit the detail of the dCS”, matched or bettered the Vivaldi Apex on every track played; another commenter read the same summary as giving the Lampizator Horizon that result too.
+Not every listener warms to it. In the same audition thread, a commenter who owned an MSB Select and a Playback Designs converter preferred the MSB and found the dCS too cold for their taste. By the auditioner’s own summary, the MSB Select II, with every bit of the dCS’s detail, matched or bettered the Vivaldi Apex on every track played; another commenter read the same summary as giving the Lampizator Horizon that result too.
 
 Jitter measured 120 ps at 48 kHz, falling to 10 ps at 96 kHz, a correlated figure Miller attributes to ±5, ±7 and ±9 Hz sidebands exposed once random jitter is removed. More practical is the cost of the system around it. An owner put the board-and-back-panel Apex upgrade at about $10,000, with pricing varying by purchase date, and upsampler owners on the thread warned that adding one usually leads to new power cords, digital cables and racks.
 
-## System synergy
+## For Vivaldi owners and warm-leaning systems
 
-The Vivaldi Apex makes the most sense for an existing Vivaldi owner, for whom the upgrade is a board and a back panel rather than a new chassis, and for systems whose amplifiers and loudspeakers already err toward warmth. Upsampler owners on the thread say it greatly improves CD replay, one calling it “mandatory for CD playback after you listen to it”; another still prefers the transport playing SACD to hi-res files.
+The Vivaldi Apex makes the most sense for an existing Vivaldi owner, for whom the upgrade is a board and a back panel rather than a new chassis, and for systems whose amplifiers and loudspeakers already err towards warmth. Upsampler owners on the thread say it greatly improves CD replay, one saying that, once heard, it becomes mandatory for CD playback; another still prefers the transport playing SACD to hi-res files.
 
 In lean, highly resolving systems, and the Boulder and Wilson chain is where the auditioner heard the thinness, the forum evidence suggests trying the filters and mapping before blaming the converter, and hearing an MSB Select II or Lampizator Horizon alongside it. The [Rossini Apex](/digital/dcs-rossini-apex/) shares the Apex Ring DAC in fewer boxes.

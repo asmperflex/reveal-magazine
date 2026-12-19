@@ -26,7 +26,7 @@ The hard question, then, is not which is better. It is which deficiency an owner
 
 ## Two opposite engineering bets
 
-Hervé Delétraz builds the NHB-468 with no global negative feedback and a fully open-loop output stage, running in class B "as much as possible" and storing 750 joules of energy. It is designed to be fed from darTZeel's own preamplifier over a 50-ohm Zeel link.
+Hervé Delétraz builds the NHB-468 with no global negative feedback and a fully open-loop output stage, running in class B as far as possible and storing 750 joules of energy. It is designed to be fed from darTZeel's own preamplifier over a 50-ohm Zeel link.
 
 CH Precision makes the opposite bet: give the owner the controls. The M1.1 runs in stereo or as one chassis per channel, takes modular input cards, and lets the owner choose the amount of global feedback. Fremer used 20% and found less left the bass soft; Jim Austin, reviewing a stereo unit with Wilson Alexx V loudspeakers in 2024, chose 10% and found the bass fine even at zero. The two Stereophile reviewers disagreed about the right setting, which is the clearest evidence that the M1.1 is an amplifier its owners tune rather than simply use.
 
@@ -34,17 +34,17 @@ CH Precision makes the opposite bet: give the owner the controls. The M1.1 runs 
 
 John Atkinson's measurements of the NHB-468 explain much of the difference in reputation. Against a rating of 475, 625 and 222 watts into 8, 4 and 2 ohms, he measured 398, 205 and 101 watts at 1% distortion, with protection engaging soon after clipping. Output falls below 3 ohms by design. The distortion is dominated by the second harmonic and does not rise with frequency.
 
-That profile favours sensitive, benign loudspeakers. On What's Best Forum, Mike Lavigne, who moved from the NHB-458 to the NHB-468, runs Evolution Acoustics MM7s at 97 dB and 7 ohms. He hears "textures. breath of life. liquidity," and a noise floor "really down there", and when the bench and his ears disagree, he goes "with my ears."
+That profile favours sensitive, benign loudspeakers. On What's Best Forum, an owner who moved from the NHB-458 to the NHB-468 runs Evolution Acoustics MM7s at 97 dB and 7 ohms. That owner hears texture, liquidity and the breath of life, over a noise floor sunk very low, and when the bench and the ears disagree, sides with the ears.
 
 ## What CH owners report
 
-The CH Precision owners' threads on What's Best Forum describe something less clinical than the brand's image. A member named Gianluigi, who came to CH from Yamamura, Kondo and Shindo triodes, calls the sound "sweet and natural like triode but less dirty." A dealer in the same thread, formerly an Audio Research owner, says the best overall sound he heard was the M1. A member addressed as Arnie bi-amplifies Rockport Arrakis loudspeakers with M1.1 monos and an L10 preamplifier, running no global feedback.
+The CH Precision owners' threads on What's Best Forum describe something less clinical than the brand's image. One member, who came to CH from Yamamura, Kondo and Shindo triodes, calls the sound "sweet and natural like triode but less dirty." A dealer in the same thread, formerly an Audio Research owner, says the best overall sound he heard was the M1. Another member bi-amplifies Rockport Arrakis loudspeakers with M1.1 monos and an L10 preamplifier, running no global feedback.
 
-The same threads carry the counterpoint. CKKeung writes that all-out bass is never the specialty of Swiss amplifiers, while others answered with the darTZeel's bass and Soulution's. Fremer's view, that the M1.1 out-punches the NHB-468, suggests "Swiss" is too broad a category to settle the argument.
+The same threads carry the counterpoint. One member writes that all-out bass is never the specialty of Swiss amplifiers, while others answered with the darTZeel's bass and Soulution's. Fremer's view, that the M1.1 out-punches the NHB-468, suggests "Swiss" is too broad a category to settle the argument.
 
 ## Living with them
 
-Neither is maintenance-free in the sense a buyer might assume. Atkinson's first NHB-468 sample showed high noise, excess gain and clipping just below 2 watts after switching inputs, a fault he suspected was firmware. Fremer found darTZeel's newer 50-ohm interconnect a major upgrade over the old one, which makes the house cable close to part of the purchase. On the CH side, Austin reported in 2024 that the control app ran only on Android and was "power-hungry", and that changing the feedback "had less impact on the sound than I expected", a useful corrective to the forum debates about settings.
+Neither is maintenance-free in the sense a buyer might assume. Atkinson's first NHB-468 sample showed high noise, excess gain and clipping just below 2 watts after switching inputs, a fault he suspected was firmware. Fremer found darTZeel's newer 50-ohm interconnect a major upgrade over the old one, which makes the house cable close to part of the purchase. On the CH side, Austin reported in 2024 that the control app ran only on Android and was "power-hungry", and that changing the feedback made less difference to the sound than expected, a useful corrective to the forum debates about settings.
 
 ## The decision
 

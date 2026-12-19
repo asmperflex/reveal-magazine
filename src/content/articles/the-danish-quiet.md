@@ -7,6 +7,7 @@ stage: "graphite"
 dek: "Gryphon and Vitus both build around Class A. Hi-Fi News found that Gryphon's own amplifier often sounded best one notch below full Class A, and owners on Audiogon split the two houses by how much they listen to the rest of the system."
 summary: "The Danish Class A amplifier, read through Hi-Fi News's bench measurements of the Gryphon Antileon Revelation and an Audiogon owner's home shootout of Gryphon against Vitus: what pure Class A costs in watts and heat, and what it buys."
 date: "2026-12-10"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["gryphon", "vitus-audio"]
@@ -14,7 +15,7 @@ image: {"src": "../../assets/photos/the-danish-quiet-gryphon-antileon-revelation
 sources: [{"label": "Hi-Fi News: Gryphon Antileon Revelation review (2026)", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier"}, {"label": "Hi-Fi News: Gryphon Antileon Revelation lab report", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier-lab-report"}, {"label": "Hi-Fi News: Antileon Revelation bias modes measured (boxout)", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier-boxout"}, {"label": "Hi-Fi News: interview with Gryphon's Rune Skov", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier-rune-skov"}, {"label": "Audiogon forum: Gryphon Diablo 300 vs Vitus RI-101, owners' thread", "url": "https://forum.audiogon.com/posts/2169955"}, {"label": "What's Best Forum: Wilson Sasha V vs Magico S3 Mk3 thread (amplifier advice)", "url": "https://www.whatsbestforum.com/goto/post?id=906941"}]
 ---
 
-The purest statement of the Danish conviction comes with a switch that lets you abandon it. Gryphon's Antileon Revelation, a £40,000, 90kg stereo amplifier, offers three bias settings on its front panel. Only 'High' is described by Gryphon as "100% Class A". Yet in Hi-Fi News's review this year, 'High' "was not always preferred as the richest setting", and the reviewer found that 'Mid', which holds Class A only to about 100W before sliding into Class AB, kept "a little more of a vicelike grip" on the bass of a pair of Wilson Audio Alexx Vfx floorstanders. Paul Miller's verdict from the lab: "For most listeners, the 'Mid Bias' setting will sound perfectly fabulous."
+The purest statement of the Danish conviction comes with a switch that lets you abandon it. Gryphon's Antileon Revelation, a £40,000, 90kg stereo amplifier, offers three bias settings on its front panel. Only 'High' is described by Gryphon as "100% Class A". Yet in Hi-Fi News's review this year, 'High' did not always win out as the richest-sounding setting, and the reviewer found that 'Mid', which holds Class A only to about 100W before sliding into Class AB, kept a slightly firmer, almost vicelike grip on the bass of a pair of Wilson Audio Alexx Vfx floorstanders. Paul Miller's verdict from the lab: "For most listeners, the 'Mid Bias' setting will sound perfectly fabulous."
 
 That is the paradox of the Class A amplifier in 2026. The Danish houses built their names on it, Gryphon since its DM 100 and the first Antileon of 1995, Vitus Audio at a far smaller output. Owners pay for it in heat, weight and electricity. And the most careful measurements suggest that full Class A buys less than its admirers assume, and something different from what they think.
 
@@ -24,7 +25,7 @@ The question matters because the Danes ask owners to arrange their homes around 
 
 ## What the bench shows
 
-Hi-Fi News called the Antileon Revelation "the highest output 'pure' Class A amplifier we have tested". In High bias it draws 740W from cold, settling to 650W after an hour, by which time heatsinks and top plate reach 58°C. Distortion is almost entirely second harmonic: 0.004% at 1W, 0.014% at 10W, 0.075% at the rated 160W into 8 ohms. Output impedance is a flat 0.036 to 0.042 ohm, and response reaches 96kHz at −1dB. True Class A output, judged by the point where the draw from the wall rises, is about 110W into 8 ohms; the amplifier clips at 210W and 390W into 8 and 4 ohms.
+Hi-Fi News ranked the Antileon Revelation as the most powerful 'pure' Class A amplifier it had tested. In High bias it draws 740W from cold, settling to 650W after an hour, by which time heatsinks and top plate reach 58°C. Distortion is almost entirely second harmonic: 0.004% at 1W, 0.014% at 10W, 0.075% at the rated 160W into 8 ohms. Output impedance is a flat 0.036 to 0.042 ohm, and response reaches 96kHz at −1dB. True Class A output, judged by the point where the draw from the wall rises, is about 110W into 8 ohms; the amplifier clips at 210W and 390W into 8 and 4 ohms.
 
 The numbers in the other modes are revealing. Low bias draws 160W at idle, collapses into 2 and 1 ohm loads, and its distortion becomes dominated by odd-order harmonics, which is why Gryphon recommends it only for "non-critical listening". Mid bias draws a substantial 500W, and its distortion, noise and response are "all but indistinguishable" from High. What High adds is current: up to 20A, enough for 780W into 2 ohms and 300W into 1 ohm, which only the most difficult loudspeakers will ask for.
 
@@ -36,13 +37,13 @@ There is also a candid admission in the measurements. Gryphon's own Class AB Dia
 
 ## Gryphon and Vitus, side by side
 
-The clearest owner comparison we found is on Audiogon. The member hamburger ran a home shootout of the Vitus RI-101 and Gryphon Diablo 300 integrated amplifiers, everything else unchanged, for a friend who owned Magico S-series loudspeakers. The Gryphon had "a darkish, warmish, powerful house sound" that "does not respond much to source or cable changes". The Vitus was "more chameleon-like" and "more 'neutral'", responding to whatever it was connected to. Both needed long warm-ups; the Vitus "only sounded good after one hour". The friend bought the Vitus. A second member, georgesallit325, added that the RI-101 Mk 2 is "even better. More neutral."
+The clearest owner comparison we found is on Audiogon. One member ran a home shootout of the Vitus RI-101 and Gryphon Diablo 300 integrated amplifiers, everything else unchanged, for a friend who owned Magico S-series loudspeakers. The Gryphon had "a darkish, warmish, powerful house sound" that changed little with source or cable swaps. The Vitus was "more chameleon-like" and "more 'neutral'", responding to whatever it was connected to. Both needed long warm-ups; the Vitus needed a full hour before it sounded good. The friend bought the Vitus. A second member added that the RI-101 Mk 2 is better still, and more neutral.
 
 Two caveats belong with that report. The thread runs to 81 posts and only a few were readable, and neither poster states how the amplifiers were biased. The Vitus record on the forums we read is also thinner than Gryphon's; Vitus appears more often in recommendation lists, as on What's Best Forum, where one member, advising on a Magico S3, named Vitus among the amplifiers the speaker's load calls for, than in detailed owner reports.
 
 ## The Danish design habit
 
-The look is part of the argument. Gryphon founder Flemming E. Rasmussen studied painting and graphic arts at the Aarhus Art Academy and designed the Antileon's casework. Rasmussen retired in 2018; the 1995 lines survive. Gryphon's Green Bias links a matching preamp to the power amp so that bias rises with the volume control rather than with the signal, because, the company explains, an amplifier cannot "predict what is going to happen next on the recording".
+The look is part of the argument. Gryphon founder Flemming E. Rasmussen studied painting and graphic arts at the Aarhus Art Academy and designed the Antileon's casework. Rasmussen retired in 2018; the 1995 lines survive. Gryphon's Green Bias links a matching preamp to the power amp so that bias rises with the volume control rather than with the signal, because, the company explains, an amplifier cannot know in advance what a recording will do next.
 
 ## Who should live with one
 

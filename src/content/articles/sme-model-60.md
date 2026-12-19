@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: SME Model 60/Series VA review (2022)", "url": "
 image: {"src": "../../assets/photos/sme-model-60-top.jpg", "alt": "SME Model 60 turntable seen from above, with its four suspension towers and Series VA tonearm", "fit": "contain", "tone": "white", "credit": "SME, via Hi-Fi News"}
 ---
 
-## The design
+## What changed from the Model 30
 
 The name is an anniversary, not a sequence. There was no Model 40 or 50: the 60 marks six decades since SME’s first hi-fi product, the 3009 tonearm of 1959. It replaced the Model 30, launched in 1989 and refined as the 30/2 and 30/12, which Hi-Fi News notes is regarded by some as the pinnacle of turntable engineering.
 
@@ -30,7 +30,7 @@ SME changed less than the price suggests. Hi-Fi News reported that the platter i
 
 The bearing remains high-carbon steel on a precision ball, but it now sits lower and in a silicone-fluid bath meant to absorb resonances from the spinning mass. Drive comes from a 24 V AC synchronous motor rather than the old DC unit, fed by two external machined boxes: one holds the transformer, the other a microprocessor that generates two sine waves controlled in amplitude, frequency and phase. SME supplies Siltech mains and LEMO-terminated connecting leads. One habit to learn: the maker advises stopping the platter before changing between 33⅓ and 45 rpm.
 
-## Where it sits
+## An arm sold only with the deck
 
 The Model 60 heads SME’s turntable range. Its Series VA arm, an “advanced” Series V with a tri-lobular tube machined from polymer resin and wiring run straight to the deck’s RCA panel, is sold only with SME turntables. That matters at resale and for anyone planning a second arm: the deck is conceived as a closed system.
 

@@ -22,7 +22,7 @@ sources: [{"label": "The Audio Beat: Wadax Atlantis Reference DAC review (Roy Gr
 image: {"src": "../../assets/photos/wadax-atlantis-reference-dac-photo.jpg", "alt": "Wadax Atlantis Reference components racked at High End Munich 2023", "fit": "cover", "tone": "graphite", "credit": "Stereophile, High End Munich 2023"}
 ---
 
-## The design
+## Three chassis and feed-forward correction
 
 Wadax, based in Madrid, builds its reference converter as three chassis with a combined weight of 78 kg, according to The Audio Beat. The centre box holds the dual-mono DAC and the control section; the other two are power supplies, built as a mirror-image pair so that each channel has its own. Separating supply and conversion this completely dictates the rack: the Atlantis Reference needs three shelves, and the umbilicals between them, before a transport or server is added.
 
@@ -32,6 +32,6 @@ The clock is derived from Wadax’s Zepto Reference. Inputs are broad for a comp
 
 Roy Gregory reviewed the converter for The Audio Beat, the source of the technical details above. A single review in a single system is a narrow base for judging a component of this cost, and no owner discussion was read for this profile.
 
-## Where it sits
+## Partnered with the Reference transport
 
 The Atlantis Reference DAC is Wadax’s flagship converter, intended to be paired with its Reference transport. The Audio Beat reported a price of $145,000. Above it there is nothing in the Wadax range; below it, the company offers the less elaborate Atlantis DAC.

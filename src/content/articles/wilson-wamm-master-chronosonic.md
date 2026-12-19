@@ -11,6 +11,7 @@ dek: "Dave Wilson’s final design: seventy pairs, $685,000 each, aligned to abo
 summary: "A seven-driver front array, a rear-firing tweeter and midrange, and an alignment gantry adjustable to about 2 µs. Its record is one of demonstrations, not of owners, and that is the first thing a reader should know."
 art: "spkW"
 date: "2026-12-17"
+layout: "classic"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.8
@@ -30,21 +31,21 @@ image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wil
 thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic in quartz finish", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 ---
 
-Seventy pairs of the WAMM Master Chronosonic were planned, at $685,000 a pair when Stereophile announced it in December 2016. A What’s Best Forum member following the order book recalled “27 or so pairs” committed before the first installation began. Yet in the forum threads that track the speaker, almost nobody writes as an owner. The people who describe its sound heard it in Dave Wilson’s living room in Provo, or in a distributor’s showroom, set up by the people who built it.
+Seventy pairs of the WAMM Master Chronosonic were planned, at $685,000 a pair when Stereophile announced it in December 2016. A What’s Best Forum member following the order book recalled some 27 pairs committed before the first installation began. Yet in the forum threads that track the speaker, almost nobody writes as an owner. The people who describe its sound heard it in Dave Wilson’s living room in Provo, or in a distributor’s showroom, set up by the people who built it.
 
 That is the problem a reader faces with Wilson’s final design. It is the purest statement of an idea Dave Wilson pursued for decades: a gantry of separate modules, each moved until its output arrives at the listener within about two microseconds of the others, a principle he traced to a patent from 1984. The front array carries seven drivers, from a 1-inch tweeter to a 12.5-inch woofer; a second tweeter and a 4-inch midrange fire backwards. With spikes it stands about 86 inches, roughly 2.2 metres. The internal wiring, by Transparent, uses a twist ratio specified for each driver.
 
-What it sounds like in a private house after the installer leaves is much harder to establish. One forum member put the economics bluntly: “Most of the WAMM purchasers won’t blink at the price.” Another asked what had happened to the Magico Ultimate at a similar figure. The reports that exist are worth reading closely, and with their circumstances in mind.
+What it sounds like in a private house after the installer leaves is much harder to establish. One forum member put the economics bluntly: for most WAMM buyers, the price barely registers. Another asked what had happened to the Magico Ultimate at a similar figure. The reports that exist are worth reading closely, and with their circumstances in mind.
 
 <!-- cut -->
 
-## The rooms and systems
+## Provo, Lisbon and almost nowhere else
 
-The best-documented system is Wilson’s own. Jason Victor Serinus heard the WAMM for Stereophile on 8 December 2016 in the Wilsons’ living room in Provo, Utah: 39 by 29.5 feet, with a ceiling rising from about 10.5 to 16.5 feet, polycylindrical diffusors, and his seat about 13.5 feet from the speakers. The chain was a Basis Inspiration turntable with Vector 4 arm and Lyra Etna SL cartridge into an Audio Research Reference Phono 2, a Studer A80 tape deck modified by John Curl, and a dCS Vivaldi DAC and transport, through a VTL 7.5 Series III preamplifier to Dan D’Agostino Momentum M400 monoblocks, all on Transparent Opus and Magnum Opus Gen 5 cables, with no power conditioning. He estimates he listened for “an hour or two”.
+The best-documented system is Wilson’s own. Jason Victor Serinus heard the WAMM for Stereophile on 8 December 2016 in the Wilsons’ living room in Provo, Utah: 39 by 29.5 feet, with a ceiling rising from about 10.5 to 16.5 feet, polycylindrical diffusors, and his seat about 13.5 feet from the speakers. The chain was a Basis Inspiration turntable with Vector 4 arm and Lyra Etna SL cartridge into an Audio Research Reference Phono 2, a Studer A80 tape deck modified by John Curl, and a dCS Vivaldi DAC and transport, through a VTL 7.5 Series III preamplifier to Dan D’Agostino Momentum M400 monoblocks, all on Transparent Opus and Magnum Opus Gen 5 cables, with no power conditioning. He estimates he listened for an hour or two.
 
 The most detailed forum account comes from a What’s Best Forum member who heard it at Imacustica, the Wilson distributor in Lisbon, with Master Subsonic woofers. There the WAMMs were driven by D’Agostino Relentless monoblocks from a D’Agostino Momentum preamplifier and a dCS Vivaldi One. Another member in the same thread reports that the Master Subsonics are powered by Parasound Halo amplifiers and use 12-inch drivers.
 
-## Where owners agree
+## What every documented listener heard
 
 No owner in the threads read here describes living with a WAMM, so this section reports what every documented listener agreed on.
 
@@ -52,7 +53,7 @@ Scale and realism come first. The Lisbon listener called it “in most aspects s
 
 Alignment matters as much as Wilson claims. A member familiar with Wilson’s procedure writes that measured distance settings, rather than baseline settings, produced a “large improvement”. Another reports that the WAMM in Wilson’s Music Room produces the same output at 23 Hz as at 1 kHz, a claim made on the forum rather than in a published measurement.
 
-## The caveats
+## Demonstration rooms, Subsonics and size
 
 The first caveat is evidence. Every documented impression was formed in a room prepared by Wilson or its distributor, with the company’s own staff present. Serinus’s audition happened in the company of Dave, Sheryl Lee and Daryl Wilson and John Giolas.
 
@@ -62,7 +63,7 @@ The third is completeness. The Lisbon listener reports that all WAMM customers t
 
 The fourth is size. At about 2.2 metres tall, 26 inches wide and 36.5 inches deep, and with Wilson demonstrating it in a room close to 12 by 9 metres, the WAMM needs space that few private rooms offer. Production was limited to 70 pairs, which keeps the second-hand market small. Wilson’s own WAMM listings page in December 2026 showed four systems, in Quartz, Cranberry Pearl, a custom Intercept White and Imola Red, each sold with two Master Subsonics included and no price published: in every listed system, the subwoofers come with the speakers.
 
-## System synergy
+## The D’Agostino-and-dCS pattern
 
 Every documented WAMM system uses high-power, high-current solid-state amplification: D’Agostino Momentum M400 monoblocks in Provo, D’Agostino Relentless in Lisbon. Sources in both rooms were dCS Vivaldi, with analogue from Basis and Lyra in Wilson’s own house. A buyer would be wise to hear the speaker with a similar chain before departing from it.
 

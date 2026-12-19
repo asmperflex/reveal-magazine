@@ -7,6 +7,7 @@ stage: "graphite"
 dek: "Some of the most coveted loudspeakers in the world reject the cone in a box. Measured side by side, the heretics turn out to disagree with each other more than with convention."
 summary: "Living Voice and Avantgarde with horns, MBL with radial drivers: what Hi-Fi News measured, what the designers say, and the rooms and amplifiers each one demands."
 date: "2026-12-08"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["living-voice", "avantgarde", "mbl"]
@@ -22,7 +23,7 @@ Both are sold as escapes from the box. Both have devoted owners who will not go 
 
 ## Living Voice: the horn as an English craft
 
-Living Voice, in England, is the work of Kevin Scott. In an interview with Hi-Fi News he traced the house's horns to the early 1990s, when he collaborated with Vitavox to evolve that company's historic designs into the Air series, "big three-way systems suited to SET amps". Those led to the Vox series: the Vox Olympian, Vox Elysian, Vox Palladian and Palladian Basso, which he describes as "uber exotic five-way fully horn-loaded systems". Scott's own description of why he began designing loudspeakers is a fair summary of the horn argument: the loudspeaker is "surely the most editorial and blunt instrument in any system".
+Living Voice, in England, is the work of Kevin Scott. In an interview with Hi-Fi News he traced the house's horns to the early 1990s, when he collaborated with Vitavox to evolve that company's historic designs into the Air series, large three-way systems built around single-ended triode amplifiers. Those led to the Vox series: the Vox Olympian, Vox Elysian, Vox Palladian and Palladian Basso, which he describes as "uber exotic five-way fully horn-loaded systems". Scott's own description of why he began designing loudspeakers is a fair summary of the horn argument: the loudspeaker is "surely the most editorial and blunt instrument in any system".
 
 The caveat is the one every five-way horn shares. Crossovers, horn mouths and bass horns of that size need space, careful set-up and, in the Living Voice tradition, small single-ended triode amplifiers whose own character becomes part of the result.
 
@@ -30,7 +31,7 @@ The caveat is the one every five-way horn shares. Crossovers, horn mouths and ba
 
 Germany's Avantgarde follows a tradition Hi-Fi News traces to Klangfilm's Kugelwellentrichter, the spherical-wave horn of the early 1950s. In the Duo Primo XD the 17 cm midrange sits in the throat of a 67 cm horn; the system stands 1.8 m tall, weighs 185 kg per side and cost £79,500 a pair at review. The bass is not horn-loaded in the classic sense: four 30 cm drivers per speaker run from 2,000 W of Class D amplification made by Pascal Audio, with DSP for room equalisation, an active crossover variable from 20 to 500 Hz and a subsonic filter.
 
-That is the modern Avantgarde compromise in one line: antique horn geometry above, active electronics and equalisation below. Avantgarde quotes a minimum room of 20 m² and allows corner placement because the DSP can tame the bass. Hi-Fi News's measurements also show the cost of horn loading: response errors of about ±5 dB with the ripples typical of horns, and, in the UNO XD sidebar, resonances from mouth reflections and cross-modes. The lab still found the Duo Primo XD's decay "remarkably clean for a horn design".
+That is the modern Avantgarde compromise in one line: antique horn geometry above, active electronics and equalisation below. Avantgarde quotes a minimum room of 20 m² and allows corner placement because the DSP can tame the bass. Hi-Fi News's measurements also show the cost of horn loading: response errors of about ±5 dB with the ripples typical of horns, and, in the UNO XD sidebar, resonances from mouth reflections and cross-modes. Even so, the lab judged the Duo Primo XD's decay unusually clean by the standards of horn designs.
 
 ## MBL: sound in every direction
 

@@ -15,9 +15,9 @@ sources: [{"label": "Audiogon forum: 'What % of your system are your cables?' (2
 image: {"src": "../../assets/photos/nordost-odin2-spades.jpg", "alt": "Nordost Odin 2 speaker cable terminations", "fit": "cover", "tone": "studio", "credit": "Nordost"}
 ---
 
-In a December 2024 Audiogon thread titled "What % of your system are your cables?", the answers ran from 5 to 53 per cent. The member who started it, chayro, put their own figure at about 25 per cent after a recent purchase, closer to 30 without the analogue front end. A poster named whoopycat spends about 5 per cent in the main system and about 33 per cent in a bedroom rig whose source and amplifier cost $220 together. Another, knownothing, counted 46 per cent in a hybrid home-theatre and two-channel system and 53 per cent in an office system, at replacement value, power distribution and conditioning included.
+In a December 2024 Audiogon thread titled "What % of your system are your cables?", the answers ran from 5 to 53 per cent. The member who started it put their own figure at about 25 per cent after a recent purchase, closer to 30 without the analogue front end. One poster spends about 5 per cent in the main system and about 33 per cent in a bedroom rig whose source and amplifier cost $220 together. Another counted 46 per cent in a hybrid home-theatre and two-channel system and 53 per cent in an office system, at replacement value, power distribution and conditioning included.
 
-In the same thread, squared80 argued that the cheapest oxygen-free copper would be "objectively better than any boutique snake oil brands", and that cable spending should be a very small share of any budget.
+In the same thread, a sceptic argued that the cheapest oxygen-free copper would be "objectively better than any boutique snake oil brands", and that cable spending should be a very small share of any budget.
 
 No other component category produces a spread like that among people who own the same kinds of systems, and the thread runs to 82 posts without converging. This guide does not settle the argument. It sets out what each tier costs and what changes physically as the price rises.
 
@@ -25,7 +25,7 @@ No other component category produces a spread like that among people who own the
 
 ## Well made, up to $3,000 a set
 
-At this level the goals are electrical and mechanical: sensible gauge for the speaker run, low capacitance for long interconnects, terminations that grip and do not corrode. Professional cable and the entry ranges of the specialist houses meet them. Owners on both sides of the Audiogon thread would agree that nothing here should limit a system; the disagreement begins above it. One poster, russ69, described building a collection of interconnects between $80 and $400, choosing each to suit a particular component rather than buying a matched loom.
+At this level the goals are electrical and mechanical: sensible gauge for the speaker run, low capacitance for long interconnects, terminations that grip and do not corrode. Professional cable and the entry ranges of the specialist houses meet them. Owners on both sides of the Audiogon thread would agree that nothing here should limit a system; the disagreement begins above it. One poster described building a collection of interconnects between $80 and $400, choosing each to suit a particular component rather than buying a matched loom.
 
 ## The reference ranges, $5,000 to $20,000 a set
 
@@ -39,4 +39,4 @@ Nordost Odin 2, Siltech Triple Crown and Shunyata Omega-X sit above the referenc
 
 ## How to read the tiers
 
-Three practical points emerge from the owner thread. First, percentages are distorted by the second-hand market: knownothing's 53 per cent is at replacement value, on parts bought used and power cords they built themselves. whoopycat's 33 per cent describes a $220 bedroom system, not an extravagance. Second, slaw's advice there, to consider cables only once you have components you like and to remember that the listening space matters most, is the order most owners describe. Third, cables are the easiest component to borrow, so a change can be heard at home over days, in the system it will live in, before any money moves. Our [Valhalla 2](/cables/nordost-valhalla-2/) and [Odin 2](/cables/nordost-odin-2/) pages cover Nordost's two upper ranges in detail, and [Do cables matter at this level?](/cables/do-cables-matter-at-this-level/) weighs the argument itself.
+Three practical points emerge from the owner thread. First, percentages are distorted by the second-hand market: the highest figure, 53 per cent, is at replacement value, on parts bought used and power cords the owner built at home. The 33 per cent figure describes a $220 bedroom system, not an extravagance. Second, one member's advice there, to consider cables only once you have components you like and to remember that the listening space matters most, is the order most owners describe. Third, cables are the easiest component to borrow, so a change can be heard at home over days, in the system it will live in, before any money moves. Our [Valhalla 2](/cables/nordost-valhalla-2/) and [Odin 2](/cables/nordost-odin-2/) pages cover Nordost's two upper ranges in detail, and [Do cables matter at this level?](/cables/do-cables-matter-at-this-level/) weighs the argument itself.

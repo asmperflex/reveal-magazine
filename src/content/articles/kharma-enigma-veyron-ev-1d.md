@@ -23,7 +23,7 @@ image: {"src": "../../assets/photos/kharma-ev1d.jpg", "alt": "Kharma Enigma Veyr
 
 The EV-1D is the loudspeaker Kharma calls the ultimate of its Enigma Veyron collection, and the paradox of the design is visible at a glance: eight tweeters, but arranged so that the listener should hear one source. At 2,270 mm tall, 920 mm deep and rated to 127 dB, it is built for rooms few private houses contain, yet its sensitivity of 97 dB at 2.83 V means it asks less voltage of an amplifier than most loudspeakers in this class. The catch, as the specification sheet shows, is a minimum impedance of 2.3 Ω.
 
-## The design
+## The Diamond Lotus and its Bulletwood cabinet
 
 At the waist of the cabinet sits what Kharma calls the Diamond Lotus: four 1-inch and four 2-inch concave diamond tweeters, set in a gold-framed flower. Kharma describes it as the largest diamond cone surface ever made for a dynamic loudspeaker. Around it, mirrored above and below, are the in-house Omega-F drivers: two 7-inch midrange units next to the tweeter cluster and four 11-inch woofers at the extremes. Charles van Oosterum’s symmetrical arrangement is meant to make the four-way system behave as a virtual point source.
 
@@ -31,6 +31,6 @@ The cabinet is assembled from 100 mm thick Bulletwood parts machined on five-axi
 
 Kharma rates the EV-1D at 1,000 W RMS and 2,000 W programme, with a response from 23 Hz to 90 kHz and a nominal impedance of 4 Ω. The 90 kHz upper limit is a function of the diamond tweeters; the 2.3 Ω minimum is the figure that matters when choosing an amplifier, since it calls for one that keeps doubling its current into low loads.
 
-## Where it sits
+## A whole Kharma system around one speaker
 
 The EV-1D heads the Enigma Veyron collection, above the 2D with C-driver, the [EV-2D](/loudspeakers/kharma-enigma-veyron-ev-2/), the 4D and the 5D, with a matching Enigma Veyron subwoofer. Kharma builds an entire system around it: Enigma Veyron loudspeaker, interconnect and power cables, a Powerblock, the MP1000 amplifier and an audio rack. Prices are given on application. For the same brand’s sound at a domestic scale, the [Elegance dB11-S](/loudspeakers/kharma-elegance-db11-s/) uses one beryllium tweeter and 89 dB sensitivity.

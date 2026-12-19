@@ -10,12 +10,13 @@ summary: "darTZeel, CH Precision, Soulution, FM Acoustics, Goldmund and Nagra ar
 image: {"src": "../../assets/photos/ch-m11-pair.jpg", "alt": "A pair of CH Precision M1.1 amplifiers", "fit": "cover", "tone": "studio", "credit": "CH Precision"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
 date: "2026-12-17"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 sources: [{"label": "What's Best Forum: CH Precision and the other top Swiss brands, owners' thread", "url": "https://www.whatsbestforum.com/goto/post?id=683569"}, {"label": "Hi-Fi News: darTZeel NHB-18NS/NHB-468 review (2022)", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}, {"label": "Hi-Fi News: CH Precision L10/M10 review (2026)", "url": "https://www.hifinews.com/content/ch-precision-l10m10-prepower-amplifiers"}, {"label": "Hi-Fi News: Nagra PREAMP II-S review (2026)", "url": "https://www.hifinews.com/content/nagra-preamp-ii-s-preamplifier"}, {"label": "Stereophile: CH Precision C10 review (2025)", "url": "https://stereophile.com/content/ch-precision-c10-da-processor"}]
 ---
 
-Ask the owners on What's Best Forum to describe the Swiss sound and the answers collide. In a long thread on whether CH Precision has more in common with its compatriots than it differs from them, the member tipunch put it bluntly: "CH Precision is on the hot side", and "Dartzeel is rather on the hot side too". A member who owns both a darTZeel and a CH preamplifier answered the opposite: the darTZeel "is MUCH warmer sounding", "like a tube preamp", while the CH "has a lot more high frequency energy" and lacks "the same tonal density". A third, a darTZeel owner, once found a darTZeel pre and power combination "so cold and bright" that they suspected the room or the set-up.
+Ask the owners on What's Best Forum to describe the Swiss sound and the answers collide. In a long thread on whether CH Precision has more in common with its compatriots than it differs from them, one member put it bluntly: "CH Precision is on the hot side", adding that darTZeel leans hot as well. A member who owns both a darTZeel and a CH preamplifier answered the opposite: the darTZeel sounds much warmer, like a valve preamplifier, while the CH carries far more high-frequency energy and lacks the same tonal density. A third, a darTZeel owner, once found a darTZeel pre and power combination so cold and bright that they suspected the room or the set-up.
 
 The same box, then, heard as hot, as tube-like and as cold. Either the owners are wrong, or "Swiss" describes a way of working rather than a sound. The lab reports support the second reading. These six houses share small production runs, long model lives and factory upgrades; they disagree about almost everything that reaches the loudspeaker.
 
@@ -25,7 +26,7 @@ The prices make the disagreement expensive to settle by trial. A darTZeel NHB-18
 
 ## Where owners place them
 
-The same thread offers the most useful map Reveal has found. tipunch calls Soulution "on the neutral side" and places Goldmund "exactly between CH Precision and Soulution". Nagra is "difficult to classify", because some of its models include a tube stage and others do not. One member who heard FM Acoustics years ago described it as "a more liquid-sounding version of Goldmund". These are impressions from a handful of listeners, not measurements, and the thread itself is full of qualifications about rooms and set-up. But they agree on one thing: there is no single Swiss voice.
+The same thread offers the most useful map Reveal has found. The member who called CH hot puts Soulution on the neutral side and places Goldmund exactly between CH Precision and Soulution. Nagra, in that member’s view, is difficult to classify, because some of its models include a tube stage and others do not. One member who heard FM Acoustics years ago described it as "a more liquid-sounding version of Goldmund". These are impressions from a handful of listeners, not measurements, and the thread itself is full of qualifications about rooms and set-up. But they agree on one thing: there is no single Swiss voice.
 
 ## darTZeel: an amplifier with a face
 
@@ -39,7 +40,7 @@ Flexibility has a price in dependence too. Stereophile's Jim Austin recorded in 
 
 ## Nagra: the recorder in the living room
 
-Nagra came to domestic audio from portable tape machines, and the back panel of its new PREAMP II-S is, in Ken Kessler's words for Hi-Fi News, "redolent of its legendary IV-S tape recorder". The front still carries a Modulometer. Inside is an all-tube line stage, two ECC83s and an ECC81 output triode, with transistors used only as current sources. It costs £21,998 with the Compact power supply, and the range now runs across five families, from Compact to Reference. Here is the counter-example to the CH approach: few settings, small boxes, and a deliberate tube voice that owners on WBF find hard to file next to its neighbours.
+Nagra came to domestic audio from portable tape machines, and the back panel of its new PREAMP II-S is, as Ken Kessler noted for Hi-Fi News, reminiscent of its legendary IV-S tape recorder. The front still carries a Modulometer. Inside is an all-tube line stage, two ECC83s and an ECC81 output triode, with transistors used only as current sources. It costs £21,998 with the Compact power supply, and the range now runs across five families, from Compact to Reference. Here is the counter-example to the CH approach: few settings, small boxes, and a deliberate tube voice that owners on WBF find hard to file next to its neighbours.
 
 ## Soulution, Goldmund, FM Acoustics: the quieter names
 

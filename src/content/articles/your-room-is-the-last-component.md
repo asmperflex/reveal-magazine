@@ -6,15 +6,16 @@ dek: "Forum wisdom says the room is the final barrier to high fidelity. Hi-Fi Ne
 summary: "Placement, reflections and the limits of treatment, read through What's Best Forum owners' treated rooms and a contrarian Hi-Fi News investigation that warns against the classic first-reflection panel."
 art: "room"
 date: "2026-12-18"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers and subwoofers in a carpeted listening room with curtains behind", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 sources: [{"label": "What's Best Forum: Room treatment (owners' thread)", "url": "https://whatsbestforum.com/threads/room-treatment.730/latest"}, {"label": "Hi-Fi News: Room Treatments, Keith Howard investigation (January 2020), page 1", "url": "https://www.hifinews.com/content/room-treatments"}, {"label": "Hi-Fi News: Room Treatments, Keith Howard investigation (January 2020), page 2", "url": "https://www.hifinews.com/content/room-treatments-page-2"}]
 ---
 
-The most repeated sentence in high-end audio is that the room is the last component. The most interesting rebuttal comes from a technical writer, not a sceptic. In a January 2020 investigation for Hi-Fi News, Keith Howard wrote that the idea of the listening room as "the last great barrier to true high fidelity" is "not an opinion I enthusiastically endorse." The first of three reasons given is pointed: it is "an old, careless habit to blame the room for what are system issues."
+The most repeated sentence in high-end audio is that the room is the last component. The most interesting rebuttal comes from a technical writer, not a sceptic. In a January 2020 investigation for Hi-Fi News, Keith Howard declined to endorse with any enthusiasm the idea of the listening room as the last great barrier to true high fidelity. The first of three reasons given is pointed: it is "an old, careless habit to blame the room for what are system issues."
 
-The second is more uncomfortable for anyone who has bought acoustic panels. Some of the worst rooms Howard has heard for music were designed by acousticians, because over-use of absorbents leaves "a dry, lacklustre, unengaging sound." And Howard's own first experiment, in the early 1980s, ended in defeat: 50 mm acoustic foam went up at the first side-wall reflection points, a friend was invited to hear the improvement, and the verdict was "It sounded better before." With the foam removed, Howard had to agree.
+The second is more uncomfortable for anyone who has bought acoustic panels. Some of the worst rooms Howard has heard for music were designed by acousticians, because over-use of absorbents leaves a dry, lacklustre and unengaging sound. And Howard's own first experiment, in the early 1980s, ended in defeat: 50 mm acoustic foam went up at the first side-wall reflection points, a friend was invited to hear the improvement, and the verdict was "It sounded better before." With the foam removed, Howard had to agree.
 
 That sits awkwardly beside the forum consensus that treatment is the upgrade that improves everything else. The useful answer is not that one side is wrong. It is that most rooms need layout before they need products, and that the most popular product, the side-wall absorber, is the one most likely to do harm.
 
@@ -28,11 +29,11 @@ Howard gives a target for the reverberant tail: 0.2 to 0.4 seconds at all freque
 
 ## Layout comes first
 
-"The single-most important factor in achieving optimum sound quality in any given room is system layout," Howard writes, and modes "have to be tackled primarily by adjusting loudspeaker and listening positions." Speakers must be placed symmetrically, with the same distances to floor, front wall and nearest side wall. The rule of thirds, speakers a third of the way into the room from the front wall and the seat a third of the way from the back wall, is a starting point. The investigation also argues that decluttering usually helps, and that the equipment "altar" between the loudspeakers is the worst habit of all: it adds reflections where they do most damage and exposes the electronics to higher sound pressure.
+System layout, Howard writes, is the single most important factor in getting the best sound from any room, and modes have to be tackled first by moving the loudspeakers and the listening seat. Speakers must be placed symmetrically, with the same distances to floor, front wall and nearest side wall. The rule of thirds, speakers a third of the way into the room from the front wall and the seat a third of the way from the back wall, is a starting point. The investigation also argues that decluttering usually helps, and that the equipment "altar" between the loudspeakers is the worst habit of all: it adds reflections where they do most damage and exposes the electronics to higher sound pressure.
 
 ## Why the side-wall panel can backfire
 
-Thin foam does not remove a reflection; it removes the treble from it. Most loudspeakers already send less treble to the side walls than forward, so a foam panel there widens the difference between direct and reflected sound. Howard's result: "The stereo image shrinks and so does the sense of dynamic scale." The article cites a 1979 paper in the Journal of the Audio Engineering Society by Daniel Queen, which concluded that good imaging depends on reflections that are uniform in intensity across frequency. Absorption and diffusion, Howard stresses, are distinct tools and not interchangeable.
+Thin foam does not remove a reflection; it removes the treble from it. Most loudspeakers already send less treble to the side walls than forward, so a foam panel there widens the difference between direct and reflected sound. Howard's result: the stereo image shrinks, and the sense of dynamic scale shrinks with it. The article cites a 1979 paper in the Journal of the Audio Engineering Society by Daniel Queen, which concluded that good imaging depends on reflections that are uniform in intensity across frequency. Absorption and diffusion, Howard stresses, are distinct tools and not interchangeable.
 
 ## What owners built instead
 

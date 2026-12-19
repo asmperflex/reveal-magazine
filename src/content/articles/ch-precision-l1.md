@@ -21,7 +21,7 @@ sources: [{"label": "Hi-Fi News: CH Precision L1/M1.1 review (2025)", "url": "ht
 image: {"src": "../../assets/photos/ch-precision-l1-front.jpg", "alt": "CH Precision L1 preamplifier in Anthracite, OLED display showing –30.0 dB", "fit": "contain", "tone": "white", "credit": "CH Precision, via Hi-Fi News"}
 ---
 
-## The design
+## An R-2R ladder and a calibration routine
 
 The L1 is an all-analogue line stage whose volume control is a software-driven R-2R ladder working in current mode. As Hi-Fi News described the circuit, a bipolar input buffer feeds the ladder, an I-to-V stage follows, and extra gain is added after the volume section only if the owner selects it; the balanced output buffer runs at unity gain. Paul Miller called the audio path "both elegant and short".
 
@@ -31,6 +31,6 @@ Connections are generous: four balanced XLR inputs plus RCA and BNC pairs, two X
 
 In the Hi-Fi News room, fed by a [dCS Varèse](/digital/dcs-varese/) and driving the [M1.1](/amplification/ch-precision-m1-1/), the pair sounded smooth and sweet in places but above all "upbeat, sparkling, dynamic".
 
-## Where it sits
+## The outgoing model beneath the L10
 
 The L1 sat at the base of CH’s 1 Series pre-amplification, below the two-chassis [L10](/amplification/ch-precision-l10/). The optional X1 supply moves regulation into a second box. CH has since introduced the L1.5, which adds L10-derived diamond input buffers, local-feedback class A gain stages, wider DC compensation and a 20-bit R-2R volume adjustable in 0.5 dB steps, and drops the BNC inputs. Anyone shopping for an L1 now is buying the outgoing model.

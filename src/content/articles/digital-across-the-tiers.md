@@ -16,7 +16,7 @@ image: {"src": "../../assets/photos/ch-c10-front.jpg", "alt": "CH Precision C10 
 thumb: {"src": "../../assets/photos/dcs-bartok-apex-black.jpg", "alt": "dCS Bartók Apex in black", "fit": "cover", "tone": "graphite"}
 ---
 
-"In today's money I don't think there is any real 'need' to go beyond $2–3k for a DAC." That was the opening claim of a What's Best Forum thread asking what very expensive converters actually add. The most vivid reply came from a poster who said the difference between an $80,000-plus digital stack and an SW1X Level V Special was "staggering", and that once a system reaches a certain level, "smaller changes yield bigger improvements". The same poster disclosed, to their credit, that they sell SW1X.
+"In today's money I don't think there is any real 'need' to go beyond $2–3k for a DAC." That was the opening claim of a What's Best Forum thread asking what very expensive converters actually add. The most vivid reply came from a poster who said the difference between an $80,000-plus digital stack and an SW1X Level V Special was "staggering", and argued that beyond a certain level of system, small changes bring disproportionately large improvements. The same poster disclosed, to their credit, that they sell SW1X.
 
 Another reply, also arguing that cheap DACs converge, came from a distributor of Aries Cerat: many budget converters "sound remarkably alike", the distributor wrote, probably because they share the same Sabre chip and simple power supplies, and the power supply and analogue gain stage matter as much as the conversion chip.
 

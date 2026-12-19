@@ -22,7 +22,7 @@ sources: [{"label": "Wilson Audio: Sabrina V product page", "url": "https://www.
 image: {"src": "../../assets/photos/wilson-sabrina-v-white.jpg", "alt": "A Wilson Audio Sabrina V loudspeaker in Ethereal White Satin without its grille", "fit": "contain", "tone": "graphite", "credit": "Wilson Audio"}
 ---
 
-## The design
+## Borrowed drivers and a new baffle material
 
 The Sabrina V replaces the SabrinaX after five years, and Wilson’s own description of it is a borrowing exercise. Its Convergent Synergy Carbon tweeter, a lightly coated textile dome, was developed for the Alexx V. Its 7-inch Alnico QuadraMag midrange was developed for the Chronosonic XVX and also serves the Alexx V, Alexia V, Sasha V and WATT/Puppy. Its 8-inch woofer is the one used in the Sasha V and the WATT/Puppy. The Sabrina is therefore the least expensive Wilson floorstander to carry all three.
 
@@ -32,6 +32,6 @@ Two practical changes matter to owners and dealers. The rear bass port and the m
 
 Stereophile measured a sensitivity close to 89 dB, a little above the 87 dB specification. The minimum impedance is specified at 2.2 Ω, which still asks for an amplifier with good current delivery at the bottom end.
 
-## Where it sits
+## The first Wilson floorstander
 
 The Sabrina V is the first step into Wilson’s floorstanders, below the WATT/Puppy and the Sasha V. It is a single cabinet: the Alexia V is the smallest Wilson whose midrange and tweeter can be aimed separately. Stereophile lists it at $28,500 a pair in 2026.

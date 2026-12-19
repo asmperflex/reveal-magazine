@@ -22,7 +22,7 @@ sources: [{"label": "Stereophile: Avantgarde Duo SD iTRON G3 specifications (202
 image: {"src": "../../assets/photos/avantgarde-duo-sd-itron-pair.jpg", "alt": "Pair of Avantgarde Duo SD loudspeakers with oxblood spherical horns on black columns, against a dark ground", "fit": "contain", "tone": "graphite", "credit": "Avantgarde Acoustic, via Stereophile"}
 ---
 
-## The design
+## Two horns over an adjustable subwoofer
 
 The Duo SD asks a question few loudspeakers do: whether you want to choose its amplifier at all. It comes in two forms. The semi-active version leaves the horns to an amplifier of the owner’s choosing and powers only the bass. The fully active iTRON version, the subject of Stereophile’s 2024 review, drives the horns with Avantgarde’s own iTRON amplification as well.
 
@@ -32,6 +32,6 @@ The semi-active figures explain the brand’s reputation among low-power amplifi
 
 Each loudspeaker stands 1,552 mm tall on its base, 670 mm wide and 652 mm deep, and weighs 94 kg. Horns come in lacquers and ultra-matte finishes with black or copper tweeter rings, some at extra cost. Avantgarde’s warranty is split in a way worth reading: ten years on materials, five on drivers and finishes, but two years on the electronics, which in the active version include every amplifier in the system.
 
-## Where it sits
+## What the horn amplifiers cost
 
 The Duo sits in the middle of Avantgarde’s range, between the smaller Uno and the larger Trio. In the US in 2024 the active version cost $66,350 a pair, $16,675 more than the semi-active one; the difference is, in effect, the price of the horn amplifiers.

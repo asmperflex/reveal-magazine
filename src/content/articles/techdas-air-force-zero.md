@@ -11,6 +11,7 @@ dek: "Five platters floating as one on ten microns of air, three outboard power 
 summary: "Hideaki Nishikawa’s air-bearing flagship, built in a run of about 40: what its owners in Hong Kong and the press found, and the logistics nobody prints in a brochure."
 art: "ttX"
 date: "2026-12-17"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.9
@@ -40,31 +41,31 @@ So the question owners argue about is not whether the Zero is quiet or stable. I
 
 <!-- cut -->
 
-## The rooms and systems
+## Six crates in Hong Kong
 
-Ownership is thin on the ground. Stereophile reported a production run of about 40 units, at least half built by the time of its review, and public owner discussion centres on one What's Best Forum community in Hong Kong. A forum member there announced that "Hong Kong has got its first Air Force Zero yesterday", and described how the owner, the member TLi, summoned three friends to assemble it. TLi was later interviewed about the deck by a local audio outlet; the replies in that thread fixate on the motor, "amazing the work they did on the motor alone".
+Ownership is thin on the ground. Stereophile reported a production run of about 40 units, at least half built by the time of its review, and public owner discussion centres on one What's Best Forum community in Hong Kong. A forum member there announced the arrival of the first Air Force Zero in Hong Kong, and described how the owner summoned three friends to assemble it. That owner was later interviewed about the deck by a local audio outlet; the replies in that thread fixate on the motor, marvelling at the work that went into it alone.
 
-The most detailed account comes from a Hong Kong owner in the thread "My journey to Zero". The deck shipped in six boxes, the heaviest 135 kg and 455 kg in all; four people took more than three hours to assemble it, and a planned factory installation was overtaken by COVID travel restrictions. The same thread describes the system around TLi’s Zero as heard by a visiting member: a SAT tonearm alongside a Graham Phantom Elite, cartridges including a Koetsu Stone Tigerwood Diamond, a Lyra Atlas SL Lambda and an Etsuro Gold, a DS Audio optical cartridge and equaliser standing in while a DS Audio DreamMaster was away for repair, and, in a later post, Constellation Hercules II monoblocks.
+The most detailed account comes from a Hong Kong owner in a thread charting that owner’s journey to the Zero. The deck shipped in six boxes, the heaviest 135 kg and 455 kg in all; four people took more than three hours to assemble it, and a planned factory installation was overtaken by COVID travel restrictions. The same thread describes the system around that first Hong Kong Zero as heard by a visiting member: a SAT tonearm alongside a Graham Phantom Elite, cartridges including a Koetsu Stone Tigerwood Diamond, a Lyra Atlas SL Lambda and an Etsuro Gold, a DS Audio optical cartridge and equaliser standing in while the owner’s own DS Audio unit was away for repair, and, in a later post, Constellation Hercules II monoblocks.
 
 Stereophile’s installation was American and just as involved. Assembly took a team of two several days; the deck sits across the room from the equipment rack, linked by two 5.5 m balanced runs; and Austin was still waiting on a permit for an electrical transfer-switch bypass when he wrote.
 
-## Where owners agree
+## A step beyond the Air Force One Premium
 
-The clearest testimony comes from the Hong Kong owner who replaced an Air Force One Premium: the Zero is "quieter, smoother and more resolution from top to bottom", and "the 'WOW' is still there". That is a comparison within one maker’s line, from someone who heard both in the same room, which makes it more useful than most show reports. A forum member who helped with the first Hong Kong assembly went further, writing that the design is "approaching the limits of physics for this technology".
+The clearest testimony comes from the Hong Kong owner who replaced an Air Force One Premium: the Zero is "quieter, smoother and more resolution from top to bottom", and that the sense of wow has not faded. That is a comparison within one maker’s line, from someone who heard both in the same room, which makes it more useful than most show reports. A forum member who helped with the first Hong Kong assembly went further, writing that the design is nearing the physical limits of this technology.
 
-Stereophile’s view aligns with the owners on a quality rarely credited to such machines: ease. Austin praised its "trouble-free, non-fiddly performance" once installed, and his speed measurement, made with the PlatterSpeed app and a Shaknspin, backs the owners’ impression of absolute pitch stability. The owners’ comments point in the same direction: none of the posts read for this piece describes a sonic weakness of the deck itself. The disagreements are about cartridges. The visitor to TLi’s room preferred the Etsuro Gold and called the Lyra Atlas "very very good", a reminder that on a platform this neutral the cartridge choice is what owners hear.
+Stereophile’s view aligns with the owners on a quality rarely credited to such machines: ease. Austin praised its "trouble-free, non-fiddly performance" once installed, and his speed measurement, made with the PlatterSpeed app and a Shaknspin, backs the owners’ impression of absolute pitch stability. The owners’ comments point in the same direction: none of the posts read for this piece describes a sonic weakness of the deck itself. The disagreements are about cartridges. The visitor to that room preferred the Etsuro Gold and called the Lyra Atlas "very very good", a reminder that on a platform this neutral the cartridge choice is what owners hear.
 
-## The caveats
+## Floors, permits and a motor dispute
 
 The weight is the first fact a buyer meets. A complete Zero arrives as roughly 455 kg of crates, and the main chassis alone outweighs most equipment racks; floor loading, access through doors and stairs, and a crew for assembly are preconditions, not afterthoughts. Stereophile also notes that two people took almost two full days to repack the review unit.
 
 The second is infrastructure. The three outboard chassis supply platter float, vacuum and motor drive; they need shelf space and cabling, and in Stereophile’s case the electrical work required a permit. Placement can force long tonearm cable runs, as Austin’s 5.5 m balanced links show.
 
-Third, the forum record contains one technical dispute. In the "My journey to Zero" thread a poster challenges a published review’s account of the motor’s history and its speed results, reporting "better stability with the unmodified motor". It is one owner’s claim against one reviewer’s, and the thread does not settle it, but it shows how much attention owners pay to drive details at this level.
+Third, the forum record contains one technical dispute. In the same owner’s thread a poster challenges a published review’s account of the motor’s history and its speed results, reporting better stability with the unmodified motor. It is one owner’s claim against one reviewer’s, and the thread does not settle it, but it shows how much attention owners pay to drive details at this level.
 
-Finally, there is the Air Force One Premium the Hong Kong owner replaced, which "had a tendency to overheat" and slow down. That is a remark about the older model, not the Zero, but it is the kind of service history that only owners publish. With a run of about 40 units, resale data is effectively non-existent.
+Finally, there is the Air Force One Premium the Hong Kong owner replaced, which tended to overheat and slow down. That is a remark about the older model, not the Zero, but it is the kind of service history that only owners publish. With a run of about 40 units, resale data is effectively non-existent.
 
-## System synergy
+## Two arms, a solid floor and a serious phono stage
 
 The Zero suits a listener who already owns more than one reference tonearm and cartridge and wants a platform that will expose differences between them. Owners mount two arms as a matter of course: SAT and Graham in Hong Kong. Stereophile’s sample used the $50,000 tungsten top platter and an optional $52,000 HRS VXR stand, which is a fair indication of the support the maker expects.
 

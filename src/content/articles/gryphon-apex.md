@@ -22,16 +22,18 @@ sources: [{"label": "Stereophile: Gryphon Apex Stereo review (2022)", "url": "ht
 image: {"src": "../../assets/photos/gryphon-apex-stereo.jpg", "alt": "Gryphon Apex Stereo amplifier in black, triangular glass display panel, ribbed heatsinks and spiked base", "fit": "contain", "tone": "graphite", "credit": "Gryphon Audio Designs, via Stereophile"}
 ---
 
-## The design
+## Class A chosen from a touchscreen
 
-The Apex makes class A a setting rather than a fixed condition. From the touchscreen the owner chooses Low bias, for efficiency and background listening; Medium, in which the first 100 W run in pure class A and higher outputs in class AB; or High, fully class A. Each change needs about 45 minutes to settle, so it is a decision for the start of an evening, not a dial to play with between tracks. Michael Fremer ran his sample in High throughout.
+The Apex turns class A into a setting rather than a fixed condition. From the touchscreen the owner chooses Low bias, for efficiency and background listening; Medium, in which the first 100 W run in pure class A and higher outputs in class AB; or High, fully class A. Each change needs about 45 minutes to settle, so it is a decision for the start of an evening, not a dial to play with between tracks. Michael Fremer ran his sample in High throughout.
 
 Green Bias goes a step further. Linked by a dedicated cable to Gryphon’s Commander preamplifier, the amplifier changes bias at points the owner programmes into the preamplifier’s volume range, so quiet listening need not heat the room as loud listening does. Fremer did not test this function.
+
+## 445 lb, a million microfarads, two mains lines
 
 The scale is literal. The stereo Apex weighs 445 lb, close to 500 lb in its packing, and is nearly three feet deep. It is dual-mono, with 32 high-current bipolar output transistors per channel, 2 kVA toroidal transformers and 1,040,000 µF of storage. Rated output doubles cleanly down the impedance scale: 210 W per channel into 8 Ω, 420 W into 4 Ω, 800 W into 2 Ω and 1,490 W into 1 Ω. The circuit uses no global feedback, with JFET input buffers, DC-servo coupling and four-layer copper circuit boards.
 
 The practical caveats are physical and electrical. Gryphon calls for dedicated 20 A mains lines. At power-up the display flashes red warnings for about 25 seconds before the amplifier is ready, a behaviour the manual describes and the only negative Fremer recorded. Few domestic floors, stairs or racks are planned for 445 lb.
 
-## Where it sits
+## The Commander’s partner, and the darTZeels it displaced
 
 The Apex is Gryphon’s flagship power amplifier, offered in stereo and mono forms and partnered by the Commander preamplifier. In Fremer’s system it replaced a pair of [darTZeel NHB-468](/amplification/dartzeel-nhb-468/) monoblocks, driven by a [darTZeel NHB-18NS](/amplification/dartzeel-nhb-18ns/) preamplifier.

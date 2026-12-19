@@ -22,7 +22,7 @@ sources: [{"label": "Wilson Audio: Alexia V product page", "url": "https://www.w
 image: {"src": "../../assets/photos/wilson-alexia-v-modules.jpg", "alt": "Upper modules of a Wilson Audio Alexia V in Chalk finish, showing the tweeter and midrange housings", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
-## The design
+## Separate modules for midrange and tweeter
 
 What separates the Alexia V from the Sasha below it is one degree of freedom. The Sasha’s midrange and tweeter share a single upper cabinet that tilts as a block; in the Alexia V they live in separate modules, and each can be set against an aluminium gauge and “staircase” so that their output reaches a given listening seat in step with the woofers. Hi-Fi News traced the idea back to the WAMM of four decades ago and called it the key to the Wilson ethos.
 
@@ -32,6 +32,6 @@ The figures are domestic only by Wilson standards. Hi-Fi News measured the cabin
 
 Wilson remains resolutely single-wire. The bass, midrange and tweeter sections have their own binding posts, but short leads from the top of the woofer cabinet carry the signal upward, and Hi-Fi News recalled David Wilson’s line on bi-wiring: “we want less wire, not more.”
 
-## Where it sits
+## Halfway between Sasha and Alexx
 
 The Alexia V sits in the middle of Wilson’s floorstanding range, above the Sasha V, the WATT/Puppy and the Sabrina V, and below the Alexx V and the Chronosonic XVX. In the UK it started at £79,998, roughly twice the Sasha DAW and half the £158,000 Alexx V; Stereophile lists $75,600 in 2026. Finish moves the price: Wilson’s upgrade colours add about 5% and the Premium Pearl range about 10%.

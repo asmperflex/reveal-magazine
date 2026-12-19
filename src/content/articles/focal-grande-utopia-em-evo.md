@@ -24,7 +24,7 @@ image: {"src": "../../assets/photos/focal-grande-utopia-em-evo-photo.jpg", "alt"
 
 The Grande Utopia EM Evo is the only loudspeaker in Focal’s catalogue whose bass motor has to be plugged into the mains. Its 40 cm woofer replaces the permanent magnet with an electromagnet, fed by an external supply, so the strength of the motor becomes a setting rather than a fixed property. That is the paradox of the design: the most expensive and most massive Focal, 2,012 mm tall and 265 kg a side, is also the one meant to be adjusted most finely to an individual room.
 
-## The design
+## An electromagnet and 1,458 crossover settings
 
 Focal’s figures for the electromagnet are specific. The force factor (Bl) of the previous Grande Utopia woofer was 18.5 T·m; the EM woofer reaches 34 T·m, an increase of 83 per cent. The external supply recognises the signal and offers six voltage steps, from 9 W to 90 W of excitation, ranging from a deep, round bass at one end to a taut, live presentation at the other.
 
@@ -32,6 +32,6 @@ From top to bottom the column holds a 27 cm low-midrange driver, two 16.5 cm ‘
 
 The crossover adds a second layer of adjustment. Focal’s OPC+ filter, spread over three levels in the cabinet and requiring 16 hours of assembly, offers settings in the sub-bass, bass, midrange and treble totalling 1,458 combinations, intended to match the tonal balance to a room’s reverberation, surfaces and furnishings.
 
-## Where it sits
+## Heading the Utopia III Evo range
 
 The Grande heads Focal’s Utopia III Evo range, above the Stella Utopia EM Evo, the three-way [Maestro Utopia Evo](/loudspeakers/focal-maestro-utopia-evo/) and the [Scala Utopia Evo](/loudspeakers/focal-scala-utopia-evo/). Focal specifies 94 dB sensitivity, an 8 Ω nominal impedance with a 3 Ω minimum, 18 Hz to 40 kHz at ±3 dB, a −6 dB point of 14 Hz and 50 to 1,500 W of amplification. The Absolute Sound reported a US launch price of $120,000 a pair in May 2018, when the Grande and the Stella ($65,000) joined the Utopia III Evo line. The 880 mm depth and the separate supply for the woofer are the practical facts a room has to accommodate.

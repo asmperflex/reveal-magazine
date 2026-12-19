@@ -23,7 +23,7 @@ image: {"src": "../../assets/photos/kharma-db11s.jpg", "alt": "Kharma Elegance d
 
 Kharma, the Dutch firm founded by Charles van Oosterum, is known above all for the Enigma Veyron, a range of diamond-tweetered, CNC-machined statements sold on application. The Elegance dB11-S is the other face of the company: a three-way, four-driver floorstander that stands 1,288 mm tall, uses a beryllium tweeter instead of diamond and takes the familiar Kharma silhouette, a faceted, tapering front, into a smaller and more domestic format. It was rewarded with a CES Innovations Award in 2014, which also dates the design: this is a mature product rather than a new one.
 
-## The design
+## Laminate cabinet, beryllium and aluminium drivers
 
 The cabinet is made partly of Kharma Bullet Proof Laminate, a very high-pressure laminate with a specific density above 1.25 g/cm³, finished with a coating that Kharma says removes the last traces of resonance. The company presents it as stiffer than the cabinet techniques it used before. The piano-lacquer finish in the maker’s photograph is set on four outrigger feet with spikes.
 
@@ -31,6 +31,6 @@ The drivers follow a conventional three-way layout. At the top is a 1-inch pure 
 
 Kharma sells a matching Elegance cable collection built on its hybrid silver and nano-carbon conductor technology, SNC; it is offered, not required.
 
-## Where it sits
+## Top of Elegance, beneath the Veyrons
 
 The dB11-S is the largest model in the Elegance collection, which also includes the S7 and S7-S, the dB7 and dB7-S, the dB9-S, a Diamond edition and an Elegance subwoofer. Above Elegance come the Exquisite range and then the Enigma Veyron family, from the 5D and 4D up to the [EV-2](/loudspeakers/kharma-enigma-veyron-ev-2/) and the [EV-1D](/loudspeakers/kharma-enigma-veyron-ev-1d/). Kharma does not publish prices; the dB11-S is sold on application through its dealers. Against the EV-1D’s 97 dB sensitivity and 127 dB maximum level, the dB11-S’s 89 dB and 115 dB mark the scale difference between the two families.

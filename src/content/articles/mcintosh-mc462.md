@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: McIntosh MA9000 review, sidebar on Autoformer c
 image: {"src": "../../assets/photos/mcintosh-mc462-photo.jpg", "alt": "McIntosh MC462 power amplifier with its blue output meters", "fit": "contain", "tone": "white", "credit": "McIntosh, via Stereophile"}
 ---
 
-## The design
+## Autoformers and protection circuits
 
 The MC462 is a transistor amplifier that carries the heavy iron normally associated with valves. McIntosh, of Binghamton, New York, couples its output stage to the loudspeaker through what it calls Autoformers, and that is what allows Stereophile’s listing to rate the amplifier at the same 450 W per channel into 2, 4 or 8 Ω.
 
@@ -32,6 +32,6 @@ The cost is mass. Stereophile gives the MC462’s weight as 52 kg, and in a revi
 
 McIntosh has long fitted protective circuits to its amplifiers. Hi-Fi News described two in the MA252: Power Guard, which monitors the output and holds back the amplifier before it over-extends, and Sentry Monitor, which disconnects the output if the speaker cables short. The glass front panel and blue power meters remain the visual signature.
 
-## Where it sits
+## A stereo alternative to monoblocks
 
 Stereophile lists the MC462 at $11,500 in 2026, making it a stereo amplifier for owners who want McIntosh’s Autoformer approach without moving to monoblocks. No owner discussion was read for this profile, so long-term reliability and heat in a cabinet are not covered here.

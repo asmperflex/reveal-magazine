@@ -22,7 +22,7 @@ sources: [{"label": "Hi-Fi News: Rockport Orion review, with the Lyra’s place 
 image: {"src": "../../assets/photos/rockport-lyra-photo.jpg", "alt": "Rockport Technologies Lyra loudspeaker", "fit": "contain", "tone": "graphite", "credit": "Rockport Technologies, via Audiophilia"}
 ---
 
-## The design
+## Payor’s drivers and the DAMSTIF cabinet
 
 Rockport Technologies takes its name from the Maine town where Andy Payor started it in 1984; it now works a little further down the coast in South Thomaston. Hi-Fi News describes it as a boutique maker with a small staff and production runs other companies would call limited editions. The Lyra is the top of that short list.
 
@@ -32,6 +32,6 @@ The cabinet is the expensive part. Rockport’s DAMSTIF construction sandwiches 
 
 The Absolute Sound placed the Lyra among the finest loudspeakers it had reviewed. No owner discussion was read for this profile, so how the Lyra behaves with particular amplifiers or rooms is not covered here.
 
-## Where it sits
+## Flagship over the Orion and Lynx
 
 The Lyra is Rockport’s flagship. Hi-Fi News lists the range beneath it as the Orion (£165,000), the newer Lynx (£89,000), the Avior II (£53,500) and Atria II (£43,500) floorstanders and the Taurus centre channel; it gives the Lyra’s UK price as £229,000 a pair. The Absolute Sound reported $149,500 a pair in the US. The earlier Altair, once Rockport’s top model, no longer appears in that list.

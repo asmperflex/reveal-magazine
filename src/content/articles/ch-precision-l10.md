@@ -10,6 +10,7 @@ stage: "graphite"
 dek: "A line stage sold in two chassis or four, with a $56,000 gap between them. The owners who have it describe a lower noise floor before anything else; none of them can tell you whether the extra boxes are worth it."
 summary: "CH Precision’s reference line stage, read through Robert Harley’s Absolute Sound review and the CH owners of What’s Best Forum: silence, warmth, grounding and the four-chassis question."
 date: "2026-12-12"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6
@@ -30,42 +31,42 @@ thumb: {"src": "../../assets/photos/ch-l10-pair.jpg", "alt": "The two-chassis CH
 
 The CH Precision L10 is sold in two forms. In The Absolute Sound's January 2023 review, Robert Harley listed the two-chassis version at $76,000 and the four-chassis dual-monaural version at $132,000. The extra $56,000 buys a second pair of boxes, and the most obvious question a prospective owner can ask, how much better the four-box L10 sounds than the two-box, is the one nobody in the record actually answers.
 
-Harley made the L10 and its partner M10 his reference electronics and called the pair "a tour de force in amplification." The owners on What's Best Forum are no less enthusiastic. One, pweg in Australia, reported that after the L10 arrived "everything just sounds more natural, fluid, organic", and that the noise floor "has dropped significantly." Another, an early listener in the same forum, called it "THE BEST ss preamp I have auditioned during the recent 3 or 4 yrs." But none of these accounts sets two chassis against four in the same system.
+Harley made the L10 and its partner M10 his reference electronics and called the pair "a tour de force in amplification." The owners on What's Best Forum are no less enthusiastic. One, an owner in Australia, reported that after the L10 arrived "everything just sounds more natural, fluid, organic", and that the noise floor had dropped significantly. Another, an early listener in the same forum, ranked it the best solid-state preamplifier of any auditioned in the previous three or four years. But none of these accounts sets two chassis against four in the same system.
 
 So the hard question is proportion. A buyer at this level can be certain of the silence. What is uncertain is how much of it depends on the box count, and how much on grounding, power and the amplifier behind it. The stakes are not small: at Harley's 2023 prices, a four-chassis L10 in front of an M10 monoblock pair comes to $330,000 before a single source component or cable, and the owner systems on record pair the L10 with CH amplifiers of exactly that class.
 
 <!-- cut -->
 
-## The rooms and systems
+## Rockports, Alexx Vs and CH power
 
-The clearest owner system comes from a long What's Best Forum thread on the 10 Series. A member addressed as Arnie runs Rockport Arrakis loudspeakers, bi-amplified with CH Precision M1.1 monoblocks. He moved to a four-box L10 from the earlier CH L1, kept the M1.1s, and runs the amplifiers with no global feedback.
+The clearest owner system comes from a long What's Best Forum thread on the 10 Series. One member runs Rockport Arrakis loudspeakers, bi-amplified with CH Precision M1.1 monoblocks. He moved to a four-box L10 from the earlier CH L1, kept the M1.1s, and runs the amplifiers with no global feedback.
 
-In a second thread, centred on Roy Gregory's impressions for The Audio Beat, a poster describes a local owner running Wilson Audio [Alexx V](/loudspeakers/wilson-alexx-v/) loudspeakers with an L10 and M10 monoblocks, three Stromtank battery power supplies, 0 feedback on the L10 and 13% on the M10, and "very happy with his system including the bass performance."
+In a second thread, centred on Roy Gregory's impressions for The Audio Beat, a poster describes a local owner running Wilson Audio [Alexx V](/loudspeakers/wilson-alexx-v/) loudspeakers with an L10 and M10 monoblocks, three Stromtank battery power supplies, 0 feedback on the L10 and 13% on the M10, and says the owner is very happy with the system, bass performance included.
 
-pweg's L10 arrived with photographs but without a written list of partnering equipment. In the replies, CKKeung reports having heard the L10 with four M1.1 monoblocks and planning a full L10 and M10 audition. Harley's review covers the L10 with the M10, which TAS describes as a 300-watt-per-channel stereo amplifier that can be configured as monoblocks or for passive or active bi-amplification.
+The Australian owner's L10 arrived with photographs but without a written list of partnering equipment. In the replies, another member reports having heard the L10 with four M1.1 monoblocks and planning a full L10 and M10 audition. Harley's review covers the L10 with the M10, which TAS describes as a 300-watt-per-channel stereo amplifier that can be configured as monoblocks or for passive or active bi-amplification.
 
-## Where owners agree
+## Black backgrounds without leanness
 
-Silence comes first, and it is the quality owners describe in the most concrete terms. pweg's system became "blacker and quieter." On the grounding question, a member named Ralph wrote that the L10's grounding switch "provided the quietest background that let even more details in the recording come through."
+Silence comes first, and it is the quality owners describe in the most concrete terms. The Australian owner's system became blacker and quieter. On the grounding question, another member wrote that the L10's grounding switch gave the quietest background yet, letting still more recorded detail through.
 
-The second point of agreement is that the silence does not come with leanness. Harley heard "exquisite resolution of fine detail without sounding analytical", together with "body, timbral warmth, and dense tone color." pweg's words, "natural, fluid, organic", point the same way.
+The second point of agreement is that the silence does not come with leanness. Harley heard exquisitely fine detail that never turned analytical, together with body, timbral warmth and dense tone colour. The Australian owner's account of a more natural, organic sound points the same way.
 
-The third is that the L10 lifts whatever CH amplifier sits behind it. Arnie's move from L1 to L10 kept the same M1.1 monoblocks, and the Audio Beat thread's early listener reports that the M10 "bettered a pair of M1.1 Monos", implying owners are reading both preamplifier and amplifier gains as one system upgrade.
+The third is that the L10 lifts whatever CH amplifier sits behind it. The Rockport owner's move from L1 to L10 kept the same M1.1 monoblocks, and the Audio Beat thread's early listener reports that the M10 outdid a pair of M1.1 monos, implying owners are reading both preamplifier and amplifier gains as one system upgrade.
 
-## The caveats
+## Price creep, waiting lists and ground wires
 
-Cost and its creep are first. The two-chassis L10 at $76,000 and four-chassis at $132,000 were Harley's figures; on What's Best Forum a poster warned of a "price increase coming early Sept.", and another asked whether a full set was now "200K", with no confirmed answer.
+Cost and its creep are first. The two-chassis L10 at $76,000 and four-chassis at $132,000 were Harley's figures; on What's Best Forum a poster warned of a price increase due in early September, and another asked whether a full set was now "200K", with no confirmed answer.
 
-Delivery is second. Owners in the Audio Beat thread report the M10 as "seriously back-ordered", with an order placed a few weeks earlier quoted for mid-May delivery. CKKeung noted that CH Precision only began shipping L10s "in Dec."
+Delivery is second. Owners in the Audio Beat thread report the M10 as "seriously back-ordered", with an order placed a few weeks earlier quoted for mid-May delivery. The member who had heard four M1.1 monoblocks noted that CH Precision only began shipping L10s "in Dec."
 
-Third, grounding is a variable owners take seriously. Arnie set the L10's grounding switch to "linked" and found that "using the earth grounds of the 2 L10 power supplies was even more effective" than the signal grounds. Ralph uses Nordost QKore ground units, and another member asked about Synergistic Research's Active Ground Block. Each owner reports that the choice changed the result.
+Third, grounding is a variable owners take seriously. The Rockport owner set the L10's grounding switch to "linked" and found the earth grounds of the two L10 power supplies even more effective than the signal grounds. The member who praised the grounding switch uses Nordost QKore ground units, and another member asked about Synergistic Research's Active Ground Block. Each owner reports that the choice changed the result.
 
-Fourth, the bass. In the same 10 Series thread CKKeung writes that all-out bass is never the specialty of Swiss amplifiers and that the M10 excels elsewhere; another member disagreed, citing the Soulution 701. The point concerns the amplifiers more than the preamplifier, but L10 owners buy into the whole argument.
+Fourth, the bass. In the same 10 Series thread, the member planning an L10 and M10 audition writes that all-out bass is never the specialty of Swiss amplifiers and that the M10 excels elsewhere; another member disagreed, citing the Soulution 701. The point concerns the amplifiers more than the preamplifier, but L10 owners buy into the whole argument.
 
-Fifth, the base of comparison is narrow. The record shows owners upgrading within CH Precision, from L1 to L10 and M1.1 to M10. Rival line stages appear as questions, such as a member addressed as LL21 weighing the L10 against the Robert Koda K15EX, not as completed comparisons.
+Fifth, the base of comparison is narrow. The record shows owners upgrading within CH Precision, from L1 to L10 and M1.1 to M10. Rival line stages appear as questions, such as one member weighing the L10 against the Robert Koda K15EX, not as completed comparisons.
 
-## System synergy
+## Two boxes first, then prove the other two
 
 The L10 is built for owners committed to CH Precision amplification. Every system documented in these threads pairs it with M1.1 or M10 amplifiers, and the owners speak of the combination, not the preamplifier alone. Rockport Arrakis and Wilson Alexx V loudspeakers recur, large floorstanders where owners cite silence and bass control as reasons to stay with CH.
 
-Start with two chassis unless a direct comparison in the same system proves the other two worth $56,000; nothing on record does yet. Budget for grounding and power, which owners treat as part of the installation. Owners of an [L1](/amplification/ch-precision-l1/), like Arnie, are the most natural upgraders. For the amplifier side of the decision, see the [M10](/amplification/ch-precision-m10/) and [M1.1](/amplification/ch-precision-m1-1/).
+Start with two chassis unless a direct comparison in the same system proves the other two worth $56,000; nothing on record does yet. Budget for grounding and power, which owners treat as part of the installation. Owners of an [L1](/amplification/ch-precision-l1/), like the Rockport owner, are the most natural upgraders. For the amplifier side of the decision, see the [M10](/amplification/ch-precision-m10/) and [M1.1](/amplification/ch-precision-m1-1/).
