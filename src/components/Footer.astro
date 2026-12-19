@@ -8,7 +8,8 @@ import Glyph from './Glyph.astro';
     <div class="cols">
       <div><a class="wm" href="/">REVEAL</a><p style="margin:10px 0 14px">{TAGLINE}</p><p style="max-width:42ch">{tr('An impartial journal of high-end audio. We distil published reviews and the long experience of owners into one honest verdict.')}</p>
         <div class="follow"><h4>{tr('Follow Reveal')}</h4><div>
-          {site.social.map((s) => s.url ? <a href={s.url} rel="noopener me" aria-label={s.name} title={s.name}><Glyph id={s.id} size={20} /></a> : <span class="soon" aria-label={`${s.name}, ${tr('coming soon')}`} title={`${s.name}: ${tr('coming soon')}`}><Glyph id={s.id} size={20} /></span>)}
+          {/* Only live accounts are shown: an icon that leads nowhere reads as a dead link. */}
+          {site.social.filter((s) => s.url).map((s) => <a href={s.url} rel="noopener me" aria-label={s.name} title={s.name}><Glyph id={s.id} size={20} /></a>)}
           <a href="/rss.xml" aria-label={tr('RSS feed')} title={tr('RSS feed')}><Glyph id="rss" size={20} /></a>
         </div></div>
       </div>

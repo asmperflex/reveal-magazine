@@ -1,0 +1,25 @@
+name: External source links
+
+# Weekly check that the sources cited in published pieces still answer.
+# Dead links are fixed or removed by the editorial desk (docs/editorial/BO-MAY.md).
+on:
+  schedule:
+    - cron: '30 1 * * 1'   # Monday 08:30 Vietnam time
+  workflow_dispatch:
+  push:
+    paths: ['tools/extlinkcheck.py', '.github/workflows/external-links.yml']
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/extlinkcheck.py --report ext-links.md
+      - run: cat ext-links.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ext-links
+          path: ext-links.md
