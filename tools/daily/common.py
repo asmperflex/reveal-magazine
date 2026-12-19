@@ -76,6 +76,8 @@ def words(text):
 
 
 def slugify(s):
+    import unicodedata  # 'Göbel Divin Noblesse' -> 'gobel-divin-noblesse', not 'g-bel-...'
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
     s = re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
     return s[:70].rstrip('-')
 
