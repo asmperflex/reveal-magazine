@@ -10,6 +10,7 @@
 | | **Claude Sonnet 5.5** (người thu thập, `dossier.py`) | Tìm trên diễn đàn khắp thế giới (Anh, Đức, Nhật, Trung, Pháp, Việt...) xem thiết bị hi-end nào được chủ sở hữu bàn luận nhiều nhất; gom thành hồ sơ: phòng nghe, hệ thống, khen, chê, trích dẫn ngắn có link, bài báo uy tín. |
 | | **Claude Opus 5.5, cây bút kỳ cựu** (`write.py`) | Viết **5 bài** từ hồ sơ: thiết bị được bàn nhiều nhất trước, tối đa 1 tiểu luận. Văn phong chuyên nghiệp, sắc nét, giàu trải nghiệm audiophile, trung lập theo tôn chỉ. |
 | | **Claude Opus 5.5, biên tập viên** (`write.py`) | Chau chuốt từng bài **1-3 lượt**, chấm hình thức và nội dung; chỉ dừng khi cả hai đạt ≥ 9/10 hoặc hết 3 lượt. Bản sửa nào làm hỏng quy tắc tòa soạn thì bị bỏ. |
+| | **Bàn soát ngôn ngữ** (Opus, độc lập) + máy kiểm `tools/language_check.py` | Soát từng chữ: không tên tài khoản diễn đàn, không lỗi chính tả, ký tự lạ. Còn lỗi = bài bị chặn. |
 | | `products.py`, `stage.py check` | Trang giới thiệu cho thiết bị được nhắc mà chưa có trang (ảnh thật của đúng máy, thiếu ảnh thì không đăng). Máy kiểm duyệt tôn chỉ chạy trên từng bài. |
 | | **Claude Opus 5.5, Tổng biên tập** (`eic.py`) | Xếp hạng cả 5 bài, **loại 1** (hạng 5), chọn **bài xuất sắc nhất** (⭐). Bài không đăng được (thiếu ảnh, trượt tôn chỉ) luôn xếp dưới. |
 | ~06:00 | Bot | Dựng **bản xem thử riêng** https://review.reveal-magazine.pages.dev (không index, site chính không đổi) và mở PR "Số báo ngày ... (chờ duyệt)" gửi **cả 5 bài** cho anh. |

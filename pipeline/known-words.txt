@@ -1,0 +1,25 @@
+# Names and terms the language check accepts (makers, products, publications, audio vocabulary). One per line.
+WestminsterLab
+AudioShark
+SoundStage
+Audiogon
+Audiophilia
+darTZeel
+dCS
+McIntosh
+YouTube
+suckout
+audioband
+viscoelastic
+monoblocks
+monoblock
+impedances
+analysed
+generalised
+honours
+DirectStream
+PerfectWave
+WattGate
+StreamUnlimited
+SmartLink
+GhostMeter

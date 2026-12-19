@@ -10,6 +10,7 @@ import os, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 import editorial_gate as G
+import language_check as LC
 from common import ART, PIPE, ROOT, load_json, log, save_json, today
 
 DRAFTS = os.path.join(os.path.dirname(ART), 'drafts')
@@ -54,7 +55,8 @@ def main():
         for e, _ in items:
             if os.path.join(ART, e['slug'] + '.md') in placed:
                 kind, w, errs = G.check(e['slug'])
-                e['gate'] = errs
+                lang, _ = LC.check(os.path.join(ART, e['slug'] + '.md'), LC.known_names())
+                e['gate'] = errs + [f'language: {x}' for x in lang]
                 log(f"[gate] {e['slug']}: {'PASS' if not errs else 'FAIL ' + '; '.join(errs)}")
     finally:
         for p in placed:

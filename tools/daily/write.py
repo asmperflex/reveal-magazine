@@ -55,7 +55,8 @@ RULE NO. 1, POINT 8 (the owner's words: this is what sets Reveal apart from ever
 
 HONESTY (non-negotiable):
 - Synthesis, not copying. Attribute every opinion ("a What's Best Forum owner running it with CH Precision M1.1 monoblocks reports...").
-  Use usernames only if the material shows them. Never invent a username, quote, room, pairing, price, specification or date.
+  NEVER print a forum username or handle (e.g. "Wdh777", "pk_LA", "marty"): readers take them for typos. Describe the person by
+  what the material states (location, system, role: "a New York owner", "the owner who returned the first pair"). Never invent a username, quote, room, pairing, price, specification or date.
 - If the owner record is thin (few real owners, mostly show impressions), say so plainly: that is information too.
 - Direct quotations at most 25 words each, at most two per article, source in `sources`.
 - Every URL must be copied exactly from the material. Never write a URL yourself.
@@ -204,6 +205,45 @@ never add facts that are not in the material), keep the charter's structure exac
 Then score the EDITED version honestly. Set done=true only when a demanding reader who owns a six-figure system would call it excellent."""
 
 
+LANGUAGE = STYLE + """
+
+You are now Reveal's LANGUAGE DESK, an independent proofreader who did not write or edit this piece (rule no. 1: no spelling or
+junk-text error is acceptable). Read every word a reader sees: title, seoTitle, dek, summary, pull, pros, cons, body.
+Fix: forum usernames/handles anywhere (replace with a description built only from facts in the piece); spelling, grammar, typos,
+doubled words, stray characters (*, _, unmatched quotes or brackets); British spelling; makers' exact spelling of brand and product
+names; sentences a non-native reader would stumble over. Keep quotations inside quotation marks exactly as the source wrote them.
+Do not change facts, numbers, sources, the <!-- cut --> line or the ## headings. Return the corrected piece in full."""
+
+
+def language_problems(meta, body):
+    """Machine language check (tools/language_check.py) on the piece as it would be published."""
+    import tempfile
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import language_check as LC
+    with tempfile.NamedTemporaryFile('w', suffix='.md', delete=False) as fh:
+        fh.write(dump_md(meta, body))
+    try:
+        errs, _ = LC.check(fh.name, LC.known_names())
+    finally:
+        os.remove(fh.name)
+    return errs
+
+
+def language_desk(d, cat, date, brands, allowed, c, log_):
+    """Independent proofreading after the editor: up to 2 rounds until the machine language check is clean."""
+    for n in range(1, 3):
+        lp = language_problems(to_meta(d, cat, date, brands), d['body'])
+        if n > 1 and not lp:
+            break
+        p = llm_json(LANGUAGE, 'The piece (JSON):\n' + json.dumps(d, ensure_ascii=False)
+                     + ('\n\nThe machine language check flagged:\n- ' + '\n- '.join(lp) if lp else ''),
+                     ARTICLE, effort='high', model=c.get('language_model', c['editor_model']))
+        if not check(to_meta(p, cat, date, brands), p['body'], allowed):
+            d = p  # never accept a proofread that breaks the house rules
+        log_.append({'language_pass': n, 'flagged': lp})
+    return d, language_problems(to_meta(d, cat, date, brands), d['body'])
+
+
 def material_for(topic, dossier, digest, c, brands, device_names):
     dev = dossier['devices'][topic['device_index']] if 0 <= topic['device_index'] < len(dossier.get('devices', [])) else None
     theme = dossier['themes'][topic['theme_index']] if 0 <= topic['theme_index'] < len(dossier.get('themes', [])) else None
@@ -255,7 +295,8 @@ def write_and_edit(topic, material, allowed, c, brands):
             d = e['article']  # never accept an edit that breaks the house rules
         if n >= lo and not problems and e['done'] and e['form'] >= bar and e['content'] >= bar:
             break
-    final_problems = check(to_meta(d, cat, date, brands), d['body'], allowed)
+    d, lang = language_desk(d, cat, date, brands, allowed, c, log_)
+    final_problems = check(to_meta(d, cat, date, brands), d['body'], allowed) + [f'language: {x}' for x in lang]
     return d, log_, final_problems
 
 
