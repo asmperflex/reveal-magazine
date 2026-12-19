@@ -4,7 +4,7 @@ seoTitle: "dCS Lina: price, specifications and design"
 brand: "dcs"
 kind: "profile"
 tier: "high"
-category: "headphones"
+category: "digital"
 product: "dCS Lina"
 stage: "studio"
 dek: "A three-box dCS built around headphones: streaming DAC, the company’s first all-analogue amplifier, and a master clock, each 22 cm wide."
@@ -31,4 +31,4 @@ The Headphone Amplifier is dCS’s first all-analogue amplification product. It 
 
 ## Where it sits
 
-Lina sits below the Bartók, which at £17,750 combined a streamer, DAC and headphone amplifier in one chassis and seeded parts of Lina’s design. It is an obvious front end for flagship headphones such as the [Focal Utopia](/headphones/focal-utopia-2022/). The Network DAC has since been revised as Lina Network DAC 2.0.
+Lina sits below the Bartók, which at £17,750 combined a streamer, DAC and headphone amplifier in one chassis and seeded parts of Lina’s design. Reveal files Lina under digital because its core, the Network DAC with the dCS Ring DAC and the Mosaic streaming platform, is the part that sits at the heart of a loudspeaker system just as easily; the amplifier and the clock are additions to it. The Network DAC has since been revised as Lina Network DAC 2.0.
