@@ -29,7 +29,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <meta property="og:url" content={canonical}>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="sitemap" href="/sitemap-index.xml">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="alternate" type="application/rss+xml" title="Reveal" href="/rss.xml">
 <script is:inline set:html={`window.__T=${JSON.stringify(clientTable())}`} />
 <link rel="preload" href="/fonts/BodoniModa-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
