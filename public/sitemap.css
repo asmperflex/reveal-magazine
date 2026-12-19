@@ -1,0 +1,9 @@
+/* Makes /sitemap.xml readable when a person opens it in a browser (CSS on XML works in every browser; XSLT no longer does in Chrome). */
+urlset{display:block;max-width:900px;margin:0 auto;padding:24px 18px 60px;background:#e9e5de;color:#121214;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;counter-reset:n}
+urlset::before{content:"REVEAL · Sitemap";display:block;font:600 28px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.06em;margin:0 0 6px}
+urlset::after{content:"Every page on reveal-magazine.pages.dev. Readers: the sitemap by section is at /sitemap/";display:block;margin-top:22px;color:#45433f;font-size:14px}
+url{display:block;padding:9px 0 9px 2.6em;border-bottom:1px solid #d6d0c5;position:relative;counter-increment:n}
+url::before{content:counter(n);position:absolute;left:0;width:2em;text-align:right;color:#8a857c;font-size:13px;top:11px}
+loc{display:block;word-break:break-all;color:#121214}
+lastmod{display:block;font-size:12px;color:#6a4f2a}
+lastmod::before{content:"Updated "}
