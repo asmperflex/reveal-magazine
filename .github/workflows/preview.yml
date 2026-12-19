@@ -1,0 +1,43 @@
+name: Private preview of candidates (review alias)
+
+# Builds the site WITH the newest daily candidates (src/content/drafts/daily/<date>/) staged, and deploys it to
+# https://review.reveal-magazine.pages.dev only (Cloudflare preview alias, not indexed). The public site is never touched.
+# Runs when candidates change on an edition branch, or by hand.
+
+on:
+  push:
+    branches: ['daily/**', 'monthly/**', 'claude/**']
+    paths: ['src/content/drafts/daily/**', 'src/content/drafts/monthly/**', 'pipeline/editions/**']
+  workflow_dispatch:
+
+concurrency:
+  group: preview-review
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - name: Stage the newest edition's candidates
+        run: |
+          D=$(ls -1 src/content/drafts/daily 2>/dev/null | sort | tail -1)
+          [ -n "$D" ] || { echo "No candidates."; exit 1; }
+          REVEAL_DATE=$D python3 tools/daily/stage.py preview
+      - run: npm run build
+      - run: python3 tools/linkcheck.py dist
+      - name: Deploy to the review alias (never production)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
+        run: |
+          printf '/*\n  X-Robots-Tag: noindex, nofollow\n' >> dist/_headers
+          npx --yes wrangler@4 pages deploy dist --project-name reveal-magazine --branch review --commit-hash "$GITHUB_SHA" --commit-dirty=true

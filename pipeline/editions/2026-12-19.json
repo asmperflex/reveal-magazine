@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-19",
+ "sample_run": true,
+ "pieces": [
+  {
+   "category": "loudspeakers",
+   "subject": "Magico S5 (2024)",
+   "status": "candidate",
+   "slug": "magico-s5-2024-owners",
+   "title": "Magico S5 (2024): a superb speaker, and a 1-ohm load",
+   "kind": "review",
+   "words": 1148,
+   "photo": "ok",
+   "rules": [],
+   "gate": [],
+   "editor": {
+    "passes": 2,
+    "form": 9,
+    "content": 9
+   },
+   "eic": {
+    "rank": 1,
+    "score": 9,
+    "verdict": "Bài chắc nhất hôm nay: 7 nguồn (2 luồng chủ sở hữu WBF, Audiogon, 4 nguồn báo gồm phép đo Stereophile và giải Product of the Year 2025 đã kiểm chứng). Cân bằng tốt giữa khen (độ lớn, mật độ âm sắc) và chê (tải 1 ohm, độ nhạy thấp); điểm yếu: chỉ 3 chủ sở hữu, cùng kiểu ampli dòng lớn.",
+    "publishable": true,
+    "dropped": false
+   }
+  },
+  {
+   "category": "loudspeakers",
+   "subject": "Wilson Audio Alexx V",
+   "status": "candidate",
+   "slug": "wilson-alexx-v-owners",
+   "title": "Wilson Alexx V: a 1-ohm load, and the amplifiers owners chose for it",
+   "kind": "review",
+   "words": 1086,
+   "photo": "ok",
+   "rules": [],
+   "gate": [],
+   "editor": {
+    "passes": 2,
+    "form": 8.5,
+    "content": 8.5
+   },
+   "eic": {
+    "rank": 2,
+    "score": 8,
+    "verdict": "Câu chuyện rõ: loa “dễ chơi hơn” nhưng đo ra tải 1 ohm, và chủ sở hữu tranh luận chọn ampli nào. Nguồn tốt (Stereophile 3 trang, 5 luồng WBF), có đủ ưu nhược; yếu ở chỗ chỉ 3 người khẳng định sở hữu và một lời kể phòng nhỏ là của khách.",
+    "publishable": true,
+    "dropped": false
+   }
+  },
+  {
+   "category": "loudspeakers",
+   "subject": "Rockport Technologies Lyra",
+   "status": "candidate",
+   "slug": "rockport-lyra-owners",
+   "title": "Rockport Lyra: the flagship buyers are still waiting for",
+   "kind": "review",
+   "words": 1104,
+   "photo": "ok",
+   "rules": [],
+   "gate": [],
+   "editor": {
+    "passes": 2,
+    "form": 8.5,
+    "content": 9
+   },
+   "eic": {
+    "rank": 3,
+    "score": 8,
+    "verdict": "Thời sự nhất: người mua Lyra đang chờ giao hàng (tháng 12/2026) trong khi Lynx nhỏ hơn lại đoạt giải loa của năm. Viết hay, 9 nguồn; nhưng hồ sơ chủ sở hữu mỏng, hệ thống phần lớn lấy từ chữ ký diễn đàn, hai bài nghe của báo là nghe qua đại lý/hãng.",
+    "publishable": true,
+    "dropped": false
+   }
+  },
+  {
+   "category": "amplification",
+   "subject": "The long wait: late deliveries, blown tweeters and what to ask before a six-figure order",
+   "status": "candidate",
+   "slug": "the-long-wait",
+   "title": "The long wait: what to ask before a six-figure order",
+   "kind": "essay",
+   "words": 856,
+   "photo": "ok",
+   "rules": [],
+   "gate": [],
+   "editor": {
+    "passes": 2,
+    "form": 8.5,
+    "content": 8.5
+   },
+   "eic": {
+    "rank": 4,
+    "score": 7,
+    "verdict": "Tiểu luận hữu ích cho người mua (nên hỏi gì về thời gian giao, bảo hành, sửa chữa). Nhưng chỉ dựa vào 4 luồng WBF, không có nguồn báo, và trùng câu chuyện pk_LA với bài Soulution 717.",
+    "publishable": true,
+    "dropped": false
+   }
+  },
+  {
+   "category": "amplification",
+   "subject": "Soulution 717",
+   "status": "needs-photo",
+   "slug": "soulution-717",
+   "title": "Soulution 717: owners' rapture, and one pair of blown tweeters",
+   "kind": "review",
+   "words": 1313,
+   "photo": "missing",
+   "rules": [],
+   "gate": [
+    "no photo"
+   ],
+   "editor": {
+    "passes": 2,
+    "form": 9,
+    "content": 9
+   },
+   "eic": {
+    "rank": 5,
+    "score": 8,
+    "verdict": "Nội dung tốt và công tâm (9 chủ sở hữu, đủ khen chê, sửa đúng: 717 là ampli stereo có thể bắc cầu mono). Nhưng KHÔNG có ảnh thật của đúng chiếc 717 (máy chủ ảnh duy nhất tìm được bị chặn), theo tôn chỉ không được đăng: TBT loại bài này.",
+    "publishable": false,
+    "dropped": true
+   }
+  }
+ ],
+ "best": "magico-s5-2024-owners",
+ "eic_summary": "Số đầu tiên theo quy tắc số 1: bốn bài tổng hợp đánh giá và một tiểu luận, đều lấy chủ sở hữu thật trên diễn đàn làm gốc và có đủ ưu nhược. TBT đề xuất Magico S5 (2024) là bài xuất sắc nhất, loại Soulution 717 vì thiếu ảnh thật của đúng thiết bị. Điểm yếu chung hôm nay: dữ liệu chủ sở hữu chủ yếu từ What's Best Forum (tiếng Anh), vì các diễn đàn Đức, Nhật, Trung, Việt chặn truy cập tự động."
+}
