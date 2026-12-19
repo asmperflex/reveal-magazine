@@ -11,6 +11,7 @@ award: "Monthly special"
 dek: "Five ways, rare veneers and horns of laminated beech. Its most celebrated review says it does not sound like a horn; a Munich listener found the bass a little too thick. Almost nobody who owns one has said anything at all."
 summary: "From £270,000 a pair before tax, and £435,000 with the Vox Elysian bass horns: Kevin Scott’s horn system, weighed through one long review, two show reports and the forum record, which so far holds listeners rather than owners."
 date: "2026-12-18"
+layout: "split"
 updated: "2026-12-18"
 readMinutes: 6
 score: 4.7

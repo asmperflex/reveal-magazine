@@ -10,6 +10,7 @@ stage: "graphite"
 dek: "A $15,000 tower that sells a lower noise floor. Eighteen months on there is no full press review, and the most detailed forum report comes from a dealer. What owners on AudioShark and What’s Best Forum actually describe."
 summary: "Shunyata’s flagship power distributor, read through AudioShark and What’s Best Forum threads and the trade press: owners hear a quieter background and more bass weight over Denali, but the evidence is thin, partly dealer-sourced and unmeasured."
 date: "2026-12-18"
+layout: "split"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.0

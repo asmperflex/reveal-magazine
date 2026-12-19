@@ -9,6 +9,7 @@ dek: "Owners hear a big step over the old S3, with more air and better bass than
 summary: "Magico's sealed three-way, read through two owners' threads and the Hi-Fi News lab: refined and low in colouration, but a load that needs real current."
 art: "spkM"
 date: "2026-12-15"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.4

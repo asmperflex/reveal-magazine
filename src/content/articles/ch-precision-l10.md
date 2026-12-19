@@ -10,6 +10,7 @@ stage: "graphite"
 dek: "A line stage sold in two chassis or four, with a $56,000 gap between them. The owners who have it describe a lower noise floor before anything else; none of them can tell you whether the extra boxes are worth it."
 summary: "CH Precision’s reference line stage, read through Robert Harley’s Absolute Sound review and the CH owners of What’s Best Forum: silence, warmth, grounding and the four-chassis question."
 date: "2026-12-12"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6

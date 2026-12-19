@@ -7,6 +7,7 @@ stage: "graphite"
 dek: "Gryphon and Vitus both build around Class A. Hi-Fi News found that Gryphon's own amplifier often sounded best one notch below full Class A, and owners on Audiogon split the two houses by how much they listen to the rest of the system."
 summary: "The Danish Class A amplifier, read through Hi-Fi News's bench measurements of the Gryphon Antileon Revelation and an Audiogon owner's home shootout of Gryphon against Vitus: what pure Class A costs in watts and heat, and what it buys."
 date: "2026-12-10"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["gryphon", "vitus-audio"]

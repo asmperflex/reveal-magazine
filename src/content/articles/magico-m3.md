@@ -9,6 +9,7 @@ dek: "Three graphene woofers, a carbon-and-aluminium cabinet and praise for refi
 summary: "Magico's sealed 91 dB three-way, read through What's Best Forum owners and The Absolute Sound: refined and fast, less slam than ported rivals, happiest with solid state."
 art: "spkM"
 date: "2026-12-12"
+layout: "classic"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.4

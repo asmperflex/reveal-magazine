@@ -7,6 +7,7 @@ stage: "graphite"
 dek: "Some of the most coveted loudspeakers in the world reject the cone in a box. Measured side by side, the heretics turn out to disagree with each other more than with convention."
 summary: "Living Voice and Avantgarde with horns, MBL with radial drivers: what Hi-Fi News measured, what the designers say, and the rooms and amplifiers each one demands."
 date: "2026-12-08"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["living-voice", "avantgarde", "mbl"]

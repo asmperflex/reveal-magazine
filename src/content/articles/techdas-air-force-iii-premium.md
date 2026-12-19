@@ -10,6 +10,7 @@ stage: "graphite"
 dek: "A 29 kg gunmetal platter, separate pumps for air and vacuum, and an owner who reports not one small problem since 2018. Another wants a better motor."
 summary: "Hi-Fi News framed the costlier TechDAS decks as diminishing returns and measured 0.02% wow; What's Best Forum owners report silent pumps, long reliability and a motor some would still improve."
 date: "2026-12-05"
+layout: "classic"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.6

@@ -12,6 +12,7 @@ dek: "Diamond tweeters, carbon Omega-F drivers and a sculpted bulletwood cabinet
 summary: "Kharma's seven-driver flagship, read through what exists: maker specifications, a Stereophile show report, a distributor-hosted review and sceptical forum threads."
 art: "spkK"
 date: "2026-12-18"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.0

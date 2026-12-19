@@ -11,6 +11,7 @@ summary: "The Magico M9, the Wilson WAMM Master Chronosonic and the Kharma Enigm
 image: {"src": "../../assets/photos/magico-m9-side.jpg", "alt": "Magico M9 loudspeaker in profile", "fit": "cover", "tone": "graphite", "credit": "Magico"}
 thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic in quartz finish", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 date: "2026-12-18"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 sources: [{"label": "What's Best Forum: Magico M9 owners' thread, page 63", "url": "https://whatsbestforum.com/threads/magico-m9.30846/page-63"}, {"label": "Magico: M9 product page and specifications", "url": "https://www.magicoaudio.com/m-series-m9"}, {"label": "The Absolute Sound: WAMM Master Chronosonic review, Jacob Heilbrunn (October 2017), Wilson Audio reprint", "url": "https://www.wilsonaudio.com/media/493/review-wamm.pdf"}, {"label": "Kharma: Enigma Veyron EV-2D product page and specifications", "url": "https://kharma.com/products/enigma-veyron/enigma-veyron-2d/"}, {"label": "What's Best Forum: CH Precision with Kharma Veyron EV2D (owner system thread)", "url": "https://whatsbestforum.com/goto/post?id=591480"}]

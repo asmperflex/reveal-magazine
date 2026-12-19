@@ -6,6 +6,7 @@ dek: "Forum wisdom says the room is the final barrier to high fidelity. Hi-Fi Ne
 summary: "Placement, reflections and the limits of treatment, read through What's Best Forum owners' treated rooms and a contrarian Hi-Fi News investigation that warns against the classic first-reflection panel."
 art: "room"
 date: "2026-12-18"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers and subwoofers in a carpeted listening room with curtains behind", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}

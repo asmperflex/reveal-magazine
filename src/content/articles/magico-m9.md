@@ -11,6 +11,7 @@ dek: "Half a tonne per side, an outboard crossover and four amplifier channels. 
 summary: "Magico's 94 dB, four-way sealed flagship, read through the owners who installed it and the one major review written in Magico's own room."
 art: "spkM9"
 date: "2026-12-18"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.7

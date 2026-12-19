@@ -9,6 +9,7 @@ dek: "Wilson’s most popular floorstander lost three decibels of sensitivity in
 summary: "A clearer, more natural midrange than the Sasha DAW, measured distortion under 0.3% across most of the band, and a 2.3 Ω dip at 81 Hz that decides which amplifiers can live with it."
 art: "spk"
 date: "2026-12-18"
+layout: "split"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6

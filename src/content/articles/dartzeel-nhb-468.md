@@ -11,6 +11,7 @@ dek: "Rated at 222 watts into 2 ohms, measured by Stereophile at 101. Owners on 
 summary: "Hervé Delétraz’s open-loop monoblocks, read through What’s Best Forum owners, Michael Fremer’s review and John Atkinson’s bench: midrange density, a second-harmonic signature and a real limit into low impedances."
 art: "ampD"
 date: "2026-12-18"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6

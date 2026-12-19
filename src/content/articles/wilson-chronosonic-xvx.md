@@ -10,6 +10,7 @@ stage: "graphite"
 dek: "The WAMM’s adjustable gantry in a 311 kg cabinet. The owners who love it most are the ones whose dealers got the alignment wrong first."
 summary: "Four ways, 92 dB sensitivity and microsecond time alignment inherited from the WAMM Master Chronosonic, with a 1.6 Ω impedance minimum at 326 Hz and an installation that decides almost everything."
 date: "2026-12-15"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.8

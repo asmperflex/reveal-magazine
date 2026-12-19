@@ -10,6 +10,7 @@ stage: "rose"
 dek: "Battery-powered, red and gold, and designed to speak to darTZeel amplifiers over a 50-ohm link. Its best-known owners have never been able to say where the preamplifier ends and the system begins."
 summary: "darTZeel’s battery-powered line and phono preamplifier, read through Michael Fremer’s years with it at Stereophile and the darTZeel owners of What’s Best Forum and Audiogon."
 date: "2026-12-08"
+layout: "classic"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.5

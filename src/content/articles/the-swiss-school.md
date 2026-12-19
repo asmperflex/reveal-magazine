@@ -10,6 +10,7 @@ summary: "darTZeel, CH Precision, Soulution, FM Acoustics, Goldmund and Nagra ar
 image: {"src": "../../assets/photos/ch-m11-pair.jpg", "alt": "A pair of CH Precision M1.1 amplifiers", "fit": "cover", "tone": "studio", "credit": "CH Precision"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
 date: "2026-12-17"
+layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 sources: [{"label": "What's Best Forum: CH Precision and the other top Swiss brands, owners' thread", "url": "https://www.whatsbestforum.com/goto/post?id=683569"}, {"label": "Hi-Fi News: darTZeel NHB-18NS/NHB-468 review (2022)", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}, {"label": "Hi-Fi News: CH Precision L10/M10 review (2026)", "url": "https://www.hifinews.com/content/ch-precision-l10m10-prepower-amplifiers"}, {"label": "Hi-Fi News: Nagra PREAMP II-S review (2026)", "url": "https://www.hifinews.com/content/nagra-preamp-ii-s-preamplifier"}, {"label": "Stereophile: CH Precision C10 review (2025)", "url": "https://stereophile.com/content/ch-precision-c10-da-processor"}]

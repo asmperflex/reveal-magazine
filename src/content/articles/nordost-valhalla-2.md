@@ -10,6 +10,7 @@ stage: "studio"
 dek: "The same Audiogon thread calls it warm in the bass and lean in the body. Owners, Stereophile and The Absolute Sound on the cable that carries Nordost’s reputation, and its arguments."
 summary: "Valhalla 2 speaker cable, read through Audiogon and What’s Best Forum owners and reviews in Stereophile and The Absolute Sound: transparency and speed are agreed; body, burn-in and price are not."
 date: "2026-12-09"
+layout: "classic"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.3

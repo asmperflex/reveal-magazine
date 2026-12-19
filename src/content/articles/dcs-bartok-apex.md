@@ -10,6 +10,7 @@ stage: "graphite"
 dek: "A streamer, a preamplifier and an optional class A headphone amplifier in one chassis, with the Apex Ring DAC at its heart. Owners split on one word: clinical."
 summary: "$20,950, or $22,950 with the headphone amplifier, at launch in 2023. Upgraders on Audiogon call the Apex step significant; a former Bartók owner found it bright and left for Lampizator. The Audio Beat heard a brittle sound that settled only after 100 hours."
 date: "2026-12-10"
+layout: "noir"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.4
