@@ -46,6 +46,13 @@ MANDATORY STRUCTURE (it serves the one-third reading gate):
    ## System synergy          (who it is for, what to pair it with, what to avoid)
    For an essay: two to four ## sections of your own after the cut, ending on practical guidance.
 
+RULE NO. 1, POINT 8 (the owner's words: this is what sets Reveal apart from every other magazine):
+- Fair and balanced: every piece gives real strengths AND real weaknesses, in proportion to the evidence. No hollow praise;
+  a compliment without a source, a number or a reason is cut.
+- Deep knowledge of the device: design, measurements, history of the model line, how it behaves with real partners and rooms.
+- Real owners' reports on forums are the compass. Synthesise and attribute them in your own words; never paste their posts
+  (copied text reads crude). Short attributed quotations are allowed (rules below).
+
 HONESTY (non-negotiable):
 - Synthesis, not copying. Attribute every opinion ("a What's Best Forum owner running it with CH Precision M1.1 monoblocks reports...").
   Use usernames only if the material shows them. Never invent a username, quote, room, pairing, price, specification or date.
