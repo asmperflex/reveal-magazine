@@ -23,3 +23,12 @@ WattGate
 StreamUnlimited
 SmartLink
 GhostMeter
+honoured
+defence
+favour
+colour
+centre
+metre
+litre
+theatre
+programme

@@ -35,16 +35,17 @@ embark, breathtaking, nestled, sonic nirvana, unrivalled, second to none, look n
 it's worth noting, at the end of the day, must-have, buy now, don't miss, masterpiece, seamless, boasts, immersive, revolutionary,
 stunning, jaw-dropping, next level, truly remarkable, a feast for, sheer, nothing short of, rest assured, unlock, harness, holy grail.
 
-MANDATORY STRUCTURE (it serves the one-third reading gate):
-1. THE HOOK, about one third of the body, no heading: open straight on the problem. A paradox, a hard pairing question, or the most
-   contested opinion among owners. No social opening, no recital of the maker's specifications.
+STRUCTURE (rule no. 1 bans copying form: no two pieces may look or read alike, today or across days):
+1. THE HOOK, about one third of the body, no heading, opened the way YOUR PEN opens (material.pen): a scene, a measured surprise,
+   a buyer's question, a debate, an object. No social opening, no recital of the maker's specifications.
 2. Then a line containing exactly <!-- cut --> (it must fall between 25% and 40% of the body's words).
-3. THE DEEP SYNTHESIS. For a review, exactly these four ## sections, in this order:
-   ## The rooms and systems   (who owns it and with what: amplifiers, sources, room sizes, as the posts state them)
-   ## Where owners agree      (the qualities that make people keep it: silence, imaging, musicality, bass...)
-   ## The caveats             (fussiness, partnering, room demands, service, resale: what the maker never says)
-   ## System synergy          (who it is for, what to pair it with, what to avoid)
-   For an essay: two to four ## sections of your own after the cut, ending on practical guidance.
+3. The rest in YOUR PEN's own structure (material.pen.structure): a review needs at least three ## sections with titles of your
+   own (never generic labels such as "The caveats"); it must still cover who owns it and with what, what owners praise, what they
+   warn about, and what it suits. An essay: 0-4 sections, ending on practical guidance.
+4. MAGAZINE FORM: place the extra photographs in material.photos inside the body where the text discusses them, each as a markdown
+   image on its own line followed by an italic caption line (what it shows, why it matters here, "Photo: <credit>."). One markdown
+   blockquote as an in-text pull quote (quote line, then a line "> — attribution"). Vary paragraph length. Titles <= 60 characters.
+5. Avoid the openings, headings, closing lines and stock phrases listed in material.avoid (from today's and recent pieces).
 
 RULE NO. 1, POINT 8 (the owner's words: this is what sets Reveal apart from every other magazine):
 - Fair and balanced: every piece gives real strengths AND real weaknesses, in proportion to the evidence. No hollow praise;
@@ -244,6 +245,41 @@ def language_desk(d, cat, date, brands, allowed, c, log_):
     return d, language_problems(to_meta(d, cat, date, brands), d['body'])
 
 
+def assign_pens(plan, date):
+    """Rule no. 1: every piece its own pen, and the line-up changes every day (rotation by date) like a human staff."""
+    import datetime
+    pens = load_json(os.path.join(PIPE, 'pens.json'), {'pens': []})['pens']
+    k = datetime.date.fromisoformat(date).toordinal()
+    out, used = [], {}
+    for i, _ in enumerate(plan):
+        p = dict(pens[(k * 3 + i) % len(pens)])
+        lays = p['layouts'][k % len(p['layouts']):] + p['layouts'][:k % len(p['layouts'])]
+        p['layout'] = next((l for l in lays if used.get(l, 0) < 2), lays[0])
+        used[p['layout']] = used.get(p['layout'], 0) + 1
+        out.append(p)
+    return out
+
+
+def extra_photos(topic, material):
+    """Real photographs of THIS device that Reveal holds, for use inside the body (the picture desk adds more)."""
+    import re as _re
+    stop = {'audio', 'technologies', 'research', 'the', 'and', 'of', 'loudspeaker', 'amplifier', 'speaker'}
+    toks = [w for w in _re.findall(r'[a-z0-9]+', topic.get('subject', '').lower()) if w not in stop and len(w) > 1]
+    out = []
+    for f in sorted(os.listdir(os.path.join(ROOT, 'src', 'assets', 'photos'))):
+        ft = set(_re.findall(r'[a-z0-9]+', f.lower()))
+        if toks and all(t in ft for t in toks):
+            out.append({'src': f'../../assets/photos/{f}', 'file': f})
+    return out[:5]
+
+
+def recent_forms():
+    """Openings, headings and closings of recent pieces, so the pen does not copy their form."""
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import sameness_check as S
+    return [{'slug': p['slug'], 'opening': p['first'], 'headings': p['h2'], 'closing': p['last']} for p in S.recent(14, set())][-30:]
+
+
 def material_for(topic, dossier, digest, c, brands, device_names):
     dev = dossier['devices'][topic['device_index']] if 0 <= topic['device_index'] < len(dossier.get('devices', [])) else None
     theme = dossier['themes'][topic['theme_index']] if 0 <= topic['theme_index'] < len(dossier.get('themes', [])) else None
@@ -319,7 +355,14 @@ def main():
                     + "\n\nRecently published (JSON):\n" + json.dumps(digest[:40], ensure_ascii=False),
                     PLAN, effort='high', model=c['writer_model'])['topics'][:n]
     log('plan: ' + ' | '.join(f"{t['kind']}:{t['subject']}" for t in plan))
-    jobs = [(t, material_for(t, dossier, digest, c, brands, device_names)) for t in plan]
+    pens = assign_pens(plan, date)
+    jobs = []
+    for t, pen in zip(plan, pens):
+        m = material_for(t, dossier, digest, c, brands, device_names)
+        m['pen'] = pen
+        m['photos'] = extra_photos(t, m)
+        m['avoid'] = recent_forms()
+        jobs.append((t, m))
     with ThreadPoolExecutor(max_workers=n) as ex:
         futs = [ex.submit(write_and_edit, t, m, allowed, c, brands) for t, m in jobs]
     out_dir = os.path.join(DRAFTS, 'daily', date)
@@ -345,6 +388,7 @@ def main():
                     'thumb': {'src': f'../../assets/photos/{name}', 'alt': alt, 'fit': 'cover', 'tone': 'studio'}, **meta}
         body, linked = autolink(d['body'], idx, slug)
         meta['readMinutes'] = max(3, round(words(body) / 220))
+        meta['pen'], meta['layout'] = m['pen']['byline'], m['pen']['layout']
         with open(os.path.join(out_dir, slug + '.md'), 'w') as fh:
             fh.write(dump_md(meta, body))
         last = next((h for h in reversed(history) if 'form' in h), {})

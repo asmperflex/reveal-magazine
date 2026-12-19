@@ -531,3 +531,50 @@ h1,h2{text-wrap:balance}
 .rp{font-size:.78em;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin-right:4px}
 .legalpage{max-width:70ch}.legalpage h2{margin:34px 0 10px}.legalpage p,.legalpage li{line-height:1.7}
 .night .ahead .disc{color:rgba(236,231,222,.62)}
+
+/* ---- daily pieces: art direction per piece (rule no. 1: no two pieces look alike) ---- */
+.by .pen{display:inline-flex;flex-direction:column;align-items:inherit;font-family:var(--display);font-weight:500;font-size:17px;letter-spacing:.01em}
+.by .pen i{font-family:var(--sans);font-style:normal;font-weight:400;font-size:12px;color:var(--mute);letter-spacing:.04em;text-transform:uppercase}
+/* figures inside the text: a markdown image, optionally followed by an italic caption line */
+.prose p:has(>img){margin:44px 0 10px;background:#1b1b1e;border-radius:2px;overflow:hidden}
+.prose p:has(>img) img{display:block;width:100%;height:auto;max-height:640px;object-fit:contain}
+.prose p:has(>img)+p:has(>em:only-child){margin:0 0 40px;font-size:13.5px;line-height:1.5;color:var(--mute);border-left:2px solid var(--rose);padding-left:12px}
+.prose p:has(>img)+p:has(>em:only-child) em{font-style:normal}
+@media(min-width:1100px){.lay-essay .prose p:has(>img),.lay-noir .prose p:has(>img){margin-inline:-90px}}
+/* quotations set as pull quotes inside the text */
+.prose blockquote{margin:46px 0;padding:6px 0 6px 28px;border-left:3px solid var(--rose);font-family:var(--display);font-style:italic;font-size:clamp(24px,2.6vw,31px);line-height:1.28;color:var(--ink)}
+.prose blockquote p{margin:0}
+.prose blockquote p+p{margin-top:12px;font-family:var(--sans);font-style:normal;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.prose h3{font-family:var(--sans);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin:40px 0 8px}
+.prose hr{border:0;text-align:center;margin:48px 0}
+.prose hr::after{content:'◆  ◆  ◆';font-size:10px;letter-spacing:.4em;color:var(--rose)}
+
+/* noir: the photograph first, full bleed and dark, the headline set over it */
+.lay-noir>.wrap:nth-of-type(1),.lay-noir>.wrap:nth-of-type(2){background:#111113;box-shadow:0 0 0 100vmax #111113;clip-path:inset(0 -100vmax)}
+.lay-noir>.wrap:nth-of-type(2){padding-bottom:clamp(28px,4vw,56px)}
+.lay-noir .crumbs,.lay-noir .crumbs a{color:#a9a49b}
+.lay-noir .ahead{color:#f1ede6;--ink:#f1ede6;--mute:#b9b3a9;--line:rgba(255,255,255,.18)}
+.lay-noir .ahead h1{font-size:clamp(40px,6vw,82px);letter-spacing:-.01em}
+.lay-noir .ahead .kick{color:var(--rose-l)}
+.lay-noir .ahead .disc,.lay-noir .ahead .disc a{color:#9d978d}
+.lay-noir .hero-stage{background:#0c0c0e}
+.lay-noir .facts{background:var(--paper)}
+/* split: headline left, photograph right */
+@media(min-width:980px){
+  .lay-split>.wrap:first-of-type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:56px;align-items:center;padding-bottom:40px}
+  .lay-split>.wrap:first-of-type .crumbs{grid-column:1/-1}
+  .lay-split .ahead{text-align:left;margin:0;max-width:none}
+  .lay-split .ahead .dek{margin-left:0}
+  .lay-split .ahead .by,.lay-split .ahead .share{justify-content:flex-start}
+  .lay-split .ahead .disc{text-align:left}
+  .lay-split .split-stage{aspect-ratio:4/5;max-height:760px}
+}
+@media(max-width:979px){.lay-split .split-stage{margin-bottom:28px}}
+/* essay: one quiet column, the reading comes first */
+.lay-essay .ahead h1{font-style:italic;font-weight:400}
+.lay-essay .body{grid-template-columns:minmax(0,680px);justify-content:center}
+.lay-essay .body aside{display:none}
+.lay-essay .prose{font-size:19px;line-height:1.8}
+.lay-essay .prose>p:first-child::first-letter{font-size:7em}
+.lay-essay .hero-stage{aspect-ratio:3/1;max-height:440px}
+@media(min-width:980px){.lay-split .ahead h1{font-size:clamp(36px,3.6vw,54px)}}

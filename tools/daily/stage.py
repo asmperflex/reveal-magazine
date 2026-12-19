@@ -61,6 +61,16 @@ def main():
     finally:
         for p in placed:
             os.remove(p)
+    # rule no. 1: no copying of form, within the day or against recent pieces
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import sameness_check as S
+    daily = [(e, os.path.join(DRAFTS, 'daily', date, e['slug'] + '.md')) for e in ed['pieces'] if e.get('slug')]
+    daily = [(e, p) for e, p in daily if os.path.exists(p)]
+    res = S.check([S.parse(p) for _, p in daily], S.recent(14, {e['slug'] for e, _ in daily}))
+    for e, _ in daily:
+        errs, stock = res.get(e['slug'], ([], []))
+        e['gate'] = (e.get('gate') or []) + [f'same form: {x}' for x in errs]
+        e['stock_phrases'] = stock
     save_json(os.path.join(PIPE, 'editions', f'{date}.json'), ed)
     if mon['pieces']:
         save_json(os.path.join(PIPE, 'editions', f'monthly-{date[:7]}.json'), mon)

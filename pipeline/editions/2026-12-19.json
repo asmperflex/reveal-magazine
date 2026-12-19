@@ -7,9 +7,9 @@
    "subject": "Magico S5 (2024)",
    "status": "candidate",
    "slug": "magico-s5-2024-owners",
-   "title": "Magico S5 (2024): a superb speaker, and a 1-ohm load",
+   "title": "Magico S5 (2024): superb on the bench, 1.03 ohms at 42 Hz",
    "kind": "review",
-   "words": 1206,
+   "words": 1376,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -28,16 +28,18 @@
    "language": {
     "desk": "Opus, độc lập",
     "check": "PASS"
-   }
+   },
+   "pen": "The Bench",
+   "layout": "split"
   },
   {
    "category": "loudspeakers",
    "subject": "Wilson Audio Alexx V",
    "status": "candidate",
    "slug": "wilson-alexx-v-owners",
-   "title": "Wilson Alexx V: a 1-ohm load, and the amplifiers owners chose for it",
+   "title": "Wilson Alexx V: the easier Alexx, or the amp's mirror?",
    "kind": "review",
-   "words": 1122,
+   "words": 1327,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -56,16 +58,18 @@
    "language": {
     "desk": "Opus, độc lập",
     "check": "PASS"
-   }
+   },
+   "pen": "Crossfire",
+   "layout": "classic"
   },
   {
    "category": "loudspeakers",
    "subject": "Rockport Technologies Lyra",
    "status": "candidate",
    "slug": "rockport-lyra-owners",
-   "title": "Rockport Lyra: the flagship buyers are still waiting for",
+   "title": "Rockport Lyra: 1,400 miles, then the long wait",
    "kind": "review",
-   "words": 1160,
+   "words": 1324,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -84,16 +88,18 @@
    "language": {
     "desk": "Opus, độc lập",
     "check": "PASS"
-   }
+   },
+   "pen": "The Long Read",
+   "layout": "noir"
   },
   {
    "category": "amplification",
    "subject": "The long wait: late deliveries, blown tweeters and what to ask before a six-figure order",
    "status": "candidate",
    "slug": "the-long-wait",
-   "title": "The long wait: what to ask before a six-figure order",
+   "title": "A letter from the queue: late amps, blown tweeters",
    "kind": "essay",
-   "words": 892,
+   "words": 1001,
    "photo": "ok",
    "rules": [],
    "gate": [],
@@ -112,16 +118,18 @@
    "language": {
     "desk": "Opus, độc lập",
     "check": "PASS"
-   }
+   },
+   "pen": "Letter from the Forums",
+   "layout": "essay"
   },
   {
    "category": "amplification",
    "subject": "Soulution 717",
    "status": "needs-photo",
    "slug": "soulution-717",
-   "title": "Soulution 717: owners' rapture, and one pair of blown tweeters",
+   "title": "Soulution 717: a buyer's file on the first year",
    "kind": "review",
-   "words": 1391,
+   "words": 1318,
    "photo": "missing",
    "rules": [],
    "gate": [
@@ -135,14 +143,16 @@
    "eic": {
     "rank": 5,
     "score": 8,
-    "verdict": "Nội dung tốt và công tâm (9 chủ sở hữu, đủ khen chê, sửa đúng: 717 là ampli stereo có thể bắc cầu mono). Nhưng KHÔNG có ảnh thật của đúng chiếc 717 (máy chủ ảnh duy nhất tìm được bị chặn), theo tôn chỉ không được đăng: TBT loại bài này.",
+    "verdict": "Đã thay người viết: cây bút Owners' Dossier viết lại theo dạng hỏi đáp cho người mua, đủ khen chê. Ảnh thật của 717 đã tìm ra ở đại lý và tạp chí, chờ anh đồng ý cho bàn ảnh tải về; có ảnh là bài đủ điều kiện đăng.",
     "publishable": false,
     "dropped": true
    },
    "language": {
     "desk": "Opus, độc lập",
     "check": "PASS"
-   }
+   },
+   "pen": "Owners' Dossier",
+   "layout": "classic"
   }
  ],
  "best": "magico-s5-2024-owners",

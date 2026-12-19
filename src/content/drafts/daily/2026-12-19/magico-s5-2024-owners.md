@@ -1,13 +1,13 @@
 ---
-title: "Magico S5 (2024): a superb speaker, and a 1-ohm load"
+title: "Magico S5 (2024): superb on the bench, 1.03 ohms at 42 Hz"
 seoTitle: "Magico S5 (2024) review: owners, rooms and measurements"
 brand: "magico"
 kind: "review"
 tier: "ultra"
 category: "loudspeakers"
 product: "Magico S5 (2024)"
-dek: "Owners hear the scale and tonal density the S3 lacks. Stereophile measured a load that dips to 1.03 ohms at 42 Hz. The amplifier decides which of those stories you hear."
-summary: "Stereophile's joint Overall Product of the Year 2025, read through two What's Best Forum owner threads, the Stereophile and Absolute Sound reports and an Audiogon warning about the earlier S5: a small, well-equipped owner record and a load that rewards current."
+dek: "Stereophile's lab praised it and measured an EPDR of 1.03 ohms. Three owners report scale the S3 lacks, all on high-current amplifiers. The numbers explain why."
+summary: "A findings-led reading of the S5 (2024): Stereophile's measurements set against two What's Best Forum owner threads, The Absolute Sound's factory session and an Audiogon warning about the earlier S5. A quiet enclosure, a demanding load, a small owner sample."
 date: "2026-12-19"
 readMinutes: 6
 price: "$82,000 / pair Softec; $91,300 High Gloss (US, Stereophile 2025)"
@@ -16,54 +16,90 @@ type: "Floorstanding"
 typeNote: "three-way, sealed, curved aluminium enclosure"
 specs: [["Type", "3-way, sealed-box woofers (tuning near 27 Hz, measured)"], ["Sensitivity", "88 dB specified; 86.5 dB(B)/2.83 V/1 m estimated"], ["Impedance", "4 Ω nominal; 2.69 Ω min. at 270–285 Hz (measured)"], ["EPDR (measured)", "1.03 Ω at 42 Hz; 1.05 Ω at 20.6 kHz"], ["Pair matching (measured)", "±0.5 dB, 500 Hz–20 kHz"], ["Weight", "262 lb each"]]
 specSource: "Specified values from Magico as quoted by Stereophile; measured values from Stereophile's measurements sidebar (John Atkinson, July 2025). For official specifications, consult Magico's documentation."
-pros: ["Owners report more scale, tonal density and bass drive than the S3 (2023)", "No cabinet resonances found in Stereophile's tests, against two modes in the 2017 S5 Mk II", "Very even horizontal dispersion and tight pair matching (±0.5 dB, 500 Hz–20 kHz)", "One owner places it in rooms of 40 to 80 m² and says it easily fills a room of about 55 m²"]
-cons: ["EPDR falls to 1.03 Ω at 42 Hz and 1.05 Ω at 20.6 kHz: a high-current, stable amplifier is mandatory", "Estimated sensitivity of 86.5 dB(B), below the 88 dB specified", "Sharp vertical suckout more than 5° above the tweeter axis", "The owner record rests on three What's Best Forum members; break-in reports range from short to over 600 hours"]
+pros: ["No enclosure resonance measured, where the 2017 S5 Mk II showed two (436 Hz and 744 Hz)", "Pair matching within ±0.5 dB from 500 Hz to 20 kHz and very even horizontal dispersion", "Owners report more scale, tonal density and bass drive than the S3 (2023)", "One owner says it fills a room of about 55 m² with ease and suggests 40 to 80 m²"]
+cons: ["EPDR of 1.03 Ω at 42 Hz and 1.05 Ω at 20.6 kHz: only a high-current, stable amplifier will do", "Estimated sensitivity of 86.5 dB(B), 1.5 dB below the 88 dB specified", "Sharp vertical suckout more than 5° above the tweeter axis", "Owner record rests on three What's Best Forum members; break-in reports run from short to past 600 hours"]
 pull: "Stereophile's lab: the S5 2024 \"offers superb measured performance\". An owner on Luxman M10X amplifiers: \"a scary capable speaker\"."
 sources: [{"label": "What's Best Forum: Magico S5 2024 in the house, owner thread", "url": "https://whatsbestforum.com/threads/magico-s5-2024-in-the-house.39878/page-2"}, {"label": "What's Best Forum: Magico S5 2024 in the wild, owner thread", "url": "https://whatsbestforum.com/threads/magico-s5-2024-in-the-wild.39707"}, {"label": "Stereophile: Magico S5 2024 review (John Atkinson, 2025)", "url": "https://www.stereophile.com/content/magico-s5-2024-loudspeaker"}, {"label": "Stereophile: Magico S5 2024 measurements (2025)", "url": "https://www.stereophile.com/content/magico-s5-2024-loudspeaker-measurements"}, {"label": "The Absolute Sound: Magico S5 2024 first listen and factory tour (2024)", "url": "https://www.theabsolutesound.com/?p=56615"}, {"label": "Audiogon: S5 Mk I and monoblock amp incompatibility thread (2026, earlier model)", "url": "https://forum.audiogon.com/discussions/magico-s5-s-and-monoblock-amp-incompatibility-issue"}, {"label": "Stereophile: Products of 2025, Joint Overall Products of the Year", "url": "https://stereophile.com/content/stereophiles-products-2025-joint-overall-products-year"}]
 image: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite", "credit": "Magico"}
 thumb: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite"}
+pen: "The Bench"
+layout: "split"
 ---
 
-Stereophile has given the Magico S5 (2024) two verdicts that sound like a contradiction. Magico specifies 88 dB and a nominal 4 ohms. John Atkinson's lab, in July 2025, estimated 86.5 dB(B) at 2.83 V, found an impedance minimum of 2.69 ohms between 270 Hz and 285 Hz, and traced an EPDR, the resistance an amplifier effectively sees, down to 1.03 ohms at 42 Hz. Atkinson still concluded that the S5 "offers superb measured performance", and the magazine later named it joint Overall Product of the Year 2025, level with the dCS Varèse DAC.
+One ohm and three hundredths. That is the equivalent peak dissipation resistance, the load an amplifier effectively has to drive, which John Atkinson measured for the Magico S5 (2024) at 42 Hz in Stereophile's July 2025 lab report. Magico's own figure is a nominal 4 ohms. Atkinson's conclusion, after the same measurements, was that the S5 "offers superb measured performance".
 
-Both verdicts hold, and the owners on What's Best Forum have built their systems around the gap between them. One owner, running two Luxman M900u power amplifiers, writes that the M900u and M10X can handle loads as low as 1 ohm. Another, on bridged WestminsterLab Rei monoblocks, judges the extra power essential with the S5. The record does not ask whether this speaker is refined. It asks what the S5 demands of everything upstream.
+Both statements are true, and the gap between them is the most useful thing a buyer can know about this speaker. Superb, here, describes what the S5 does to air: a smooth response, a silent enclosure, two cabinets matched to within half a decibel. The 1.03-ohm figure describes what it does to an amplifier. Stereophile later named the S5 joint Overall Product of the Year 2025, level with the dCS Varèse DAC, which settles the first point and says nothing about the second.
 
-The price raises the stakes. Tom Martin of The Absolute Sound, hearing the S5 at Magico's headquarters in September 2024, gave $74,500 a pair in soft-touch finish and $83,000 in gloss; Stereophile's 2025 US reference is $82,000 in Softec and $91,300 in High Gloss. At that price, owners compare it with the M6. The Luxman M900u owner concedes that the M6 leads in detail retrieval, imaging and scale, but calls the difference extra margin rather than a change in character; another member replies that the difference in price is huge.
+The sensitivity follows the same pattern. Magico specifies 88 dB; Stereophile estimated 86.5 dB(B) at 2.83 V and 1 m. A 1.5 dB shortfall sounds trivial until it is converted: reaching the same level takes about 41 per cent more amplifier power.
 
-The record is thinner than two long threads suggest. Most first-hand reports come from three owners, all using costly electronics that can deliver high current: a small, enthusiastic sample. Even the honours arrived tangled. In November 2025 the Luxman M900u owner posted that the S5 had won Stereophile's loudspeaker of the year, yet the snippet they embedded lists it among the finalists; Stereophile's own awards page settles it, saying the Magico won its category and then tied for the overall title.
+The owners appear to have done the arithmetic without being told. The three What's Best Forum members who write most about their pairs run two Luxman M900u amplifiers, two Luxman M10X, and bridged WestminsterLab Rei monoblocks. The M900u owner states that the M900u and M10X will drive loads down to 1 ohm; the WestminsterLab owner calls the extra power essential.
+
+The reference prices make the question expensive. Tom Martin of The Absolute Sound gave $74,500 a pair in soft-touch finish and $83,000 in gloss when he heard the S5 at Magico's headquarters in September 2024; Stereophile's 2025 US reference is $82,000 in Softec and $91,300 in High Gloss. Each speaker weighs 262 lb.
+
+At that money, owners measure it against the M6, a comparison no bench can settle. The M900u owner concedes the M6 leads in detail, imaging and scale but calls the gap margin rather than character; another member answers that the price gap is huge.
 
 <!-- cut -->
 
-## The rooms and systems
+## The load is harder than the badge
 
-The Luxman M900u owner's S5s arrived in December 2024, replacing a pair of S3 2023; before those, this owner had an S3 Mk2 and an S2 2023. The system: a Luxman C900u preamplifier, the two M900u amplifiers, a Wadax Studio Player, an Antipodes Oladra server and a Brinkmann Balance turntable with a Miyajima Madeka cartridge, on Shunyata Everest power. The owner puts the room at closer to 55 m² in practice, with the speakers 1.2 m from the rear wall and 0.8 m from the side walls, the seat a little over 3 m away.
+The 42 Hz dip is the headline, but it is not alone. The EPDR also falls to 1.81 ohms at 406 Hz, stays below 2 ohms from 6.9 kHz to 20 kHz, and reaches 1.05 ohms at 20.6 kHz. A load that is nearly 1 ohm at both ends of the band asks two different things of an amplifier: current in the bass and stability in the treble.
 
-The WestminsterLab owner replaced a Magico A5, which now serves in a home theatre, and runs a WestminsterLab Quest preamplifier, the Rei monoblocks, a Wadax Studio Player and an Ars Machinae M1 turntable. The tweeters sit about 117.6 in apart, the baffles 43 in from the rear wall, the seat about 140.5 in away, with PSI AVAA C20 bass traps and tube traps. The third owner drives the pair from two Luxman M10X amplifiers with an Aries Cerat preamplifier and a Grimm MU1, in a basement room, with the speakers set up along the long wall.
+| Measure | Magico specifies | Stereophile measured (2025) |
+|---|---|---|
+| Sensitivity | 88 dB | 86.5 dB(B)/2.83 V/1 m, estimated |
+| Impedance | 4 Ω nominal | 2.69 Ω minimum, 270–285 Hz |
+| EPDR | – | 1.03 Ω at 42 Hz; 1.05 Ω at 20.6 kHz |
+| Pair matching | – | ±0.5 dB, 500 Hz–20 kHz |
+| Woofer tuning | sealed | near 27 Hz |
 
-Stereophile's pair ran on Parasound JCA100 Tribute monoblocks with an MBL N31 CD player and DAC fed by a Roon Nucleus+, the baffles 86 in from the rear wall. Magico's CTO, Yair Tammam, measured each speaker's in-room response remotely from Israel and signed off on the placement, a level of factory help no buyer should assume.
+The treble figure matters because of what happens when stability fails. An Audiogon thread from December 2026 describes blown fuses and fried tweeters with SP Audio Gassei Ultima 2800 mkIII monoblocks; posters suspected ultrasonic oscillation in the amplifiers. Its owner describes the speakers as the S5 Mk I, so it proves nothing about the 2024 model. It shows what an unstable amplifier can do to a Magico tweeter, which is reason enough to ask.
 
-## Where owners agree
+Atkinson's own pairing is the corrective to amplifier snobbery. Parasound JCA100 Tribute monoblocks drove his pair, which suggests the requirement is current near 1 ohm, not the costliest name on the rack.
 
-The consensus is scale. At about 70 hours, the WestminsterLab owner heard more tonal density and scale than from the S3 2023, and later described the S3's tonal balance as top-down by comparison; by January 2025 the same owner reported bass with improved drive and tonal variety. The Luxman M900u owner reports higher volumes delivered effortlessly, bass that holds up at lower playback levels and a speaker that fills the room easily. The Luxman M10X owner sums it up: "the S5 2024 is a scary capable speaker".
+## The scale claims survive the arithmetic
 
-The press supports the claims of low coloration. Atkinson neither measured nor heard any enclosure resonance, where the 2017 S5 Mk II had shown two, at 436 Hz and 744 Hz. The measurements show a smooth on-axis response with a small excess between 9 kHz and 11 kHz, very even horizontal dispersion and pair matching within ±0.5 dB from 500 Hz to 20 kHz. In Atkinson's own listening room the S5 gave a large, stable soundstage and clean bass with weight but no boom, and it ranks among the finest-sounding loudspeakers to have played there.
+Owners make three claims, and each can be checked against the figures.
 
-Tom Martin, from a single factory session, heard very low coloration and convincing piano, and noted all-new drivers in a cabinet about 30 per cent larger than its predecessor's.
+### Scale over the S3
 
-## The caveats
+At about 70 hours, the WestminsterLab owner heard more tonal density and scale than from the S3 (2023), and later judged the smaller model top-down in tonal balance by comparison. By January 2025 the same owner reported bass with more drive and tonal variety. The M900u owner, who moved up from an S3 (2023) in December 2024, reports higher levels reached without effort and bass that holds up when the volume comes down.
 
-The load is the first caveat, and it is not confined to the bass. Stereophile's EPDR also falls to 1.81 ohms at 406 Hz and 1.05 ohms at 20.6 kHz, and stays below 2 ohms from 6.9 kHz to 20 kHz. A near-1-ohm load at the top of the band asks for an amplifier that stays stable into it, not merely one with headline watts.
+![A pair of Magico S3 (2023) loudspeakers in black, one seen from the front with its tweeter, midrange and two woofers, the other from the rear showing its curved enclosure and binding posts](../../assets/photos/magico-s3-2023-pair.jpg)
 
-An Audiogon thread from December 2026 shows the cost of instability, though on the earlier model: its owner describes the speakers as S5 Mk I. With SP Audio Gassei Ultima 2800 mkIII monoblocks, fuses blew and the tweeters were fried; posters suspected ultrasonic oscillation in the amplifiers. Nothing there involves the 2024 S5.
+*The Magico S3 (2023), the pair one owner replaced with the S5 and the yardstick another uses for its scale. Photo: Magico.*
 
-Break-in reports diverge. The Luxman M900u owner found it relatively short; the WestminsterLab owner heard restrained bass until about 450 hours and stopped tracking change only past 600. Demonstrations vary too: the WestminsterLab owner heard the S5 sound unacceptable once, at T.H.E. Show in Costa Mesa in June 2024, amplifier unnamed. A prospective buyer on the forum, not an owner, heard distortion at higher levels at the dealer Soundings and blamed Boulder 1151 amplifiers pushed past their comfort zone, with the room a possible factor.
+The bench supports the direction. Martin reports all-new drivers in a cabinet about 30 per cent larger than its predecessor's, and Stereophile measured the sealed woofers tuned near 27 Hz. A larger enclosure and a low tuning point: more bass is the expected result, not a placebo.
 
-Geometry and recordings matter. Stereophile found a sharp vertical suckout more than 5° above the tweeter axis, so seat height should be checked; Martin warns that the low coloration exposes weak recordings. Each speaker weighs 262 lb.
+### Room size
 
-## System synergy
+The M900u owner suggests rooms of 40 to 80 m² and says the pair fills a room of about 55 m² in practice, placed 1.2 m from the rear wall and 0.8 m from the side walls with the seat a little over 3 m away. The WestminsterLab owner's tweeters sit about 117.6 in apart, the baffles 43 in from the rear wall, with PSI AVAA C20 bass traps added. Both rooms are large, and both are driven by high-current amplifiers. With 86.5 dB(B) of sensitivity, that is consistent with the claims.
 
-The Luxman M900u owner recommends rooms of 40 to 80 m²; Martin suggests the [S3 (2023)](/loudspeakers/magico-s3-2023/) may offer similar low coloration in smaller spaces. Reveal's [S5 (2024) profile](/loudspeakers/magico-s5-2024/) sets out the published design.
+### Capability
 
-The documented pairings are high-current solid state: two Luxman M900u, two M10X, bridged WestminsterLab Rei. The WestminsterLab owner hopes Soundings will try a Boulder 1162 in place of the 1151s. Atkinson's results with Parasound JCA100 Tribute monoblocks show the amplifier need not be the costliest, provided it delivers current near 1 ohm.
+The owner on two Luxman M10X, in a basement room with the speakers on the long wall, offered the plainest verdict.
 
-Avoid low-powered valve amplifiers, which on these EPDR figures will struggle, and any design of uncertain high-frequency stability. Budget for room treatment, as the WestminsterLab owner did. Buyers drawn towards the M6 might, as the Luxman M900u owner advises, weigh the gap in price or wait for the new S7.
+> "the S5 2024 is a scary capable speaker"
+>
+> — a What's Best Forum owner, on Luxman M10X amplifiers
+
+## The enclosure is quieter than the 2017 model
+
+Here the numbers lead the owners. Atkinson measured no cabinet resonance at all, where the 2017 S5 Mk II had shown two, at 436 Hz and 744 Hz. On axis the response is smooth apart from a small excess between 9 kHz and 11 kHz, horizontal dispersion is very even, and the pair matched within ±0.5 dB from 500 Hz to 20 kHz.
+
+Two listening reports agree with the lab. Atkinson heard a large, stable soundstage and clean bass with weight but no boom; Martin, from one factory session, heard very low coloration and convincing piano. Martin adds the cost of that neutrality: weak recordings are exposed.
+
+One measurement cuts the other way. Stereophile found a sharp vertical suckout more than 5° above the tweeter axis, so seat height is part of the installation, not an afterthought.
+
+## Three owners are a small sample
+
+The sample is three What's Best Forum members, all with costly electronics. Their reports agree on scale, which is encouraging, and disagree on break-in, which is not: the M900u owner found it relatively short; the WestminsterLab owner heard restrained bass until about 450 hours and stopped tracking change only past 600.
+
+Demonstrations are less consistent still. The WestminsterLab owner heard the S5 sound unacceptable once, at T.H.E. Show in Costa Mesa in June 2024, amplifier unnamed. A prospective buyer, not an owner, heard distortion at higher levels at the dealer Soundings and blamed Boulder 1151 amplifiers pushed past their comfort, with the room a possible factor. Neither report has a measurement attached.
+
+Even the award arrived garbled. In November 2025 the M900u owner announced that the S5 had won Stereophile's loudspeaker of the year while embedding a snippet that listed it among the finalists. Stereophile's awards page settles it: category win, then a tie for the overall title.
+
+Reveal's [S5 (2024) profile](/loudspeakers/magico-s5-2024/) sets out the published design, and Martin suggests the [S3 (2023)](/loudspeakers/magico-s3-2023/) may offer similar low coloration in smaller rooms.
+
+## What the numbers do not tell you
+
+They do not tell you how Stereophile's placement was reached: Magico's CTO, Yair Tammam, measured each speaker in Atkinson's room remotely from Israel and approved the positions, a service no buyer should assume. They do not tell you which of the two break-in accounts your pair will follow, or whether a valve amplifier of modest power could cope; on these EPDR figures it is unlikely. And they cannot say how the S5 behaves below 40 m², the bottom of the M900u owner's range; Martin's pointer to the S3 for smaller spaces is the only guidance on record.
