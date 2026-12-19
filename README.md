@@ -21,4 +21,4 @@ Needs one repository secret: `CLOUDFLARE_API_TOKEN` (Cloudflare API token with A
 
 ## Daily edition
 
-Every morning GitHub Actions gathers news, has Claude write one piece per category, runs the editorial board review, translates with DeepSeek, checks form and layout per language, and opens a pull request (`daily-edition.yml`, ~05:00 Vietnam time). `publish.yml` merges approved editions at 09:00 and deploys; `weekly-report.yml` posts a traffic and affiliate report every Monday. Setup and runbook (Vietnamese): [docs/DAILY.md](docs/DAILY.md).
+Every morning GitHub Actions gathers owner reports from forums worldwide, has Claude write five candidate pieces under Rule no. 1 (docs/editorial/QUY-TAC-SO-1.md), runs the language, sameness and editorial checks, and opens a pull request for the owner; two or more pieces go live each morning (`daily-edition.yml`, ~05:00 Vietnam time). `publish.yml` merges approved editions at 09:00 and deploys; `weekly-report.yml` posts a traffic and affiliate report every Monday. Setup and runbook (Vietnamese): [docs/DAILY.md](docs/DAILY.md).

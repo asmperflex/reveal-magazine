@@ -4,10 +4,10 @@ import { Image } from 'astro:assets';
 import { MAIN, TAGLINE, pic, url, tierFirst, tr, LANG } from '../lib';
 interface Props { cat?: string; masthead?: boolean }
 const { cat, masthead = true } = Astro.props;
-// Six of the latest pieces, shown as a little stack of photographs: "[photos] every morning"
+// The latest pieces, shown as a little stack of six photographs: "2+ pieces every morning" (the owner's wording, 2026-12-19)
 const six = (await getCollection('articles', (e) => !!pic(e.data))).sort(tierFirst).slice(0, 6);
 ---
-<div class="util"><div class="wrap"><span id="today">{tr('Daily edition')}</span><span class="hide six" tabindex="0" aria-label={tr('Six new pieces every morning')}><span class="orb" aria-hidden="true"><b>6</b></span><em>{tr('pieces')}</em><a class="em" href="/daily/">{tr('every morning')}</a><span class="pics">{six.map((e) => <a href={url(e)} title={e.data.title}><Image src={pic(e.data).src} alt={e.data.title} width={96} height={96} format="webp" quality={70} /></a>)}</span></span><div class="end"><a class="hide" href="/#method">{tr('How we work')}</a><a href="/daily/">{tr('Daily')}</a></div></div></div>
+<div class="util"><div class="wrap"><span id="today">{tr('Daily edition')}</span><span class="hide six" tabindex="0" aria-label={tr('Two or more new pieces every morning')}><span class="orb" aria-hidden="true"><b>2+</b></span><em>{tr('pieces')}</em><a class="em" href="/daily/">{tr('every morning')}</a><span class="pics">{six.map((e) => <a href={url(e)} title={e.data.title}><Image src={pic(e.data).src} alt={e.data.title} width={96} height={96} format="webp" quality={70} /></a>)}</span></span><div class="end"><a class="hide" href="/#method">{tr('How we work')}</a><a href="/daily/">{tr('Daily')}</a></div></div></div>
 {masthead ? (
   <div class="mast wrap" id="mast"><a class="wm" href="/" aria-label={tr('Reveal, home')}>REVEAL</a><span class="tag">{TAGLINE}</span></div>
 ) : (
