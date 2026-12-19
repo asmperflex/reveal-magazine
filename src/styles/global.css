@@ -580,3 +580,9 @@ h1,h2{text-wrap:balance}
 @media(min-width:980px){.lay-split .ahead h1{font-size:clamp(36px,3.6vw,54px)}}
 .by .pen+span{display:none}.by .pen{margin-right:10px}
 .lay-split .ahead .disc{margin-left:0;margin-right:0;text-align:left}
+.smap .smcols{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px 48px;margin-top:28px}
+.smap h2{font-size:22px;margin:30px 0 10px}.smap h2 a{text-decoration:none;color:inherit}.smap h2 small{font-family:var(--sans,inherit);font-size:13px;color:var(--mute);font-weight:500}
+.smap ul{list-style:none;padding:0;margin:0}.smap li{padding:5px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.45}
+.smap li a{color:var(--ink);text-decoration:none}.smap li a:hover{text-decoration:underline}.smap li.sub{padding-left:16px;font-size:13.5px}
+.smap .k{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-top:2px}
+.smap > .meta{margin-top:16px}

@@ -7,6 +7,6 @@ export default defineConfig({
   site: process.env.REVEAL_LANG === 'vi' ? 'https://vi.reveal-magazine.pages.dev' : 'https://reveal-magazine.pages.dev',
   outDir: process.env.REVEAL_LANG === 'vi' ? './dist-vi' : './dist',
   trailingSlash: 'always',
-  integrations: [sitemap()],
+  integrations: [sitemap({ xslURL: '/sitemap.xsl' })],
   build: { inlineStylesheets: 'always' },
 });
