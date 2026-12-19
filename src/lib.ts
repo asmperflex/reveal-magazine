@@ -3,7 +3,7 @@ import { tr, LOCALE } from './i18n';
 export { tr, LANG } from './i18n';
 export const SITE_NAME = 'Reveal';
 export const TAGLINE = tr('Hi-End & Ultra Hi-End Magazine');
-// main: shown in the navigation and on the home page. Headphones stay a minor section (footer and search only).
+// main: shown in the navigation and on the home page. Headphones were dropped as a section (2026-12-19).
 export const CATS = {
   loudspeakers: { name: tr('Loudspeakers'), art: 'spk', main: true, dek: tr('The last link in the chain, and the first thing you see. Floorstanders and stand-mounts that turn a room into a concert hall.') },
   amplification: { name: tr('Amplification'), art: 'amp', main: true, dek: tr('Power with poise. Preamplifiers, power amplifiers and integrateds that grip a loudspeaker and never let go.') },
@@ -11,7 +11,6 @@ export const CATS = {
   analogue: { name: tr('Analogue'), art: 'tt', main: true, dek: tr('Turntables, tonearms, cartridges and phono stages: the slow, tactile ritual of the groove.') },
   cables: { name: tr('Cables'), art: 'cbl', main: true, dek: tr('Interconnects, speaker cables and power cords: the most debated metres in high-end audio, weighed honestly.') },
   rooms: { name: tr('Rooms & power'), art: 'room', main: true, dek: tr('Acoustics, power and support: the invisible components every great system stands upon.') },
-  headphones: { name: tr('Headphones'), art: 'hp', main: false, dek: tr('A private listening room. Occasional notes on flagship headphones for the hours when the main system must rest.') },
 } as const;
 export type Cat = keyof typeof CATS;
 export const MAIN = Object.entries(CATS).filter(([, c]) => c.main) as [Cat, (typeof CATS)[Cat]][];

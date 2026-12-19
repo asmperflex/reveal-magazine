@@ -17,7 +17,7 @@ const articles = defineCollection({
     title: z.string(),
     seoTitle: z.string().optional(),
     kind: z.enum(['review', 'profile', 'compare', 'essay', 'philosophy', 'segment']),
-    category: z.enum(['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones']),
+    category: z.enum(['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms']),
     tier: z.enum(['ultra', 'high']).default('high'),
     stage: z.enum(['studio', 'graphite', 'rose']).default('studio'),
     award: z.string().optional(),

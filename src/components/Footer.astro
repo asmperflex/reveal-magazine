@@ -8,13 +8,14 @@ import Glyph from './Glyph.astro';
     <div class="cols">
       <div><a class="wm" href="/">REVEAL</a><p style="margin:10px 0 14px">{TAGLINE}</p><p style="max-width:42ch">{tr('An impartial journal of high-end audio. We distil published reviews and the long experience of owners into one honest verdict.')}</p>
         <div class="follow"><h4>{tr('Follow Reveal')}</h4><div>
-          {site.social.map((s) => s.url ? <a href={s.url} rel="noopener me" aria-label={s.name} title={s.name}><Glyph id={s.id} size={20} /></a> : <span class="soon" aria-label={`${s.name}, ${tr('coming soon')}`} title={`${s.name}: ${tr('coming soon')}`}><Glyph id={s.id} size={20} /></span>)}
+          {/* Only live accounts are shown: an icon that leads nowhere reads as a dead link. */}
+          {site.social.filter((s) => s.url).map((s) => <a href={s.url} rel="noopener me" aria-label={s.name} title={s.name}><Glyph id={s.id} size={20} /></a>)}
           <a href="/rss.xml" aria-label={tr('RSS feed')} title={tr('RSS feed')}><Glyph id="rss" size={20} /></a>
         </div></div>
       </div>
       <div><h4>{tr('Sections')}</h4>{Object.entries(CATS).map(([k, c]) => <a href={`/${k}/`}>{c.name}</a>)}</div>
       <div><h4>{tr('The journal')}</h4><a href="/daily/">{tr('The archive')}</a><a href="/compare/">{tr('Compare components')}</a><a href="/brands/">{tr('Brands & philosophies')}</a><a href="/#method">{tr('How we work')}</a><a href="/search/">{tr('Search')}</a><a href="/rss.xml">{tr('RSS feed')}</a><a href="/sitemap-index.xml">{tr('Sitemap')}</a><a href="/legal/">{tr('Legal notice')}</a></div>
     </div>
-    <p class="legal">© {new Date().getFullYear()} Reveal. <a href="/legal/">{tr('Legal notice')}</a>. {tr('For reference only. Specifications, prices, measurements, ratings, owner reports and assessments published by Reveal are reference information for readers, not professional advice, and carry no warranty of accuracy or completeness. For official information, consult the manufacturer’s own documentation or an authorised dealer. All prices are reference prices. Product names, photographs and trademarks belong to their owners and are credited where shown.')}</p>
+    <p class="legal">© {new Date().getFullYear()} Reveal. {tr('For reference only. Specifications, prices, measurements, ratings, owner reports and assessments published by Reveal are reference information for readers, not professional advice, and carry no warranty of accuracy or completeness. For official information, consult the manufacturer’s own documentation or an authorised dealer. All prices are reference prices. Product names, photographs and trademarks belong to their owners and are credited where shown.')}</p>
   </div>
 </footer>

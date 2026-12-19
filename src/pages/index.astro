@@ -113,15 +113,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
     </div>
   </section>
 
-  <section class="band rose" id="subscribe">
-    <div class="wrap news">
-      <div><span class="kick">{tr('The morning listen')}</span><h2>{tr('One beautiful email, each morning')}</h2><p style="margin-top:14px;color:var(--mute)">{tr('The day’s pieces, before your first coffee. No noise, ever.')}</p></div>
-      <div>
-        <form id="nf" novalidate><label for="em">{tr('Email address')}</label><input id="em" type="email" placeholder="you@example.com" autocomplete="email"><button class="btn" type="submit">{tr('Subscribe')}</button></form>
-        <p id="ok" role="status"></p>
-      </div>
-    </div>
-  </section>
+  {/* The morning-email band returns when a mailing service is connected (see docs/editorial: email gate). */}
 </Base>
 <script>
   const T = new Proxy((window as any).__T || {}, { get: (o, k: string) => o[k] ?? k });
@@ -130,9 +122,4 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
   document.getElementById('rp')!.addEventListener('click', () => step(-1));
   document.getElementById('rn')!.addEventListener('click', () => step(1));
   rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
-  document.getElementById('nf')!.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const v = (document.getElementById('em') as HTMLInputElement).value.trim();
-    document.getElementById('ok')!.textContent = /^\S+@\S+\.\S+$/.test(v) ? T['Thank you. Your first morning listen arrives tomorrow. (Preview: the mailing service is not connected yet.)'] : T['Please enter a valid email address.'];
-  });
 </script>

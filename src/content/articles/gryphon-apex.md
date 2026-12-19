@@ -14,9 +14,11 @@ updated: "2026-12-18"
 readMinutes: 2
 type: "Power amplifier"
 typeNote: "dual-mono stereo, selectable class A bias"
+price: "$103,500 (US, 2023)"
+priceUsd: 103500
 specs: [["Power, stereo", "210 W / 8 Ω, 420 W / 4 Ω, 800 W / 2 Ω, 1,490 W / 1 Ω per channel"], ["Output devices", "32 high-current bipolar transistors per channel"], ["Bias modes", "Low; Medium (first 100 W in class A); High (fully class A)"], ["Power supply", "2 kVA toroidal transformers; 1,040,000 µF of capacitance"], ["Circuit", "zero global feedback, JFET input buffers, DC-servo coupling"], ["Weight", "445 lb (about 202 kg); nearly 500 lb packed"], ["Mains", "dedicated 20 A circuit recommended"]]
 specSource: "From Stereophile’s review (Michael Fremer, August 2022)."
-sources: [{"label": "Stereophile: Gryphon Apex Stereo review (2022)", "url": "https://www.stereophile.com/content/gryphon-apex-stereo-power-amplifier"}]
+sources: [{"label": "Stereophile: Gryphon Apex Stereo review (2022)", "url": "https://www.stereophile.com/content/gryphon-apex-stereo-power-amplifier"}, {"label": "Stereophile: Recommended Components 2023, power amplifiers", "url": "https://stereophile.com/content/recommended-components-2023-edition-two-channel-power-amplifiers"}]
 image: {"src": "../../assets/photos/gryphon-apex-stereo.jpg", "alt": "Gryphon Apex Stereo amplifier in black, triangular glass display panel, ribbed heatsinks and spiked base", "fit": "contain", "tone": "graphite", "credit": "Gryphon Audio Designs, via Stereophile"}
 ---
 

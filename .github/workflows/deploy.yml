@@ -60,6 +60,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: site
+          # one uploaded path is stored without its folder name, so put it back under dist/
+          path: dist
       - name: Check token secret
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
