@@ -1,0 +1,98 @@
+name: Publish approved pieces (rule no. 1)
+
+# Cheetah approves on his phone by ticking boxes in the daily / monthly pull request (see docs/DAILY.md).
+#  - When he ticks "Đăng ngay" (daily) or "Đồng ý đăng" (monthly), this runs at once (pull_request edited).
+#  - At 12:00 Vietnam time it runs for today's daily edition: ticked pieces go live; nothing ticked = only the
+#    editor-in-chief's single best piece; "không đăng" ticked = nothing. Monthly specials never publish without his ticks.
+# Chosen candidates move from src/content/drafts/ to src/content/articles/, the PR is squash-merged, the edition is tagged
+# (edition-YYYY-MM-DD) and deploy.yml runs on main (a merge by the workflow token does not trigger push workflows itself).
+
+on:
+  schedule:
+    - cron: '0 5 * * *'   # 12:00 Vietnam time = the approval deadline
+  pull_request:
+    types: [edited]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: 'Pull request number (empty = today''s daily edition at deadline rules)'
+        required: false
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  publish:
+    # Schedule OFF until REVEAL_DAILY_ENABLED = true. Ticks by the owner and manual runs always work.
+    if: >-
+      (github.event_name == 'pull_request' && github.event.sender.login == github.repository_owner &&
+       (startsWith(github.head_ref, 'daily/') || startsWith(github.head_ref, 'monthly/')) &&
+       contains(github.event.pull_request.body, '[x]')) ||
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && vars.REVEAL_DAILY_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Which pull request, and when
+        id: which
+        run: |
+          D=$(TZ=Asia/Ho_Chi_Minh date +%F)
+          if [ "${{ github.event_name }}" = pull_request ]; then
+            N=${{ github.event.pull_request.number }}; WHEN=now
+          elif [ -n "${{ inputs.pr }}" ]; then N=${{ inputs.pr }}; WHEN=now
+          else N=$(gh pr list -R "$GITHUB_REPOSITORY" --head "daily/$D" --state open --json number -q '.[0].number'); WHEN=deadline; fi
+          [ -z "$N" ] && { echo "No open edition pull request."; echo "n=" >> "$GITHUB_OUTPUT"; exit 0; }
+          B=$(gh pr view "$N" -R "$GITHUB_REPOSITORY" --json headRefName -q .headRefName)
+          KIND=daily; DATE=${B#daily/}
+          case "$B" in monthly/*) KIND=monthly; DATE="${B#monthly/}-01";; esac
+          gh pr view "$N" -R "$GITHUB_REPOSITORY" --json body -q .body > /tmp/body.md
+          { echo "n=$N"; echo "branch=$B"; echo "kind=$KIND"; echo "date=$DATE"; echo "when=$WHEN"; } >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.which.outputs.n != ''
+        with:
+          ref: ${{ steps.which.outputs.branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        if: steps.which.outputs.n != ''
+        with:
+          python-version: '3.12'
+      - name: Apply Cheetah's choice
+        if: steps.which.outputs.n != ''
+        id: pick
+        env:
+          REVEAL_DATE: ${{ steps.which.outputs.date }}
+        run: |
+          OUT=$(python3 tools/daily/publish.py "${{ steps.which.outputs.kind }}" /tmp/body.md "${{ steps.which.outputs.when }}")
+          echo "$OUT"; echo "$OUT" >> "$GITHUB_STEP_SUMMARY"
+          echo "action=$(echo "$OUT" | python3 -c 'import json,sys; print(json.load(sys.stdin)["action"])')" >> "$GITHUB_OUTPUT"
+          echo "why=$(echo "$OUT" | python3 -c 'import json,sys; print(json.load(sys.stdin)["why"])')" >> "$GITHUB_OUTPUT"
+      - name: Gate the chosen pieces
+        if: steps.pick.outputs.action == 'publish'
+        run: python3 tools/editorial_gate.py
+      - name: Merge, tag, deploy
+        if: steps.pick.outputs.action == 'publish'
+        run: |
+          N=${{ steps.which.outputs.n }}
+          git config user.name "Reveal editorial bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A src/content pipeline/editions && git commit -q -m "Đăng: ${{ steps.pick.outputs.why }}" && git push -q origin HEAD
+          sleep 5
+          gh pr merge "$N" --squash --delete-branch --subject "$(gh pr view "$N" --json title -q .title | sed 's/ (chờ duyệt)//')"
+          gh pr comment "$N" --body "Đã đăng: ${{ steps.pick.outputs.why }}."
+          git fetch -q origin main && git checkout -q origin/main
+          TAG="edition-${{ steps.which.outputs.date }}"; [ "${{ steps.which.outputs.kind }}" = monthly ] && TAG="special-${{ steps.which.outputs.date }}"
+          git rev-parse -q --verify "refs/tags/$TAG" >/dev/null && TAG="$TAG-$(date +%H%M)"
+          git tag "$TAG" && git push origin "$TAG"
+          gh workflow run deploy.yml --ref main
+      - name: Close without publishing
+        if: steps.pick.outputs.action == 'close'
+        run: |
+          gh pr comment "${{ steps.which.outputs.n }}" --body "Không đăng: ${{ steps.pick.outputs.why }}."
+          gh pr close "${{ steps.which.outputs.n }}" --delete-branch

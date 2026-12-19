@@ -1,0 +1,17 @@
+{
+ "_note": "Picture desk queue (approved by the owner 2026-12-19): credited photos from makers, web shops, dealers, magazines or forums that this container cannot download. .github/workflows/fetch-photos.yml downloads them into pipeline/photo-inbox/ for an editor to check before use.",
+ "photos": [
+  {"name": "soulution-717-audioassociation.jpg", "url": "https://static1.squarespace.com/static/6467dee921bef049d612f68f/64e6d6c157eb7f02671b9bd0/683f99ad454f973ae45793fe/1795474992516/soulution_717_power_amplifier+1.jpg?format=1500w", "credit": "Soulution, via The Audio Association"},
+  {"name": "soulution-717-pf-01.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/01-3.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-02.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/02-3.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-04.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/04-2.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-05.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/05-3.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-06.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/06-3.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-09.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/09-3.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-10.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/10-2.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-11.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/11-3.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-13.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/13-2.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-14.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/14-2.jpg", "credit": "Positive Feedback / High Fidelity"},
+  {"name": "soulution-717-pf-b.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/b-2.jpg", "credit": "Soulution, via Positive Feedback / High Fidelity"}
+ ]
+}

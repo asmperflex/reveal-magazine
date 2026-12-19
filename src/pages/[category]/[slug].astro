@@ -77,20 +77,21 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
   </section>
   </>
 ) : (
-  <article>
+  <article class={`lay-${d.layout}`}>
     <div class="wrap">
       <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href={`/${d.category}/`}>{c.name}</a> / {KIND[d.kind]}</div>
       <header class="ahead rise">
         <span class="kick">{KIND[d.kind]} · {c.name}{brand && <> · <a href={`/brands/${brand.id}/`} style="text-decoration:none">{brand.data.name}</a></>}</span>
         <h1>{d.title}</h1>
         <p class="dek">{d.dek}</p>
-        <div class="by">{d.ai ? <b>{tr('Written by Reveal AI · edited by the panel')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span>{upd && <><span>·</span><span>{tr('Updated')} <time datetime={upd.toISOString().slice(0, 10)}>{fmtDate(upd)}</time></span></>}<span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
+        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Reveal AI pen · edited by the panel')}</i></b> : d.ai ? <b>{tr('Written by Reveal AI · edited by the panel')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span>{upd && <><span>·</span><span>{tr('Updated')} <time datetime={upd.toISOString().slice(0, 10)}>{fmtDate(upd)}</time></span></>}<span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
         <p class="disc">{tr('For reference only. Specifications, prices and assessments come from manufacturers, the press and owner reports; for official information consult the manufacturer’s documentation. All prices are reference prices.')} <a href="/legal/">{tr('Read the legal notice')}</a></p>
         <Share href={canonical} title={d.title} />
       </header>
+      {d.layout === 'split' && <Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage split-stage" seal={d.award} eager credit sizes="(max-width: 980px) 100vw, 760px" widths={[640, 960, 1400]} {...plate(d)} />}
     </div>
-    <div class="wrap"><Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage" seal={d.award} eager credit sizes="(max-width: 1400px) 100vw, 1400px" widths={[640, 960, 1400, 1900]} {...plate(d)} /></div>
-    {(d.kind === 'review' || d.kind === 'profile') && (
+    {d.layout !== 'split' && <div class="wrap"><Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage" seal={d.award} eager credit sizes="(max-width: 1400px) 100vw, 1400px" widths={[640, 960, 1400, 1900]} {...plate(d)} /></div>}
+    {(d.kind === 'review' || d.kind === 'profile') && d.layout !== 'essay' && (
       <div class="wrap">
         <div class="facts">
           {d.score && <div class="score"><div class="ring"><svg viewBox="0 0 96 96" width="92" height="92" aria-hidden="true"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--line)" stroke-width="5"/><circle class="v" data-score={d.score} cx="48" cy="48" r="42" fill="none" stroke="var(--rose)" stroke-width="5" stroke-linecap="round"/></svg><b aria-label={`${tr('Consensus rating')} ${d.score} / 5`}>{d.score}</b></div><div><small>{tr('Consensus rating')}</small><b>{d.scoreLabel}</b></div></div>}
