@@ -31,7 +31,7 @@ cover: {"src": "../../assets/photos/magico-m9-cover.png", "alt": "Magico M9 loud
 thumb: {"src": "../../assets/photos/magico-m9-side.jpg", "alt": "The Magico M9 seen from the side", "fit": "cover", "tone": "graphite"}
 ---
 
-Few people who write about the Magico M9 have heard it outside Hayward, California, and that is the first fact to hold on to. At $750,000 a pair on its June 2020 launch, and an expected £840,000 including VAT in the UK according to What Hi-Fi?, it is a loudspeaker that almost no dealer keeps on the floor. One What's Best Forum member who has owned earlier Magicos wrote that his local dealer would not carry the M9 and that the larger models "can't really be heard at the dealer". Another observed that a home audition is "much more difficult if not impossible" with a speaker of this kind.
+Few people who write about the Magico M9 have heard it outside Hayward, California, and that is the first fact to hold on to. At $750,000 a pair on its June 2020 launch, and an expected £840,000 including VAT in the UK according to What Hi-Fi?, it is a loudspeaker that almost no dealer keeps on the floor. One What's Best Forum member who has owned earlier Magicos wrote that his local dealer would not carry the M9 and that the larger models cannot really be heard at a dealer. Another observed that a home audition is far harder, if not impossible, with a speaker of this kind.
 
 So the paradox is plain. The most widely quoted verdict on the M9 comes from Robert Harley of The Absolute Sound, who called it the best-sounding loudspeaker he had heard, yet he heard it in Magico's own factory room, recently re-treated for a flatter low-frequency response, with two Magico Titan subwoofers at $32,000 each added because, he wrote, the room rather than the speaker needed them. The owners who post afterwards have bought into a system of four amplifier channels, an outboard crossover and half a tonne per side, largely on the strength of a demonstration they could not repeat at home before signing.
 
@@ -41,9 +41,9 @@ The more contested owner opinion is not about price at all. One What's Best Foru
 
 ## Twenty-foot ceilings and bolted modules
 
-The reported installations are large and, in every case read, purpose-built. On What's Best Forum one member showed a friend's M9 system, driven by four MSB M500 monoblocks under ceilings of about 20 feet, with an 80-inch screen above the speakers. The same poster called the M9s "the long pole in the tent" of that project and added that "we still have a lot of things to address", a candid note about how long such rooms take to settle.
+The reported installations are large and, in every case read, purpose-built. On What's Best Forum one member showed a friend's M9 system, driven by four MSB M500 monoblocks under ceilings of about 20 feet, with an 80-inch screen above the speakers. The same poster called the M9s "the long pole in the tent" of that project and added that a good deal remained to be addressed, a candid note about how long such rooms take to settle.
 
-Another forum thread follows a visit to an owner in Southlake, Texas, whose room, the former Rhapsody Dallas listening space, sits behind the VYGER turntable and Pilium equipment named in the thread title. The posts there are mostly an argument about whether video clips of such systems mean anything; one member wrote that the footage "could mislead some naive people". Members also point readers to auditions in Hayward and Dallas, which in practice are the two places most prospective buyers hear the speaker.
+Another forum thread follows a visit to an owner in Southlake, Texas, whose room, the former Rhapsody Dallas listening space, sits behind the VYGER turntable and Pilium equipment named in the thread title. The posts there are mostly an argument about whether video clips of such systems mean anything; one member wrote that the footage could mislead naive viewers. Members also point readers to auditions in Hayward and Dallas, which in practice are the two places most prospective buyers hear the speaker.
 
 The mechanics shape every room. Each M9 ships in two modules joined by two heavy bolts reached through the terminal panel. The Magico MXO crossover, an analogue active two-way unit at 120 Hz with 24 dB per octave Linkwitz-Riley slopes and 0.5 dB step attenuators, weighs 18 kg and has its own 27 kg power supply. A pair needs two stereo or four mono amplifiers, as both Magico and What Hi-Fi? state.
 
@@ -53,7 +53,7 @@ The word that recurs is refinement. The former XVX owner tied it to construction
 
 Listeners who have compared it with other flagships are emphatic. A What's Best Forum member who heard the M9 at the Magico showroom and the Wilson WAMM in a dealer room called the M9 "another level completely". A poster who visited Hayward wrote of being "very impressed" and of planning a short video from the session.
 
-The MXO also earns praise from forum members as a tool rather than an accessory: its adjustable bass level lets owners blend subwoofers "way down under 20Hz". The published response already reaches 18 Hz, so this is fine-tuning a room, not rescuing a speaker.
+The MXO also earns praise from forum members as a tool rather than an accessory: its adjustable bass level lets owners blend subwoofers well below 20Hz. The published response already reaches 18 Hz, so this is fine-tuning a room, not rescuing a speaker.
 
 ## Half a tonne of complications
 

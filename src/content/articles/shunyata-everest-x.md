@@ -33,7 +33,7 @@ Shunyata Research launched Everest-X in June 2025 at $15,000, as the successor t
 
 The forums fill part of the gap, though not all of it, and in doing so they raise a second question. The most detailed account of Everest-X on AudioShark, describing a front end, monoblocks and a step-by-step progression through Shunyata’s range, comes from a member in Boca Raton who discloses being a dealer, and a matching account of the same system appears on What’s Best Forum. A second enthusiastic voice in the same What’s Best Forum thread also appears to be a dealer. Their reports may be accurate. They are not independent.
 
-The sceptics are present too. In the What’s Best Forum thread one member writes, “Without an A B X compare, we’re all just giving our subjective opinions,” and another calls much of the reported break-in “confirmation bias”. Neither has published a comparison either.
+The sceptics are present too. In the What’s Best Forum thread one member writes that without an ABX comparison every view posted is subjective opinion, and another calls much of the reported break-in “confirmation bias”. Neither has published a comparison either.
 
 What Shunyata does publish is specific. The tower carries eight NEMA 5-20R outlets in six isolation zones, a 30 A continuous rating in the US and 16 A elsewhere, and claims more than 50 dB of noise reduction from input to output between 100 kHz and 30 MHz. The question is how much of that reaches the music.
 
@@ -45,15 +45,15 @@ The dealer system is the most complete. On AudioShark, the Boca Raton dealer run
 
 Independent owners give less detail. One AudioShark member runs a Denali 6000/S v2 for lesser components and moved the power feed for ML electrostatic loudspeakers from the Denali to an original Everest, hearing a clear gain in what the post calls a simple A/B, and planned to upgrade to the X. On What’s Best Forum, an original Everest owner who heard a big jump from that unit says they will upgrade too, and is waiting for Sigma X QR power cords for the amplifiers. An AudioShark staff member ordered a demonstration unit in June 2025.
 
-Shunyata’s own showcase is a studio. Its product page reports that at Woodland Studios in Nashville, David Rawlings and engineer Brent Bishop measured a reduction “just shy of 3 dBu in the higher frequency range” of their tape machine’s noise floor after moving the mastering chain onto Everest-X. That is a maker-published figure from a customer, not an independent test.
+Shunyata’s own showcase is a studio. Its product page reports that at Woodland Studios in Nashville, David Rawlings and engineer Brent Bishop measured a reduction of just under 3 dBu in the higher frequency range of their tape machine’s noise floor after moving the mastering chain onto Everest-X. That is a maker-published figure from a customer, not an independent test.
 
 ## A quieter floor, heard mostly in one system
 
-The shared observation is a quieter background, but much of the detail comes from the dealer system, posted on both forums. There the Denali-to-Everest-X change was “easy to hear right out of the box”, with most of it in the first four to five days; noise is described as lifting “away from the instruments”; and, with the Altaira-X added and EMM MTRX monoblocks in the chain, “I did not think that a 1000 watt SS amp can do this.”
+The shared observation is a quieter background, but much of the detail comes from the dealer system, posted on both forums. There the Denali-to-Everest-X change was easy to hear straight out of the box, with most of it in the first four to five days; noise is described as lifting away from the instruments; and, with the Altaira-X added and EMM MTRX monoblocks in the chain, “I did not think that a 1000 watt SS amp can do this.”
 
-The independent posts are shorter but point the same way. That AudioShark member’s move of the electrostatics from Denali to Everest was audible enough to prompt an upgrade plan, and the What’s Best Forum owner of an original Everest reports a large step from it. The second voice, apparently also a dealer, relays a client’s line from an installation, “like having the group in the room for real”, which is a dealer quoting a customer.
+The independent posts are shorter but point the same way. That AudioShark member’s move of the electrostatics from Denali to Everest was audible enough to prompt an upgrade plan, and the What’s Best Forum owner of an original Everest reports a large step from it. The second voice, apparently also a dealer, relays a client’s remark after an installation, that it was like having the group really there in the room, which is a dealer quoting a customer.
 
-The second point concerns the old complaint against conditioners. A What’s Best Forum member who does not yet own the X says other conditioners “lean out the sound”, while the Everest gives “more bass heft”: “not lean, not bright.” That matches the maker’s claim of dynamic delivery without compression, but it is one voice, and about the Everest family rather than the X alone.
+The second point concerns the old complaint against conditioners. A What’s Best Forum member who does not yet own the X says other conditioners thin out the sound, while the Everest gives “more bass heft” and is neither lean nor bright. That matches the maker’s claim of dynamic delivery without compression, but it is one voice, and about the Everest family rather than the X alone.
 
 Beyond that, agreement is narrow because the sample is small. No owner on the thread pages read reports a loss, and none reports a level-matched or measured comparison.
 
@@ -65,7 +65,7 @@ Current is the second. Outside North America the rating is 16 A continuous, and 
 
 The ecosystem is the third. Owners describe Everest-X alongside Sigma X cords, X-series grounding cables and Altaira-X, which an Australian AudioShark member priced at AU$18,000 and said had priced them out of the market. Break-in reports add time: one What’s Best Forum member gives two to three weeks for Shunyata power cords and about two months for Omega XLR cables.
 
-The upgrade, finally, is a factory return. AudioShark members expected it to cost roughly the $5,105 gap between the Everest 8000’s $9,895 list and the X; the staff member, asked whether dealers or the factory handle it, wrote “Not sure to be honest.”
+The upgrade, finally, is a factory return. AudioShark members expected it to cost roughly the $5,105 gap between the Everest 8000’s $9,895 list and the X; the staff member, asked whether dealers or the factory handle it, admitted to not being sure.
 
 ## Where it fits in a Shunyata system
 

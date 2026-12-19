@@ -28,9 +28,9 @@ sources: [{"label": "Audiogon forum: power amp for Focal Scala Utopia Evo (owner
 image: {"src": "../../assets/photos/focal-scala-utopia-evo-show.jpg", "alt": "A pair of Focal Scala Utopia Evo loudspeakers in Eben Blanc finish with Naim New Classic electronics", "fit": "cover", "tone": "studio", "credit": "Stereophile"}
 ---
 
-On paper the Focal Scala Utopia Evo is the friendly one: 92 dB sensitivity, an 8-ohm nominal impedance and a reputation for running on modest amplifiers. Owners on Audiogon tell a more demanding story. One drives a pair with two PS Audio BHK 250 stereo amplifiers in vertical bi-amp and advises "not less than 200 watts", because "you need power (current and voltage) to drive the large woofer". Moving up from a 100 W Benchmark, that owner "went from hearing the bass to feeling the bass".
+On paper the Focal Scala Utopia Evo is the friendly one: 92 dB sensitivity, an 8-ohm nominal impedance and a reputation for running on modest amplifiers. Owners on Audiogon tell a more demanding story. One drives a pair with two PS Audio BHK 250 stereo amplifiers in vertical bi-amp and advises at least 200 watts, because driving the large woofer takes power, current and voltage alike. Moving up from a 100 W Benchmark, that owner "went from hearing the bass to feeling the bass".
 
-The amplifier argument then turns contradictory. In the same November 2025 thread, the BHK owner said of Luxman: "would not recommend". A former owner ran the Scalas with a Luxman M-900u power amplifier and C-900u preamplifier and found them "very revealing/detailed but not harsh", adding that Focal itself had recommended Luxman. McIntosh fared worse: the BHK owner called it "a bit soft" and "a bit of a mismatch" for these speakers, and preferred Pass, while the former owner heard the Luxman as "richer/fuller" than McIntosh.
+The amplifier argument then turns contradictory. In the same November 2025 thread, the BHK owner advised against Luxman. A former owner ran the Scalas with a Luxman M-900u power amplifier and C-900u preamplifier and found them "very revealing/detailed but not harsh", adding that Focal itself had recommended Luxman. McIntosh fared worse: the BHK owner found it a little soft and something of a mismatch for these speakers, and preferred Pass, while the former owner heard the Luxman as richer and fuller than McIntosh.
 
 Behind the disagreement sits the tweeter. The 1.1-inch pure beryllium inverted dome is the part that owners most want to tame or to show off, and a third Audiogon poster called it a "hot beryllium tweeter" that needs a well-controlled bass to balance it. The other number buyers should know is the 3.2-ohm impedance minimum that sits behind the friendly 8-ohm rating. The question, then, is less whether the Scala is easy to drive than which kind of amplifier keeps that tweeter and the 10⅝-inch woofer below it in balance, and the owners who have tried are still arguing about the answer.
 
@@ -38,7 +38,7 @@ Behind the disagreement sits the tweeter. The 1.1-inch pure beryllium inverted d
 
 ## From a family room to a 12 ft listening room
 
-The owner who opened the Audiogon amplifier thread runs a Hifi Rose RS130 streamer, a Gustard R30 DAC and an Octave HP700SE valve preamplifier, with Neotech UP-OCC cabling throughout. With a budget of about $20,000, that owner shortlisted the Pass X350.8, Luxman M-10x, Simaudio Moon 861, McIntosh MC462 and Audia Flight Strumento No. 4 MkII, noting "I am unable to demo these options in my home environment". By the end of the thread the choice had narrowed to the Luxman M-10x or a Pass X260.8.
+The owner who opened the Audiogon amplifier thread runs a Hifi Rose RS130 streamer, a Gustard R30 DAC and an Octave HP700SE valve preamplifier, with Neotech UP-OCC cabling throughout. With a budget of about $20,000, that owner shortlisted the Pass X350.8, Luxman M-10x, Simaudio Moon 861, McIntosh MC462 and Audia Flight Strumento No. 4 MkII, noting that none of these options could be tried at home. By the end of the thread the choice had narrowed to the Luxman M-10x or a Pass X260.8.
 
 In an earlier Audiogon thread from August 2022, a Scala owner described a 20 × 20 ft family room with a 9 ft ceiling, open to a foyer and a living room, and two REL S510 subwoofers. That owner found the Scala "more than sufficient" for the space and reported "great benefit" after moving to a Hegel H30 amplifier.
 
@@ -46,7 +46,7 @@ SoundStage! Ultra's Aron Garrecht reviewed the speaker in April 2022 with Class�
 
 ## Detail that stops short of glare
 
-Detail without harshness is the common ground. The former Scala owner's "very revealing/detailed but not harsh" matches Garrecht's description of a "smoother, more liquid and relaxed" balance and a speaker that sounds "like a point source", with no driver calling attention to itself. Stereophile's show report described sound that was "clear, dynamic, and tonally balanced" and noted that the speakers "disappeared".
+Detail without harshness is the common ground. The former Scala owner's verdict, revealing and detailed yet never harsh, matches Garrecht's description of a smoother, more liquid and relaxed balance and a speaker that behaves like a point source, with no driver calling attention to itself. Stereophile's show report described clear, dynamic and tonally balanced sound and noted that the speakers disappeared.
 
 The construction gets credit from owners too. The family-room owner argued that most of the Utopia character comes from build and materials rather than driver layout, and judged the differences between the Scala V1, V2 and Evo small after hearing an Evo and a V1 side by side at a dealer. Each driver sits in its own enclosure: the 6.5-inch W-cone Power Flower midrange in a sealed box, the 10⅝-inch W-cone woofer in a larger one venting through a downward-firing port. The MDF cabinets carry internal braces up to an inch thick, and the driver angles are fixed to time-align at the listening seat.
 
@@ -56,7 +56,7 @@ Bass weight is the other agreement. Garrecht found it punchier and weightier tha
 
 The load is harder than the 8-ohm rating suggests. The published minimum is 3.2 ohms, and the owner reports favour high-current amplification of 200 W or more. A small valve amplifier is not the obvious match the old reputation implies.
 
-The tweeter needs the right partners. The BHK owner wrote that "the Be tweeters require the right electronics" and uses a valve input stage that "helps bring a bit of warmth". The former Scala owner found a Simaudio amplifier "somewhat fatiguing over time", and preferred the Luxman C-900u to an Audio Research 6SE, which "tends to mask differences between recordings".
+The tweeter needs the right partners. The BHK owner wrote that the beryllium tweeters demand the right electronics, and uses a valve input stage to bring in a little warmth. The former Scala owner found a Simaudio amplifier somewhat tiring over time, and preferred the Luxman C-900u to an Audio Research 6SE, judging that the 6SE tends to mask differences between recordings.
 
 Bass resolution and extension have limits. Garrecht found the Focal's bass less resolved and articulate than the Paradigm's, and on one track it rolled off the deepest notes sooner. Focal rates it at 27 Hz to 40 kHz ±3 dB; the family-room owner uses two subwoofers.
 

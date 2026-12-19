@@ -29,9 +29,9 @@ image: {"src": "../../assets/photos/wilson-xvx-front.jpg", "alt": "Wilson Audio 
 thumb: {"src": "../../assets/photos/wilson-xvx-gantry.jpg", "alt": "The sculpted gantry of the Chronosonic XVX, lit in blue", "fit": "cover", "tone": "graphite"}
 ---
 
-The most telling owner report on the Chronosonic XVX is not a rave. It comes from a What’s Best Forum member who has lived with a pair for about five years, installed in January 2020 by a Nashville dealer that, in the owner’s words, “got it wrong times two” before the time alignment was right. Only on the third attempt did the speaker become what the same owner now calls “a very musically satisfying loudspeaker”, one with “an element of magic” that has not worn off.
+The most telling owner report on the Chronosonic XVX is not a rave. It comes from a What’s Best Forum member who has lived with a pair for about five years, installed in January 2020 by a Nashville dealer that, by the owner’s account, got it wrong twice before the time alignment was right. Only on the third attempt did the speaker become, for the same owner, a deeply satisfying musical instrument, with a touch of magic that has not worn off.
 
-Therein lies the XVX’s contradiction. Its defining feature is the open gantry inherited from the WAMM Master Chronosonic, which lets each midrange and tweeter module be moved until its output reaches the listener in step with the others. Michael Fremer, reviewing it for Stereophile in 2021, called the mechanism “an ingenious and remarkably rigid mechanical wonder” and judged its resolution of alignment “comparable to that on the WAMM”. Yet the same adjustability means a pair costing $329,000 can be set up wrongly by people trained to set it up right.
+Therein lies the XVX’s contradiction. Its defining feature is the open gantry inherited from the WAMM Master Chronosonic, which lets each midrange and tweeter module be moved until its output reaches the listener in step with the others. Michael Fremer, reviewing it for Stereophile in 2021, called the mechanism “an ingenious and remarkably rigid mechanical wonder” and judged its resolution of alignment a match for the WAMM’s. Yet the same adjustability means a pair costing $329,000 can be set up wrongly by people trained to set it up right.
 
 The numbers explain why it is worth the trouble. The XVX is a four-way design rated at 92 dB/W/m, four decibels more sensitive than the Sasha V, with 10.5- and 12.5-inch woofers, two 7-inch QuadraMag midranges, a 4-inch upper midrange and two Convergent Synergy Mk5 tweeters, one of them firing backwards. It stands 1,800 mm tall and weighs 311 kg a side.
 
@@ -41,7 +41,7 @@ The question owners argue over is whether it is warm or simply right, and whethe
 
 ## McIntosh racks and a review room with little give
 
-The two forum systems read here are both large and both carefully powered. The five-year owner runs McIntosh electronics throughout: an MCD12000 AN source, a C12000 AN preamplifier and a McIntosh 2.1 kW amplifier for a Wilson Thor’s Hammer subwoofer, which the owner says it “controls … so much better” than the previous 1.25 kW unit. The room is fed by four dedicated 20-amp lines and treated with passive acoustic panels. Resistors in the speakers were recently replaced.
+The two forum systems read here are both large and both carefully powered. The five-year owner runs McIntosh electronics throughout: an MCD12000 AN source, a C12000 AN preamplifier and a McIntosh 2.1 kW amplifier for a Wilson Thor’s Hammer subwoofer, which, the owner says, it controls far better than the previous 1.25 kW unit. The room is fed by four dedicated 20-amp lines and treated with passive acoustic panels. Resistors in the speakers were recently replaced.
 
 The second report concerns a friend of the original poster, who moved to the XVX from a Wilson Alexx. The thread names a VTL Siegfried II amplifier in that system, though one reply recalls “Big McIntosh amps”; the record is not clear on which drives it today. Room dimensions are not given.
 
@@ -49,9 +49,9 @@ Stereophile’s review pair, serial numbers 0079 and 0080, was set up in Fremer�
 
 ## Presence at low volume
 
-Transparency at modest levels is the most specific praise. The original poster in the first-impressions thread heard “electrostatic-like transparency” and found the speaker fully present at “fairly low listening volumes”, which fits its 92 dB sensitivity. The same poster heard none of the closed-in quality of box loudspeakers and credited the XVX’s height for its scale.
+Transparency at modest levels is the most specific praise. The original poster in the first-impressions thread heard “electrostatic-like transparency” and found the speaker fully present even at fairly low volumes, which fits its 92 dB sensitivity. The same poster heard none of the closed-in quality of box loudspeakers and credited the XVX’s height for its scale.
 
-Durability of the impression is the second theme. The five-year owner writes “I don’t tire of it”. A What’s Best Forum member who owns Wilson XLFs on Robert Koda amplification heard an XVX on Koda electronics and praised Wilson’s adjustability and “a very very refined emphasis on nuance”.
+Durability of the impression is the second theme. The five-year owner says the speaker has never become tiring. A What’s Best Forum member who owns Wilson XLFs on Robert Koda amplification heard an XVX on Koda electronics and praised Wilson’s adjustability and a highly refined emphasis on nuance.
 
 The press agrees on the mechanism rather than on a sound. Fremer’s first page is devoted to how precisely the modules can be positioned, a precision he ranks alongside the WAMM’s.
 
@@ -61,9 +61,9 @@ Installation is the first. The five-year owner’s dealer needed three attempts.
 
 The load is the second. Stereophile lists a 1.6 Ω minimum at 326 Hz, in the lower midrange where much of the musical energy sits, not in the deep bass where most amplifiers expect trouble.
 
-Tonal balance is contested. A member of the forum’s staff heard “a slightly warm tonal balance” in the first-impressions system. A more hostile member, writing about Wilson’s range generally rather than the XVX, describes “a mid bass hump which creates fatigue” and calls it “unnatural sounding”. That view sits directly against the five-year owner’s experience.
+Tonal balance is contested. A member of the forum’s staff heard the tonal balance as slightly warm in the first-impressions system. A more hostile member, writing about Wilson’s range generally rather than the XVX, describes a mid-bass hump that, in this member’s view, causes fatigue, and calls the result unnatural. That view sits directly against the five-year owner’s experience.
 
-Space is the last. Wilson’s optional Subsonic woofers complete the system on paper, but Fremer writes of his room: “There’s absolutely no room for them.” At 840 mm deep and 311 kg, the main speakers alone are a structural question in many houses.
+Space is the last. Wilson’s optional Subsonic woofers complete the system on paper, but Fremer writes that his room has absolutely no space for them. At 840 mm deep and 311 kg, the main speakers alone are a structural question in many houses.
 
 ## Partnering the gantry
 

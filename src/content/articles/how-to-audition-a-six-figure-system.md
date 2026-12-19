@@ -16,7 +16,7 @@ The most expensive decision in the hobby is usually made in a room the buyer doe
 
 In a 2004 Stereophile column, Jim Austin described the opposite extreme. A shop in Maine, which mostly sold car audio and mid-fi brands, refused to let him take a pair of Vandersteen 2Ce Signature loudspeakers home, and had them set up poorly, in a bad room, with mediocre partners. The nearest dealer with decent service was two hours' drive away. Richard Vandersteen sided with the shop: a well-engineered loudspeaker, he argued, performs well in any well-matched system. Austin bought them unheard.
 
-On Audiogon, in a 2013 thread titled "How to meaningfully audition speakers??", one member did the reverse. They brought their own loudspeakers to the dealer for a side-by-side comparison, and preferred their own. The dealer, they reported, was glad no sale was made, because returned loudspeakers can leave a shop paying the credit-card charges.
+On Audiogon, in a 2013 thread asking how to audition loudspeakers in any meaningful way, one member did the reverse. They brought their own loudspeakers to the dealer for a side-by-side comparison, and preferred their own. The dealer, they reported, was glad no sale was made, because returned loudspeakers can leave a shop paying the credit-card charges.
 
 Between those two stories sits most of what owners have learned about auditioning: what to bring, how long to listen, and when to trust a measurement instead of an afternoon.
 
@@ -24,13 +24,13 @@ Between those two stories sits most of what owners have learned about auditionin
 
 ## Bring a reference, not just a playlist
 
-Familiar music is the advice everyone gives; one owner in the Audiogon thread puts it first, alongside learning crossover types and choosing a brand with a record. Another went further, taking known recordings to shops and working with staff to approximate the layout of their own room. A third asks dealers for electronics "as similar to yours in quality" as possible, so that the loudspeaker is the only large unknown.
+Familiar music is the advice everyone gives; one owner in the Audiogon thread puts it first, alongside learning crossover types and choosing a brand with a record. Another went further, taking known recordings to shops and working with staff to approximate the layout of their own room. A third asks dealers for electronics as close as possible in quality to the buyer's own, so that the loudspeaker is the only large unknown.
 
 Bringing your own loudspeakers is the strictest method: a known component as the control. It is also the rarest, because few owners can carry a pair of floor-standers to a showroom. At six figures, where a dealer may set up a demonstration specifically for one client, asking for the client's own amplifier or source in the chain is a reasonable request.
 
 ## Time is the variable dealers cannot give
 
-The thread's most repeated point is duration. One member says a legitimate audition needs "a good long period of time." Another warns that even after buying, "you still have to settle in with them, and that could take a while." The member who asks for matched electronics notes that dealers "will loan" loudspeakers to trusted customers, but "a weekend loan is too short."
+The thread's most repeated point is duration. One member says a legitimate audition needs a generous stretch of time. Another warns that the settling-in continues after purchase, and may take a while. The member who asks for matched electronics notes that dealers "will loan" loudspeakers to trusted customers, but "a weekend loan is too short."
 
 Austin's column adds the commercial reality: some high-end shops lend equipment only to established customers who have already spent tens of thousands of dollars. A former dealer posting in the thread confirms the other side of that bargain: they loaned loudspeakers to serious buyers and saw a high rate of sales.
 
@@ -40,7 +40,7 @@ Several Audiogon owners treat second-hand buying as a trial. One bought used so 
 
 ## Hear widely, then narrowly
 
-One member's advice is to "find your reference sound by auditioning various good systems at dealers, shows, friends, whatever"; another recommends a show such as Rocky Mountain Audio Fest to compare many rooms in one weekend. A third suggests attending live music beforehand to recalibrate. A fourth relies on reviews and email exchanges with owners, and another suggests asking the manufacturer for a nearby owner willing to play the loudspeakers at home, while insisting "there's really no comparison. You have to personally audition them."
+One member advises establishing a personal reference sound by hearing a range of good systems at dealers, at shows and at friends' homes; another recommends a show such as Rocky Mountain Audio Fest to compare many rooms in one weekend. A third suggests attending live music beforehand to recalibrate. A fourth relies on reviews and email exchanges with owners, and another suggests asking the manufacturer for a nearby owner willing to play the loudspeakers at home, while insisting "there's really no comparison. You have to personally audition them."
 
 A further warning from the thread applies most at the top of the market: do not judge a loudspeaker by its type, planar or metal tweeter, and do ask about placement and amplifier demands before the demonstration, not after.
 

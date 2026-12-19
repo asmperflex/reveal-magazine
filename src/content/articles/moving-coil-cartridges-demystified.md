@@ -16,7 +16,7 @@ Of all the controls on a phono stage, the loading switch carries the most folklo
 
 In December 2023 Stereophile's editor, Jim Austin, put the story to a test. He measured a Windfeld Ti, a cartridge with a 7-ohm internal impedance, into loads of 47,000 ohms and 30 ohms, the two ends of the range offered by a Pass Labs XP-27 phono stage, with several capacitive loads. The only audible-range effect of the heavy load was a slight drop in output. The frequency response did not change.
 
-Yet on What's Best Forum, an owner who built a hard-wired step-up transformer rig and compared several commercial transformers, level-matched to within 0.4 dB, wrote that they were "quite surprised that the sound difference was so obvious." One unit, they said, "sounded like a transistor table radio"; another like a "full range stereo system."
+Yet on What's Best Forum, an owner who built a hard-wired step-up transformer rig and compared several commercial transformers, level-matched to within 0.4 dB, admitted to being surprised by how obvious the differences were. One unit, they said, "sounded like a transistor table radio"; another like a full-range stereo system.
 
 So the resistor may matter less than owners think, and the transformer more. Understanding why begins with what a moving coil actually is, and continues with what a transformer does to the load the cartridge actually sees, which is rarely the number printed beside the phono stage's switch.
 
@@ -40,7 +40,7 @@ The WBF thread shows owners working with exactly that arithmetic. One lists a Te
 
 ## Headroom, hum and taste
 
-Gain is not free. The original poster set a Consolidated Audio transformer to 1:12 because the EAR 324 phono stage in use "does not have a lot of headroom." The same owner left the tonearm ground unconnected and removed intermediate cables, the kind of detail that decides whether a transformer hums. Another poster in the same thread singles out transformers wound by Dave Slagle as "amongst the best sounding", claiming they "beat the Koetsu SUT easily."
+Gain is not free. The original poster set a Consolidated Audio transformer to 1:12 because the EAR 324 phono stage in use has limited headroom. The same owner left the tonearm ground unconnected and removed intermediate cables, the kind of detail that decides whether a transformer hums. Another poster in the same thread singles out transformers wound by Dave Slagle as among the best sounding, claiming they comfortably beat the Koetsu SUT.
 
 ## What it means for an owner
 

@@ -23,7 +23,7 @@ One philosophy keeps energy out; the other lets it drain away. Both are sold at 
 
 On a StereoNET forum thread comparing suspended and non-suspended turntables, owners did exactly that with the stylus in the groove and the volume up. One member, with a rigid Acoustic Solid 111, reported that hard taps came through louder than the music from the loudspeakers, and that even soft finger taps were clearly audible. Another heard nothing when tapping the support underneath, but audible noise when tapping the plinth. A third found the same pattern: silence from the support, some noise from the plinth, less from the record itself.
 
-The lesson is narrower than either sales pitch. A good shelf or platform can stop vibration arriving from below; it cannot stop a deck from being excited directly, through its plinth, by airborne sound or a careless hand. An owner of a suspended Basis Audio 2800 argued in the same thread that a non-suspended deck needs a proper isolation platform and a damped platter to reach its potential. Another member replied that a heavy deck on an isolation stand is effectively a suspended deck; a third summarised the thread's grown-up view: "it all depends on the implementation rather than the general category."
+The lesson is narrower than either sales pitch. A good shelf or platform can stop vibration arriving from below; it cannot stop a deck from being excited directly, through its plinth, by airborne sound or a careless hand. An owner of a suspended Basis Audio 2800 argued in the same thread that a non-suspended deck needs a proper isolation platform and a damped platter to reach its potential. Another member replied that a heavy deck on an isolation stand is effectively a suspended deck; a third summed up the thread's grown-up view, that the implementation matters more than the category of design.
 
 ## Turntables first
 
@@ -31,7 +31,7 @@ A stylus is a vibration sensor by design, which is why the turntable is where is
 
 ## Electronics: the coupling argument
 
-For amplifiers, DACs and preamplifiers, the maker claims run the other way. Nordost's Sort Kone is a three-part cone, 56 mm tall, with a ceramic coupling ball and a post and base in aluminium (AC), bronze (BC) or titanium (TC); it is designed to bypass the soft rubber feet fitted to most equipment and give internal energy a direct mechanical path to ground. The product page quotes Marc Rushton of StereoNET suggesting similar results to "a $20,000 high-end rack". Those are a maker's and a reviewer's claims; no owner measurements turned up in our reading to set beside them, and the benefit, if any, will be smaller and more system-dependent than for a turntable. Goldmund's long-standing "mechanical grounding" belongs to the same coupling school.
+For amplifiers, DACs and preamplifiers, the maker claims run the other way. Nordost's Sort Kone is a three-part cone, 56 mm tall, with a ceramic coupling ball and a post and base in aluminium (AC), bronze (BC) or titanium (TC); it is designed to bypass the soft rubber feet fitted to most equipment and give internal energy a direct mechanical path to ground. The product page quotes Marc Rushton of StereoNET suggesting results similar to those of a $20,000 high-end rack. Those are a maker's and a reviewer's claims; no owner measurements turned up in our reading to set beside them, and the benefit, if any, will be smaller and more system-dependent than for a turntable. Goldmund's long-standing "mechanical grounding" belongs to the same coupling school.
 
 ## Where the rack goes matters more
 

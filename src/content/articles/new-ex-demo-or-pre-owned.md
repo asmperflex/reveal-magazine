@@ -12,9 +12,9 @@ image: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "A stacked pa
 sources: [{"label": "What's Best Forum: \"Buying new vs used – the economics\" thread", "url": "https://www.whatsbestforum.com/goto/post?id=87143"}, {"label": "Audiogon forum: \"Non-transferable warranties?\" thread", "url": "https://forum.audiogon.com/discussions/non-transferable-warranties"}]
 ---
 
-"The original buyer always takes the big hit on hi end speaker resale," a member wrote on What's Best Forum, in a thread called "Buying new vs used – the economics." The figures in that thread make the point. A Nottingham Horizon SE turntable with cartridge, with a combined list price of $2,400, changed hands for $950. One long-time WBF member reports buying at "20 cents on the dollar," and that "most people would be surprised at the % of original retail" a used component fetches.
+"The original buyer always takes the big hit on hi end speaker resale," a member wrote on What's Best Forum, in a thread on the economics of buying new against used. The figures in that thread make the point. A Nottingham Horizon SE turntable with cartridge, with a combined list price of $2,400, changed hands for $950. One long-time WBF member reports buying at 20 cents on the dollar, and reckons most people would be surprised at how small a share of the original retail price a used component fetches.
 
-Yet the buyer who takes that hit is also the one who is protected. On Audiogon, in a thread titled "Non-transferable warranties?", one member described buying a nearly new subwoofer and then paying to fix a wireless fault the maker would not cover for a second owner, a refusal that left them "rethinking" future purchases from the brand. Another member put the commercial logic plainly: a warranty that dies with the first sale "encourages purchase of new gear."
+Yet the buyer who takes that hit is also the one who is protected. On Audiogon, in a thread titled "Non-transferable warranties?", one member described buying a nearly new subwoofer and then paying to fix a wireless fault the maker would not cover for a second owner, a refusal that left them "rethinking" future purchases from the brand. Another member put the commercial logic plainly: a warranty that dies with the first sale pushes buyers towards new gear.
 
 That is the paradox of buying at this level. The cheapest path carries the risk, the safest path carries the depreciation, and ex-demonstration stock sits awkwardly between them. New buys the warranty, the dealer and the upgrade queue. Ex-demo buys a discount on a unit that professionals have handled. Pre-owned buys the steepest cut, with whatever cover the maker allows to follow the box. Each has its own small print.
 
@@ -22,7 +22,7 @@ That is the paradox of buying at this level. The cheapest path carries the risk,
 
 ## Buying new
 
-The case for new is cover and continuity. Several Audiogon posters note that some warranties require purchase from an authorised dealer: one recalls McIntosh once insisting on brick-and-mortar stores, and another says Bryston's cover now needs an authorised-dealer receipt and is "not as generous as before."
+The case for new is cover and continuity. Several Audiogon posters note that some warranties require purchase from an authorised dealer: one recalls McIntosh once insisting on brick-and-mortar stores, and another says Bryston's cover now needs an authorised-dealer receipt and is less generous than it used to be.
 
 For modular brands, new also means a clean place in the upgrade queue. CH Precision builds amplifiers such as the M1.1 around replaceable boards, and dCS has offered Apex upgrades for existing Vivaldi, Rossini and Bartók units; a buyer should confirm with the maker, not the seller, which version a unit is and whether upgrades are open to later owners.
 
@@ -44,6 +44,6 @@ The same WBF member lists the brands they have seen survive for years at a high 
 
 ## Weighing the paths
 
-On Audiogon, one of the PS Audio owners argues that with gently used current models "the money saved more than offsets the costs of potential service"; another frames it as savings against the "unlikely chance you will ever need any warranty work." A third adds the necessary exception: avoid buying used from companies with a history of service problems.
+On Audiogon, one of the PS Audio owners argues that with gently used current models "the money saved more than offsets the costs of potential service"; another weighs the savings against the small likelihood of ever needing warranty work. A third adds the necessary exception: avoid buying used from companies with a history of service problems.
 
 The sensible order follows. Ask the maker about transferability and upgrade eligibility before asking the seller about price. Insist on original packaging. Treat ex-demo stock as new only when the warranty is reissued in your name. For the amplifiers pictured here, see our review of the [CH Precision M1.1](/amplification/ch-precision-m1-1/).

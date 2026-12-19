@@ -12,9 +12,9 @@ image: {"src": "../../assets/photos/ch-m10-inside.jpg", "alt": "Inside the CH Pr
 sources: [{"label": "Audiogon forum: \"Ditching Class A Amps due to Heat – Sort of a Poll\"", "url": "https://forum.audiogon.com/posts/2484555"}, {"label": "Audiogon forum: \"Has anyone switched from Class AB/A to Class D?\"", "url": "https://forum.audiogon.com/posts/2802622"}, {"label": "SoundStage! Hi-Fi: Mola Mola Kaluga mono amplifiers review (2016)", "url": "https://soundstagehifi.com/index.php/equipment-reviews/972-mola-mola-kaluga-mono-amplifiers"}, {"label": "Stereophile: PS Audio DirectStream Power Plant 20 review, page 2 (amplifier power draw)", "url": "https://stereophile.com/content/ps-audio-directstream-power-plant-20-ac-regenerator-page-2"}]
 ---
 
-On Audiogon, in a thread titled "Ditching Class A Amps due to Heat – Sort of a Poll", the most striking answer came from a poster who says he has built and run class A tube amplifiers for decades. He never liked the heat, he wrote, but heat was not why he left. After about five years of development work he moved to a class D design at home: "I went from class A to class D on account of the sound, nothing else."
+On Audiogon, in a loose poll asking whether owners were abandoning class A amplifiers because of the heat, the most striking answer came from a poster who says he has built and run class A tube amplifiers for decades. He never liked the heat, he wrote, but heat was not why he left. After about five years of development work he moved to a class D design at home: "I went from class A to class D on account of the sound, nothing else."
 
-The member who opened the thread read the replies the other way, putting the tally at "about 5 to 1 that people are not ditching Class A." Another long-standing member has owned two Bel Canto class D amplifiers and a Hypex-based VTV unit, and still runs a class A amplifier in his main system and an EL34 integrated in his second.
+The member who opened the thread read the replies the other way, putting the tally at about 5 to 1 against anyone ditching class A. Another long-standing member has owned two Bel Canto class D amplifiers and a Hypex-based VTV unit, and still runs a class A amplifier in his main system and an EL34 integrated in his second.
 
 That is the paradox of the argument in 2026. The topology with the prestige, the deep heatsinks and the electricity bill is defended mostly by listeners who have heard both. The topology that wins on the test bench is often adopted by people who expected to dislike it.
 
@@ -24,13 +24,13 @@ The physics is not in dispute. In class A the output devices conduct through the
 
 ## What the switchers report
 
-The Audiogon thread "Has anyone switched from Class AB/A to Class D?" began with a member who had heard a Lyngdorf class D amplifier and wanted to live with one for months before deciding. The clearest first-hand answer came from an owner who replaced an AT 6007 Signature Series amplifier with Legacy Audio V:I class D amplification and moved from a Marantz 8805 processor to a Lyngdorf MP-40 with Room Perfect.
+An Audiogon thread asking whether anyone had moved from class AB or A to class D began with a member who had heard a Lyngdorf class D amplifier and wanted to live with one for months before deciding. The clearest first-hand answer came from an owner who replaced an AT 6007 Signature Series amplifier with Legacy Audio V:I class D amplification and moved from a Marantz 8805 processor to a Lyngdorf MP-40 with Room Perfect.
 
-His report is the one class D owners tend to give. The new amplifier weighs far less, "but does it ever pack a punch"; it runs cool, with no buzz or hiss. "I love the combo," he wrote, and he did not go back. Grip, silence and the freedom to leave the amplifier on are the recurring themes.
+His report is the one class D owners tend to give. The new amplifier weighs far less, "but does it ever pack a punch"; it runs cool, with no buzz or hiss. He wrote that he loves the combination, and he did not go back. Grip, silence and the freedom to leave the amplifier on are the recurring themes.
 
 ## The case the class A camp keeps making
 
-The sharpest dissent in the same thread came from a member who uses class D amplifiers in an 80 kW professional PA system and keeps class AB and class A at home. His objections are specific: "too much harmonics at low output level", radio-frequency noise, and what he called a "weird" pulse response.
+The sharpest dissent in the same thread came from a member who uses class D amplifiers in an 80 kW professional PA system and keeps class AB and class A at home. His objections are specific: excess harmonic distortion at low output levels, radio-frequency noise, and what he called a "weird" pulse response.
 
 Those are the right objections to raise, because they concern the first watt, the one most music lives in at domestic levels. The long-standing owner of both kinds, for his part, says heat is a non-issue in his room; the only advantage he concedes to class D is that it can stay switched on, and he does not find switching a class A amplifier on and off much of a burden.
 

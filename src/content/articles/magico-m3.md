@@ -29,7 +29,7 @@ image: {"src": "../../assets/photos/magico-m3-room.jpg", "alt": "A Magico M3 lou
 
 The Magico M3 has three seven-inch woofers in a 145 kg carbon-and-aluminium cabinet, and yet the owners who write most carefully about it keep talking about subwoofers. Jonathan Valin of The Absolute Sound, reviewing it in June 2018 at $75,000 a pair, called it "as good a dynamic loudspeaker as you can buy", then noted that those 7-inch drivers give up some power-range fullness and low-bass extension against Magico's larger M Pro and M6. He did his own listening with Magico QSub 15 subwoofers crossed over somewhere between 45 and 60 Hz.
 
-That is the pairing question at the heart of the M3. It is a sealed three-way with a published 24 Hz to 50 kHz response and 91 dB sensitivity, a speaker sold as a full-range reference, but in the reports read for this piece its owners treat bass as a room problem to be solved with more boxes. One What's Best Forum owner handled a suckout in the low end with subwoofers after finding that moving other room variables hurt the rest of the band. Another runs the M3 with Magico's SSub and an external crossover, and reports that with the main amplifiers switched off, the SSub "is doing hardly any work at all".
+That is the pairing question at the heart of the M3. It is a sealed three-way with a published 24 Hz to 50 kHz response and 91 dB sensitivity, a speaker sold as a full-range reference, but in the reports read for this piece its owners treat bass as a room problem to be solved with more boxes. One What's Best Forum owner handled a suckout in the low end with subwoofers after finding that moving other room variables hurt the rest of the band. Another runs the M3 with Magico's SSub and an external crossover, and reports that with the main amplifiers switched off, the SSub does almost no work at all.
 
 The other contested point is the cabinet itself. Valin heard the box vanish; an owner on What's Best Forum credited the carbon enclosure with "excellent self-damping". But a dealer audition reported in the same forum sounded great once and "lifeless" the second time, with the same Spectral and MIT system. Eight years after Valin's review, with Magico's M2 now sold alongside it, the M3 is discussed mostly by people who already own one, which makes their reports more useful than a launch-season verdict.
 
@@ -39,13 +39,13 @@ The other contested point is the cabinet itself. Valin heard the box vanish; an 
 
 The owner systems that are described are built around solid-state American and Swiss electronics. One What's Best Forum owner moved through MSB, Aqua and then MSB DACs again, with a Spectral preamplifier, Equi=Tech balanced power and MIT cables. That owner tried a VAC 450 valve amplifier and later settled on a CH Precision M1, whose adjustable feedback became part of the tuning.
 
-Another owner, in the Seattle area, posted an unboxing and said the work had started with "all things power from the pole to the listening room", without naming the components of what the post calls a reference system. A third described the step up from Magico's smaller Q3 and kept the Q3s as well, after buying the M3s on a dealer offer without an audition.
+Another owner, in the Seattle area, posted an unboxing and said the work had started with power, everything from the utility pole to the listening room, without naming the components of what the post calls a reference system. A third described the step up from Magico's smaller Q3 and kept the Q3s as well, after buying the M3s on a dealer offer without an audition.
 
 The press system was similar in spirit. Valin used Soulution 711 and Constellation Hercules II amplifiers, an MSB Select DAC with a Femto 33 clock and the QSub 15s, in a room he describes as small to medium. Magico's published power recommendation is 20 to 500 W into a nominal 4 ohms. The optional MPod three-point stand cost $9,600 at the time of the review.
 
 ## Refinement straight from the crate
 
-Owners agree on refinement and range. The Seattle-area owner wrote of "a tonal refinement I have not had before" and said the speakers present "the characteristics in the dynamic range extremely well" straight out of the crate. The Q3 owner was blunter: "What a difference. M3 has so much greater range especially the bass."
+Owners agree on refinement and range. The Seattle-area owner described a tonal refinement not heard before in that system, and found the speakers rendered dynamic range extremely well straight out of the crate. The Q3 owner was blunter: "What a difference. M3 has so much greater range especially the bass."
 
 The construction is the reason owners cite. The M3 combines curved carbon-fibre side panels with machined aluminium front, rear and base panels and an aluminium top cap. The drivers are a 28 mm diamond-coated beryllium tweeter, a 6-inch graphene Nano-Tec midrange and three 7-inch graphene Nano-Tec woofers, whose diaphragms Valin reports are said to be 20% lighter and 300% stiffer than the earlier carbon-nanotube cones.
 
@@ -57,7 +57,7 @@ Bass slam is the first. Valin wrote that, without subwoofers, the M3 has less mi
 
 Subwoofers bring their own costs. The M3-and-SSub owner called the external crossover, at $48,000, poor value and wished Magico offered a cheaper MXO. In the same thread another owner described the 300 lb SSubs as "monstrosities", and a third criticised the lack of automated calibration software and a microphone at that price.
 
-Amplification is narrower than the 91 dB rating suggests. Valin noted that Magicos "typically don't fare as well with glass bottles" and that he had not tried valves. The owner who used the VAC 450 moved on to solid state, and reported a trade-off with the CH amplifier's feedback control: bass more natural with less feedback, but less articulate.
+Amplification is narrower than the 91 dB rating suggests. Valin noted that Magicos typically fare less well with valve amplifiers and that he had not tried valves. The owner who used the VAC 450 moved on to solid state, and reported a trade-off with the CH amplifier's feedback control: bass more natural with less feedback, but less articulate.
 
 Consistency is a set-up matter. The dealer listener who heard the same Spectral, MIT and Basis turntable system twice found it excellent one day and "lifeless" the next. And at least one owner replaced the M3s with Rockport Orions after acoustic treatment from Vicoustic made subwoofers unnecessary. Image height, Valin added, is slightly truncated compared with the M6.
 

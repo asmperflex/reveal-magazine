@@ -17,7 +17,7 @@ sources: [{"label": "What's Best Forum: 'darTZeel NHB-468 mono blocks in my syst
 
 The most expensive amplifier on this page, the darTZeel NHB-468 at $170,000 a pair, does not deliver what its own specification promises into a hard load. On John Atkinson's bench for Stereophile it clipped at 398 W into 8 ohms, 205 W into 4 ohms and 101 W into 2 ohms, against a claimed 475, 625 and 222 W. Power roughly halves each time the impedance halves: the opposite of the "doubling down" that buyers are taught to read as proof of a great output stage.
 
-And yet the people who own it describe something that a power figure does not measure. On What's Best Forum, Mike Lavigne, a founding member of the board, wrote after replacing his NHB-458 monoblocks with the 468 that "the noise floor is really down there" and that "speed and grip is better than the 458's". In the same thread a member addressed as Francisco said his own 458s, driven by an NHB-18NS mk2 preamplifier, had been "lacking exactly" in what Lavigne was now hearing. Same house, same circuit lineage, opposite verdicts.
+And yet the people who own it describe something that a power figure does not measure. On What's Best Forum, a founding member of the board wrote after replacing his NHB-458 monoblocks with the 468 that "the noise floor is really down there" and that speed and grip had improved on the 458's. In the same thread another member said his own 458s, driven by an NHB-18NS mk2 preamplifier, had been "lacking exactly" in what the founding member was now hearing. Same house, same circuit lineage, opposite verdicts.
 
 That is the problem with climbing the amplifier tiers. Watts are cheap and are published. What the money buys at the top, mostly a lower noise floor and a declared tonal character, is real but rarely shows up in the numbers a buyer can compare.
 
@@ -35,7 +35,7 @@ None of this is a defect in the ordinary sense. It is a profile: an amplifier op
 
 **Upper hi-end, $30,000 to $80,000.** Accuphase's A-300 monoblocks, high-bias class AB whose class A range halves with each halving of the load, sit here at $51,900 a pair (2023). The CH Precision M1.1 in stereo form, at $54,000 (2024), shows the other route: a larger power supply, modular construction and the option to bridge it into mono later. The upgrade path is part of the price.
 
-**Ultra hi-end, $80,000 and beyond.** Audio Research's Reference 330M valve monoblocks cost £92,000 a pair in the UK; two M1.1s as monoblocks reach about $104,000; the darTZeel pair, $170,000. Here the houses stop chasing neutrality alone and commit to a voice. Lavigne's comparison of the 468 to "ML3'ish territory… but without the darker tones" is the language of character, not of specification.
+**Ultra hi-end, $80,000 and beyond.** Audio Research's Reference 330M valve monoblocks cost £92,000 a pair in the UK; two M1.1s as monoblocks reach about $104,000; the darTZeel pair, $170,000. Here the houses stop chasing neutrality alone and commit to a voice. The founding member's comparison of the 468 to "ML3'ish territory… but without the darker tones" is the language of character, not of specification.
 
 ## Where the amplifier evidence runs out
 

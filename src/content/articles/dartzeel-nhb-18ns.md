@@ -40,7 +40,7 @@ So the prospective buyer faces a pairing question before a sonic one. Bought to 
 
 Fremer's Mk2 review describes the clearest system on record: the NHB-18NS as reference preamplifier, connected over its Zeel BNC jacks to darTZeel NHB-458 monoblocks. When he moved to the NHB-468, he kept the NHB-18NS and drove Wilson Audio Alexx loudspeakers. Over the same years he reviewed other preamplifiers, Boulder's 2110 among them, and still kept the darTZeel as his reference.
 
-On What's Best Forum, the thread titled "NHB-468 & NHB-18NS MK2" carries a reply describing a 97 dB, 7-ohm pair of MM7 loudspeakers, the Evolution Acoustics design that a long-time darTZeel owner documents elsewhere on the forum with his darTZeel amplifiers. In that owner's NHB-468 thread, another member recalls hearing the older NHB-458 with an NHB-18NS Mk2 and finding it lacking what the thread's author now describes, which says as much about the amplifier change as the preamplifier.
+On What's Best Forum, a thread devoted to the NHB-468 and NHB-18NS Mk2 pairing carries a reply describing a 97 dB, 7-ohm pair of MM7 loudspeakers, the Evolution Acoustics design that a long-time darTZeel owner documents elsewhere on the forum with his darTZeel amplifiers. In that owner's NHB-468 thread, another member recalls hearing the older NHB-458 with an NHB-18NS Mk2 and finding it lacking what the thread's author now describes, which says as much about the amplifier change as the preamplifier.
 
 The counter-example also comes from WBF. Another member trialled NHB-468 monoblocks at home, in a room he calls a "little barn", and kept his Thrax Libra preamplifier in place throughout, with no NHB-18NS in the chain. darTZeel's amplifiers do not require it.
 
