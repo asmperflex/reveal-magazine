@@ -22,7 +22,7 @@ def link(e):
 
 def blockers(e):
     b = list(e.get('gate') or []) + list(e.get('rules') or [])
-    if e.get('photo') != 'ok':
+    if e.get('photo') not in ('ok', 'own'):
         b.insert(0, 'chưa có ảnh thật của đúng thiết bị')
     return b
 

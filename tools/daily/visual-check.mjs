@@ -1,4 +1,4 @@
-// Visual/format QA for today's pieces in every built language (run after `npm run build:all`).
+// Visual/format QA for today's pieces on the private preview build (run after `npm run build` with candidates staged).
 // For each page and each width (iPhone 390px, desktop 1280px) it fails on:
 //   horizontal overflow, a headline taller than 4 lines, broken images, missing fonts, console errors.
 // It saves screenshots to qa-shots/ for the human reviewer (uploaded as a workflow artifact).
@@ -8,8 +8,8 @@ import { spawn } from 'node:child_process';
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const edition = JSON.parse(readFileSync(process.argv[2], 'utf8'));
-const pieces = [...edition.pieces, ...(edition.device_pages || []), edition.special || {}].filter((p) => p.status === 'approved' && p.slug && p.category);
-const sites = [['en', 'dist', 4321], ['vi', 'dist-vi', 4322]];
+const pieces = [...edition.pieces, ...(edition.device_pages || [])].filter((p) => ['candidate', 'needs-photo', 'approved'].includes(p.status) && p.slug && p.category);
+const sites = [['en', 'dist', 4321]];  // English only (Vietnamese edition dropped 2026-12-19)
 const servers = sites.map(([, dir, port]) => spawn('python3', ['-m', 'http.server', String(port), '-d', dir], { stdio: 'ignore' }));
 await new Promise((r) => setTimeout(r, 1500));
 mkdirSync('qa-shots', { recursive: true });
@@ -49,5 +49,5 @@ for (const [lang, , port] of sites) {
 await browser.close();
 servers.forEach((s) => s.kill());
 writeFileSync('qa-shots/report.json', JSON.stringify({ problems }, null, 1));
-console.log(problems.length ? problems.join('\n') : `visual QA: ${paths.length} pages x 2 languages x 2 widths clean`);
+console.log(problems.length ? problems.join('\n') : `visual QA: ${paths.length} pages x 2 widths clean`);
 process.exit(problems.length ? 1 : 0);

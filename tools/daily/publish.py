@@ -33,7 +33,7 @@ def ticks(body):
 def decide(kind, body, when, entries, best, max_publish):
     picks, ctl = ticks(body)
     known = {e['slug']: e for e in entries if e.get('slug')}
-    ok = lambda s: s in known and known[s].get('eic', {}).get('publishable', known[s].get('photo') == 'ok')
+    ok = lambda s: s in known and known[s].get('eic', {}).get('publishable', known[s].get('photo') in ('ok', 'own'))
     picks = [s for s in picks if s in known]
     if 'none' in ctl:
         return 'close', [], 'Cheetah: không đăng'

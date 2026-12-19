@@ -46,8 +46,8 @@ def candidates(entries, base):
 
 def judge(cands, what):
     c = cfg()
-    payload = [{'slug': e['slug'], 'publishable': e.get('photo') == 'ok' and not e.get('gate') and not e.get('rules'),
-                'blockers': (e.get('gate') or []) + (e.get('rules') or []) + ([] if e.get('photo') == 'ok' else ['no real photo of the device']),
+    payload = [{'slug': e['slug'], 'publishable': e.get('photo') in ('ok', 'own') and not e.get('gate') and not e.get('rules'),
+                'blockers': (e.get('gate') or []) + (e.get('rules') or []) + ([] if e.get('photo') in ('ok', 'own') else ['no real photo of the device']),
                 'editor': e.get('editor'), 'meta': {k: m.get(k) for k in ('title', 'dek', 'kind', 'category', 'product', 'sources')},
                 'body': b} for e, m, b in cands]
     v = llm_json(SYSTEM, f'{what}\n\nCandidates (JSON):\n' + json.dumps(payload, ensure_ascii=False), VERDICT, effort='xhigh', model=c['eic_model'])
