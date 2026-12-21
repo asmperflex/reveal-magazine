@@ -96,6 +96,7 @@ p{margin:0 0 1em}
 .nav .links a[aria-current]{font-weight:700}
 .icon{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;text-decoration:none;color:var(--ink)}
 .icon:hover{background:rgba(255,255,255,.08)}
+@media(max-width:560px){.util #today{display:none}.util .wrap{gap:14px}}
 @media(max-width:900px){.nav .links{margin-inline:0;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}.util .hide{display:none}}
 
 /* cover */
@@ -378,12 +379,19 @@ mark{background:rgba(148,84,76,.18);color:inherit;padding:0 2px}
 .vs.n2 .stage{aspect-ratio:4/3}
 .bgroup .sh{border-bottom:0;padding-bottom:0}
 
-/* "(6) pieces every morning": a burnt-orange seal; hover or focus unveils the six */
+/* "(2+) pieces every morning": a burnt-orange seal; hover or focus unveils the six */
 .six{position:relative;display:inline-flex;align-items:center;gap:9px;color:var(--nink);cursor:default;outline:0}
-.six .orb{position:relative;display:block;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#ffd7a1 0%,#f09a46 32%,#c4561a 70%,#7d2e0c 100%);box-shadow:inset 0 -2px 3px rgba(60,15,0,.45),inset 0 1px 1px rgba(255,240,220,.6),0 0 0 1px rgba(216,192,143,.35),0 0 14px rgba(232,120,40,.35);animation:ember 4.5s ease-in-out infinite}
+.six .orbs{position:relative;display:block;width:39px;height:26px;flex:none}
+.six .orb{position:absolute;right:0;top:0;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#ffd7a1 0%,#f09a46 32%,#c4561a 70%,#7d2e0c 100%);box-shadow:inset 0 -2px 3px rgba(60,15,0,.45),inset 0 1px 1px rgba(255,240,220,.6),0 0 0 1px rgba(216,192,143,.35),0 0 14px rgba(232,120,40,.35);animation:ember 4.5s ease-in-out infinite}
+/* the second orb sits behind, a step to the left and lower in the shadow: more than one piece */
+.six .orb.back{right:auto;left:0;transform:scale(.9);filter:brightness(.8) saturate(.95);box-shadow:inset 0 -2px 3px rgba(60,15,0,.5),0 0 0 1px rgba(216,192,143,.22);animation:none}
+.six .orb b{position:relative;width:11px;height:11px;font-size:0}
+/* the plus is drawn, not typed: two crisp cream bars at any font or zoom */
+.six .orb b::before,.six .orb b::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:2px;margin:-1px 0 0 -5.5px;border-radius:1px;background:#fff6ea;box-shadow:0 1px 1px rgba(80,20,0,.55)}
+.six .orb b::after{transform:rotate(90deg)}
 .six em{font:500 italic 15px/1 var(--display);letter-spacing:.02em;color:#f2c58f}
 .six .em{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--nmute)}
-@keyframes ember{0%,100%{box-shadow:inset 0 -2px 3px rgba(60,15,0,.45),inset 0 1px 1px rgba(255,240,220,.6),0 0 0 1px rgba(216,192,143,.35),0 0 10px rgba(232,120,40,.25)}50%{box-shadow:inset 0 -2px 3px rgba(60,15,0,.45),inset 0 1px 1px rgba(255,240,220,.6),0 0 0 1px rgba(216,192,143,.5),0 0 20px rgba(240,140,50,.55)}}
+@keyframes ember{0%,100%{box-shadow:inset 0 -2px 3px rgba(60,15,0,.45),inset 0 1px 1px rgba(255,240,220,.6),0 0 0 1px rgba(216,192,143,.35),-3px 0 6px rgba(10,6,4,.55),0 0 10px rgba(232,120,40,.25)}50%{box-shadow:inset 0 -2px 3px rgba(60,15,0,.45),inset 0 1px 1px rgba(255,240,220,.6),0 0 0 1px rgba(216,192,143,.5),-3px 0 6px rgba(10,6,4,.55),0 0 20px rgba(240,140,50,.55)}}
 @media(prefers-reduced-motion:reduce){.six .orb{animation:none}}
 .six .pics{position:absolute;left:-10px;top:calc(100% + 10px);z-index:60;display:flex;gap:6px;padding:10px;background:rgba(18,19,21,.96);border:1px solid rgba(216,192,143,.28);box-shadow:0 18px 40px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .35s,transform .35s,visibility .35s}
 .six:hover .pics,.six:focus-within .pics{opacity:1;visibility:visible;transform:none}
