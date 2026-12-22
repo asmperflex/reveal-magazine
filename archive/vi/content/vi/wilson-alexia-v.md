@@ -7,7 +7,7 @@ type: "Loa cây"
 typeNote: "ba module, củ trung và tweeter chỉnh được độc lập"
 specs: [["Tweeter", "vòm carbon/lụa 1\" (CSC)"], ["Trung", "7\" composite cellulose/carbon, nam châm Alnico QuadraMag"], ["Trầm", "một củ 10\" và một củ 8\", cổng thoát hơi phía sau"], ["Thùng loa", "X-Material toàn bộ, V-Material lồng ở nóc thùng trầm và thùng trung"], ["Kích thước", "129 × 40 × 61 cm (cao, rộng, sâu), chưa tính chân đinh"], ["Trọng lượng", "120 kg mỗi chiếc"]]
 specSource: "Cấu hình củ loa, kích thước và trọng lượng theo Hi-Fi News; vật liệu theo Wilson Audio; giá Mỹ theo Recommended Components 2026 của Stereophile."
-image: {"src": "../../assets/photos/wilson-alexia-v-modules.jpg", "alt": "Các module phía trên của Wilson Audio Alexia V màu Chalk, lộ hộp tweeter và hộp củ trung", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-alexia-v-modules.jpg", "alt": "Các module phía trên của Wilson Audio Alexia V màu Chalk, lộ hộp tweeter và hộp củ trung", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
 ## Thiết kế

@@ -12,7 +12,7 @@ date: "2026-12-05"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["goldmund"]
-image: {"src": "../../assets/photos/what-sits-beneath-the-system-sort-kones.jpg", "alt": "Three Nordost Sort Kone equipment supports in AC, BC and TC versions, black cones with metal tips", "fit": "contain", "tone": "white", "credit": "Nordost"}
+image: {"src": "../../assets/photos/cut-what-sits-beneath-the-system-sort-kones.webp", "alt": "Three Nordost Sort Kone equipment supports in AC, BC and TC versions, black cones with metal tips", "fit": "contain", "tone": "studio", "credit": "Nordost"}
 sources: [{"label": "StereoNET forums: Suspended vs non-suspended turntables (owners' thread, page 1)", "url": "https://www.stereonet.com/forums/topic/40168-suspended-vs-non-suspended-turntables/"}, {"label": "Nordost: Sort Kone product page (maker's description and specifications)", "url": "https://www.nordost.com/sort-systems/sort-kone.php"}, {"label": "TechDAS: Air Force One Premium product page (air suspension)", "url": "https://techdas.jp/2026/pages/air-force-one-premium/"}, {"label": "Hi-Fi News: Room Treatments, Keith Howard investigation (January 2020), page 2", "url": "https://www.hifinews.com/content/room-treatments-page-2"}]
 ---
 

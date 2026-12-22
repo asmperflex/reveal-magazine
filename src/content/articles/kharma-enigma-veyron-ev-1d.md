@@ -21,7 +21,7 @@ typeNote: "four-way virtual point source"
 specs: [["Treble", "4 × 1\" and 4 × 2\" diamond concave tweeters (the ‘Diamond Lotus’)"], ["Midrange", "2 × 7\" Kharma Omega-F"], ["Bass", "4 × 11\" Kharma Omega-F"], ["Cabinet", "100 mm Bulletwood parts, five-axis CNC-machined"], ["Response", "23 Hz – 90 kHz"], ["Sensitivity", "97 dB (2.83 V/1 m)"], ["Impedance", "4 Ω (2.3 Ω min.)"], ["Power handling", "1,000 W RMS, 2,000 W programme"], ["Maximum SPL", "127 dB"], ["Size", "2,270 × 560 × 920 mm (H × W × D)"]]
 specSource: "Specifications from Kharma."
 sources: [{"label": "Kharma: Enigma Veyron EV-1D product page and specifications", "url": "https://kharma.com/products/enigma-veyron/enigma-veyron-1d/"}]
-image: {"src": "../../assets/photos/kharma-ev1d.jpg", "alt": "Kharma Enigma Veyron EV-1D loudspeaker in striped wood veneer and black lacquer, with the gold-framed cluster of eight diamond tweeters at its waist", "fit": "contain", "tone": "white", "credit": "Kharma"}
+image: {"src": "../../assets/photos/cut-kharma-ev1d.webp", "alt": "Kharma Enigma Veyron EV-1D loudspeaker in striped wood veneer and black lacquer, with the gold-framed cluster of eight diamond tweeters at its waist", "fit": "contain", "tone": "studio", "credit": "Kharma"}
 ---
 
 The EV-1D is the loudspeaker Kharma calls the ultimate of its Enigma Veyron collection, and the paradox of the design is visible at a glance: eight tweeters, but arranged so that the listener should hear one source. At 2,270 mm tall, 920 mm deep and rated to 127 dB, it is built for rooms few private houses contain, yet its sensitivity of 97 dB at 2.83 V means it asks less voltage of an amplifier than most loudspeakers in this class. The catch, as the specification sheet shows, is a minimum impedance of 2.3 Ω.

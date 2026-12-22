@@ -11,7 +11,7 @@ art: "room"
 date: "2026-12-12"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors, front and rear", "fit": "cover", "tone": "studio", "credit": "Shunyata Research"}
+image: {"src": "../../assets/photos/cut-shunyata-everest-x-pair.webp", "alt": "Shunyata Research Everest-X power distributors, front and rear", "fit": "contain", "tone": "studio", "credit": "Shunyata Research"}
 sources: [{"label": "Audiogon forum: \"Dedicated line vs power conditioner\"", "url": "https://forum.audiogon.com/discussions/dedicated-line-vs-power-conditioner"}, {"label": "Audiogon forum: \"Who has dumped the power conditioner?\"", "url": "https://forum.audiogon.com/posts/456012"}, {"label": "Stereophile: PS Audio DirectStream Power Plant 20 AC regenerator review, page 2", "url": "https://stereophile.com/content/ps-audio-directstream-power-plant-20-ac-regenerator-page-2"}]
 ---
 

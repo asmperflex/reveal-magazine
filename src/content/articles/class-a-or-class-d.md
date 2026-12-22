@@ -11,7 +11,7 @@ art: "amp"
 date: "2026-12-09"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/ch-m10-inside.jpg", "alt": "Inside the CH Precision M10 linear power amplifier: transformers, capacitor banks and heatsinks", "fit": "contain", "tone": "white", "credit": "CH Precision"}
+image: {"src": "../../assets/photos/cut-ch-m10-inside.webp", "alt": "Inside the CH Precision M10 linear power amplifier: transformers, capacitor banks and heatsinks", "fit": "contain", "tone": "studio", "credit": "CH Precision"}
 sources: [{"label": "Audiogon forum: \"Ditching Class A Amps due to Heat – Sort of a Poll\"", "url": "https://forum.audiogon.com/posts/2484555"}, {"label": "Audiogon forum: \"Has anyone switched from Class AB/A to Class D?\"", "url": "https://forum.audiogon.com/posts/2802622"}, {"label": "SoundStage! Hi-Fi: Mola Mola Kaluga mono amplifiers review (2016)", "url": "https://soundstagehifi.com/index.php/equipment-reviews/972-mola-mola-kaluga-mono-amplifiers"}, {"label": "Stereophile: PS Audio DirectStream Power Plant 20 review, page 2 (amplifier power draw)", "url": "https://stereophile.com/content/ps-audio-directstream-power-plant-20-ac-regenerator-page-2"}]
 ---
 

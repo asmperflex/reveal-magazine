@@ -12,7 +12,7 @@ specSource: "Theo Stereophile (Michael Fremer, bài đánh giá bản Mk2, thán
 pros: ["Sự đậm đà và trôi chảy mà Fremer ví với đèn, được nắm chắc hơn ở bản Mk2", "Pin của bản Mk2 trụ được trọn một buổi nghe", "Người bạn đời được thiết kế sẵn cho ampli darTZeel qua đường Zeel"]
 cons: ["Phono tích hợp kém trong suốt và kém động hơn CH Precision P1 hay Ypsilon VPS-100", "Đèn LED chọn ngõ vào khó nhìn khi đặt trong kệ", "Khó tách phần đóng góp của nó khỏi ampli và dây darTZeel"]
 image: {"src": "../../assets/photos/dartzeel-nhb18ns-pair.jpg", "alt": "Preamp darTZeel NHB-18NS đỏ và vàng bên bộ nguồn hình cuốn sách", "fit": "contain", "tone": "white", "credit": "darTZeel"}
-thumb: {"src": "../../assets/photos/dartzeel-nhb18ns-inside.jpg", "alt": "Những bo mạch đỏ bên trong darTZeel NHB-18NS", "fit": "cover", "tone": "studio"}
+thumb: {"src": "../../assets/photos/fade-dartzeel-nhb18ns-inside.jpg", "alt": "Những bo mạch đỏ bên trong darTZeel NHB-18NS", "fit": "cover", "tone": "studio"}
 ---
 
 Tháng 10 năm 2005, một thành viên Audiogon mở chủ đề hỏi về darTZeel NHB-18NS. Chủ đề kéo dài tới 132 bài. Tiếng nói giàu kinh nghiệm nhất trong đó, mikelavigne, sở hữu một chiếc preamp darTZeel bản tiền sản xuất đánh ampli NHB-108 của hãng, và ông thừa nhận một điều hiếm thấy ở người chơi: ông không thể tách riêng được preamp đang làm gì, vì kết nối duy nhất dùng được giữa hai máy là đường kết nối độc quyền của darTZeel. Những gì ông nghe thấy, "độ lỏng", "độ hiện hữu" và "sự tinh tế", thuộc về cả chuỗi thiết bị.

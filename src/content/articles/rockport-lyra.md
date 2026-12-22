@@ -22,7 +22,7 @@ typeNote: "three-and-a-half-way"
 specs: [["Tweeter", "1\" beryllium in a waveguide"], ["Midrange", "two 6\" carbon/Rohacell sandwich cones"], ["Woofers", "two 10\" carbon/Rohacell sandwich cones"], ["Cabinet", "DAMSTIF: two aluminium shells with a polymer core"]]
 specSource: "Specifications and US price as reported by The Absolute Sound; UK price and range from Hi-Fi News."
 sources: [{"label": "Hi-Fi News: Rockport Orion review, with the Lyra’s place in the range", "url": "https://www.hifinews.com/content/rockport-technologies-orion-loudspeaker"}, {"label": "Hi-Fi News: Orion review, Andy Payor interview", "url": "https://www.hifinews.com/content/rockport-technologies-orion-loudspeaker-andy-payor"}, {"label": "The Absolute Sound: Heroics in Maine", "url": "https://www.theabsolutesound.com/articles/heroics-in-maine"}]
-image: {"src": "../../assets/photos/rockport-lyra-photo.jpg", "alt": "Rockport Technologies Lyra loudspeaker", "fit": "contain", "tone": "graphite", "credit": "Rockport Technologies, via Audiophilia"}
+image: {"src": "../../assets/photos/cut-rockport-lyra-photo.webp", "alt": "Rockport Technologies Lyra loudspeaker", "fit": "contain", "tone": "studio", "credit": "Rockport Technologies, via Audiophilia"}
 ---
 
 ## Payor’s drivers and the DAMSTIF cabinet

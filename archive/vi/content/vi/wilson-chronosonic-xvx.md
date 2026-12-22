@@ -14,7 +14,7 @@ pros: ["Độ phân giải căn chỉnh thời gian mà Stereophile đánh giá 
 cons: ["Trở kháng xuống 1,6 Ω ở 326 Hz, ngay vùng trung trầm", "Đại lý của một chủ nhân phải làm đến lần thứ ba mới căn chỉnh đúng", "Nhiều phòng nghe không còn chỗ cho cặp loa trầm Subsonic tùy chọn", "311 kg mỗi bên"]
 pull: "“Đó là một cặp loa thỏa mãn về âm nhạc. Tôi không thấy chán nó.” Một chủ nhân XVX năm năm trên What’s Best Forum"
 image: {"src": "../../assets/photos/wilson-xvx-front.jpg", "alt": "Loa Wilson Audio Chronosonic XVX nước sơn vàng trên nền tối", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio", "pos": "50% 35%"}
-thumb: {"src": "../../assets/photos/wilson-xvx-gantry.jpg", "alt": "Giàn khung điêu khắc của Chronosonic XVX dưới ánh sáng xanh", "fit": "cover", "tone": "graphite"}
+thumb: {"src": "../../assets/photos/fade-wilson-xvx-gantry.jpg", "alt": "Giàn khung điêu khắc của Chronosonic XVX dưới ánh sáng xanh", "fit": "cover", "tone": "graphite"}
 ---
 
 Lời kể đáng giá nhất về Chronosonic XVX lại không phải một lời tán dương. Nó đến từ một thành viên What’s Best Forum đã sống cùng cặp loa khoảng năm năm, được một đại lý ở Nashville lắp đặt vào tháng 1 năm 2020; theo lời chủ nhân, đại lý ấy đã “làm sai hai lần” trước khi căn chỉnh thời gian cho đúng. Chỉ đến lần thứ ba, chiếc loa mới trở thành thứ mà chính người này nay gọi là “một cặp loa thỏa mãn về âm nhạc”, mang “một chút ma thuật” chưa hề phai.

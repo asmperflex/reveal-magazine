@@ -23,8 +23,8 @@ pros: ["No enclosure resonance measured, where the 2017 S5 Mk II showed two (436
 cons: ["EPDR of 1.03 Ω at 42 Hz and 1.05 Ω at 20.6 kHz: only a high-current, stable amplifier will do", "Estimated sensitivity of 86.5 dB(B), 1.5 dB below the 88 dB specified", "Sharp vertical suckout more than 5° above the tweeter axis", "Owner record rests on three What's Best Forum members; break-in reports run from short to past 600 hours"]
 pull: "Stereophile's lab: the S5 2024 \"offers superb measured performance\". An owner on Luxman M10X amplifiers: \"a scary capable speaker\"."
 sources: [{"label": "What's Best Forum: Magico S5 2024 in the house, owner thread", "url": "https://whatsbestforum.com/threads/magico-s5-2024-in-the-house.39878/page-2"}, {"label": "What's Best Forum: Magico S5 2024 in the wild, owner thread", "url": "https://whatsbestforum.com/threads/magico-s5-2024-in-the-wild.39707"}, {"label": "Stereophile: Magico S5 2024 review (John Atkinson, 2025)", "url": "https://www.stereophile.com/content/magico-s5-2024-loudspeaker"}, {"label": "Stereophile: Magico S5 2024 measurements (2025)", "url": "https://www.stereophile.com/content/magico-s5-2024-loudspeaker-measurements"}, {"label": "The Absolute Sound: Magico S5 2024 first listen and factory tour (2024)", "url": "https://www.theabsolutesound.com/?p=56615"}, {"label": "Audiogon: S5 Mk I and monoblock amp incompatibility thread (2026, earlier model)", "url": "https://forum.audiogon.com/discussions/magico-s5-s-and-monoblock-amp-incompatibility-issue"}, {"label": "Stereophile: Products of 2025, Joint Overall Products of the Year", "url": "https://stereophile.com/content/stereophiles-products-2025-joint-overall-products-year"}]
-image: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite", "credit": "Magico"}
-thumb: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-magico-s5-2024-gloss.webp", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite", "credit": "Magico"}
+thumb: {"src": "../../assets/photos/cut-magico-s5-2024-gloss.webp", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ask: "Do you know the lowest impedance your amplifier has ever had to face?"
 ---
@@ -67,7 +67,7 @@ Owners make three claims, and each can be checked against the figures.
 
 At about 70 hours, the WestminsterLab owner heard more tonal density and scale than from the S3 (2023), and later judged the smaller model top-down in tonal balance by comparison. By January 2025 the same owner reported bass with more drive and tonal variety. The M900u owner, who moved up from an S3 (2023) in December 2024, reports higher levels reached without effort and bass that holds up when the volume comes down.
 
-![A pair of Magico S3 (2023) loudspeakers in black, one seen from the front with its tweeter, midrange and two woofers, the other from the rear showing its curved enclosure and binding posts](../../assets/photos/magico-s3-2023-pair.jpg)
+![A pair of Magico S3 (2023) loudspeakers in black, one seen from the front with its tweeter, midrange and two woofers, the other from the rear showing its curved enclosure and binding posts](../../assets/photos/cut-magico-s3-2023-pair.webp)
 
 *The Magico S3 (2023), the pair one owner replaced with the S5 and the yardstick another uses for its scale. Photo: Magico.*
 

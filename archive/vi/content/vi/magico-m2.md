@@ -7,7 +7,7 @@ type: "Loa cây"
 typeNote: "ba đường tiếng, bốn củ loa, vỏ liền carbon kín"
 specs: [["Củ loa", "tweeter beryllium phủ kim cương 28 mm, trung Graphene Nano-Tec 6\", 2 × trầm Graphene Nano-Tec 7\""], ["Thùng loa", "vỏ liền khối sợi carbon dày 3/8\", ba thanh căng"], ["Phân tần", "Elliptical Symmetry, Linkwitz-Riley 24 dB/octave, linh kiện Mundorf"], ["Độ nhạy", "88 dB"], ["Trở kháng", "4 Ω"], ["Công suất khuyến nghị", "tối thiểu 50 W"], ["Chiều cao", "1.143 mm (45 in) tính cả chân MPOD"], ["Trọng lượng", "75 kg (165 lb)"]]
 specSource: "Thông số theo Magico; giá Mỹ theo danh mục Recommended Components 2026 của Stereophile."
-image: {"src": "../../assets/photos/magico-m2-room.jpg", "alt": "Loa Magico M2 vỏ carbon đen mờ trên chân ba điểm MPOD, đặt cạnh kệ sách trắng", "fit": "cover", "tone": "white", "credit": "Magico"}
+image: {"src": "../../assets/photos/fade-magico-m2-room.jpg", "alt": "Loa Magico M2 vỏ carbon đen mờ trên chân ba điểm MPOD, đặt cạnh kệ sách trắng", "fit": "cover", "tone": "white", "credit": "Magico"}
 ---
 
 M2 là lời giải của Magico cho một bài toán gia đình: làm sao đưa kết cấu sợi carbon của các mẫu đầu bảng vào một cây loa chỉ cao 45 inch tính cả đế và nặng 165 lb (75 kg). Đây là mẫu loa cây nhỏ nhất của dòng M-Series, và điểm mấu chốt không nằm ở kích thước mà ở hình dáng: một lớp vỏ cong mà theo Magico nhỏ hơn 30% ở kích thước ngoài so với một thùng nhôm có cùng thể tích bên trong.

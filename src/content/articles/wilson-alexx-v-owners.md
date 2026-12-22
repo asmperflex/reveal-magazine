@@ -23,8 +23,8 @@ pros: ["Two forum members who know both judge its bass tighter and better define
 cons: ["Measured EPDR of 1 ohm at 50–64 Hz and 1.05 ohms near 3 kHz", "The amplifier shapes the result; one 2026 thread named more than a dozen candidates", "One 2021 account of three Soulution 701 amplifiers blowing up within six months", "Less deep bass extension than the XLF, and a reported 80 Hz peak in a small, near-cubic room"]
 pull: "John Atkinson, Stereophile: \"Owners of the Alexx V need to match the speakers with amplifiers that are unfazed by very low impedances.\""
 sources: [{"label": "What's Best Forum: Help finding an amplifier for Wilson Alexx V and eventually Chronosonic XVX (2026)", "url": "https://www.whatsbestforum.com/threads/help-finding-an-amplifier-for-wilson-alexx-v-and-eventually-chronosonic-xvx-speakers.43060/"}, {"label": "What's Best Forum: same thread, page 3 (Alexx V owner on D'Agostino Momentum Z)", "url": "https://www.whatsbestforum.com/threads/help-finding-an-amplifier-for-wilson-alexx-v-and-eventually-chronosonic-xvx-speakers.43060/page-3"}, {"label": "What's Best Forum: Was the upgrade from Alexia 1 to Alexx V worth it? (2023)", "url": "https://www.whatsbestforum.com/threads/was-the-upgrade-from-alexia-1-to-alexx-v-worth-it.37123/"}, {"label": "What's Best Forum: Alexx V arrive in NJ, set-up thread (2021)", "url": "https://whatsbestforum.com/threads/alexx-v-arrive-in-nj.32990/page-4"}, {"label": "What's Best Forum: Thoughts on hearing a Wilson XVX at Evolution Hifi (Alexx V room account)", "url": "https://www.whatsbestforum.com/threads/thoughts-on-hearing-a-wilson-xvx-chronosonic-system-at-evolution-hifi.37378/page-3"}, {"label": "Stereophile: Wilson Audio Alexx V review (2021)", "url": "https://www.stereophile.com/content/wilson-audio-specialties-alexx-v-loudspeaker"}, {"label": "Stereophile: Alexx V review, listening (page 2)", "url": "https://www.stereophile.com/content/wilson-audio-specialties-alexx-v-loudspeaker-page-2"}, {"label": "Stereophile: Alexx V measurements", "url": "https://www.stereophile.com/content/wilson-audio-specialties-alexx-v-loudspeaker-measurements"}]
-image: {"src": "../../assets/photos/wilson-alexx-v.jpg", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
-thumb: {"src": "../../assets/photos/wilson-alexx-v.jpg", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-wilson-alexx-v.webp", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "contain", "tone": "studio", "credit": "Wilson Audio"}
+thumb: {"src": "../../assets/photos/cut-wilson-alexx-v.webp", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ask: "If the speaker mirrors the amplifier, which one are you really reviewing?"
 ---
@@ -45,7 +45,7 @@ The sharpest question in the thread went unanswered. One member asked why a pass
 
 The New Jersey member whose previous speaker was an Alexandria XLF called the Alexx V "superior to my previous Alexandria XLF in every way", listing tighter, more agile and better-defined bass, a better tweeter and a more illuminating midrange. The only concession was extension, and the XLF is the bigger speaker.
 
-![Wilson's Convergent Synergy Carbon tweeter, shown as its separate parts](../../assets/photos/wilson-alexx-v-csc-tweeter.jpg)
+![Wilson's Convergent Synergy Carbon tweeter, shown as its separate parts](../../assets/photos/fade-wilson-alexx-v-csc-tweeter.jpg)
 
 *Wilson's Convergent Synergy Carbon tweeter, broken down into its parts. The New Jersey member counts a better tweeter among the gains over the XLF. Photo: Wilson Audio.*
 
@@ -53,7 +53,7 @@ A member in Portugal who has heard both several times in one large room concedes
 
 The press adds weight. Austin heard a soundstage cast higher than any other speaker had managed in that apartment. Atkinson could hear no panel resonances from the woofer cabinet, and judged the modes near 500 Hz in the three upper enclosures inaudible. A member who moved from an Alexx to the XVX calls the Alexx V the best value between $100,000 and $200,000; Stereophile's 2021 US reference price was $135,000–$151,000 a pair.
 
-![The upper modules of the Wilson Alexx V on their gantry: the tweeter and two midrange modules, finished in silver](../../assets/photos/wilson-alexx-v-gantry.jpg)
+![The upper modules of the Wilson Alexx V on their gantry: the tweeter and two midrange modules, finished in silver](../../assets/photos/fade-wilson-alexx-v-gantry.jpg)
 
 *The Alexx V's upper modules, tweeter and two midrange units, on the adjustable gantry. Atkinson found modes near 500 Hz in these three enclosures and judged them inaudible. Photo: Wilson Audio.*
 
@@ -65,7 +65,7 @@ The prosecution opens with Atkinson's verdict.
 >
 > — John Atkinson, Stereophile measurements, 2021
 
-![The rear of the Wilson Alexx V: a machined plate carrying the binding posts and the tuning resistor positions](../../assets/photos/wilson-alexx-v-gantry-plate-machining.jpg)
+![The rear of the Wilson Alexx V: a machined plate carrying the binding posts and the tuning resistor positions](../../assets/photos/fade-wilson-alexx-v-gantry-plate-machining.jpg)
 
 *The rear plate, with the binding posts where the 1-ohm EPDR meets the amplifier, and the positions for Wilson's tuning resistors. Photo: Wilson Audio.*
 
@@ -81,7 +81,7 @@ The defence's owners chose their amplifiers with care: Gryphon Hyperion monobloc
 
 The prosecution leans on one owner's run of Soulution failures, which is an experience, not a failure rate. A member who drives an Alexandria XLF with Robert Koda K160 monoblocks put the load in proportion: it bites at average levels of 80–85 dB with 110 dB peaks in a very large room. Few listeners live there.
 
-![A spike and footer at the base of a white Wilson cabinet, beside the binding-post area](../../assets/photos/wilson-alexx-v-spike-m-with-hardware.jpg)
+![A spike and footer at the base of a white Wilson cabinet, beside the binding-post area](../../assets/photos/fade-wilson-alexx-v-spike-m-with-hardware.jpg)
 
 *Spike and footer under a white Wilson cabinet, where placement in the room begins. Photo: Wilson Audio.*
 

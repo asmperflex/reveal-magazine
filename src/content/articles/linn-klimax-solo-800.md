@@ -22,7 +22,7 @@ typeNote: "class AB, switch-mode supply"
 specs: [["Power, 8 Ω", "400 W"], ["Power, 4 Ω", "800 W"], ["Power, 2 Ω", "1,200 W"], ["Output stage", "class AB, linear transistor signal path"], ["Bias", "Adaptive Bias Control (digital algorithm)"], ["Power supply", "switch-mode with power factor correction"], ["Heatsinks", "machined from solid aluminium"], ["Weight", "just under 60 lb (27 kg) each"]]
 specSource: "Ratings, design details and US price from Stereophile’s review (May 2024)."
 sources: [{"label": "Stereophile: Linn Klimax Solo 800 monoblock review, Jason Victor Serinus (2024)", "url": "https://stereophile.com/content/linn-klimax-solo-800-monoblock-power-amplifier"}]
-image: {"src": "../../assets/photos/linn-klimax-solo-800-photo.jpg", "alt": "Linn Klimax Solo 800 monoblock power amplifier", "fit": "contain", "tone": "white", "credit": "Linn, via Stereophile"}
+image: {"src": "../../assets/photos/cut-linn-klimax-solo-800-photo.webp", "alt": "Linn Klimax Solo 800 monoblock power amplifier", "fit": "contain", "tone": "studio", "credit": "Linn, via Stereophile"}
 ---
 
 The Klimax Solo 800 overturns a habit of the high-end power amplifier: that more watts must mean more weight. Linn rates it at 400 W into 8 Ω, 800 W into 4 Ω and 1.2 kW into 2 Ω, a true doubling as the load halves, yet each monoblock weighs, in Stereophile’s words, “a teeny bit less than 60lb”. Jason Victor Serinus, reviewing it in May 2024, noted that it set a record for price per watt and per pound among the class-AB monoblocks he had reviewed. The paradox rests on one decision that traditionalists still argue over: a switch-mode power supply in a class-AB amplifier.

@@ -12,7 +12,7 @@ date: "2026-12-05"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["dcs", "ch-precision", "msb-technology"]
-image: {"src": "../../assets/photos/dcs-bartok-apex-detail.jpg", "alt": "Front panel detail of the dCS Bartók Apex", "fit": "cover", "tone": "white", "credit": "dCS, via Moon Audio"}
+image: {"src": "../../assets/photos/cut-dcs-bartok-apex-detail.webp", "alt": "Front panel detail of the dCS Bartók Apex", "fit": "contain", "tone": "studio", "credit": "dCS, via Moon Audio"}
 sources: [{"label": "Stereophile: dCS Network Bridge network player review, Jason Victor Serinus (2017)", "url": "https://stereophile.com/content/dcs-network-bridge-network-player"}, {"label": "Audiogon forum: \"Network Switches\" thread", "url": "https://forum.audiogon.com/posts/1824971"}, {"label": "Pink Fish Media forum: \"Audiophile network switches for streaming, really?\" thread, page 43", "url": "https://pinkfishmedia.net/forum/threads/audiophile-network-switches-for-streaming-really.268756/page-43"}]
 ---
 

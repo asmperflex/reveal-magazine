@@ -22,7 +22,7 @@ typeNote: "two-module design"
 specs: [["Architecture", "separate WATT head on a Puppy bass module"], ["Tweeter", "Convergent Synergy Carbon (CSC) dome"], ["Midrange", "7\" Alnico QuadraMag"], ["Woofers", "8\" units shared with the Sasha V and Sabrina V"], ["Enclosure", "X-Material; S-Material midrange coupling; V-Material top of Puppy"], ["Capacitors", "AudioCapX-WA, wound in-house, copper version"], ["Premium Pearl finish", "$45,700 / pair"]]
 specSource: "Design details from Wilson Audio; prices from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Wilson Audio: The WATT/Puppy product page", "url": "https://www.wilsonaudio.com/products/watt-puppy/the-watt-puppy"}, {"label": "Wilson Audio: Sabrina V product page (shared woofer)", "url": "https://www.wilsonaudio.com/products/sabrina/sabrina-v"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/wilson-watt-puppy-blonde.jpg", "alt": "Wilson Audio The WATT/Puppy in Blonde Silver Satin, front three-quarter view without grilles", "fit": "contain", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/cut-wilson-watt-puppy-blonde.webp", "alt": "Wilson Audio The WATT/Puppy in Blonde Silver Satin, front three-quarter view without grilles", "fit": "contain", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
 ## From session monitor to anniversary model

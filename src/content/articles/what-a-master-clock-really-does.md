@@ -11,7 +11,7 @@ art: "dac"
 date: "2026-12-08"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/what-a-master-clock-really-does-dcs-lina-stack.jpg", "alt": "The dCS Lina stack: Network DAC on top, Master Clock in the middle, Headphone Amplifier below", "fit": "contain", "tone": "white", "credit": "dCS, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-dcs-lina-stack.webp", "alt": "The dCS Lina stack: Network DAC on top, Master Clock in the middle, Headphone Amplifier below", "fit": "contain", "tone": "studio", "credit": "dCS, via Hi-Fi News"}
 sources: [{"label": "Audiogon forum: Benefits of adding a 10MHz Master Clock to a digital system (thread from 2018)", "url": "https://forum.audiogon.com/posts/2147111"}, {"label": "Hi-Fi News: dCS Lina Network DAC, Master Clock and Headphone Amp review, Andrew Everard and Paul Miller (December 2022)", "url": "https://www.hifinews.com/content/dcs-lina-system-dacheadphone-amp"}, {"label": "Hi-Fi News: dCS Lina system review, page 2 (listening with and without the clock)", "url": "https://www.hifinews.com/content/dcs-lina-system-dacheadphone-amp-page-2"}]
 ---
 

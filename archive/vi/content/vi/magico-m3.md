@@ -13,7 +13,7 @@ specSource: "Thông số và giá Mỹ năm 2018 theo bài đánh giá của The
 pros: ["Chủ sở hữu ghi nhận âm sắc tinh tế và dải động rộng", "Vách carbon và khung nhôm được cho là giúp thùng loa ít nhuộm màu", "Transient nhanh, chi tiết nhỏ rõ (The Absolute Sound)"]
 cons: ["Trung trầm kém lực đấm hơn loa thùng hở; báo chí và chủ sở hữu đều thêm subwoofer", "Giải pháp subwoofer của Magico (SSub cùng phân tần rời) đắt và cồng kềnh", "Hợp nhất với ampli bán dẫn", "Chiều cao hình ảnh hơi thấp so với M6 (The Absolute Sound)"]
 pull: "Một chủ sở hữu nâng cấp từ Q3: \"Khác biệt thật lớn. M3 có dải tần rộng hơn nhiều, nhất là dải trầm.\""
-image: {"src": "../../assets/photos/magico-m3-room.jpg", "alt": "Loa Magico M3 vỏ carbon và nhôm đen đặt cạnh lò sưởi trong phòng khách", "fit": "cover", "tone": "studio", "credit": "Magico"}
+image: {"src": "../../assets/photos/fade-magico-m3-room.jpg", "alt": "Loa Magico M3 vỏ carbon và nhôm đen đặt cạnh lò sưởi trong phòng khách", "fit": "cover", "tone": "studio", "credit": "Magico"}
 ---
 
 Magico M3 có ba củ bass bảy inch trong một thùng loa carbon và nhôm nặng 145 kg, vậy mà những chủ sở hữu viết kỹ nhất về nó cứ nói mãi về subwoofer. Jonathan Valin của The Absolute Sound, đánh giá nó vào tháng 6/2018 với giá 75.000 USD một cặp, viết rằng nó "tốt ngang bất kỳ cặp loa dynamic nào bạn có thể mua", rồi lưu ý rằng những củ loa 7 inch ấy phải nhường một phần độ đầy ở dải công suất và độ sâu của dải trầm thấp so với các mẫu lớn hơn là M Pro và M6. Chính ông nghe cùng subwoofer Magico QSub 15, cắt tần ở khoảng 45 đến 60 Hz.

@@ -11,7 +11,7 @@ specs: [["Lõi dẫn", "28 × 22 AWG lõi đặc, chia bốn nhóm bảy lõi"],
 specSource: "Thông số theo Nordost. Giá theo Stereophile (2016): 14.849,99 USD cho cặp 3 m, thêm 1.500 USD cho mỗi nửa mét."
 pros: ["Chủ sở hữu và Stereophile ghi nhận chi tiết và tốc độ mà không nghe ra dấu ấn riêng của dây", "Theo The Absolute Sound, đầy đặn và ít gắt hơn hẳn Valhalla 2001", "Điện dung và điện cảm thấp trên giấy"]
 cons: ["Một nhóm chủ sở hữu thiểu số nhưng lên tiếng nhiều nghe thấy gầy", "Chủ sở hữu kể cần 100–400 giờ chạy rô-đa, và ấn tượng ban đầu khá sáng", "Đắt, và Nordost khuyên dùng một dòng dây xuyên suốt"]
-image: {"src": "../../assets/photos/nordost-valhalla2-spades.jpg", "alt": "Một cặp cáp loa Nordost Valhalla 2 cuộn tròn với khối giảm chấn bằng gỗ và đầu chạc HOLO:PLUG", "fit": "contain", "tone": "white", "credit": "Nordost"}
+image: {"src": "../../assets/photos/melt-nordost-valhalla2-spades.jpg", "alt": "Một cặp cáp loa Nordost Valhalla 2 cuộn tròn với khối giảm chấn bằng gỗ và đầu chạc HOLO:PLUG", "fit": "contain", "tone": "white", "credit": "Nordost"}
 ---
 
 Tháng 5/2022, một thành viên Audiogon tên nyev thay cặp dây biwire Clarus Crimson bằng Nordost Valhalla 2, nối giữa ampli tích hợp Gryphon Diablo 300 và loa Bowers & Wilkins 803 D2, rồi kể lại “chi tiết nhanh và giòn”, “không có gì mệt tai hay sáng” và “bass ấm dồi dào”. Chưa đầy một ngày sau, một thành viên khác, yoyoyaya, đáp ngay trong chủ đề ấy rằng sợi dây “không ‘sáng’” mà “nghe gầy”, đổi “một cấu trúc hài âm rộng hơn” lấy “chi tiết sườn trước dồn dập như súng liên thanh”.

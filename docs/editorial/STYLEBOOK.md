@@ -33,6 +33,14 @@ Vietnamese equivalents (same order): `## Phòng nghe và hệ thống`, `## Đi�
 
 Profiles (kind profile): open reference page, no cut. Sections `## The design`, `## Where it sits` and, where owner reports exist, `## What owners report` (with sources). VI: `## Thiết kế`, `## Vị trí trong dòng sản phẩm`, `## Chủ sở hữu nói gì`.
 
+## Photographs belong to the page (owner's rule, 2026-12-22)
+No photograph sits in a box. The file-name prefix in `src/assets/photos` sets its effect, in the opening stage and in the text alike:
+- `cut-` the product cut from its background (transparent webp, `fit: contain`): floats, tilts slightly, casts a shadow. Use it whenever the whole product is in the picture.
+- `fade-` a room, a show or a close-up: the edges dissolve into the page.
+- `melt-` a white-ground picture too fine to cut (cables, open circuitry): the white becomes the colour of the paper.
+
+All three settle in as the reader scrolls.
+
 ## The law of form: no page frame twice in 30 pieces [gate] (owner's rule, 2026-12-22)
 Every article states `layout`, `ending` and `next` in its front matter, **chosen for its content**. Counted across the whole site in publishing order:
 1. The page frame (`layout` + `ending`) of a piece must not appear in any of the 30 pieces before it.

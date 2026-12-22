@@ -13,7 +13,7 @@ date: "2026-12-09"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["gryphon", "vitus-audio"]
-image: {"src": "../../assets/photos/the-danish-quiet-gryphon-antileon-revelation.jpg", "alt": "Front of the Gryphon Antileon Revelation Class A power amplifier, with its bias selector buttons beneath the display", "fit": "contain", "tone": "white", "credit": "Gryphon, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-the-danish-quiet-gryphon-antileon-revelation.webp", "alt": "Front of the Gryphon Antileon Revelation Class A power amplifier, with its bias selector buttons beneath the display", "fit": "contain", "tone": "studio", "credit": "Gryphon, via Hi-Fi News"}
 sources: [{"label": "Hi-Fi News: Gryphon Antileon Revelation review (2026)", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier"}, {"label": "Hi-Fi News: Gryphon Antileon Revelation lab report", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier-lab-report"}, {"label": "Hi-Fi News: Antileon Revelation bias modes measured (boxout)", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier-boxout"}, {"label": "Hi-Fi News: interview with Gryphon's Rune Skov", "url": "https://www.hifinews.com/content/gryphon-antileon-revelation-power-amplifier-rune-skov"}, {"label": "Audiogon forum: Gryphon Diablo 300 vs Vitus RI-101, owners' thread", "url": "https://forum.audiogon.com/posts/2169955"}, {"label": "What's Best Forum: Wilson Sasha V vs Magico S3 Mk3 thread (amplifier advice)", "url": "https://www.whatsbestforum.com/goto/post?id=906941"}]
 ---
 

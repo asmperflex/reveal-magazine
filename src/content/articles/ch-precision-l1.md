@@ -21,7 +21,7 @@ typeNote: "dual-mono, balanced, modular"
 specs: [["Volume", "software-driven R-2R ladder in current mode, after a bipolar input buffer, then an I-to-V stage"], ["Inputs", "4 × balanced XLR, plus RCA and BNC pairs"], ["Outputs", "2 × XLR, BNC, RCA"], ["DC offset", "calibrated per input, including source and cable"], ["Control", "Ethernet and CH Control app; OLED display"], ["Size and weight", "440 × 440 mm footprint; 20 kg"], ["Upgrade", "X1 external power supply"]]
 specSource: "UK prices and specifications from Hi-Fi News (Mark Craven, September 2025); L1.5 details from CH Precision."
 sources: [{"label": "Hi-Fi News: CH Precision L1/M1.1 review (2025)", "url": "https://www.hifinews.com/content/ch-precision-l1m11-prepower-amps"}, {"label": "CH Precision: L1.5 line preamplifier product page", "url": "https://www.ch-precision.com/l1-5-line-preamplifier"}]
-image: {"src": "../../assets/photos/ch-precision-l1-front.jpg", "alt": "CH Precision L1 preamplifier in Anthracite, OLED display showing –30.0 dB", "fit": "contain", "tone": "white", "credit": "CH Precision, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-ch-precision-l1-front.webp", "alt": "CH Precision L1 preamplifier in Anthracite, OLED display showing –30.0 dB", "fit": "contain", "tone": "studio", "credit": "CH Precision, via Hi-Fi News"}
 ---
 
 ## An R-2R ladder and a calibration routine

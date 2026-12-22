@@ -19,7 +19,7 @@ typeNote: "ba module, củ trung và tweeter chỉnh được độc lập"
 specs: [["Tweeter", "vòm carbon/lụa 1\" (CSC)"], ["Trung", "7\" composite cellulose/carbon, nam châm Alnico QuadraMag"], ["Trầm", "một củ 10\" và một củ 8\", cổng thoát hơi phía sau"], ["Thùng loa", "X-Material toàn bộ, V-Material lồng ở nóc thùng trầm và thùng trung"], ["Kích thước", "129 × 40 × 61 cm (cao, rộng, sâu), chưa tính chân đinh"], ["Trọng lượng", "120 kg mỗi chiếc"]]
 specSource: "Cấu hình củ loa, kích thước và trọng lượng theo Hi-Fi News; vật liệu theo Wilson Audio; giá Mỹ theo Recommended Components 2026 của Stereophile."
 sources: [{"label": "Wilson Audio: Alexia V product page", "url": "https://www.wilsonaudio.com/products/alexia/alexia-v"}, {"label": "Hi-Fi News: Wilson Audio Alexia V review", "url": "https://www.hifinews.com/node/133070"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}, {"label": "What Hi-Fi?: Alexia V launch report", "url": "https://www.whathifi.com/news/wilson-audio-alexia-v-speakers-are-an-pound80k-feat-of-high-end-hi-fi-engineering"}]
-image: {"src": "../../assets/photos/wilson-alexia-v-modules.jpg", "alt": "Các module phía trên của Wilson Audio Alexia V màu Chalk, lộ hộp tweeter và hộp củ trung", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-alexia-v-modules.jpg", "alt": "Các module phía trên của Wilson Audio Alexia V màu Chalk, lộ hộp tweeter và hộp củ trung", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
 ## Thiết kế

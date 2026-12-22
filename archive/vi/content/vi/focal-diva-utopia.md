@@ -7,7 +7,7 @@ type: "Loa cây chủ động"
 typeNote: "ba đường tiếng, bass-reflex, không dây"
 specs: [["Tweeter", "vòm lõm beryllium nguyên chất IAL2 27 mm, biên dạng ‘M’"], ["Trung", "màng ‘W’ 6,5\", viền TMD, nam châm NIC"], ["Trầm", "4 × ‘W’ 6,5\", gắn hai bên hông, cấu hình push-push"], ["Ampli mỗi loa", "trầm 250 W, trung 75 W, cao 75 W, class AB"], ["Đáp tuyến", "27 Hz – 40 kHz (±3 dB); 24 Hz tại −6 dB"], ["SPL tối đa", "116 dB đỉnh tại 1 m (cả cặp)"], ["Ngõ vào (loa chính)", "HDMI eARC, quang, analogue RCA, USB-A, Ethernet"], ["Kết nối giữa hai loa", "không dây UWB, 24-bit/192 kHz"], ["Kích thước", "121 × 42 × 56 cm (cao × rộng × sâu)"], ["Trọng lượng", "64 kg"]]
 specSource: "Thông số theo Focal; giá Mỹ theo danh mục Recommended Components 2026 của Stereophile."
-image: {"src": "../../assets/photos/focal-diva-utopia-photo.jpg", "alt": "Cặp loa active Focal Diva Utopia trong căn phòng tường gạch", "fit": "cover", "tone": "studio", "credit": "Focal, via Stereophile"}
+image: {"src": "../../assets/photos/fade-focal-diva-utopia-photo.jpg", "alt": "Cặp loa active Focal Diva Utopia trong căn phòng tường gạch", "fit": "cover", "tone": "studio", "credit": "Focal, via Stereophile"}
 ---
 
 Diva Utopia mang tên của các mẫu loa thụ động đầu bảng nhà Focal, nhưng thuộc về một thể loại khác: đây là loa chủ động không dây, với ampli, nền tảng streaming và bộ hiệu chỉnh phòng nằm ngay trong thùng loa. Đó cũng là câu hỏi nó đặt ra cho người định chọn một chiếc Utopia. Tweeter beryllium và lớp sơn mài làm tay vẫn quen thuộc; nhưng việc chọn ampli, nguồn phát và dây dẫn, những biến số làm nên một hệ thống Utopia thông thường, thì bị lược bỏ. Focal cho biết dự án kéo dài năm năm và dựa vào công ty chị em Naim cho phần điện tử.

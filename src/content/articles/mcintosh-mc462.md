@@ -22,7 +22,7 @@ typeNote: "class AB, autoformer outputs"
 specs: [["Power", "450 W per channel into 2, 4 or 8 Ω"], ["Output", "autoformer-coupled push-pull"], ["Weight", "52 kg (115 lb)"]]
 specSource: "Details and price from Stereophile’s Recommended Components 2026; Autoformer principle as described by Hi-Fi News."
 sources: [{"label": "Hi-Fi News: McIntosh MA9000 review, sidebar on Autoformer coupling", "url": "https://www.hifinews.com/content/mcintosh-ma9000-integrated-ampdac-sidebar-transformer-coupling"}, {"label": "Hi-Fi News: McIntosh MA252 review (Autoformers, Power Guard, Sentry Monitor)", "url": "https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier"}, {"label": "Stereophile: Recommended Components 2026, power amplifiers", "url": "https://stereophile.com/content/recommended-components-2026-edition-power-amplifiers"}]
-image: {"src": "../../assets/photos/mcintosh-mc462-photo.jpg", "alt": "McIntosh MC462 power amplifier with its blue output meters", "fit": "contain", "tone": "white", "credit": "McIntosh, via Stereophile"}
+image: {"src": "../../assets/photos/cut-mcintosh-mc462-photo.webp", "alt": "McIntosh MC462 power amplifier with its blue output meters", "fit": "contain", "tone": "studio", "credit": "McIntosh, via Stereophile"}
 ---
 
 ## Autoformers and protection circuits

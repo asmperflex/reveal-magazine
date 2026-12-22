@@ -8,7 +8,7 @@ art: "cbl"
 date: "2026-12-18"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/nordost-odin2-spades.jpg", "alt": "Một cặp dây loa Nordost Odin 2 với đầu cos chữ U mạ vàng", "fit": "contain", "tone": "white", "credit": "Nordost"}
+image: {"src": "../../assets/photos/melt-nordost-odin2-spades.jpg", "alt": "Một cặp dây loa Nordost Odin 2 với đầu cos chữ U mạ vàng", "fit": "contain", "tone": "white", "credit": "Nordost"}
 sources: [{"label": "What's Best Forum: \"The cable conundrum\" thread", "url": "https://whatsbestforum.com/threads/the-cable-conundrum.8737"}, {"label": "What's Best Forum: \"Cables and the Peter Principle\" thread", "url": "https://whatsbestforum.com/goto/post?id=214779"}, {"label": "Audiogon forum: \"Dedicated line vs power conditioner\" (power-cord reports)", "url": "https://forum.audiogon.com/discussions/dedicated-line-vs-power-conditioner"}]
 ---
 

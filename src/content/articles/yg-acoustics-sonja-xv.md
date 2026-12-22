@@ -22,7 +22,7 @@ typeNote: "four-way, four-tower system"
 specs: [["Configuration", "main tower and woofer tower per side, 12 aluminium modules"], ["Drivers per side", "BilletDome tweeter, 2 midrange, 3 mid-bass, 4 woofers (BilletCore)"], ["Inductors", "ToroAir air-core toroids"], ["Sensitivity", "88 dB/2.83 V/1 m"], ["Height", "about 1,790 mm"], ["Weight", "210 kg per tower"]]
 specSource: "Specifications and price as reported by The Absolute Sound; BilletCore and company details from Hi-Fi News."
 sources: [{"label": "Hi-Fi News: YG Acoustics Cairn review (BilletCore and ForgeCore)", "url": "https://www.hifinews.com/content/yg-acoustics-cairn-loudspeaker"}, {"label": "Hi-Fi News: Cairn review sidebar, YG’s new ownership", "url": "https://www.hifinews.com/content/yg-acoustics-cairn-loudspeaker-new-generation"}, {"label": "The Absolute Sound: Sonja XV review (Chris Martens)", "url": "https://www.theabsolutesound.com/articles/yg-acoustics-sonja-xv-multi-cabinet-loudspeaker-system/"}]
-image: {"src": "../../assets/photos/yg-acoustics-sonja-xv-photo.jpg", "alt": "YG Acoustics Sonja XV towers at a show", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
+image: {"src": "../../assets/photos/fade-yg-acoustics-sonja-xv-photo.jpg", "alt": "YG Acoustics Sonja XV towers at a show", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
 ---
 
 ## Ten drivers a side, machined near Denver

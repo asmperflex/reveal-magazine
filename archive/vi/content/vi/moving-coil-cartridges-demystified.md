@@ -2,7 +2,7 @@
 title: "Kim MC, giải mã"
 dek: "Tải trở kháng là thông số bị vặn vẹo nhiều nhất trong thế giới analog, và một phép đo của Stereophile cho thấy nó hầu như không đổi đáp tuyến. Những chủ sở hữu thay biến áp tăng áp lại nghe thấy một chuyện hoàn toàn khác."
 summary: "Tín hiệu ra thấp, trở kháng nội, quy tắc tải gấp mười lần và phép tính tỷ số vòng dây của biến áp tăng áp: chủ sở hữu trên What's Best Forum và phép thử tải của Stereophile, đặt cạnh nhau."
-image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "Một kim MC trên cần của mâm TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-arm.jpg", "alt": "Một kim MC trên cần của mâm TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 ---
 
 Trong tất cả các nút chỉnh trên một bộ phono, công tắc chọn tải là thứ mang nhiều giai thoại nhất. Kim MC, theo lời truyền tụng trên diễn đàn cũng như trong phòng nghe của các đại lý, có một đỉnh cộng hưởng ở dải cao mà điện trở tải đúng sẽ chế ngự được, và người chơi trao đổi các giá trị điện trở như trao đổi công thức nấu ăn.

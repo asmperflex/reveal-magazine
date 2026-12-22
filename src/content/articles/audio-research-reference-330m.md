@@ -21,7 +21,7 @@ typeNote: "vacuum tube, six KT170 per chassis"
 specs: [["Rated power", "330 W into 4 Ω or 8 Ω"], ["Measured (Hi-Fi News)", "410 W into 8 Ω and 413 W into 4 Ω continuous; 500 W into 8 Ω on dynamic peaks"], ["Output impedance", "about 0.7 Ω (measured)"], ["Consumption", "405 W idle (measured)"], ["Weight", "46 kg each"], ["Output tubes", "six KT170"], ["Input and driver tubes", "ECC83 and 6H30"], ["Power-supply tubes", "6550 and 6H30"], ["Bias", "automatic"], ["Tube life", "KT170 rated at 3,000 hours; hour meter on the rear panel"], ["Inputs and taps", "balanced and unbalanced inputs; 4 Ω and 8 Ω output taps"]]
 specSource: "UK price, specifications and lab figures from Hi-Fi News (Andrew Everard, lab by Paul Miller, April 2025)."
 sources: [{"label": "Hi-Fi News: Audio Research REF 330M review (2025)", "url": "https://www.hifinews.com/content/audio-research-ref-330m-tube-monoblock-0"}, {"label": "Hi-Fi News: REF 330M lab report (2025)", "url": "https://www.hifinews.com/content/audio-research-ref-330m-tube-monoblock-lab-report"}]
-image: {"src": "../../assets/photos/audio-research-reference-330m-front.jpg", "alt": "Audio Research Reference 330M monoblock, silver front panel with the GhostMeter window showing the KT170 valves", "fit": "contain", "tone": "white", "credit": "Audio Research, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-audio-research-reference-330m-front.webp", "alt": "Audio Research Reference 330M monoblock, silver front panel with the GhostMeter window showing the KT170 valves", "fit": "contain", "tone": "studio", "credit": "Audio Research, via Hi-Fi News"}
 ---
 
 ## Valves against the current problem

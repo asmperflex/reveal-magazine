@@ -21,7 +21,7 @@ typeNote: "three-way"
 specs: [["Tweeter", "1\" pure beryllium"], ["Midrange", "7\" Kharma Omega 7"], ["Woofers", "2 × 11\" aluminium"], ["Cabinet", "partly Kharma Bullet Proof Laminate (density > 1.25 g/cm³)"], ["Response", "21 Hz – 30 kHz"], ["Sensitivity", "89 dB (2.83 V/1 m)"], ["Impedance", "4 Ω"], ["Power handling", "380 W RMS, 760 W programme"], ["Maximum SPL", "115 dB"], ["Size", "1,288 × 469 × 794 mm (H × W × D)"]]
 specSource: "Specifications from Kharma."
 sources: [{"label": "Kharma: Elegance dB11-S product page and specifications", "url": "https://kharma.com/products/elegance/elegance-db11-s/"}]
-image: {"src": "../../assets/photos/kharma-db11s.jpg", "alt": "Kharma Elegance dB11-S loudspeaker in black piano lacquer on outrigger feet", "fit": "contain", "tone": "white", "credit": "Kharma"}
+image: {"src": "../../assets/photos/cut-kharma-db11s.webp", "alt": "Kharma Elegance dB11-S loudspeaker in black piano lacquer on outrigger feet", "fit": "contain", "tone": "studio", "credit": "Kharma"}
 ---
 
 Kharma, the Dutch firm founded by Charles van Oosterum, is known above all for the Enigma Veyron, a range of diamond-tweetered, CNC-machined statements sold on application. The Elegance dB11-S is the other face of the company: a three-way, four-driver floorstander that stands 1,288 mm tall, uses a beryllium tweeter instead of diamond and takes the familiar Kharma silhouette, a faceted, tapering front, into a smaller and more domestic format. It was rewarded with a CES Innovations Award in 2014, which also dates the design: this is a mature product rather than a new one.

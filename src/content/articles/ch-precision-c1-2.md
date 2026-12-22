@@ -21,7 +21,7 @@ typeNote: "modular, dual-mono"
 specs: [["Conversion", "four R-2R converter networks per channel, fully differential, dual-mono"], ["Output stage", "discrete, class A, DC-coupled"], ["Filter", "PEtER spline upsampling, 32-bit fixed point"], ["Standard inputs", "CH-Link HD, AES/EBU, S/PDIF, Toslink"], ["Options", "Ethernet streaming (UPnP, Roon, Qobuz, Tidal), USB, clock sync, analogue input (XLR and RCA) with A-to-D"], ["Volume", "hybrid analogue/digital"], ["Upgrades", "X1 external supply; T1 10 MHz clock with GPS sync"]]
 specSource: "Design details from CH Precision; UK prices from Hi-Fi News (September 2025)."
 sources: [{"label": "CH Precision: C1.2 DAC product page", "url": "https://www.ch-precision.com/c1-2-dac"}, {"label": "Hi-Fi News: CH Precision L1/M1.1 review, 1 Series prices (2025)", "url": "https://www.hifinews.com/content/ch-precision-l1m11-prepower-amps"}]
-image: {"src": "../../assets/photos/ch-precision-c1-2-front.jpg", "alt": "CH Precision C1.2 DAC in silver, display showing CH-Link HD input at 88.2 to 705.6 kHz", "fit": "contain", "tone": "white", "credit": "CH Precision"}
+image: {"src": "../../assets/photos/cut-ch-precision-c1-2-front.webp", "alt": "CH Precision C1.2 DAC in silver, display showing CH-Link HD input at 88.2 to 705.6 kHz", "fit": "contain", "tone": "studio", "credit": "CH Precision"}
 ---
 
 ## A converter bought in stages

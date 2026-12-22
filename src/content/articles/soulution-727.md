@@ -22,7 +22,7 @@ typeNote: "solid state, switch-mode supply"
 specs: [["Power supply", "switch-mode"], ["Option", "phono module, $14,975"], ["Noise", "the quietest preamplifier Stereophile’s reviewer had measured"]]
 specSource: "Details and price from Stereophile’s Recommended Components 2026; brand background from Hi-Fi News."
 sources: [{"label": "Hi-Fi News: Soulution 540 review (2011), brand background", "url": "https://www.hifinews.com/content/soulution-540-%C2%A317850"}, {"label": "Stereophile: Recommended Components 2026, preamplifiers", "url": "https://stereophile.com/content/recommended-components-2026-edition-preamplifiers"}]
-image: {"src": "../../assets/photos/soulution-727-photo.jpg", "alt": "Soulution 727 preamplifier front panel", "fit": "contain", "tone": "white", "credit": "Soulution, via Stereophile"}
+image: {"src": "../../assets/photos/cut-soulution-727-photo.webp", "alt": "Soulution 727 preamplifier front panel", "fit": "contain", "tone": "studio", "credit": "Soulution, via Stereophile"}
 ---
 
 ## The case for a switch-mode supply

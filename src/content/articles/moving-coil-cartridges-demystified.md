@@ -11,7 +11,7 @@ art: "tt"
 date: "2026-12-15"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "A moving-coil cartridge in the tonearm of a TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-arm.jpg", "alt": "A moving-coil cartridge in the tonearm of a TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 sources: [{"label": "What's Best Forum: \"Popularity of a step-up transformer?\" owners' thread", "url": "https://whatsbestforum.com/goto/post?id=1060818"}, {"label": "Stereophile: \"Dispelling a myth (?) about phono-cartridge loading\", Jim Austin (2023)", "url": "https://www.stereophile.com/content/dispelling-myth-about-phono-cartridge-loading"}]
 ---
 

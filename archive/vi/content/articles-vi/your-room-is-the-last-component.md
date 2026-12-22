@@ -8,7 +8,7 @@ art: "room"
 date: "2026-12-18"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Cặp loa Wilson Audio WAMM Master Chronosonic cùng loa siêu trầm trong phòng nghe trải thảm, rèm phía sau", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "Cặp loa Wilson Audio WAMM Master Chronosonic cùng loa siêu trầm trong phòng nghe trải thảm, rèm phía sau", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 sources: [{"label": "What's Best Forum: Room treatment (owners' thread)", "url": "https://whatsbestforum.com/threads/room-treatment.730/latest"}, {"label": "Hi-Fi News: Room Treatments, Keith Howard investigation (January 2020), page 1", "url": "https://www.hifinews.com/content/room-treatments"}, {"label": "Hi-Fi News: Room Treatments, Keith Howard investigation (January 2020), page 2", "url": "https://www.hifinews.com/content/room-treatments-page-2"}]
 ---
 
