@@ -484,5 +484,62 @@
    "Very high sensitivity",
    "Bespoke cabinetry in rare veneers"
   ]
+ },
+ {
+  "id": "absolare",
+  "name": "Absolare",
+  "origin": "Istanbul, Turkey",
+  "dek": "Leather-clad valve and hybrid amplifiers, wired inside with cable from sister company Echole.",
+  "tier": "ultra",
+  "creed": "One line of thought, from wall to loudspeaker.",
+  "philosophy": "Absolare builds single-ended triode and hybrid amplifiers that take their voltage gain from valves working without feedback. Its hybrids add a solid-state output stage so that more loudspeakers can be driven, and its casework of aluminium and leather is made to order.",
+  "hallmarks": [
+   "Zero-feedback valve gain stages",
+   "Echole internal wiring",
+   "Leather-clad casework made to order"
+  ]
+ },
+ {
+  "id": "acapella",
+  "name": "Acapella Audio Arts",
+  "origin": "Duisburg, Germany",
+  "founded": 1978,
+  "dek": "German horn loudspeakers with a plasma tweeter that has no diaphragm at all.",
+  "tier": "ultra",
+  "creed": "The breadth of a trumpet, at home.",
+  "philosophy": "Alfred Rudolph and Hermann Winters founded Acapella after being struck by the width, vividness and force of live trumpets. They build spherical horns for the midrange and an ion plasma tweeter for the treble, joined to large conventional woofers.",
+  "hallmarks": [
+   "Spherical midrange horns",
+   "Ion plasma tweeter",
+   "Built to order in Duisburg"
+  ]
+ },
+ {
+  "id": "acoustic-signature",
+  "name": "Acoustic Signature",
+  "origin": "Germany",
+  "dek": "German turntables and tonearms that treat every source of vibration as a separate problem.",
+  "tier": "ultra",
+  "creed": "Hold the record still, and let the groove speak.",
+  "philosophy": "Acoustic Signature machines its turntables from aluminium and brass, embeds its own Silencer absorbers in the platter and spreads the drive over several motors so that no belt pulls the bearing sideways.",
+  "hallmarks": [
+   "Silencer platter modules",
+   "Multi-motor belt drive",
+   "3D-printed metal tonearms"
+  ]
+ },
+ {
+  "id": "acoustical-systems",
+  "name": "Acoustical Systems",
+  "origin": "Germany",
+  "dek": "A small German analogue house with turntables, tonearms and cartridges designed as one chain.",
+  "tier": "ultra",
+  "creed": "What goes down stays down.",
+  "philosophy": "Acoustical Systems sequences metals and polymers so that vibration leaves the stylus and does not return. The Apolyt is its flagship; the A*Stellar carries the idea into a smaller machine, partnered by its own Axiom and Aquilar tonearms and Palladian cartridges.",
+  "hallmarks": [
+   "Multi-material layered platters",
+   "Magnetic bearings and air suspension",
+   "In-house tonearms and cartridges"
+  ]
  }
 ]
