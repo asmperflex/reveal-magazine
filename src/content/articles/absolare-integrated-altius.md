@@ -19,8 +19,8 @@ specSource: "Specifications as published for the Integrated Altius in a 2021 Aud
 pros: ["Owners hear the midrange and body of Absolare's own 845 triodes, with more power", "Quiet enough that the maker demonstrates it on 108 dB Avantgarde horns", "Plays blues, jazz, rock and voices with no owner-reported preference", "Factory upgrade path from Signature to Altius"]
 cons: ["Very revealing of valves, so the tube-rolling never quite ends", "Strongly tied to Echole cables, inside and by reputation outside", "Less extension and slam than large solid-state monoblocks, in Harley's account", "No published rating below 4 ohms, and a 67 cm deep chassis"]
 sources: [{"label": "What's Best Forum: Absolare Integrated thread, Altius upgrade", "url": "https://www.whatsbestforum.com/threads/absolare-integrated.21186/page-7#post-438709"}, {"label": "What's Best Forum: Absolare Integrated thread, owner reports", "url": "https://www.whatsbestforum.com/threads/absolare-integrated.21186/page-10#post-501361"}, {"label": "The Absolute Sound: Absolare Integrated review (Robert Harley)", "url": "https://www.theabsolutesound.com/articles/absolare-integrated-amplifier/"}, {"label": "SoundStage! Australia: Absolare Signature Integrated review (2018)", "url": "https://soundstageaustralia.com/index.php/reviews/140-absolare-signature-integrated-amplifier"}, {"label": "AudioG: Absolare Integrated Altius listing and specifications (2021)", "url": "https://www.audiog.com/en/item.aspx?item=3070"}, {"label": "Absolare: Hybrid Integrated 2", "url": "https://www.absolare.com/integratedamplifier"}]
-image: {"src": "../../assets/photos/absolare-altius-reference-01-product.webp", "alt": "An Absolare amplifier in tan leather and black aluminium on a wooden rack, a hand reaching for its volume knob", "fit": "cover", "tone": "graphite", "credit": "Absolare"}
-thumb: {"src": "../../assets/photos/absolare-altius-reference-01-product.webp", "alt": "An Absolare amplifier in tan leather and black aluminium on a wooden rack, a hand reaching for its volume knob", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-absolare-integrated.webp", "alt": "Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink", "fit": "contain", "tone": "graphite", "credit": "SoundStage! Australia (Signature version shown)"}
+thumb: {"src": "../../assets/photos/cut-absolare-integrated.webp", "alt": "Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink", "fit": "contain", "tone": "graphite"}
 pen: "Portrait"
 layout: "noir"
 ---
@@ -63,6 +63,10 @@ How much power stands behind it is easier to state: 150 watts into 8 ohms and 20
 
 A quiet amplifier is a poor keeper of secrets, and the first it gives away concern its own valves. Owners describe this one as very revealing of tubes. A change of small glass envelope, which in a noisier circuit might pass as a shade of difference, becomes a change of presentation that asks to be judged. That is a pleasure and an expense in equal measure.
 
+![An Absolare Integrated Altius in tan leather seen from the front, two small valves standing before the heatsink](../../assets/photos/cut-absolare-altius.webp)
+
+*An Altius in tan leather, its two input valves in plain reach of anyone tempted to change them. Photo: AudioG.*
+
 The forum has done much of the experimenting already. The Sylvania 12BH7A, used in demonstrations at Munich, is considered much better than the stock RT tubes. A Sylvania 12AU7 with copper rods inside is also preferred. Among current production, the PSVANE 12AU7-TII is praised for detail and transparency, for extension in both the bass and the highs, and for extra gain, while the Telefunken ECC82 is heard as smooth, wide and transparent. Those who hunt older stock favour RCA and Tung-Sol valves from 1959 and Mullards from 1964.
 
 Such a list has no natural end. Vintage valves come from a finite supply, each experiment costs money, and the comparison itself costs evenings, since one must live with a tube long enough to know whether an early pleasure was merely novelty. An owner who enjoys this will find the amplifier an informative partner. One who wishes to buy a thing and be done should understand that its candour about glass will keep the question open.
@@ -73,9 +77,9 @@ Time is the other dependency. The designer states that about 150 hours are neede
 
 The Altius level is itself an act of revision. It was introduced as an upgrade path for owners of the Signature, at approximately $12,000, a sum put at 20% below the difference in list price, and it requires returning the unit to an Absolare service centre. Bought outright, it is made to order and costs substantially more than the Signature. Into it go the V2 supply, custom-made capacitors, the Echole solid-core wiring and a new rear panel, while the front fascia is replaced in its entirety. The designer describes the result as one of the best amplifiers the company has produced, which is a maker's opinion and may be weighed as one.
 
-![An Absolare in tan leather seen from the rear, with four pairs of XLR inputs](../../assets/photos/absolare-altius-reference-02-product.webp)
+![Rear panel of an Absolare Integrated Amplifier with the word Altius beneath the speaker terminals](../../assets/photos/fade-absolare-altius-badge.webp)
 
-*The house style in leather and aluminium. The unit shown is Absolare's Signature preamplifier. Photo: soundofstrings.com.hk.*
+*The word that costs the difference: an Altius badge beneath the loudspeaker terminals of a 2021 unit. Photo: AudioG.*
 
 The new fascia described on the forum brings what may be the most humane change of all: a volume control with a 96-step potentiometer and a digital display. Not every Altius has it, for a unit listed in 2021 still specified 48 steps and showed two plain knobs, so a second-hand buyer should look at the front panel first. The earlier control jumped too far in gain from one step to the next and showed the listener nothing about where he stood. Owners were careful to distinguish these faults of use from faults of sound. Anyone who has wanted a setting somewhere between too soft and too loud will understand why finer increments and a legible number matter at eleven at night. It is a modest correction, and it will be felt daily.
 

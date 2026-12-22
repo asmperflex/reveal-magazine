@@ -18,8 +18,8 @@ specSource: "Acoustic Signature's English datasheet for the Invictus. The German
 pros: ["Jonathan Valin called it the best record player he had heard in his home", "Six motors around the bearing cancel sideways pull", "Room for four tonearms on one platter", "Magnetic decoupling answered the early criticism"]
 cons: ["Early elastomer version criticised as too full and lacking agility", "More than 300 kg with its stand; several people needed to install it", "No lifting handles for a platter of about 20 kg", "The smaller Jr. and the lighter NEO were judged better in key respects"]
 sources: [{"label": "What's Best Forum: Invictus and TA-9000 thread", "url": "https://www.whatsbestforum.com/threads/acoustic-signature-invictus-turntable-and-ta-9000-tonearm.21937/#post-424924"}, {"label": "Audiogon: owner comments on fuses and the Invictus", "url": "https://forum.audiogon.com/discussions/synergistic-red-fuse/by_member?page=2&username=nyame"}, {"label": "Analog-Forum.de: Invictus Jr. MkII introduction", "url": "https://www.analog-forum.de/wbboard/index.php?thread/170356-shakti-vorstellung-acoustic-signature-invictus-jr-mkii/&postID=2664742#post2664742"}, {"label": "The Absolute Sound: Invictus Jr. and TA-9000 (Jonathan Valin)", "url": "https://www.theabsolutesound.com/articles/acoustic-signature-invictus-jr-turntable-and-ta-9000-tonearm/"}, {"label": "Hi-Fi+: analogue sources at Munich 2015", "url": "https://test.hifiplus.com/articles/bakers-dozen-analogue-sources-at-the-munich-high-end-2015/"}, {"label": "Enjoy the Music: High End 2018", "url": "https://enjoythemusic.com/HIGH_END_2018/part7.htm"}, {"label": "Acoustic Signature: Invictus datasheet (PDF)", "url": "https://www.acoustic-signature.com/files/downloads/datasheets/datasheet-invictus-en.pdf"}, {"label": "Acoustic Signature: Invictus NEO", "url": "https://acousticsignature.audio/product/invictus-neo/"}]
-image: {"src": "../../assets/photos/acoustic-signature-invictus-01-front.webp", "alt": "Front view of the Acoustic Signature Invictus Jr. NEO, the smaller sibling of the Invictus", "fit": "cover", "tone": "graphite", "credit": "Acoustic Signature (Invictus Jr. NEO shown)"}
-thumb: {"src": "../../assets/photos/acoustic-signature-invictus-01-front.webp", "alt": "Front view of the Acoustic Signature Invictus Jr. NEO, the smaller sibling of the Invictus", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-invictus.webp", "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat", "fit": "contain", "tone": "studio", "credit": "Acoustic Signature, via Mono & Stereo"}
+thumb: {"src": "../../assets/photos/cut-invictus.webp", "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 layout: "split"
 ---
@@ -34,9 +34,9 @@ Start where energy enters. A motor is necessary, and it is also a source of vibr
 
 The Invictus uses six motors, arranged in a circle around the bearing. The reason lies in the geometry. Pulls distributed about a common centre oppose one another, sparing the bearing a lateral load. The motors drive belts, the belts turn a tapered subplatter, and the subplatter carries the platter proper.
 
-![An Acoustic Signature Invictus turntable in black with gold armboards](../../assets/photos/acoustic-signature-invictus-02-product.webp)
+![Exploded view of the Acoustic Signature Invictus: motors ringed around the bearing between chassis and baseplate](../../assets/photos/cut-invictus-exploded.webp)
 
-*Four armboards surround the platter; the gold discs in the mat are the tops of the Silencer absorbers. Photo: Acoustic Signature.*
+*The machine taken apart: motors gathered around the bearing, round couplings at the corners, and the baseplate below. Photo: Acoustic Signature, via Mono & Stereo.*
 
 Governing the six is a DSP motor controller, the DMC2+, whose internal AC-to-DC supply accepts 100 to 260 volts at 50 hertz; a five-pin XLR input offers the option of 24 volts DC instead. Speeds are 33⅓ and 45 rpm, with 78 available as an option. Where an external supply is used, some owners on What's Best Forum report an audible improvement on replacing the standard CAT6 LAN cables that connect it to the turntable.
 
@@ -80,7 +80,7 @@ The lineage offers the most persuasive evidence on the question of weight. Valin
 
 The NEO generation continues the argument. At about 130 kilograms and 710 by 710 by 270 millimetres, it is lighter than its predecessor. Its platter weighs 16.5 kilograms and carries 48 Silencers where the first carried 54. The bearing is now the Dura Turn Diamond, with a diamond-coated spindle. AVC, or Automatic Vibration Control, appears at Level 3; motor control moves to an external DMC-20; the feet are 3D-printed magnetic double-damping units. A 15-year warranty accompanies it, together with a free belt supply service that relieves the owner of one recurring expense. The DS Audio Grand Master EX is among the cartridges praised on it.
 
-![The Acoustic Signature Invictus NEO in black and gold with two tonearms](../../assets/photos/acoustic-signature-invictus-03-product.webp)
+![The Acoustic Signature Invictus NEO in black and gold with two tonearms](../../assets/photos/cut-invictus-neo.webp)
 
 *The successor: an Invictus NEO, lighter than the original. Photo: Acoustic Signature.*
 
