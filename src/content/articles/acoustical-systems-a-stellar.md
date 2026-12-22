@@ -19,8 +19,8 @@ specSource: "Figures from The Absolute Sound's review. For official specificatio
 pros: ["Fremer heard a big, full-bodied, harmonically saturated sound", "Very quiet background, compared favourably with TechDAS by forum listeners", "Self-levelling air suspension built in", "Room for five tonearms"]
 cons: ["About 13 seconds to reach speed, and no pitch adjustment", "Some listeners call the presentation polite", "Performance reported to improve on a costly active platform", "A dropped screw may never be seen again"]
 sources: [{"label": "What's Best Forum: the new A*Stellar turntable thread", "url": "https://www.whatsbestforum.com/threads/the-new-acoustical-system-a-stellar-turntable.34956/page-6#post-930810"}, {"label": "Audiogon: ultimate turntable search thread", "url": "https://forum.audiogon.com/discussions/ultimate-turntable-search-oma-k5-or/by_member?username=bluewolf"}, {"label": "Naim Community: show us your turntable", "url": "https://community.naimaudio.com/t/show-us-your-turntable/7944/2637"}, {"label": "Analog-Forum.de: High End Munich 2024 thread", "url": "https://www.analog-forum.de/wbboard/index.php?thread/175011-high-end-messe-m%C3%BCnchen-9-12-5-2024/&postID=2798160#post2798160"}, {"label": "The Absolute Sound: A*Stellar review (Michael Fremer)", "url": "https://www.theabsolutesound.com/articles/acoustical-systems-astellar-turntable/"}, {"label": "Enjoy the Music: High End 2024", "url": "https://enjoythemusic.com/HIGH_END_2024/May/"}, {"label": "Positive Feedback: TVTI Live 2024", "url": "https://pollux.positive-feedback.com/industry-news/tvti-live-2024/"}, {"label": "Audiotechnique: Acoustical Systems A*Stellar", "url": "https://www.audiotechnique.com/single-post/acoustical-systems-a-stellar"}]
-image: {"src": "../../assets/photos/acoustical-systems-a-stellar-01-product.webp", "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted", "fit": "cover", "tone": "white", "credit": "stereoplus.lv"}
-thumb: {"src": "../../assets/photos/acoustical-systems-a-stellar-01-product.webp", "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted", "fit": "cover", "tone": "white"}
+image: {"src": "../../assets/photos/cut-a-stellar.webp", "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted", "fit": "contain", "tone": "studio", "credit": "stereoplus.lv"}
+thumb: {"src": "../../assets/photos/cut-a-stellar.webp", "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 layout: "essay"
 ---
@@ -37,7 +37,7 @@ Five mounts invite company, and the company tends to come from the same house. A
 
 Below the arms sits the platter. It is extremely heavy, made in two pieces, and built from more than 38 layers drawn from 18 different materials, among them HD18 tungsten, titanium, AW6082 aluminium alloy and vanadium steel, with that thick slab of vinyl bonded on top. It rides on an unusually large captured bearing held by a second, isolated layer. Beneath that is the base, with the motor and its pulley to one side and a passive bearing and pulley to the other, standing on pneumatic "air spring" pucks at its corners.
 
-![A silver Acoustical Systems A*Stellar on a white cloth, its three stacked layers visible from the side](../../assets/photos/acoustical-systems-a-stellar-02-product.webp)
+![A silver Acoustical Systems A*Stellar on a white cloth, its three stacked layers visible from the side](../../assets/photos/cut-a-stellar-side.webp)
 
 *Seen from the side, the layers are plain: arms on top, platter and bearing in the middle, motor and air springs below. Photo: stereoplus.lv.*
 
@@ -55,7 +55,7 @@ Ask for 33⅓ and you will wait about 13 seconds. In most of life this is nothin
 
 The wait has its reasons. A Swiss-made brushless Maxon DC motor turns a pulley, and a thick rubber belt runs from it to a second, passive pulley on the far side, with the platter between the two. A Hall sensor, which responds to a magnetic field, reports rotational speed back to the motor management. Torque is high at the start and then falls continuously as the set speed approaches, until what remains is a very smooth, low-torque drive. Having got all that mass moving, the motor's ambition is to interfere with it as little as it can.
 
-![A silver Acoustical Systems A*Stellar from above, with three control buttons on the front](../../assets/photos/acoustical-systems-a-stellar-03-product.webp)
+![A silver Acoustical Systems A*Stellar from above, with three control buttons on the front](../../assets/photos/fade-a-stellar-top.webp)
 
 *Three buttons and no pitch control. Photo: stereoplus.lv.*
 

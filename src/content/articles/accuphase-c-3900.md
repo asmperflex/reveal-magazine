@@ -19,8 +19,8 @@ specSource: "Accuphase's published figures. For official specifications, consult
 pros: ["More detail, focus and transparency than the C-3850, with the same sense of body", "Volume control that keeps impedance and response steady at any setting", "Owners report punchy bass, against the brand's \"polite\" reputation", "Serious headphone output and unusually complete connections"]
 cons: ["Evolutionary: C-3850 owners should not expect night and day", "No slot for a phono or DAC card", "Succeeded by the C-3900S around October 2025, which may affect resale", "Long waits and wide regional price differences"]
 sources: [{"label": "Audiogon: Accuphase experiences thread", "url": "https://forum.audiogon.com/discussions/accuphase-experiences?sort_order=asc"}, {"label": "Audio Science Review: C-3900 technical information, shared by a member", "url": "https://www.audiosciencereview.com/forum/index.php?attachments/c-3900_technical_information_p7-11-pdf.255492/"}, {"label": "Audiogon: owner's system with the C-3900", "url": "https://www.audiogon.com/systems/12022?by_user=hifikenobi"}, {"label": "HiFiVision: vintage hi-fi thread", "url": "https://www.hifivision.com/threads/why-vintage-always-win-hifi-days-of-1980-2000.94062/page-5"}, {"label": "Positive Feedback / High Fidelity: Accuphase C-3900 review", "url": "https://positive-feedback.com/high-fidelity/accuphase-c-3900-line-preamplifier/"}, {"label": "hifi & records: C-3900 review (January 2021, PDF)", "url": "https://www.accuphase.com/review_pdf/C-3900_Accuphase_hifirecords_01-2021_eng.pdf"}, {"label": "Accuphase: US list prices (February 2024, PDF)", "url": "https://www.audioclassics.com/pricelist/Accuphase-US-List-Pricing-V1-2-4-20240201.pdf"}, {"label": "Accuphase: C-3900", "url": "https://www.accuphase.com/model/c-3900.html"}]
-image: {"src": "../../assets/photos/accuphase-c-3900-01-front.webp", "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open", "fit": "contain", "tone": "white", "credit": "safeandsoundhq.com"}
-thumb: {"src": "../../assets/photos/accuphase-c-3900-01-front.webp", "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open", "fit": "contain", "tone": "white"}
+image: {"src": "../../assets/photos/cut-accuphase-c-3900.webp", "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open", "fit": "contain", "tone": "studio", "credit": "safeandsoundhq.com"}
+thumb: {"src": "../../assets/photos/cut-accuphase-c-3900.webp", "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 layout: "classic"
 ---
@@ -49,7 +49,7 @@ Their answer is the Accuphase Analog Vari-gain Amplifier, or AAVA, which replace
 
 The C-3900's contribution to the argument is, above all, multiplication. Two balanced AAVA units are driven in parallel. The first stage is a high-gain, fully discrete current-feedback input amplifier. Within the current-to-voltage converter, the Accuphase Noise and distortion Canceling Circuit, ANCC, detects unwanted components and injects an inverted current to cancel them. Four summing amplifiers then work in parallel to assemble the balanced and line outputs, an arrangement which in theory halves the noise those stages contribute. The signal path is fully balanced, and the circuit boards are of glass-cloth fluorocarbon resin, a material of low dielectric constant and low loss.
 
-![The Accuphase C-3900 with its lid removed: two round transformers between gold-coloured amplifier modules](../../assets/photos/accuphase-c-3900-02-interior.webp)
+![The Accuphase C-3900 with its lid removed: two round transformers between gold-coloured amplifier modules](../../assets/photos/cut-accuphase-c-3900-open.webp)
 
 *With the lid off: two toroidal transformers at the centre, a gain channel in its own compartment on each side. Photo: safeandsoundhq.com.*
 
@@ -75,7 +75,7 @@ The house has its admissions and its refusals. A fully discrete headphone amplif
 
 Older courtesies survive. Gain may be set at 12, 18 or 24 dB. There are phase and balance controls, and bass compensation offering 2, 4 or 6.5 dB at 100 Hz. Four balanced and six unbalanced inputs, a recording loop, a loop for an external processor, and two pairs each of XLR and RCA line outputs accommodate systems of some complexity. The supplied RC-250 remote is functional and well made, and has been described as reminiscent of the 1980s. A company that rebuilds its volume control and leaves the handset alone has at least made its priorities clear.
 
-![The open Accuphase C-3900 on a wooden rack in a reviewer's room](../../assets/photos/accuphase-c-3900-03-product.webp)
+![The open Accuphase C-3900 on a wooden rack in a reviewer's room](../../assets/photos/fade-accuphase-c-3900-rack.webp)
 
 *The C-3900 opened up on a reviewer's rack. Photo: positive-feedback.com.*
 
