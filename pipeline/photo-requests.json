@@ -1,17 +1,85 @@
 {
  "_note": "Picture desk queue (approved by the owner 2026-12-19): credited photos from makers, web shops, dealers, magazines or forums that this container cannot download. .github/workflows/fetch-photos.yml downloads them into pipeline/photo-inbox/ for an editor to check before use.",
  "photos": [
-  {"name": "soulution-717-audioassociation.jpg", "url": "https://static1.squarespace.com/static/6467dee921bef049d612f68f/64e6d6c157eb7f02671b9bd0/683f99ad454f973ae45793fe/1795474992516/soulution_717_power_amplifier+1.jpg?format=1500w", "credit": "Soulution, via The Audio Association"},
-  {"name": "soulution-717-pf-01.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/01-3.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-02.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/02-3.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-04.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/04-2.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-05.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/05-3.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-06.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/06-3.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-09.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/09-3.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-10.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/10-2.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-11.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/11-3.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-13.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/13-2.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-14.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/14-2.jpg", "credit": "Positive Feedback / High Fidelity"},
-  {"name": "soulution-717-pf-b.jpg", "url": "https://positive-feedback.com/wp-content/uploads/2026/05/b-2.jpg", "credit": "Soulution, via Positive Feedback / High Fidelity"}
+  {
+   "name": "invictus-ms-1.jpg",
+   "url": "https://2.bp.blogspot.com/-aXoWl9YjmP8/VTU-vPh9wII/AAAAAAAA5Og/Ic597x83zSk/s1600/Screen%2BShot%2B2015-04-20%2Bat%2B19.54.46.jpg",
+   "credit": "Acoustic Signature, via Mono & Stereo"
+  },
+  {
+   "name": "invictus-ms-2.png",
+   "url": "https://3.bp.blogspot.com/-ngf_LRdmq04/VTU-c4WTs0I/AAAAAAAA5OE/pwyGqx0nWls/s1600/10394567_1658173814410945_8625646182297992521_n.png",
+   "credit": "Acoustic Signature, via Mono & Stereo"
+  },
+  {
+   "name": "invictus-ms-3.jpg",
+   "url": "https://1.bp.blogspot.com/-Ia4FdeurULA/VTU-cqYzzCI/AAAAAAAA5OA/PMyFv_cXre4/s1600/10407989_1658173944410932_1569773551317610703_n.jpg",
+   "credit": "Acoustic Signature, via Mono & Stereo"
+  },
+  {
+   "name": "invictus-ms-4.jpg",
+   "url": "https://1.bp.blogspot.com/-Ft4nOln-Fi8/VTU-cmWKwzI/AAAAAAAA5OY/5izvci6yFro/s1600/10929056_1658173767744283_2443436493631505189_n.jpg",
+   "credit": "Acoustic Signature, via Mono & Stereo"
+  },
+  {
+   "name": "invictus-ms-5.jpg",
+   "url": "https://3.bp.blogspot.com/-Iy72Po7Pjwc/VTU-ddGBVLI/AAAAAAAA5OI/h9W4Th1chso/s1600/11009174_1658173854410941_5469288912727464700_n.jpg",
+   "credit": "Acoustic Signature, via Mono & Stereo"
+  },
+  {
+   "name": "absolare-altius-ag-1.jpg",
+   "url": "https://www.audiog.com/folders/listings/expired/3070/1.jpg",
+   "credit": "via AudioG"
+  },
+  {
+   "name": "absolare-altius-ag-2.jpg",
+   "url": "https://www.audiog.com/folders/listings/expired/3070/2.jpg",
+   "credit": "via AudioG"
+  },
+  {
+   "name": "absolare-altius-ag-3.jpg",
+   "url": "https://www.audiog.com/folders/listings/expired/3070/3.jpg",
+   "credit": "via AudioG"
+  },
+  {
+   "name": "absolare-altius-ag-4.jpg",
+   "url": "https://www.audiog.com/folders/listings/expired/3070/4.jpg",
+   "credit": "via AudioG"
+  },
+  {
+   "name": "absolare-altius-ag-5.jpg",
+   "url": "https://www.audiog.com/folders/listings/expired/3070/5.jpg",
+   "credit": "via AudioG"
+  },
+  {
+   "name": "absolare-ss-1.jpg",
+   "url": "https://soundstageaustralia.com/images/stories/equipment1/201804_absolare_signature1.jpg",
+   "credit": "SoundStage! Australia"
+  },
+  {
+   "name": "absolare-ss-2.jpg",
+   "url": "https://soundstageaustralia.com/images/stories/equipment1/201804_absolare_signature2.jpg",
+   "credit": "SoundStage! Australia"
+  },
+  {
+   "name": "absolare-ss-3.jpg",
+   "url": "https://soundstageaustralia.com/images/stories/equipment1/201804_absolare_signature3.jpg",
+   "credit": "SoundStage! Australia"
+  },
+  {
+   "name": "absolare-ss-4.jpg",
+   "url": "https://soundstageaustralia.com/images/stories/equipment1/201804_absolare_signature4.jpg",
+   "credit": "SoundStage! Australia"
+  },
+  {
+   "name": "absolare-ss-5.jpg",
+   "url": "https://soundstageaustralia.com/images/stories/equipment1/201804_absolare_signature5.jpg",
+   "credit": "SoundStage! Australia"
+  },
+  {
+   "name": "absolare-ss-6.jpg",
+   "url": "https://soundstageaustralia.com/images/stories/equipment1/201804_absolare_signature6.jpg",
+   "credit": "SoundStage! Australia"
+  }
  ]
 }
