@@ -11,7 +11,7 @@ product: "Magico S3 (2023)"
 dek: "Owners hear a big step over the old S3, with more air and better bass than the larger A5. Hi-Fi News measured a 1.09-ohm EPDR. Both matter."
 summary: "Magico's sealed three-way, read through two owners' threads and the Hi-Fi News lab: refined and low in colouration, but a load that needs real current."
 art: "spkM"
-date: "2026-12-11"
+date: "2026-12-13"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.4

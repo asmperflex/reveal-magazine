@@ -12,7 +12,7 @@ dek: "At the top of high-end audio, two beliefs divide the great houses: trust t
 summary: "CH Precision's feedback dial, darTZeel's minimal circuits, Magico's stiff cones and Kharma's diamond tweeters, read through Hi-Fi News lab reports, designer interviews and the makers' own specifications."
 image: {"src": "../../assets/photos/dartzeel-nhb468-top.png", "alt": "The red-and-gold darTZeel NHB-468 monoblock seen from above", "fit": "contain", "tone": "white", "credit": "darTZeel"}
 thumb: {"src": "../../assets/photos/ch-m11-front.jpg", "alt": "CH Precision M1.1 power amplifier in silver", "fit": "cover", "tone": "white"}
-date: "2026-12-19"
+date: "2026-12-17"
 updated: "2026-12-18"
 readMinutes: 3
 sources: [{"label": "Hi-Fi News: CH Precision L1/M1.1 review, \"Fettling with feedback\" lab sidebar", "url": "https://www.hifinews.com/content/ch-precision-l1m11-prepower-amps-fettling-feedback"}, {"label": "Hi-Fi News: darTZeel NHB-18NS/NHB-468 pre/power amplifier review", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier"}, {"label": "Hi-Fi News: darTZeel NHB-18NS/NHB-468 lab report", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier-lab-report"}, {"label": "Hi-Fi News: darTZeel review, interview with Hervé Delétraz", "url": "https://www.hifinews.com/content/dartzeel-nhb-18nsnhb-468-prepower-amplifier-erv%C3%A9-del%C3%A9traz"}, {"label": "Hi-Fi News: Magico A5 loudspeaker review", "url": "https://www.hifinews.com/content/magico-a5-loudspeaker"}, {"label": "Kharma: Enigma Veyron 1D product page and specifications", "url": "https://kharma.com/products/enigma-veyron/enigma-veyron-1d/"}, {"label": "Kharma: company history", "url": "https://kharma.com/history/"}]

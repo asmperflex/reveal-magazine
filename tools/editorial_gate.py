@@ -117,7 +117,7 @@ def main():
     slugs = only or sorted(f[:-3] for f in os.listdir(EN) if f.endswith('.md'))
     import rhythm  # the law of form: layout + ending never repeat within 30 pieces (owner's rule, 2026-12-22)
     form = rhythm.check()
-    import shelve  # the calendar: at most three pieces a day, batches go behind (owner's rule, 2026-12-22)
+    import shelve  # the calendar: at most four pieces a day, batches go behind (owner's rule, 2026-12-22)
     crowded = shelve.check()
     bad = 0; lines = ['| Slug | Kind | Words | Result |', '|---|---|---|---|']
     for s in slugs:

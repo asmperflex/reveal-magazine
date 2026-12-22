@@ -54,14 +54,14 @@ Ngoài ra: không có số liệu bịa. Thanh "đồng thuận" chỉ được 
 4. Máy kiểm `tools/editorial_gate.py` chặn đăng nếu vi phạm. Quy trình daily tự chọn khung qua `tools/rhythm.py` và kiểm lại trước khi đăng.
 5. Khi hết khung hợp lệ thì phải thiết kế thêm bố cục hoặc cách kết mới. Không được hạ con số 30.
 
-## 4c. Luật xếp lịch: mỗi ngày 2-3 bài, bài thêm hàng loạt xếp phía sau (chủ tạp chí ban hành, 22/12/2026)
+## 4c. Luật xếp lịch: mỗi ngày 2-4 bài, không đều; bài thêm sau nối vào phía sau (chủ tạp chí ban hành, 22/12/2026)
 
-> "Từ giờ nếu thêm vào hàng loạt thì thêm phía đằng sau, những bài trước đẹp rồi thì để làm nền. Mỗi ngày từ 2-3 bài thôi."
+> "Mỗi ngày chỉ nên đăng ngẫu nhiên từ 2-4 bài, không nên để đều. Các bài đổi ngày đưa lên site là chính ngày đó cho hợp lý. Từ giờ nếu đưa lên thêm thì cứ nối vào phía sau kiểu như vậy, để bài trước không phải thay đổi gì."
 
-1. Không ngày nào quá 3 bài (hồ sơ thiết bị và số đặc biệt hằng tháng không tính).
-2. Chỉ số báo daily đã duyệt được đứng đầu. Bài thêm hàng loạt chạy `python3 tools/shelve.py SLUG...` để xếp sau bài cũ nhất, rồi `python3 tools/rhythm.py --assign`.
-3. Bài xếp phía sau giữ `updated` là ngày thật sự đưa lên.
-4. Máy kiểm `tools/editorial_gate.py` chặn đăng nếu một ngày quá 3 bài.
+1. Mỗi ngày 2-4 bài, số bài các ngày không đều nhau. Hồ sơ thiết bị và số đặc biệt hằng tháng không tính.
+2. Mỗi bài chỉ hiện một ngày, là ngày trong lịch. Không hiện dòng "Updated".
+3. Chỉ số báo daily đã duyệt được đứng đầu. Bài thêm hàng loạt chạy `python3 tools/shelve.py SLUG...`: bài mới xếp vào những ngày trước ngày cũ nhất, tự chọn khung trang; bài đã đăng giữ nguyên ngày và khung.
+4. Máy kiểm `tools/editorial_gate.py` chặn đăng nếu một ngày quá 4 bài.
 
 ## 5. Pháp lý
 
