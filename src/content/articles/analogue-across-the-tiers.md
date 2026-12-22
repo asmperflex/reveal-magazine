@@ -9,7 +9,7 @@ category: "analogue"
 stage: "graphite"
 dek: "From a $15,000 turntable to a $450,000 air-bearing monument: what each step changes in the groove, and where owners say the curve flattens."
 summary: "Rega, Kuzma and TechDAS’s Air Force III Premium; then SME, Kronos and the Air Force One Premium; then the Air Force Zero."
-date: "2026-12-11"
+date: "2026-12-09"
 updated: "2026-12-18"
 readMinutes: 3
 houses: ["techdas", "sme", "kronos-audio", "goldmund"]

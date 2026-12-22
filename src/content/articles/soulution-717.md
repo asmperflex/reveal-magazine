@@ -10,7 +10,7 @@ category: "amplification"
 product: "Soulution 717"
 dek: "Nine owners on What's Best Forum, two press reviews, one show report and one unexplained failure. What a prospective buyer can establish from the record, and what remains open."
 summary: "Soulution's flagship stereo power amplifier, bridgeable to mono, set out as the questions a buyer would ask and answered from three What's Best Forum threads, Positive Feedback and Stereophile: strong owner praise for control and headroom, one failure on the first pair shipped, and a brand repair record owners raise unprompted."
-date: "2026-12-19"
+date: "2026-12-22"
 readMinutes: 6
 price: "$109,975 each (US, Stereophile 2025)"
 priceUsd: 109975

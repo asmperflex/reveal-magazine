@@ -9,7 +9,7 @@ category: "digital"
 stage: "graphite"
 dek: "A $22,000 streaming DAC already does almost everything. What the steps to $226,750 buy, and why the loudest owner testimony for them deserves a second reading."
 summary: "dCS Bartók and Lina, then Rossini, C1.2 and Vivaldi, then the C10, MSB Select, Wadax Reference and dCS Varèse: what each tier adds."
-date: "2026-12-13"
+date: "2026-12-11"
 updated: "2026-12-18"
 readMinutes: 3
 houses: ["dcs", "ch-precision", "msb-technology", "wadax", "linn"]

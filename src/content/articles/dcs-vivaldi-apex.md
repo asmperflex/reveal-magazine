@@ -13,7 +13,7 @@ stage: "graphite"
 dek: "Cambridge’s flagship converter, rebuilt around a quieter Ring DAC. Upgraders hear more body and less hiss; a What’s Best Forum shoot-out used it as the reference and still found it lean."
 summary: "Hi-Fi News measured 0.00004% distortion and a 117 dB signal-to-noise ratio. Owners who upgraded report more density and ambience; an auditioner on What’s Best Forum heard reference resolution but a thin, occasionally hard upper midrange."
 art: "stack"
-date: "2026-12-16"
+date: "2026-12-14"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6

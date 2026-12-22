@@ -9,7 +9,8 @@ category: "loudspeakers"
 product: "Acapella Sphäron Excalibur"
 dek: "Head-high bass columns, scarlet horns, a plasma flame for a tweeter and 620 kilos a side. One listener calls it completely neutral; another blames its midbass."
 summary: "The case file on Acapella's horn flagship: what forum listeners praise and dispute, how the 15-inch and 18-inch versions differ, and what room, floor and budget the speaker asks for."
-date: "2026-12-22"
+date: "2026-12-03"
+updated: "2026-12-22"
 readMinutes: 9
 price: "$362,000 / pair (US, Dagogo 2019); later quotations up to $950,000"
 priceUsd: 362000

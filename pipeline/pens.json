@@ -1,5 +1,5 @@
 {
- "_note": "Reveal's house pens (rule no. 1: every piece its own pen; style changes day to day like a human staff). Each is a Reveal AI column, bylined honestly as such. write.py rotates pens by date so no pen writes two pieces in a day and the same pen rarely meets the same layout two days running. Every pen obeys the charter: neutral, both strengths and weaknesses, owners' reports as the compass, sources, real photos, no forum usernames.",
+ "_note": "Reveal's house pens (rule no. 1: every piece its own pen; style changes day to day like a human staff). Each is a house column, never a named person; the byline adds “Written for Reveal · refined at the editors’ desk”. write.py rotates pens by date so no pen writes two pieces in a day and the same pen rarely meets the same layout two days running. Every pen obeys the charter: neutral, both strengths and weaknesses, owners' reports as the compass, sources, real photos, no forum usernames.",
  "pens": [
   {"id": "long-read", "byline": "The Long Read", "layouts": ["noir", "classic"],
    "voice": "Narrative and patient, like a New Yorker feature. Opens on a concrete scene or moment taken from the owner record (a delivery, a failure, a first night), lets the story carry the facts. Long, flowing paragraphs mixed with one-line paragraphs for emphasis.",

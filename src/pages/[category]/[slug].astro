@@ -89,7 +89,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
         <span class="kick">{KIND[d.kind]} · {c.name}{brand && <> · <a href={`/brands/${brand.id}/`} style="text-decoration:none">{brand.data.name}</a></>}</span>
         <h1>{d.title}</h1>
         <p class="dek">{d.dek}</p>
-        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Reveal AI pen · edited by the panel')}</i></b> : d.ai ? <b>{tr('Written by Reveal AI · edited by the panel')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span>{upd && <><span>·</span><span>{tr('Updated')} <time datetime={upd.toISOString().slice(0, 10)}>{fmtDate(upd)}</time></span></>}<span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
+        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Written for Reveal · refined at the editors’ desk')}</i></b> : d.ai ? <b>{tr('Written for Reveal · refined at the editors’ desk')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span>{upd && <><span>·</span><span>{tr('Updated')} <time datetime={upd.toISOString().slice(0, 10)}>{fmtDate(upd)}</time></span></>}<span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
         <p class="disc">{tr('For reference only. Specifications, prices and assessments come from manufacturers, the press and owner reports; for official information consult the manufacturer’s documentation. All prices are reference prices.')} <a href="/legal/">{tr('Read the legal notice')}</a></p>
         <Share href={canonical} title={d.title} />
       </header>

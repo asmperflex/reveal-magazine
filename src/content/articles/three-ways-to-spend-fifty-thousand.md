@@ -9,7 +9,7 @@ category: "loudspeakers"
 dek: "Wilson's Sasha V, Focal's Scala Utopia Evo and Magico's S3 share a price band. Owners on the forums barely compare them directly; what they argue about is the amplifier each one demands."
 summary: "Three floorstanders around fifty thousand dollars, read through their published loads, the press measurements and what owners on What's Best Forum and Audiogon say about driving them."
 art: "spkF"
-date: "2026-12-18"
+date: "2026-12-17"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/three-ways-to-spend-fifty-thousand-wilson-sasha-v.jpg", "alt": "A Wilson Audio Sasha V loudspeaker in Grigio Medio gloss, grilles off", "fit": "contain", "tone": "studio", "credit": "Wilson Audio"}

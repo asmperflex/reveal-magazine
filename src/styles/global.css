@@ -576,7 +576,7 @@ h1,h2{text-wrap:balance}
   .lay-split .ahead .disc{text-align:left}
   .lay-split .split-stage{aspect-ratio:4/5;max-height:760px}
 }
-@media(max-width:979px){.lay-split .split-stage{margin-bottom:28px}}
+@media(max-width:979px){.lay-split .split-stage{margin-bottom:28px}.lay-split .ahead,.lay-split .ahead .dek{text-align:left;margin-left:0}.lay-split .ahead .by,.lay-split .ahead .share{justify-content:flex-start}}
 /* essay: one quiet column, the reading comes first */
 .lay-essay .ahead h1{font-style:italic;font-weight:400}
 .lay-essay .body{grid-template-columns:minmax(0,680px);justify-content:center}

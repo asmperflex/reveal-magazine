@@ -8,7 +8,7 @@ category: "amplification"
 dek: "One topology wins the prestige and the electricity bill, the other wins the measurements. What owners who switched, and owners who refused, actually report."
 summary: "Heat, idle draw and low-level purity against grip, efficiency and switching artefacts: Audiogon owners, a SoundStage! comparison and a Stereophile power reading, weighed."
 art: "amp"
-date: "2026-12-14"
+date: "2026-12-12"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/ch-m10-inside.jpg", "alt": "Inside the CH Precision M10 linear power amplifier: transformers, capacitor banks and heatsinks", "fit": "contain", "tone": "white", "credit": "CH Precision"}
