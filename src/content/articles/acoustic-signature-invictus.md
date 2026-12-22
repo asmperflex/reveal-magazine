@@ -3,6 +3,7 @@ title: "143 kilos of silence: is the Acoustic Signature Invictus too heavy for i
 seoTitle: "Acoustic Signature Invictus review: owners, six motors, weight and the NEO"
 brand: "acoustic-signature"
 kind: "review"
+framePinned: true
 tier: "ultra"
 category: "analogue"
 product: "Acoustic Signature Invictus"
@@ -22,6 +23,9 @@ image: {"src": "../../assets/photos/cut-invictus.webp", "alt": "The original Aco
 thumb: {"src": "../../assets/photos/cut-invictus.webp", "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 layout: "split"
+ask: "If a lighter machine does it better, what were you admiring in the heavy one?"
+ending: "columns"
+next: "index"
 ---
 
 A long exposure asks for patience. The shutter stays open, the subject moves, and the tripod does its work by leaving no trace of itself in the picture. This particular tripod weighs 143 kilograms.

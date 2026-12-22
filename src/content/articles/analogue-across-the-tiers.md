@@ -1,6 +1,9 @@
 ---
 title: "Analogue across the tiers: how much turntable does a record need?"
 kind: "segment"
+layout: "ledger"
+ending: "plaque"
+next: "feature"
 tier: "ultra"
 category: "analogue"
 stage: "graphite"

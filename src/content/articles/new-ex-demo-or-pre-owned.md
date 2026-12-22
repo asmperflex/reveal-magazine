@@ -1,12 +1,14 @@
 ---
 title: "New, ex-demo or pre-owned: buying wisely at the summit"
 kind: "essay"
+layout: "essay"
+ending: "plaque"
+next: "cards"
 category: "amplification"
 stage: "graphite"
 dek: "The first owner pays for the warranty and takes the depreciation; the second saves the money and may lose the cover. What owners on What's Best Forum and Audiogon report about each path."
 summary: "Depreciation, demo discounts, warranties that do not transfer, shipping through the maker and dealer trade-in rights: the owner evidence on new, ex-demonstration and pre-owned high-end equipment."
 date: "2026-12-07"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "A stacked pair of CH Precision M1.1 amplifiers", "fit": "cover", "tone": "white", "credit": "CH Precision"}

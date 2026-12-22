@@ -3,13 +3,15 @@ title: "Focal Scala Utopia Evo: an easy load on paper, an amplifier argument in 
 seoTitle: "Focal Scala Utopia Evo review: what owners report"
 brand: "focal"
 kind: "review"
+layout: "ledger"
+ending: "checklist"
+next: "price"
 category: "loudspeakers"
 product: "Focal Scala Utopia Evo"
 dek: "92 dB and 8 ohms suggest any amplifier will do. Owners recommend 200 W or more, disagree about Luxman, and spend most of their time on the beryllium tweeter."
 summary: "Focal's three-way beryllium floorstander, read through Audiogon owners, SoundStage! Ultra and a Stereophile show report: detailed without harshness, but particular about amplification."
 art: "spkF"
 date: "2026-12-16"
-layout: "classic"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.3

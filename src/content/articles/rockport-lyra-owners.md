@@ -3,6 +3,9 @@ title: "Rockport Lyra: 1,400 miles, then the long wait"
 seoTitle: "Rockport Lyra review: what owners report, set-up, amplifiers and delays"
 brand: "rockport"
 kind: "review"
+layout: "ledger"
+ending: "night"
+next: "house"
 tier: "ultra"
 category: "loudspeakers"
 product: "Rockport Technologies Lyra"
@@ -24,7 +27,7 @@ image: {"src": "../../assets/photos/rockport-lyra-photo.jpg", "alt": "Rockport T
 thumb: {"src": "../../assets/photos/rockport-lyra-photo.jpg", "alt": "Rockport Technologies Lyra loudspeaker", "fit": "contain", "tone": "graphite"}
 
 pen: "The Long Read"
-layout: "noir"
+ask: "How long would you wait for the last pair you ever buy?"
 ---
 
 The drive was 1,400 miles. In November 2025 a buyer on What's Best Forum reported back from a journey made to answer a question no brochure settles: whether Rockport's Lyra earns its place above the Orion. The two pairs were playing in different rooms, of different size and shape and differently damped, and the buyer conceded as much before saying anything else.

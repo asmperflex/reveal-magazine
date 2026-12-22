@@ -1,13 +1,15 @@
 ---
 title: "American power: four houses that built the big amplifier"
 kind: "philosophy"
+layout: "split"
+ending: "path"
+next: "index"
 tier: "ultra"
 category: "amplification"
 stage: "graphite"
 dek: "Autoformers, valves, in-house gain modules and copper heatsinks: four American answers to the question of how much power is enough, and what owners say each one costs."
 summary: "McIntosh, Audio Research, Boulder and Dan D'Agostino, read through Hi-Fi News and Stereophile measurements and the owners arguing on Audiogon and What's Best Forum."
 date: "2026-12-06"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["mcintosh", "audio-research", "boulder", "dan-dagostino"]

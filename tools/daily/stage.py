@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 import editorial_gate as G
 import language_check as LC
+import rhythm
 from common import ART, PIPE, ROOT, load_json, log, save_json, today
 
 DRAFTS = os.path.join(os.path.dirname(ART), 'drafts')
@@ -47,6 +48,11 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else 'check'
     date = today()
     ed, mon, items = entries(date)
+    if mode == 'check':
+        # law of form (owner's rule, 2026-12-22): each candidate gets a page frame unused in the last 30 pieces, chosen for its content
+        paths = [os.path.join(d, e['slug'] + '.md') for e, d in items]
+        for slug, frame in rhythm.assign([p for p in paths if os.path.exists(p)]).items():
+            log(f"[form] {slug}: {' / '.join(frame)}")
     placed = copy_in(items)
     if mode == 'preview':
         log(f'preview: {len(placed)} candidate pages staged')

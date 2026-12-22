@@ -1,12 +1,14 @@
 ---
 title: "What a master clock really does"
 kind: "essay"
+layout: "split"
+ending: "plaque"
+next: "cards"
 category: "digital"
 dek: "dCS asks £6,750 for a Lina Master Clock; Hi-Fi News heard at most a little more focus. Owners on Audiogon spent thousands and heard tighter bass. Both can be right, and the reason is in the wiring."
 summary: "Jitter, word clock and 10 MHz references: why an external master clock can refine one digital front end and do almost nothing for another, read through owner reports and a sceptical press review."
 art: "dac"
 date: "2026-12-13"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/what-a-master-clock-really-does-dcs-lina-stack.jpg", "alt": "The dCS Lina stack: Network DAC on top, Master Clock in the middle, Headphone Amplifier below", "fit": "contain", "tone": "white", "credit": "dCS, via Hi-Fi News"}

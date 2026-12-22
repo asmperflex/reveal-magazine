@@ -3,6 +3,9 @@ title: "Magico S5 (2024): superb on the bench, 1.03 ohms at 42 Hz"
 seoTitle: "Magico S5 (2024) review: owners, rooms and measurements"
 brand: "magico"
 kind: "review"
+layout: "noir"
+ending: "figures"
+next: "price"
 tier: "ultra"
 category: "loudspeakers"
 product: "Magico S5 (2024)"
@@ -23,7 +26,7 @@ sources: [{"label": "What's Best Forum: Magico S5 2024 in the house, owner threa
 image: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite", "credit": "Magico"}
 thumb: {"src": "../../assets/photos/magico-s5-2024-gloss.jpg", "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background", "fit": "contain", "tone": "graphite"}
 pen: "The Bench"
-layout: "split"
+ask: "Do you know the lowest impedance your amplifier has ever had to face?"
 ---
 
 One ohm and three hundredths. That is the equivalent peak dissipation resistance, the load an amplifier effectively has to drive, which John Atkinson measured for the Magico S5 (2024) at 42 Hz in Stereophile's July 2025 lab report. Magico's own figure is a nominal 4 ohms. Atkinson's conclusion, after the same measurements, was that the S5 "offers superb measured performance".

@@ -33,6 +33,28 @@ Vietnamese equivalents (same order): `## Phòng nghe và hệ thống`, `## Đi�
 
 Profiles (kind profile): open reference page, no cut. Sections `## The design`, `## Where it sits` and, where owner reports exist, `## What owners report` (with sources). VI: `## Thiết kế`, `## Vị trí trong dòng sản phẩm`, `## Chủ sở hữu nói gì`.
 
+## The law of form: no page frame twice in 30 pieces [gate] (owner's rule, 2026-12-22)
+Every article states `layout`, `ending` and `next` in its front matter, **chosen for its content**. Counted across the whole site in publishing order:
+1. The page frame (`layout` + `ending`) of a piece must not appear in any of the 30 pieces before it.
+2. A piece shares neither its layout nor its ending with the two pieces just before it, and does not send the reader on (`next`) the way the last one did.
+3. The page must have the material: `noir` a dark photograph or a cut-out, `night` a `pull`, `figures` three short specs, `house` a sister piece, `price` a rival for similar money.
+
+`tools/editorial_gate.py` stops the build on any breach; nothing with a repeated frame can be published. `python3 tools/rhythm.py --assign` picks a frame that fits; the daily pipeline calls it by itself. `framePinned: true` protects a frame art-directed by hand. If the tool reports that no frame is left, **design a new layout or ending. Never shorten the 30.**
+
+| `layout` | made for | | `ending` | made for |
+|---|---|---|---|---|
+| poster | a full-frame photograph and a short headline | | debate | as many points for as against |
+| gallery | an object on white, hung like a framed print | | checklist | costly pieces, more caveats than praise |
+| split | a tall or single object beside the headline | | balance, columns | praise and caveats weighed line by line |
+| noir | a photograph made for the dark | | night | a closing sentence worth a dark page (`pull`) |
+| ledger | many facts and figures | | figures | three numbers that tell the story |
+| essay | writing that carries itself | | brief | the piece in one paragraph |
+| folio | a short profile, two newspaper columns | | creed, hallmarks | the maker's belief, the marks of the house |
+| classic | anything | | plaque, path | a museum label; the argument retraced |
+| duel | head to head only | | counsel, tables, traits | head to head only |
+
+`next`: cards, feature, index, price, house. Daily pieces also carry `ask`: one closing question that only this piece could ask.
+
 ## Minimums [gate]
 | kind | body words (EN) | sources | photo |
 |---|---|---|---|

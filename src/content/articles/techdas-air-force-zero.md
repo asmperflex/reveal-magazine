@@ -3,6 +3,9 @@ title: "TechDAS Air Force Zero: the turntable at the edge of physics"
 seoTitle: "TechDAS Air Force Zero turntable review: what owners report"
 brand: "techdas"
 kind: "review"
+layout: "noir"
+ending: "columns"
+next: "house"
 tier: "ultra"
 category: "analogue"
 product: "TechDAS Air Force Zero"
@@ -11,7 +14,6 @@ dek: "Five platters floating as one on ten microns of air, three outboard power 
 summary: "Hideaki Nishikawa’s air-bearing flagship, built in a run of about 40: what its owners in Hong Kong and the press found, and the logistics nobody prints in a brochure."
 art: "ttX"
 date: "2026-12-17"
-layout: "noir"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.9

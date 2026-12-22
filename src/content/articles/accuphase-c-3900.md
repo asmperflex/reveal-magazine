@@ -3,6 +3,7 @@ title: "Accuphase spent fifty years on the volume knob. Meet the C-3900"
 seoTitle: "Accuphase C-3900 review: owners, AAVA volume control, C-3850 comparison and price"
 brand: "accuphase"
 kind: "review"
+framePinned: true
 tier: "ultra"
 category: "amplification"
 product: "Accuphase C-3900"
@@ -22,7 +23,10 @@ sources: [{"label": "Audiogon: Accuphase experiences thread", "url": "https://fo
 image: {"src": "../../assets/photos/cut-accuphase-c-3900.webp", "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open", "fit": "contain", "tone": "studio", "credit": "safeandsoundhq.com"}
 thumb: {"src": "../../assets/photos/cut-accuphase-c-3900.webp", "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open", "fit": "contain", "tone": "studio"}
 pen: "The Column"
-layout: "classic"
+layout: "ledger"
+ask: "When did you last hear your volume control, and how would you know?"
+ending: "balance"
+next: "house"
 ---
 
 The Accuphase C-3900 is not a dramatic improvement on the preamplifier it replaced. Professional reviewers, setting it beside the C-3850 of 2016, have called the differences evolutionary, and they have said so of a machine that arrived around 2020 to mark its maker's fiftieth anniversary, weighs 24.6 kilograms, and stood at $38,475 on Accuphase's American price list in 2024. Yet reviewers and owners have also described it as unambiguously better than its predecessor. We are asked to hold together an advance that few dispute and a novelty that hardly anybody claims.

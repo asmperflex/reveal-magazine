@@ -1,0 +1,62 @@
+---
+// How a piece closes. Reviews weigh their evidence (pros, cons, pull); other pieces close on a creed, a number, a label, a line.
+import { Image } from 'astro:assets';
+import { tr, fmtDate, KIND } from '../lib';
+const { d, kind, brand, toc, cat } = Astro.props;
+// Three figures short enough to be set large: "Weight: 84 kg", not a sentence.
+const figs: [string, string][] = (d.specs ?? []).map(([k, v]: [string, string]) => [k, v.split(/;| \(|, /)[0]]).filter(([, v]) => v.length <= 18 && /^[^A-Za-z]*\d/.test(v)).slice(-3);
+const pros: string[] = d.pros ?? [], cons: string[] = d.cons ?? [];
+const say = (xs: string[]) => xs.map((x) => x.replace(/[.;]$/, '') + '.').join(' ');
+const rows = Array.from({ length: Math.max(pros.length, cons.length) }, (_, i) => [pros[i], cons[i]]);
+---
+{kind !== 'night' && d.pull && <p class="pull">{d.pull}</p>}
+{kind === 'columns' && (
+  <div class="pc stone" id="praise" style="background:var(--line)">
+    <div><h3>{tr('Praised for')}</h3><ul>{pros.map((x) => <li>{x}</li>)}</ul></div>
+    <div><h3>{tr('Worth knowing')}</h3><ul>{cons.map((x) => <li>{x}</li>)}</ul></div>
+  </div>)}
+{kind === 'debate' && (
+  <div class="end-debate" id="praise">
+    <h2>{tr('The case, both ways')}</h2>
+    {rows.map(([p, c]) => <div class="rw">{p && <p class="p"><small>{tr('For')}</small>{p}</p>}{c && <p class="c"><small>{tr('Against')}</small>{c}</p>}</div>)}
+  </div>)}
+{kind === 'checklist' && (
+  <div class="end-check" id="praise">
+    <h2>{tr('Before you sign')}</h2>
+    <ol>{cons.map((x) => <li>{x}</li>)}</ol>
+    <h3>{tr('And what you would be signing for')}</h3>
+    <ul>{pros.map((x) => <li>{x}</li>)}</ul>
+  </div>)}
+{kind === 'night' && (
+  <div class="end-night" id="praise">
+    <p class="q">{d.pull}</p>
+    <div><div><h3>{tr('In its favour')}</h3>{pros.map((x) => <p>{x}</p>)}</div><div><h3>{tr('On the other hand')}</h3>{cons.map((x) => <p>{x}</p>)}</div></div>
+  </div>)}
+{kind === 'balance' && (
+  <div class="end-balance" id="praise">
+    <h2>{tr('On balance')}</h2>
+    <ul>{pros.map((x) => <li class="p">{x}</li>)}{cons.map((x) => <li class="c">{x}</li>)}</ul>
+  </div>)}
+{kind === 'figures' && (
+  <div class="end-figures" id={pros.length ? 'praise' : undefined}>
+    <h2>{tr('Three figures to remember')}</h2>
+    <dl>{figs.map(([k, v]) => <div><dd>{v}</dd><dt>{k}</dt></div>)}</dl>
+  </div>)}
+{kind === 'brief' && (
+  <div class="end-brief" id={pros.length ? 'praise' : undefined}><small>{tr('In short')}</small><p>{d.summary}</p></div>)}
+{pros.length > 0 && (kind === 'figures' || kind === 'brief') && (
+  <div class="end-lines">
+    <p><b>{tr('In its favour')}.</b> {say(pros)}</p>
+    <p><b>{tr('To weigh against it')}.</b> {say(cons)}</p>
+  </div>)}
+{kind === 'creed' && brand && (
+  <blockquote class="end-creed"><p>“{brand.data.creed}”</p><cite>{brand.data.name}, {brand.data.origin}</cite></blockquote>)}
+{kind === 'hallmarks' && brand && (
+  <div class="end-marks"><h2>{tr('How to recognise the house')}</h2><ul>{brand.data.hallmarks.map((x: string) => <li>{x}</li>)}</ul><p>{brand.data.name}, {brand.data.origin}{brand.data.founded && `, ${tr('since')} ${brand.data.founded}`}</p></div>)}
+{kind === 'plaque' && (d.image ?? d.thumb) && (
+  <figure class="end-plaque">
+    <Image src={(d.image ?? d.thumb).src} alt={(d.image ?? d.thumb).alt} widths={[360, 720]} sizes="(max-width: 600px) 100vw, 360px" format="webp" quality={78} loading="lazy" />
+    <figcaption><b>{d.product ?? d.title}</b>{brand && <span>{brand.data.name}, {brand.data.origin}</span>}<span>{d.type ?? `${KIND[d.kind as keyof typeof KIND]}, ${cat}`}</span>{d.price && <span>{tr('Ref. price')} {d.price}</span>}<i>{(d.image ?? d.thumb).alt}.</i></figcaption>
+  </figure>)}
+{kind === 'path' && (
+  <div class="end-path"><h2>{tr('The way we came')}</h2><ol>{toc.map((x: any) => <li><a href={`#${x.slug}`}>{x.text}</a></li>)}</ol></div>)}

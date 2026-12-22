@@ -43,6 +43,17 @@ Hồ sơ thiết bị (profile) là trang tra cứu mở, không cắt, nhưng v
 
 Ngoài ra: không có số liệu bịa. Thanh "đồng thuận" chỉ được hiện khi có `consensusBasis` ghi rõ đã đọc bao nhiêu nguồn, và con số là tỷ lệ nguồn khen phẩm chất đó.
 
+## 4b. Luật hình thức: cấm trùng khung trang trong 30 bài (chủ tạp chí ban hành, 22/12/2026)
+
+> "Kiểu bố cục và khung trang nghiêm cấm trùng trong 30 bài gần nhất, chọn theo nội dung từng bài, áp dụng cho cả site."
+> "Lỗi nhàm chán về hình thức này không bao giờ được lặp lại."
+
+1. Khung trang của một bài (bố cục + cách kết bài) không được trùng với bất kỳ bài nào trong 30 bài đăng trước nó, tính chung mọi thể loại trên toàn site.
+2. Hai bài liền trước cũng không được cùng bố cục hoặc cùng cách kết; phần dẫn đọc tiếp ở chân bài phải khác bài ngay trước.
+3. Khung được chọn theo nội dung (ảnh, thông số, giá, ưu nhược điểm, độ dài), không bốc thăm. Bảng chọn nằm trong `STYLEBOOK.md`.
+4. Máy kiểm `tools/editorial_gate.py` chặn đăng nếu vi phạm. Quy trình daily tự chọn khung qua `tools/rhythm.py` và kiểm lại trước khi đăng.
+5. Khi hết khung hợp lệ thì phải thiết kế thêm bố cục hoặc cách kết mới. Không được hạ con số 30.
+
 ## 5. Pháp lý
 
 - Mọi thông tin, thông số, đánh giá trên Reveal chỉ là thông tin tham khảo cho người đọc; thông tin chính thức xin xem tài liệu của hãng. Mỗi trang có dòng nhắc này và liên kết tới trang Miễn trừ trách nhiệm (/legal/).

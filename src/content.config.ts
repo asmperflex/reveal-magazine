@@ -29,7 +29,12 @@ const articles = defineCollection({
     ai: z.boolean().default(false),
     // Daily pieces: the house pen (column) that wrote it and its art direction (rule no. 1: no two pieces look alike).
     pen: z.string().optional(),
-    layout: z.enum(['classic', 'noir', 'split', 'essay']).default('classic'),
+    layout: z.enum(['classic', 'noir', 'split', 'essay', 'poster', 'ledger', 'gallery', 'folio', 'duel']).default('classic'),
+    // How the piece closes and where it sends the reader. Set by tools/rhythm.py: layout + ending never repeats within 30 pieces.
+    ending: z.enum(['columns', 'debate', 'checklist', 'night', 'balance', 'figures', 'brief', 'creed', 'hallmarks', 'plaque', 'path', 'counsel', 'tables', 'traits']).optional(),
+    framePinned: z.boolean().default(false), // art-directed by hand: a fresh deal leaves it alone
+    next: z.enum(['cards', 'feature', 'index', 'price', 'house']).optional(),
+    ask: z.string().optional(), // a closing question, only this piece could ask it
     houses: z.array(z.string()).optional(),
     tiers: z.array(z.object({ name: z.string(), band: z.string(), examples: z.string(), gains: z.string(), slugs: z.array(z.string()).default([]) })).optional(),
     readMinutes: z.number().default(5),

@@ -1,6 +1,9 @@
 ---
 title: "Loudspeakers across the tiers: from fifty thousand to the summit"
 kind: "segment"
+layout: "classic"
+ending: "plaque"
+next: "feature"
 category: "loudspeakers"
 tier: "ultra"
 stage: "graphite"

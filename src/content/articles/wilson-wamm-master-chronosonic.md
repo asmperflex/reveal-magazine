@@ -3,6 +3,9 @@ title: "Wilson WAMM Master Chronosonic: a life’s work"
 seoTitle: "Wilson Audio WAMM Master Chronosonic review: what listeners and the press report"
 brand: "wilson-audio"
 kind: "review"
+layout: "poster"
+ending: "balance"
+next: "cards"
 tier: "ultra"
 category: "loudspeakers"
 product: "Wilson Audio WAMM Master Chronosonic"
@@ -11,7 +14,6 @@ dek: "Dave Wilson’s final design: seventy pairs, $685,000 each, aligned to abo
 summary: "A seven-driver front array, a rear-firing tweeter and midrange, and an alignment gantry adjustable to about 2 µs. Its record is one of demonstrations, not of owners, and that is the first thing a reader should know."
 art: "spkW"
 date: "2026-12-17"
-layout: "classic"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.8

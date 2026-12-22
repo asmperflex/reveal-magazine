@@ -1,13 +1,15 @@
 ---
 title: "Machined to vanish: the art of the inert loudspeaker"
 kind: "philosophy"
+layout: "split"
+ending: "brief"
+next: "feature"
 tier: "ultra"
 category: "loudspeakers"
 stage: "graphite"
 dek: "Aluminium slabs, carbon-fibre shells and mineral-loaded polymers: four American houses spend fortunes so that the cabinet makes no sound. Read closely, none of them trusts a single material to do it."
 summary: "Magico, YG Acoustics, Rockport and Wilson Audio, read through Hi-Fi News reviews, lab notes and designer interviews: how each one silences the box, and what the method costs."
 date: "2026-12-12"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["magico", "yg-acoustics", "rockport", "wilson-audio"]
