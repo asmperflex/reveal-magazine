@@ -13,7 +13,7 @@ pros: ["Độ lệch tốc độ đo được 0,02% (Stereophile)", "Chủ sở 
 cons: ["455 kg giao trong sáu thùng; lắp đặt cần cả một đội", "Ba hộp nguồn và bơm rời, cộng dây tonearm chạy dài", "Chỉ khoảng 40 chiếc và giá khởi điểm 450.000 USD"]
 image: {"src": "../../assets/photos/techdas-afz.jpg", "alt": "Mâm đĩa TechDAS Air Force Zero màu đen và kim loại đánh bóng, gắn hai cần tay", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 cover: {"src": "../../assets/photos/techdas-afz-cover.png", "alt": "Mâm đĩa TechDAS Air Force Zero màu đen và kim loại đánh bóng", "fit": "contain", "tone": "graphite", "credit": "TechDAS"}
-thumb: {"src": "../../assets/photos/techdas-afz-platter.jpg", "alt": "Cận cảnh mâm và cần tay của Air Force Zero", "fit": "cover", "tone": "graphite"}
+thumb: {"src": "../../assets/photos/fade-techdas-afz-platter.jpg", "alt": "Cận cảnh mâm và cần tay của Air Force Zero", "fit": "cover", "tone": "graphite"}
 ---
 
 Hideaki Nishikawa tạo ra Air Force Zero để gạt bỏ những lời bào chữa cơ khí cuối cùng của việc phát đĩa than, và ông làm điều đó triệt để đến mức những tranh luận còn lại quanh nó không còn xoay quanh bản thân chiếc mâm. Một chồng mâm năm lớp, được giữ thành một khối bằng áp suất khí, nổi trên lớp khí nén dày mười micron. Động cơ là những chiếc Papst ba pha thuộc dạng hàng tồn kho chưa dùng, vốn được chế tạo cho trục capstan của máy băng Revox, được phục chế với trục đệm khí và bánh đà, điều khiển bởi bộ tổng hợp số trực tiếp (DDS) khóa theo dao động thạch anh. Stereophile đo được độ lệch tốc độ sau lọc chỉ 0,02%.

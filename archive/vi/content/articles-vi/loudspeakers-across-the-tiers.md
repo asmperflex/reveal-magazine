@@ -6,7 +6,7 @@ tier: "ultra"
 stage: "graphite"
 dek: "Từ những cặp loa cây 40.000 USD đến flagship 750.000 USD, mỗi bậc lên lại đòi hỏi căn phòng nhiều hơn. Mỗi tầng thêm được gì, và vật lý âm trầm quyết định bạn có nghe được điều đó hay không."
 summary: "Wilson, Focal và Magico ở tầm 40.000–75.000 USD đặt cạnh WAMM, M9 và Enigma Veyron: mỗi bậc mang lại gì về tầm vóc, hoàn thiện và căn phòng nó đòi hỏi."
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Cặp loa Wilson Audio WAMM Master Chronosonic trong phòng nghe", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "Cặp loa Wilson Audio WAMM Master Chronosonic trong phòng nghe", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 thumb: {"src": "../../assets/photos/magico-m9-side.jpg", "alt": "Magico M9 loudspeaker in profile", "fit": "cover", "tone": "graphite"}
 date: "2026-12-16"
 updated: "2026-12-18"

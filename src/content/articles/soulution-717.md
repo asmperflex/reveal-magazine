@@ -22,8 +22,8 @@ pros: ["Owners moving from Soulution's 700 and 701 judge it better across the bo
 cons: ["The first pair shipped took out a set of Rockport Lyra tweeters within hours; no cause has been published", "The thread leaves open whether the 717 has protection circuitry or is burned in before shipping", "Owners report repairs of older Soulution models lasting up to two years", "Two bridged units draw up to 3,200 W at maximum and 600 W at idle, by the maker's figures"]
 pull: "The record holds nine owners, one failure and no diagnosis. A buyer is weighing praise from the many against an unanswered question from the one."
 pen: "Owners' Dossier"
-image: {"src": "../../assets/photos/soulution-717-front.jpg", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "cover", "tone": "white", "credit": "Soulution, via The Audio Association"}
-thumb: {"src": "../../assets/photos/soulution-717-front.jpg", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "cover", "tone": "white"}
+image: {"src": "../../assets/photos/cut-soulution-717-front.webp", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "contain", "tone": "studio", "credit": "Soulution, via The Audio Association"}
+thumb: {"src": "../../assets/photos/cut-soulution-717-front.webp", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "contain", "tone": "studio"}
 sources: [{"label": "What's Best Forum: Soulution 717 Amplifier, my actual experience (owner thread)", "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/"}, {"label": "What's Best Forum: Soulution 717, my actual experience, latest page (owners on one vs two 717s)", "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/latest"}, {"label": "What's Best Forum: Soulution 717 truly special (owner thread)", "url": "https://www.whatsbestforum.com/threads/soulution-717-truly-special.42772/"}, {"label": "What's Best Forum: Zellaton and my ascent to Soulution (owner thread, page 11)", "url": "https://www.whatsbestforum.com/threads/zellaton-and-my-ascent-to-soulution.39411/page-11"}, {"label": "Positive Feedback / High Fidelity: Soulution 717 review (2026)", "url": "https://positive-feedback.com/high-fidelity/soulution-717-amplifier/"}, {"label": "Stereophile: AXPONA 2025 report, Axiss Audio room with Soulution 717", "url": "https://www.stereophile.com/content/axiss-audio-soulution-amplification-telos-power-gear-acoustic-grove-treatments-beauty-brawn"}, {"label": "The Absolute Sound: Soulution 717 review (2026)", "url": "https://www.theabsolutesound.com/articles/soulution-717-power-amp-review/"}, {"label": "6moons: Soulution 717 announcement", "url": "https://6moons.com/newsroom_articles/soulution-717"}]
 ask: "What would a year's ownership have to tell you before you paid for the second?"
 ---
@@ -44,7 +44,7 @@ The thread about the failed pair ran to 107 posts over six pages, which is why t
 
 One, by design, though most owners on the record use two. The 717 is a stereo amplifier rated by Soulution at 150 W per channel into 8 Ω, 300 W into 4 Ω and 600 W into 2 Ω. It can also run as dual mono or bridged, when the maker gives 600 W into 8 Ω and 2,400 W into 2 Ω. Four of the owners below run a bridged pair.
 
-![The rear panel of a Soulution 717: line inputs at the top, the selector for stereo, dual or mono operation, two pairs of speaker terminals and the mains inlet below](../../assets/photos/soulution-717-rear.jpg)
+![The rear panel of a Soulution 717: line inputs at the top, the selector for stereo, dual or mono operation, two pairs of speaker terminals and the mains inlet below](../../assets/photos/fade-soulution-717-rear.jpg)
 
 *The rear panel, where one 717 becomes two: the input block is marked for stereo, dual or bridged mono use. Photo: Positive Feedback / High Fidelity.*
 
@@ -58,7 +58,7 @@ A Zellaton owners' thread adds two more from September 2025. The Italian owner c
 
 ## What do owners hear that they did not before?
 
-![Close-up of the Soulution 717's red dot-matrix display reading "Soulution 717, Nature of Sound" on the silver front panel](../../assets/photos/soulution-717-display.jpg)
+![Close-up of the Soulution 717's red dot-matrix display reading "Soulution 717, Nature of Sound" on the silver front panel](../../assets/photos/fade-soulution-717-display.jpg)
 
 *The front display at switch-on. Photo: Positive Feedback / High Fidelity.*
 
@@ -72,7 +72,7 @@ Pacuła reaches similar conclusions on Harbeth M40.1 monitors, with Soulution's 
 
 The owner had a Horizon 360 feeding a Soulution 727 preamplifier and two 717s bridged to mono into Rockport Lyras. Before anything went wrong, that owner's verdict was the strongest on the record.
 
-![Front panel of the Soulution 727 preamplifier, a slim silver chassis with a central display](../../assets/photos/soulution-727-photo.jpg)
+![Front panel of the Soulution 727 preamplifier, a slim silver chassis with a central display](../../assets/photos/cut-soulution-727-photo.webp)
 
 *This is the Soulution 727 preamplifier, not the 717: it fed the two bridged 717s in the system whose Lyra tweeters failed. Photo: Soulution, via Stereophile.*
 
@@ -84,7 +84,7 @@ After several hours at what the owner calls reasonable levels, the treble droppe
 
 ## Should Soulution's service record weigh on the decision?
 
-![Inside the Soulution 717 with the lid removed: densely populated circuit boards between the side heatsinks](../../assets/photos/soulution-717-inside.jpg)
+![Inside the Soulution 717 with the lid removed: densely populated circuit boards between the side heatsinks](../../assets/photos/fade-soulution-717-inside.jpg)
 
 *Under the lid: Soulution specifies four 600 VA switch-mode supplies for the 717. Photo: Positive Feedback / High Fidelity.*
 

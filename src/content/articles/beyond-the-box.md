@@ -13,7 +13,7 @@ date: "2026-12-08"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["living-voice", "avantgarde", "mbl"]
-image: {"src": "../../assets/photos/beyond-the-box-mbl-101e.jpg", "alt": "A pair of MBL 101 E MkII Radialstrahler loudspeakers in black and chrome, the carbon-fibre 'melon' drivers above their bass enclosures", "fit": "contain", "tone": "white", "credit": "MBL, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-beyond-the-box-mbl-101e.webp", "alt": "A pair of MBL 101 E MkII Radialstrahler loudspeakers in black and chrome, the carbon-fibre 'melon' drivers above their bass enclosures", "fit": "contain", "tone": "studio", "credit": "MBL, via Hi-Fi News"}
 sources: [{"label": "Hi-Fi News: MBL Radialstrahler 101 E MkII loudspeaker review", "url": "https://www.hifinews.com/content/mbl-radialstrahler-101-e-mkii-loudspeaker"}, {"label": "Hi-Fi News: MBL 101 E MkII lab report", "url": "https://www.hifinews.com/content/mbl-radialstrahler-101-e-mkii-loudspeaker-lab-report"}, {"label": "Hi-Fi News: Avantgarde Duo Primo XD loudspeaker review", "url": "https://www.hifinews.com/content/avantgarde-duo-primo-xd-loudspeaker"}, {"label": "Hi-Fi News: Avantgarde Duo Primo XD lab report", "url": "https://www.hifinews.com/node/130909"}, {"label": "Hi-Fi News: Avantgarde UNO XD sidebar, \"Horns of Plenty\"", "url": "https://www.hifinews.com/content/avantgarde-acoustic-uno-xd-loudspeaker-sidebar-horns-plenty"}, {"label": "Hi-Fi News: Living Voice R80 review, interview with Kevin Scott", "url": "https://www.hifinews.com/content/living-voice-r80-loudspeaker-kevin-scott"}]
 ---
 

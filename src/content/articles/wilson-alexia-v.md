@@ -22,7 +22,7 @@ typeNote: "three modules, separately adjustable midrange and tweeter"
 specs: [["Tweeter", "1\" carbon/silk dome (CSC)"], ["Midrange", "7\" cellulose/carbon composite, Alnico QuadraMag motor"], ["Woofers", "one 10\" and one 8\", rear-ported"], ["Enclosures", "X-Material throughout, V-Material nested in woofer and midrange tops"], ["Size", "129 × 40 × 61 cm (hwd) without spikes"], ["Weight", "120 kg each"]]
 specSource: "Driver complement, size and weight from Hi-Fi News; materials from Wilson Audio; US price from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Wilson Audio: Alexia V product page", "url": "https://www.wilsonaudio.com/products/alexia/alexia-v"}, {"label": "Hi-Fi News: Wilson Audio Alexia V review", "url": "https://www.hifinews.com/node/133070"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}, {"label": "What Hi-Fi?: Alexia V launch report", "url": "https://www.whathifi.com/news/wilson-audio-alexia-v-speakers-are-an-pound80k-feat-of-high-end-hi-fi-engineering"}]
-image: {"src": "../../assets/photos/wilson-alexia-v-modules.jpg", "alt": "Upper modules of a Wilson Audio Alexia V in Chalk finish, showing the tweeter and midrange housings", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-alexia-v-modules.jpg", "alt": "Upper modules of a Wilson Audio Alexia V in Chalk finish, showing the tweeter and midrange housings", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
 ## Separate modules for midrange and tweeter

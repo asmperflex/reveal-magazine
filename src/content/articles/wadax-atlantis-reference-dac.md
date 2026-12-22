@@ -22,7 +22,7 @@ typeNote: "three chassis"
 specs: [["Chassis", "dual-mono DAC/control unit and two handed power supplies"], ["Topology", "dual differential, four DAC chips, musIC feed-forward error correction"], ["Clock", "derived from the Zepto Reference"], ["Inputs", "2 × AES, 4 × S/PDIF, USB, Wadax Link, Wadax Reference Link"], ["Weight", "78 kg total"]]
 specSource: "Details and price as reported by The Audio Beat."
 sources: [{"label": "The Audio Beat: Wadax Atlantis Reference DAC review (Roy Gregory)", "url": "https://www.theaudiobeat.com/equipment/wadax_atlantis_reference.htm"}]
-image: {"src": "../../assets/photos/wadax-atlantis-reference-dac-photo.jpg", "alt": "Wadax Atlantis Reference components racked at High End Munich 2023", "fit": "cover", "tone": "graphite", "credit": "Stereophile, High End Munich 2023"}
+image: {"src": "../../assets/photos/fade-wadax-atlantis-reference-dac-photo.jpg", "alt": "Wadax Atlantis Reference components racked at High End Munich 2023", "fit": "cover", "tone": "graphite", "credit": "Stereophile, High End Munich 2023"}
 ---
 
 ## Three chassis and feed-forward correction

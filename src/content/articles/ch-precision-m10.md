@@ -21,7 +21,7 @@ typeNote: "class AB, two chassis, stereo, mono, bridged or bi-amp"
 specs: [["Power, stereo", "2 × 300 W into 8 Ω"], ["Configurations", "stereo, monoblock, bridged, bi-amp"], ["Feedback", "global, 0–100% in 1% steps, adjustable by app"], ["Power supply", "outboard chassis, two 1.8 kVA toroids, 480,000 µF; nearly 1 F in total with the amplifier chassis"], ["Bias", "ExactBias, sensing output-transistor temperature on the die"], ["Weight", "131 kg for both chassis"]]
 specSource: "UK prices, weight and power supply from Hi-Fi News (Mark Craven, March 2026); ExactBias and feedback range from CH Precision."
 sources: [{"label": "Hi-Fi News: CH Precision L10/M10 review (2026)", "url": "https://www.hifinews.com/content/ch-precision-l10m10-prepower-amplifiers"}, {"label": "CH Precision: M10 Reference Power Amplifier product page", "url": "https://www.ch-precision.com/m10-reference-power-amplifier"}]
-image: {"src": "../../assets/photos/ch-precision-m10-front.jpg", "alt": "CH Precision M10 in silver: amplifier chassis with power display stacked on its matching power-supply chassis", "fit": "contain", "tone": "white", "credit": "CH Precision"}
+image: {"src": "../../assets/photos/cut-ch-precision-m10-front.webp", "alt": "CH Precision M10 in silver: amplifier chassis with power display stacked on its matching power-supply chassis", "fit": "contain", "tone": "studio", "credit": "CH Precision"}
 ---
 
 ## Nearly one farad and adjustable feedback

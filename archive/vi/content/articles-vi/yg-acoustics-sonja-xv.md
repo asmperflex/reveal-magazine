@@ -19,7 +19,7 @@ typeNote: "bốn đường tiếng, hệ bốn tháp"
 specs: [["Cấu hình", "mỗi bên một tháp chính và một tháp trầm, 12 module nhôm"], ["Củ loa mỗi bên", "tweeter BilletDome, 2 trung, 3 trung trầm, 4 trầm (BilletCore)"], ["Cuộn cảm", "cuộn xuyến lõi không khí ToroAir"], ["Độ nhạy", "88 dB/2,83 V/1 m"], ["Chiều cao", "khoảng 1.790 mm"], ["Trọng lượng", "210 kg mỗi tháp"]]
 specSource: "Thông số và giá theo The Absolute Sound; chi tiết BilletCore và công ty theo Hi-Fi News."
 sources: [{"label": "Hi-Fi News: YG Acoustics Cairn review (BilletCore and ForgeCore)", "url": "https://www.hifinews.com/content/yg-acoustics-cairn-loudspeaker"}, {"label": "Hi-Fi News: Cairn review sidebar, YG’s new ownership", "url": "https://www.hifinews.com/content/yg-acoustics-cairn-loudspeaker-new-generation"}, {"label": "The Absolute Sound: Sonja XV review (Chris Martens)", "url": "https://www.theabsolutesound.com/articles/yg-acoustics-sonja-xv-multi-cabinet-loudspeaker-system/"}]
-image: {"src": "../../assets/photos/yg-acoustics-sonja-xv-photo.jpg", "alt": "Các tháp loa YG Acoustics Sonja XV tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
+image: {"src": "../../assets/photos/fade-yg-acoustics-sonja-xv-photo.jpg", "alt": "Các tháp loa YG Acoustics Sonja XV tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
 ---
 
 ## Thiết kế

@@ -12,7 +12,7 @@ specs: [["Kiến trúc", "Ring DAC Apex"], ["Mức ra tối đa", "5,88 V, đi�
 specSource: "Số đo, giá và kích thước theo báo cáo phòng đo của Hi-Fi News."
 pros: ["Người nâng cấp ghi nhận thân âm, mật độ và không khí phòng diễn nhiều hơn Vivaldi đời trước", "Độ méo và nhiễu đo được ở giới hạn của kỹ thuật hiện nay", "Chủ sở hữu tinh chỉnh được chất âm bằng bộ lọc, mapping và upsampler tùy chọn"]
 cons: ["Có thể nghe gầy và lạnh, nhất là giọng hát ở âm vực cao, trong một số hệ thống", "Chất âm thay đổi rõ theo thiết lập bộ lọc, mapping và upsampler", "Trọn bộ, kể cả upsampler và clock, nhân lên chi phí và chỗ đặt"]
-image: {"src": "../../assets/photos/dcs-vivaldi-apex-inside.jpg", "alt": "Bên trong DAC dCS Vivaldi Apex: bo mạch Ring DAC Apex và hai biến áp bọc vỏ xanh, nhìn từ trên xuống", "fit": "contain", "tone": "white", "credit": "Hi-Fi News & Record Review"}
+image: {"src": "../../assets/photos/melt-dcs-vivaldi-apex-inside.jpg", "alt": "Bên trong DAC dCS Vivaldi Apex: bo mạch Ring DAC Apex và hai biến áp bọc vỏ xanh, nhìn từ trên xuống", "fit": "contain", "tone": "white", "credit": "Hi-Fi News & Record Review"}
 thumb: {"src": "../../assets/photos/dcs-vivaldi-apex-dac.jpg", "alt": "DAC dCS Vivaldi Apex màu bạc", "fit": "contain", "tone": "white"}
 ---
 

@@ -7,7 +7,7 @@ type: "Preamp"
 typeNote: "hai khối, ngõ ra đèn và bán dẫn, có phono"
 specs: [["Ngõ ra", "tầng đèn và tầng bán dẫn riêng"], ["Đèn", "12AX7A và 12AT7"], ["Ngõ vào", "sáu cân bằng, bốn đơn, hai phono (MM/MC)"], ["Khác", "ngõ tai nghe"]]
 specSource: "Chi tiết và giá theo Recommended Components 2026 của Stereophile; lịch sử hãng theo Hi-Fi News."
-image: {"src": "../../assets/photos/mcintosh-c12000-photo.jpg", "alt": "Bộ điều khiển và preamp đèn McIntosh C12000 trên kệ tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)", "pos": "50% 20%"}
+image: {"src": "../../assets/photos/fade-mcintosh-c12000-photo.jpg", "alt": "Bộ điều khiển và preamp đèn McIntosh C12000 trên kệ tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)", "pos": "50% 20%"}
 ---
 
 ## Thiết kế

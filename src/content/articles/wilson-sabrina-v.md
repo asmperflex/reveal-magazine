@@ -22,7 +22,7 @@ typeNote: "three-way, rear-ported"
 specs: [["Tweeter", "1\" CSC dome"], ["Midrange", "7\" QuadraMag paper pulp"], ["Woofer", "8\" paper pulp, rear port"], ["Enclosure", "X-, V- and H-Materials; H-Material front baffle"], ["Sensitivity", "87 dB/W/m (specified)"], ["Impedance", "4 Ω (2.2 Ω min.)"]]
 specSource: "Specifications and price from Stereophile’s Recommended Components 2026; materials and driver lineage from Wilson Audio."
 sources: [{"label": "Wilson Audio: Sabrina V product page", "url": "https://www.wilsonaudio.com/products/sabrina/sabrina-v"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/wilson-sabrina-v-white.jpg", "alt": "A Wilson Audio Sabrina V loudspeaker in Ethereal White Satin without its grille", "fit": "contain", "tone": "graphite", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/cut-wilson-sabrina-v-white.webp", "alt": "A Wilson Audio Sabrina V loudspeaker in Ethereal White Satin without its grille", "fit": "contain", "tone": "graphite", "credit": "Wilson Audio"}
 ---
 
 ## Borrowed drivers and a new baffle material

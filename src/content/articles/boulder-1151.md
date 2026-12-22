@@ -22,7 +22,7 @@ typeNote: "fully balanced, Smart Current biasing"
 specs: [["Continuous power", "250 W into 8, 4 or 2 Ω"], ["Peak power", "350 W / 8 Ω, 600 W / 4 Ω, 750 W / 2 Ω"], ["Bias", "Smart Current"], ["Topology", "two-stage, fully balanced"], ["Output devices", "40 transistors"], ["Supply storage", "12 smaller, faster filter capacitors"], ["Weight", "54 lb (24.5 kg) each"]]
 specSource: "Price and specifications from Stereophile’s review (Jason Victor Serinus, May 2025)."
 sources: [{"label": "Stereophile: Boulder 1151 review (2025)", "url": "https://stereophile.com/content/boulder-1151-monoblock-power-amplifier"}, {"label": "Stereophile: Boulder 1151 review, listening and comparisons (2025)", "url": "https://stereophile.com/content/boulder-1151-monoblock-power-amplifier-page-2"}]
-image: {"src": "../../assets/photos/boulder-1151-angle.jpg", "alt": "Boulder 1151 monoblock in silver, three-quarter view showing the contoured front panel and machined heatsink side", "fit": "contain", "tone": "studio", "credit": "Boulder, via Stereophile"}
+image: {"src": "../../assets/photos/cut-boulder-1151-angle.webp", "alt": "Boulder 1151 monoblock in silver, three-quarter view showing the contoured front panel and machined heatsink side", "fit": "contain", "tone": "studio", "credit": "Boulder, via Stereophile"}
 ---
 
 ## A flat rating and Smart Current bias

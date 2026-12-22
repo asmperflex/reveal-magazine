@@ -11,7 +11,7 @@ art: "tt"
 date: "2026-12-19"
 updated: "2026-12-18"
 readMinutes: 3
-image: {"src": "../../assets/photos/techdas-af1p-motor.jpg", "alt": "The separate motor unit and the air-suspended main chassis of the TechDAS Air Force One Premium turntable", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-motor.jpg", "alt": "The separate motor unit and the air-suspended main chassis of the TechDAS Air Force One Premium turntable", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 sources: [{"label": "StereoNET forums: Suspended vs non-suspended turntables (owners' thread, page 1)", "url": "https://www.stereonet.com/forums/topic/40168-suspended-vs-non-suspended-turntables/"}, {"label": "Hi-Fi News: Linn Sondek LP12 SE review, Andrew Harrison and Paul Miller (March 2009)", "url": "https://www.hifinews.com/content/linn-sondek-lp12-se-%C2%A39550"}, {"label": "TechDAS: Air Force One Premium product page (air suspension)", "url": "https://techdas.jp/2026/pages/air-force-one-premium/"}]
 ---
 

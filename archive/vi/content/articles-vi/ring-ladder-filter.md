@@ -10,7 +10,7 @@ date: "2026-12-16"
 updated: "2026-12-18"
 readMinutes: 5
 houses: ["dcs", "msb-technology", "wadax", "ch-precision"]
-image: {"src": "../../assets/photos/dcs-vivaldi-apex-board.jpg", "alt": "Bo mạch Ring DAC rời bên trong dCS Vivaldi Apex", "fit": "cover", "tone": "graphite", "credit": "dCS, via Moon Audio"}
+image: {"src": "../../assets/photos/fade-dcs-vivaldi-apex-board.jpg", "alt": "Bo mạch Ring DAC rời bên trong dCS Vivaldi Apex", "fit": "cover", "tone": "graphite", "credit": "dCS, via Moon Audio"}
 sources: [{"label": "Hi-Fi News: dCS Vivaldi Apex DAC lab report", "url": "https://www.hifinews.com/content/dcs-vivaldi-apex-outboard-dac-lab-report"}, {"label": "Audiophile Style: MSB Select DAC product page", "url": "https://audiophilestyle.com/polestar/dacs/msb-technology-select-dac-reviews-r283/"}, {"label": "The Audio Beat: Wadax Atlantis Reference DAC review (2020)", "url": "https://www.theaudiobeat.com/equipment/wadax_atlantis_reference.htm"}, {"label": "Stereophile: CH Precision C10 D/A processor review (2025)", "url": "https://stereophile.com/content/ch-precision-c10-da-processor"}, {"label": "Audiogon forum: MSB Select vs dCS Vivaldi Apex vs Wadax Atlantis Reference (2023)", "url": "https://forum.audiogon.com/posts/2548147"}, {"label": "What's Best Forum: what is different about the Wadax design?", "url": "https://whatsbestforum.com/goto/post?id=812159"}]
 ---
 

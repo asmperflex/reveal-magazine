@@ -13,9 +13,11 @@ const t = img ? (img.tone ?? 'studio') : (tone ?? 'studio');
 const fit = img?.fit ?? 'contain';
 // File-name prefix sets how a photo sits on the page: cut- (cut-out that floats, no box), fade- (edges dissolve), melt- (white ground melts into the paper).
 const fx = /\/(?:cut|fade|melt)-/.exec(img?.src.src ?? '')?.[0].slice(1, -1);
+// A tower needs height, not width.
+const tall = fx === 'cut' && img!.src.height > img!.src.width * 1.25;
 const ws = img ? [...new Set(widths.filter((w) => w < img.src.width).concat(Math.min(img.src.width, widths[widths.length - 1])))] : [];
 ---
-<div class:list={['stage', t !== 'studio' && t, img ? `ph fit-${fit}` : 'plate', fx && `fx-${fx}`, !fx && fit === 'contain' && img && img.src.format !== 'png' && 'boxed', cls]}>
+<div class:list={['stage', t !== 'studio' && t, img ? `ph fit-${fit}` : 'plate', fx && `fx-${fx}`, tall && 'fx-tall', !fx && fit === 'contain' && img && img.src.format !== 'png' && 'boxed', cls]}>
   {seal && <span class="seal rose"><span><i>Reveal</i>{seal}</span></span>}
   {img ? (
     <Image src={img.src} alt={img.alt} widths={ws} sizes={sizes} format="webp" quality={80} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} style={img.pos ? `object-position:${img.pos}` : undefined} />

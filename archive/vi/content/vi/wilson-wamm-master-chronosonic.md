@@ -13,8 +13,8 @@ specSource: "Thông số theo Stereophile (2016); kích thước quy đổi từ
 pros: ["Căn chỉnh thời gian tới khoảng 2 µs, dựa trên một bằng sáng chế Dave Wilson ghi từ năm 1984", "Độ bật của tiếng trống và chiều sâu sân khấu được nêu riêng trong buổi nghe của Stereophile ở Provo", "Một người nghe tại phòng nhà phân phối ở Lisbon gọi nó là chân thực hơn mọi thứ từng nghe"]
 cons: ["Rất ít lời kể trực tiếp của chủ nhân; hồ sơ dựng trên các buổi trình diễn", "Theo một lời kể từ phòng nhà phân phối, gần như mọi người mua đều thêm cặp loa trầm Master Subsonic", "Người nghe của Stereophile ban đầu thấy âm thanh “kém lấp lánh hơn nhiều” so với mong đợi", "Cần căn phòng cỡ phòng trình diễn 39 × 29,5 feet của chính Wilson"]
 pull: "“Phần lớn người mua WAMM sẽ chẳng chớp mắt trước mức giá ấy.” Một thành viên What’s Best Forum"
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Một cặp loa Wilson Audio WAMM Master Chronosonic màu đỏ đặt trong phòng nghe", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
-thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic nước sơn Quartz", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "Một cặp loa Wilson Audio WAMM Master Chronosonic màu đỏ đặt trong phòng nghe", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+thumb: {"src": "../../assets/photos/fade-wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic nước sơn Quartz", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 ---
 
 WAMM Master Chronosonic được lên kế hoạch sản xuất bảy mươi cặp, giá 685.000 USD một cặp khi Stereophile công bố vào tháng 12 năm 2016. Một thành viên What’s Best Forum theo dõi sổ đặt hàng nhớ lại rằng đã có “khoảng 27 cặp” được đặt trước khi chiếc đầu tiên bắt đầu lắp đặt. Vậy mà trong những topic theo dõi chiếc loa, hầu như không ai viết với tư cách chủ nhân. Những người mô tả âm thanh của nó đã nghe nó trong phòng khách của Dave Wilson ở Provo, hoặc trong phòng trưng bày của một nhà phân phối, do chính những người làm ra nó lắp đặt.

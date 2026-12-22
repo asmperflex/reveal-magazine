@@ -13,7 +13,7 @@ pros: ["Chủ sở hữu kể nền tĩnh hơn, nghe rõ ngay khi mở hộp so 
 cons: ["Chưa có bài đánh giá báo chí đầy đủ hay số đo độc lập", "Lời kể chi tiết nhất đến từ một người tự nhận là đại lý", "Bản Anh, EU, Úc chỉ chịu 16 A; power amp thường không cắm vào nó", "Kéo theo cả một hệ sinh thái dây nguồn và tiếp địa dòng X đắt đỏ"]
 pull: "“Không có phép so sánh A B X thì tất cả chúng ta chỉ đang đưa ra ý kiến chủ quan.” Một thành viên What’s Best Forum, về việc chạy rô-đa Everest-X"
 image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Hai tháp Shunyata Research Everest-X: mặt trước màu bạc và mặt sau màu đen với tám ổ cắm", "fit": "cover", "tone": "studio", "credit": "Shunyata Research"}
-thumb: {"src": "../../assets/photos/shunyata-everest-x-badge.jpg", "alt": "Cận cảnh biểu tượng Everest-X trên thân tháp màu bạc", "fit": "cover", "tone": "studio"}
+thumb: {"src": "../../assets/photos/fade-shunyata-everest-x-badge.jpg", "alt": "Cận cảnh biểu tượng Everest-X trên thân tháp màu bạc", "fit": "cover", "tone": "studio"}
 ---
 
 Shunyata Research ra mắt Everest-X vào tháng 6/2025 với giá 15.000 USD, kế nhiệm Everest 8000 và là bộ phân phối điện công phu nhất mà công ty ở Poulsbo từng chế tạo. Mười tám tháng sau, sản phẩm đặt ra một nghịch lý cho người có thói quen đọc trước khi mua: thiết bị hứa gỡ bỏ một lớp nghi ngờ khỏi hệ thống lại chính là thứ ít được ghi chép. Tìm trong báo chí tiếng Anh lớn không thấy một bài đánh giá đầy đủ nào. Bản tin tháng 6/2025 của The Audio Beat, theo chính cách nó trình bày, chỉ nhắc lại tuyên bố của hãng mà không có phần nghe thử nào.

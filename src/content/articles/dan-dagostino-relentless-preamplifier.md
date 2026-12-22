@@ -21,7 +21,7 @@ typeNote: "three chassis, balanced only"
 specs: [["Configuration", "left and right mono chassis around a power-supply and logic chassis"], ["Inputs and outputs", "five balanced inputs; two Zone 1 and one Zone 2 balanced outputs"], ["Output impedance", "2.4–2.8 Ω (measured)"], ["Response", "±0.04 dB, 1 Hz–100 kHz (measured)"], ["Distortion", "0.0006–0.0014%, 20 Hz–20 kHz (measured)"], ["Consumption", "33 W on, 32 W standby"], ["Weight", "60 kg in total"], ["Option", "Digital Streaming Module, one DAC per channel"]]
 specSource: "Price, specifications and measurements from Hi-Fi News (Ken Kessler, lab by Paul Miller, March 2022), on an early sample."
 sources: [{"label": "Hi-Fi News: D’Agostino Relentless Preamplifier review (2022)", "url": "https://www.hifinews.com/content/dagostino-relentless-preamp-preamplifier"}, {"label": "Hi-Fi News: Relentless Preamplifier lab report (2022)", "url": "https://www.hifinews.com/content/dagostino-relentless-preamp-preamplifier-lab-report"}]
-image: {"src": "../../assets/photos/dan-dagostino-relentless-preamplifier-stack.jpg", "alt": "Dan D’Agostino Relentless Preamplifier: three silver chassis with copper trim, two green-lit volume dials and the central control unit", "fit": "contain", "tone": "white", "credit": "Dan D’Agostino, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-dan-dagostino-relentless-preamplifier-stack.webp", "alt": "Dan D’Agostino Relentless Preamplifier: three silver chassis with copper trim, two green-lit volume dials and the central control unit", "fit": "contain", "tone": "studio", "credit": "Dan D’Agostino, via Hi-Fi News"}
 ---
 
 ## Dials that are volume controls

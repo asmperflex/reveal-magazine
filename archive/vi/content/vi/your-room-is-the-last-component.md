@@ -2,7 +2,7 @@
 title: "Căn phòng là thiết bị cuối cùng"
 dek: "Giới chơi trên diễn đàn nói căn phòng là rào cản cuối cùng trước âm thanh trung thực. Keith Howard của Hi-Fi News gọi đó là một thói quen cũ và cẩu thả. Ở giữa hai quan điểm là lời khuyên hữu ích nhất trong audio: dịch chuyển trước, mua sắm sau."
 summary: "Vị trí đặt loa, phản xạ và giới hạn của xử lý âm học, đọc qua những căn phòng đã xử lý của chủ sở hữu trên What's Best Forum và một bài khảo cứu ngược dòng của Hi-Fi News cảnh báo về tấm tiêu âm kinh điển ở điểm phản xạ đầu."
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Cặp loa Wilson Audio WAMM Master Chronosonic cùng loa siêu trầm trong phòng nghe trải thảm, rèm phía sau", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "Cặp loa Wilson Audio WAMM Master Chronosonic cùng loa siêu trầm trong phòng nghe trải thảm, rèm phía sau", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
 ---
 
 Câu nói được lặp lại nhiều nhất trong giới high-end là căn phòng chính là thiết bị cuối cùng. Lời phản bác thú vị nhất lại đến từ một cây bút kỹ thuật chứ không phải một người hoài nghi. Trong bài khảo cứu tháng 1/2020 cho Hi-Fi News, Keith Howard viết rằng ý tưởng coi phòng nghe là "rào cản lớn cuối cùng trước âm thanh trung thực thực sự" là "một quan điểm tôi không mấy hào hứng tán thành". Lý do đầu tiên trong ba lý do được nêu rất thẳng: đó là "một thói quen cũ và cẩu thả khi đổ lỗi cho căn phòng về những vấn đề của hệ thống".

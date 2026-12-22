@@ -2,7 +2,7 @@
 title: "Cần đĩa cũng là một nhạc cụ"
 dek: "Năm 1986, Hi-Fi News lắp chiếc SME Series V mới ra lên ba mâm đĩa lừng danh và nghe thấy ba chiếc cần khác nhau. Độ cứng, ổ trục và khối lượng giải thích vì sao, và vì sao chiếc cần mới nhất của SME không còn được bán riêng."
 summary: "Khối lượng hiệu dụng, cộng hưởng cấu trúc, độ rơ ổ trục và chiếc mâm bên dưới: bài thử Series V kinh điển của Martin Colloms và bài đánh giá SME Model 60 năm 2022 dạy gì về bộ phận nằm giữa mâm xoay và cartridge."
-image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "Cần đĩa gắn trên mâm TechDAS Air Force One Premium, bên cạnh là bảng điều khiển hệ treo khí", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-arm.jpg", "alt": "Cần đĩa gắn trên mâm TechDAS Air Force One Premium, bên cạnh là bảng điều khiển hệ treo khí", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 ---
 
 Tháng 6/1986, Martin Colloms đánh giá chiếc SME Series V cho Hi-Fi News, một chiếc cần có giá gần 1.200 bảng trong khi SME từng nhắm mức khoảng 750 bảng, và làm điều mà giới phê bình hiếm khi làm: cùng một chiếc cần được lắp lần lượt lên ba mâm đĩa rất khác nhau. Trên Oracle Delphi, tiếng bass rất đẹp nhưng dải trung có "phần nào thông tin bị vẩn đục". Trên chiếc Audiolabor Konstant đồ sộ, âm trầm sâu "mạnh nhưng khô", còn dải trung cao thoáng sáng quá mức và chiều sâu stereo hẹp lại. Trên Linn LP12, chiếc cần cân bằng toàn diện nhất, với dải trung đều đặn nhất trong ba. Cartridge dùng trong bài thử gồm van den Hul MC1B, MC10 và Koetsu Red, cùng ampli Conrad-Johnson và Audio Research.

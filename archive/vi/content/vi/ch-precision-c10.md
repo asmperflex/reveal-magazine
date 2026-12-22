@@ -13,7 +13,7 @@ specSource: "Giá, tùy chọn và số đo theo Stereophile (tháng 9/2025)."
 pros: ["Người nâng cấp từ C1.2 ghi nhận nền nhiễu thấp hơn, âm thanh điềm và tự nhiên hơn", "Jitter và nhiễu nguồn đo được gần như không đáng kể", "Dạng module: thêm khối nguồn thứ hai để chạy dual-mono về sau"]
 cons: ["Stereophile chỉ nghe thấy bước tiến khiêm tốn so với C1.2, với giá gấp khoảng 2,6 lần", "Sai số tuyến tính tăng dưới −80 dBFS trên bàn đo của Stereophile", "Một lần cập nhật firmware đã làm treo hẳn mẫu tiền phát hành của Stereophile"]
 image: {"src": "../../assets/photos/ch-c10-front.jpg", "alt": "DAC CH Precision C10 và bộ nguồn màu anthracite xếp chồng trên nền chuyển sắc tối", "fit": "cover", "tone": "graphite", "credit": "CH Precision"}
-thumb: {"src": "../../assets/photos/ch-c10-detail.jpg", "alt": "CH Precision C10 màu bạc nhìn từ trên xuống", "fit": "cover", "tone": "graphite"}
+thumb: {"src": "../../assets/photos/fade-ch-c10-detail.jpg", "alt": "CH Precision C10 màu bạc nhìn từ trên xuống", "fit": "cover", "tone": "graphite"}
 ---
 
 CH Precision C10 đặt ra một câu hỏi khó cho bất kỳ ai đang sở hữu thế hệ trước của nó. Jim Austin của Stereophile, người hiểu rõ chiếc C1.2, dành cho C10 lời khuyên dùng cao nhất, và cũng trong bài viết ấy gọi nó là “một bước tiến rõ ràng nhưng khiêm tốn” so với một bộ giải mã giá 36.000 USD. C10 khởi điểm ở 95.000 USD. Mẫu thử của ông, có thêm ngõ Ethernet (6.000 USD) và USB (3.000 USD), lên tới 104.000 USD. Khoảng cách giữa hai câu nhận xét ấy là nơi toàn bộ cuộc tranh luận về chiếc máy này diễn ra, và đó không phải khoảng cách mà một buổi trình diễn kéo dài một buổi chiều, thường dựng trong một hệ thống toàn CH, có thể phân xử.

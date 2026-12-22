@@ -2,7 +2,7 @@
 title: "Ở tầm này, dây dẫn có quan trọng?"
 dek: "Những mét dây gây tranh cãi nhất của làng hi-end. Cả hai phe trên What's Best Forum đều đồng ý rằng hệ thống quyết định; họ chỉ bất đồng về chiều quyết định."
 summary: "Một người chuyển toàn bộ sang Nordost Tyr, một người hoài nghi không dùng sợi dây loa nào, và những chủ sở hữu Audiogon sửa một hệ thống sáng gắt bằng dây nguồn: điều các chủ đề diễn đàn chứng minh được, và điều chưa ai kiểm chứng."
-image: {"src": "../../assets/photos/nordost-odin2-spades.jpg", "alt": "Một cặp dây loa Nordost Odin 2 với đầu cos chữ U mạ vàng", "fit": "contain", "tone": "white", "credit": "Nordost"}
+image: {"src": "../../assets/photos/melt-nordost-odin2-spades.jpg", "alt": "Một cặp dây loa Nordost Odin 2 với đầu cos chữ U mạ vàng", "fit": "contain", "tone": "white", "credit": "Nordost"}
 ---
 
 Trên What's Best Forum, một thành viên mở chủ đề "The cable conundrum" (bài toán dây dẫn) kể rằng anh đã chuyển toàn bộ hệ thống sang Nordost Tyr. Kết quả, theo lời anh, là "một khác biệt KHỔNG LỒ", với những cải thiện "dễ nghe thấy ngay cả với người ngoại đạo". Vậy mà trong chính bài viết ấy, anh lại thừa nhận luận điểm cốt lõi của phe hoài nghi: trong một hệ thống bình thường, thay dây điện dân dụng bằng dây đắt tiền có thể chẳng thay đổi gì. Khác biệt, anh lập luận, chỉ lộ ra ở những hệ thống có độ phân giải rất cao.

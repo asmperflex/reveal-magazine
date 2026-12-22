@@ -22,7 +22,7 @@ priceUsd: 32800
 specs: [["Converter", "reconfigured Ring DAC board with an all-new analogue output stage"], ["Changes in Apex", "revised reference supply, summing and filter stages; compound transistor pairs in place of discrete devices"], ["Claimed gains", "quieter, and over 12 dB more linear in second-harmonic distortion"], ["Filters", "six PCM, four DSD, one MQA"], ["Processing", "selectable mappers; upsampling to DXD"], ["Output", "selectable, including 2 V and 6 V"], ["Clock option", "Rossini master clock, $10,200 (2022)"], ["Upgrade", "$9,000 for existing Rossini DAC owners (2022)"]]
 specSource: "From Stereophile’s review (Jason Victor Serinus, September 2022)."
 sources: [{"label": "Stereophile: dCS Rossini Apex review (2022)", "url": "https://stereophile.com/content/dcs-rossini-apex-da-processor"}, {"label": "Stereophile: dCS Rossini Apex review, listening and verdict (2022)", "url": "https://stereophile.com/content/dcs-rossini-apex-da-processor-page-2"}, {"label": "Stereophile: dCS Rossini Apex specifications and price (2022)", "url": "https://stereophile.com/content/dcs-rossini-apex-da-processor-specifications"}]
-image: {"src": "../../assets/photos/dcs-rossini-apex-front.jpg", "alt": "dCS Rossini DAC in silver, front panel with display, buttons and volume knob", "fit": "contain", "tone": "white", "credit": "dCS, via Stereophile"}
+image: {"src": "../../assets/photos/cut-dcs-rossini-apex-front.webp", "alt": "dCS Rossini DAC in silver, front panel with display, buttons and volume knob", "fit": "contain", "tone": "studio", "credit": "dCS, via Stereophile"}
 ---
 
 ## A rebuilt board and a long list of settings

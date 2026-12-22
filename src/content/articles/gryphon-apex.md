@@ -22,7 +22,7 @@ priceUsd: 103500
 specs: [["Power, stereo", "210 W / 8 Ω, 420 W / 4 Ω, 800 W / 2 Ω, 1,490 W / 1 Ω per channel"], ["Output devices", "32 high-current bipolar transistors per channel"], ["Bias modes", "Low; Medium (first 100 W in class A); High (fully class A)"], ["Power supply", "2 kVA toroidal transformers; 1,040,000 µF of capacitance"], ["Circuit", "zero global feedback, JFET input buffers, DC-servo coupling"], ["Weight", "445 lb (about 202 kg); nearly 500 lb packed"], ["Mains", "dedicated 20 A circuit recommended"]]
 specSource: "From Stereophile’s review (Michael Fremer, August 2022)."
 sources: [{"label": "Stereophile: Gryphon Apex Stereo review (2022)", "url": "https://www.stereophile.com/content/gryphon-apex-stereo-power-amplifier"}, {"label": "Stereophile: Recommended Components 2023, power amplifiers", "url": "https://stereophile.com/content/recommended-components-2023-edition-two-channel-power-amplifiers"}]
-image: {"src": "../../assets/photos/gryphon-apex-stereo.jpg", "alt": "Gryphon Apex Stereo amplifier in black, triangular glass display panel, ribbed heatsinks and spiked base", "fit": "contain", "tone": "graphite", "credit": "Gryphon Audio Designs, via Stereophile"}
+image: {"src": "../../assets/photos/cut-gryphon-apex-stereo.webp", "alt": "Gryphon Apex Stereo amplifier in black, triangular glass display panel, ribbed heatsinks and spiked base", "fit": "contain", "tone": "graphite", "credit": "Gryphon Audio Designs, via Stereophile"}
 ---
 
 ## Class A chosen from a touchscreen

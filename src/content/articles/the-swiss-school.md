@@ -10,8 +10,8 @@ stage: "graphite"
 houses: ["dartzeel", "ch-precision", "soulution", "fm-acoustics", "goldmund", "nagra"]
 dek: "Owners cannot agree whether a darTZeel sounds hot or like a tube preamp. That argument says more about the Swiss houses than any flag on the casework."
 summary: "darTZeel, CH Precision, Soulution, FM Acoustics, Goldmund and Nagra are filed together as 'Swiss sound'. Owners on What's Best Forum place them far apart, and the lab reports show six different ideas of what an amplifier owes its owner."
-image: {"src": "../../assets/photos/ch-m11-pair.jpg", "alt": "A pair of CH Precision M1.1 amplifiers", "fit": "cover", "tone": "studio", "credit": "CH Precision"}
-thumb: {"src": "../../assets/photos/dartzeel-nhb468-front.png", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "cover", "tone": "white", "pos": "50% 40%"}
+image: {"src": "../../assets/photos/cut-ch-m11-pair.webp", "alt": "A pair of CH Precision M1.1 amplifiers", "fit": "contain", "tone": "studio", "credit": "CH Precision"}
+thumb: {"src": "../../assets/photos/cut-dartzeel-nhb468-front.webp", "alt": "The gold front panel of the darTZeel NHB-468", "fit": "contain", "tone": "studio"}
 date: "2026-12-16"
 updated: "2026-12-18"
 readMinutes: 4

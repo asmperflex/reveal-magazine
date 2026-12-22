@@ -7,7 +7,7 @@ type: "Bộ giải mã DAC"
 typeNote: "ba khối máy"
 specs: [["Khối máy", "khối DAC/điều khiển dual mono và hai bộ nguồn đối xứng"], ["Cấu trúc", "vi sai kép, bốn chip DAC, hiệu chỉnh lỗi feed-forward musIC"], ["Xung nhịp", "phát triển từ Zepto Reference"], ["Ngõ vào", "2 × AES, 4 × S/PDIF, USB, Wadax Link, Wadax Reference Link"], ["Trọng lượng", "tổng 78 kg"]]
 specSource: "Chi tiết và giá theo The Audio Beat."
-image: {"src": "../../assets/photos/wadax-atlantis-reference-dac-photo.jpg", "alt": "Các thiết bị Wadax Atlantis Reference trên kệ tại High End Munich 2023", "fit": "cover", "tone": "graphite", "credit": "Stereophile, High End Munich 2023"}
+image: {"src": "../../assets/photos/fade-wadax-atlantis-reference-dac-photo.jpg", "alt": "Các thiết bị Wadax Atlantis Reference trên kệ tại High End Munich 2023", "fit": "cover", "tone": "graphite", "credit": "Stereophile, High End Munich 2023"}
 ---
 
 ## Thiết kế

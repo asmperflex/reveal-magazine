@@ -22,7 +22,7 @@ typeNote: "three-way, four drivers, sealed carbon monocoque"
 specs: [["Drivers", "28 mm diamond-coated beryllium tweeter, 6\" Graphene Nano-Tec midrange, 2 × 7\" Graphene Nano-Tec bass"], ["Enclosure", "carbon-fibre monocoque, 3/8\" thick, three tension rods"], ["Crossover", "Elliptical Symmetry, 24 dB/octave Linkwitz-Riley, Mundorf parts"], ["Sensitivity", "88 dB"], ["Impedance", "4 Ω"], ["Recommended power", "50 W minimum"], ["Height", "1,143 mm (45 in) on MPOD stand"], ["Weight", "75 kg (165 lb)"]]
 specSource: "Specifications from Magico; US price from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Magico: M2 product page and specifications", "url": "https://www.magicoaudio.com/m-series-m2"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/magico-m2-room.jpg", "alt": "Magico M2 loudspeaker in matt black carbon on its three-point MPOD stand, beside a white bookcase", "fit": "cover", "tone": "white", "credit": "Magico"}
+image: {"src": "../../assets/photos/fade-magico-m2-room.jpg", "alt": "Magico M2 loudspeaker in matt black carbon on its three-point MPOD stand, beside a white bookcase", "fit": "cover", "tone": "white", "credit": "Magico"}
 ---
 
 The M2 is Magico’s answer to a domestic problem: how to bring the carbon-fibre construction of its flagships into a loudspeaker that stands 45 inches tall on its base and weighs 165 lb (75 kg). It is the smallest floorstander in the M-Series, and its trick is not size but shape: a curved shell that, Magico says, is 30 per cent smaller outside than an aluminium box of the same internal volume.

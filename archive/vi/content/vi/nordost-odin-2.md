@@ -12,8 +12,8 @@ specSource: "Thông số do Nordost công bố. Giá theo The Absolute Sound (20
 pros: ["Báo chí ghi nhận nền nhiễu thấp hẳn, bass nhanh và chắc", "Được nghe là đầy đặn hơn Odin đời đầu, vốn bị Jacob Heilbrunn chê dải cao hơi mỏng", "Đầu cốt HOLO:PLUG chính xác, khối lượng thấp"]
 cons: ["Chủ sở hữu chia rẽ: tiếng Nordost nhanh hay bị 'đẩy cao'", "Giá niêm yết và chính sách đổi lên đời bị chủ sở hữu chỉ trích gay gắt", "Có báo cáo hàng giả trên thị trường cũ"]
 pull: "Một chủ sở hữu tính bộ dây Odin đời đầu của mình là 170.000 USD, và cùng bộ ấy bằng Odin 2 là 237.500 USD."
-image: {"src": "../../assets/photos/nordost-odin2-spades.jpg", "alt": "Hai sợi dây loa Nordost Odin 2 với khối giảm chấn bằng gỗ và đầu chạc HOLO:PLUG mạ vàng", "fit": "contain", "tone": "white", "credit": "Nordost"}
-thumb: {"src": "../../assets/photos/nordost-odin2-detail.jpg", "alt": "Cận cảnh thân dây dẹt Nordost Odin 2 và khối tinh chỉnh", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/melt-nordost-odin2-spades.jpg", "alt": "Hai sợi dây loa Nordost Odin 2 với khối giảm chấn bằng gỗ và đầu chạc HOLO:PLUG mạ vàng", "fit": "contain", "tone": "white", "credit": "Nordost"}
+thumb: {"src": "../../assets/photos/fade-nordost-odin2-detail.jpg", "alt": "Cận cảnh thân dây dẹt Nordost Odin 2 và khối tinh chỉnh", "fit": "cover", "tone": "graphite"}
 ---
 
 Đọc diễn đàn của chủ sở hữu thay vì tờ quảng cáo, Odin 2 của Nordost đặt ra một câu hỏi khó chịu: vì sao những người sở hữu nó nói rất ít về tiếng của nó, mà nói rất nhiều về giá? Trên What’s Best Forum, một thành viên liệt kê trọn bộ dây Odin đời đầu của mình (năm dây nguồn, ba cặp tín hiệu, một dây phono đầu DIN, dây loa và tám đoạn jumper 13 inch) với giá niêm yết 170.000 USD, rồi tính lại cùng bộ ấy bằng Odin 2 thành 237.500 USD và gọi con số đó là “điên rồ hoàn toàn”. Một lời đáp khác trong cùng chủ đề còn thẳng hơn: “anh đang mua đồ trang sức, không phải hiệu năng.”

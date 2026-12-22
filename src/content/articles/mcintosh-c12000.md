@@ -22,7 +22,7 @@ typeNote: "two chassis, tube and solid-state outputs, phono"
 specs: [["Outputs", "separate tube and solid-state stages"], ["Tubes", "12AX7A and 12AT7"], ["Inputs", "six balanced, four single-ended, two phono (MM/MC)"], ["Also", "headphone output"]]
 specSource: "Details and price from Stereophile’s Recommended Components 2026; company history from Hi-Fi News."
 sources: [{"label": "Hi-Fi News: McIntosh MA252 review, sidebar on McIntosh’s hybrid history", "url": "https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier-sidebar-hybrid-history"}, {"label": "Hi-Fi News: McIntosh MA252 review (12AX7 and 12AT7 preamp stage)", "url": "https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier"}, {"label": "Stereophile: Recommended Components 2026, preamplifiers", "url": "https://stereophile.com/content/recommended-components-2026-edition-preamplifiers"}]
-image: {"src": "../../assets/photos/mcintosh-c12000-photo.jpg", "alt": "McIntosh C12000 controller and valve preamplifier on a rack at a show", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)", "pos": "50% 20%"}
+image: {"src": "../../assets/photos/fade-mcintosh-c12000-photo.jpg", "alt": "McIntosh C12000 controller and valve preamplifier on a rack at a show", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)", "pos": "50% 20%"}
 ---
 
 ## Two chassis and a choice of output stage

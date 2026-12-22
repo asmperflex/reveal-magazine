@@ -13,7 +13,7 @@ specSource: "Thông số theo Kharma (trang sản phẩm EV-2D), khớp với Hi
 pros: ["Dải cao kim cương được mọi người nghe có tường thuật khen ngợi", "Chiều cao hình ảnh được tả là \"tuyệt vời\" (Stereophile)", "Độ nhạy 93 dB"]
 cons: ["Không tìm thấy báo cáo của chủ sở hữu trên các diễn đàn đã đọc", "Bài tường thuật CES của Stereophile nghe thấy bass \"nông và nhẹ\", tốc độ chậm", "Bài đánh giá tích cực do nhà phân phối tổ chức và chỉnh EQ", "Rất lớn: 1.990 × 480 × 810 mm"]
 pull: "Không tìm thấy báo cáo nào của chủ sở hữu. Hai bài báo chí chia đôi về dải trầm."
-image: {"src": "../../assets/photos/kharma-ev2d-room.jpg", "alt": "Cặp loa Kharma Enigma Veyron EV-2D sơn đen bóng và gỗ Macassar trong một phòng trình diễn của Kharma", "fit": "cover", "tone": "graphite", "credit": "Kharma International"}
+image: {"src": "../../assets/photos/fade-kharma-ev2d-room.jpg", "alt": "Cặp loa Kharma Enigma Veyron EV-2D sơn đen bóng và gỗ Macassar trong một phòng trình diễn của Kharma", "fit": "cover", "tone": "graphite", "credit": "Kharma International"}
 cover: {"src": "../../assets/photos/kharma-ev2d.png", "alt": "Loa Kharma Enigma Veyron EV-2D sơn mài đen và gỗ quý", "fit": "contain", "tone": "graphite", "credit": "Kharma International"}
 ---
 

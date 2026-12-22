@@ -11,8 +11,8 @@ specs: [["Mâm chính", "19 kg thép không gỉ rèn SUS316L, không nhiễm t�
 specSource: "Thông số theo TechDAS; giá suy ra từ Stereophile (2020)."
 pros: ["Stereophile: nền đen hơn hẳn và transient chính xác hơn VPI HW-40", "Hút chân không và đệm khí: chủ máy kể gõ lên đĩa mà loa không phát ra gì", "Đã lắp xong là giữ nguyên trạng (Stereophile)"]
 cons: ["Chủ máy kể về bộ điều khiển rung trên kệ, một chiếc quá nhiệt, và bơm cùng hộp điều khiển phải gửi sửa", "Các hộp bơm, nguồn và bình khí rời cần chỗ và cách ly", "Chất liệu mâm trên đổi chất âm, và chủ máy không thống nhất đâu là lựa chọn đúng"]
-image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "TechDAS Air Force One Premium với đĩa than trên mâm, cần tay và bảng điều khiển, trong bóng tối", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
-thumb: {"src": "../../assets/photos/techdas-af1p-motor.jpg", "alt": "Vỏ mô-tơ gia công của TechDAS Air Force One", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-arm.jpg", "alt": "TechDAS Air Force One Premium với đĩa than trên mâm, cần tay và bảng điều khiển, trong bóng tối", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+thumb: {"src": "../../assets/photos/fade-techdas-af1p-motor.jpg", "alt": "Vỏ mô-tơ gia công của TechDAS Air Force One", "fit": "cover", "tone": "graphite"}
 ---
 
 Air Force One Premium được ngưỡng mộ trước hết vì một phẩm chất, sự tĩnh lặng, vậy mà chủ sở hữu của nó lại dành một phần đáng ngạc nhiên thời gian trên diễn đàn để bàn về một thứ tiếng ồn khác: những chiếc hộp. Chiếc mâm cho mâm chính 19 kg bằng thép không gỉ rèn nổi trên ổ đệm khí và giữ từng chiếc đĩa phẳng bằng lực hút chân không, lấy từ một bình khí có dung tích gấp đôi Air Force One nguyên bản. Lượng khí ấy phải đến từ đâu đó. Một bộ nguồn và bơm rời nặng 10 kg, tiêu thụ 60 W, cùng bình khí 4 kg nằm bên ngoài thân mâm 73 kg, nối với nhau bằng ống dẫn và dây cáp.

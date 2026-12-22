@@ -21,7 +21,7 @@ typeNote: "five chassis"
 specs: [["Components and UK prices", "Core £75,000; Mono DACs £90,000 / pair; User Interface £20,000; Master Clock £32,500"], ["Interconnect", "ACTUS (Audio Control & Timing Unified System): multipin cables with six twisted pairs carrying audio, control and clock"], ["Converter", "Differential Ring DAC, 2 × 48 resistor current sources per mono DAC"], ["Clock", "Tomix protocol; two OCXOs, at 88.2 kHz and 96 kHz families"], ["Core inputs", "Ethernet, USB-A; three bays for expansion modules"], ["Outputs", "two XLR and two RCA per Mono DAC"], ["Control", "touchscreen, Bluetooth ring remote, Mosaic ACTUS app, Roon Ready"]]
 specSource: "UK prices and specifications from Hi-Fi News (Andrew Everard, lab by Paul Miller, February 2025)."
 sources: [{"label": "Hi-Fi News: dCS Varèse review (2025)", "url": "https://www.hifinews.com/content/dcs-var%C3%A8se-streamerdac"}]
-image: {"src": "../../assets/photos/dcs-varese-stack.jpg", "alt": "dCS Varèse stack: User Interface with black display on top of the sculpted silver Mono DACs, Master Clock and Core", "fit": "contain", "tone": "graphite", "credit": "dCS, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-dcs-varese-stack.webp", "alt": "dCS Varèse stack: User Interface with black display on top of the sculpted silver Mono DACs, Master Clock and Core", "fit": "contain", "tone": "studio", "credit": "dCS, via Hi-Fi News"}
 ---
 
 ## Five boxes on one cable

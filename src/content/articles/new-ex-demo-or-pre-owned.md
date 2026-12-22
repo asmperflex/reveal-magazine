@@ -11,7 +11,7 @@ summary: "Depreciation, demo discounts, warranties that do not transfer, shippin
 date: "2026-12-06"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "A stacked pair of CH Precision M1.1 amplifiers", "fit": "cover", "tone": "white", "credit": "CH Precision"}
+image: {"src": "../../assets/photos/cut-ch-m11-mono-stack.webp", "alt": "A stacked pair of CH Precision M1.1 amplifiers", "fit": "contain", "tone": "studio", "credit": "CH Precision"}
 sources: [{"label": "What's Best Forum: \"Buying new vs used – the economics\" thread", "url": "https://www.whatsbestforum.com/goto/post?id=87143"}, {"label": "Audiogon forum: \"Non-transferable warranties?\" thread", "url": "https://forum.audiogon.com/discussions/non-transferable-warranties"}]
 ---
 
