@@ -12,7 +12,7 @@ summary: "Geneva’s open-loop monoblocks against Préverenges’ configurable w
 art: "ampD"
 image: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel Audio"}
 thumb: {"src": "../../assets/photos/dartzeel-nhb468-top.png", "alt": "darTZeel NHB-468 seen from above", "fit": "cover", "tone": "white"}
-date: "2026-12-20"
+date: "2026-12-19"
 updated: "2026-12-18"
 readMinutes: 4
 products: [{"image": {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "darTZeel NHB-468 pair", "fit": "contain", "tone": "graphite"}, "brand": "dartzeel", "name": "darTZeel NHB-468", "short": "darTZeel", "art": "ampD", "price": "$170,000 / pair (2019)", "blurb": "Open-loop monoblocks: texture, stage depth and midrange density, with power that falls away below 3 ohms.", "slug": "dartzeel-nhb-468"}, {"image": {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "CH Precision M1.1 mono pair", "fit": "cover", "tone": "white"}, "brand": "ch-precision", "name": "CH Precision M1.1", "short": "CH Precision", "art": "ampC", "price": "$54,000 stereo; about $104,000 as a mono pair (2024)", "blurb": "Stereo or mono, owner-set feedback: bass weight, punch and control.", "slug": "ch-precision-m1-1"}]

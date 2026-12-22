@@ -3,6 +3,9 @@ title: "You go to the Acapella Sphäron Excalibur. It does not come to you"
 seoTitle: "Acapella Sphäron Excalibur review: owners, room size, weight and price"
 brand: "acapella"
 kind: "review"
+layout: "poster"
+ending: "checklist"
+next: "feature"
 framePinned: true
 tier: "ultra"
 category: "loudspeakers"
@@ -24,10 +27,7 @@ sources: [{"label": "What's Best Forum: Munich 2025 thread, Acapella comments", 
 image: {"src": "../../assets/photos/fade-acapella-horns.webp", "alt": "The red midrange horns and plasma tweeter of the Acapella Sphäron Excalibur beside its black bass column, seen from below", "fit": "cover", "pos": "50% 18%", "tone": "graphite", "credit": "audioautobahn.com"}
 thumb: {"src": "../../assets/photos/fade-acapella-horns.webp", "alt": "The red midrange horns and plasma tweeter of the Acapella Sphäron Excalibur beside its black bass column, seen from below", "fit": "cover", "pos": "50% 18%", "tone": "graphite"}
 pen: "Crossfire"
-layout: "poster"
 ask: "Would you rebuild a room for a loudspeaker you had never heard?"
-ending: "checklist"
-next: "price"
 ---
 
 The Sphäron Excalibur does not come to you. By one German forum account it has never appeared at a high-end show, because no hotel floor could be trusted to hold it.

@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
-"""Reveal's calendar (owner's rule, 2026-12-22): two or three pieces a day, and bulk additions go behind, never in front.
+"""Reveal's calendar (owner's rule, 2026-12-22): two to four pieces a day, never the same number
+day after day, and bulk additions go behind, never in front.
 
 The site is ordered by date everywhere (front page, archive, sections, RSS). So a batch of pieces added by hand is dated
-onto the shelf: the free places on the oldest day first, then the days before it, three to a day. Only the daily edition
-(tools/daily/publish.py) puts a piece at the front.
+onto the shelf: the days before the oldest one, a random two to four to a day. Pieces already on the site keep their date
+and their page frame; the new ones take frames that suit those around them (tools/rhythm.py). Only the daily edition
+(tools/daily/publish.py) puts a piece at the front. The reader sees one date, the day of the calendar; "updated" is for
+the sitemap only.
 Product profiles are the reference library, not daily reading, and do not count. Nor does a monthly special.
 tools/editorial_gate.py enforces the daily limit, so a build with a crowded day cannot be deployed.
 
 Usage: python3 tools/shelve.py                 check the calendar
        python3 tools/shelve.py SLUG [SLUG...]  put these articles behind the rest, the first slug nearest the front
-Then run python3 tools/rhythm.py --assign, because the page frames follow the publishing order.
 """
-import collections, datetime, glob, json, os, re, sys
+import collections, datetime, glob, json, os, random, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 ART = os.path.join(ROOT, 'src', 'content', 'articles')
-MAX_A_DAY = 3
+MIN_A_DAY, MAX_A_DAY = 2, 4
 DATE = re.compile(r'^date: "?(\d{4}-\d{2}-\d{2})"?$', re.M)
 
 
@@ -57,15 +59,27 @@ def mark_added(slug, today):
         open(path(slug), 'w', encoding='utf-8').write(DATE.sub(lambda m: f'{m[0]}\nupdated: "{today}"', text, count=1))
 
 
+def split(n):
+    """n pieces cut into days of two to four at random; a single piece has to stand alone."""
+    out = []
+    while n:
+        k = random.choice([k for k in range(MIN_A_DAY, MAX_A_DAY + 1) if n - k == 0 or n - k >= MIN_A_DAY] or [n])
+        out.append(k); n -= k
+    return out
+
+
 def shelve(slugs):
     today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).date().isoformat()  # Vietnam
-    load = {d: len([s for s in v if s not in slugs]) for d, v in days().items()}
-    load = {d: n for d, n in load.items() if n}
-    day = min(load) if load else today
-    for s in slugs:
-        while load.get(day, 0) >= MAX_A_DAY: day = (datetime.date.fromisoformat(day) - datetime.timedelta(days=1)).isoformat()
-        set_date(s, day); mark_added(s, today); load[day] = load.get(day, 0) + 1
-        print(f'{s}: {day}')
+    kept = [d for d, v in days().items() if set(v) - set(slugs)]
+    day = datetime.date.fromisoformat(min(kept) if kept else today)
+    todo = list(slugs)
+    for k in split(len(todo)):
+        day -= datetime.timedelta(days=1)
+        for s in todo[:k]:
+            set_date(s, day.isoformat()); mark_added(s, today); print(f'{s}: {day}')
+        todo = todo[k:]
+    import rhythm
+    for s, f in rhythm.assign([path(s) for s in slugs], redo=True).items(): print(f'{s}: {" / ".join(f)}')
 
 
 def main():

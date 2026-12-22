@@ -8,7 +8,7 @@ category: "analogue"
 dek: "A suspended deck asks for springs, patience and a dealer with a jig. Owners on StereoNET still argue whether it is the only way to hear a record properly, or an elegant answer to a problem a heavy rigid deck never has."
 summary: "Springs, bounce and the Linn LP12's long evolution, set against owners' arguments on StereoNET and TechDAS's air-suspended alternative: what suspension filters, what it costs in set-up, and when it matters."
 art: "tt"
-date: "2026-12-20"
+date: "2026-12-19"
 updated: "2026-12-18"
 readMinutes: 3
 image: {"src": "../../assets/photos/techdas-af1p-motor.jpg", "alt": "The separate motor unit and the air-suspended main chassis of the TechDAS Air Force One Premium turntable", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}

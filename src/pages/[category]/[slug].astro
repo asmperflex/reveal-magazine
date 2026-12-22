@@ -26,12 +26,11 @@ const lay = r.layout;
 const first = lay === 'poster' || lay === 'gallery'; // the photograph comes before the headline
 const canonical = new URL(url(e), Astro.site).href;
 const iso = d.date.toISOString().slice(0, 10);
-const upd = d.updated && +d.updated > +d.date ? d.updated : undefined;
 const houses = d.houses ? (await Promise.all(d.houses.map((h) => getEntry('brands', h)))).filter(Boolean) : [];
 const tierLinks = Object.fromEntries((await getCollection('articles')).map((x) => [x.id, { href: url(x), title: x.data.title }]));
 const jsonld = {
   '@context': 'https://schema.org', '@type': d.kind === 'review' ? 'Review' : 'Article',
-  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, ...(upd ? { dateModified: upd.toISOString().slice(0, 10) } : {}), mainEntityOfPage: canonical,
+  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal editorial panel' },
   ...((d.kind === 'review' || d.kind === 'profile') && d.product ? { itemReviewed: { '@type': 'Product', name: d.product } } : {}),
 };
@@ -89,7 +88,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
         <span class="kick">{KIND[d.kind]} · {c.name}{brand && <> · <a href={`/brands/${brand.id}/`} style="text-decoration:none">{brand.data.name}</a></>}</span>
         <h1>{d.title}</h1>
         <p class="dek">{d.dek}</p>
-        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Written for Reveal · refined at the editors’ desk')}</i></b> : d.ai ? <b>{tr('Written for Reveal · refined at the editors’ desk')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span>{upd && <><span>·</span><span>{tr('Updated')} <time datetime={upd.toISOString().slice(0, 10)}>{fmtDate(upd)}</time></span></>}<span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
+        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Written for Reveal · refined at the editors’ desk')}</i></b> : d.ai ? <b>{tr('Written for Reveal · refined at the editors’ desk')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span><span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
         <p class="disc">{tr('For reference only. Specifications, prices and assessments come from manufacturers, the press and owner reports; for official information consult the manufacturer’s documentation. All prices are reference prices.')} <a href="/legal/">{tr('Read the legal notice')}</a></p>
         <Share href={canonical} title={d.title} />
       </header>

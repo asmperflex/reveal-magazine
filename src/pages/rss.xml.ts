@@ -7,6 +7,6 @@ export async function GET(context: { site: URL }) {
     title: 'Reveal · Hi-End & Ultra Hi-End Magazine',
     description: 'The morning edition of Reveal: reviews, comparisons and philosophies of high-end and ultra high-end audio.',
     site: context.site,
-    items: all.map((e) => ({ title: e.data.title, description: e.data.summary, pubDate: e.data.updated ?? e.data.date, link: url(e) })),
+    items: all.map((e) => ({ title: e.data.title, description: e.data.summary, pubDate: e.data.date, link: url(e) })),
   });
 }
