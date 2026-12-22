@@ -3,6 +3,9 @@ title: "Kharma Enigma Veyron EV-2D: a $437,500 loudspeaker without owner reports
 seoTitle: "Kharma Enigma Veyron EV-2D review: what the evidence shows"
 brand: "kharma"
 kind: "review"
+layout: "ledger"
+ending: "figures"
+next: "price"
 tier: "ultra"
 category: "loudspeakers"
 product: "Kharma Enigma Veyron EV-2D"
@@ -12,7 +15,6 @@ dek: "Diamond tweeters, carbon Omega-F drivers and a sculpted bulletwood cabinet
 summary: "Kharma's seven-driver flagship, read through what exists: maker specifications, a Stereophile show report, a distributor-hosted review and sceptical forum threads."
 art: "spkK"
 date: "2026-12-18"
-layout: "noir"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.0

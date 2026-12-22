@@ -3,6 +3,7 @@ title: "The A*Stellar, or how to lose a screw in a $130,000 turntable"
 seoTitle: "Acoustical Systems A*Stellar turntable review: owners, speed, isolation and price"
 brand: "acoustical-systems"
 kind: "review"
+framePinned: true
 tier: "ultra"
 category: "analogue"
 product: "Acoustical Systems A*Stellar"
@@ -23,6 +24,10 @@ image: {"src": "../../assets/photos/cut-a-stellar.webp", "alt": "Acoustical Syst
 thumb: {"src": "../../assets/photos/cut-a-stellar.webp", "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 layout: "essay"
+ask: "Would you rather own a machine that lets you adjust it, or one that never asks?"
+ending: "night"
+next: "cards"
+pull: "An enormous quantity of matter, assembled in the hope of producing an absence."
 ---
 
 The screw is small. It slips. Down it goes into the deep crevice that surrounds the platter, past the two inches of bonded vinyl that form the playing surface, past strata of tungsten and titanium, aluminium alloy and vanadium steel, while the cartridge it was meant to secure waits on the end of the arm and the person who was holding it leans over with a torch and a cooling cup of tea. It settles out of sight and very much out of reach. It is not coming back easily.

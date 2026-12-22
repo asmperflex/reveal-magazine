@@ -1,12 +1,14 @@
 ---
 title: "Moving-coil cartridges, demystified"
 kind: "essay"
+layout: "noir"
+ending: "path"
+next: "index"
 category: "analogue"
 dek: "Loading is the most fiddled-with setting in analogue, and a Stereophile measurement says it barely changes the response. Owners swapping step-up transformers hear something else entirely."
 summary: "Low output, internal impedance, the 10x loading rule and the turns-ratio arithmetic of step-up transformers: What's Best Forum owners and Stereophile's loading test, weighed."
 art: "tt"
 date: "2026-12-15"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "A moving-coil cartridge in the tonearm of a TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}

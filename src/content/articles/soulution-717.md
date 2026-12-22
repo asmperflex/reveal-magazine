@@ -3,6 +3,9 @@ title: "Soulution 717: a buyer's file on the first year"
 seoTitle: "Soulution 717 review: what owners report"
 brand: "soulution"
 kind: "review"
+layout: "gallery"
+ending: "balance"
+next: "price"
 category: "amplification"
 product: "Soulution 717"
 dek: "Nine owners on What's Best Forum, two press reviews, one show report and one unexplained failure. What a prospective buyer can establish from the record, and what remains open."
@@ -19,10 +22,10 @@ pros: ["Owners moving from Soulution's 700 and 701 judge it better across the bo
 cons: ["The first pair shipped took out a set of Rockport Lyra tweeters within hours; no cause has been published", "The thread leaves open whether the 717 has protection circuitry or is burned in before shipping", "Owners report repairs of older Soulution models lasting up to two years", "Two bridged units draw up to 3,200 W at maximum and 600 W at idle, by the maker's figures"]
 pull: "The record holds nine owners, one failure and no diagnosis. A buyer is weighing praise from the many against an unanswered question from the one."
 pen: "Owners' Dossier"
-layout: "classic"
 image: {"src": "../../assets/photos/soulution-717-front.jpg", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "cover", "tone": "white", "credit": "Soulution, via The Audio Association"}
 thumb: {"src": "../../assets/photos/soulution-717-front.jpg", "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display", "fit": "cover", "tone": "white"}
 sources: [{"label": "What's Best Forum: Soulution 717 Amplifier, my actual experience (owner thread)", "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/"}, {"label": "What's Best Forum: Soulution 717, my actual experience, latest page (owners on one vs two 717s)", "url": "https://www.whatsbestforum.com/threads/soulution-717-amplifier-my-actual-experience.42040/latest"}, {"label": "What's Best Forum: Soulution 717 truly special (owner thread)", "url": "https://www.whatsbestforum.com/threads/soulution-717-truly-special.42772/"}, {"label": "What's Best Forum: Zellaton and my ascent to Soulution (owner thread, page 11)", "url": "https://www.whatsbestforum.com/threads/zellaton-and-my-ascent-to-soulution.39411/page-11"}, {"label": "Positive Feedback / High Fidelity: Soulution 717 review (2026)", "url": "https://positive-feedback.com/high-fidelity/soulution-717-amplifier/"}, {"label": "Stereophile: AXPONA 2025 report, Axiss Audio room with Soulution 717", "url": "https://www.stereophile.com/content/axiss-audio-soulution-amplification-telos-power-gear-acoustic-grove-treatments-beauty-brawn"}, {"label": "The Absolute Sound: Soulution 717 review (2026)", "url": "https://www.theabsolutesound.com/articles/soulution-717-power-amp-review/"}, {"label": "6moons: Soulution 717 announcement", "url": "https://6moons.com/newsroom_articles/soulution-717"}]
+ask: "What would a year's ownership have to tell you before you paid for the second?"
 ---
 
 Anyone weighing a Soulution 717 this winter is weighing two files at once. The first is thick: owners on What's Best Forum who run the amplifier with Rockport, Zellaton, Gamut and Focal loudspeakers, and who describe its bass control and headroom in terms they have not used for anything else they have owned. The second is a single page. It concerns the very first pair shipped, serial numbers 003 and 004, which blew the tweeters of a set of Rockport Lyras within hours and went back to the distributor for a refund.

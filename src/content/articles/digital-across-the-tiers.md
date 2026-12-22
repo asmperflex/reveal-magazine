@@ -1,6 +1,9 @@
 ---
 title: "Digital across the tiers: from one elegant box to five"
 kind: "segment"
+layout: "classic"
+ending: "path"
+next: "feature"
 tier: "ultra"
 category: "digital"
 stage: "graphite"

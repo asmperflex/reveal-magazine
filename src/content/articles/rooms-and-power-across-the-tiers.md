@@ -1,6 +1,9 @@
 ---
 title: "Rooms and power across the tiers: the invisible components"
 kind: "segment"
+layout: "noir"
+ending: "plaque"
+next: "cards"
 tier: "ultra"
 category: "rooms"
 stage: "graphite"

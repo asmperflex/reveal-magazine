@@ -1,12 +1,14 @@
 ---
 title: "Streaming at the summit: does the source still matter?"
 kind: "essay"
+layout: "gallery"
+ending: "plaque"
+next: "index"
 category: "digital"
 stage: "graphite"
 dek: "The data is only numbers, yet reviewers hear renderers differ and owners spend thousands on network switches. What the press heard, what the forums can and cannot show, and where the money is best spent."
 summary: "Renderers, clocks, switches and software: Stereophile on the dCS Network Bridge, Audiogon and Pink Fish Media members on whether a switch can reach a DAC, and the order in which to spend."
 date: "2026-12-05"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["dcs", "ch-precision", "msb-technology"]

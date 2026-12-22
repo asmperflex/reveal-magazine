@@ -1,0 +1,39 @@
+---
+// Where the reader goes next: one big photograph, a neighbour in price, a list, the house, or three cards.
+import Stage from './Stage.astro';
+import Card from './Card.astro';
+import { CATS, KIND, url, plate, pic, tr } from '../lib';
+const { e, r, brand } = Astro.props;
+const d = e.data, c = CATS[d.category as keyof typeof CATS], n = r.more[0];
+---
+{n && r.next === 'feature' && (
+  <section class="on-feature night"><a class="wrap" href={url(n)}>
+    <Stage img={n.data.image} tone="graphite" sizes="(max-width: 860px) 100vw, 60vw" {...plate(n.data)} />
+    <div><span class="kick">{tr('Read next')} · {KIND[n.data.kind as keyof typeof KIND]}</span><h2>{n.data.title}</h2><p>{n.data.dek}</p><span class="more">{n.data.readMinutes} {tr('min read')}</span></div>
+  </a></section>)}
+{n && r.next === 'price' && (
+  <section class="band stone"><div class="wrap">
+    <div class="sh"><div><span class="kick">{tr('A neighbour in price')}</span><h2>{tr('For similar money')}</h2></div></div>
+    <div class="on-price">{[e, n].map((x: any, i: number) => (
+      <a href={i ? url(x) : `/${d.category}/`} class={i ? 'to' : 'from'}>
+        <Stage img={x.data.image} tone={x.data.stage} sizes="(max-width: 700px) 100vw, 50vw" {...plate(x.data)} />
+        <small>{i ? tr('The other road') : tr('You have just read')}</small><h3>{x.data.product ?? x.data.title}</h3>
+        <p class="pp"><span class="rp">{tr('Ref. price')}</span> {x.data.price}</p><p>{x.data.dek}</p>
+        <span class="more">{i ? tr('Read this one') : `${tr('All of')} ${c.name}`}</span>
+      </a>))}</div>
+  </div></section>)}
+{n && r.next === 'index' && (
+  <section class="band"><div class="wrap on-index">
+    <div><span class="kick">{tr('From the same shelf')}</span><h2>{c.name}</h2><p class="dek">{c.dek}</p></div>
+    <ol>{r.more.map((x: any) => <li><a href={url(x)}><b>{x.data.title}</b><span>{KIND[x.data.kind as keyof typeof KIND]} · {x.data.readMinutes} {tr('min read')}</span></a></li>)}</ol>
+  </div></section>)}
+{n && r.next === 'house' && brand && (
+  <section class="band stone"><div class="wrap on-house">
+    <div><span class="kick">{tr('The house')} · {brand.data.origin}</span><p class="cr">“{brand.data.creed}”</p><p>{brand.data.philosophy}</p><a class="more" href={`/brands/${brand.id}/`}>{tr('Everything on')} {brand.data.name}</a></div>
+    <ul>{r.kin.map((x: any) => <li><a href={url(x)}><Stage img={pic(x.data)} tone={x.data.stage} sizes="140px" widths={[180, 360]} {...plate(x.data)} /><span><small>{KIND[x.data.kind as keyof typeof KIND]}</small><b>{x.data.title}</b></span></a></li>)}</ul>
+  </div></section>)}
+{n && r.next === 'cards' && (
+  <section class="band stone"><div class="wrap">
+    <div class="sh"><div><span class="kick">{tr('More from')} {c.name}</span><h2>{tr('Keep listening')}</h2></div><a class="more" href={`/${d.category}/`}>{tr('All of')} {c.name}</a></div>
+    <div class="grid">{r.more.map((x: any) => <Card e={x} />)}</div>
+  </div></section>)}

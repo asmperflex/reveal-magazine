@@ -2,9 +2,11 @@
 import { getCollection, getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Stage from '../../components/Stage.astro';
-import Card from '../../components/Card.astro';
+import Ending from '../../components/Ending.astro';
+import Onward from '../../components/Onward.astro';
+import { rhythms } from '../../lib-rhythm';
 import Share from '../../components/Share.astro';
-import { CATS, KIND, url, fmtDate, byDate, tierFirst, plate, tr } from '../../lib';
+import { CATS, KIND, url, fmtDate, plate, tr } from '../../lib';
 export async function getStaticPaths() {
   const all = await getCollection('articles');
   return all.map((e) => ({ params: { category: e.data.category, slug: e.id }, props: { e } }));
@@ -19,7 +21,9 @@ const outlets = [...new Set(d.sources.map((s) => { try { const h = new URL(s.url
 const rivals = d.rivals ? await getEntry('articles', d.rivals) : undefined;
 const bmap = Object.fromEntries((await getCollection('brands')).map((b) => [b.id, b.data.name]));
 const brand = d.brand ? await getEntry('brands', d.brand) : undefined;
-const more = (await getCollection('articles', (x) => x.data.category === d.category && x.id !== e.id)).sort(tierFirst).slice(0, 3);
+const r = (await rhythms()).get(e.id)!;
+const lay = r.layout;
+const first = lay === 'poster' || lay === 'gallery'; // the photograph comes before the headline
 const canonical = new URL(url(e), Astro.site).href;
 const iso = d.date.toISOString().slice(0, 10);
 const upd = d.updated && +d.updated > +d.date ? d.updated : undefined;
@@ -38,7 +42,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
 ---
 <Base title={d.seoTitle ?? d.title} description={d.summary} cat={d.category} type="article" jsonld={jsonld} progress={d.kind !== 'compare'}>
 {d.kind === 'compare' ? (
-  <>
+  <div class={`duel end-${r.ending}`}>
   <section class="night" style="padding-bottom:clamp(48px,6vw,88px)">
     <div class="wrap">
       <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href={`/${d.category}/`}>{c.name}</a> / {tr('Head to head')}</div>
@@ -52,14 +56,14 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
       </div>
     </div>
   </section>
-  {d.character && <section class="band">
+  {d.character && <section class="band d-traits">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Character')}</span><h2>{tr('How listeners describe them')}</h2><p>{tr('How strongly each quality is praised across the published reviews, as weighed by Reveal.')}</p></div><p style="display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:0">{d.products!.map((p, i) => <span class={`k${i + 1}`}>● {p.short}</span>)}</p></div>
       <div class="trio">{d.character!.map(([k, vs]) => <div class="q"><h3>{k}</h3>{vs.map((v, i) => <div class="r"><span>{short[i]}</span><span class="t"><i class={`c${i + 1}`} data-w={v}></i></span><span class={`n k${i + 1}`}>{(v / 10).toFixed(1)}</span></div>)}</div>)}</div>
       {d.sample && <p class="sample" style="margin-top:20px">{tr('Sample values for layout review.')}</p>}
     </div>
   </section>}
-  <section class="band stone">
+  <section class="band stone d-tables">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Specifications')}</span><h2>{tr('The numbers, side by side')}</h2></div></div>
       <div class="tbl"><table class="stack">
@@ -69,17 +73,18 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
       <p class="cite">{tr('Sources')}: {d.sources.map((s, i) => <>{i > 0 && ', '}{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</>)}</p>
     </div>
   </section>
-  <section class="band">
+  <section class="band d-counsel">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Our counsel')}</span><h2>{tr('Which one is yours?')}</h2></div></div>
       <div class="choose stone" style="background:var(--line)">{d.choose!.map((x, i) => <div><h3 class={`k${i + 1}`}>{x.title}</h3><p>{x.text}</p></div>)}</div>
     </div>
   </section>
-  </>
+  </div>
 ) : (
-  <article class={`lay-${d.layout}`}>
+  <article class={`lay-${lay}`}>
     <div class="wrap">
       <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href={`/${d.category}/`}>{c.name}</a> / {KIND[d.kind]}</div>
+      {first && <Stage img={d.image ?? d.thumb} tone={d.stage} class={`hero-stage ${lay}-stage`} seal={d.award} eager credit sizes="(max-width: 1400px) 100vw, 1400px" widths={[640, 960, 1400, 1900]} {...plate(d)} />}
       <header class="ahead rise">
         <span class="kick">{KIND[d.kind]} · {c.name}{brand && <> · <a href={`/brands/${brand.id}/`} style="text-decoration:none">{brand.data.name}</a></>}</span>
         <h1>{d.title}</h1>
@@ -88,14 +93,14 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
         <p class="disc">{tr('For reference only. Specifications, prices and assessments come from manufacturers, the press and owner reports; for official information consult the manufacturer’s documentation. All prices are reference prices.')} <a href="/legal/">{tr('Read the legal notice')}</a></p>
         <Share href={canonical} title={d.title} />
       </header>
-      {d.layout === 'split' && <Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage split-stage" seal={d.award} eager credit sizes="(max-width: 980px) 100vw, 760px" widths={[640, 960, 1400]} {...plate(d)} />}
+      {lay === 'split' && <Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage split-stage" seal={d.award} eager credit sizes="(max-width: 980px) 100vw, 760px" widths={[640, 960, 1400]} {...plate(d)} />}
     </div>
-    {d.layout !== 'split' && <div class="wrap"><Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage" seal={d.award} eager credit sizes="(max-width: 1400px) 100vw, 1400px" widths={[640, 960, 1400, 1900]} {...plate(d)} /></div>}
-    {(d.kind === 'review' || d.kind === 'profile') && d.layout !== 'essay' && (
+    {lay !== 'split' && !first && <div class="wrap"><Stage img={d.image ?? d.thumb} tone={d.stage} class="hero-stage" seal={d.award} eager credit sizes="(max-width: 1400px) 100vw, 1400px" widths={[640, 960, 1400, 1900]} {...plate(d)} /></div>}
+    {(d.kind === 'review' || d.kind === 'profile') && lay !== 'essay' && (
       <div class="wrap">
         <div class="facts">
           {d.score && <div class="score"><div class="ring"><svg viewBox="0 0 96 96" width="92" height="92" aria-hidden="true"><circle cx="48" cy="48" r="42" fill="none" stroke="var(--line)" stroke-width="5"/><circle class="v" data-score={d.score} cx="48" cy="48" r="42" fill="none" stroke="var(--rose)" stroke-width="5" stroke-linecap="round"/></svg><b aria-label={`${tr('Consensus rating')} ${d.score} / 5`}>{d.score}</b></div><div><small>{tr('Consensus rating')}</small><b>{d.scoreLabel}</b></div></div>}
-          {d.price && <div><small>{tr('Ref. price')}</small><b>{priceMain}</b><div class="meta">{priceNote}</div></div>}
+          {d.price && <div><small>{tr('Ref. price')}</small><b class:list={{ long: priceMain.length > 22 }}>{priceMain}</b><div class="meta">{priceNote}</div></div>}
           {d.type && <div><small>{tr('Category')}</small><b>{d.type}</b><div class="meta">{d.typeNote}</div></div>}
           {outlets.length > 0 && <div><small>{tr('Sources weighed')}</small><b>{outlets.length}</b><div class="meta">{outlets.join(' · ')}</div></div>}
         </div>
@@ -117,12 +122,8 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
               <h2 id="houses">{tr('The houses in this piece')}</h2>
               {houses.map((h) => <a href={`/brands/${h!.id}/`}><small>{h!.data.origin}</small><b>{h!.data.name}</b><i>“{h!.data.creed}”</i><span>{h!.data.philosophy}</span></a>)}
             </div>)}
-          {d.pull && <p class="pull">{d.pull}</p>}
-          {d.pros && (
-            <div class="pc stone" id="praise" style="background:var(--line)">
-              <div><h3>{tr('Praised for')}</h3><ul>{d.pros.map((x) => <li>{x}</li>)}</ul></div>
-              <div><h3>{tr('Worth knowing')}</h3><ul>{d.cons?.map((x) => <li>{x}</li>)}</ul></div>
-            </div>)}
+          <Ending d={d} kind={r.ending} brand={brand} toc={toc} cat={c.name} />
+          {d.ask && <p class="ask"><small>{tr('A question to take with you')}</small>{d.ask}</p>}
           {d.sources.length > 0 && (<><h2 id="sources">{tr('Sources')}</h2><ul class="src">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</li>)}</ul></>)}
           <div class="share-end"><Share href={canonical} title={d.title} /></div>
           {d.ai && <p class="sample">{tr('This piece was written by Reveal’s AI from the reviews published on this site, then read and approved by the editorial board before publication.')}</p>}
@@ -138,11 +139,5 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
     </section>
   </article>
 )}
-  {more.length > 0 && (
-  <section class="band stone">
-    <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('More from')} {c.name}</span><h2>{tr('Keep listening')}</h2></div><a class="more" href={`/${d.category}/`}>{tr('All of')} {c.name}</a></div>
-      <div class="grid">{more.map((x) => <Card e={x} />)}</div>
-    </div>
-  </section>)}
+  <Onward e={e} r={r} brand={brand} />
 </Base>

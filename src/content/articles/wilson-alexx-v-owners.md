@@ -3,6 +3,9 @@ title: "Wilson Alexx V: the easier Alexx, or the amp's mirror?"
 seoTitle: "Wilson Audio Alexx V review: owners, amplifiers and measurements"
 brand: "wilson-audio"
 kind: "review"
+layout: "classic"
+ending: "columns"
+next: "house"
 tier: "ultra"
 category: "loudspeakers"
 product: "Wilson Audio Alexx V"
@@ -23,7 +26,7 @@ sources: [{"label": "What's Best Forum: Help finding an amplifier for Wilson Ale
 image: {"src": "../../assets/photos/wilson-alexx-v.jpg", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
 thumb: {"src": "../../assets/photos/wilson-alexx-v.jpg", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
-layout: "classic"
+ask: "If the speaker mirrors the amplifier, which one are you really reviewing?"
 ---
 
 Two camps have been arguing about the same 1.9 ohms since Stereophile's 2021 review. Ask the first and the Alexx V is the Alexx that Wilson promised: a speaker that, according to Stereophile, gained 1 dB of sensitivity and half an ohm of minimum impedance over its predecessor, and that played in Jim Austin's apartment on Pass Labs XA60.8 monoblocks whose bias meters hardly moved. Ask the second and it is a 1-ohm load with better manners on paper, one that hands the amplifier a veto over the speaker's voice.

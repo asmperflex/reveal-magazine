@@ -1,6 +1,9 @@
 ---
 title: "Cables across the tiers: what the next thousand buys"
 kind: "segment"
+layout: "classic"
+ending: "brief"
+next: "feature"
 tier: "ultra"
 category: "cables"
 stage: "graphite"

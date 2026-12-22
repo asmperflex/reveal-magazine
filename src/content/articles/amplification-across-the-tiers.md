@@ -1,6 +1,9 @@
 ---
 title: "Amplification across the tiers: what the next hundred thousand buys"
 kind: "segment"
+layout: "split"
+ending: "path"
+next: "index"
 category: "amplification"
 tier: "ultra"
 stage: "graphite"

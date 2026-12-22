@@ -17,6 +17,8 @@ Monthly: exactly one piece ticked AND ctl:now ticked -> publish it. Anything els
 """
 import json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+import rhythm
 from common import ART, PIPE, ROOT, cfg, dump_md, load_json, read_article, save_json, today
 
 DRAFTS = os.path.join(os.path.dirname(ART), 'drafts')
@@ -72,6 +74,9 @@ def apply(kind, date, ed, chosen, edition_path):
         meta, body = read_article(path)
         body = dead.sub(lambda m: m.group(0) if m.group(2) in live else m.group(1), body)
         open(path, 'w').write(dump_md(meta, body))
+    # law of form: the pieces that go live, in their final order, still may not repeat a page frame within 30 pieces
+    rhythm.assign([os.path.join(ART, s + '.md') for s in moved])
+    rhythm.assign()
     shutil.rmtree(src_dir, ignore_errors=True)  # unchosen candidates are kept only in the edition record and the PR history
     for e in ed['pieces']:
         e['published'] = e.get('slug') in chosen

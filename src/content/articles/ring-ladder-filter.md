@@ -1,13 +1,15 @@
 ---
 title: "Ring, ladder, filter: four ways to build a summit DAC"
 kind: "philosophy"
+layout: "gallery"
+ending: "brief"
+next: "index"
 tier: "ultra"
 category: "digital"
 stage: "graphite"
 dek: "dCS, MSB, Wadax and CH Precision all claim to have rethought conversion. Two of them still rely on off-the-shelf chips. The real argument is about where the arithmetic happens."
 summary: "Four houses, four convictions about turning samples into voltage: the dCS Ring DAC, MSB's discrete ladder, Wadax's error-correcting processor and CH Precision's PEtER interpolation. What the measurements, the reviews and the owners on Audiogon and What's Best Forum actually say."
 date: "2026-12-16"
-layout: "essay"
 updated: "2026-12-18"
 readMinutes: 5
 houses: ["dcs", "msb-technology", "wadax", "ch-precision"]

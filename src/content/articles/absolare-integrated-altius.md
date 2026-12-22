@@ -3,6 +3,7 @@ title: "Absolare Integrated Altius: leather outside, Echole all the way in"
 seoTitle: "Absolare Integrated Altius review: owners, tubes, power and price"
 brand: "absolare"
 kind: "review"
+framePinned: true
 tier: "ultra"
 category: "amplification"
 product: "Absolare Integrated Altius"
@@ -23,6 +24,9 @@ image: {"src": "../../assets/photos/cut-absolare-integrated.webp", "alt": "Absol
 thumb: {"src": "../../assets/photos/cut-absolare-integrated.webp", "alt": "Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink", "fit": "contain", "tone": "graphite"}
 pen: "Portrait"
 layout: "noir"
+ask: "If the cable inside and the cable outside share a name, which of the two did you fall for?"
+ending: "debate"
+next: "feature"
 ---
 
 The wire does not stop at the casework. Follow an Echole cable inward from the wall socket or the loudspeaker terminal, past a rear panel newly made for this version, through leather-clad high-density fibre panels and the laser-cut, precision-welded aluminium they are there to keep from ringing, and you might expect it to hand over to some anonymous hook-up lead. It doesn't. Echole's Limited Edition solid-core conductor runs throughout the interior of the Altius. Echole is the sister company of Absolare, which makes the box, so what looks from outside like a meeting between two products is a single line of thought, begun before the chassis and carried on inside it.

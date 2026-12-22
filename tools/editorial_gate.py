@@ -115,9 +115,12 @@ def main():
     if '--report' in sys.argv: report = sys.argv[sys.argv.index('--report') + 1]
     only = [a for a in sys.argv[1:] if not a.startswith('--') and a != report]
     slugs = only or sorted(f[:-3] for f in os.listdir(EN) if f.endswith('.md'))
+    import rhythm  # the law of form: layout + ending never repeat within 30 pieces (owner's rule, 2026-12-22)
+    form = rhythm.check()
     bad = 0; lines = ['| Slug | Kind | Words | Result |', '|---|---|---|---|']
     for s in slugs:
         kind, w, errs = check(s)
+        errs += [f'form: {x}' for x in form.get(s, [])]
         if errs: bad += 1
         lines.append(f'| {s} | {kind} | {w} | {"PASS" if not errs else "FAIL: " + "; ".join(errs)} |')
         if errs and '--quiet' not in sys.argv: print(f'FAIL {s} ({kind}, {w}w): ' + ' | '.join(errs))

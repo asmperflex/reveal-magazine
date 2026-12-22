@@ -45,6 +45,7 @@ Bài chưa được duyệt nằm ở `src/content/drafts/` và chỉ hiện tr�
 
 1. **Cấm lỗi chữ**: không tên tài khoản diễn đàn (vd "Wdh777", "pk_LA") ở bất cứ chỗ nào người đọc thấy; không lỗi chính tả, ký tự lạ, chữ lặp. Mọi bài qua **bàn soát ngôn ngữ độc lập** và máy kiểm `tools/language_check.py`.
 2. **Cấm lặp khuôn**: không giống bài cùng ngày hoặc bài 14 ngày gần nhất về tiêu đề mục, cách mở bài, cách kết bài, câu chữ (từ 6% chuỗi 6 từ trùng), cùng cây bút hai bài một ngày, quá 2 bài cùng bố cục. Máy kiểm `tools/sameness_check.py`.
-3. **Cấm loại bài vì "không tìm được ảnh"** khi bàn ảnh chưa thử đủ hãng, cửa hàng, đại lý, tạp chí, diễn đàn.
+3. **Cấm trùng khung trang trong 30 bài gần nhất** (chủ tạp chí, 22/12/2026): bố cục + cách kết bài chọn theo nội dung, không lặp trong 30 bài đăng liền trước, áp dụng toàn site. Xem mục 4b của `TON-CHI.md`. Máy kiểm `tools/rhythm.py`, chặn trong `tools/editorial_gate.py`.
+4. **Cấm loại bài vì "không tìm được ảnh"** khi bàn ảnh chưa thử đủ hãng, cửa hàng, đại lý, tạp chí, diễn đàn.
 
 Ghi nhận: người viết bài Soulution 717 trong bản mẫu đầu đã bị thay. Bài đó nay do cây bút "Owners' Dossier" viết, và việc tìm ảnh giao cho bàn ảnh.

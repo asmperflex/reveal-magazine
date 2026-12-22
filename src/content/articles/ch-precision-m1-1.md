@@ -3,6 +3,9 @@ title: "CH Precision M1.1: the amplifier with a feedback dial"
 seoTitle: "CH Precision M1.1 power amplifier review"
 brand: "ch-precision"
 kind: "review"
+layout: "split"
+ending: "debate"
+next: "price"
 tier: "ultra"
 category: "amplification"
 product: "CH Precision M1.1"
@@ -11,7 +14,6 @@ dek: "One chassis, stereo or mono, and global feedback chosen by the owner. Two 
 summary: "CH Precision’s modular power amplifier, read through What’s Best Forum owners and two Stereophile reviews: the feedback debate, the mono question and the Android-only app."
 art: "ampC"
 date: "2026-12-17"
-layout: "split"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.6
