@@ -9,7 +9,8 @@ category: "amplification"
 product: "Accuphase C-3900"
 dek: "The anniversary preamplifier changes little and improves nearly everything. The real question is whether you already own the one before it."
 summary: "Reviews and owner reports on Accuphase's fiftieth-anniversary preamplifier: how its AAVA volume control works, what it gains over the C-3850, whether the brand is still \"polite\", and what the C-3900S changes."
-date: "2026-12-22"
+date: "2026-12-04"
+updated: "2026-12-22"
 readMinutes: 9
 price: "$38,475 / US list, Accuphase 2024"
 priceUsd: 38475

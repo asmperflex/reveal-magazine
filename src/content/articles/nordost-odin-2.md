@@ -12,7 +12,7 @@ product: "Nordost Odin 2 Speaker Cable"
 stage: "graphite"
 dek: "Twenty-six silver-plated conductors on air, a $29,999 metre, and an owner forum that argues more about the invoice than the treble. What the record actually shows."
 summary: "Nordost’s Supreme Reference loudspeaker cable, read through What’s Best Forum and AudioShark owners and the reviews in The Absolute Sound and The Audio Beat: a very low noise floor in the press, a long argument about brightness and price among owners."
-date: "2026-12-18"
+date: "2026-12-19"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.3

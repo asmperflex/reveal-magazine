@@ -8,7 +8,7 @@ category: "rooms"
 stage: "graphite"
 dek: "TechDAS floats its flagship turntables on air. Nordost says calling a support an isolation device misunderstands the problem. Owners tapping their plinths on StereoNET found the truth is less tidy than either claim."
 summary: "Isolation or coupling, platforms or cones: what the makers claim, what owners' tap tests on StereoNET actually show, and why Hi-Fi News says the equipment rack belongs nowhere near the loudspeakers."
-date: "2026-12-04"
+date: "2026-12-05"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["goldmund"]

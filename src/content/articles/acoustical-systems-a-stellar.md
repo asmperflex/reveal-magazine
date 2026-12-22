@@ -9,7 +9,8 @@ category: "analogue"
 product: "Acoustical Systems A*Stellar"
 dek: "Eighteen materials, one very deep crevice and a background most listeners call black. A dispatch on a turntable that takes no suggestions."
 summary: "Forum opinion and Michael Fremer's review weighed on the A*Stellar: a full, saturated belt-drive sound, a slow start, no pitch adjustment, and an air suspension that still cares what it stands on."
-date: "2026-12-22"
+date: "2026-12-04"
+updated: "2026-12-22"
 readMinutes: 9
 price: "$130,000 (US, The Absolute Sound)"
 priceUsd: 130000

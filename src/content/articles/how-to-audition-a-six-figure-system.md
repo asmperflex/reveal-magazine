@@ -8,7 +8,7 @@ category: "loudspeakers"
 stage: "graphite"
 dek: "The largest purchase in the hobby is usually heard in the least representative conditions. What owners on Audiogon and a Stereophile editor learned about hearing past the showroom."
 summary: "Own music, own loudspeakers as a reference, loans longer than a weekend, the used market as a trial, and why measurements belong in the decision: owner advice weighed against Stereophile's case for engineering."
-date: "2026-12-11"
+date: "2026-12-13"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Wilson Audio WAMM Master Chronosonic loudspeakers in a listening room", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}

@@ -11,7 +11,7 @@ category: "loudspeakers"
 product: "Rockport Technologies Lyra"
 dek: "One buyer crossed half a continent to choose the Lyra over the Orion. A year on, the owners' thread is a calendar, and the house's most honoured speaker of 2026 is the smaller Lynx."
 summary: "A narrative reading of four What's Best Forum threads and five press pieces on Rockport's flagship: a cabinet owners call inert, a speaker that exposes amplifiers and rooms, and buyers still waiting in December 2026."
-date: "2026-12-19"
+date: "2026-12-22"
 readMinutes: 6
 price: "$215,000 / pair (US, Stereophile 2026)"
 priceUsd: 215000

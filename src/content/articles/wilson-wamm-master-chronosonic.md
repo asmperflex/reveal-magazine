@@ -13,7 +13,7 @@ stage: "graphite"
 dek: "Dave Wilson’s final design: seventy pairs, $685,000 each, aligned to about two microseconds. Almost everything written about it was heard in someone else’s room."
 summary: "A seven-driver front array, a rear-firing tweeter and midrange, and an alignment gantry adjustable to about 2 µs. Its record is one of demonstrations, not of owners, and that is the first thing a reader should know."
 art: "spkW"
-date: "2026-12-17"
+date: "2026-12-14"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.8

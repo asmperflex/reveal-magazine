@@ -12,7 +12,7 @@ product: "TechDAS Air Force One Premium"
 stage: "graphite"
 dek: "An air-bearing platter, vacuum hold-down and a 19 kg forged stainless heart. Owners praise the silence; some of them have also sent controllers and pumps back to Japan."
 summary: "What What's Best Forum owners and Stereophile report about Hideaki Nishikawa’s Air Force One Premium: the black backgrounds, the upper-platter debate, and the outboard boxes that need watching."
-date: "2026-12-11"
+date: "2026-12-09"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.7

@@ -37,7 +37,7 @@ Bài chưa được duyệt nằm ở `src/content/drafts/` và chỉ hiện tr�
 
 | Điểm | Thực hiện | Ở đâu |
 |---|---|---|
-| 9 | **Bộ 8 cây bút** (The Long Read, The Bench, Owners' Dossier, Crossfire, Letter from the Forums, Portrait, The Ledger, The Column), mỗi cây bút một giọng văn, cách mở bài, cấu trúc và kiểu trình bày riêng. Mỗi ngày đội hình xoay vòng theo ngày; trong một ngày không cây bút nào viết hai bài. Byline ghi trung thực là cây bút AI của Reveal. Bỏ khuôn 4 mục cố định. | `pipeline/pens.json`, `tools/daily/write.py` (`assign_pens`) |
+| 9 | **Bộ 8 cây bút** (The Long Read, The Bench, Owners' Dossier, Crossfire, Letter from the Forums, Portrait, The Ledger, The Column), mỗi cây bút một giọng văn, cách mở bài, cấu trúc và kiểu trình bày riêng. Mỗi ngày đội hình xoay vòng theo ngày; trong một ngày không cây bút nào viết hai bài. Byline: tên cây bút, dòng dưới "Written for Reveal · refined at the editors’ desk" (chủ tạp chí đổi ngày 22/12/2026). Bỏ khuôn 4 mục cố định. | `pipeline/pens.json`, `tools/daily/write.py` (`assign_pens`) |
 | 9 | **4 kiểu bố cục bài**: noir (ảnh tối toàn khổ, tít trên nền tối), split (tít trái, ảnh phải), classic, essay (một cột đọc). Ảnh xen giữa bài có chú thích, trích dẫn nổi trong bài, khung thông số. | `src/pages/[category]/[slug].astro`, `src/styles/global.css` |
 | 10 | **Bàn ảnh**: thiếu ảnh từ hãng thì bắt buộc tìm tiếp ở cửa hàng web, đại lý, tạp chí, diễn đàn (ghi nguồn) trước khi được loại bài vì thiếu ảnh. Ảnh phải đúng thiết bị, được chọn, cắt và chú thích, không thả trơ trọi. | `tools/daily/write.py` (`extra_photos`), bàn ảnh |
 

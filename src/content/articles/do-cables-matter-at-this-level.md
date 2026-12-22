@@ -8,7 +8,7 @@ category: "cables"
 dek: "The most debated metres in high-end audio. Both camps on What's Best Forum agree the system decides; they disagree about which way."
 summary: "A full Nordost Tyr convert, a sceptic with no speaker cables at all, and the Audiogon owners who fixed a bright system with power cords: what the threads establish, and what none of them tested."
 art: "cbl"
-date: "2026-12-18"
+date: "2026-12-19"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/nordost-odin2-spades.jpg", "alt": "A pair of Nordost Odin 2 loudspeaker cables with gold spade terminations", "fit": "contain", "tone": "white", "credit": "Nordost"}

@@ -11,7 +11,7 @@ category: "loudspeakers"
 product: "Wilson Audio Alexx V"
 dek: "One camp hears the easier Alexx Wilson intended; the other sees a 1-ohm EPDR that hands the amplifier a veto. Both cases, then the record."
 summary: "A debate over Wilson's open-gantry tower: What's Best Forum members and Stereophile's listening make the case for its bass; Stereophile's lab and one owner's amplifier failures make the case against."
-date: "2026-12-19"
+date: "2026-12-22"
 readMinutes: 6
 price: "$135,000–$151,000 / pair (US, Stereophile 2021)"
 priceUsd: 135000

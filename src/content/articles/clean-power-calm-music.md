@@ -8,7 +8,7 @@ category: "rooms"
 dek: "Dedicated lines, conditioners and regenerators: what owners heard improve, what they heard go missing, and the order in which the money is best spent."
 summary: "Audiogon owners on dedicated circuits and conditioners that helped the front end but strangled the amplifier, weighed against a Stereophile regenerator test that logged 3.5% incoming distortion."
 art: "room"
-date: "2026-12-14"
+date: "2026-12-12"
 updated: "2026-12-18"
 readMinutes: 4
 image: {"src": "../../assets/photos/shunyata-everest-x-pair.jpg", "alt": "Shunyata Research Everest-X power distributors, front and rear", "fit": "cover", "tone": "studio", "credit": "Shunyata Research"}

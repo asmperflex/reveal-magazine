@@ -12,7 +12,7 @@ product: "CH Precision C10"
 stage: "graphite"
 dek: "Sixteen discontinued R-2R chips, a house-made spline filter and a second chassis for power: the Swiss statement in digital, weighed by its owners and by Stereophile’s test bench."
 summary: "$95,000 in base form. Stereophile called it a clear but modest step over the $36,000 C1.2; What’s Best Forum owners describe a quieter, calmer, denser sound, and the second power supply that turns it into three boxes."
-date: "2026-12-14"
+date: "2026-12-12"
 updated: "2026-12-18"
 readMinutes: 4
 score: 4.6

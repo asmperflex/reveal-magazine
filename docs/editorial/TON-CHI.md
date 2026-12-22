@@ -54,6 +54,15 @@ Ngoài ra: không có số liệu bịa. Thanh "đồng thuận" chỉ được 
 4. Máy kiểm `tools/editorial_gate.py` chặn đăng nếu vi phạm. Quy trình daily tự chọn khung qua `tools/rhythm.py` và kiểm lại trước khi đăng.
 5. Khi hết khung hợp lệ thì phải thiết kế thêm bố cục hoặc cách kết mới. Không được hạ con số 30.
 
+## 4c. Luật xếp lịch: mỗi ngày 2-3 bài, bài thêm hàng loạt xếp phía sau (chủ tạp chí ban hành, 22/12/2026)
+
+> "Từ giờ nếu thêm vào hàng loạt thì thêm phía đằng sau, những bài trước đẹp rồi thì để làm nền. Mỗi ngày từ 2-3 bài thôi."
+
+1. Không ngày nào quá 3 bài (hồ sơ thiết bị và số đặc biệt hằng tháng không tính).
+2. Chỉ số báo daily đã duyệt được đứng đầu. Bài thêm hàng loạt chạy `python3 tools/shelve.py SLUG...` để xếp sau bài cũ nhất, rồi `python3 tools/rhythm.py --assign`.
+3. Bài xếp phía sau giữ `updated` là ngày thật sự đưa lên.
+4. Máy kiểm `tools/editorial_gate.py` chặn đăng nếu một ngày quá 3 bài.
+
 ## 5. Pháp lý
 
 - Mọi thông tin, thông số, đánh giá trên Reveal chỉ là thông tin tham khảo cho người đọc; thông tin chính thức xin xem tài liệu của hãng. Mỗi trang có dòng nhắc này và liên kết tới trang Miễn trừ trách nhiệm (/legal/).

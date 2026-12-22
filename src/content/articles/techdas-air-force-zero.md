@@ -13,7 +13,7 @@ stage: "graphite"
 dek: "Five platters floating as one on ten microns of air, three outboard power and pump chassis, and a delivery that arrives in six crates. What the handful of owners actually report."
 summary: "Hideaki Nishikawa’s air-bearing flagship, built in a run of about 40: what its owners in Hong Kong and the press found, and the logistics nobody prints in a brochure."
 art: "ttX"
-date: "2026-12-17"
+date: "2026-12-16"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.9

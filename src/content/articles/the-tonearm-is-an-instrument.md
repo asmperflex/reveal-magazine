@@ -8,7 +8,7 @@ category: "analogue"
 stage: "graphite"
 dek: "In 1986 Hi-Fi News mounted the new SME Series V on three great turntables and heard three different arms. Rigidity, bearings and mass explain why, and why SME's newest arm is no longer sold on its own."
 summary: "Effective mass, structural resonance, bearing play and the turntable beneath: what Martin Colloms's classic Series V test and the 2022 SME Model 60 review teach about the component between platter and cartridge."
-date: "2026-12-09"
+date: "2026-12-08"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["techdas", "sme", "kronos-audio"]

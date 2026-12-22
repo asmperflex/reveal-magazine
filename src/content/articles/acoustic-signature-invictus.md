@@ -3,13 +3,17 @@ title: "143 kilos of silence: is the Acoustic Signature Invictus too heavy for i
 seoTitle: "Acoustic Signature Invictus review: owners, six motors, weight and the NEO"
 brand: "acoustic-signature"
 kind: "review"
+layout: "split"
+ending: "columns"
+next: "cards"
 framePinned: true
 tier: "ultra"
 category: "analogue"
 product: "Acoustic Signature Invictus"
 dek: "Six motors, 479 parts and a stand heavier than the turntable. Jonathan Valin called it the best he had heard at home; Michael Fremer heard too much fullness. Then a lighter one arrived."
 summary: "How Acoustic Signature's flagship tries to hold a record still, why its elastomer coupling was replaced by magnets, what it asks of a floor, and what the lighter Invictus Jr. and NEO say about mass."
-date: "2026-12-22"
+date: "2026-12-03"
+updated: "2026-12-22"
 readMinutes: 9
 price: "€104,000–126,500 / original model, without tonearm"
 type: "Turntable"
@@ -22,10 +26,7 @@ sources: [{"label": "What's Best Forum: Invictus and TA-9000 thread", "url": "ht
 image: {"src": "../../assets/photos/cut-invictus.webp", "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat", "fit": "contain", "tone": "studio", "credit": "Acoustic Signature, via Mono & Stereo"}
 thumb: {"src": "../../assets/photos/cut-invictus.webp", "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
-layout: "split"
 ask: "If a lighter machine does it better, what were you admiring in the heavy one?"
-ending: "columns"
-next: "index"
 ---
 
 A long exposure asks for patience. The shutter stays open, the subject moves, and the tripod does its work by leaving no trace of itself in the picture. This particular tripod weighs 143 kilograms.

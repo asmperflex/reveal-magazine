@@ -13,7 +13,7 @@ stage: "graphite"
 dek: "One chassis, stereo or mono, and global feedback chosen by the owner. Two Stereophile reviewers could not agree on the right setting, which says a great deal about this amplifier."
 summary: "CH Precision’s modular power amplifier, read through What’s Best Forum owners and two Stereophile reviews: the feedback debate, the mono question and the Android-only app."
 art: "ampC"
-date: "2026-12-17"
+date: "2026-12-15"
 updated: "2026-12-18"
 readMinutes: 5
 score: 4.6

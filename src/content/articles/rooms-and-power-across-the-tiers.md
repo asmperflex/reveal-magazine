@@ -9,7 +9,7 @@ category: "rooms"
 stage: "graphite"
 dek: "Room modes can swing the bass by more than 25 dB; a dedicated mains line can cost under $300. Where to spend on the parts of a system you cannot see, and where owners disagree."
 summary: "Acoustic treatment, clean power and isolation, from the first panels to a dedicated room and the Shunyata Everest-X."
-date: "2026-12-09"
+date: "2026-12-10"
 updated: "2026-12-18"
 readMinutes: 3
 houses: ["shunyata", "nordost"]

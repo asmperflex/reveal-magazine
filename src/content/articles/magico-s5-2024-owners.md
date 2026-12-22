@@ -11,7 +11,7 @@ category: "loudspeakers"
 product: "Magico S5 (2024)"
 dek: "Stereophile's lab praised it and measured an EPDR of 1.03 ohms. Three owners report scale the S3 lacks, all on high-current amplifiers. The numbers explain why."
 summary: "A findings-led reading of the S5 (2024): Stereophile's measurements set against two What's Best Forum owner threads, The Absolute Sound's factory session and an Audiogon warning about the earlier S5. A quiet enclosure, a demanding load, a small owner sample."
-date: "2026-12-19"
+date: "2026-12-21"
 readMinutes: 6
 price: "$82,000 / pair Softec; $91,300 High Gloss (US, Stereophile 2025)"
 priceUsd: 82000
