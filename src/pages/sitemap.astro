@@ -26,6 +26,7 @@ const total = arts.length;
           <li><a href="/brands/">{tr('Brands & philosophies')}</a></li>
           <li><a href="/search/">{tr('Search')}</a></li>
           <li><a href="/legal/">{tr('Legal notice')}</a></li>
+          {process.env.REVEAL_MAIL === '1' && <li><a href="/privacy/">Privacy</a></li>}
           <li><a href="/rss.xml">{tr('RSS feed')}</a></li>
         </ul>
         <h2>Brands</h2>

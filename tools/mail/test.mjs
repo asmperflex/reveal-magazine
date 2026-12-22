@@ -1,0 +1,132 @@
+// End-to-end check of the reading gate and the PDF mail: real functions and a local D1 (wrangler pages dev), a real browser, a stand-in for the mail service.
+//   REVEAL_PDF=1 REVEAL_MAIL=1 astro build && node tools/pdf/make.mjs && node tools/mail/test.mjs [folder for screenshots]
+import { chromium } from 'playwright-core';
+import { execFileSync, spawn } from 'node:child_process';
+import { createServer } from 'node:http';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import assert from 'node:assert/strict';
+
+const shots = process.argv[2], PORT = 8799, BASE = `http://localhost:${PORT}`, state = mkdtempSync(join(tmpdir(), 'reveal-'));
+const inbox = []; let refuse = false;
+const post = createServer(async (q, s) => { let b = ''; for await (const c of q) b += c; if (refuse) return s.writeHead(500).end('down'); inbox.push({ ...JSON.parse(b), auth: q.headers.authorization }); s.writeHead(200, { 'Content-Type': 'application/json' }).end('{"id":"1"}'); }).listen(8798);
+const env = { ...process.env, MAIL_FROM: 'Reveal <editors@example.com>', MAIL_REPLY_TO: 'editors@example.com', MAIL_DAILY_CAP: '20', WRANGLER_SEND_METRICS: 'false' };
+execFileSync('node', ['tools/mail/setup.mjs', '--local'], { env, stdio: 'inherit' });
+const wr = (a, o) => execFileSync('npx', ['--yes', 'wrangler@4', ...a], { env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...o });
+wr(['d1', 'execute', 'reveal-readers', '--local', '--persist-to', state, '--yes', '--file', 'server/schema.sql']);
+const sql = (q) => JSON.parse(wr(['d1', 'execute', 'reveal-readers', '--local', '--persist-to', state, '--json', '--command', q]))[0].results;
+const dev = spawn('npx', ['--yes', 'wrangler@4', 'pages', 'dev', '--port', PORT, '--persist-to', state, '-b', 'RESEND_API_KEY=test', '-b', 'RESEND_URL=http://127.0.0.1:8798/'], { env, stdio: ['ignore', 'pipe', 'pipe'], detached: true });
+let log = ''; dev.stdout.on('data', (d) => (log += d)); dev.stderr.on('data', (d) => (log += d));
+let browser, step = 'start';
+try {
+  for (let i = 0; ; i++) { if (await fetch(BASE).then((r) => r.ok, () => 0)) break; if (i > 60) throw new Error('wrangler did not start'); await new Promise((r) => setTimeout(r, 1000)); }
+  const pieces = Object.values(await (await fetch(`${BASE}/pdf/index.json`)).json().catch(() => ({})));
+  step = 'the PDFs are locked without a key';
+  assert.equal(pieces.length, 0);
+  const slug = 'dartzeel-nhb-468', PIECE = `${BASE}/amplification/${slug}/`;
+  assert.equal((await fetch(`${BASE}/pdf/${slug}.pdf`, { redirect: 'manual' })).status, 302);
+  assert.equal((await fetch(`${BASE}/pdf/${slug}.jpg`)).headers.get('content-type'), 'image/jpeg');
+
+  browser = await chromium.launch(process.env.PDF_CHROME ? { executablePath: process.env.PDF_CHROME } : { channel: 'chrome' });
+  const page = await (await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 })).newPage();
+  const shot = async (n) => { if (!shots) return; const b = page.locator('.pdfcopy'); await b.scrollIntoViewIfNeeded(); await page.waitForTimeout(700); await b.screenshot({ path: join(shots, `${n}.png`) }); };
+  const msg = page.locator('.pdfcopy .msg'), go = page.locator('.pdfcopy .btn');
+
+  step = 'the gate: closed to a new reader, open for ever once an address is given';
+  const visitor = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 }), v = await visitor.newPage();
+  const gated = () => v.evaluate(() => [document.documentElement.classList.contains('gated'), document.querySelector('.held').offsetHeight > 600, !!document.querySelector('.pdfcopy').offsetParent]);
+  await v.goto(PIECE); assert.deepEqual(await gated(), [true, false, false]);
+  const ld = JSON.parse(await v.locator('script[type="application/ld+json"]').first().textContent()); assert.deepEqual([ld.isAccessibleForFree, ld.hasPart.cssSelector], [false, '.held']);
+  await v.locator('.gate').scrollIntoViewIfNeeded(); if (shots) await v.screenshot({ path: join(shots, '0-gate.png') });
+  await v.click('.toc a[href="#sources"]'); await v.waitForTimeout(900); assert.ok(await v.locator('#gate-email').isVisible());
+  await v.fill('#gate-email', 'nope'); await v.click('.gate .btn'); assert.match(await v.locator('.gate .msg').textContent(), /check the email/);
+  await v.fill('#gate-email', 'henri@example.com'); await v.keyboard.press('Enter'); await v.waitForFunction(() => !document.documentElement.classList.contains('gated'));
+  assert.deepEqual(await gated(), [false, true, true]); assert.equal(inbox.length, 0); // nothing ticked, nothing sent
+  assert.match(await v.locator('.pdfcopy .msg').textContent(), /Goes to h•••@example\.com/);
+  await v.goto(`${BASE}/amplification/dartzeel-vs-ch-precision/`); assert.deepEqual(await gated(), [false, true, true]);
+  await v.click('.pdfcopy .btn'); await v.waitForFunction(() => /On its way to h/.test(document.querySelector('.pdfcopy .msg').textContent)); assert.equal(inbox.pop().to[0], 'henri@example.com');
+  assert.equal(sql("SELECT letters FROM readers WHERE email = 'henri@example.com'")[0].letters, 'none');
+  await visitor.close();
+
+  step = 'the gate with the box ticked: a letter to confirm'; {
+    const c = await browser.newContext(), q = await c.newPage(); await q.goto(`${BASE}/loudspeakers/magico-a5/`);
+    await q.fill('#gate-email', 'ines@example.com'); await q.check('.gate [name=letters]'); await q.click('.gate .btn'); await q.waitForFunction(() => !document.documentElement.classList.contains('gated'));
+    for (let i = 0; i < 30 && !inbox.length; i++) await q.waitForTimeout(100);
+    const w = inbox.pop(); assert.equal(w.subject, 'Please confirm the Reveal letter'); assert.ok(!w.attachments); assert.ok(w.html.includes('Dear reader,') && w.html.includes('With kind regards,'));
+    if (shots) writeFileSync(join(shots, 'join.html'), w.html);
+    assert.deepEqual(sql("SELECT letters, consent_page FROM readers WHERE email = 'ines@example.com'")[0], { letters: 'pending', consent_page: '/loudspeakers/magico-a5/' });
+    step = 'the gate opens even when our own server fails'; await c.clearCookies(); await q.route('**/api/join', (r) => r.fulfill({ status: 503, body: '{"error":"x"}' }));
+    await q.goto(PIECE); await q.fill('#gate-email', 'x@example.com'); await q.click('.gate .btn'); await q.waitForFunction(() => !document.documentElement.classList.contains('gated'));
+    await c.close();
+    const nojs = await browser.newContext({ javaScriptEnabled: false }), z = await nojs.newPage(); await z.goto(PIECE); assert.ok(await z.locator('#sources').isVisible()); await nojs.close();
+  }
+
+  step = 'first request: the field appears, focused, ready for autofill';
+  const pass = () => page.evaluate(() => { document.documentElement.classList.remove('gated'); document.querySelector('.held').inert = false; }); // the gate is checked above
+  await page.goto(PIECE); await pass(); await shot('1-closed'); await go.click();
+  assert.equal(await page.evaluate(() => document.activeElement.id + '|' + document.activeElement.autocomplete), 'pdf-email|email');
+  assert.equal(await page.locator('.pdfcopy [name=letters]').isChecked(), false);
+  await page.fill('#pdf-email', 'clara@'); await go.click(); assert.match(await msg.textContent(), /check the email/); assert.equal(inbox.length, 0);
+  await page.fill('#pdf-email', 'Clara@Example.com'); await page.check('.pdfcopy [name=letters]'); await shot('2-open'); await go.click();
+  await page.waitForFunction(() => /On its way/.test(document.querySelector('.pdfcopy .msg').textContent)); await shot('3-sent');
+  assert.match(await msg.textContent(), /c•••@example\.com/);
+
+  step = 'the letter';
+  const m = inbox[0];
+  assert.deepEqual([m.to, m.auth, m.from], [['clara@example.com'], 'Bearer test', 'Reveal <editors@example.com>']);
+  for (const w of ['Dear reader,', 'With kind regards,', 'The editors of Reveal', 'Unsubscribe', 'Confirm']) { assert.ok(m.html.includes(w), w); assert.ok(m.text.includes(w), w); }
+  assert.ok(!/undefined|\[object/.test(m.html + m.text));
+  const pdf = await fetch(m.attachments[0].path); assert.equal(pdf.status, 200); assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0, 5).toString(), '%PDF-');
+  assert.equal((await fetch(m.attachments[0].path.replace(slug, 'magico-m9'), { redirect: 'manual' })).status, 302);
+  if (shots) writeFileSync(join(shots, 'letter.html'), m.html), writeFileSync(join(shots, 'letter.txt'), m.text);
+
+  step = 'on another piece the reader is remembered: one press';
+  await page.goto(`${BASE}/loudspeakers/magico-m9/`); assert.match(await msg.textContent(), /Goes to c•••@example\.com/); await shot('4-returning');
+  await go.click(); await page.waitForFunction(() => /On its way/.test(document.querySelector('.pdfcopy .msg').textContent));
+  assert.deepEqual([inbox.length, inbox[1].to[0]], [2, 'clara@example.com']);
+
+  step = 'the list is joined only from the mailbox';
+  assert.equal(sql('SELECT * FROM mailing_list').length, 0);
+  await page.goto(m.text.match(/^Confirm: (.*)$/m)[1]); await page.click('[data-do=confirm]'); await page.waitForFunction(() => /Thank you/.test(document.querySelector('[role=status]').textContent));
+  const [row] = sql('SELECT * FROM mailing_list'); assert.equal(row.email, 'clara@example.com'); assert.match(sql("SELECT consent_text FROM readers WHERE email = 'clara@example.com'")[0].consent_text, /^Also send me the Reveal letter/);
+
+  step = 'one-click unsubscribe from the mail client, and an old confirmation cannot undo it';
+  const leave = m.headers['List-Unsubscribe'].slice(1, -1), t = new URL(leave).searchParams.get('t');
+  assert.equal((await fetch(leave, { method: 'POST', body: 'List-Unsubscribe=One-Click', headers: { 'Content-Type': 'application/x-www-form-urlencoded' } })).status, 200);
+  const act = (action) => fetch(`${BASE}/api/letters`, { method: 'POST', body: JSON.stringify({ t, action }) });
+  assert.equal(sql('SELECT * FROM mailing_list').length, 0); assert.equal((await act('confirm')).status, 410);
+
+  step = 'erase';
+  await page.goto(`${BASE}/letters/#${t}`); if (shots) await page.screenshot({ path: join(shots, '5-letters.png') });
+  await page.click('[data-do=erase]'); await page.waitForFunction(() => /erased/.test(document.querySelector('[role=status]').textContent));
+  assert.deepEqual(sql("SELECT (SELECT COUNT(*) FROM readers WHERE email = 'clara@example.com') + (SELECT COUNT(*) FROM sends WHERE reader_id NOT IN (SELECT id FROM readers)) AS n")[0].n, 0);
+  assert.equal((await fetch(m.attachments[0].path, { redirect: 'manual' })).status, 302);
+  await page.goto(PIECE); assert.ok(await page.evaluate(() => document.documentElement.classList.contains('gated'))); await pass(); await go.click(); assert.equal(await page.locator('#pdf-email').isVisible(), true);
+
+  step = 'refusals: other sites, robots, unknown pieces, a failing mail service, too many requests';
+  const ask = (b, h = {}) => fetch(`${BASE}/api/pdf`, { method: 'POST', headers: { Origin: BASE, 'Content-Type': 'application/json', ...h }, body: JSON.stringify({ slug, ...b }) });
+  const n = inbox.length;
+  assert.equal((await ask({ email: 'a@example.com' }, { Origin: 'https://evil.example' })).status, 403);
+  assert.equal((await ask({ email: 'a@example.com', website: 'x' })).status, 200);
+  assert.equal((await ask({ email: 'a@example.com', slug: 'constructor' })).status, 404);
+  assert.equal((await ask({ email: 'a@b.com\r\nBcc: c@d.com' })).status, 400);
+  assert.equal((await ask({})).status, 401);
+  refuse = true; assert.equal((await ask({ email: 'a@example.com' })).status, 502); refuse = false;
+  assert.equal(inbox.length, n);
+  for (let i = 0; i < 10; i++) assert.equal((await ask({ email: 'a@example.com' })).status, 200);
+  assert.equal((await ask({ email: 'a@example.com' })).status, 429);
+  for (const x of 'bcdefgh') assert.equal((await ask({ email: `${x}@example.com` })).status, 200);
+  assert.equal((await ask({ email: 'k@example.com' })).status, 429);
+  assert.equal((await ask({ email: 'b@example.com' })).status, 429); // this network's share
+
+  step = 'no page scrolls sideways on a phone';
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const u of [PIECE, `${BASE}/amplification/dartzeel-vs-ch-precision/`, `${BASE}/privacy/`]) {
+    await page.goto(u); if (await go.count()) { assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), u); await page.locator('.gate').scrollIntoViewIfNeeded(); if (shots) await page.screenshot({ path: join(shots, `8-phone-gate-${u.split('/').at(-2)}.png`) }); await pass(); await shot(`6-phone-${u.split('/').at(-2)}`); await go.click(); await shot(`7-phone-open-${u.split('/').at(-2)}`); }
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), u);
+  }
+  console.log(`Gate and PDF mail: every check passed, ${inbox.length} letters.`);
+} catch (e) { console.error(`FAILED at: ${step}\n`, e, '\n', log.split('\n').filter((l) => /api|rror/.test(l)).slice(-12).join('\n')); process.exitCode = 1; } finally {
+  await browser?.close(); post.close(); try { process.kill(-dev.pid); } catch { /* already gone */ } rmSync(state, { recursive: true, force: true });
+}

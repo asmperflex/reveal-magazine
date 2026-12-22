@@ -19,7 +19,7 @@ export const GET: APIRoute = async ({ site }) => {
     ['/compare/', newest], ['/brands/', undefined],
     ...brands.sort((a, b) => a.id.localeCompare(b.id)).map((b) => [`/brands/${b.id}/`, undefined] as [string, string | undefined]),
     ['/daily/', newest], ...months.map((m) => [`/daily/${m}/`, undefined] as [string, string | undefined]),
-    ['/search/', undefined], ['/legal/', undefined], ['/sitemap/', undefined],
+    ['/search/', undefined], ['/legal/', undefined], ...(process.env.REVEAL_MAIL === '1' ? [['/privacy/', undefined] as [string, undefined]] : []), ['/sitemap/', undefined],
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/css" href="/sitemap.css"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
     + rows.map(([p, m]) => `  <url><loc>${base}${p}</loc>${m ? `<lastmod>${m}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n';

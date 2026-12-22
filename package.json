@@ -7,11 +7,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "build:all": "astro build"
+    "build:all": "astro build",
+    "pdf": "REVEAL_PDF=1 astro build && node tools/pdf/make.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6"
   }
 }

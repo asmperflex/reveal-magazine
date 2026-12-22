@@ -6,8 +6,8 @@ import Footer from '../components/Footer.astro';
 import { SITE_NAME, TAGLINE, LANG } from '../lib';
 import { clientTable } from '../i18n';
 import site from '../data/site.json';
-interface Props { title: string; description: string; cat?: string; masthead?: boolean; type?: 'website' | 'article'; jsonld?: object; progress?: boolean }
-const { title, description: rawDesc, cat, masthead = false, type = 'website', jsonld, progress } = Astro.props;
+interface Props { title: string; description: string; cat?: string; masthead?: boolean; type?: 'website' | 'article'; jsonld?: object; progress?: boolean; noindex?: boolean; gate?: boolean }
+const { title, description: rawDesc, cat, masthead = false, type = 'website', jsonld, progress, noindex, gate } = Astro.props;
 // Search snippets are cut near 160 characters: end on a whole word.
 const description = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/[\s,;:.\u2013\u2014-]+\S*$/, '') + '…' : rawDesc;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -20,6 +20,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{full}</title>
 <meta name="description" content={description}>
+{noindex && <><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"></>}
 <link rel="canonical" href={canonical}>
 <meta name="theme-color" content="#f5f4f1">
 <meta property="og:site_name" content={SITE_NAME}>
@@ -31,6 +32,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="alternate" type="application/rss+xml" title="Reveal" href="/rss.xml">
+{gate && process.env.REVEAL_MAIL === '1' && <script is:inline set:html={`/(?:^|; )reveal_mail=[^;]/.test(document.cookie)||document.documentElement.classList.add('gated')`} />}
 <script is:inline set:html={`window.__T=${JSON.stringify(clientTable())}`} />
 <link rel="preload" href="/fonts/BodoniModa-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>

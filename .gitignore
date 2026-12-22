@@ -2,6 +2,9 @@ node_modules/
 dist/
 .astro/
 dist-vi/
+wrangler.toml
+.wrangler/
+.dev.vars
 qa-shots/
 gate.txt
 pr-body.md

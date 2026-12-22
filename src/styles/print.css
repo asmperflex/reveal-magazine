@@ -1,0 +1,73 @@
+/* The PDF edition (src/pages/print). A4, graphite cover, white pages that print cleanly. */
+@page{size:A4;margin:20mm 18mm 20mm;
+  @top-left{content:"REVEAL";font:600 8.5pt "Bodoni Moda",Georgia,serif;letter-spacing:.24em;color:#121214;vertical-align:bottom;padding-bottom:6mm}
+  @top-right{content:"Hi-End & Ultra Hi-End Magazine";font:500 6.8pt Manrope,sans-serif;color:#6a655d;vertical-align:bottom;padding-bottom:6mm}
+  @bottom-right{content:counter(page);font:500 8pt Manrope,sans-serif;color:#45433f;vertical-align:top;padding-top:6mm}
+}
+@page cover{margin:0;@top-left{content:none}@top-right{content:none}@bottom-right{content:none}}
+:root{--ink:#121214;--mute:#5a564f;--line:#cfc9bf;--rose:#94544c;--gold:#d8c08f;--display:"Bodoni Moda",Georgia,serif;--sans:Manrope,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;color:var(--ink);font:9.6pt/1.62 var(--sans);font-synthesis:none}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;margin:0;break-after:avoid;font-optical-sizing:auto}
+p{margin:0 0 .85em;orphans:3;widows:3}
+a{color:inherit;text-decoration-color:var(--rose);text-underline-offset:2px}
+
+.cover{page:cover;width:210mm;height:297mm;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:radial-gradient(80% 50% at 50% 42%,#35332f,#17181a 70%,#121315);color:#efece6;overflow:hidden}
+.cover header{display:flex;justify-content:space-between;align-items:baseline;padding:14mm 18mm 0}
+.cover header b{font:600 30pt/1 var(--display);letter-spacing:.14em}
+.cover header span{font-size:7.6pt;color:#b9b4aa}
+.shot{position:relative;margin:10mm 0;display:grid;place-items:center}
+.shot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.fit-contain .shot>img:not(.bled){padding-inline:18mm}
+.fit-cover .shot>img{object-fit:cover}
+.shot.line{display:flex}
+.shot.line figure{margin:0;flex:1;height:100%;position:relative}
+.shot.line img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.line .free img:not(.bled){object-fit:contain;padding:0 8mm}
+.say{padding:0 18mm 16mm}
+.say .kick{font-size:8pt;font-weight:700;color:var(--gold);margin:0 0 4mm}
+.say h1{font-size:34pt;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.say h1.long{font-size:27pt}
+.say .dek{font-size:11.4pt;line-height:1.5;color:#d6d1c7;margin:5mm 0 6mm;max-width:150mm;text-wrap:pretty}
+.say .by{font-size:7.8pt;color:#a9a59d;margin:0;border-top:.5pt solid rgba(239,236,230,.25);padding-top:4mm}
+
+main>*{margin-bottom:9mm}
+small{display:block;font:700 7.4pt/1.4 var(--sans);color:var(--rose);margin-bottom:1mm}
+.facts{display:flex;gap:7mm;border-block:.7pt solid var(--ink);padding:5mm 0}
+.facts>div{flex:1}
+.facts b{display:block;font:600 14pt/1.2 var(--display)}
+.facts span{display:block;font-size:8pt;line-height:1.45;color:var(--mute);margin-top:1mm}
+.verdict{break-inside:avoid;background:#f4efe9;padding:6mm 7mm}
+.verdict p{font:400 13pt/1.45 var(--display);margin:0}
+.prose{columns:2;column-gap:9mm;hyphens:auto}
+.prose>p:first-child::first-letter{font:500 46pt/.76 var(--display);float:left;padding:1.4mm 2mm 0 0;color:var(--rose)}
+.prose h2{font-size:17pt;margin:7mm 0 3mm;text-wrap:balance;hyphens:none}
+.prose>h2:first-child{margin-top:0}
+.prose h3{font:700 9.6pt/1.4 var(--sans);color:var(--rose);margin:5mm 0 1.5mm}
+.prose p:has(>img){margin:5mm 0 2mm;break-inside:avoid;break-after:avoid}
+.prose img{display:block;width:100%;height:auto;max-height:110mm;object-fit:contain}
+.prose p:has(>img)+p:has(>em:only-child){font-size:7.8pt;line-height:1.45;color:var(--mute);margin-bottom:6mm;hyphens:none;break-before:avoid}
+.prose p:has(>img)+p em{font-style:normal}
+.prose blockquote{margin:6mm 0;break-inside:avoid;font:italic 400 14.5pt/1.3 var(--display);hyphens:none}
+.prose blockquote p{margin:0}
+.prose blockquote p+p{font:500 7.8pt/1.45 var(--sans);color:var(--mute);margin-top:2mm}
+.prose hr{border:0;text-align:center;margin:5mm 0}.prose hr::after{content:"◆";font-size:7pt;color:var(--rose)}
+.prose table{width:100%;font-size:8pt}
+.pull{font:italic 400 21pt/1.24 var(--display);text-wrap:balance;break-inside:avoid;margin-block:10mm}
+.ask{font:italic 400 17pt/1.28 var(--display);text-wrap:balance;break-inside:avoid}
+main>:not(.prose) h2{font-size:16pt;margin-bottom:3mm}
+.weigh{display:grid;grid-template-columns:1fr 1fr;gap:9mm;border-top:.7pt solid var(--ink);padding-top:5mm;break-inside:avoid}
+ul{margin:0;padding:0;list-style:none}.weigh li{padding:2mm 0;border-top:.5pt solid var(--line);font-size:9pt;line-height:1.5}.weigh li:first-child{border:0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:1.8mm 4mm 1.8mm 0;border-top:.5pt solid var(--line);font-size:8.6pt;line-height:1.45;font-weight:400}
+tbody th{color:var(--mute);width:30%}thead th{font-weight:700;border-top:0}tr{break-inside:avoid}
+.sheet:has(tr:nth-child(-n+12):last-child){break-inside:avoid}
+.note{font-size:7.6pt;line-height:1.5;color:var(--mute);margin:3mm 0 0}
+.rivals{display:flex;gap:8mm}.rivals>div{flex:1;border-top:.7pt solid var(--ink);padding-top:4mm}
+.rivals .price{font-size:8pt;font-weight:700;color:var(--rose);margin-bottom:2mm}.rivals p{font-size:9pt;line-height:1.5}
+.tiers>div,.counsel>div{break-inside:avoid;border-top:.5pt solid var(--line);padding:4mm 0 2mm}
+.tiers h3,.counsel h3{font-size:13pt;margin-bottom:2mm}.tiers h3 span,.counsel h3 span{font:500 8pt var(--sans);color:var(--mute);margin-left:3mm}
+.tiers p,.counsel p{font-size:9pt;margin-bottom:1.5mm}
+.colophon{border-top:.7pt solid var(--ink);padding-top:5mm;font-size:8pt;margin-bottom:0;break-inside:avoid}
+.colophon ol{margin:0 0 5mm;padding-left:4mm;columns:2;column-gap:9mm}.colophon li{break-inside:avoid;margin-bottom:1.2mm;line-height:1.45}

@@ -1,0 +1,91 @@
+---
+// The PDF edition of a piece: one A4 document per article, set for paper.
+// Only built when REVEAL_PDF=1 (npm run pdf); tools/pdf/make.mjs prints each page to /pdf/<slug>.pdf and removes /print/ again.
+import { getCollection, getEntry, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import '../../styles/fonts.css';
+import '../../styles/print.css';
+import { CATS, KIND, url, fmtDate, SITE_NAME, TAGLINE } from '../../lib';
+export async function getStaticPaths() {
+  if (process.env.REVEAL_PDF !== '1') return [];
+  return (await getCollection('articles')).map((e) => ({ params: { slug: e.id }, props: { e } }));
+}
+const { e } = Astro.props;
+const d = e.data;
+const { Content } = await render(e);
+const cat = CATS[d.category].name;
+const brand = d.brand ? await getEntry('brands', d.brand) : undefined;
+const houses = d.houses ? (await Promise.all(d.houses.map((h) => getEntry('brands', h)))).filter(Boolean) : [];
+const canonical = new URL(url(e), Astro.site).href;
+const hero = d.image ?? d.thumb ?? d.products?.find((p) => p.image)?.image;
+const line = d.products?.filter((p) => p.image) ?? [];
+const group = d.kind === 'compare' && line.length > 1;
+const fx = hero && /\/(cut|fade|melt)-/.exec(hero.src.src)?.[1];
+// What tools/pdf/make.mjs needs to list this piece in /pdf/index.json, which the mailing function reads.
+const meta = { slug: e.id, title: d.title, dek: d.dek, kind: KIND[d.kind], category: cat, minutes: d.readMinutes, path: url(e), site: Astro.site!.href.replace(/\/$/, '') };
+const long = d.title.length > 62;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>{`${d.title} · ${SITE_NAME}`}</title>
+<meta name="author" content="Reveal">
+<script type="application/json" id="piece" set:html={JSON.stringify(meta).replace(/</g, '\\u003c')} />
+</head>
+<body>
+<section class:list={['cover', hero && !group && `fit-${hero.fit}`, fx && `fx-${fx}`]}>
+  <header><b>REVEAL</b><span>{TAGLINE}</span></header>
+  <div class:list={['shot', group && 'line']}>
+    {group ? line.map((p) => <figure class={/\/cut-|\.png/.test(p.image!.src.src) ? 'free' : ''}><Image src={p.image!.src} alt={p.image!.alt} width={Math.min(700, p.image!.src.width)} format="webp" quality={82} loading="eager" /></figure>)
+      : hero && <Image src={hero.src} alt={hero.alt} width={Math.min(1300, hero.src.width)} format="webp" quality={82} loading="eager" style={'pos' in hero && hero.pos ? `object-position:${hero.pos}` : undefined} />}
+  </div>
+  <div class="say">
+    <p class="kick">{KIND[d.kind]} · {cat}{brand && ` · ${brand.data.name}`}</p>
+    <h1 class:list={{ long }}>{d.title}</h1>
+    <p class="dek">{d.dek}</p>
+    <p class="by">{d.pen ? `${d.pen} · ` : ''}{fmtDate(d.date)} · {d.readMinutes} min read{d.image?.credit && !group ? ` · Photo: ${d.image.credit}` : ''}</p>
+  </div>
+</section>
+
+<main>
+  {(d.score || d.price || d.type) && (
+    <div class="facts">
+      {d.score && <div><small>Consensus rating</small><b>{d.score} / 5</b><span>{d.scoreLabel}</span></div>}
+      {d.price && <div><small>Ref. price</small><b>{d.price.split(' / ')[0]}</b><span>{d.price.split(' / ').slice(1).join(' / ').replace(/^pair/, 'per pair')}</span></div>}
+      {d.type && <div><small>Category</small><b>{d.type}</b><span>{d.typeNote}</span></div>}
+    </div>)}
+  {d.scoreNote && <div class="verdict"><small>The Reveal verdict</small><p>{d.scoreNote}</p></div>}
+
+  {d.products && (
+    <div class="rivals">{d.products.map((p) => <div><h2>{p.name}</h2><p class="price">Ref. price {p.price}{p.pick && ' · Editors’ choice'}</p><p>{p.blurb}</p></div>)}</div>)}
+  {d.tiers && (
+    <div class="tiers"><h2>The tiers at a glance</h2>{d.tiers.map((t) => <div><h3>{t.name}<span>{t.band}</span></h3><p><b>Examples.</b> {t.examples}</p><p><b>What the money buys.</b> {t.gains}</p></div>)}<p class="note">Ref. price bands in US dollars, for reference only; they vary by market.</p></div>)}
+
+  <div class="prose"><Content /></div>
+
+  {d.pull && <p class="pull">{d.pull}</p>}
+  {d.pros && d.cons && (
+    <div class="weigh">
+      <div><h2>Praised for</h2><ul>{d.pros.map((x) => <li>{x}</li>)}</ul></div>
+      <div><h2>Worth knowing</h2><ul>{d.cons.map((x) => <li>{x}</li>)}</ul></div>
+    </div>)}
+  {d.character && d.products && (
+    <div class="sheet"><h2>How listeners describe them</h2><table><thead><tr><th></th>{d.products.map((p) => <th>{p.short}</th>)}</tr></thead><tbody>{d.character.map(([k, vs]) => <tr><th>{k}</th>{vs.map((v) => <td>{(v / 10).toFixed(1)}</td>)}</tr>)}</tbody></table></div>)}
+  {d.specRows && d.products && (
+    <div class="sheet"><h2>The numbers, side by side</h2><table><thead><tr><th></th>{d.products.map((p) => <th>{p.name}</th>)}</tr></thead><tbody>{d.specRows.map(([k, vs]) => <tr><th>{k}</th>{vs.map((v) => <td>{v}</td>)}</tr>)}</tbody></table></div>)}
+  {d.choose && <div class="counsel"><h2>Which one is yours?</h2>{d.choose.map((x) => <div><h3>{x.title}</h3><p>{x.text}</p></div>)}</div>}
+  {d.specs && (
+    <div class="sheet"><h2>Specifications</h2><table><tbody>{d.specs.map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}</tbody></table>{d.specSource && <p class="note">{d.specSource}</p>}</div>)}
+  {houses.length > 0 && <div class="counsel"><h2>The houses in this piece</h2>{houses.map((h) => <div><h3>{h!.data.name}<span>{h!.data.origin}</span></h3><p>{h!.data.philosophy}</p></div>)}</div>}
+  {d.ask && <p class="ask">{d.ask}</p>}
+
+  <div class="colophon">
+    {d.sources.length > 0 && <><h2>Sources</h2><ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url}>{s.label}</a> : s.label}</li>)}</ol></>}
+    <p><b>Read it on Reveal:</b> <a href={canonical}>{canonical.replace(/^https:\/\//, '')}</a></p>
+    <p class="note">For reference only. Specifications, prices and assessments come from manufacturers, the press and owner reports; for official information consult the manufacturer’s documentation. All prices are reference prices and vary by market. Product names, photographs and trademarks belong to their owners. This copy is for your personal reading. © {d.date.getUTCFullYear()} Reveal.</p>
+  </div>
+</main>
+</body>
+</html>
