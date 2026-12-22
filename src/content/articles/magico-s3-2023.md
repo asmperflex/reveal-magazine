@@ -28,7 +28,7 @@ cons: ["Measured EPDR of 1.09 Ω at 62 Hz: needs a high-current amplifier", "Sen
 pull: "An owner: \"easier to drive, much more airy\". The Hi-Fi News lab: \"some penalty in amplifier loading\"."
 rivals: "three-ways-to-spend-fifty-thousand"
 sources: [{"label": "What's Best Forum: S3 MK3 (2023) Arrived, owner thread", "url": "https://whatsbestforum.com/goto/post?id=901796"}, {"label": "AudioShark: Magico S3 (2023) listening impressions", "url": "https://www.audioshark.org/threads/magico-s3-2023-listening-impressions.21631/page-2"}, {"label": "Hi-Fi News: Magico S3 2023 review", "url": "https://hifinews.com/node/133930"}, {"label": "Hi-Fi News: Magico S3 2023 lab report", "url": "https://www.hifinews.com/content/magico-s3-2023-lab-report"}]
-image: {"src": "../../assets/photos/magico-s3-2023-pair.jpg", "alt": "A pair of Magico S3 (2023) loudspeakers in black M-Cast, front and rear views", "fit": "contain", "tone": "graphite", "credit": "Magico"}
+image: {"src": "../../assets/photos/cut-magico-s3-2023-pair.webp", "alt": "A pair of Magico S3 (2023) loudspeakers in black M-Cast, front and rear views", "fit": "contain", "tone": "studio", "credit": "Magico"}
 ---
 
 The most interesting sentence about the Magico S3 (2023) comes from an owner who says it is easy. A What's Best Forum member who replaced an earlier S3 with the new model in a living room of roughly 4 × 6 m, wrote that the 2023 version is "easier to drive, much more airy" than its predecessor. Hi-Fi News measured the same speaker and found a different story: sensitivity of 86.7 dB at 1 kHz for 2.83 V, an impedance minimum of 2.85 ohms at 75 Hz, a phase angle reaching −66° at 48 Hz and an EPDR, the figure that describes what an amplifier actually has to deliver, falling to 1.09 ohms at 62 Hz.

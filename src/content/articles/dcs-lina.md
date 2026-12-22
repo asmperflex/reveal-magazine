@@ -21,7 +21,7 @@ typeNote: "network DAC, headphone amplifier, master clock"
 specs: [["Network DAC inputs", "Ethernet, USB-B, USB-A, optical, two S/PDIF, AES/EBU"], ["Formats", "to 384 kHz/32-bit and DSD128, depending on input"], ["Processing", "upsampling to DXD or DSD; two PCM and four DSD filters; three crossfeed settings"], ["Streaming", "Qobuz, Tidal, Spotify, Deezer, AirPlay 2, Roon Ready; Mosaic app"], ["Headphone outputs", "6.35 mm, balanced XLR, and separate left and right XLRs"], ["Headphone amp output impedance", "about 0.7 Ω (measured)"], ["DAC jitter", "about 20 ps (measured)"], ["Size", "22 cm wide; about 7 kg per box"]]
 specSource: "UK prices, features and measurements from Hi-Fi News (Andrew Everard, lab by Paul Miller, December 2022)."
 sources: [{"label": "Hi-Fi News: dCS Lina system review (2022)", "url": "https://www.hifinews.com/content/dcs-lina-system-dacheadphone-amp"}, {"label": "Hi-Fi News: dCS Lina lab reports (2022)", "url": "https://www.hifinews.com/content/dcs-lina-system-dacheadphone-amp-lab-reports"}]
-image: {"src": "../../assets/photos/dcs-lina-stack.jpg", "alt": "dCS Lina stack in black: Network DAC with display on top, Master Clock in the middle, Headphone Amplifier with XLR outputs and volume knob below", "fit": "contain", "tone": "white", "credit": "dCS, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-dcs-lina-stack.webp", "alt": "dCS Lina stack in black: Network DAC with display on top, Master Clock in the middle, Headphone Amplifier with XLR outputs and volume knob below", "fit": "contain", "tone": "studio", "credit": "dCS, via Hi-Fi News"}
 ---
 
 ## One system in three matching boxes

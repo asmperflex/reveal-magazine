@@ -11,8 +11,8 @@ specs: [["Mâm", "29 kg gunmetal (bản III tiêu chuẩn: 9 kg nhôm)"], ["Ổ 
 specSource: "Theo mô tả và số đo của Hi-Fi News."
 pros: ["Hi-Fi News: ổn định hơn, mượt hơn, bass sâu hơn và êm hơn bản III tiêu chuẩn", "Chủ máy kể bơm không gây tiếng ồn nghe được và nhiều năm không lỗi", "Wow đo được 0,02% và rumble qua rãnh −70,8 dB (phòng đo Hi-Fi News)"]
 cons: ["Vị trí mô-tơ quyết định độ chính xác tốc độ; nên để đại lý lắp đặt", "Các nâng cấp Premium không thể lắp thêm cho bản III tiêu chuẩn", "Một chủ máy muốn mô-tơ tốt hơn và khuyên dùng đế cách ly"]
-image: {"src": "../../assets/photos/techdas-af3p-arm.jpg", "alt": "TechDAS Air Force III Premium với mâm gunmetal, một chiếc đĩa và hai cần tay", "fit": "cover", "tone": "studio", "credit": "TechDAS"}
-thumb: {"src": "../../assets/photos/techdas-af3p-console.jpg", "alt": "Bảng điều khiển phát sáng của TechDAS Air Force III Premium bên cạnh mâm", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-techdas-af3p-arm.jpg", "alt": "TechDAS Air Force III Premium với mâm gunmetal, một chiếc đĩa và hai cần tay", "fit": "cover", "tone": "studio", "credit": "TechDAS"}
+thumb: {"src": "../../assets/photos/fade-techdas-af3p-console.jpg", "alt": "Bảng điều khiển phát sáng của TechDAS Air Force III Premium bên cạnh mâm", "fit": "cover", "tone": "graphite"}
 ---
 
 Air Force III Premium đặt ra một câu hỏi khó xử cho chính dòng sản phẩm của TechDAS. Nếu một chiếc mâm giá 28.998 bảng Anh đã mang theo mâm gunmetal 29 kg, ổ đệm khí, hút chân không giữ đĩa và một bộ nguồn mà nhà sản xuất gọi là "gần tương đương" bộ nguồn của Air Force One, thì cỗ máy lớn hơn rốt cuộc còn mua thêm được gì? Hi-Fi News đặt thẳng câu hỏi ấy và trả lời với chút miễn cưỡng, xem những gì các mâm đắt hơn mang lại là trường hợp lợi ích giảm dần. Khi tự hỏi liệu điều đó có biến bản Premium thành một món hời, người viết đáp: "E là vậy."

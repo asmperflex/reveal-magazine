@@ -9,7 +9,7 @@ sample: false
 dek: "Magico, Wilson và Kharma, mỗi hãng dựng một cặp loa cho đỉnh núi cao nhất. Đặt những con số hãng công bố cạnh điều chủ sở hữu và giới phê bình viết, ba cuộc mặc cả khác nhau với vật lý hiện ra."
 summary: "Magico M9, Wilson WAMM Master Chronosonic và Kharma Enigma Veyron EV-2D, so sánh qua thông số của hãng, lời so sánh của một chủ sở hữu trên What's Best Forum và bài đánh giá WAMM của The Absolute Sound: mỗi cặp loa đòi hỏi gì ở ampli, căn phòng và người sở hữu."
 image: {"src": "../../assets/photos/magico-m9-side.jpg", "alt": "Loa Magico M9 nhìn nghiêng", "fit": "cover", "tone": "graphite", "credit": "Magico"}
-thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic màu quartz", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
+thumb: {"src": "../../assets/photos/fade-wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic màu quartz", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 date: "2026-12-18"
 updated: "2026-12-18"
 readMinutes: 4

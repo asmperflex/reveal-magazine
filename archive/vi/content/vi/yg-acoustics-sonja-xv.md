@@ -7,7 +7,7 @@ type: "Loa cây"
 typeNote: "bốn đường tiếng, hệ bốn tháp"
 specs: [["Cấu hình", "mỗi bên một tháp chính và một tháp trầm, 12 module nhôm"], ["Củ loa mỗi bên", "tweeter BilletDome, 2 trung, 3 trung trầm, 4 trầm (BilletCore)"], ["Cuộn cảm", "cuộn xuyến lõi không khí ToroAir"], ["Độ nhạy", "88 dB/2,83 V/1 m"], ["Chiều cao", "khoảng 1.790 mm"], ["Trọng lượng", "210 kg mỗi tháp"]]
 specSource: "Thông số và giá theo The Absolute Sound; chi tiết BilletCore và công ty theo Hi-Fi News."
-image: {"src": "../../assets/photos/yg-acoustics-sonja-xv-photo.jpg", "alt": "Các tháp loa YG Acoustics Sonja XV tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
+image: {"src": "../../assets/photos/fade-yg-acoustics-sonja-xv-photo.jpg", "alt": "Các tháp loa YG Acoustics Sonja XV tại một triển lãm", "fit": "cover", "tone": "graphite", "credit": "Stereophile (show photo)"}
 ---
 
 ## Thiết kế

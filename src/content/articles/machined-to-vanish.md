@@ -13,7 +13,7 @@ date: "2026-12-11"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["magico", "yg-acoustics", "rockport", "wilson-audio"]
-image: {"src": "../../assets/photos/machined-to-vanish-rockport-orion.jpg", "alt": "Rockport Technologies Orion loudspeaker in grey metallic, front view showing its beryllium tweeter and checkerboard carbon-fibre midrange and woofer", "fit": "contain", "tone": "white", "credit": "Rockport Technologies, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-machined-to-vanish-rockport-orion.webp", "alt": "Rockport Technologies Orion loudspeaker in grey metallic, front view showing its beryllium tweeter and checkerboard carbon-fibre midrange and woofer", "fit": "contain", "tone": "studio", "credit": "Rockport Technologies, via Hi-Fi News"}
 sources: [{"label": "Hi-Fi News: Magico A5 loudspeaker review", "url": "https://www.hifinews.com/content/magico-a5-loudspeaker"}, {"label": "Hi-Fi News: Rockport Technologies Orion loudspeaker review", "url": "https://www.hifinews.com/content/rockport-technologies-orion-loudspeaker"}, {"label": "Hi-Fi News: Rockport Orion review, interview with Andy Payor", "url": "https://www.hifinews.com/content/rockport-technologies-orion-loudspeaker-andy-payor"}, {"label": "Hi-Fi News: YG Acoustics Peaks Cairn loudspeaker review", "url": "https://www.hifinews.com/content/yg-acoustics-cairn-loudspeaker"}, {"label": "Hi-Fi News: Wilson Audio Alexx V review, interview with Daryl Wilson", "url": "https://www.hifinews.com/content/wilson-audio-alexx-v-loudspeaker-daryl-wilson"}]
 ---
 

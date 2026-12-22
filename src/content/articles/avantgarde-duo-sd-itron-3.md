@@ -22,7 +22,7 @@ typeNote: "three-way, semi-active or fully active"
 specs: [["Drivers", "1-inch annular tweeter and 7-inch midrange on spherical horns; 12-inch vented subwoofer"], ["Range", "horns 170 Hz–28 kHz; subwoofer 18–350 Hz"], ["Crossovers", "170 Hz and 3.55 kHz; subwoofer 80–320 Hz, variable, digital"], ["Bass amplifier", "500 W class D"], ["Sensitivity (semi-active)", "above 107 dB/W/m"], ["Impedance (semi-active)", "18 Ω nominal"], ["Size and weight", "1,552 × 670 × 652 mm; 94 kg each"], ["Warranty", "10 years materials, 5 years drivers and finishes, 2 years electronics"]]
 specSource: "Specifications and US prices from Stereophile’s review sidebar (October 2024)."
 sources: [{"label": "Stereophile: Avantgarde Duo SD iTRON G3 specifications (2024)", "url": "https://www.stereophile.com/content/avantgarde-duo-sd-itron-g3-active-loudspeaker-specifications"}]
-image: {"src": "../../assets/photos/avantgarde-duo-sd-itron-pair.jpg", "alt": "Pair of Avantgarde Duo SD loudspeakers with oxblood spherical horns on black columns, against a dark ground", "fit": "contain", "tone": "graphite", "credit": "Avantgarde Acoustic, via Stereophile"}
+image: {"src": "../../assets/photos/cut-avantgarde-duo-sd-itron-pair.webp", "alt": "Pair of Avantgarde Duo SD loudspeakers with oxblood spherical horns on black columns, against a dark ground", "fit": "contain", "tone": "graphite", "credit": "Avantgarde Acoustic, via Stereophile"}
 ---
 
 ## Two horns over an adjustable subwoofer

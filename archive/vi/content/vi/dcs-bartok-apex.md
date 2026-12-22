@@ -12,7 +12,7 @@ specs: [["Bộ giải mã", "Ring DAC Apex"], ["Thay đổi ở bản Apex", "ng
 specSource: "Giá và các thay đổi của bản Apex theo The Audio Beat (tháng 5/2023)."
 pros: ["Chủ sở hữu nâng cấp từ Bartók đời đầu gọi bước tiến là đáng kể", "Nền âm đen hơn, bass chắc hơn và sân khấu rộng hơn theo cả báo chí lẫn chủ sở hữu", "Streamer, DAC, preamp và ampli tai nghe trong một hộp"]
 cons: ["Một số chủ sở hữu thấy chất âm dCS lạnh và sáng trong hệ thống của họ", "Mẫu thử của The Audio Beat nghe giòn và ánh kim cho tới sau 100 giờ", "Những người phê phán thương hiệu cho rằng mức giá khó biện minh"]
-image: {"src": "../../assets/photos/dcs-bartok-apex-black.jpg", "alt": "Mặt trước dCS Bartók Apex màu đen, với các cổng tai nghe và núm âm lượng trong ánh sáng thấp", "fit": "cover", "tone": "graphite", "credit": "dCS, qua Moon Audio"}
+image: {"src": "../../assets/photos/fade-dcs-bartok-apex-black.jpg", "alt": "Mặt trước dCS Bartók Apex màu đen, với các cổng tai nghe và núm âm lượng trong ánh sáng thấp", "fit": "cover", "tone": "graphite", "credit": "dCS, qua Moon Audio"}
 thumb: {"src": "../../assets/photos/dcs-bartok-apex-detail.jpg", "alt": "Mặt máy dCS Bartók Apex màu bạc trong bóng tối", "fit": "cover", "tone": "graphite"}
 ---
 

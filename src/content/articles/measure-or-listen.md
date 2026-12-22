@@ -10,8 +10,8 @@ stage: "graphite"
 houses: ["ch-precision", "dartzeel", "magico", "kharma"]
 dek: "At the top of high-end audio, two beliefs divide the great houses: trust the bench, or trust the ear. Hi-Fi News's measurements show the line is far less clean than either side claims."
 summary: "CH Precision's feedback dial, darTZeel's minimal circuits, Magico's stiff cones and Kharma's diamond tweeters, read through Hi-Fi News lab reports, designer interviews and the makers' own specifications."
-image: {"src": "../../assets/photos/dartzeel-nhb468-top.png", "alt": "The red-and-gold darTZeel NHB-468 monoblock seen from above", "fit": "contain", "tone": "white", "credit": "darTZeel"}
-thumb: {"src": "../../assets/photos/ch-m11-front.jpg", "alt": "CH Precision M1.1 power amplifier in silver", "fit": "cover", "tone": "white"}
+image: {"src": "../../assets/photos/cut-dartzeel-nhb468-top.webp", "alt": "The red-and-gold darTZeel NHB-468 monoblock seen from above", "fit": "contain", "tone": "studio", "credit": "darTZeel"}
+thumb: {"src": "../../assets/photos/cut-ch-m11-front.webp", "alt": "CH Precision M1.1 power amplifier in silver", "fit": "contain", "tone": "studio"}
 date: "2026-12-17"
 updated: "2026-12-18"
 readMinutes: 3

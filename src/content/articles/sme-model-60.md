@@ -22,7 +22,7 @@ typeNote: "suspended, belt drive, supplied with Series VA tonearm"
 specs: [["Platter", "330 mm, 7.5 kg, carried over from the Model 30"], ["Suspension", "rubber bands, 15 per corner tower, inverted geometry"], ["Bearing", "high-carbon steel on a ball, sintered bronze bushes, silicone-fluid damping bath"], ["Motor", "24 V AC synchronous, DSP-generated drive, two external supply chassis"], ["Speeds", "33⅓ and 45 rpm"], ["Tonearm", "Series VA, machined polymer-resin tube; not sold separately"], ["Finish upgrades", "honeycomb +$7,000; diamond-polished +$14,000"]]
 specSource: "Construction details from Hi-Fi News (2022); US price and finish options from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Hi-Fi News: SME Model 60/Series VA review (2022)", "url": "https://www.hifinews.com/content/sme-model-60series-va-turntable"}, {"label": "Stereophile: Recommended Components 2026, turntables", "url": "https://stereophile.com/content/recommended-components-2026-edition-turntables"}]
-image: {"src": "../../assets/photos/sme-model-60-top.jpg", "alt": "SME Model 60 turntable seen from above, with its four suspension towers and Series VA tonearm", "fit": "contain", "tone": "white", "credit": "SME, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-sme-model-60-top.webp", "alt": "SME Model 60 turntable seen from above, with its four suspension towers and Series VA tonearm", "fit": "contain", "tone": "studio", "credit": "SME, via Hi-Fi News"}
 ---
 
 ## What changed from the Model 30

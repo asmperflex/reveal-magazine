@@ -22,7 +22,7 @@ typeNote: "three-way, five drivers, sealed"
 specs: [["Drivers", "1\" beryllium tweeter, 5\" Graphene Nano-Tec midrange, 3 × 9\" Graphene Nano-Tec bass"], ["Enclosure", "sealed, 6061-T6 aluminium, internally braced"], ["Crossover", "Elliptical Symmetry, 24 dB/octave Linkwitz-Riley, Mundorf parts"], ["Sensitivity", "88 dB"], ["Impedance", "4 Ω"], ["Response", "24 Hz – 50 kHz"], ["Recommended power", "50 – 1,000 W"], ["Size", "267 × 378 × 1,137 mm (10.5 × 14.9 × 44.75 in)"], ["Weight", "82 kg (180 lb)"]]
 specSource: "Specifications from Magico; US price from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Magico: A5 product page and specifications", "url": "https://www.magicoaudio.com/a-series-a5"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/magico-a5-tower.jpg", "alt": "Magico A5 loudspeaker in brushed black anodised aluminium, three-quarter view on a blue studio background", "fit": "contain", "tone": "studio", "credit": "Magico"}
+image: {"src": "../../assets/photos/cut-magico-a5-tower.webp", "alt": "Magico A5 loudspeaker in brushed black anodised aluminium, three-quarter view on a blue studio background", "fit": "contain", "tone": "studio", "credit": "Magico"}
 ---
 
 The A5 is the point at which Magico’s cheapest series stops being a compromise on size. It is a three-way, five-driver tower, 44.75 inches (1,137 mm) tall and 180 lb (82 kg) a side, and it is where the company introduced its first 5-inch pure midrange driver. The question it raises is the one every entry range raises: what is left out when a maker famous for machined, multi-part cabinets builds to a price.

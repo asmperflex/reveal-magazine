@@ -13,7 +13,7 @@ date: "2026-12-06"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["mcintosh", "audio-research", "boulder", "dan-dagostino"]
-image: {"src": "../../assets/photos/american-power-dagostino-relentless.jpg", "alt": "Dan D'Agostino Relentless mono amplifier in black and copper, its green-lit power meter reading to 1.6 kW", "fit": "contain", "tone": "white", "credit": "Dan D'Agostino, via Hi-Fi News"}
+image: {"src": "../../assets/photos/cut-american-power-dagostino-relentless.webp", "alt": "Dan D'Agostino Relentless mono amplifier in black and copper, its green-lit power meter reading to 1.6 kW", "fit": "contain", "tone": "studio", "credit": "Dan D'Agostino, via Hi-Fi News"}
 sources: [{"label": "Hi-Fi News: D'Agostino Relentless mono power amplifier review", "url": "https://www.hifinews.com/content/dagostino-relentless-mono-power-amplifier"}, {"label": "Hi-Fi News: D'Agostino Relentless lab report", "url": "https://www.hifinews.com/content/dagostino-relentless-mono-power-amplifier-lab-report"}, {"label": "Stereophile: Boulder 1151 monoblock review, page 2 (2025)", "url": "https://stereophile.com/content/boulder-1151-monoblock-power-amplifier-page-2"}, {"label": "What's Best Forum: \"Boulder vs. D'Agostino listening impressions\"", "url": "https://whatsbestforum.com/threads/boulder-vs-dagostino-listening-impressions.37757/"}, {"label": "Audiogon forum: \"How do autotransformers affect sound?\" (McIntosh owners, 2008–2018)", "url": "https://forum.audiogon.com/discussions/how-do-autotransformers-affect-sound"}]
 ---
 

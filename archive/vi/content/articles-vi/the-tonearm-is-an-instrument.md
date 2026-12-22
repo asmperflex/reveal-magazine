@@ -9,7 +9,7 @@ date: "2026-12-09"
 updated: "2026-12-18"
 readMinutes: 4
 houses: ["techdas", "sme", "kronos-audio"]
-image: {"src": "../../assets/photos/techdas-af1p-arm.jpg", "alt": "Cần đĩa gắn trên mâm TechDAS Air Force One Premium, bên cạnh là bảng điều khiển hệ treo khí", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-arm.jpg", "alt": "Cần đĩa gắn trên mâm TechDAS Air Force One Premium, bên cạnh là bảng điều khiển hệ treo khí", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 sources: [{"label": "Hi-Fi News: The World's Best Tonearm?, Martin Colloms on the SME Series V (first published June 1986), page 1", "url": "https://www.hifinews.com/content/worlds-best-tonearm"}, {"label": "Hi-Fi News: The World's Best Tonearm?, page 2 (resonance analysis and turntable matching)", "url": "https://www.hifinews.com/content/worlds-best-tonearm-page-2"}, {"label": "Hi-Fi News: SME Model 60/Series VA turntable review, Adam Smith and Paul Miller (August 2022)", "url": "https://www.hifinews.com/content/sme-model-60series-va-turntable"}, {"label": "StereoNET forums: Suspended vs non-suspended turntables (owners' thread, page 1)", "url": "https://www.stereonet.com/forums/topic/40168-suspended-vs-non-suspended-turntables/"}]
 ---
 

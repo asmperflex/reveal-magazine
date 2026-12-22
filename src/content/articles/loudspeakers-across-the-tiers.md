@@ -9,8 +9,8 @@ tier: "ultra"
 stage: "graphite"
 dek: "From $40,000 floorstanders to $750,000 flagships, every step up asks more of the room. What each tier adds, and the bass physics that decide whether you will hear it."
 summary: "Wilson, Focal and Magico at $40,000–$75,000 against the WAMM, M9 and Enigma Veyron: what each step brings in scale, finish and the room it demands."
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers in a listening room", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
-thumb: {"src": "../../assets/photos/magico-m9-side.jpg", "alt": "Magico M9 loudspeaker in profile", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "A pair of Wilson Audio WAMM Master Chronosonic loudspeakers in a listening room", "fit": "cover", "tone": "studio", "credit": "Wilson Audio"}
+thumb: {"src": "../../assets/photos/cut-magico-m9-side.webp", "alt": "Magico M9 loudspeaker in profile", "fit": "contain", "tone": "studio"}
 date: "2026-12-16"
 updated: "2026-12-18"
 readMinutes: 3

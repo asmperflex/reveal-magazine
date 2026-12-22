@@ -13,7 +13,7 @@ specSource: "Thông số và giá Mỹ năm 2022 theo SoundStage! Ultra (4/2022)
 pros: ["Chi tiết, phân giải cao mà không gắt, theo chủ sở hữu và báo chí", "Dải trầm chắc, có sức nặng khi đủ công suất", "Jumper OPC+ cho phép chỉnh ±1 dB dải trầm và dải trung/cao"]
 cons: ["Trở kháng tối thiểu 3,2 Ω: chủ sở hữu khuyên dùng từ 200 W trở lên", "Tweeter beryllium nhạy cảm với thiết bị đi kèm", "Dải trầm kém phân giải hơn vài đối thủ (SoundStage! Ultra)", "Chủ sở hữu bất đồng về hãng ampli, và khó thu xếp nghe thử tại nhà"]
 pull: "Một chủ sở hữu: \"tweeter beryllium đòi hỏi đúng thiết bị điện tử\"."
-image: {"src": "../../assets/photos/focal-scala-utopia-evo-show.jpg", "alt": "Cặp loa Focal Scala Utopia Evo màu Eben Blanc cùng dàn Naim New Classic", "fit": "cover", "tone": "studio", "credit": "Stereophile"}
+image: {"src": "../../assets/photos/fade-focal-scala-utopia-evo-show.jpg", "alt": "Cặp loa Focal Scala Utopia Evo màu Eben Blanc cùng dàn Naim New Classic", "fit": "cover", "tone": "studio", "credit": "Stereophile"}
 ---
 
 Trên giấy, Focal Scala Utopia Evo là chiếc loa dễ chịu: độ nhạy 92 dB, trở kháng danh định 8 ohm, và tiếng là chạy được với những chiếc ampli khiêm tốn. Các chủ sở hữu trên Audiogon kể một câu chuyện khắt khe hơn. Một người, lấy tên 12many, kéo cặp loa bằng hai ampli stereo PS Audio BHK 250 theo kiểu bi-amp dọc và khuyên dùng "không dưới 200 watt", bởi "bạn cần công suất, cả dòng lẫn áp, để kéo củ bass lớn". Khi nâng cấp từ một chiếc Benchmark 100 W, người này "chuyển từ nghe thấy bass sang cảm thấy bass".

@@ -2,7 +2,7 @@
 title: "Nghi thức chậm rãi của mâm đĩa có hệ treo"
 dek: "Một chiếc mâm có hệ treo đòi hỏi lò xo, sự kiên nhẫn và một đại lý có đồ gá chuyên dụng. Người chơi trên StereoNET vẫn tranh luận liệu đó là cách duy nhất để nghe đĩa than cho đúng, hay chỉ là lời giải thanh lịch cho một vấn đề mà mâm cứng nặng ký không bao giờ gặp."
 summary: "Lò xo, độ nhún và quá trình tiến hóa dài của Linn LP12, đặt cạnh tranh luận của chủ sở hữu trên StereoNET và lựa chọn treo khí của TechDAS: hệ treo lọc được gì, đòi hỏi gì khi cân chỉnh, và khi nào nó thực sự quan trọng."
-image: {"src": "../../assets/photos/techdas-af1p-motor.jpg", "alt": "Khối motor tách rời và thân chính treo khí của mâm đĩa TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
+image: {"src": "../../assets/photos/fade-techdas-af1p-motor.jpg", "alt": "Khối motor tách rời và thân chính treo khí của mâm đĩa TechDAS Air Force One Premium", "fit": "cover", "tone": "graphite", "credit": "TechDAS"}
 ---
 
 Ít nghi thức nào trong audio cụ thể như cú nhún. Một chiếc mâm có hệ treo được chỉnh đúng, Hi-Fi News viết về Linn Sondek LP12 năm 2009, có mâm xoay và cần đĩa "nằm cân bằng tuyệt đối và nhún lên xuống đều đặn khi được gõ nhẹ bằng ngón tay vào trọng tâm của cụm khung phụ". Để đạt đến đó, một kỹ thuật viên được Linn đào tạo mất chừng một giờ để lắp lại, còn khâu chỉnh cuối cùng với lò xo và dây cần đĩa "thường có thể kéo dài gấp đôi". Tạp chí gọi quy trình này là "một môn nghệ thuật bí truyền", "nằm đâu đó giữa giả kim thuật và chiêu hồn".

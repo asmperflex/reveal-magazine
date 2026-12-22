@@ -22,7 +22,7 @@ typeNote: "aluminium, ported"
 specs: [["Tweeter", "1\" soft dome"], ["Woofers", "two cellulose cones"], ["Enclosure", "aluminium, port tuned to 42 Hz"], ["Sensitivity", "93 dB half-space (specified)"]]
 specSource: "Specifications and price from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/stenheim-alumine-two-five-photo.jpg", "alt": "A pair of Stenheim Alumine Two.Five loudspeakers", "fit": "contain", "tone": "white", "credit": "Stenheim, via Stereophile"}
+image: {"src": "../../assets/photos/cut-stenheim-alumine-two-five-photo.webp", "alt": "A pair of Stenheim Alumine Two.Five loudspeakers", "fit": "contain", "tone": "studio", "credit": "Stenheim, via Stereophile"}
 ---
 
 ## Aluminium, high sensitivity and a 42 Hz port

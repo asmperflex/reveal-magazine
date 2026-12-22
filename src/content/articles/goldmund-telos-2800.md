@@ -22,7 +22,7 @@ typeNote: "class AB, with digital input"
 specs: [["Operation", "class AB"], ["Inputs", "analogue, plus S/PDIF digital in and out on RCA"], ["Power supply", "109,600 µF per monoblock"], ["Gain trim", "per input, –9 dB to +9 dB in 3 dB steps"], ["Display", "brightness 100% to 20%; cannot be switched off"], ["Construction", "centimetre-thick aluminium walls; mechanical grounding"]]
 specSource: "From Stereophile’s review (Jim Austin, December 2025)."
 sources: [{"label": "Stereophile: Goldmund Telos 2800 review (2025)", "url": "https://www.stereophile.com/content/goldmund-telos-2800-monoblock-power-amplifier"}]
-image: {"src": "../../assets/photos/goldmund-telos-2800-angle.jpg", "alt": "Goldmund Telos 2800 monoblock in silver, three-quarter view with ribbed side, gold badge and black display", "fit": "contain", "tone": "studio", "credit": "Goldmund, via Stereophile"}
+image: {"src": "../../assets/photos/cut-goldmund-telos-2800-angle.webp", "alt": "Goldmund Telos 2800 monoblock in silver, three-quarter view with ribbed side, gold badge and black display", "fit": "contain", "tone": "studio", "credit": "Goldmund, via Stereophile"}
 ---
 
 ## A digital input on a power amplifier

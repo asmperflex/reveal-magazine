@@ -8,7 +8,7 @@ summary: "Nhạc của chính mình, đôi loa của chính mình làm chuẩn, 
 date: "2026-12-11"
 updated: "2026-12-18"
 readMinutes: 4
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Đôi loa Wilson Audio WAMM Master Chronosonic trong phòng nghe", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "Đôi loa Wilson Audio WAMM Master Chronosonic trong phòng nghe", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
 sources: [{"label": "Audiogon forum: \"How to meaningfully audition speakers??\" (2013)", "url": "https://forum.audiogon.com/discussions/how-to-meaningfully-audition-speakers"}, {"label": "Stereophile: \"House Calls\", As We See It, Jim Austin (2004)", "url": "https://stereophile.com/content/house-calls-home-auditions"}]
 ---
 

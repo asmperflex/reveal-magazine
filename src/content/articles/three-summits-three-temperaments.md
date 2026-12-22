@@ -11,8 +11,8 @@ ai: true
 sample: false
 dek: "Magico, Wilson and Kharma each built a loudspeaker for the top of the mountain. Read their published numbers beside what owners and reviewers wrote, and three different bargains with physics step out."
 summary: "The Magico M9, the Wilson WAMM Master Chronosonic and the Kharma Enigma Veyron EV-2D compared through maker specifications, a What's Best Forum owner's comparison and The Absolute Sound's WAMM review: what each demands of amplifiers, rooms and owners."
-image: {"src": "../../assets/photos/magico-m9-side.jpg", "alt": "Magico M9 loudspeaker in profile", "fit": "cover", "tone": "graphite", "credit": "Magico"}
-thumb: {"src": "../../assets/photos/wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic in quartz finish", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
+image: {"src": "../../assets/photos/cut-magico-m9-side.webp", "alt": "Magico M9 loudspeaker in profile", "fit": "contain", "tone": "studio", "credit": "Magico"}
+thumb: {"src": "../../assets/photos/fade-wilson-wamm-quartz.jpg", "alt": "Wilson Audio WAMM Master Chronosonic in quartz finish", "fit": "cover", "tone": "studio", "pos": "50% 35%"}
 date: "2026-12-21"
 updated: "2026-12-18"
 readMinutes: 4

@@ -22,7 +22,7 @@ typeNote: "multi-way, bass reflex, adjustable time alignment"
 specs: [["Tweeter", "1\" doped-silk dome, sealed"], ["Midrange", "7\" and 5¾\" doped paper pulp"], ["Woofers", "10½\" and 12½\" hard paper pulp"], ["Response", "20 Hz – 32 kHz ±3 dB"], ["Sensitivity", "92 dB/W/m"], ["Impedance", "4 Ω (2.0 Ω min.)"], ["Height", "1,676 mm"], ["Weight", "227 kg (500 lb) each"]]
 specSource: "Specifications as published by Stereophile; design changes from Wilson Audio; 2026 US price from Stereophile’s Recommended Components."
 sources: [{"label": "Stereophile: Alexx V specifications", "url": "https://stereophile.com/content/wilson-audio-specialties-alexx-v-loudspeaker-specifications"}, {"label": "Wilson Audio: Alexx V product page", "url": "https://www.wilsonaudio.com/products/alexx/alexx-v"}, {"label": "Hi-Fi News: Wilson Audio Alexia V review (Alexx V UK price)", "url": "https://www.hifinews.com/node/133070"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/wilson-alexx-v.jpg", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/cut-wilson-alexx-v.webp", "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear", "fit": "contain", "tone": "graphite", "credit": "Wilson Audio"}
 ---
 
 ## A redesign kept to the same footprint

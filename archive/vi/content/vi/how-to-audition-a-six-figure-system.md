@@ -2,7 +2,7 @@
 title: "Cách nghe thử một hệ thống sáu chữ số"
 dek: "Món đồ đắt nhất của thú chơi thường được nghe trong những điều kiện kém đại diện nhất. Điều mà chủ sở hữu trên Audiogon và một biên tập viên Stereophile học được về cách nghe xuyên qua phòng trưng bày."
 summary: "Nhạc của chính mình, đôi loa của chính mình làm chuẩn, những lần mượn máy dài hơn một cuối tuần, thị trường đồ cũ như một phép nghe thử kéo dài, và lý do số đo phải có mặt trong quyết định: lời khuyên của chủ sở hữu đặt cạnh lập luận về kỹ thuật của Stereophile."
-image: {"src": "../../assets/photos/wilson-wamm-room.jpg", "alt": "Đôi loa Wilson Audio WAMM Master Chronosonic trong phòng nghe", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+image: {"src": "../../assets/photos/fade-wilson-wamm-room.jpg", "alt": "Đôi loa Wilson Audio WAMM Master Chronosonic trong phòng nghe", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
 ---
 
 Quyết định đắt giá nhất của thú chơi thường được đưa ra trong một căn phòng mà người mua không sở hữu, với những thiết bị điện tử họ sẽ không dùng, ở một mức âm lượng họ hiếm khi mở. Đó là nghịch lý mà mọi buổi nghe thử đều phải tìm cách vượt qua.

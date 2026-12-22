@@ -9,8 +9,8 @@ tier: "ultra"
 stage: "graphite"
 dek: "Power amplifiers climb in price far faster than in watts. A tier-by-tier reading of what the money actually changes, set against one owner thread and one set of bench measurements."
 summary: "Hi-end, upper hi-end and ultra hi-end amplification compared: what each tier changes in control, noise, character and ownership, and where the evidence runs thin."
-image: {"src": "../../assets/photos/dartzeel-nhb468-pair.png", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "graphite", "credit": "darTZeel"}
-thumb: {"src": "../../assets/photos/ch-m11-mono-stack.jpg", "alt": "Two CH Precision M1.1 amplifiers stacked for mono operation", "fit": "cover", "tone": "white"}
+image: {"src": "../../assets/photos/cut-dartzeel-nhb468-pair.webp", "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold", "fit": "contain", "tone": "studio", "credit": "darTZeel"}
+thumb: {"src": "../../assets/photos/cut-ch-m11-mono-stack.webp", "alt": "Two CH Precision M1.1 amplifiers stacked for mono operation", "fit": "contain", "tone": "studio"}
 date: "2026-12-17"
 updated: "2026-12-18"
 readMinutes: 3

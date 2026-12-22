@@ -22,7 +22,7 @@ typeNote: "high-bias, MOSFET"
 specs: [["Rated power", "125 W / 8 Ω, 250 W / 4 Ω, 500 W / 2 Ω, 1,000 W / 1 Ω"], ["Class A range", "125 W / 8 Ω, 62.5 W / 4 Ω, 31.25 W / 2 Ω"], ["Output stage", "20 MOSFETs in push-pull, two parallel modules"], ["Input", "fully discrete, balanced, instrumentation-amplifier style"], ["Circuits", "Double MCS+, Balanced Remote Sensing"], ["Damping factor", "1,000 specified"], ["Power supply", "toroidal transformer, two 100,000 µF capacitors"], ["Options", "bridged with a second A-300, or bi-amped"]]
 specSource: "Price and specifications as reported in Stereophile’s review (December 2023 issue)."
 sources: [{"label": "Stereophile: Accuphase A-300 review (2023)", "url": "https://stereophile.com/content/accuphase-300-monoblock-power-amplifier"}]
-image: {"src": "../../assets/photos/accuphase-a-300-front.jpg", "alt": "Accuphase A-300 monoblock, champagne-gold front panel with power meter reading 125.00 W and Class A badge", "fit": "contain", "tone": "white", "credit": "Accuphase, via Stereophile"}
+image: {"src": "../../assets/photos/cut-accuphase-a-300-front.webp", "alt": "Accuphase A-300 monoblock, champagne-gold front panel with power meter reading 125.00 W and Class A badge", "fit": "contain", "tone": "studio", "credit": "Accuphase, via Stereophile"}
 ---
 
 ## Reading the class A figures

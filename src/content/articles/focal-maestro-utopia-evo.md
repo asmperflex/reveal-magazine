@@ -22,7 +22,7 @@ typeNote: "three-way, bass-reflex, Utopia III Evo range"
 specs: [["Tweeter", "27 mm IAL2 pure beryllium inverted dome"], ["Midrange", "6.5\" ‘W’ Power Flower, NIC motor"], ["Woofers", "11\" ‘W’ with Magnetic Damping System + 11\" ‘W’"], ["Response", "25 Hz – 40 kHz (±3 dB); 21 Hz at −6 dB"], ["Sensitivity", "93 dB"], ["Impedance", "8 Ω nominal, 3.1 Ω minimum"], ["Recommended power", "25 – 600 W"], ["Size", "1,470 × 455 × 770 mm (H × W × D)"], ["Weight", "116 kg"]]
 specSource: "Specifications from Focal; US price from Stereophile’s Recommended Components 2026."
 sources: [{"label": "Focal: Maestro Utopia Evo product page and specifications", "url": "https://www.focal.com/products/maestro-utopia-evo"}, {"label": "Stereophile: Recommended Components 2026, loudspeakers", "url": "https://stereophile.com/content/recommended-components-2026-edition-loudspeakers"}]
-image: {"src": "../../assets/photos/focal-maestro-utopia-evo-photo.jpg", "alt": "Focal Maestro Utopia Evo in blue lacquer", "fit": "contain", "tone": "white", "credit": "Focal, via Stereophile"}
+image: {"src": "../../assets/photos/cut-focal-maestro-utopia-evo-photo.webp", "alt": "Focal Maestro Utopia Evo in blue lacquer", "fit": "contain", "tone": "studio", "credit": "Focal, via Stereophile"}
 ---
 
 Focal calls the Maestro Utopia Evo the “versatile, easy-to-install” member of the Utopia III Evo range, and on paper the claim holds better than for its larger siblings. It is a three-way design rather than four, 1,470 mm tall rather than two metres, 116 kg rather than 265, and it does without the Grande’s electromagnet woofer and its external power supply. Yet it keeps 93 dB sensitivity and bass to 21 Hz at −6 dB. The point to weigh is the load: a nominal 8 Ω that falls to 3.1 Ω.

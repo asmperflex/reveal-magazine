@@ -2,7 +2,7 @@
 title: "Ring, ladder, bộ lọc: bốn con đường dựng nên một chiếc DAC đỉnh cao"
 dek: "dCS, MSB, Wadax và CH Precision đều tuyên bố đã nghĩ lại từ đầu khâu chuyển đổi. Hai trong số đó vẫn dùng chip mua sẵn. Cuộc tranh luận thật nằm ở chỗ phép tính được thực hiện ở đâu."
 summary: "Bốn nhà sản xuất, bốn niềm tin về cách biến mẫu số thành điện áp: Ring DAC của dCS, mạch ladder rời của MSB, bộ xử lý sửa lỗi của Wadax và thuật toán nội suy PEtER của CH Precision. Số đo, báo chí và chủ sở hữu trên Audiogon, What's Best Forum thực sự nói gì."
-image: {"src": "../../assets/photos/dcs-vivaldi-apex-board.jpg", "alt": "Bo mạch Ring DAC rời bên trong dCS Vivaldi Apex", "fit": "cover", "tone": "graphite", "credit": "dCS, via Moon Audio"}
+image: {"src": "../../assets/photos/fade-dcs-vivaldi-apex-board.jpg", "alt": "Bo mạch Ring DAC rời bên trong dCS Vivaldi Apex", "fit": "cover", "tone": "graphite", "credit": "dCS, via Moon Audio"}
 ---
 
 Có một sự thật khó nói đằng sau những bộ giải mã số đắt nhất thế giới: hai trong bốn nhà sản xuất tự giới thiệu là đã phát minh lại khâu chuyển đổi vẫn dùng chip mua ngoài. CH Precision C10, bộ xử lý hai khối giá 95.000 USD, chạy trên mười sáu con Burr-Brown PCM1704, một chip ladder 24-bit đã ngừng sản xuất từ năm 2007. Wadax Atlantis Reference giá 145.000 USD dùng bốn chip DAC xếp theo cấu hình vi sai kép. Chỉ dCS với Ring DAC và MSB với các mô-đun ladder rời là tự dựng chính phần tử tạo ra điện áp.
