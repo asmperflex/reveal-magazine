@@ -1,6 +1,6 @@
 ---
 title: "The Smaller Box Was Apparently Enough"
-seoTitle: "Eximus DP-100 review: owners' reports"
+seoTitle: "Stello DA100 Signature DAC: owners' reports and price"
 brand: "eximus"
 kind: "review"
 layout: "noir"
@@ -8,33 +8,35 @@ ending: "debate"
 next: "feature"
 tier: "high"
 category: "digital"
-product: "Eximus DP-100"
+product: "Stello DA100 Signature"
 dek: "A small converter that beat its larger relatives in one listener's system, to general suspicion."
 summary: "The cheaper converter won, and the dearer one was withdrawn. That, at least, is how one forum member tells the story of the Stello DP-100 Signature and the DP220 Mk2: customers heard the newcomer, judged it superior, and the older model left the range."
 date: "2026-08-13"
 updated: "2026-12-23"
 readMinutes: 9
+priceUsd: 995
+price: "$995 / US, SoundStage!, 2009"
 type: "DAC"
 pros: ["Preferred to larger, dearer units by one poster", "Compact, and later much reduced in price"]
 cons: ["Praise rests on few reports", "Small case disappoints some buyers"]
 pull: "Preference is real evidence of a kind."
-sources: [{"label": "Hifisentralen (Norway): eximus og stellos vennetrd", "url": "https://www.hifisentralen.no/forumet/threads/eximus-og-stellos-vennetr%C3%85d.66568/page-5#post-1532587"}]
-image: {"src": "../../assets/photos/fade-eximus-dp-100-1.webp", "alt": "From the wider Eximus range, not the DP-100: a rear view.", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-eximus-dp-100-1.webp", "alt": "From the wider Eximus range, not the DP-100: a rear view.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hifisentralen (Norway): eximus og stellos vennetrd", "url": "https://www.hifisentralen.no/forumet/threads/eximus-og-stellos-vennetr%C3%85d.66568/page-5#post-1532587"}, {"label": "SoundStage!: Stello DA100 Signature and CDT100 (January 2009)", "url": "https://www.soundstagenetwork.com/equipment/stello_da100_cdt100.htm"}, {"label": "What Hi-Fi?: Stello DA100 Signature, specifications", "url": "https://www.whathifi.com/stello/da100-signature/specs"}, {"label": "Audiophile Style: Stello DA100 Signature review", "url": "https://audiophilestyle.com/ca/reviews/Stello-DA100-Signature-DAC-Review/"}]
+image: {"src": "../../assets/photos/cut-eximus-dp-100-1.webp", "alt": "From the same maker, not the DA100 Signature: the rear panel of a larger April Music converter, with balanced and single-ended outputs and a full set of digital inputs", "fit": "contain", "tone": "studio", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/cut-eximus-dp-100-1.webp", "alt": "From the same maker, not the DA100 Signature: the rear panel of a larger April Music converter, with balanced and single-ended outputs and a full set of digital inputs", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 The cheaper converter won, and the dearer one was withdrawn. That, at least, is how one forum member tells the story of the Stello DP-100 Signature and the DP220 Mk2: customers heard the newcomer, judged it superior, and the older model left the range.
 
-It is an awkward story for anyone who sells audio by the kilogram. The Signature was priced at around 6,000 to 7,000. The DP220 Mk2 stood at about 15,000. The preferred unit also came in a small chassis, which the forum counted against it. Fewer coins and less metal, yet it was the larger box that disappeared.
+It is an awkward story for anyone who sells audio by the kilogram. The forum is Norwegian and so is the money: the Signature was priced at around 6,000 to 7,000 kroner, the DP220 Mk2 at about 15,000. In the United States the small unit cost $995 when SoundStage! reviewed it in January 2009. The preferred unit also came in a small chassis, which the forum counted against it. Fewer coins and less metal, yet it was the larger box that disappeared.
 
-The model is catalogued as the Eximus DP-100, a Stello-series DAC in the 100 series, and most of what owners say about it concerns the Signature version. One caution belongs here, because a buyer needs it: the prices were quoted without a currency, and the DP-100's converter chip, output stage, power supply and dimensions are undocumented, so treat the figures as ratios and ask a seller for the rest before money changes hands.
+The name needs untangling first. April Music of Korea makes both the Stello and the Eximus lines, and neither has a DP-100 in it that we could find. The poster's "DP-100 Signature" matches, in price, size and vintage, the converter sold everywhere else as the Stello DA100 Signature, just as his "DP220" matches the DA220. We have read it that way, and kept his spelling where we report his words. The DA100 Signature is well documented: a box 8⅜ inches wide, 2⅛ high and 11½ deep, weighing about 8 pounds, with five digital inputs (AES/EBU, coaxial, optical, USB and I²S), an asynchronous sample-rate converter that can be bypassed, and a custom sixth-order filter.
 
 The ratios are interesting enough. So is the argument that grew up around them, which concerns a good deal more than one DAC. It is about what people believe they are paying for when they buy a box whose work they cannot see.
 
 ## Half the Price, First Choice
 
-Take the numbers at their most cautious. At 7,000, the Signature cost a little under half as much as the DP220 Mk2. At 6,000, it cost two-fifths. Later it was cleared at roughly 4,000, a little over a quarter of the older unit's price.
+Take the numbers at their most cautious. At 7,000, the Signature cost a little under half as much as the DP220 Mk2. At 6,000, it cost two-fifths. Later it was cleared at roughly 4,000 kroner, a little over a quarter of the older unit's price.
 
 That last figure needs careful handling. A clearance can follow poor sales, a change of distributor, a new model on the way or a warehouse that somebody wants emptied. It says little about how a converter performs. For a buyer, though, it has a practical use: a DP-100 Signature was once obtainable for about 4,000, and anyone asking more for a used one today should be prepared to explain why.
 
@@ -44,7 +46,7 @@ He may have been swayed by something else, of course. Spending less is a pleasur
 
 The withdrawal of the DP220 Mk2 seems to seal the argument, and the poster presents it as a consequence of the customers' choice. The commercial logic is easy to follow. A maker whose cheaper converter is preferred to its expensive one has a problem on the price list, and removing the expensive one is the quickest cure. Models also leave catalogues because parts dry up or a range is being renewed, and renewal is part of this story too. The same poster describes the new Stello 100 series as the successor to the 200 series.
 
-Seen that way, the upset loses some of its strangeness. This was a generation changing over. The DP-100 Signature did not have to be a freak of value to overtake its predecessor; it had only to be the later design, with whatever its makers had learned in between. Digital audio has seen this many times. Few owners enjoy it when the overtaken product is the one on their own shelf.
+Seen that way, the upset loses some of its strangeness. This was a generation changing over. The Signature did not have to be a freak of value to overtake its predecessor; it had only to be the later design, with whatever its makers had learned in between. Digital audio has seen this many times. Few owners enjoy it when the overtaken product is the one on their own shelf.
 
 <!-- cut -->
 
@@ -70,19 +72,21 @@ The complaint about the Signature's size comes in two words of forum shorthand: 
 
 Their reasons are not foolish. An enclosure is the one part of a converter that anybody can judge. You can lift it, rap the lid with a knuckle, run a thumb along the edge of the front panel. The board inside asks for a schematic and some training. So the box is made to speak for the circuit, and a small box speaks quietly.
 
-It helps to know what the DP-100 was being compared with. The poster who reports the customers' verdict places the DP1 in the Eximus series, and he estimates that in earlier models of that series the chassis alone cost around 20,000. This is a forum estimate, and should be read as one. Even so, consider what it proposes: an empty enclosure worth about three times the asking price of a complete DP-100 Signature, and a third more than an entire DP220 Mk2. Beside metalwork on that scale, any sensible case looks like an economy.
+It helps to know what the DP-100 was being compared with. The poster who reports the customers' verdict places the DP1 in the Eximus series, and he estimates that in earlier models of that series the chassis alone cost around 20,000 kroner to make. This is a forum estimate, and should be read as one. Even so, consider what it proposes: an empty enclosure worth about three times the asking price of a complete DP-100 Signature, and a third more than an entire DP220 Mk2. Beside metalwork on that scale, any sensible case looks like an economy.
 
 Perhaps it was one. Economies are not always losses. A DAC has no output transistors shedding the heat of a power amplifier, and no loudspeaker cone to brace against. Its signals are small and its appetite for current is usually modest. A compact case can shorten internal wiring and still leave room for careful layout, provided the designer respects the distance between mains and signal. What it cannot do is give its owner the satisfaction of owning something very heavy.
 
 If thick metal is part of the pleasure, that satisfaction is worth paying for, and nobody need apologise for it. The mistake lies in expecting the metal to be audible because it was expensive.
 
-The silicon is no safer as a guide. Another contributor points out that DAC chips are now a microscopic expense for a manufacturer, and that many companies and home builders deliberately choose old, simple, inexpensive ones. His example is a CD player built around the 1543, a chip found in the cheapest players of the 1990s. It sold for 20,000 to 30,000 and collected glowing reviews.
+The silicon is no safer as a guide. Another contributor points out that DAC chips are now a microscopic expense for a manufacturer, and that many companies and home builders deliberately choose old, simple, inexpensive ones. His example is a CD player built around the 1543, a chip found in the cheapest players of the 1990s. It sold for 20,000 to 30,000 kroner and collected glowing reviews.
 
 The anecdote is not about the DP-100's own chip, but it belongs in this argument because it cuts both ways. A cynic sees a few coins' worth of silicon wearing an enormous price tag. A designer sees a part doing one job among several, dependent on the reference voltage it is given, the clock that times it, and the filter and output stage that follow it. Both can be right about the same machine.
 
 Put the two examples side by side and the usual shortcuts begin to fail. A costly chassis may hold a circuit sold elsewhere for less. A celebrated player may be built around a chip that once lived in the bargain aisle. After that, a converter at 6,000 or 7,000 being preferred to one at 15,000 is hardly a scandal. It is the sort of result that ought to turn up now and then, if people are listening to the output and not to the price.
 
 ## How to Give the Small Box a Fair Hearing
+
+The press gives the Norwegian customers some support. SoundStage!'s reviewer called the DA100 Signature "an extremely flexible DAC with a refined sonic character", preferred it with its 24-bit/192kHz upsampling engaged, and thought that, paired with its matching transport, it was better than the DA220 he remembered from 2004. He also listed its economies: every setting is changed at the front panel, and there is no remote control.
 
 A prospective buyer can do better than inherit somebody else's preference. The test takes an evening and some patience.
 

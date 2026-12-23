@@ -14,15 +14,15 @@ summary: "Quiet is usually something a loudspeaker is expected to supply. The Da
 date: "2026-08-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$8,800 / pair"
+price: "$8,800 / pair, US, Positive Feedback; $10,950 by October 2008"
 priceUsd: 8800
 type: "Floorstanding Loudspeaker"
 pros: ["Easy load for small valve amplifiers", "Natural, high-quality bass"]
 cons: ["Last half-octave is missing, one owner says", "A show pairing struck one visitor as dull"]
 pull: "A level load helps such a triode keep its own tonal balance, and the efficiency spares it from working near its limits."
-sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/comment/415159#comment-415159"}, {"label": "Dagogo: daedalus audio ulysses floorstanding speaker and bass optimization woofer bow", "url": "https://www.dagogo.com/daedalus-audio-ulysses-floorstanding-speaker-and-bass-optimization-woofer-bow-review/"}, {"label": "Positive Feedback: daeduls ulysses", "url": "https://www.positive-feedback.com/Issue37/daeduls_ulysses.htm"}, {"label": "Audiogon: daedalus audio ulysses full range", "url": "https://www.audiogon.com/listings/lisbgc34-daedalus-audio-ulysses-full-range"}, {"label": "Audiogon: review daedalus ulysses v2 speaker", "url": "https://forum.audiogon.com/discussions/review-daedalus-ulysses-v2-speaker?sort_order=desc"}, {"label": "What's Best Forum: daedalus audio speakers among the best in the world at any price", "url": "https://www.whatsbestforum.com/threads/daedalus-audio-speakers-among-the-best-in-the-world-at-any-price.21104/#footer"}, {"label": "Audiogon: daedalus audio", "url": "https://forum.audiogon.com/users/daedalus_audio/posts?page=3"}, {"label": "hifiengine.com: manual library", "url": "https://www.hifiengine.com/manual_library/daedalus-audio/ulysses.shtml"}, {"label": "usaudiomart.com: daedalus audio ulysses v2 speakers", "url": "https://www.usaudiomart.com/details/650240283-daedalus-audio-ulysses-v2-speakers/?ref=search&q=Ten%20Audio"}]
-image: {"src": "../../assets/photos/fade-daedalus-audio-ulysses-1.webp", "alt": "A pair of tall wooden floorstanders, with two wooden subwoofer cabinets, a centre speaker and a screen behind", "fit": "cover", "tone": "graphite", "credit": "dagogo.com"}
-thumb: {"src": "../../assets/photos/fade-daedalus-audio-ulysses-1.webp", "alt": "A pair of tall wooden floorstanders, with two wooden subwoofer cabinets, a centre speaker and a screen behind", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: daedalus audio ulysses floorstanding speaker and bass optimization woofer bow", "url": "https://www.dagogo.com/daedalus-audio-ulysses-floorstanding-speaker-and-bass-optimization-woofer-bow-review/"}, {"label": "Positive Feedback: daeduls ulysses", "url": "https://www.positive-feedback.com/Issue37/daeduls_ulysses.htm"}, {"label": "Audiogon: daedalus audio ulysses full range", "url": "https://www.audiogon.com/listings/lisbgc34-daedalus-audio-ulysses-full-range"}, {"label": "Audiogon: review daedalus ulysses v2 speaker", "url": "https://forum.audiogon.com/discussions/review-daedalus-ulysses-v2-speaker"}, {"label": "What's Best Forum: daedalus audio speakers among the best in the world at any price", "url": "https://www.whatsbestforum.com/threads/daedalus-audio-speakers-among-the-best-in-the-world-at-any-price.21104/"}, {"label": "hifiengine.com: manual library", "url": "https://www.hifiengine.com/manual_library/daedalus-audio/ulysses.shtml"}, {"label": "usaudiomart.com: daedalus audio ulysses v2 speakers", "url": "https://www.usaudiomart.com/details/650240283-daedalus-audio-ulysses-v2-speakers/"}, {"label": "Stereophile: Daedalus Audio Ulysses at RMAF 2008", "url": "https://stereophile.com/content/daedalus-audio-ulysses"}]
+image: {"src": "../../assets/photos/fade-daedalus-audio-ulysses-1.webp", "alt": "A pair of walnut Ulysses towers in a reviewer's room, with two of Daedalus's optional BOW bass cabinets beside them", "fit": "cover", "tone": "graphite", "credit": "dagogo.com"}
+thumb: {"src": "../../assets/photos/fade-daedalus-audio-ulysses-1.webp", "alt": "A pair of walnut Ulysses towers in a reviewer's room, with two of Daedalus's optional BOW bass cabinets beside them", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -36,7 +36,7 @@ Hinkley is a guitarist and a builder of amplifiers for acoustic instruments, and
 
 The furniture itself is solid North American hardwood, joined with dovetails. The baffle is an inch and a quarter of Baltic birch and solid walnut, the internal bracing is maple, and there is a good deal of further hardwood holding the thing in shape. The two side walls are of unequal length, so the rear panel does not run parallel to the front. That denies front-to-back reflections a matching pair of surfaces to bounce between, a sensible precaution that costs a cabinet maker some convenience.
 
-The result stands 49 inches high, 11 wide and 16 deep, and weighs 115 pounds. It arrived around 2007 or 2008 at the head of the Daedalus range, succeeding the DA-1. Published prices differ: Positive Feedback gave $8,800 a pair, while Stereophile listed $10,950, with matching plinths a further $500.
+The result stands 49 inches high, 11 wide and 16 deep, and weighs 115 pounds. It arrived around 2007 or 2008 at the head of the Daedalus range, succeeding the DA-1. The price rose early: Positive Feedback gave $8,800 a pair, while Stereophile, at a Denver show in October 2008, listed $10,950, with matching plinths a further $500.
 
 The case against has been put clearly enough. One sceptical listener holds that the cabinets are well braced but largely undamped, and so contribute a sound of their own, one he found exciting and dynamic but potentially coloured. This is not a misunderstanding of the design. It is a fair description of it, followed by a different opinion about whether it is a good idea. Stiffness raises the frequencies at which panels prefer to vibrate; damping governs how quickly they stop. A builder who favours the first and goes lightly on the second has made a choice about decay, and decay is something ears notice.
 
@@ -62,9 +62,9 @@ Placement repays some patience. The Positive Feedback reviewer preferred the pai
 
 The Dagogo reviewer swapped left for right to send the ports outward, recruiting the side walls for a livelier bass. He also tried the speakers lying horizontally, which removed the floor bounce and drew left, centre and right more distinctly, at some expense of height. Few households will adopt the last suggestion, but it is good to know someone has been thorough.
 
-![Tall wooden floorstanders with black drivers between acoustic panels, amplifiers and a projection screen beyond](../../assets/photos/fade-daedalus-audio-ulysses-3.webp)
+![The six-driver Ulysses pair from the front, between acoustic panels, with amplifiers and a projection screen behind](../../assets/photos/fade-daedalus-audio-ulysses-3.webp)
 
-*Tall wooden floorstanders with black drivers between acoustic panels, amplifiers and a projection screen beyond. Photo: dagogo.com.*
+*The Ulysses from the front: two woofers outermost, then the midrange pair, then two tweeters at the centre. Photo: dagogo.com.*
 
 ## From Three Watts to Three Hundred
 
@@ -88,9 +88,9 @@ Daedalus specifies 28Hz to 20kHz within 2dB. Other listings extend the top to 22
 
 It is not the bottom. One owner, who thought the bass high in quality and very natural, nevertheless missed the last half-octave. The designer does not appear to dispute it, having said that the region from 20 to 30Hz is best given to a subwoofer if a flat response is wanted. For that purpose there is the optional BOW, or Bass Optimization Woofer, with an active low-pass crossover. Organ enthusiasts may regard it as less of an option than the price list suggests.
 
-![Two light timber cabinets with a dark walnut-look front panel and one large black woofer, a different layout from the six-driver Ulysses; the rear has a small binding-post plate and a low port slot](../../assets/photos/fade-daedalus-audio-ulysses-2.webp)
+![Two Daedalus BOW bass cabinets in light timber, one showing its walnut front and single large black woofer, the other its rear with a binding-post plate and a low port slot](../../assets/photos/fade-daedalus-audio-ulysses-2.webp)
 
-*Two light timber cabinets with a dark walnut-look front panel and one large black woofer, a different layout from the six-driver Ulysses; the rear has a small binding-post plate and a low port slot. Photo: dagogo.com.*
+*The optional BOW bass cabinet, front and back: one large woofer, one pair of binding posts and a slot port. Photo: dagogo.com.*
 
 A sterner comparison comes from Bound for Sound, which found that the VMPS RM40, at less than half the price, offered deeper bass, more ambient air and a better capture of decay. That last item deserves attention. A recording's decay is the faint tail of a note and of the hall around it. A cabinet that goes on speaking briefly after being spoken to could, in principle, lay its own tail over the recorded one. It could also be perfectly innocent, the difference lying in drivers, room or placement. The comparison does not tell us which.
 

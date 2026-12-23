@@ -14,15 +14,15 @@ summary: "A stopped organ pipe keeps its secret well. Wind enters at the foot, t
 date: "2026-08-12"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$13,020 / pair"
+price: "$13,020 / pair, US, Stereophile, 2004"
 priceUsd: 13020
 type: "Floorstanding Loudspeaker"
 pros: ["Bass lines clearly drawn", "A good partner for Cayin valves"]
 cons: ["Goes less deep than its rivals", "Lower drivers do not blend perfectly"]
 pull: "One speaker goes further down; another draws a clearer line around the notes it does play."
-sources: [{"label": "Stereophile: isophon europa ii loudspeaker page 2", "url": "https://stereophile.com/content/isophon-europa-ii-loudspeaker-page-2"}, {"label": "Stereophile: isophon europa ii loudspeaker measurements", "url": "https://stereophile.com/content/isophon-europa-ii-loudspeaker-measurements"}, {"label": "Stereophile: isophon europa ii loudspeaker specifications", "url": "https://stereophile.com/content/isophon-europa-ii-loudspeaker-specifications"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=219113&sid=686d616720d5b969a0fbd4641f8f33d2#p219113"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=239926&sid=1c6330c9b0bf50bc7295689d54fe8a96#p239926"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=4341&sid=b93e7772bb03159183e5e45e3257d2f3"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?f=6&t=11778"}, {"label": "hifi-wiki.de: Isophon Europa II", "url": "https://www.hifi-wiki.de/index.php/Isophon_Europa_II"}, {"label": "hifi-forum.de: viewthread 30 12536 9", "url": "https://www.hifi-forum.de/viewthread-30-12536-9.html"}]
-image: {"src": "../../assets/photos/fade-isophon-europa-ii-1.webp", "alt": "The slot at work: the Europa II pair in light wood veneer, black front panels carrying a top-mounted tweeter, two cone drivers and the tall dark opening through which the bass speaks", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-isophon-europa-ii-1.webp", "alt": "The slot at work: the Europa II pair in light wood veneer, black front panels carrying a top-mounted tweeter, two cone drivers and the tall dark opening through which the bass speaks", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: isophon europa ii loudspeaker page 2", "url": "https://stereophile.com/content/isophon-europa-ii-loudspeaker-page-2"}, {"label": "Stereophile: isophon europa ii loudspeaker measurements", "url": "https://stereophile.com/content/isophon-europa-ii-loudspeaker-measurements"}, {"label": "Stereophile: isophon europa ii loudspeaker specifications", "url": "https://stereophile.com/content/isophon-europa-ii-loudspeaker-specifications"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=219113"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=239926"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=4341"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?f=6&t=11778"}, {"label": "hifi-wiki.de: Isophon Europa II", "url": "https://www.hifi-wiki.de/index.php/Isophon_Europa_II"}, {"label": "hifi-forum.de: viewthread 30 12536 9", "url": "https://www.hifi-forum.de/viewthread-30-12536-9.html"}]
+image: {"src": "../../assets/photos/cut-isophon-europa-ii-1.webp", "alt": "The slot at work: the Europa II pair in light wood veneer, black front panels carrying a top-mounted tweeter, two cone drivers and the tall dark opening through which the bass speaks", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-isophon-europa-ii-1.webp", "alt": "The slot at work: the Europa II pair in light wood veneer, black front panels carrying a top-mounted tweeter, two cone drivers and the tall dark opening through which the bass speaks", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -76,9 +76,9 @@ Opinion on the matter is livelier than the figures. One forum poster calls Isoph
 
 The partnerships owners have lived with point the same way. In the mid-2000s, RESTEK electronics and AVM amplifiers were regarded as the classic company for the larger Isophons. One Europa II owner ran a full RESTEK chain, tri-wired with Isophon's own Clearwater cable, which the maker recommends and also used inside the cabinet. Another put Europa IIs at the front of a five-channel system with Classé CAM-350 monoblocks and an Audionet MAP V2 preamplifier, and reported success.
 
-![The back of a later version of the model, in cherry veneer: a brass nameplate and six gold-plated binding posts in three pairs, linked by silver jumper cables that come out for tri-wiring](../../assets/photos/fade-isophon-europa-ii-2.webp)
+![The back of an Isophon Europa in cherry veneer: a brass nameplate and six binding posts in three pairs, linked by silver jumper cables](../../assets/photos/fade-isophon-europa-ii-2.webp)
 
-*The back of a later version of the model, in cherry veneer: a brass nameplate and six gold-plated binding posts in three pairs, linked by silver jumper cables that come out for tri-wiring. Photo: hifi-guide.com.*
+*The back of a sister model in cherry veneer. The nameplate reads Isophon Europa, without a numeral, and gives a 4-ohm impedance; the three pairs of posts, linked by jumpers, allow tri-wiring. Photo: hifi-guide.com.*
 
 The room asks as much as the electronics. These cabinets stand 1,220 mm tall and 460 mm deep and weigh 56 kg apiece, so nobody nudges them about on a whim. One forum member advises a room more than five metres deep, so as not to excite its fundamental mode. An owner with a space of 9.5 by 5.5 metres under a sloping ceiling followed the placement recommended by Cardas and Dr. Gauder and noticed no troublesome bass resonances. Another found that the Europa II did not fit his room, and sold it. Both experiences are believable. The bandpass keeps a firm hand on the woofers, but it has no authority over the dimensions of anyone's house.
 

@@ -14,14 +14,15 @@ summary: "At 28 Hz, a sound wave is about twelve metres long. The Palmer Audio O
 date: "2026-08-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€799"
+priceUsd: 899
+price: "€799 each; £699 / UK; $899 / US"
 type: "Studio Monitor"
 pros: ["Coaxial driver keeps its balance at close range", "Deep response from a sealed box"]
 cons: ["Treble needs EQ, some owners say", "Not the equal of Genelec or Neumann, others conclude"]
 pull: "At desk distances of roughly 0.6 to 1.5 m, the directivity control does a modest, useful job."
-sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-%E2%80%98orbit-11%E2%80%99-purit%C3%A9-audio.69547/page-3#post-2533302"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-orbit-11-monitor-review.70063/page-30"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-orbit-11-cardioid-coaxial-3-way-studio-monitor-msrp-799%E2%82%AC-899.69461/page-70#post-2533439"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-orbit-11-cardioid-coaxial-3-way-studio-monitor-msrp-799%e2%82%ac-899.69461/page-49"}, {"label": "markertek.com: palmer audio orbit 11 active coaxial 3 way studio monitor with 8 inch woofers", "url": "https://www.markertek.com/product/plm-orbit11-b/palmer-audio-orbit-11-active-coaxial-3-way-studio-monitor-with-8-inch-woofers-black"}, {"label": "galaxus.de: monitor lautsprecher 308", "url": "https://www.galaxus.de/de/s1/producttype/toplist/brand/monitor-lautsprecher-308/palmer-audio-45738"}]
-image: {"src": "../../assets/photos/fade-palmer-orbit-11-11.webp", "alt": "The ORBIT 11 in white on a black stand, its orange-red woofer surround on show beside a mixing console", "fit": "cover", "tone": "graphite", "credit": "palmer-germany.com"}
-thumb: {"src": "../../assets/photos/fade-palmer-orbit-11-11.webp", "alt": "The ORBIT 11 in white on a black stand, its orange-red woofer surround on show beside a mixing console", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-%E2%80%98orbit-11%E2%80%99-purit%C3%A9-audio.69547/page-3"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-orbit-11-monitor-review.70063/page-30"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-orbit-11-cardioid-coaxial-3-way-studio-monitor-msrp-799%E2%82%AC-899.69461/page-70"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/palmer-orbit-11-cardioid-coaxial-3-way-studio-monitor-msrp-799%e2%82%ac-899.69461/page-49"}, {"label": "markertek.com: palmer audio orbit 11 active coaxial 3 way studio monitor with 8 inch woofers", "url": "https://www.markertek.com/product/plm-orbit11-b/palmer-audio-orbit-11-active-coaxial-3-way-studio-monitor-with-8-inch-woofers-black"}, {"label": "galaxus.de: monitor lautsprecher 308", "url": "https://www.galaxus.de/de/s1/producttype/toplist/brand/monitor-lautsprecher-308/palmer-audio-45738"}, {"label": "Erin's Audio Corner: Palmer Orbit 11 measurements", "url": "https://erinsaudiocorner.com/loudspeakers/palmer_orbit_11/"}, {"label": "MusicTech: Palmer Orbit 11 review", "url": "https://musictech.com/reviews/studio-recording-gear/palmer-orbit-11-review/"}]
+image: {"src": "../../assets/photos/fade-palmer-orbit-11-1.webp", "alt": "The ORBIT 11 in white on a black stand, its orange-red woofer surround on show beside a mixing console", "fit": "cover", "tone": "graphite", "credit": "palmer-germany.com"}
+thumb: {"src": "../../assets/photos/fade-palmer-orbit-11-1.webp", "alt": "The ORBIT 11 in white on a black stand, its orange-red woofer surround on show beside a mixing console", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -53,6 +54,10 @@ Multichannel rooms make a second case. In home-theatre use, including a 5.1 syst
 
 Above the woofers, a 6.5-inch midrange and a 1-inch tweeter share a single acoustic axis. Palmer calls this a True Point Source and states dispersion of 120 degrees both horizontally and vertically. The logic suits close work. Lean in, sit back or stand up, and your distance from the two drivers changes by the same amount. A tweeter stacked above a midrange cannot offer that, which is why its tonal balance can shift around the crossover when you reach for a patch bay.
 
+![The ORBIT 11 in matte black, an orange ring around the coaxial driver, a honeycomb over the tweeter and a woofer on the left flank](../../assets/photos/cut-palmer-orbit-11-2.webp)
+
+*In black: the coaxial driver faces the listener, and one of the two woofers shows on the flank. Photo: markertek.com.*
+
 The DSP then does the timekeeping. FIR filters can correct phase independently of amplitude, so a crossover need not delay one band against another. In principle, the crack of a snare and the ring of its shell arrive as one event, and a centred vocal stays the same width from chest note to sibilant.
 
 Coincident drivers bring their own complication. The tweeter looks out from within the midrange, and the geometry around it shapes what escapes. A headline dispersion angle tells you how widely a speaker radiates by some criterion. It does not tell you how even the response remains across that arc. One owner reports a slight upper-midrange dip at 30 degrees off axis. Others find the treble particular both on axis and just beside it, and smooth it with EQ.
@@ -71,7 +76,11 @@ Class D amplification rated at 400 W RMS and 1000 W peak, fed by a switched-mode
 
 The distortion figures are tidy: THD+N of 0.01 per cent at 1 kHz and 0.02 per cent at 30 Hz, both at +4 dBu. They describe that input condition and no other. A synthesiser holding a sub-bass note at high monitoring level is a harder test, because excursion and boost rise together. Bass distortion and group delay are the recognised trade-offs here. Group delay means the lowest energy arrives behind the rest, so the weight of a kick drum can trail the click of its beater.
 
-The protection circuits set the other limit. A multiband limiter, working alongside overheating protection, stops the drivers and electronics being asked for more than they can give. At higher volumes it can engage and constrain dynamics. In a lounge, that might pass as politeness. In a mix room it is a hazard, because an engineer may hear the monitor's restraint as compression already present in the programme, and ease off a bus compressor that was doing nothing wrong. Recheck loud decisions at a moderate level.
+The protection circuits set the other limit. A multiband limiter, working alongside overheating protection, stops the drivers and electronics being asked for more than they can give. At higher volumes it can engage and constrain dynamics. In a lounge, that might pass as politeness. In a mix room it is a hazard, because an engineer may hear the monitor's restraint as compression already present in the programme, and ease off a bus compressor that was doing nothing wrong. Recheck loud decisions at a moderate level. An independent bench test found compression of about 1 dB above 30 Hz and much more below it, and judged that the speaker runs out at around 95 dB at one metre, well short of the 116 dB quoted for peaks.
+
+![The ORBIT 11 in white, with a large black woofer on its left flank and the slot of the cardioid baffle beside it](../../assets/photos/cut-palmer-orbit-11-3.webp)
+
+*The white version. The dark slot at the edge of the baffle belongs to the cardioid arrangement. Photo: palmer-germany.com.*
 
 At ordinary levels, the more likely complaint is the room. Bass can sound boomy or thuddy out of the box, particularly in small spaces, and one owner found the onboard settings insufficient against modes around 150 Hz. That is no surprise. Three bands of EQ and two boundary presets are broad instruments, while a room mode is narrow. A cut wide enough to catch it may also thin the notes on either side.
 
@@ -82,6 +91,8 @@ Subwoofers pose the opposite question. The onboard 80 Hz high-pass filter eases 
 ## What €799 Leaves Unsettled
 
 Self-noise is the first thing a nearfield buyer should check. Some owners report audible hiss at 1.2 to 1.5 m, acceptable to some and irritating to others, and it appears to vary between units. The specified signal-to-noise ratio of at least 103 dB does not settle what you will hear in a quiet room at midnight.
+
+*MusicTech*, which otherwise gave the monitor full marks, heard hiss at close range until the pad was set to 20 dB, and noted a fixed DSP delay of 4 ms.
 
 Two measures help: engaging the input pad, or feeding the speaker digitally over AES3. One owner takes the coaxial output of a WiiM Pro Plus through a Funk Tonstudiotechnik CASA-T SPDIF-to-AES3 cable, and reports that it sounds much better than the streamer's analogue output. An AES3 Thru connection passes the signal onward.
 

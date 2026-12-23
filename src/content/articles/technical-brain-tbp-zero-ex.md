@@ -14,13 +14,13 @@ summary: "The part costs very little. In a conventional power amplifier one sits
 date: "2026-08-10"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$67,995–90,000 / pair"
+price: "$67,995 / pair in silver, US, The Absolute Sound, 2011; $90,000 two years later"
 priceUsd: 67995
 type: "Power Amplifier"
 pros: ["Short, direct circuit without emitter resistors or servo", "Six months without failure in one review"]
 cons: ["Demands precise matching when built", "No setting for 230-volt countries"]
 pull: "The servo that in many direct-coupled amplifiers watches the output for DC offset, and quietly corrects it, is absent too."
-sources: [{"label": "The Absolute Sound: technical brain revisited", "url": "https://www.theabsolutesound.com/articles/technical-brain-revisited/"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/tas/233/"}, {"label": "The Absolute Sound: technical brain tbp zero ex amp tbc zero ex preamp tas 213", "url": "https://www.theabsolutesound.com/articles/technical-brain-tbp-zero-ex-amp-tbc-zero-ex-preamp-tas-213/"}, {"label": "Audiogon: solid state reduced 2018 01 19 amplifiers", "url": "https://www.audiogon.com/listings/solid-state-reduced-2018-01-19-amplifiers"}, {"label": "What's Best Forum: amplification options with tad speakers", "url": "https://www.whatsbestforum.com/threads/amplification-options-with-tad-speakers.7074/page-5#post-436062"}, {"label": "Audiogon: technical brain tbp zero ex monoblock amps reduced solid state", "url": "https://www.audiogon.com/listings/lis99867-technical-brain-tbp-zero-ex-monoblock-amps-reduced-solid-state"}, {"label": "What's Best Forum: amplification options with tad speakers", "url": "https://www.whatsbestforum.com/threads/amplification-options-with-tad-speakers.7074/#post-118731"}, {"label": "ratocsystems.com", "url": "https://www.ratocsystems.com/english/audio/tb/tbp/#TBP"}, {"label": "technicalbrain.co.jp: products tbp zero ex e", "url": "http://technicalbrain.co.jp/products_tbp_zero_ex_e.html"}]
+sources: [{"label": "The Absolute Sound: technical brain revisited", "url": "https://www.theabsolutesound.com/articles/technical-brain-revisited/"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/tas/233/"}, {"label": "The Absolute Sound: technical brain tbp zero ex amp tbc zero ex preamp tas 213", "url": "https://www.theabsolutesound.com/articles/technical-brain-tbp-zero-ex-amp-tbc-zero-ex-preamp-tas-213/"}, {"label": "Audiogon: solid state reduced 2018 01 19 amplifiers", "url": "https://www.audiogon.com/listings/solid-state-reduced-2018-01-19-amplifiers"}, {"label": "What's Best Forum: amplification options with tad speakers", "url": "https://www.whatsbestforum.com/threads/amplification-options-with-tad-speakers.7074/page-5"}, {"label": "Audiogon: technical brain tbp zero ex monoblock amps reduced solid state", "url": "https://www.audiogon.com/listings/lis99867-technical-brain-tbp-zero-ex-monoblock-amps-reduced-solid-state"}, {"label": "What's Best Forum: amplification options with tad speakers", "url": "https://www.whatsbestforum.com/threads/amplification-options-with-tad-speakers.7074/"}, {"label": "ratocsystems.com", "url": "https://www.ratocsystems.com/english/audio/tb/tbp/#TBP"}, {"label": "technicalbrain.co.jp: products tbp zero ex e", "url": "http://technicalbrain.co.jp/products_tbp_zero_ex_e.html"}]
 image: {"src": "../../assets/photos/fade-technical-brain-tbp-zero-ex-1.webp", "alt": "Two glossy black TBP-Zero/EX amplifiers with blue edge light strips, flanking a dark centre unit on wooden stands", "fit": "cover", "tone": "graphite", "credit": "ippinkan.com"}
 thumb: {"src": "../../assets/photos/fade-technical-brain-tbp-zero-ex-1.webp", "alt": "Two glossy black TBP-Zero/EX amplifiers with blue edge light strips, flanking a dark centre unit on wooden stands", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
@@ -56,11 +56,11 @@ Rated power is 350W into 8 ohms, 700W into 4 and 1,400W into 2, doubling at each
 
 The input is balanced only, on a three-pin Cannon connector. Its impedance is 3.6k ohms, which is low enough to matter. A preamplifier with a high output impedance, or one that struggles into heavy loads, is a poor candidate.
 
-![Silver TBP-Zero/EX rear panel with red and black binding posts, two XLR inputs, a caution label and black feet](../../assets/photos/fade-technical-brain-tbp-zero-ex-2.webp)
+![The rear panel of the stereo TBP-Zero/s in silver, with red and black binding posts, two XLR inputs and a caution label](../../assets/photos/fade-technical-brain-tbp-zero-ex-2.webp)
 
-*Silver TBP-Zero/EX rear panel with red and black binding posts, two XLR inputs, a caution label and black feet. Photo: onlyvinyl.ru.*
+*The rear panel of the stereo sibling, the TBP-Zero/s, not the EX monoblock. Photo: onlyvinyl.ru.*
 
-The rear panel pictured here carries two XLR inputs, whereas the written specification lists a single connector and does not explain the second. Anyone ordering should ask what it does.
+The rear panel pictured here belongs to a sibling, the TBP-Zero/s, which puts both channels in one chassis and therefore carries two inputs and two pairs of outputs. The EX is a monoblock and needs one of each. The warning printed between the terminals is worth reading all the same: the outputs float, and must never be tied to each other, to ground or to the chassis.
 
 Other figures disagree more widely. The official specification gives frequency response as DC to 100kHz, within ±0.2dB, at 1W. One review in *The Absolute Sound* gives DC to 800kHz with the same tolerance; another gives DC to 750kHz, with limits of +0 and −3dB. The maker, unusually, is the cautious party.
 

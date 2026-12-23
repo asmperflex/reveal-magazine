@@ -14,12 +14,13 @@ summary: "Start at the back, where two pairs of WBT binding posts feed a crossov
 date: "2026-08-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£1,100 / pair, 1997"
+priceUsd: 3150
+price: "$3,999 / pair, New Zealand, 2013"
 type: "Floorstanding Speaker"
 pros: ["Clean and very dynamic, says one review", "An honest 8-ohm load"]
 cons: ["Warm and a little soft in the bass", "Can sound dull with the wrong amplifier"]
 pull: "A 2005 Russian review complicates the picture by calling these speakers clean and very dynamic, as well as a light load."
-sources: [{"label": "Audiogon: castle acoustics", "url": "https://www.audiogon.com/bluebook/brands/castle-acoustics"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/yingtonggao/posts?page=5"}, {"label": "diyAudio: castle micro towers but not quite", "url": "https://www.diyaudio.com/community/threads/castle-micro-towers-but-not-quite.186017/page-2"}, {"label": "cashconverters.co.za: castle acoustics howard s3 floorstanding loudspeakers", "url": "https://www.cashconverters.co.za/product/castle-acoustics-howard-s3-floorstanding-loudspeakers/"}, {"label": "audio.com.pl: kolumny glosnikowe", "url": "https://audio.com.pl/testy/stereo/kolumny-glosnikowe/2377-howard-s3/2377/35616"}]
+sources: [{"label": "Audiogon: castle acoustics", "url": "https://www.audiogon.com/bluebook/brands/castle-acoustics"}, {"label": "diyAudio: castle micro towers but not quite", "url": "https://www.diyaudio.com/community/threads/castle-micro-towers-but-not-quite.186017/page-2"}, {"label": "audio.com.pl: kolumny glosnikowe", "url": "https://audio.com.pl/testy/stereo/kolumny-glosnikowe/2377-howard-s3/2377/35616"}, {"label": "Witchdoctor (New Zealand): Castle Howard S3 review (2013)", "url": "https://witchdoctor.co.nz/?p=10396"}, {"label": "6moons: Castle Howard S3 review", "url": "https://6moons.com/audioreviews/castle/4.html"}]
 image: {"src": "../../assets/photos/fade-castle-acoustics-howard-s3-1.webp", "alt": "An opening with a view of the works: veneer, dark edges, four screws, and an internal divider visible inside the rectangular port", "fit": "cover", "tone": "graphite", "credit": "audio.com.pl"}
 thumb: {"src": "../../assets/photos/fade-castle-acoustics-howard-s3-1.webp", "alt": "An opening with a view of the works: veneer, dark edges, four screws, and an internal divider visible inside the rectangular port", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
@@ -49,7 +50,7 @@ As an object, the S3 is restrained. Published dimensions differ by a centimetre 
 
 Eight veneers are offered: birch, cherry, light oak, dark oak, mahogany, maple, walnut and rosewood. The list reads like a furniture maker's, and reasonably so, since a loudspeaker of this shape will be looked at for years by people who are not listening to it. The spiked plinth has two duties. It steadies a tall, narrow form, and its upper surface forms the lower lip of the bass outlet.
 
-![Cloth on the front, cloth on the roof: the dark grille, set against medium-brown veneer and rounded black trim, shows that the top panel has work to do](../../assets/photos/fade-castle-acoustics-howard-s3-2.webp)
+![Cloth on the front, cloth on the roof: the dark grille, set against medium-brown veneer and rounded black trim, shows that the top panel has work to do](../../assets/photos/cut-castle-acoustics-howard-s3-2.webp)
 
 *Cloth on the front, cloth on the roof: the dark grille, set against medium-brown veneer and rounded black trim, shows that the top panel has work to do. Photo: audio.com.pl.*
 

@@ -14,15 +14,15 @@ summary: "Walk behind a GoldenEar Triton One and you will find something most pa
 date: "2026-08-11"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,999.98 / pair"
+price: "$4,999.98 / pair, US, 2014"
 priceUsd: 4999.98
 type: "Floorstanding Speaker"
 pros: ["More coherent than the Triton Two", "Powered bass eases the amplifier's work"]
 cons: ["Bright electronics can add a sheen", "Plain black cloth finish"]
 pull: "A bass amplifier in the rack stays under the owner's control and leaves the speaker to be a speaker."
-sources: [{"label": "goldenear.com: PRESSRELEASE GoldenEar TritonOne.R", "url": "https://www.goldenear.com/images/reviews/PRESS%20RELEASE_GoldenEar_Triton%20One.R.pdf"}, {"label": "goldenear.com: HIFI+118 TritonOneReview", "url": "https://www.goldenear.com/images/reviews/HIFI+118_Triton%20One%20Review.pdf"}, {"label": "Stereophile: goldenear technology triton one loudspeaker measurements", "url": "https://www.stereophile.com/content/goldenear-technology-triton-one-loudspeaker-measurements#romPbbAVIyB1Z6iF.97"}, {"label": "The Absolute Sound: goldenear triton one loudspeaker", "url": "https://www.theabsolutesound.com/articles/goldenear-triton-one-loudspeaker/"}, {"label": "The Absolute Sound: new goldenear triton oner shipping now", "url": "https://test.theabsolutesound.com/articles/new-goldenear-triton-oner-shipping-now/"}, {"label": "Audiogon: anyone have goldenear triton i speakers what amp driving them", "url": "https://forum.audiogon.com/discussions/anyone-have-goldenear-triton-i-speakers-what-amp-driving-them/post?highlight=goldenear%2Btechnology&postid=1526361#1526361"}, {"label": "Audiogon: goldenear technology triton one full range", "url": "https://www.audiogon.com/listings/lisa46ib-goldenear-technology-triton-one-full-range"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/goldenear-triton-1-1r-and-reference.6701/"}, {"label": "What's Best Forum: golden ear triton one", "url": "https://www.whatsbestforum.com/threads/golden-ear-triton-one.19120/#post-356114"}, {"label": "archive.org: Stereophile April 2015 USA djvu.txt", "url": "https://archive.org/stream/Stereophile_April_2015_USA/Stereophile_April_2015_USA_djvu.txt"}, {"label": "crutchfield.com: GoldenEar Triton One R", "url": "https://www.crutchfield.com/S-1Z3wKSgGDsY/p_317TRITN1R/GoldenEar-Triton-One-R.html?XVINQ=GLX&awkw=1297441234687&awat=pla&awnw=g&awcr=517857190243&awdv=c&awug=9024688&gclid=Cj0KCQiAmKiQBhClARIsAKtSj-kY0aZRVXAsdolWvejPeQm43p5FyveyWDxeqe8MMxkIkBmqmr9m7pQaAgnbEALw_wcB"}]
-image: {"src": "../../assets/photos/fade-goldenear-technology-triton-one-2.webp", "alt": "A later version of the Triton One: the cutaway cabinet exposes drivers, oval woofers and circuit boards, beside its matte black partner", "fit": "cover", "tone": "graphite", "credit": "GoldenEar Technology"}
-thumb: {"src": "../../assets/photos/fade-goldenear-technology-triton-one-2.webp", "alt": "A later version of the Triton One: the cutaway cabinet exposes drivers, oval woofers and circuit boards, beside its matte black partner", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "goldenear.com: PRESSRELEASE GoldenEar TritonOne.R", "url": "https://www.goldenear.com/images/reviews/PRESS%20RELEASE_GoldenEar_Triton%20One.R.pdf"}, {"label": "goldenear.com: HIFI+118 TritonOneReview", "url": "https://www.goldenear.com/images/reviews/HIFI+118_Triton%20One%20Review.pdf"}, {"label": "Stereophile: goldenear technology triton one loudspeaker measurements", "url": "https://www.stereophile.com/content/goldenear-technology-triton-one-loudspeaker-measurements"}, {"label": "The Absolute Sound: goldenear triton one loudspeaker", "url": "https://www.theabsolutesound.com/articles/goldenear-triton-one-loudspeaker/"}, {"label": "Audiogon: anyone have goldenear triton i speakers what amp driving them", "url": "https://forum.audiogon.com/discussions/anyone-have-goldenear-triton-i-speakers-what-amp-driving-them"}, {"label": "Audiogon: goldenear technology triton one full range", "url": "https://www.audiogon.com/listings/lisa46ib-goldenear-technology-triton-one-full-range"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/goldenear-triton-1-1r-and-reference.6701/"}, {"label": "What's Best Forum: golden ear triton one", "url": "https://www.whatsbestforum.com/threads/golden-ear-triton-one.19120/"}, {"label": "archive.org: Stereophile April 2015 USA djvu.txt", "url": "https://archive.org/stream/Stereophile_April_2015_USA/Stereophile_April_2015_USA_djvu.txt"}]
+image: {"src": "../../assets/photos/cut-goldenear-technology-triton-one-2.webp", "alt": "The later Triton One.R, cut away on the left to show its drivers, oval passive radiators and circuit boards, beside its matte black partner", "fit": "contain", "tone": "studio", "credit": "GoldenEar Technology"}
+thumb: {"src": "../../assets/photos/cut-goldenear-technology-triton-one-2.webp", "alt": "The later Triton One.R, cut away on the left to show its drivers, oval passive radiators and circuit boards, beside its matte black partner", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -54,9 +54,9 @@ At its center is GoldenEar's High-Velocity Folded Ribbon, a Heil-type tweeter wh
 
 The enclosure around them measures just 5.75 inches across the front, widening to 8 inches at the rear. It stands 54 inches tall and 16.625 inches deep. Non-parallel walls discourage the standing waves that build between facing surfaces, while the slender face leaves little baffle to either side of the drivers. The stated ambition was low coloration, with images that do not seem tethered to the box. Each speaker weighs 80 pounds, and a base 12.375 inches wide and 19.75 inches deep gives the slim column a broader footing.
 
-![A later version of the Triton One, with curved tops, dark grille panels and oval black plinths](../../assets/photos/fade-goldenear-technology-triton-one-3.webp)
+![The later Triton One.R, with curved tops, gloss side panels and oval black plinths](../../assets/photos/cut-goldenear-technology-triton-one-3.webp)
 
-*A later version of the Triton One, with curved tops, dark grille panels and oval black plinths. Photo: GoldenEar Technology.*
+*The successor, the Triton One.R of 2019, with gloss side panels in place of the original's cloth. Photo: GoldenEar Technology.*
 
 The original's dress is modest: a gloss piano black top, and black cloth everywhere else. Some find it plain, and it is hard to call them unreasonable. The cloth tells a visitor nothing about the ten diaphragms, driven and passive, moving behind it.
 
@@ -82,9 +82,9 @@ Members of Audio Science Review have been more skeptical. They pointed to measur
 
 For all that GoldenEar settles at the factory, one decision is left to the owner. The level control for the subwoofer section shares the rear panel with the speaker-level binding posts, LFE input and mains inlet. It is adjusted by hand. There is no remote.
 
-![The rear panel: speaker-level binding posts, subwoofer level knob, LFE input and mains inlet, above a curved base with four feet](../../assets/photos/fade-goldenear-technology-triton-one-1.webp)
+![The rear panel of a Triton One.R: speaker-level binding posts, subwoofer level knob, LFE input and mains inlet, above a curved base with four feet](../../assets/photos/cut-goldenear-technology-triton-one-1.webp)
 
-*The rear panel: speaker-level binding posts, subwoofer level knob, LFE input and mains inlet, above a curved base with four feet. Photo: GoldenEar Technology.*
+*The rear panel, here on the later Triton One.R: speaker-level binding posts, subwoofer level knob, LFE input and mains inlet. Photo: GoldenEar Technology.*
 
 Several forum members have noted that demonstration pairs often had the bass set too high, to the ruin of the speaker's cohesiveness. The temptation is easy to understand, since a shop floor rewards the model that sounds biggest. Yet every advantage of the 100Hz handover depends on the powered section arriving at the right level. With too much of it, a double bass swells on its lowest notes, a kick drum loses its clean stop, and the passive drivers seem to belong to a smaller, separate loudspeaker. The familiar fault of the badly set subwoofer has then been reproduced inside the tower, twice.
 
