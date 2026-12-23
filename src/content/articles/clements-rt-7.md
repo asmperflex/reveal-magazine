@@ -21,8 +21,8 @@ pros: ["Natural on voice and piano", "Thrilling on demanding organ music"]
 cons: ["Ribbon can flutter, and one owner hears it fall off above 15 kHz", "Dividers can work loose and buzz"]
 pull: "The bats are an agreeable detail."
 sources: [{"label": "Audio, January 1991: Bert Whyte on the Clements RT-7", "url": "https://gammaelectronics.xyz/audio_01-1991_behind-the-scene.html"}, {"label": "Audiogon: Clements Audio speakers", "url": "https://forum.audiogon.com/discussions/clements-audio-speakers"}, {"label": "AudioKarma: Clements speakers made in Canada", "url": "https://audiokarma.org/forums/threads/anyone-heard-of-clements-speakers-made-in-canada.97771/page-2"}, {"label": "What's Best Forum: a very large subwoofer", "url": "https://www.whatsbestforum.com/threads/8ft-long-sub-w-4-18-obsidian-si-drivers.11771/"}, {"label": "Audio Science Review: a driver to match a planar ribbon", "url": "https://www.audiosciencereview.com/forum/index.php?threads/midrange-driver-to-match-with-planar-ribbon-tweeter.11322/"}]
-image: {"src": "../../assets/photos/fade-clements-rt-7-ribbons.webp", "alt": "The upper halves of two black RT-7s without grilles: a tall narrow ribbon in a curved recess above an 8-inch cone", "fit": "cover", "tone": "graphite", "credit": "an eBay seller"}
-thumb: {"src": "../../assets/photos/fade-clements-rt-7-ribbons.webp", "alt": "The upper halves of two black RT-7s without grilles: a tall narrow ribbon in a curved recess above an 8-inch cone", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-clements-rt-7-pair.webp", "alt": "A pair of tall black RT-7s without grilles: a narrow ribbon in a curved recess, an 8-inch cone below it and an opening near the floor", "fit": "contain", "tone": "studio", "credit": "an eBay seller"}
+thumb: {"src": "../../assets/photos/cut-clements-rt-7-pair.webp", "alt": "A pair of tall black RT-7s without grilles: a narrow ribbon in a curved recess, an 8-inch cone below it and an opening near the floor", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -54,9 +54,9 @@ Some particulars are fixed. The RT-7 is a Canadian two-way floorstanding speaker
 
 The bass is loaded by what the maker called Compression Line Loading, which Whyte described as a cross between a transmission line and a horn. The woofer sits high in the cabinet, and the bass below 80 Hz leaves by a vent at the foot of the front panel. In a conventional line, the rear output of the woofer travels down a long internal path before any of it reaches the room. The design is credited with a first-order bass slope, which means a gentle fall of about 6 dB per octave. That sits a little awkwardly beside the sharp drop measured below 30 Hz. Perhaps the gentle slope governs the range above that point and gives way underneath it. The room may also have had a hand in the result.
 
-![A pair of tall black RT-7s without grilles on a patterned rug, each with a rectangular opening near the floor](../../assets/photos/fade-clements-rt-7-vents.webp)
+![Two RT-7s close up, each with a narrow pale ribbon behind a vertical divider](../../assets/photos/fade-clements-rt-7-ribbons.webp)
 
-*The slot near the floor is the mouth of the bass line; the woofer is at the other end. Photo: an eBay seller.*
+*The ribbon stands in its own curved recess, with a thin upright divider beside it. The bass leaves by a slot near the floor. Photo: an eBay seller.*
 
 The crossover is where certainty thins. A figure of 1575 Hz is quoted with admirable precision, but the network changed during production, and a buyer should know that the figure comes without a vintage attached. One version had tone controls; Whyte's had a three-position switch that lifted the treble by up to 2.5 dB. These are a sensible thing to offer when a ribbon and a cone must please in rooms of different character. They also mean that two such speakers, set differently, will neither measure nor sound the same.
 
