@@ -10,21 +10,22 @@ tier: "high"
 category: "amplification"
 product: "Goldmund Telos 1000"
 dek: "A heavy monoblock, particular about its mains supply, that keeps its best company within the family."
-summary: "The charges are these. Goldmund's Telos 1000 monoblock will not readily move house: according to one distributor, taking it from 110 V to 220 V means changing internal jumpers and ordering a new microchip controller from the manufacturer, at additional cost."
+summary: "A monoblock that dislikes moving house, prefers its own maker's preamplifier and covers several versions under one name. The Telos 1000 seen through its refusals, with $167,000 a pair quoted as retail for the 1000+."
 date: "2026-10-08"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$167,000 / pair, Telos 1000+, retail quoted by a dealer"
 type: "Monoblock Power Amplifier"
-pros: ["Authority within an all-Goldmund system", "Mechanical path planned for the heat"]
-cons: ["Lid scars easily", "Mains voltage needs checking before buying used"]
+pros: ["Authority with large loudspeakers in an all-Goldmund system", "A deliberate, controlled path for heat and vibration", "Very wide bandwidth on the original's data sheet"]
+cons: ["Changing mains voltage needs parts and a workshop", "Two listeners preferred to spend the money elsewhere", "Several versions share the name, so papers must be checked"]
 pull: "Heat has to leave by some route, at some controlled rate."
-sources: [{"label": "Audiogon: solid state goldmund telos 1000 monoblock amplifiers free shipping 220 250v 50", "url": "https://www.audiogon.com/listings/solid-state-goldmund-telos-1000-monoblock-amplifiers-free-shipping-220-250v-50-60hz-2016-11-16-amplifiers-680602"}, {"label": "What's Best Forum: goldmund telos amplifiers", "url": "https://www.whatsbestforum.com/threads/goldmund-telos-amplifiers.8201/#post-141406"}, {"label": "diyAudio: clone goldmund amplifier", "url": "https://www.diyaudio.com/community/threads/clone-goldmund-amplifier.185013/page-3"}, {"label": "Audiogon: high powered holographic amplifiers", "url": "https://forum.audiogon.com/discussions/high-powered-holographic-amplifiers/post?postid=1977729"}, {"label": "goldmund.co.kr", "url": "http://www.goldmund.co.kr/home/bbs/board.php?bo_table=news&wr_id=106&sca=REVIEW&page=2&ckattempt=1"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=7077"}]
-image: {"src": "../../assets/photos/fade-goldmund-telos-1000-1.webp", "alt": "White-cased monoblocks with black faces, raised on black feet and stands before a rack of silver and dark components: a pair with no interest in hiding", "fit": "cover", "tone": "graphite", "credit": "thienhaaudio.vn"}
-thumb: {"src": "../../assets/photos/fade-goldmund-telos-1000-1.webp", "alt": "White-cased monoblocks with black faces, raised on black feet and stands before a rack of silver and dark components: a pair with no interest in hiding", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Goldmund Korea: Telos 1000 NextGen in a demonstration system", "url": "http://www.goldmund.co.kr/home/bbs/board.php?bo_table=news&wr_id=106&sca=REVIEW&page=2&ckattempt=1"}, {"label": "U-Audio (Taiwan): Goldmund Telos 1000 news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=7077"}, {"label": "Canuck Audio Mart: dealer listing with the retail price of the Telos 1000+", "url": "https://www.canuckaudiomart.com/details/649675696-goldmund-telos-1000-mono-block-amplifiers-167000-retail/"}, {"label": "Audiogon: Telos 1000 NextGen listing with specifications, May 2020", "url": "https://www.audiogon.com/listings/1621913"}, {"label": "Audiogon: Telos 1000 listing with specifications, 2016", "url": "https://www.audiogon.com/listings/solid-state-goldmund-telos-1000-monoblock-amplifiers-free-shipping-220-250v-50-60hz-2016-11-16-amplifiers-680602"}, {"label": "What's Best Forum: Goldmund Telos amplifiers", "url": "https://www.whatsbestforum.com/threads/goldmund-telos-amplifiers.8201/"}, {"label": "diyAudio: inside the Goldmund circuits", "url": "https://www.diyaudio.com/community/threads/clone-goldmund-amplifier.185013/page-3"}, {"label": "Audiogon: high-powered amplifiers and imaging", "url": "https://forum.audiogon.com/discussions/high-powered-holographic-amplifiers"}]
+image: {"src": "../../assets/photos/fade-goldmund-telos-1000-pair.webp", "alt": "Two silver Goldmund monoblocks side by side, gold badges on top and Telos 1000+ on their black displays", "fit": "cover", "tone": "graphite", "credit": "brz-hifi-audio.com"}
+thumb: {"src": "../../assets/photos/fade-goldmund-telos-1000-pair.webp", "alt": "Two silver Goldmund monoblocks side by side, gold badges on top and Telos 1000+ on their black displays", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-The charges are these. Goldmund's Telos 1000 monoblock will not readily move house: according to one distributor, taking it from 110 V to 220 V means changing internal jumpers and ordering a new microchip controller from the manufacturer, at additional cost. It will not let its internal heatsink sit directly against its own case, but holds it off on teflon spacers. One forum contributor who admires it warns that it is best driven by Goldmund's own preamplifier, an awkward thing to hear about a power amplifier, a device whose usual social duty is to accept a signal from whoever offers one. In its original form it draws a listed 140 W while nominally standing by. Its top plates, because the amplifiers can be stacked, may reach the used market wearing the evidence. And it has left at least two listeners unpersuaded, one of them an owner who went elsewhere.
+The charges are these. Goldmund's Telos 1000 monoblock will not readily move house: according to one distributor, taking it from 110 V to 220 V means changing internal jumpers and ordering a new microchip controller from the manufacturer, at additional cost. It will not let its internal heatsink sit directly against its own case, but holds it off on teflon spacers. One forum contributor who admires it warns that it is best driven by Goldmund's own preamplifier, an awkward thing to hear about a power amplifier, a device whose usual social duty is to accept a signal from whoever offers one. In its original form it draws a listed 140 W while nominally standing by. Its top plates, because the amplifiers can be stacked, may reach the used market wearing the evidence. And it has left at least two listeners unpersuaded, one of them an owner who went elsewhere. It is meant for a buyer with very large loudspeakers and a budget to match: a dealer's listing for the 1000+ version quotes a retail price of $167,000 a pair.
 
 Is this arrogance?
 
@@ -38,7 +39,7 @@ Begin with voltage, the least glamorous count and the hardest to excuse. A power
 
 Then the electricity. The original listing states a maximum consumption of 2700 W and a standby figure of 140 W. The first is a ceiling and says little about an ordinary evening. The second is the one that accumulates. A pair left in standby all year at that rate would use roughly 2,450 kWh without reproducing a note. The NextGen's 220 W, quoted at one-eighth output into 8 Ω, describes an amplifier at work and should not be set against the older standby number.
 
-The marked top plates are a smaller matter, though revealing. Each enclosure measures about 440 mm wide and 270 to 280 mm high, with depth given as either 470 or 495 mm for the original and 490 mm for the NextGen. They can be stacked, and stacking leaves traces. Anyone buying second-hand should ask for photographs of the lids in raking light. They should also ask which version is on offer, because "Telos 1000" covers more than one machine, and the paperwork of one does not describe the other.
+The marked top plates are a smaller matter, though revealing. Each enclosure measures about 440 mm wide and 270 to 280 mm high, with depth given as either 470 or 495 mm for the original and 490 mm for the NextGen. They can be stacked, and stacking leaves traces. Anyone buying second-hand should ask for photographs of the lids in raking light. They should also ask which version is on offer, because "Telos 1000" covers more than one machine, and the paperwork of one does not describe the other. There is an original, a 1000+ and a NextGen. Used prices vary just as widely: a NextGen pair was offered at $40,000 in May 2020.
 
 So far the prosecution has a comfortable lead. An amplifier that is heavy, thirsty, territorial about mains voltage and prone to lid scars had better have reasons.
 
@@ -48,9 +49,9 @@ The most intriguing testimony comes from do-it-yourself builders, who have the u
 
 The two observations pull against each other. If the case is there to shed heat, why interpose teflon, a poor conductor of it, between the case and a heatsink? One participant put the risk bluntly: a heatsink that really were fully isolated could run hot enough to melt thermoplastics. That is a conditional warning about a thermal arrangement, not a report of a Telos 1000 doing any such thing. Still, it marks out the problem. Heat has to leave by some route, at some controlled rate. Teflon also insulates electrically, and a spacer may be earning its place on that account as much as the other.
 
-![The rear of a later version of the Telos 1000: horizontal fins beneath a dark top cover, with XLR, RCA, control, float-link, speaker and IEC mains connections](../../assets/photos/fade-goldmund-telos-1000-3.webp)
+![Rear of the NextGen version with vertical heat fins above a row of connectors](../../assets/photos/cut-goldmund-telos-1000-back.webp)
 
-*The rear of a later version of the Telos 1000: horizontal fins beneath a dark top cover, with XLR, RCA, control, float-link, speaker and IEC mains connections. Photo: Goldmund.*
+*The rear of the NextGen version: a wall of fins above the inputs, the speaker terminals and the mains socket. Photo: Goldmund.*
 
 <!-- cut -->
 
@@ -72,9 +73,9 @@ The NextGen makes its case elsewhere. It sits fourth in a series of seven amplif
 
 The supporting numbers are sober ones. Damping factor is 600 at 1 kHz into 8 Ω, equivalent to an output impedance of about 13 milliohms, low enough that speaker cable and crossover are likely to matter more than the amplifier in determining how firmly a woofer is held. THD+N is under 0.05% from 20 Hz to 20 kHz at 30 V RMS, roughly 112 W into 8 Ω. Output noise is below 3 μV across the same band, so any hiss from a sensitive tweeter should send suspicion upstream first. None of this proves a sound. It does describe an amplifier meant to stay composed when a large loudspeaker asks for current in a hurry, and I concede that the refusals begin to look less like temper.
 
-![Twin silver chassis with gold top badges, dark front plates and paired blue lights, standing side by side as monoblocks are meant to](../../assets/photos/fade-goldmund-telos-1000-2.webp)
+![Two white-cased Goldmund monoblocks with black display windows on low black stands in front of an equipment rack](../../assets/photos/fade-goldmund-telos-1000-stand.webp)
 
-*Twin silver chassis with gold top badges, dark front plates and paired blue lights, standing side by side as monoblocks are meant to. Photo: brz-hifi-audio.com.*
+*A pair on low stands at a dealer in Vietnam, with air around each case. Photo: thienhaaudio.vn.*
 
 ## Who should stay away
 

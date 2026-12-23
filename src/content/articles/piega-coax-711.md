@@ -10,22 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Piega Coax 711"
 dek: "A cabinet can be quiet while a room is loud."
-summary: "For a month, one listener tried to live with the Piega Coax 711 in a room of roughly 20 m², and for a month the bass had the better of it. That is long enough to shift the sofa, try each wall in turn and change one's mind more than once."
+summary: "A Swiss aluminium tower with a coaxial ribbon and four 22 cm cones, $25,000 a pair in 2017. Listeners agree about its voices and its force, and about how much room it needs to behave."
 date: "2026-10-06"
 updated: "2026-12-23"
 readMinutes: 8
-price: "¥3,080,000 / pair, Japan, silver"
+price: "$25,000 / pair, US, CES 2017"
+priceUsd: 25000
 type: "Floorstanding Speaker"
-pros: ["Weight and dynamic force", "Livelier with valves, smoother with solid state"]
-cons: ["Demanding of room and placement", "Has to stand well clear of the walls"]
+pros: ["Voices from a single coaxial ribbon source", "Weight and dynamic force", "Bass section works without a reflex port"]
+cons: ["Demanding of room and placement", "Low-power triodes need not apply", "Untamed in 20 m² after a month's loan"]
 pull: "Another heard more weight and greater dynamic force from the 711."
-sources: [{"label": "piega.ch: coax series", "url": "https://piega.ch/en/series/coax-series"}, {"label": "piega.ch: the coax gen2 series optimization process an interview with roger kessler", "url": "https://piega.ch/de/insights/the-coax-gen2-series-optimization-process-an-interview-with-roger-kessler"}, {"label": "piega.ch: der optimierungsprozess der coax gen2 serie ein interview mit roger kessler", "url": "https://piega.ch/insights/der-optimierungsprozess-der-coax-gen2-serie-ein-interview-mit-roger-kessler"}, {"label": "What's Best Forum: intro ribbon drivers", "url": "https://www.whatsbestforum.com/threads/intro-ribbon-drivers.492/page-3"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/12759"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/mountainsong/posts?page=5"}, {"label": "Hifisentralen (Norway): piegas venner", "url": "https://www.hifisentralen.no/forumet/threads/piegas-venner.31547/page-9#post-2673999"}, {"label": "piega.jp", "url": "https://piega.jp/products/coax/coax-711/#content"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=6244"}]
-image: {"src": "../../assets/photos/fade-piega-coax-711-1.webp", "alt": "Seen head on, the silver pair sets out its order plainly: grille panel above, four cones ranged beneath.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-piega-coax-711-1.webp", "alt": "Seen head on, the silver pair sets out its order plainly: grille panel above, four cones ranged beneath.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Piega: Coax series", "url": "https://piega.ch/en/series/coax-series"}, {"label": "Piega: interview with Roger Kessler on the second-generation Coax", "url": "https://piega.ch/de/insights/the-coax-gen2-series-optimization-process-an-interview-with-roger-kessler"}, {"label": "Piega Japan: Coax 711 data and price", "url": "https://piega.jp/products/coax/coax-711/"}, {"label": "Stereophile: Coax 711 at CES 2017, with US price", "url": "https://www.stereophile.com/content/piegas-new-loudspeaker"}, {"label": "Stereo (Germany): Coax 711 test, October 2017 (PDF)", "url": "https://piega.ch/wp-content/uploads/2018/09/Testbericht-Stereo-Magazin-10.2017-DE.pdf"}, {"label": "Audio HT (Korea): Coax 711 review, January 2018", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=6244"}, {"label": "What's Best Forum: ribbon drivers", "url": "https://www.whatsbestforum.com/threads/intro-ribbon-drivers.492/page-3"}, {"label": "Audiogon: an owner's system with the Coax 711 LTD", "url": "https://www.audiogon.com/systems/12759"}, {"label": "Hifisentralen (Norway): friends of Piega", "url": "https://www.hifisentralen.no/forumet/threads/piegas-venner.31547/page-9"}]
+image: {"src": "../../assets/photos/fade-piega-coax-711-ces.webp", "alt": "A silver Piega Coax 711 at a show: a ribbon panel above four black cones, with a valve amplifier on a stand to the right", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/fade-piega-coax-711-ces.webp", "alt": "A silver Piega Coax 711 at a show: a ribbon panel above four black cones, with a valve amplifier on a stand to the right", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
-For a month, one listener tried to live with the Piega Coax 711 in a room of roughly 20 m², and for a month the bass had the better of it. That is long enough to shift the sofa, try each wall in turn and change one's mind more than once. The loan ended with the low end still untamed.
+For a month, one listener tried to live with the Piega Coax 711 in a room of roughly 20 m², and for a month the bass had the better of it. That is long enough to shift the sofa, try each wall in turn and change one's mind more than once. The loan ended with the low end still untamed. This is a $25,000 pair, the US price at its introduction in January 2017, and Piega meant it for larger living rooms.
 
 Nothing about the design brief sounds so unruly. The designer describes this second-generation model in modest terms: bring the core of the loudspeaker into sharper relief and leave the concept alone. The coaxial ribbon stays, and with it the idea that a voice should arrive from one place. The work went into the structure around that idea: a stiffer cabinet, cleaner bass, more efficient drive units. But a larger enclosure and four 22 cm cones do more than extend the low frequencies. They also lay claim to floor area, amplifier power and patience.
 
@@ -57,11 +58,15 @@ The second half of that promise depends heavily on where the speaker is put. A c
 
 Piega's choice of metal invites comparison with Magico, and several listeners have made it, finding the Piega the more impressive of two similarly sized aluminium designs, and the less costly. One said it had "knocked out" the Magico in an early round. These are preferences formed under particular conditions, and neither cabinet has been measured by them. As to cost, the official Japanese price for a silver pair was ¥3,080,000, with black anodised and white painted finishes extra, while a Korean review dated January 2018 listed 28 to 29 million won and called the 711 another flagship of the Coax line. A bottom plate is optional.
 
+![A silver pair seen head on, ribbon panels above four black cones each](../../assets/photos/fade-piega-coax-711-store.webp)
+
+*Head on, the order is plain: the coaxial ribbon behind its grille, then two driven cones and two passive ones. Photo: audiog.com.*
+
 ## Ninety-Two Decibels, and Still It Asks
 
 On paper the electrical request is mild. Sensitivity is rated at 92 dB/W/m, nominal impedance at 4 Ω, and recommended amplifier power spans 20 to 250 W. The owner of a small valve amplifier might take the first and last of these as an invitation.
 
-The Korean reviewer declined to extend one. High sensitivity notwithstanding, the review warned, a low-power triode will not produce satisfying bass from this speaker, and ample power is wanted even when the volume is low. It also found the 711 somewhat selective about its partners. The data sheet is not contradicted by any of this. Sensitivity describes how loud one watt goes. It says little about how an amplifier copes with a 4 Ω nominal load while two driven cones are also setting two passive ones in motion.
+The Korean reviewer declined to extend one. (The US distributor, for its part, showed the speaker at CES with Air Tight valve amplification, and *Stereophile* found the result lovely in a fairly small space.) High sensitivity notwithstanding, the review warned, a low-power triode will not produce satisfying bass from this speaker, and ample power is wanted even when the volume is low. It also found the 711 somewhat selective about its partners. The data sheet is not contradicted by any of this. Sensitivity describes how loud one watt goes. It says little about how an amplifier copes with a 4 Ω nominal load while two driven cones are also setting two passive ones in motion.
 
 A professional review using two integrated amplifiers shows how far the character can turn. With a Gryphon Diablo 120, a 120 W design, and a Plinius Mauri CD player, the sound was smooth, slightly thick and detailed. With an EAR 8L6, a 50 W valve integrated built around EL34s, it became livelier and more incisive, and also less relaxed. That upsets the usual expectation, since here it was the valves that sharpened the outline and the larger amplifier that filled it in. The Gryphon's density might flatter a lean string recording. The EAR's bite would suit a plucked bass or a rim shot, at some cost in ease over a long evening. The speaker passed both characters through, which leaves the decision with its owner.
 
@@ -75,9 +80,9 @@ Distance from the walls comes first. One owner kept moving the pair further out 
 
 An owner of the 711 in LTD form, the preceding generation that remained on sale as its own series, found a more accommodating arrangement. The room measured 22 by 17 feet, or roughly 35 m². Edge NL Signature 1.1 monoblocks drove the speakers, fed by an Audio Analogue AADac and an Eversolo T8 streamer, with Furutech Reference III cables throughout the account and home-made diffuser panels on the wall behind. Of all those panels, the four directly behind the speakers made the greatest difference. After a good deal had been spent on electronics, something built by hand and set against the wall still had plenty to contribute.
 
-![Washed in blue and purple light, the twin silver towers still make their four-cone scale hard to overlook: a fair warning to measure the room first.](../../assets/photos/fade-piega-coax-711-2.webp)
+![Two silver Piega towers lit in blue and purple at a hotel show, with a rack of electronics between them](../../assets/photos/fade-piega-coax-711-show.webp)
 
-*Washed in blue and purple light, the twin silver towers still make their four-cone scale hard to overlook: a fair warning to measure the room first. Photo: hometheaterhifi.com.*
+*At a hotel show, well clear of the walls. Photo: hometheaterhifi.com.*
 
 Within the Piega family the answers divide again. One Norwegian listener comparing the 711 with the MLS 3 found the MLS 3 easier to tame in the bass, and faster and more responsive. Another heard more weight and greater dynamic force from the 711. A third found the MLS 3 the more dynamic of the two in their own room, and that closing qualification may be the part to keep.
 

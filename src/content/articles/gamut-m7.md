@@ -10,25 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "GamuT M7"
 dek: "A Danish floorstander praised for hanging together, in rooms that did not always help."
-summary: "The bass boomed, and people in the room knew why. At the Rocky Mountain Audio Fest, GamuT's M7 had been placed too close to the side walls, and several of those who heard it agreed that the setup was poor."
+summary: "A slim Danish three-way that several listeners rated close to far dearer rivals, once it stood in the right place. It cost $16,980 to $21,000 a pair in 2011 and wants space, current and patience."
 date: "2026-10-06"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$16,980–21,000 / pair, 2011"
+price: "$16,980 / pair, up to $21,000 by finish, US, 2011"
 priceUsd: 16980
 type: "Floorstanding Speaker"
-pros: ["Holds together across the range", "Voices keep their shape over a busy bass line"]
-cons: ["Less efficient than an alternative tweeter would allow", "Grille glue can fail in storage"]
+pros: ["Holds together from treble to bass", "Voices keep their shape over a busy bass line", "Manual teaches placement in useful detail"]
+cons: ["Impedance falls to 2.9 ohms where cellos and voices live", "Bass impact short of larger rivals", "Booms if placed close to side walls"]
 pull: "Voices should then keep their shape while the bass line is busy, and the preference for the M7 fits that picture."
-sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/comment/483044#comment-483044"}, {"label": "Audiogon: gamut vs tidal", "url": "https://forum.audiogon.com/discussions/gamut-vs-tidal"}, {"label": "Audiogon: full range gamut audio m inent m7 full range 2015 10 23 speakers 90045 los", "url": "https://www.audiogon.com/listings/full-range-gamut-audio-m-inent-m7-full-range-2015-10-23-speakers-90045-los-angeles-ca"}, {"label": "What's Best Forum: any one here ever had listening experience with trigon elektronik", "url": "https://www.whatsbestforum.com/threads/any-one-here-ever-had-listening-experience-with-trigon-elektronik.9343/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=132964&sid=3c3491288180367e4ffa6d931346ad51#p132964"}, {"label": "hifinesse.nl: GamuT M7 Dagogo", "url": "https://www.hifinesse.nl/new/wp-content/uploads/GamuT_M7_Dagogo.pdf"}, {"label": "hifi4all.dk: forum posts.asp", "url": "https://www.hifi4all.dk/forum/forum_posts.asp?TID=105352&PN=35"}]
-image: {"src": "../../assets/photos/fade-gamut-m7-1.webp", "alt": "The M7 pair in red: each slim cabinet presents one tweeter and three cone drivers, raised from a pale grey floor on metal feet.", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-gamut-m7-1.webp", "alt": "The M7 pair in red: each slim cabinet presents one tweeter and three cone drivers, raised from a pale grey floor on metal feet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: M'inenT M7 review by Ed Momkus, October 2011", "url": "https://www.dagogo.com/gamut-minent-m7-floorstanding-speaker-review/"}, {"label": "Dagogo review reprint (PDF)", "url": "https://www.hifinesse.nl/new/wp-content/uploads/GamuT_M7_Dagogo.pdf"}, {"label": "hifitest.de: GamuT M'inenT M7 technical data", "url": "https://www.hifitest.de/test/ausstattungsliste/lautsprecher-stereo/gamut-the-minent-m7-18973"}, {"label": "Hi-Fi News: the smaller M'inenT M5, October 2014", "url": "https://www.hifinews.com/content/gamut-minent-m5-%C2%A38460"}, {"label": "Audiogon: GamuT against Tidal", "url": "https://forum.audiogon.com/discussions/gamut-vs-tidal"}, {"label": "Audiogon: M7 listing, 2015", "url": "https://www.audiogon.com/listings/full-range-gamut-audio-m-inent-m7-full-range-2015-10-23-speakers-90045-los-angeles-ca"}, {"label": "What's Best Forum: an M7 owner's amplifiers", "url": "https://www.whatsbestforum.com/threads/any-one-here-ever-had-listening-experience-with-trigon-elektronik.9343/"}, {"label": "Aktives Hören (Germany): forum thread", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=132964"}, {"label": "HiFi4all (Denmark): forum thread on GamuT", "url": "https://www.hifi4all.dk/forum/forum_posts.asp?TID=105352&PN=35"}]
+image: {"src": "../../assets/photos/cut-gamut-m7-red.webp", "alt": "A pair of GamuT M7 speakers in dark red: slim cabinets with a midrange driver, a tweeter and two woofers in a vertical line", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-gamut-m7-red.webp", "alt": "A pair of GamuT M7 speakers in dark red: slim cabinets with a midrange driver, a tweeter and two woofers in a vertical line", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 The bass boomed, and people in the room knew why. At the Rocky Mountain Audio Fest, GamuT's M7 had been placed too close to the side walls, and several of those who heard it agreed that the setup was poor. Some went further: given a proper position, they felt, this Danish floorstander would have run the far more expensive Tidal close. It is an odd sort of compliment, praise for a performance nobody in that room had been given.
 
-The M7 invites such arguments. Its cabinet stands 1,280 millimetres tall and only 226 wide, yet runs 642 deep, offering the listener a slim face and the floor plan a long flank. GamuT wanted a full-range loudspeaker that could pass from treble to bass without an audible join, set a deep, wide stage, and draw no attention to its own enclosures, at a price that looked sensible beside dearer rivals. Everything on that list depends on where the thing is stood.
+The M7 invites such arguments. Its cabinet stands 1,280 millimetres tall and only 226 wide, yet runs 642 deep, offering the listener a slim face and the floor plan a long flank. GamuT wanted a full-range loudspeaker that could pass from treble to bass without an audible join, set a deep, wide stage, and draw no attention to its own enclosures, at a price that looked sensible beside dearer rivals. Everything on that list depends on where the thing is stood. It was priced from $16,980 a pair in 2011, for the listener who wanted most of a flagship's range and had the floor to give it.
 
 ## A Line Too Dear to Keep
 
@@ -38,7 +38,7 @@ The S series later took the M's place. One forum contributor's explanation was t
 
 Within the family, the M7 was the one praised for hanging together. A listener who had heard it and the M5 preferred the M7 on exactly that ground. The contrast with GamuT's L series was sharper. Forum members called the L models critical and revealing, and thought the L5 potentially difficult to tame in a poor room; the M range, and the M7 especially, struck them as much more coherent, and more inclined to serve the music than to audit it.
 
-The topology offers a plausible reason. A 2.5-way design such as the M5 asks its drivers to share duties across overlapping regions, whereas the M7 gives bass, middle and treble to separate specialists. Three-way working guarantees nothing, since each added handover is another place to go wrong. It does free the midrange driver from the long excursions of low bass. Voices should then keep their shape while the bass line is busy, and the preference for the M7 fits that picture.
+The topology offers a plausible reason. A 2.5-way design such as the M5, which *Hi-Fi News* reviewed at £8,460 in 2014, asks its drivers to share duties across overlapping regions, whereas the M7 gives bass, middle and treble to separate specialists. Three-way working guarantees nothing, since each added handover is another place to go wrong. It does free the midrange driver from the long excursions of low bass. Voices should then keep their shape while the bass line is busy, and the preference for the M7 fits that picture.
 
 <!-- cut -->
 
@@ -56,7 +56,7 @@ Timbre was certainly what won over one admirer, who found GamuT's Scan-Speak dri
 
 The electrical load deserves attention too. Nominal impedance is 4 ohms, falling to a minimum of 2.9 ohms at 250 Hz, precisely the lower crossover point and a region where cellos, left-hand piano and male voices put plenty of energy. An amplifier must be comfortable delivering current there. GamuT recommends at least 120 watts and at most 600, both into 4 ohms. It also prescribes 200 hours of running in, long enough that opinions formed on a new pair ought to be held loosely.
 
-Buyers matching an amplifier should be wary of one published source. Dagogo's specification list gives sensitivity as "0.05 dB/25 ms" and weight as "0.5 kg," both evident misprints, and reduces frequency response to a bare "50Hz." Ask the seller for the original manual before relying on any of the three.
+Buyers matching an amplifier should be wary of one published source. *Dagogo*'s specification list gives sensitivity as "0.05 dB/25 ms" and weight as "0.5 kg," both evident misprints. The German site hifitest.de lists more plausible figures: 90 dB for 2.83 volts, 29 Hz to 50 kHz and 42 kg for each cabinet. Into a 4-ohm load, 2.83 volts is two watts, so the figure is nearer 87 dB for one.
 
 ## The Manual as Instrument
 

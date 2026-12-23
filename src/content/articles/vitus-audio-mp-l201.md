@@ -10,19 +10,19 @@ tier: "high"
 category: "amplification"
 product: "Vitus Audio MP-L201"
 dek: "A preamplifier so composed that listeners disagree about whether it is moved."
-summary: "Ask the Vitus Audio MP-L201 for a different volume and it hesitates. The level dips, briefly and slightly, before settling where it was told to go, and the manual concedes that this takes some getting used to."
+summary: "A $70,000 Danish preamplifier in two cases, with fourteen sealed gain modules and a relay volume control that pauses between steps. Listeners agree about its order and disagree about its pulse."
 date: "2026-10-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$70,000 / Mk.II"
+price: "$70,000 / Mk.II, US, AXPONA 2023"
 priceUsd: 70000
 type: "Preamplifier"
-pros: ["Firm placement and texture of images", "No global feedback"]
-cons: ["Some doubt its involvement", "Setup errors can damage equipment"]
+pros: ["Images with texture and solidity", "Very low noise, no global feedback", "Input sensitivity can be matched source by source"]
+cons: ["Some listeners find it slow or less involving", "Volume dips briefly at each step", "Powering down out of order can cause damage"]
 pull: "An instrument can be firmly placed and convincingly textured and still leave its audience admiring the placement."
-sources: [{"label": "vitusaudio.com", "url": "https://www.vitusaudio.com/download/7558/?tmstv=1759642394"}, {"label": "Stereophile: estelon and vitus audio lead way million dollar system", "url": "https://stereophile.com/content/estelon-and-vitus-audio-lead-way-million-dollar-system"}, {"label": "Secrets of Home Theater and High Fidelity: axpona 2023 show coverage", "url": "https://hometheaterhifi.com/latest-reviews/show-report/axpona-2023-show-coverage/"}, {"label": "What's Best Forum: gbel high end wadax high end vienna 2026", "url": "https://www.whatsbestforum.com/threads/g%C3%B6bel-high-end-wadax-high-end-vienna-2026.42575/#post-1137884"}, {"label": "Audiogon: preamp for d agostino progression power", "url": "https://forum.audiogon.com/discussions/preamp-for-d-agostino-progression-power?sort_order=desc"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/magico.66482/page-17#post-1773037"}, {"label": "Audiogon", "url": "https://www.audiogon.com/sitemaps/sitemap1_2/3.xml"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=12624"}, {"label": "soundofstrings.com.hk", "url": "https://www.soundofstrings.com.hk/image/data/pdf/VITUS%20AUDIO%2BWILSON%20BENESCH.pdf"}]
-image: {"src": "../../assets/photos/fade-vitus-audio-mp-l201-1.webp", "alt": "A later version of the MP-L201 in silver: two chassis stacked on metal feet, with black display panels and round front buttons.", "fit": "cover", "tone": "graphite", "credit": "classaaudio.com.au"}
-thumb: {"src": "../../assets/photos/fade-vitus-audio-mp-l201-1.webp", "alt": "A later version of the MP-L201 in silver: two chassis stacked on metal feet, with black display panels and round front buttons.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Vitus Audio: MP-L201 Mk.II owner's manual", "url": "https://www.vitusaudio.com/download/7558/?tmstv=1759642394"}, {"label": "Vitus Audio: MP-L201 Mk.II information sheet (PDF)", "url": "https://avcomfort.ru/uploads/instructions/audio/139069/MP-L201_Mk.II_Information_Sheet.pdf"}, {"label": "Mono and Stereo: MP-L201 Mk.II, January 2026", "url": "https://www.monoandstereo.com/?p=75212"}, {"label": "Stereophile: Estelon and Vitus at AXPONA 2023, with prices", "url": "https://www.stereophile.com/content/estelon-and-vitus-audio-lead-way-million-dollar-system"}, {"label": "Secrets of Home Theater and High Fidelity: AXPONA 2023", "url": "https://hometheaterhifi.com/latest-reviews/show-report/axpona-2023-show-coverage/"}, {"label": "What's Best Forum: Göbel and Wadax at High End Vienna 2026", "url": "https://www.whatsbestforum.com/threads/g%C3%B6bel-high-end-wadax-high-end-vienna-2026.42575/"}, {"label": "Audiogon: a preamplifier for D'Agostino Progression", "url": "https://forum.audiogon.com/discussions/preamp-for-d-agostino-progression-power"}, {"label": "Hifisentralen (Norway): Magico owners", "url": "https://www.hifisentralen.no/forumet/threads/magico.66482/page-17"}, {"label": "U-Audio (Taiwan): Vitus Masterpiece news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=12624"}, {"label": "Sound of Strings (Hong Kong): Vitus and Wilson Benesch (PDF)", "url": "https://www.soundofstrings.com.hk/image/data/pdf/VITUS%20AUDIO%2BWILSON%20BENESCH.pdf"}]
+image: {"src": "../../assets/photos/fade-vitus-mp-l201-silver.webp", "alt": "The Vitus MP-L201 in silver: two chassis stacked on metal feet, each split by a black central panel", "fit": "cover", "tone": "graphite", "credit": "classaaudio.com.au"}
+thumb: {"src": "../../assets/photos/fade-vitus-mp-l201-silver.webp", "alt": "The Vitus MP-L201 in silver: two chassis stacked on metal feet, each split by a black central panel", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -30,7 +30,7 @@ Ask the Vitus Audio MP-L201 for a different volume and it hesitates. The level d
 
 A watchmaker would recognise the instinct: never let the train run free between one state and the next. The same caution governs what lies behind the control. Each channel contains seven differential gain modules, every one housed in a metal shielding box filled with damping material, cased like a movement against vibration and changes of temperature.
 
-All this regulation buys order. What it might cost in liveliness is a question on which experienced listeners do not agree.
+All this regulation buys order. What it might cost in liveliness is a question on which experienced listeners do not agree. At $70,000, the US price of the Mk.II in 2023, it is a question for the owner of a first-rate system who has decided that the preamplifier is the last weak link.
 
 ## The Case and the Movement
 
@@ -44,9 +44,9 @@ This is the top linestage of the Masterpiece Series, which Vitus places above it
 
 The styling suits the engineering. These are plain slabs on metal feet, with dark display panels and round buttons, the two levels repeating one another like the plates of a movement. Nothing on the fascia hints at speed or drama. The form proposes steadiness, and it is fair to ask whether the sound does the same.
 
-![The case back in orange: XLR and RCA sockets on a later version of the MP-L201, resting above its black power supply.](../../assets/photos/fade-vitus-audio-mp-l201-2.webp)
+![The rear of an orange MP-L201: two rows of XLR and RCA sockets above a separate power supply with a mains inlet](../../assets/photos/fade-vitus-mp-l201-back.webp)
 
-*The case back in orange: XLR and RCA sockets on a later version of the MP-L201, resting above its black power supply. Photo: scottwalkeraudio.com.*
+*The rear of the Mk.II in orange, with its power supply below. Photo: scottwalkeraudio.com.*
 
 <!-- cut -->
 
@@ -62,15 +62,15 @@ Daily handling is more accommodating. There are three XLR inputs and two RCA, tw
 
 The rechargeable RC-010 remote operates the unit, and a USB service port allows firmware updates. Less expected is an active crossover network for use with subwoofers or in bi-amplified systems. It widens the preamplifier's role from gatekeeper to organiser, though Vitus's published specification gives neither filter frequencies nor slopes, and anyone planning a system around the feature should ask for both first. Mains voltage can be configured for 100, 115, 230 or 240 V.
 
-![Movement and mainspring: a later version of the MP-L201 in orange on silver feet, with rows of RCA and XLR jacks above and the supply's IEC inlet and XLR connectors below.](../../assets/photos/fade-vitus-audio-mp-l201-3.webp)
+![Two racks of Vitus electronics and a turntable in a dark show room, with a lit battery supply between them](../../assets/photos/fade-vitus-mp-l201-axpona.webp)
 
-*Movement and mainspring: a later version of the MP-L201 in orange on silver feet, with rows of RCA and XLR jacks above and the supply's IEC inlet and XLR connectors below. Photo: avitech.at.*
+*The Vitus racks at AXPONA in 2023, where the Mk.II preamplifier was playing. Photo: Michael Trei, Stereophile.*
 
 ## Regulated or Merely Slow
 
 The circuit is fully balanced from input to output and fully discrete, and the design is described as using no global negative feedback. The published figures are a signal-to-noise ratio above 110 dB at 1 kHz, THD+N below 0.01 per cent and a bandwidth reaching 800 kHz. Vitus states its goal as a super-neutral, detailed and dynamic presentation that keeps its musical nerve, with silence, a wide and deep stage, and no frequency band pushed forward.
 
-One number deserves a telephone call. The official table gives the output impedance as 800 Ω for both XLR and RCA; a second account says 80 Ω. The tenfold gap has practical consequences. Into a power amplifier with a 10 kΩ input, the higher figure would cost roughly 0.7 dB of level and the lower one less than 0.1 dB, and a high source impedance is also less forgiving of long, capacitive cables. The MP-L201's own input impedance is 10 kΩ, which a source with a weak or high-impedance output stage may not enjoy.
+One pair of numbers bears on matching. The owner's manual and the information sheet for the Mk.II both give an output impedance of 80 Ω, on XLR and RCA alike. Into a power amplifier with a 10 kΩ input that costs less than 0.1 dB of level, and it should make long cables no great worry. The MP-L201's own input impedance is 10 kΩ, which a source with a weak or high-impedance output stage may not enjoy.
 
 Neutrality, then, is the stated intention. The dispute is over what some listeners hear in its place. One has called Vitus preamplifiers very slow, preferring Soulution, CH Precision and Audionet for speed and transparency; the remark concerns the marque's preamps at large. Another passes on the view that Vitus electronics can be late to the start of a note, and cites Roy Gregory's preference for the quickness of CH Precision over Vitus on Göbel loudspeakers. A third, who did hear the MP-L201, found it very deep and three-dimensional but short of high-frequency energy for their taste.
 
@@ -92,6 +92,6 @@ Outside the family the evidence is thinner and more varied. The Boulder 2060 pai
 
 An all-Vitus chain offers one design philosophy from end to end. A mixed chain offers the chance to borrow pace or colour from another house. The sensible buyer will want to hear the preamplifier with the amplifier it is destined to feed, at familiar levels, with recordings whose percussion and upper registers are well known to them. Bring a close-miked drum kit for the question of speed, massed strings for the question of treble, and a singer you love for the question that the Wavac comparison raised.
 
-The price justifies the trouble. US show pricing for the Mk.II has been quoted at $70,000, and a figure of €72,000 has also circulated for the MP-L201. That sum buys two heavy aluminium cases, a supply that outweighs the circuit it serves, fourteen boxed gain modules across two channels, generous input matching and a set of habits that must be learned. It does not buy a settled verdict on the machine's temperament.
+The price justifies the trouble. Beside the $70,000 quoted at the American show, a figure of €72,000 has also circulated for the MP-L201. That sum buys two heavy aluminium cases, a supply that outweighs the circuit it serves, fourteen boxed gain modules across two channels, generous input matching and a set of habits that must be learned. It does not buy a settled verdict on the machine's temperament.
 
 So raise the level by a step. One resistor joins before another departs, the music recedes for an instant, and it returns at its new position. A continuous control would have hidden the transition; this one lets it show. Some will hear a mechanism taking proper care, others a mechanism making them wait, and whichever answer comes first may tell you a good deal about how you will hear the rest.

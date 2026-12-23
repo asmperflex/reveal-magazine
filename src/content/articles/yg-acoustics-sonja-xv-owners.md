@@ -10,29 +10,29 @@ tier: "ultra"
 category: "loudspeakers"
 product: "YG Acoustics Sonja XV"
 dek: "Four towers and ten drivers a side, in pursuit of effortlessness."
-summary: "With the woofers in a separate cabinet, where is the trim? Search the connections on the Sonja XV's woofer tower and you will find colour-coded binding posts and a supplied jumper."
+summary: "Four aluminium towers, ten drivers a side and no control for the bass. At $265,900 in 2017 the Sonja XV asks its owner to tune the low notes by moving 210 kg columns, and most who heard it thought it worth the lifting."
 date: "2026-10-07"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$265,900 / system"
+price: "$265,900 / system, US, 2017"
 priceUsd: 265900
 type: "Floorstanding Speaker"
-pros: ["Effortless scale from four towers", "An upgrade path for owners of the Sonja"]
-cons: ["No controls to adjust the bass to the room", "Needs space and very capable amplifiers"]
+pros: ["Effortless scale and well-defined bass, said The Absolute Sound", "Fully passive, with one to three amplifiers a side", "An upgrade path for owners of the Sonja"]
+cons: ["No controls to fit the bass to the room", "Highs a little recessed at one show, for Stereophile", "Needs a large room and very capable amplifiers"]
 pull: "At 65Hz it sits almost exactly on the open C string of a cello."
-sources: [{"label": "yg-acoustics.com", "url": "https://www.yg-acoustics.com/reviews/page/5/"}, {"label": "yg-acoustics.com: HIFI 142 Awards YGAcoustics HR", "url": "https://www.yg-acoustics.com/wp-content/uploads/2018/09/HIFI-142-Awards_YGAcoustics_HR.pdf"}, {"label": "The Absolute Sound: yg acoustics sonja xv", "url": "https://test.theabsolutesound.com/articles/yg-acoustics-sonja-xv/"}, {"label": "The Absolute Sound: yg acoustics sonja xv multi cabinet loudspeaker system", "url": "https://www.theabsolutesound.com/articles/yg-acoustics-sonja-xv-multi-cabinet-loudspeaker-system/"}, {"label": "Stereophile: sonja xv loudspeakers yg acoustics", "url": "https://stereophile.com/content/sonja-xv-loudspeakers-yg-acoustics"}, {"label": "What's Best Forum: yg acoustics announces sonja xv loudspeaker", "url": "https://www.whatsbestforum.com/threads/yg-acoustics-announces-sonja-xv-loudspeaker.21154/page-2#post-405947"}, {"label": "Audiogon", "url": "https://www.audiogon.com/listings?hk_only=false&include_out_of_stock=false&ip_country=HK&items_per_page=200&location_filter_radius=25&no_listing_types_auctions=false&no_listing_types_classifieds=false&order_by=current_price+DESC&page=1"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/discussions/y-no-yg/post?postid=1552352"}, {"label": "Steve Hoffman Music Forums: best speaker youve ever heard", "url": "https://forums.stevehoffman.tv/threads/best-speaker-youve-ever-heard.820294/#navigation"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=4750"}, {"label": "iavlife.com", "url": "https://iavlife.com/58648.html"}]
-image: {"src": "../../assets/photos/fade-yg-acoustics-sonja-xv-owners-1.webp", "alt": "A later version of the Sonja XV in gloss black, its metal-cone drivers and dome tweeter visible against a grey background.", "fit": "cover", "tone": "graphite", "credit": "almaaudio.com"}
-thumb: {"src": "../../assets/photos/fade-yg-acoustics-sonja-xv-owners-1.webp", "alt": "A later version of the Sonja XV in gloss black, its metal-cone drivers and dome tweeter visible against a grey background.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "YG Acoustics: press reviews", "url": "https://www.yg-acoustics.com/reviews/page/5/"}, {"label": "Hi-Fi+: awards issue 142, YG Acoustics (PDF)", "url": "https://www.yg-acoustics.com/wp-content/uploads/2018/09/HIFI-142-Awards_YGAcoustics_HR.pdf"}, {"label": "The Absolute Sound: Sonja XV review by Greg Weaver", "url": "https://www.theabsolutesound.com/articles/yg-acoustics-sonja-xv-multi-cabinet-loudspeaker-system/"}, {"label": "Stereophile: Sonja XV at CES 2017, by Jason Victor Serinus", "url": "https://www.stereophile.com/content/sonja-xv-loudspeakers-yg-acoustics"}, {"label": "What's Best Forum: YG Acoustics announces the Sonja XV", "url": "https://www.whatsbestforum.com/threads/yg-acoustics-announces-sonja-xv-loudspeaker.21154/page-2"}, {"label": "Audiogon: Y no YG?", "url": "https://forum.audiogon.com/discussions/y-no-yg"}, {"label": "Steve Hoffman Music Forums: best speaker you have ever heard", "url": "https://forums.stevehoffman.tv/threads/best-speaker-youve-ever-heard.820294/"}, {"label": "U-Audio (Taiwan): Sonja XV demonstration", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=4750"}, {"label": "iavlife (China): Sonja XV at a show", "url": "https://iavlife.com/58648.html"}]
+image: {"src": "../../assets/photos/fade-yg-sonja-xv-room.webp", "alt": "A dedicated listening room with four black Sonja XV towers, two on each side of a patterned red carpet", "fit": "cover", "tone": "graphite", "credit": "theaudiobeat.com"}
+thumb: {"src": "../../assets/photos/fade-yg-sonja-xv-room.webp", "alt": "A dedicated listening room with four black Sonja XV towers, two on each side of a patterned red carpet", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 With the woofers in a separate cabinet, where is the trim? Search the connections on the Sonja XV's woofer tower and you will find colour-coded binding posts and a supplied jumper. There is no level control, no crossover selector and no equaliser: nothing that would let an owner tell the bass column that the room has a problem at one end. A separate bass cabinet ordinarily invites exactly that conversation. YG Acoustics has declined it on principle, and offers another means of adjustment. You tune the low frequencies by moving the tower.
 
-The tower weighs 210kg. That is unpackaged. There are two of them, and the main towers weigh the same.
+The tower weighs 210kg. That is unpackaged. There are two of them, and the main towers weigh the same. The system was priced at $265,900 when it was introduced in 2017, for the owner of a large room who wants orchestral scale and has amplifiers to match.
 
 ## The Adjustment Weighs 210 Kilograms
 
-The Sonja XV arrived in 2017 to mark fifteen years of YG Acoustics, founded in 2002. It sits above the Sonja 1.3, costs $265,900 per system, and offers existing Sonja owners an upgrade path. Each channel has a main tower and a companion woofer tower, all four cabinets measuring 179cm high, 43cm wide and 72cm deep. Crated, the set comes to 1.3 tonnes.
+The Sonja XV arrived in 2017 to mark fifteen years of YG Acoustics, founded in 2002. It sits above the Sonja 1.3 and offers existing Sonja owners an upgrade path. Each channel has a main tower and a companion woofer tower, all four cabinets measuring 179cm high, 43cm wide and 72cm deep. Crated, the set comes to 1.3 tonnes.
 
 The main tower carries a midrange-tweeter-midrange module, a three-driver mid-bass module and a bass module. Its companion holds three stacked woofer modules and no crossover parts at all, because every filter component lives next door. What reaches the second column through the jumper has already been divided.
 
@@ -56,15 +56,19 @@ The midrange, mid-bass and woofer units are YG's BilletCore type, milled from so
 
 <!-- cut -->
 
+![A black Sonja XV main tower and woofer tower against a plain ground](../../assets/photos/melt-yg-sonja-xv-pair.webp)
+
+*The two cabinets of one channel, seen together. Photo: almaaudio.com.*
+
 The upper crossover points are 1.75kHz and 337Hz. In musical terms, the handover from mid-bass to midrange comes a few notes above middle C, so a baritone spends most of his evening on one side of it and a soprano most of hers on the other. A cello crosses it in the course of a single melody. If the two sets of drivers disagree in tone or timing, that is the instrument that will tell on them.
 
 This is the case for DualCoherent, the YG software used to optimise the network for frequency response and phase together. The manufacturer claims ±1dB through the audible band, extension from below 20Hz to above 40kHz, and relative phase within ±5° throughout the overlap. Some published figures give the range more conservatively as 20Hz to 40kHz. If the phase claim holds in the room, that cello should climb from its lower strings to its upper ones without appearing to change chairs.
 
 The parts are chosen with similar attention. Mundorf capacitors and resistors sit on fibreglass boards with thick copper. The midrange and tweeter use ToroAir inductors, which are toroidal, air-cored and CNC-wound. The bass gets ViseCoil inductors, also CNC-wound and then encased in milled metal, for which YG claims 24% lower residual loss and 60% better linearity. A bass inductor carries large currents, and its resistance and behaviour under load bear directly on the woofers it feeds. It is a reasonable place to spend machining time.
 
-![Two black Sonja XV towers on an orange patterned rug, their multiple drivers facing forward, with grey amplifiers standing between them.](../../assets/photos/fade-yg-acoustics-sonja-xv-owners-2.webp)
+![A Sonja XV main tower with seven visible drivers beside its companion woofer tower with three, at a show](../../assets/photos/fade-yg-sonja-xv-ces.webp)
 
-*Two black Sonja XV towers on an orange patterned rug, their multiple drivers facing forward, with grey amplifiers standing between them. Photo: theaudiobeat.com.*
+*One channel at CES in January 2017: the main tower at the left, its woofer tower at the right. Photo: Stereophile.*
 
 Now the amplifier's view. Sensitivity is 88dB at 2.83V and one metre, anechoic, into half space. Nominal impedance is 4 ohms and the minimum is 3.5. Into 4 ohms, 2.83V represents two watts, a detail worth remembering when comparing figures quoted per watt, as at least one listing quotes this one. YG states that the XV is an easier load than the Sonja 1.3, with 8 ohms in the bass and mid-bass. Easier is a relative term.
 
@@ -94,9 +98,9 @@ The most persistent objection concerns the missing knob. Separate bass columns, 
 
 Another contributor observes that the XV is closer in concept to the MM7, a complete system with two towers per side, than to a pair of main speakers with subwoofers added. The distinction matters. A subwoofer is expected to adapt to speakers its designer has never met, whereas the XV's woofer tower was conceived alongside its partner, their relative level and filtering settled before the crates were nailed shut. What remains unsettled is the room. The objection therefore survives the distinction, and YG's reply is unchanged: move the tower.
 
-![Tall, tapered cabinets in a silver-white finish: a tweeter and six drivers visible at left, two large woofers at right.](../../assets/photos/fade-yg-acoustics-sonja-xv-owners-3.webp)
+![Silver version with six drivers in the main tower and two large woofers in the second tower](../../assets/photos/melt-yg-sonja-xv-junior.webp)
 
-*Tall, tapered cabinets in a silver-white finish: a tweeter and six drivers visible at left, two large woofers at right. Photo: almaaudio.com.*
+*The shorter XV Junior has two woofers in its second tower and none in the first. Photo: almaaudio.com.*
 
 A broader complaint is harder to answer with a trolley. One poster asked whether YG loudspeakers were "too much lab, not enough listening." Another said they lacked soul, and a dealer disputed it. Yet another preferred YG's "modern" sound for the timbre of acoustic instruments, ahead of other technically ambitious designs from Magico and Raidho. The same quality may lie behind both responses. A cabinet that adds little of its own will not lend a cello extra wood, and some listeners will miss it. A phase specification can say when energy arrives. It cannot say whether anyone will care for the cello.
 
