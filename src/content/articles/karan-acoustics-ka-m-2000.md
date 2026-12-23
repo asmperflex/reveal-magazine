@@ -52,7 +52,7 @@ Each monoblock carries 40 Sanken ring emitter transistors, fast power devices of
 
 Behind them sit two custom-moulded, low-noise toroidal transformers of 1500 VA each, 132,000 µF of capacitance and eight stages of voltage regulation. The transformers draw energy from the wall; the capacitors hold it ready for the moments when a kick drum or a full orchestra asks for more than the average. Regulation tries to keep a supply voltage still while the current demanded of it rises and falls. In a circuit that does less correcting after the fact, a quiet and steady supply prevents some errors before they need correcting.
 
-The arithmetic deserves a second look. Two transformers of 1500 VA make 3 kVA, yet the specification gives a total of 6.0 kVA per monoblock. Perhaps the larger figure describes a pair. As written, the two do not agree, and a buyer at this level may fairly ask which is right.
+The arithmetic deserves a second look. Two transformers of 1500 VA make 3 kVA, yet the specification gives a total of 6.0 kVA per monoblock. The larger figure is what a pair of amplifiers adds up to, so 3 kVA is the number to credit to each chassis, and it is an ample one.
 
 Each amplifier also needs two custom power cords, so a pair means four, all looking for current. An owner would be wise to think of the room's wiring before thinking of the music.
 

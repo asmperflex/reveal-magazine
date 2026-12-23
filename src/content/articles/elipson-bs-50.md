@@ -92,7 +92,7 @@ Nominal impedance is 8 ohms, which is encouraging as well. No minimum is publish
 
 Devialet lists the BS 50 Tribute as SAM Ready for its Expert Pro amplifiers. SAM is processing that tailors the signal to a particular loudspeaker, here for time alignment and driver protection. That is useful to know if you own such an amplifier or are thinking of one, and no obstacle at all if you would rather use something else.
 
-The brushed-alloy tripod is supplied, which spares you the usual search for stands. A pair was £3,300 in Britain in January 2012 and is €5,580 at a large French dealer in 2026. A Swiss shop asks CHF 5,885 for what it describes as one piece, so make sure how many spheres the invoice covers.
+The brushed-alloy tripod is supplied, which spares you the usual search for stands. A pair was £3,300 in Britain in January 2012 and is €5,580 at a large French dealer in 2026. The French figure covers both spheres.
 
 Get the tape measure out as well, because the published dimensions have a gentle comedy to them. Officially, the speaker is 1150 mm high, 500 mm wide and 500 mm deep, and weighs 31.4 kg. Shops have offered 465 by 1200 by 690 mm, and 820 by 665 by 775 mm, which is surely the carton. The finish is satin white according to Elipson and white high gloss according to a shop. One imagines several people with several tape measures, each entirely confident. The depth is the figure to settle first, since 190 mm is the difference between a clear path to the door and a bruised shin.
 

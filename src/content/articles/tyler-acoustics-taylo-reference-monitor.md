@@ -14,13 +14,13 @@ summary: "A fine watch movement can keep terrible time. Swiss *établisseurs* ha
 date: "2026-07-07"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$2,400–2,450 / pair, US, factory-direct, about 2001"
-priceUsd: 2400
+price: "$2,400–2,450 / pair, US, factory-direct, SoundStage!, 1999"
+priceUsd: 2450
 type: "Bookshelf Speaker"
 pros: ["Excellent imaging, even on shelves", "Costly drivers at a modest price"]
 cons: ["Dearer rivals show more development", "Less depth in a large room"]
 pull: "One owner reports excellent imaging from shelves, though stands remain the preferred footing."
-sources: [{"label": "Stereo Times: Tyler Acoustics Taylo Reference Monitors", "url": "https://stereotimes.com/post/tyler-acoustics-taylor-reference-monitors/"}, {"label": "SoundStage!: Tyler Acoustics Taylo Reference Monitor", "url": "http://www.soundstagenetwork.com/revequip/tyleracoustics_taylo.htm"}, {"label": "Stereo Times: Taylo Reference One", "url": "https://www.stereotimes.com/post/tyler-acoustics,-taylo-reference-one-loudspeakers/"}, {"label": "Audiogon: owner's review of the Taylo monitor", "url": "https://forum.audiogon.com/discussions/review-tyler-acoustics-taylo-ref-monitor-monitor"}, {"label": "Audiogon: Harbeth Compact 7ES or Taylo Reference", "url": "https://forum.audiogon.com/discussions/harbeth-compact-7es-vs-tyler-acoustics-taylo-refs"}, {"label": "AudioKarma: Taylo Reference Monitors", "url": "https://audiokarma.org/forums/threads/tyler-acoustics-taylo-reference-monitors.433632/"}]
+sources: [{"label": "Stereo Times: Tyler Acoustics Taylo Reference Monitors", "url": "https://stereotimes.com/post/tyler-acoustics-taylor-reference-monitors/"}, {"label": "SoundStage!: Tyler Acoustics Taylo Reference Monitor (November 1999)", "url": "http://www.soundstagenetwork.com/revequip/tyleracoustics_taylo.htm"}, {"label": "Stereo Times: Taylo Reference One", "url": "https://www.stereotimes.com/post/tyler-acoustics,-taylo-reference-one-loudspeakers/"}, {"label": "Audiogon: owner's review of the Taylo monitor", "url": "https://forum.audiogon.com/discussions/review-tyler-acoustics-taylo-ref-monitor-monitor"}, {"label": "Audiogon: Harbeth Compact 7ES or Taylo Reference", "url": "https://forum.audiogon.com/discussions/harbeth-compact-7es-vs-tyler-acoustics-taylo-refs"}, {"label": "AudioKarma: Taylo Reference Monitors", "url": "https://audiokarma.org/forums/threads/tyler-acoustics-taylo-reference-monitors.433632/"}]
 image: {"src": "../../assets/photos/cut-tyler-acoustics-taylo-reference-monitor-pair.webp", "alt": "Two Taylo Reference Monitors in light wood veneer, one bare with its dome tweeter, pale metal cone and front port, the other wearing a black grille", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
 thumb: {"src": "../../assets/photos/cut-tyler-acoustics-taylo-reference-monitor-pair.webp", "alt": "Two Taylo Reference Monitors in light wood veneer, one bare with its dome tweeter, pale metal cone and front port, the other wearing a black grille", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"

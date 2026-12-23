@@ -1,34 +1,34 @@
 ---
-title: "Alphason Aria: The Rack That Expected You to Change Your Mind"
-seoTitle: "Alphason Aria review: owners' reports and price"
-brand: "alphason"
+title: "Apollo Aria: The Rack That Expected You to Change Your Mind"
+seoTitle: "Apollo Aria review: owners' reports and price"
+brand: "apollo"
 kind: "review"
 layout: "noir"
 ending: "balance"
 next: "cards"
 tier: "high"
 category: "rooms"
-product: "Alphason Aria"
+product: "Apollo Aria"
 dek: "A modular British rack that lets you add a shelf when the next amplifier turns out too tall."
 summary: "Every equipment rack contains a prediction. Somebody decides how many shelves there will be and how far apart they sit, and the owner spends the following years discovering where that guess was wrong."
 date: "2026-06-27"
 updated: "2026-12-23"
 readMinutes: 10
-price: "£800 / undated price index, \"Aria series\", not confirmed"
-priceUsd: 1000
+price: "£45 / used, five glass shelves, eBay UK listing"
+priceUsd: 60
 type: "Equipment Rack"
 pros: ["Adjustable shelf height", "Can grow with the system"]
 cons: ["Freedom costs some stiffness", "Check the load before adding heavy amplifiers"]
 pull: "The Aria offered a third course: buy the beginning, and add the rest when the equipment demanded it."
-sources: [{"label": "Hi-Fi World, September 1994: Alphason advertisement (PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1994/Hi-Fi-World-1994-09.pdf"}, {"label": "The Art of Sound: a system on an Alphason stand", "url": "https://theartofsound.net/forum/showthread.php?457-My-System/page2"}]
-image: {"src": "../../assets/photos/cut-alphason-tv-stand.webp", "alt": "A later Alphason television stand with curved oak sides and four shelves of equipment, not the Aria rack", "fit": "contain", "tone": "studio", "credit": "richersounds.com"}
-thumb: {"src": "../../assets/photos/cut-alphason-tv-stand.webp", "alt": "A later Alphason television stand with curved oak sides and four shelves of equipment, not the Aria rack", "fit": "contain", "tone": "studio"}
+sources: [{"label": "Hi-Fi World, September 1994: Apollo advertisement for the Aria (PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1994/Hi-Fi-World-1994-09.pdf"}, {"label": "Hi-Fi World, April 1996: the same system advertised (PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1996/Hi-Fi-World-1996-04.pdf"}, {"label": "StereoNET: an owner's Apollo racks", "url": "https://www.stereonet.com/forums/topic/535401-apollo-hi-fi-racks/"}, {"label": "PicClick UK: Apollo Aria, five glass shelves, £45", "url": "https://picclick.co.uk/Apollo-Aria-Modular-Hi-Fi-Stand-Rack-Equipment-273196860387.html"}]
+image: {"src": "../../assets/photos/fade-apollo-aria-rack.webp", "alt": "An Apollo rack with black tubular legs and a grey tinted glass shelf, holding a silver disc player; a steel spike stands on one leg", "fit": "cover", "tone": "graphite", "credit": "StereoNET member photo"}
+thumb: {"src": "../../assets/photos/fade-apollo-aria-rack.webp", "alt": "An Apollo rack with black tubular legs and a grey tinted glass shelf, holding a silver disc player; a steel spike stands on one leg", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
 Every equipment rack contains a prediction. Somebody decides how many shelves there will be and how far apart they sit, and the owner spends the following years discovering where that guess was wrong. The new amplifier is an inch too tall. The turntable lid meets the shelf above. A second box arrives to keep the first one company, and it ends up on the floor.
 
-Alphason's answer, advertised in *Hi-Fi World* in September 1994, was to decline the prediction. The Aria was a modular support system that began with a Base Pack and grew from there. Its owner assembled it, chose the shelf heights, and could later build upwards or link units side by side. The legs were black tubular steel. The shelves came in grey tinted glass or black MDF, and adjustable carpet-piercing spikes stood beneath the whole affair.
+Apollo's answer, advertised in *Hi-Fi World* in September 1994, was to decline the prediction. The Aria was a modular support system that began with a Base Pack and grew from there. Its owner assembled it, chose the shelf heights, and could later build upwards or link units side by side. The legs were black tubular steel. The shelves came in grey tinted glass or black MDF, and adjustable carpet-piercing spikes stood beneath the whole affair.
 
 It was a practical idea, pitched with some swagger. The advertisement claimed greater flexibility than any other hi-fi support system, and promised positive benefits in sound deadening and decoupling. The first claim concerns furniture and the second concerns physics. They deserve to be examined separately.
 
@@ -60,7 +60,7 @@ What made the Aria attractive on paper was that its owner could change position 
 
 Tubular steel is a sensible starting point for a rack. Material placed at the outside of a section resists bending and twisting more efficiently than the same weight of metal in a solid rod, so a tube gives useful stiffness without excessive mass. The drawback is familiar to anyone who has tapped a length of scaffolding. An empty tube can ring, and how long it does so depends on its diameter, its wall thickness, and how firmly it is held at each end.
 
-Some owners of tubular stands fill the legs with sand or a similar material to shorten that ringing. Nobody should do so to an Aria on impulse. Filling adds weight that the feet and floor must carry, it makes later rearrangement a messy business, and it should wait until the legs have been examined and found suitable. Tap first. If the note dies promptly once the rack is loaded, there may be little to cure.
+Some owners of tubular stands fill the legs with sand or lead shot to shorten that ringing, and the Australian seller of a set of Apollo racks recommended it. Nobody should do so to an Aria on impulse. Filling adds weight that the feet and floor must carry, it makes later rearrangement a messy business, and it should wait until the legs have been examined and found suitable. Tap first. If the note dies promptly once the rack is loaded, there may be little to cure.
 
 The shelves presented the buyer with a real choice between two different materials.
 
@@ -72,7 +72,7 @@ For a turntable, I would lean towards MDF as the first thing to try. That is a j
 
 ## Deadening, Decoupling and a Set of Spikes
 
-Alphason's advertisement placed two words side by side that describe different jobs.
+Apollo's advertisement placed two words side by side that describe different jobs.
 
 To deaden a structure is to damp it, so that vibration within it fades sooner. To decouple is to reduce the vibration passing from one body to another, commonly by placing something compliant between them. A rack can do one well and the other badly. A heavily damped shelf bolted rigidly to a shaking floor will still shake. A shelf floating on soft springs may ignore the floor entirely and yet ring when tapped.
 
@@ -84,17 +84,19 @@ Fortunately, a turntable makes the test easy. Rest the stylus on a stationary re
 
 ## Names and Numbers
 
-A dealer listing from 1994 includes Alphason among its stocked stand brands, so the name was in front of ordinary shoppers in the year the Aria was advertised. One enthusiast's system, described on a forum, used a five-tier Alphason stand beneath a Linn Sondek with an SME III arm, Exposure pre and power amplifiers and a pair of Epos ES-14 loudspeakers. The stand's model was not named, so it lends the Aria no endorsement. It does show an Alphason support carrying equipment whose owner had chosen with care.
+Apollo was the hi-fi furniture name of Zenith Crown, a company in Dudley in the West Midlands. Dealers' advertisements in 1994 list it beside Apollo, Target and Sound Organisation, so ordinary shoppers could find it, and the Aria was still being advertised in the same words in April 1996.
 
-Then there is the matter of £800. A later price index gives that figure for an "Aria series", and sellers may be tempted to quote it. The listing does not confirm that this is the modular rack of 1994, and an expandable product makes any single price slippery in any case, since a Base Pack and a fully extended installation are very different purchases. Treat the number as a curiosity. A used example should be valued on its condition and on how many shelves come with it.
+An owner in Australia, selling Apollo glass racks in 2022, described thick tinted shelves of about 54 by 44 centimetres, spikes, and a capacity of 30 kilograms. He confirmed that the units stack. The model was not named, although the black legs and grey glass match the advertisement closely, so the figures are a useful guide and no guarantee.
+
+The advertisement gave no price, and an expandable product makes any single figure slippery in any case, since a Base Pack and a fully extended installation are very different purchases. One used Aria with five glass shelves was listed in Britain at £45. Such a rack should be valued on its condition and on how many shelves come with it.
 
 As for being more flexible than every other support on the market, the advertisement named no competitors. It was a boast, and an understandable one. The features behind it are what count: staged purchase, variable heights, and expansion in two directions.
 
 ## Buying One Now
 
-The first job is to establish that the rack is an Aria. Alphason sold other stands, and a badge or a seller's memory will not settle the question. Look for the ingredients of the 1994 design: black tubular steel legs, grey tinted glass or black MDF shelves, adjustable spikes, and a construction that plainly comes apart into units.
+The first job is to establish that the rack is an Aria. Apollo sold other stands, and a badge or a seller's memory will not settle the question. Look for the ingredients of the 1994 design: black tubular steel legs, grey tinted glass or black MDF shelves, adjustable spikes, and a construction that plainly comes apart into units.
 
-The second job is to be cautious about weight. Alphason's advertisement gave no load ratings, shelf dimensions or spike thread details, so anyone with a very heavy power amplifier should choose a support with a stated capacity. For lighter equipment, take a tape measure. Check width and depth against each component's feet, then height against its casework, leaving space above for ventilation and behind for plugs and cables.
+The second job is to be cautious about weight. The advertisement gave no load ratings, shelf dimensions or spike thread details, and the owner's 30 kilograms is only one seller's figure, so anyone with a very heavy power amplifier should choose a support with a stated capacity. For lighter equipment, take a tape measure. Check width and depth against each component's feet, then height against its casework, leaving space above for ventilation and behind for plugs and cables.
 
 After that, inspect it as one would any piece of load-bearing furniture:
 

@@ -102,7 +102,7 @@ Retailers list three packages:
 
 - a Pro-Ject 12-inch arm with a Jo No 5 cartridge
 
-- an EAT C-Note carbon arm, given as 12 inches by one retailer and 10 by an American one, so ask which is fitted
+- an EAT C-Note carbon arm, which EAT makes in more than one length; the American retailer supplies the 10-inch version
 
 - an EAT F-Note VT, without cartridge
 
