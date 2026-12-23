@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Triangle Magellan Grand Concert"
 dek: "Still, a loudspeaker of this height is plainly simpler to admire than to accommodate."
-summary: "Measure the ceiling first. The Triangle Magellan Grand Concert stands 2150 millimetres tall and weighs 100 kilograms, and a room that seemed perfectly adequate at breakfast can look too low, too narrow and faintly embarrassed once those figures have been marked out in pencil on the wall."
+summary: "Three cabinets clamped into one French column 2.15 metres tall, at €51,300 from one dealer. An owner calls it lively and fun; the ceiling, the floor and the amplifier may have other views."
 date: "2026-11-28"
 updated: "2026-12-23"
 readMinutes: 9
+price: "€51,300 / Greek dealer's list, undated"
+priceUsd: 58000
 type: "Floorstanding Speaker"
 pros: ["Lively and fun in the account of one long-term owner", "Listed sensitivity of 91 dB asks for modest power at everyday levels"]
 cons: ["Simpler to admire than to accommodate", "Demanding to drive well, and best with a quiet amplifier"]
 pull: "On paper the Grand Concert is an easy speaker to drive loudly and a rather demanding one to drive well."
-sources: [{"label": "Enjoy the Music: Luxman Triangle", "url": "https://enjoythemusic.com/AXPONA_2018/preshow/Luxman_Triangle.htm"}, {"label": "Audiogon: triangle magellan grand concert full range", "url": "https://www.audiogon.com/listings/lisa931f-triangle-magellan-grand-concert-full-range"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/143949-shakti-vorstellung-jeff-rowland-verst%C3%A4rker/&postID=1911887"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/simao/posts?page=88"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?12190-Last-classical-concert-you-went-to&s=b833d293c5882e7f99e3b09bc097a232&p=387294#post387294"}, {"label": "stereo.ru: triangle magellan grand concert", "url": "https://stereo.ru/news/triangle-magellan-grand-concert"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/news58879.html"}]
+sources: [{"label": "Enjoy the Music: Luxman and Triangle at AXPONA 2018", "url": "https://enjoythemusic.com/AXPONA_2018/preshow/Luxman_Triangle.htm"}, {"label": "Audiogon: a used pair in white, 2023", "url": "https://www.audiogon.com/listings/lisa931f-triangle-magellan-grand-concert-full-range"}, {"label": "Analog Forum (Germany): an owner's introduction", "url": "https://www.analog-forum.de/wbboard/index.php?thread/143949-shakti-vorstellung-jeff-rowland-verst%C3%A4rker/&postID=1911887"}, {"label": "Stereo.ru: Magellan Grand Concert news", "url": "https://stereo.ru/news/triangle-magellan-grand-concert"}, {"label": "AV Comfort (Russia): Magellan Grand Concert news", "url": "https://avcomfort.ru/news58879.html"}, {"label": "Triangle: Grand Concert product page", "url": "https://www.trianglehifi.com/en/produit/hifi-floor-standing-speaker-grand-concert/"}, {"label": "Athens Pro Audio (Greece): list price and specifications", "url": "https://www.athensproaudio.gr/en/triangle-magellan-grand-concert.html"}, {"label": "Hifi Gear (UK): dimensions and drivers", "url": "https://www.hifigear.co.uk/triangle-magellan-grand-concert-loudspeakers.html"}]
 image: {"src": "../../assets/photos/fade-triangle-magellan-grand-concert-1.webp", "alt": "The Magellan Grand Concert in gloss black: woofers, midrange and tweeter units in a single vertical file, with a flared opening at the foot.", "fit": "cover", "tone": "graphite", "credit": "archiwum.rms.pl"}
 thumb: {"src": "../../assets/photos/fade-triangle-magellan-grand-concert-1.webp", "alt": "The Magellan Grand Concert in gloss black: woofers, midrange and tweeter units in a single vertical file, with a flared opening at the foot.", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
-Measure the ceiling first. The Triangle Magellan Grand Concert stands 2150 millimetres tall and weighs 100 kilograms, and a room that seemed perfectly adequate at breakfast can look too low, too narrow and faintly embarrassed once those figures have been marked out in pencil on the wall. The footprint, listed at 600 by 450 millimetres, is almost reasonable. The height is not.
+Measure the ceiling first. The Triangle Magellan Grand Concert stands 2150 millimetres tall and weighs 100 kilograms, and a room that seemed perfectly adequate at breakfast can look too low, too narrow and faintly embarrassed once those figures have been marked out in pencil on the wall. The footprint, listed at 600 by 450 millimetres, is almost reasonable. The height is not. Nor is the bill, €51,300 in one Greek dealer's undated list, a sum for someone who already owns the room.
 
-That misjudgement of scale is the first cultural fact about the speaker. One forum member remarked, in jest, that to own it one would need a villa with a listening room, and the joke has the advantage of being nearly a specification. The second-hand trade offers a drier footnote: an example advertised as barely used and priced at a fraction of its original cost. One listing cannot tell us why its owner let it go, or how readily such things find new homes. Still, a loudspeaker of this height is plainly simpler to admire than to accommodate.
+That misjudgement of scale is the first cultural fact about the speaker. One forum member remarked, in jest, that to own it one would need a villa with a listening room, and the joke has the advantage of being nearly a specification. The second-hand trade offers a drier footnote: an example advertised as barely used, in white, on Audiogon in 2023 at $18,000. One listing cannot tell us why its owner let it go, or how readily such things find new homes. Still, a loudspeaker of this height is plainly simpler to admire than to accommodate.
 
 It is also three objects pretending to be one. The enclosures are physically separate, drawn together and held by a clamping system that Triangle calls Fixocal, and most of what is interesting about the Grand Concert follows from that decision.
 
@@ -42,7 +44,7 @@ In gloss black the face is severe, its drivers descending in one orderly line to
 
 ## Divide, Then Clamp
 
-The central paradox of the design is that Triangle first took the loudspeaker apart and then went to considerable lengths to hold it together. A bass module sits below, another above, and between them is a module for the middle and high frequencies. Each bass module carries a pair of 210-millimetre woofers, four in all, while the centre houses two midrange drivers and two tweeters. That makes a three-way design with eight drive units. A used-market listing identifies them as the T21GM-MT10-THG06 woofer, the T16GMF100-THG06 midrange and the TZ2900 GC tweeter.
+The central paradox of the design is that Triangle first took the loudspeaker apart and then went to considerable lengths to hold it together. A bass module sits below, another above, and between them is a module for the middle and high frequencies. Each bass module carries a pair of 210-millimetre woofers, four in all, while the centre houses two midrange drivers and two tweeters. That makes a three-way design with eight drive units. Dealers' lists name them as the T21GM216c woofer, the T16PG110oc midrange and the TZ2900 tweeter.
 
 The case for division is practical. Woofers working at low frequencies set up vigorous pressure changes inside their cabinets and send mechanical energy into the panels around them. A midrange driver sharing that air and that structure must do its delicate work in a disturbed neighbourhood. The ear is particularly alert in the region where voices live, and it may hear stored panel energy as a thickening of timbre, or as a blur over the fine shifts in loudness that separate one syllable from the next. Giving the bass its own quarters addresses the trouble near its source. Dividing those quarters in two also shortens the internal dimensions, which moves the standing waves in each box upward in frequency and spares the designer from managing one very long column of trapped air.
 
@@ -52,13 +54,13 @@ Separation creates a difficulty of its own. Boxes merely resting upon one anothe
 
 The trade-off deserves stating. Clamping stiffens the joints, but a stiffer path between enclosures can also carry vibration across them, so the scheme depends on how well each box controls its own panels. Triangle's stated aim is the suppression of vibration and standing waves. The available material includes no cabinet measurements to show how far it succeeds, and the figure of 1.6 tons cannot settle the matter by itself. It does establish the seriousness of the intention.
 
-The division of labour among the drivers is similarly orderly. The listing gives one transition at 300 hertz, with a slope of 12 decibels per octave, and another at 2800 hertz, at 24. The woofers are thus relieved of their duties while the wavelength of sound is still longer than a metre, and the midrange drivers carry the greater part of what we recognise as the character of a voice or a violin. The gentler lower slope allows woofers and midranges a broad overlap. The steeper upper one confines each partner more strictly to its own territory and spares the tweeters much of the energy below their range.
+The division of labour among the drivers is similarly orderly. The published figures give one transition at 300 hertz, with a slope of 12 decibels per octave, and another at 2800 hertz, at 24. The woofers are thus relieved of their duties while the wavelength of sound is still longer than a metre, and the midrange drivers carry the greater part of what we recognise as the character of a voice or a violin. The gentler lower slope allows woofers and midranges a broad overlap. The steeper upper one confines each partner more strictly to its own territory and spares the tweeters much of the energy below their range.
 
-The same source puts the response at 28 hertz to 20 kilohertz, within 3 decibels either way. That is a listing's figure, not one we can attribute to Triangle, and it should be read accordingly. If it holds, the speaker reaches comfortably below the lowest string of a double bass in ordinary tuning and almost to the bottom note of the piano. This is the territory in which four woofers might be expected to earn their keep.
+The same dealers' sheets put the response at 28 hertz to 20 kilohertz, within 3 decibels either way. No independent measurement confirms it, and it should be read accordingly. If it holds, the speaker reaches comfortably below the lowest string of a double bass in ordinary tuning and almost to the bottom note of the piano. This is the territory in which four woofers might be expected to earn their keep.
 
-![Black-finished loudspeakers on plinths: two tall towers, two shorter ones and a horizontal centre unit, the glossy fronts set against side panels that are in places matte.](../../assets/photos/fade-triangle-magellan-grand-concert-2.webp)
+![The Triangle Magellan range in gloss black: two very tall three-part towers, two smaller floorstanders and a centre speaker](../../assets/photos/cut-triangle-magellan-grand-concert-2.webp)
 
-*Black-finished loudspeakers on plinths: two tall towers, two shorter ones and a horizontal centre unit, the glossy fronts set against side panels that are in places matte. Photo: hifi.fr.*
+*The Grand Concert among its relations. The two tall towers are the subject here; the joints between their three cabinets are just visible. Photo: hifi.fr.*
 
 ## Facing Both Ways
 
@@ -74,9 +76,9 @@ The adjective is worth taking apart, because liveliness in a loudspeaker has ide
 
 That Triangle should have pursued so cheerful a result by such stern means is the most engaging thing about the project. The twelve coats and the 1.6 tons belong to the grave side of French manufacture, the side that builds bridges and keeps registers. The sound its owner reports belongs to the café.
 
-![Two towers on black plinths with gold spikes, one showing a wood-veneer front with several drivers, its companion finished in black.](../../assets/photos/fade-triangle-magellan-grand-concert-3.webp)
+![A pair of earlier Triangle Magellan towers in mahogany-coloured veneer, one with its grille on](../../assets/photos/cut-triangle-magellan-grand-concert-3.webp)
 
-*Two towers on black plinths with gold spikes, one showing a wood-veneer front with several drivers, its companion finished in black. Photo: novomusica.com.*
+*An earlier Magellan tower, from around 2006, and not the Grand Concert itself: the three-part idea was already in place. Photo: novomusica.com.*
 
 ## What It Asks of the House
 

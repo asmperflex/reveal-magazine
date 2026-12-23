@@ -10,19 +10,19 @@ tier: "high"
 category: "loudspeakers"
 product: "Hørning Perikles"
 dek: "A Lowther driver asked to do less than it can, so that what remains comes through in focus."
-summary: "A photographer who owns a very fast lens learns sooner or later that its widest setting, the one that justified the price, does not always make the best picture. With every blade open the glass gathers glare along with light, and highlights bloom at their edges."
+summary: "A Lowther stripped of its whizzer cone, a rear vent the owner adjusts by hand and $8,500 a pair in Ultimate form: a Danish horn floorstander for low-powered amplifiers and patient rooms."
 date: "2026-11-30"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$8,500 / pair, Ultimate version"
+price: "$8,500 / pair, US, Ultimate version, 6moons"
 priceUsd: 8500
 type: "Floorstanding Speaker"
-pros: ["Solid bass to the mid 40s Hz in the reviewer's room, once set up with care", "The Lowther works only as a midrange, the part it does best"]
-cons: ["Quickness above exposes any sluggishness in the partnering amplifier", "Listeners after the last edge of an attack may prefer the Rethm"]
+pros: ["A Lowther used only as a midrange, the part it does best", "96 dB sensitivity: a few watts are enough", "At home with valves and, in two accounts, with transistors"]
+cons: ["Solid bass stops in the mid 40s Hz", "The wall behind it must be symmetrical, and set-up takes evenings", "The Rethm keeps a little more detail and immediacy"]
 pull: "The reviewer's experience is that careful setup yields solid bass down to the mid 40s."
-sources: [{"label": "6moons", "url": "https://6moons.com/audioreviews/silvertone2/followup.html"}, {"label": "6moons: followup 2", "url": "http://www.sixmoons.com/audioreviews/silvertone2/followup_2.html"}]
-image: {"src": "../../assets/photos/fade-horning-perikles-1.webp", "alt": "The Hørning Perikles, a high-efficiency floorstander from the maker's Standard Series", "fit": "cover", "tone": "graphite", "credit": "wenwaudio.nl"}
-thumb: {"src": "../../assets/photos/fade-horning-perikles-1.webp", "alt": "The Hørning Perikles, a high-efficiency floorstander from the maker's Standard Series", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "6moons: Hørning Perikles Ultimate, part one", "url": "https://6moons.com/audioreviews/silvertone2/followup.html"}, {"label": "6moons: Hørning Perikles Ultimate, part two", "url": "http://www.sixmoons.com/audioreviews/silvertone2/followup_2.html"}, {"label": "Pink Fish Media: owner's advertisement for a used pair", "url": "https://pinkfishmedia.net/forum/goto/post?id=5276593"}, {"label": "Positive Feedback: the larger Hørning Agathon Ultimate", "url": "https://positive-feedback.com/Issue20/horning.htm"}]
+image: {"src": "../../assets/photos/cut-horning-perikles-1.webp", "alt": "A pair of Hørning Perikles in cherry: one shows its back with the round metal Acoustic Variator, the other the Lotus tweeter above the Lowther", "fit": "contain", "tone": "studio", "credit": "wenwaudio.nl"}
+thumb: {"src": "../../assets/photos/cut-horning-perikles-1.webp", "alt": "A pair of Hørning Perikles in cherry: one shows its back with the round metal Acoustic Variator, the other the Lotus tweeter above the Lowther", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -30,7 +30,7 @@ A photographer who owns a very fast lens learns sooner or later that its widest 
 
 Something very like this happens in the Perikles. Tommy Hørning has taken the Lowther DX-2, a full-range driver from a family prized for speed and transparency and notorious for shouting in the upper midrange, and removed its whizzer, the small secondary cone that carries the treble. The peak goes. Much of the upper reach goes with it. What remains is a driver that does less than it was designed to do, on the wager that it will do it better.
 
-The other half of the idea is at the back, where a device called the Acoustic Variator governs how the horn breathes. It is the aperture ring, and it has been left in your hands.
+The other half of the idea is at the back, where a device called the Acoustic Variator governs how the horn breathes. It is the aperture ring, and it has been left in your hands. In its Ultimate form the pair was $8,500 in the United States, and it is meant for someone with a modest valve amplifier, a taste for voices and the patience to move furniture.
 
 ## The Lens With a Piece Removed
 
@@ -42,7 +42,7 @@ Above that point a cone tweeter of Hørning's own design, called the Lotus, take
 
 The choice has consequences one can reason about. The band in which voices live, along with most of the body of violins, pianos, saxophones and guitars, is centred on one cone with no network ahead of it. The fundamental of a note and many of its harmonics therefore share a common origin. What a listener may reasonably hope for is coherence of timbre, the sense that a cello's wood and its bowed string belong to one instrument, together with the crisp first bite of each note for which Lowthers are valued, now without the hard glare that has so often come attached.
 
-The Lotus is nothing to look at. It resembles a miniature cone rescued from a pocket transistor radio, and anyone who expects a gleaming dome or a ribbon behind a machined faceplate will feel a small pang. Its performance, however, has been praised by a reviewer who owns the Ultimate version and has used it with a varied group of amplifiers. He is our most useful witness. The listening impressions that follow are his, not ours.
+The Lotus is nothing to look at. It resembles a miniature cone rescued from a pocket transistor radio, and anyone who expects a gleaming dome or a ribbon behind a machined faceplate will feel a small pang. Its performance, however, has been praised by a reviewer who owns the Ultimate version and has used it with a varied group of amplifiers. He is our most useful witness. The listening impressions that follow are his, published by 6moons, and not ours.
 
 <!-- cut -->
 
@@ -52,13 +52,13 @@ Low frequencies are the province of rear-firing 10-inch Beyma woofers, which Hø
 
 The enclosure is a back horn, an expanding path inside the cabinet that couples a driver's rear output to the room more efficiently than the cone could manage alone. It vents at the bottom. The Variator, mounted at the rear, relieves pressure within that horn and releases it out of the back. In doing so it changes several things together: the quantity and quality of the bass, the balance between direct and reflected sound, and the dimensions of the soundstage. One adjustment moves all of these, which is why it resembles an aperture more than a tone control. You cannot change the exposure without also changing what is in focus.
 
-![Rear-firing Beyma bass, a bottom-venting back horn and the Acoustic Variator give the Perikles its means of adapting to a room](../../assets/photos/fade-horning-perikles-2.webp)
+![A Hørning Perikles nameplate on the cherry veneer of the cabinet top, with a small black turned horn lying across it](../../assets/photos/fade-horning-perikles-2.webp)
 
-*Rear-firing Beyma bass, a bottom-venting back horn and the Acoustic Variator give the Perikles its means of adapting to a room. Photo: wenwaudio.nl.*
+*The name on the lid. Below the edge of the cabinet, the rim of the Lowther. Photo: wenwaudio.nl.*
 
-The question of versions can easily confuse a buyer. Hørning's website lists a standard Perikles with a single 10-inch Beyma, while the American importer has brought in the Ultimate, which adds a second. The two share the same modified DX-2 and carry the same specified performance figures, but they are not the same object, and someone comparing a web page with a showroom sample should know which is which. The Ultimate, the version discussed by our reviewer, retailed at $8,500 a pair.
+The question of versions can easily confuse a buyer. Hørning's website lists a standard Perikles with a single 10-inch Beyma, while the American importer has brought in the Ultimate, which adds a second. The two share the same modified DX-2 and carry the same specified performance figures, but they are not the same object, and someone comparing a web page with a showroom sample should know which is which. The Ultimate, the version discussed by our reviewer, carried a US list price of $8,500 a pair. Used pairs come cheaper: one owner on Pink Fish Media asked £1,450.
 
-The published response runs from 40 Hz to 20 kHz. No tolerance is attached, so it is best read as a statement of intended range. The reviewer's experience is that careful setup yields solid bass down to the mid 40s. That stops just short of the lowest open string of a double bass in standard tuning, at about 41 Hz, and it leaves the bottom of a large organ to other loudspeakers. What arrives above that limit he finds warm and full, with power and drama, which is a welcome report for anyone who has heard the anemic bass of many Lowther designs.
+The published response runs from 40 Hz to 20 kHz. No tolerance is attached, so it is best read as a statement of intended range. The reviewer's experience is that careful setup yields solid bass down to the mid 40s. That stops just short of the lowest open string of a double bass in standard tuning, at about 41 Hz, and it leaves the bottom of a large organ to other loudspeakers. What arrives above that limit he finds warm and full, with power and drama, which is a welcome report for anyone who has heard the anaemic bass of many Lowther designs.
 
 ## Composing the Room
 
@@ -84,11 +84,11 @@ Amplification is the easier matter. Sensitivity is rated at 96 dB, high enough t
 
 The design is clearly meant for relatively low-wattage tube amplifiers, and the American importer has described the SilverTone Audio Model 3.2, a stereo 300B design, as a very synergistic partner. The reviewer's system has also included the Art Audio Carissa and Canary Audio CA-330s, both tube designs. More surprising, perhaps, is how well the Perikles took to transistors. With the Musical Fidelity A5 integrated and the Bel Canto e.One REF1000, he found that it brought out some of the best qualities of good solid-state amplification.
 
-This is what one would hope from a speaker with so little circuitry between its terminals and its midrange. It is transparent enough that changes upstream are heard as changes, and the reviewer has yet to meet an amplifier he would warn a buyer against. The rear panel carries Cardas binding posts, and later production added a second pair for those who wish to biwire or biamp.
+This is what one would hope from a speaker with so little circuitry between its terminals and its midrange. It is transparent enough that changes upstream are heard as changes, and the reviewer had yet to meet an amplifier he would warn a buyer against. The owner who was selling on Pink Fish Media says much the same: happiest with valves, but good with transistor and class D amplifiers too. The rear panel carries Cardas binding posts, and later production added a second pair for those who wish to biwire or biamp.
 
-![Built around a modified Lowther DX-2, the Perikles is rated at 96 dB sensitivity and recommended for amplifiers of 5 to 100 watts](../../assets/photos/fade-horning-perikles-3.webp)
+![A pair of Hørning Perikles in cherry veneer seen from the side on a shop floor, the round Variator plates standing out behind](../../assets/photos/fade-horning-perikles-3.webp)
 
-*Built around a modified Lowther DX-2, the Perikles is rated at 96 dB sensitivity and recommended for amplifiers of 5 to 100 watts. Photo: wenwaudio.nl.*
+*From the side the depth is plain: 19 inches of cabinet behind a 13-inch face, with the Variator plate standing off the back. Photo: wenwaudio.nl.*
 
 ## The Hand on the Ring
 

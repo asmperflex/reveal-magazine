@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Arcam FMJ A49"
 dek: "A 200-watt integrated that keeps a second pair of voltage rails in reserve, and seldom has to call on them."
-summary: "Fifty watts is a modest boast for an amplifier rated at 200. Yet it is the smaller number that explains the Arcam FMJ A49, because the first fifty are where most of the music is likely to be, and Arcam claims to deliver them in pure Class A."
+summary: "Arcam's £4,000 flagship integrated gives its first fifty watts in Class A and calls on a second supply for the rest. Discontinued, scarce, and still a warm rival to a Naim."
 date: "2026-11-28"
 updated: "2026-12-23"
 readMinutes: 9
@@ -18,15 +18,15 @@ price: "£4,000 / UK; $5,000 to $5,750 in the US"
 priceUsd: 5000
 type: "Integrated Amplifier"
 pros: ["Class G design with voltage in reserve for loud passages", "Warm, relaxed and wide in presentation"]
-cons: ["Can sound slightly brash when cold", "Closely spaced RCA sockets are awkward with thick cables"]
+cons: ["A slight hardness in the lower treble with some recordings", "Input impedance of 10 kΩ does not suit every source", "Closely spaced RCA sockets are awkward with thick cables"]
 pull: "Those are real advantages, and a listener with large loudspeakers and a taste for Bruckner may think them worth the money."
-sources: [{"label": "arcam.co.uk", "url": "https://www.arcam.co.uk/search.htm?term=fmj"}, {"label": "The Absolute Sound: arcam fmj a49 integrated amplifier", "url": "https://www.theabsolutesound.com/articles/arcam-fmj-a49-integrated-amplifier/?utm_campaign=Newsletter"}, {"label": "Stereophile", "url": "https://www.stereophile.com/?page=658"}, {"label": "Enjoy the Music: Arcam FMJ A49 Stereo Integrated Amplifier Review", "url": "https://enjoythemusic.com/magazine/equipment/1015/Arcam_FMJ_A49_Stereo_Integrated_Amplifier_Review.htm"}, {"label": "Audiogon: arcam fmj a49 solid state", "url": "https://www.audiogon.com/listings/lisbg02i-arcam-fmj-a49-solid-state"}, {"label": "Audiogon: help with matching impedance dac to integrated", "url": "https://forum.audiogon.com/discussions/help-with-matching-impedance-dac-to-integrated?sort_order=asc"}, {"label": "Naim Audio Community: arcam fmj a32 vs supenait 1 2 3 vs nap250 a32", "url": "https://community.naimaudio.com/t/arcam-fmj-a32-vs-supenait-1-2-3-vs-nap250-a32/37461"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-33648.html?s=0340bd243a2b53ca9f132b0915379985"}, {"label": "audio.com.pl: nowa rodzina wzmacniaczy arcam a49 p49 c49", "url": "https://audio.com.pl/aktualnosci/sprzet/9662-nowa-rodzina-wzmacniaczy-arcam-a49-p49-c49"}, {"label": "TMR Audio: arcam fmj a49 stereo integrated amplifier 2", "url": "https://tmraudio.com/products/arcam-fmj-a49-stereo-integrated-amplifier-2"}]
-image: {"src": "../../assets/photos/fade-arcam-fmj-a49-1.webp", "alt": "The FMJ A49's black fascia, where a green dot-matrix display, a round volume knob, rows of source buttons and a headphone jack give little hint of the two voltages held behind them.", "fit": "cover", "tone": "graphite", "credit": "Arcam"}
-thumb: {"src": "../../assets/photos/fade-arcam-fmj-a49-1.webp", "alt": "The FMJ A49's black fascia, where a green dot-matrix display, a round volume knob, rows of source buttons and a headphone jack give little hint of the two voltages held behind them.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: Arcam FMJ A49", "url": "https://www.theabsolutesound.com/articles/arcam-fmj-a49-integrated-amplifier/?utm_campaign=Newsletter"}, {"label": "Enjoy the Music: Arcam FMJ A49 Stereo Integrated Amplifier Review", "url": "https://enjoythemusic.com/magazine/equipment/1015/Arcam_FMJ_A49_Stereo_Integrated_Amplifier_Review.htm"}, {"label": "Audiogon: matching a DAC to a low input impedance", "url": "https://forum.audiogon.com/discussions/help-with-matching-impedance-dac-to-integrated?sort_order=asc"}, {"label": "Naim Audio Community: Arcam and Naim compared", "url": "https://community.naimaudio.com/t/arcam-fmj-a32-vs-supenait-1-2-3-vs-nap250-a32/37461"}, {"label": "The Art of Sound: Arcam A49 discussion", "url": "https://theartofsound.net/forum/archive/index.php/t-33648.html?s=0340bd243a2b53ca9f132b0915379985"}, {"label": "Audio (Poland): the A49, P49 and C49", "url": "https://audio.com.pl/aktualnosci/sprzet/9662-nowa-rodzina-wzmacniaczy-arcam-a49-p49-c49"}, {"label": "TMR Audio: Arcam FMJ A49", "url": "https://tmraudio.com/products/arcam-fmj-a49-stereo-integrated-amplifier-2"}, {"label": "Arcam: FMJ A49 product page and specifications", "url": "https://www.arcam.co.uk/product,fmj,integrated-amplifiers,a49.htm"}, {"label": "Stereophile: Arcam's FMJ A49 integrated amplifier", "url": "https://www.stereophile.com/content/arcam%E2%80%99s-fmj-a49-mega-integrated-amplifier"}, {"label": "The Ear: Arcam A49 review", "url": "https://the-ear.net/review-hardware/arcam-a49-integrated-amplifier/"}]
+image: {"src": "../../assets/photos/cut-arcam-fmj-a49-1.webp", "alt": "The Arcam FMJ A49 from the front: dark fascia, green display, large round volume control", "fit": "contain", "tone": "studio", "credit": "Arcam"}
+thumb: {"src": "../../assets/photos/cut-arcam-fmj-a49-1.webp", "alt": "The Arcam FMJ A49 from the front: dark fascia, green display, large round volume control", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
-Fifty watts is a modest boast for an amplifier rated at 200. Yet it is the smaller number that explains the Arcam FMJ A49, because the first fifty are where most of the music is likely to be, and Arcam claims to deliver them in pure Class A.
+Fifty watts is a modest boast for an amplifier rated at 200. Yet it is the smaller number that explains the Arcam FMJ A49, because the first fifty are where most of the music is likely to be, and Arcam claims to deliver them in pure Class A. At £4,000 it was for the listener who wants one box, real current and no digital section to grow old.
 
 The attraction is easily stated. A Class A stage keeps its output devices conducting throughout the signal cycle, sparing the waveform any handover from one half of the circuit to the other. The price is heat. Every additional watt asks for more standing current, more heatsink, a larger transformer and a heavier case to hold them. Class AB settles for shared conduction at low levels and lets each half rest in turn as the signal grows, which keeps the chassis manageable but leaves the designer with a crossover region that shifts with bias and temperature.
 
@@ -60,10 +60,6 @@ The choice of source also exposes the A49's least expected specification. Input 
 
 The prudent course is to try both XLR and RCA before blaming either component. Sensitivity differs between them, at 2V and 1V respectively, so the levels must be matched before the comparison means anything. Otherwise the louder connection will tend to win for the wrong reason.
 
-![Around the back, rows of RCA inputs share the panel with XLR outputs, four pairs of speaker binding posts and the power inlet, a layout that rewards slim interconnect plugs.](../../assets/photos/fade-arcam-fmj-a49-2.webp)
-
-*Around the back, rows of RCA inputs share the panel with XLR outputs, four pairs of speaker binding posts and the power inlet, a layout that rewards slim interconnect plugs. Photo: enjoythemusic.com.*
-
 There is a humbler matter of fit, too. The RCA sockets are closely spaced, and interconnects with thick barrels or stout jackets can be awkward to seat side by side. Measure the plugs before buying the cable.
 
 ## What the Load Reveals
@@ -82,9 +78,9 @@ Reservations gather at the top of the range. Some material brings a slight hardn
 
 The published line response is far too flat for this to be a simple tilt in the treble. Audition the amplifier fully warm, then, with the loudspeakers and source it will live with, and with recordings whose sibilants and piano tone are already familiar. Take particular care if the tweeter is lively or there is bare glass at the first reflection points.
 
-![The connection field in close view, with XLR aux and pre-out jacks, RCA input rows, four pairs of binding posts, the IEC inlet and the serial number label.](../../assets/photos/fade-arcam-fmj-a49-3.webp)
+![Back panel of the Arcam FMJ A49 with rows of closely spaced RCA sockets, four XLRs, eight binding posts and the mains inlet](../../assets/photos/cut-arcam-fmj-a49-3.webp)
 
-*The connection field in close view, with XLR aux and pre-out jacks, RCA input rows, four pairs of binding posts, the IEC inlet and the serial number label. Photo: Arcam.*
+*Eight pairs of RCA sockets stand shoulder to shoulder at the left: measure the plugs. The XLRs are one balanced input and the pre-amplifier output. Photo: Arcam.*
 
 ## The Dearer Rooms
 
