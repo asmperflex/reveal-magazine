@@ -30,8 +30,7 @@
     "digital": 3000,
     "analogue": 3000,
     "cables": 1000,
-    "rooms": 1000,
-    "headphones": 1500
+    "rooms": 1000
   },
   "slots": [
     {
@@ -73,8 +72,7 @@
       "category": "rooms",
       "kinds": [
         "essay"
-      ],
-      "sunday": "headphones"
+      ]
     }
   ],
   "photos": {
@@ -148,9 +146,6 @@
       "rooms": [
         "wilson-wamm-room.jpg",
         "magico-m9-side.jpg"
-      ],
-      "headphones": [
-        "dcs-vivaldi-apex-dac.jpg"
       ]
     },
     "credit_by_file_prefix": {

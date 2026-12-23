@@ -89,7 +89,7 @@ ARTICLE = {
                      'items': {'type': 'object', 'additionalProperties': False, 'required': ['brand', 'product', 'category'],
                                'properties': {'brand': {'type': 'string', 'description': 'brand id from the list, or empty'},
                                               'product': {'type': 'string', 'description': 'full device name including the brand'},
-                                              'category': {'type': 'string', 'enum': ['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones']}}}},
+                                              'category': {'type': 'string', 'enum': ['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms']}}}},
         'sources': {'type': 'array', 'items': {'type': 'object', 'additionalProperties': False, 'required': ['label', 'url'],
                     'properties': {'label': {'type': 'string'}, 'url': {'type': 'string'}}}},
     },
@@ -179,7 +179,7 @@ PLAN = {
         'required': ['kind', 'category', 'subject', 'angle', 'device_index', 'theme_index'],
         'properties': {
             'kind': {'type': 'string', 'enum': ['review', 'essay']},
-            'category': {'type': 'string', 'enum': ['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones']},
+            'category': {'type': 'string', 'enum': ['loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms']},
             'subject': {'type': 'string', 'description': 'the device (full name) or the debate'},
             'angle': {'type': 'string', 'description': 'the hook: the paradox, contested opinion or hard pairing question'},
             'device_index': {'type': 'integer', 'description': 'index in dossier.devices for a review, else -1'},

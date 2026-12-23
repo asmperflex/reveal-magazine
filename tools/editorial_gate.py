@@ -78,6 +78,8 @@ def check(slug):
     has_img = re.search(r'^image:', fm, re.M) or (kind == 'compare' and re.search(r'^thumb:', fm, re.M))
     if not has_img: errs.append('no photo')
     w = len(words(body))
+    # Reveal does not cover headphones (owner's rule, 2026-12-23); amplifiers and DACs with a headphone socket are fine.
+    if re.search(r'\b(head|ear)phones?$|\bearspeakers?$', str(fmval(fm, 'type') or ''), re.I): errs.append('headphones are not covered')
     if slug in IMPORTED: return kind, w, errs
     if w < minw: errs.append(f'thin: {w} words < {minw}')
     src = fmval(fm, 'sources') or []

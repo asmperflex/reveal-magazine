@@ -36,7 +36,7 @@ Work in this order. Use exactly these commands (from the project folder; no othe
    see-through faces, a floor reflection, white slivers, missing feet or cables; repair with `--poly` or `--no-below`, or use `fade`.
    Use every good photo once: one for `image` and `thumb` (same file; `fit` "contain" and `tone` "studio" for a cut-out, "cover" and "graphite" for a fade), the others in the text, each as
    `![what is seen](../../assets/photos/NAME.webp)`, an empty line, then `*Caption. Photo: Source.*`
-7. If the maker is not in `src/data/brands.json`, add it at the end of the list, in the same form as the last entry there (one line per key; `founded` only if you are sure).
+7. If the maker is not in `src/data/brands.json`, add it at the end of the list, in the same form as the last entry there (one line per key; `founded` only if you are sure). `dek` says what the maker makes as a house, not only this product. `creed` is one short line of our own that describes the house (under 60 characters, true, unlike any other line in the file); never the title of an article and never presented as the maker's slogan.
 8. `{py} tools/import/check.py SLUG` until it says PASS. If it takes a real product or company name for a user name, add that one word to `pipeline/known-words.txt`; never add a person's forum name.
 9. Read the finished article once from top to bottom as a reader who may spend this sum. Correct what makes you stop.
 10. Write `.import/result.json`:

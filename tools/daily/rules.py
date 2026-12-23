@@ -10,7 +10,7 @@ CLICHES = ['delve', 'tapestry', 'testament to', 'in conclusion', 'game-changer',
            'unleash', 'look no further', 'whether you\'re', 'in today\'s', 'it is worth noting', 'it\'s worth noting', 'embark',
            'symphony of', 'audio nirvana', 'jaw-dropping', 'mind-blowing', 'next level', 'next-level', 'boasts', 'as an ai']
 KINDS = {'review', 'essay', 'profile'}
-CATS = {'loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms', 'headphones'}
+CATS = {'loudspeakers', 'amplification', 'digital', 'analogue', 'cables', 'rooms'}  # no headphones (owner's rule, 2026-12-23)
 
 
 def brand_ids():

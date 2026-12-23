@@ -91,7 +91,7 @@ Làm đúng các bước trong [`tools/import/PROMPT.md`](../tools/import/PROMPT
 - **Ảnh không bao giờ là khung chữ nhật trơn**: tên tệp phải bắt đầu bằng `cut-`, `fade-` hoặc `melt-`.
 - **Giữ ảnh gốc của Cheetah**. Ảnh là đời máy khác thì chú thích nói rõ.
 - Chỉ tiếng Anh, kiểu Anh. Không tên người dùng diễn đàn. Tiêu đề không cùng một khuôn. Giá và người nên mua có ngay ở phần mở.
-- Tai nghe không có mục riêng: xếp vào `loudspeakers`, `type` là "Headphones".
+- **Không đăng tai nghe** (Cheetah, 2026-12-23): bài về tai nghe thì bỏ qua. `editorial_gate.py` chặn mọi bài có `type` là tai nghe.
 
 ## Lỗi hay gặp trong bài nháp
 

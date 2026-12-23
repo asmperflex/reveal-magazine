@@ -50,7 +50,7 @@ const rows = Array.from({ length: Math.max(pros.length, cons.length) }, (_, i) =
     <p><b>{tr('To weigh against it')}.</b> {say(cons)}</p>
   </div>)}
 {kind === 'creed' && brand && (
-  <blockquote class="end-creed"><p>“{brand.data.creed}”</p><cite>{brand.data.name}, {brand.data.origin}</cite></blockquote>)}
+  <blockquote class="end-creed"><p>{brand.data.creed}</p><cite>{brand.data.name}, {brand.data.origin}</cite></blockquote>)}
 {kind === 'hallmarks' && brand && (
   <div class="end-marks"><h2>{tr('How to recognise the house')}</h2><ul>{brand.data.hallmarks.map((x: string) => <li>{x}</li>)}</ul><p>{brand.data.name}, {brand.data.origin}{brand.data.founded && `, ${tr('since')} ${brand.data.founded}`}</p></div>)}
 {kind === 'plaque' && (d.image ?? d.thumb) && (

@@ -19,7 +19,7 @@ Số báo hằng ngày và số đặc biệt hằng tháng làm đúng theo [QU
 |---|---|---|
 | **Tổng biên tập** | Tôn chỉ, chọn đề tài, duyệt cuối mọi bài, xử lý vi phạm | Quyết định cuối cùng |
 | **Thư ký tòa soạn** | Lập lịch bài, phân việc, giữ hồ sơ chấm điểm từng bài và từng biên tập viên | Trả bài về cho người viết |
-| **Biên tập viên chuyên mục** (Loa; Khuếch đại; Nguồn số; Analog; Dây & Nguồn điện & Phòng; Tai nghe) | Đọc diễn đàn và báo chí, viết bài theo cấu trúc Hook / Deep Synthesis | Đề xuất đề tài |
+| **Biên tập viên chuyên mục** (Loa; Khuếch đại; Nguồn số; Analog; Dây & Nguồn điện & Phòng) | Đọc diễn đàn và báo chí, viết bài theo cấu trúc Hook / Deep Synthesis | Đề xuất đề tài |
 | **Ban Kiểm chứng** | Đối chiếu mọi thông số, giá, câu trích, tên người dùng diễn đàn với nguồn | Chặn bài có dữ kiện không kiểm được |
 | **Biên tập ảnh** | Ảnh thật của hãng hoặc báo chí, ghi nguồn, đúng sản phẩm, đúng tông | Chặn bài thiếu ảnh hoặc ảnh sai |
 | **Biên tập ngôn ngữ** (Anh và Việt) | Giọng văn, cấm từ sáo rỗng, độ dài bản dịch, lỗi chữ | Chặn bài sai giọng |

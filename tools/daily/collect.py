@@ -20,8 +20,7 @@ EXTRA = ['Vivid Audio', 'Sonus faber', 'B&W 800', 'Bowers & Wilkins', 'Estelon',
          'T+A', 'Taiko', 'Grimm Audio', 'Weiss', 'Emm Labs', 'EMM Labs', 'Playback Designs', 'Lampizator', 'Aqua Acoustic',
          'Clearaudio', 'Brinkmann', 'Kuzma', 'SAT ', 'AMG Viella', 'Lyra', 'Koetsu', 'Ortofon MC Anna', 'Air Tight', 'Transrotor',
          'Transparent Audio', 'Transparent Cable', 'Kubala-Sosna', 'Kubala Sosna', 'Crystal Cable', 'AudioQuest Dragon', 'Audience',
-         'Stillpoints', 'Grand Prix Audio', 'Synergistic Research', 'Vibex', 'Isotek', 'PS Audio P20', 'Taiko Audio',
-         'Focal Utopia', 'Stax', 'HiFiMan Susvara', 'Abyss', 'Sennheiser HE 1', 'Meze Elite', 'Audeze CRBN', 'RAAL']
+         'Stillpoints', 'Grand Prix Audio', 'Synergistic Research', 'Vibex', 'Isotek', 'PS Audio P20', 'Taiko Audio']
 
 CAT_WORDS = {
     'loudspeakers': r'loudspeaker|speaker|tweeter|woofer|subwoofer|horn|cabinet|crossover',
@@ -30,7 +29,6 @@ CAT_WORDS = {
     'analogue': r'turntable|tonearm|cartridge|vinyl|phono|analog|analogue|record|reel|tape',
     'cables': r'cable|interconnect|power cord|power conditioner|conditioner|grounding|ground box|isolation|rack|footer',
     'rooms': r'room|acoustic|treatment|diffuser|absorber|listening space|placement|bass trap',
-    'headphones': r'headphone|earphone|iem|electrostatic|planar|headamp|head-amp',
 }
 
 

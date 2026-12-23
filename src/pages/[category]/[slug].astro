@@ -126,7 +126,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
           {houses.length > 0 && (
             <div class="houses">
               <h2 id="houses">{tr('The houses in this piece')}</h2>
-              {houses.map((h) => <a href={`/brands/${h!.id}/`}><small>{h!.data.origin}</small><b>{h!.data.name}</b><i>“{h!.data.creed}”</i><span>{h!.data.philosophy}</span></a>)}
+              {houses.map((h) => <a href={`/brands/${h!.id}/`}><small>{h!.data.origin}</small><b>{h!.data.name}</b><i>{h!.data.creed}</i><span>{h!.data.philosophy}</span></a>)}
             </div>)}
           <Ending d={d} kind={r.ending} brand={brand} toc={toc} cat={c.name} />
           {d.ask && <p class="ask"><small>{tr('A question to take with you')}</small>{d.ask}</p>}
