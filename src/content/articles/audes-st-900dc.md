@@ -14,14 +14,15 @@ summary: "Eight hundred hertz is a strange place to draw a line. It falls in the
 date: "2026-06-28"
 updated: "2026-12-23"
 readMinutes: 10
-price: "€2,850"
+price: "€2,850 / Hi-Fi+, 2024"
+priceUsd: 3100
 type: "Power Conditioner"
 pros: ["Sound opened up without losing snap", "Silent in operation"]
 cons: ["No voltage regulation", "Little grip for heavy plugs"]
 pull: "The reviewer found that the sound opened up and relaxed while percussion kept its snap."
-sources: [{"label": "Hi-Fi+: audes st 900dc power conditioner", "url": "https://hifiplus.com/articles/audes-st-900dc-power-conditioner/?utm_source=Default+hi-fi%2B+List&utm_campaign=a1d8eb3eaa-EMAIL_CAMPAIGN_2024_11_07_06_31&utm_medium=email&utm_term=0_-a1d8eb3eaa-%5BLIST_EMAIL_ID%5D&mc_cid=a1d8eb3eaa&mc_eid=41a60f8c19"}, {"label": "audes.ee: power conditioners", "url": "https://audes.ee/products/power-conditioners/st-900/#tab-2"}, {"label": "mister-hifi.nl: audes st 900dc power conditioner", "url": "https://mister-hifi.nl/en/product/reeds-verkocht/audes-st-900dc-power-conditioner/?attro-luidspreker-kabel=1597"}]
-image: {"src": "../../assets/photos/fade-audes-st-900dc-1.webp", "alt": "The ST-900DC from the front: a matte black enclosure, two round meters marked V and A, and a small silver badge near the right-hand edge.", "fit": "cover", "tone": "graphite", "credit": "mister-hifi.nl"}
-thumb: {"src": "../../assets/photos/fade-audes-st-900dc-1.webp", "alt": "The ST-900DC from the front: a matte black enclosure, two round meters marked V and A, and a small silver badge near the right-hand edge.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi+: Audes ST-900DC", "url": "https://hifiplus.com/articles/audes-st-900dc-power-conditioner/"}, {"label": "Audes: ST-900 power conditioners", "url": "https://audes.ee/products/power-conditioners/st-900/"}, {"label": "6moons: Audes power conditioners", "url": "https://6moons.com/industry_articles/audespower/"}, {"label": "Mister Hifi (Netherlands): ST-900DC", "url": "https://mister-hifi.nl/en/product/reeds-verkocht/audes-st-900dc-power-conditioner/"}, {"label": "Mono and Stereo: Audes ST-900V", "url": "https://www.monoandstereo.com/audes-st-900v-power-conditioner/"}]
+image: {"src": "../../assets/photos/fade-audes-st-900dc-meters.webp", "alt": "The matte black front of the ST-900DC with two round white meters, one for volts and one for amps, and a small silver Audes badge", "fit": "cover", "tone": "graphite", "credit": "mister-hifi.nl"}
+thumb: {"src": "../../assets/photos/fade-audes-st-900dc-meters.webp", "alt": "The matte black front of the ST-900DC with two round white meters, one for volts and one for amps, and a small silver Audes badge", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -55,9 +56,9 @@ The protective arrangements are easier to assess. There is overload protection, 
 
 There is also a witness for the prosecution, and it is Audes itself. The company advises against connecting anything with a switched-mode power supply, because noise injected back into the unit pollutes every outlet. This is the design's stated weakness, and it matters, since a modern digital front end may well include a streamer, server or network device fed by exactly such a supply. The transformer stands between the wall and the outlets; it does not stand between one outlet and the next. The owner must therefore find out what kind of supply each box uses, then send the offenders to the wall or to a second conditioner. A buyer who expected to plug in the whole rack and forget it should think again. I do count the candour in Audes's favour. My first concession, and a small one.
 
-![Volts on one dial, amps on the other: the front panel shows what comes in and what goes out.](../../assets/photos/fade-audes-st-900dc-2.webp)
+![The ST-900DC from above: a wide plain black cover over a low front with two meters](../../assets/photos/fade-audes-st-900dc-above.webp)
 
-*Volts on one dial, amps on the other: the front panel shows what comes in and what goes out. Photo: mister-hifi.nl.*
+*The plain black cover is machined MDF over a steel chassis. Photo: mister-hifi.nl.*
 
 ## Evidence Under Load
 
@@ -74,10 +75,6 @@ For vinyl, the conditioner worked with a Rega P10 turntable and a Tom Evans Groo
 Audes, for its part, holds that the most significant results come with power amplifiers connected, and that the unit suits solid-state and tube equipment alike. The first statement runs against a common instinct to protect only the sources. It also invites the load that puts the toroid under the greatest strain.
 
 Here the current meter becomes useful. Even with a substantial power amplifier in play, the reviewer's needle did not reach one amp, against a maximum output of 4 A. On its face that is generous headroom: less than a quarter of the limit, or under roughly 230 VA at mains voltage. It eases my worry about continuous capacity considerably. It says little about the surges, because a needle has inertia and cannot be expected to trace a peak lasting a few milliseconds. The meter testifies only to the average. Still, that is testimony, and I concede the second point: for a system of this order, 900 VA looks ample.
-
-![A plain black fascia with two analogue meters, marked V and A, and the Audes badge at right.](../../assets/photos/fade-audes-st-900dc-3.webp)
-
-*A plain black fascia with two analogue meters, marked V and A, and the Audes badge at right. Photo: mister-hifi.nl.*
 
 ## Living With It
 

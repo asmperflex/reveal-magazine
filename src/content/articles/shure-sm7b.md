@@ -14,15 +14,15 @@ summary: "The Shure SM58 costs less. It is more sensitive, and its frequency res
 date: "2026-07-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$369"
+price: "$369 / US, Sweetwater; €479 / France"
 priceUsd: 369
 type: "Microphone"
 pros: ["Rewards close, careful speech", "Effective against plosives"]
 cons: ["Needs a lot of clean gain", "Awkward with some mounts"]
 pull: "Still, an advantage that comes from making the user behave well is an advantage."
-sources: [{"label": "shure.com", "url": "https://www.shure.com/fr-FR/produits/microphones/sm7b?variant=SM7B&ptnr=lypning&sfid=influencer&variant=SM7B&pr_rd_page=2"}, {"label": "pubs.shure.com", "url": "https://pubs.shure.com/view/guide/SM7B/zh-TW.pdf"}, {"label": "shure.com", "url": "https://www.shure.com/en-US/products/microphones/sm7b?variant=SM7B&utm_source=google&utm_medium=cpc&utm_campaign=64-ao-cc-us-en-sl-jul24-conv-mco-brand&utm_term=sm7b-prosp&utm_content=&vdr=sl&sfid=ao-cc&gad_source=5&gclid=EAIaIQobChMIyIGQ_cXXiwMVX0b_AR2fJCbVEAAYASAAEgLmR_D_BwE&pr_rd_page=2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/shure-sm7db-interface-recommendation.61438/"}, {"label": "Steve Hoffman Music Forums: singers best microphones at 1000 00 or below", "url": "https://forums.stevehoffman.tv/threads/singers-best-microphones-at-1000-00-or-below.794961/"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/LivingInBellaVistaBuySell/posts/2389847364845193/?ref=fb_answers"}, {"label": "What's Best Forum: i need simple tips for recording and editing my voice", "url": "https://www.whatsbestforum.com/threads/i-need-simple-tips-for-recording-and-editing-my-voice.41873/#post-1102673"}, {"label": "shure.com.cn", "url": "https://www.shure.com.cn/zh-CN/products/microphones/sm7b?variant=SM7B-CHN"}, {"label": "sweetwater.com: SM7B shure sm7b cardioid dynamic vocal microphone", "url": "https://www.sweetwater.com/store/detail/SM7B--shure-sm7b-cardioid-dynamic-vocal-microphone/reviews"}]
-image: {"src": "../../assets/photos/fade-shure-sm7b-2.webp", "alt": "The black SM7B with its foam windscreen, carried on its black bracket: the hardware an EQ curve leaves behind.", "fit": "cover", "tone": "graphite", "credit": "Shure"}
-thumb: {"src": "../../assets/photos/fade-shure-sm7b-2.webp", "alt": "The black SM7B with its foam windscreen, carried on its black bracket: the hardware an EQ curve leaves behind.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Shure: SM7B product page", "url": "https://www.shure.com/en-US/products/microphones/sm7b"}, {"label": "Shure: SM7B user guide (PDF)", "url": "https://pubs.shure.com/view/guide/SM7B/zh-TW.pdf"}, {"label": "Shure France: SM7B", "url": "https://www.shure.com/fr-FR/produits/microphones/sm7b"}, {"label": "Audio Science Review: interface for the SM7dB", "url": "https://www.audiosciencereview.com/forum/index.php?threads/shure-sm7db-interface-recommendation.61438/"}, {"label": "Steve Hoffman Music Forums: microphones under $1,000", "url": "https://forums.stevehoffman.tv/threads/singers-best-microphones-at-1000-00-or-below.794961/"}, {"label": "What's Best Forum: recording and editing a voice", "url": "https://www.whatsbestforum.com/threads/i-need-simple-tips-for-recording-and-editing-my-voice.41873/"}, {"label": "Sweetwater: SM7B owner reviews", "url": "https://www.sweetwater.com/store/detail/SM7B--shure-sm7b-cardioid-dynamic-vocal-microphone/reviews"}]
+image: {"src": "../../assets/photos/fade-shure-sm7b-black.webp", "alt": "The black Shure SM7B in profile, foam windscreen to the left, hanging from its yoke", "fit": "cover", "tone": "graphite", "credit": "Shure"}
+thumb: {"src": "../../assets/photos/fade-shure-sm7b-black.webp", "alt": "The black Shure SM7B in profile, foam windscreen to the left, hanging from its yoke", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -64,9 +64,9 @@ A cardioid favours what is in front of it. The closer the mouth, the further the
 
 Set a condenser at the same distance, match the gain so that both record the voice at the same level, and it can perform similarly against the room. This is the awkward point for anyone who imagines that a dynamic capsule has some private means of refusing reflections. Polar pattern and geometry do most of that work. Low sensitivity enforces the geometry.
 
-![From behind, the SM7B shows its two slide switches, SHURE logo and yoke knobs, with the cable attached.](../../assets/photos/fade-shure-sm7b-1.webp)
+![The SM7B from behind, with two small slide switches, the Shure logo, the yoke and its knobs, and the cable looping up](../../assets/photos/fade-shure-sm7b-rear.webp)
 
-*From behind, the SM7B shows its two slide switches, SHURE logo and yoke knobs, with the cable attached. Photo: Shure.*
+*From behind: two slide switches, the yoke knobs, and the cable. Photo: Shure.*
 
 Comparisons with condensers bear this out, with some nuance. The Rode NT1 has been judged the more realistic of the two, yet it picks up more background noise in use, and the SM7B is preferred for untreated rooms and live work. One owner who also has a Neumann TLM 103 chooses the Shure for podcasting and ease of use. These are preferences formed in particular rooms at particular distances, and they should be read that way. Still, an advantage that comes from making the user behave well is an advantage.
 
@@ -84,9 +84,9 @@ It will not supply the upper-octave air of a good condenser. Shure specifies 50 
 
 Nor is it always wise to manufacture that shimmer. The high-frequency response has been described as non-linear and liable to sibilance when boosted, and one owner found that treble equalisation made the "s" sounds turn strange. A shelf raises everything in its path, including irregularities. A narrower, smaller correction, judged on the actual speaker, is the safer course, and sometimes the right amount is none.
 
-![A white-finished SM7B with black foam windscreen, its lettering on the black band and its cable leaving the body.](../../assets/photos/fade-shure-sm7b-3.webp)
+![The white SM7B with a black foam windscreen, its cable looping between mount and body](../../assets/photos/fade-shure-sm7b-white.webp)
 
-*A white-finished SM7B with black foam windscreen, its lettering on the black band and its cable leaving the body. Photo: Shure.*
+*The same microphone in white. Photo: Shure.*
 
 Flexibility is limited too. An AKG C414 offers switchable polar patterns; the SM7B offers one. In one direct assessment the Shure was the duller of the pair, while remaining realistic and faithful to the singer. The Electro-Voice RE20, another large-diaphragm broadcast dynamic, has been characterised as brighter and less full-bodied. Which is preferable depends on whether the voice in question needs light or ballast.
 

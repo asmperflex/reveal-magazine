@@ -14,14 +14,15 @@ summary: "Every equipment rack contains a prediction. Somebody decides how many 
 date: "2026-06-27"
 updated: "2026-12-23"
 readMinutes: 10
-price: "£800"
+price: "£800 / undated price index, \"Aria series\", not confirmed"
+priceUsd: 1000
 type: "Equipment Rack"
 pros: ["Adjustable shelf height", "Can grow with the system"]
 cons: ["Freedom costs some stiffness", "Check the load before adding heavy amplifiers"]
 pull: "The Aria offered a third course: buy the beginning, and add the rest when the equipment demanded it."
-sources: [{"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?457-My-System/page2&p=29454#post29454"}, {"label": "World Radio History: magazine archive: Hi Fi World 1994 09", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1994/Hi-Fi-World-1994-09.pdf"}, {"label": "son-video.com: bilt 1100 3 plateaux blanc", "url": "https://www.son-video.com/article/meubles-tv-video/erard/bilt-1100-3-plateaux-blanc/questions-reponses"}]
-image: {"src": "../../assets/photos/fade-alphason-aria-1.webp", "alt": "A design from the wider Alphason range, not the Aria.", "fit": "cover", "tone": "graphite", "credit": "richersounds.com"}
-thumb: {"src": "../../assets/photos/fade-alphason-aria-1.webp", "alt": "A design from the wider Alphason range, not the Aria.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi World, September 1994: Alphason advertisement (PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1994/Hi-Fi-World-1994-09.pdf"}, {"label": "The Art of Sound: a system on an Alphason stand", "url": "https://theartofsound.net/forum/showthread.php?457-My-System/page2"}]
+image: {"src": "../../assets/photos/cut-alphason-tv-stand.webp", "alt": "A later Alphason television stand with curved oak sides and four shelves of equipment, not the Aria rack", "fit": "contain", "tone": "studio", "credit": "richersounds.com"}
+thumb: {"src": "../../assets/photos/cut-alphason-tv-stand.webp", "alt": "A later Alphason television stand with curved oak sides and four shelves of equipment, not the Aria rack", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 

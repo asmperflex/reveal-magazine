@@ -14,19 +14,21 @@ summary: "A builder casts a concrete beam with a hollow duct running through it.
 date: "2026-06-27"
 updated: "2026-12-23"
 readMinutes: 9
+price: "9,900 PLN / 2.5 m pair, Eterna; $2,754 / 3 m pair, later G9"
+priceUsd: 2754
 type: "Speaker Cable"
 pros: ["Less intrusion, better-behaved starts of notes", "No added warmth or sparkle"]
 cons: ["Order comes before exuberance", "A battery to look after"]
 pull: "From Celesta to Eterna, the gains described are those of control: less intrusion, better-behaved beginnings to notes."
-sources: [{"label": "What's Best Forum: esprit cables", "url": "https://www.whatsbestforum.com/threads/esprit-cables.33388/page-5#post-911239"}, {"label": "Audiogon: esprit audio beta rca interconnect 1 2m new in box interconnects", "url": "https://www.audiogon.com/listings/lisaf0j1-esprit-audio-beta-rca-interconnect-1-2m-new-in-box-interconnects"}, {"label": "hifireport.com: esprit audio power cable review", "url": "https://www.hifireport.com/esprit-audio-power-cable-review/#main"}, {"label": "hifipig.com", "url": "https://www.hifipig.com/tag/hi-fi-news/page/191/"}]
-image: {"src": "../../assets/photos/fade-esprit-eterna-signature-1.webp", "alt": "Three black braided Eterna Signature speaker cables with red and black conductors and metal-tipped plugs, photographed against white. The set pictured is a later version of the model.", "fit": "cover", "tone": "graphite", "credit": "hifipig.com"}
-thumb: {"src": "../../assets/photos/fade-esprit-eterna-signature-1.webp", "alt": "Three black braided Eterna Signature speaker cables with red and black conductors and metal-tipped plugs, photographed against white. The set pictured is a later version of the model.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "High Fidelity (Poland): Esprit Eterna interconnects and speaker cables", "url": "https://highfidelity.pl/@main-1435&lang=en"}, {"label": "TMR Audio: Eterna G9 speaker cables, 3 m", "url": "https://tmraudio.com/products/esprit-audio-eterna-g9-speaker-cables-3m"}, {"label": "hifireport.com: Esprit power cables", "url": "https://www.hifireport.com/esprit-audio-power-cable-review/"}, {"label": "What's Best Forum: Esprit cables", "url": "https://www.whatsbestforum.com/threads/esprit-cables.33388/page-5"}, {"label": "Hifi Pig: Esprit news", "url": "https://www.hifipig.com/?p=197747"}, {"label": "Audiogon: Esprit Beta interconnect", "url": "https://www.audiogon.com/listings/lisaf0j1-esprit-audio-beta-rca-interconnect-1-2m-new-in-box-interconnects"}]
+image: {"src": "../../assets/photos/cut-esprit-eterna-signature-cable.webp", "alt": "A pair of black braided Eterna speaker cables with red and black tails, spade and plug ends, and a small black capsule on each", "fit": "contain", "tone": "studio", "credit": "hifipig.com"}
+thumb: {"src": "../../assets/photos/cut-esprit-eterna-signature-cable.webp", "alt": "A pair of black braided Eterna speaker cables with red and black tails, spade and plug ends, and a small black capsule on each", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
 A builder casts a concrete beam with a hollow duct running through it. When the concrete has hardened he threads a steel tendon down the duct, draws it tight with a jack and locks it at both ends. Then he hides the whole arrangement. The finished beam carries a permanent load that no visitor will see, put there to meet the loads that come and go: the wind, the traffic, the dinner party on the floor above.
 
-The Esprit Eterna Signature applies a similar thought to insulation. It is a speaker cable from a range that comes with a battery pack, and the battery's stated job is to apply a DC voltage that polarizes the dielectric, the insulating material around the conductors. An object asked to carry a signal from amplifier to loudspeaker, and to change it as little as possible, therefore arrives with a power source of its own. Why?
+The Esprit Eterna Signature applies a similar thought to insulation. It is a speaker cable from a range that comes with a battery pack, and the battery's stated job is to apply a steady 12 volts of DC that polarizes the dielectric, the insulating material around the conductors. An object asked to carry a signal from amplifier to loudspeaker, and to change it as little as possible, therefore arrives with a power source of its own. Why?
 
 ## The Tendon in the Wall
 
@@ -46,7 +48,7 @@ The intention, at least, fits the house position. Esprit's declared aim is to mi
 
 ## Sixteen Hundred and Eighty Threads
 
-If the battery is the tendon, the copper is the structure it is meant to serve. The Eterna speaker cables use 1,680-strand conductors of pure copper. The number invites a weaver's comparison, and the comparison is useful chiefly as a caution. A thread count tells us something about how a cloth is made and rather little, by itself, about how it wears.
+If the battery is the tendon, the copper is the structure it is meant to serve. The Eterna speaker cables use 1,680-strand conductors of pure copper, silver-plated in the later G9 version. The number invites a weaver's comparison, and the comparison is useful chiefly as a caution. A thread count tells us something about how a cloth is made and rather little, by itself, about how it wears.
 
 What fine stranding does offer is a conductor divided into many small members where it might have been a few stout ones. For a given amount of metal, that makes a more pliable bundle, a real kindness to anyone who has wrestled a stiff cable behind a heavy amplifier. It also places a multitude of contact surfaces inside the jacket, so the condition of the copper and the way the strands are held together both matter.
 
@@ -58,9 +60,9 @@ Phase is a matter of timing between frequencies. Strike a note on a piano and th
 
 Mechanical damping is the least glamorous item and perhaps the most architectural. A speaker cable lies across the floor of a room that a pair of loudspeakers is busy shaking, and the current passing through it exerts small forces of its own on the conductors. A builder would recognize the wish to keep the structure from answering back.
 
-![A white braided Esprit cable and its black metal connector with ridged grip, resting on a black box and orange card. The tag reads G9 and Made in France.](../../assets/photos/fade-esprit-eterna-signature-2.webp)
+![A white braided Esprit cable with a black plug engraved Eterna and a white collar reading G9, Made in France](../../assets/photos/fade-esprit-eterna-signature-plug.webp)
 
-*A white braided Esprit cable and its black metal connector with ridged grip, resting on a black box and orange card. The tag reads G9 and Made in France. Photo: highendaudio.fr.*
+*Another member of the family: an Eterna cable of the later G9 generation. Photo: highendaudio.fr.*
 
 ## Evidence From the Next Room
 
@@ -74,9 +76,11 @@ A professional review of Esprit's power cables supplies a second view, with its 
 
 The ladder suggests something about how a house grades its own work. From Celesta to Eterna, the gains described are those of control: less intrusion, better-behaved beginnings to notes. These are at least compatible with a design concerned with shielding and with the conduct of the dielectric, although compatibility is a weak form of proof. The step to Aura is described in terms of energy, a different sort of quality, and it leaves the Eterna in an interesting middle position. A listener who detects a family preference for order before exuberance may well be right about the power cables. The speaker cables must make their own case.
 
+They have had one hearing of their own. The Polish magazine *High Fidelity* reviewed an earlier Eterna speaker cable, priced at 9,900 złoty for 2.5 metres, and found it slightly warmer and smoother than the matching interconnect, with a more compact stage and less weight in the bass. Against Siltech cables it sounded crisper, faster and more open. So the family resemblance holds in part: quick and orderly, though not neutral to the point of having no manner at all.
+
 ## Questions to Put to the Dealer
 
-A good survey of a building notes which rooms could not be entered. Here the closed doors are electrical: we have no published resistance, capacitance or inductance for the Eterna Signature, no polarizing voltage, and no word on the battery's type or service life.
+A good survey of a building notes which rooms could not be entered. Here the closed doors are electrical: we have no published resistance, capacitance or inductance for the Eterna Signature, and no word on the battery's service life.
 
 A buyer should ask for all of these, and for the first three before anything else. A speaker cable forms part of the circuit between amplifier and loudspeaker, and those are its ordinary, measurable properties. Some amplifiers are particular about capacitance. Long runs make resistance worth attention, especially into loudspeakers whose impedance dips low. The owner of an unusual amplifier or a wide room has more to learn from three modest numbers than from any theory of insulation.
 

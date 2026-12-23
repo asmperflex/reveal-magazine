@@ -14,15 +14,15 @@ summary: "Ron Sutherland has said of his own PH-2000 that it \"sounded quite goo
 date: "2026-06-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$6,800"
+price: "$6,800 / US, mid-1990s"
 priceUsd: 6800
 type: "Phono Preamplifier"
 pros: ["Built to a generous budget", "Serious attention from reviewers"]
 cons: ["Not the quietest, its maker says", "Produced in small numbers"]
 pull: "Silence comes first because of what arrives at the input."
-sources: [{"label": "Positive Feedback: conversation ron sutherland", "url": "https://pollux.positive-feedback.com/interviews/conversation-ron-sutherland/"}, {"label": "Stereophile: sutherland direct line stage preamplifier brian damkroger", "url": "https://stereophile.com/content/sutherland-direct-line-stage-preamplifier-brian-damkroger"}]
-image: {"src": "../../assets/photos/fade-sutherland-engineering-ph-2000-1.webp", "alt": "From the wider Sutherland Engineering range, not the PH-2000.", "fit": "cover", "tone": "graphite", "credit": "Sutherland Engineering"}
-thumb: {"src": "../../assets/photos/fade-sutherland-engineering-ph-2000-1.webp", "alt": "From the wider Sutherland Engineering range, not the PH-2000.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: a conversation with Ron Sutherland", "url": "https://pollux.positive-feedback.com/interviews/conversation-ron-sutherland/"}, {"label": "Stereophile: Sutherland Direct Line Stage", "url": "https://www.stereophile.com/content/sutherland-direct-line-stage-preamplifier-brian-damkroger"}, {"label": "Stereophile: Sutherland PhD phono preamplifier", "url": "https://www.stereophile.com/content/sutherland-phd-mc-phono-preamplifier"}, {"label": "Stereophile: AcousTech PH-1", "url": "https://www.stereophile.com/content/acoustech-electronics-ph-1-phono-preamplifier"}, {"label": "Positive Feedback: Sutherland PhD", "url": "https://positive-feedback.com/Issue12/sutherlandphd.htm"}]
+image: {"src": "../../assets/photos/cut-sutherland-engineering-later.webp", "alt": "A slim silver Sutherland component with one indicator light, a later model and not the PH-2000 itself", "fit": "contain", "tone": "studio", "credit": "Sutherland Engineering"}
+thumb: {"src": "../../assets/photos/cut-sutherland-engineering-later.webp", "alt": "A slim silver Sutherland component with one indicator light, a later model and not the PH-2000 itself", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -52,7 +52,7 @@ Whatever noise the first active device generates is therefore in an exposed posi
 
 So when a phono designer says that his product was not the quietest, he is speaking about the centre of the task. He is also describing something with an audible meaning. Noise in a phono stage is commonly heard as a soft rush from the tweeters, sometimes with a hum beneath it, and it is most evident when the stylus is lifted and the volume left where it was. Once the music starts, it generally hides. It comes out again in the gaps, and at the ends of things: the last second of a piano chord, the moment after a singer stops and before the hall has quite finished with the sound. There the decay and the noise compete for the same small space, and if there is enough noise, the note seems to end a little sooner than it did in the studio.
 
-That is the general mechanism, and it would be unfair to convict the PH-2000 of the whole of it on the strength of one modest remark. "Wasn't the quietest" is a ranking with the rest of the table torn off. It might describe a unit that was faintly audible from the listening chair, or one that was perfectly discreet and merely beaten by a rival or two.
+That is the general mechanism, and it would be unfair to convict the PH-2000 of the whole of it on the strength of one modest remark. "Wasn't the quietest" is a ranking with the rest of the table torn off. It might describe a unit that was faintly audible from the listening chair, or one that was perfectly discreet and merely beaten by a rival or two. *Stereophile* later wrote, of a line stage derived from the C-2000, that Sutherland credited his power-supply layout with an uncanny silence shared by all his products, which argues for the milder reading.
 
 Sutherland's sentence also has a first half, and it should be given its due. The PH-2000 "sounded quite good." This is hardly the language of a man selling something. It is, if anything, the language of a man declining to, and it contains a perfectly sound observation, namely that a phono stage can please the ear with music playing while still leaving more noise behind that music than a rival does. Listeners have been making this bargain for as long as there have been records, many of which are themselves hardly models of quiet. A worn pressing, with its own steady commentary of ticks and rustle, will cover a good deal of electronic hiss. A clean one will not.
 

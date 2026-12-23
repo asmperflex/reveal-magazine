@@ -14,15 +14,15 @@ summary: "Seen from the front, a loudspeaker looks tidy. Ask where in depth each
 date: "2026-06-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,000 / each, 2009"
+price: "$1,000 / each, US, 2009"
 priceUsd: 1000
 type: "Bookshelf LCR Speaker"
 pros: ["Strong lower bass and treble extension", "Clear midrange"]
 cons: ["A Pinyon had the better sense of space", "Forward recordings need care"]
 pull: "The reviewer judged the PC 3.5 ahead in lower bass output, treble extension and midrange clarity."
-sources: [{"label": "Stereo Times: phase technology pc3 5 loudspeakers", "url": "https://stereotimes.com/post/phase-technology-pc3-5-loudspeakers/#content"}, {"label": "Audiogon: 5k or less speakers used or new", "url": "https://forum.audiogon.com/discussions/5k-or-less-speakers-used-or-new/post?postid=2022798"}, {"label": "Audiogon: not sure of term but i notice some distortion vibration coming out the", "url": "https://forum.audiogon.com/discussions/not-sure-of-term-but-i-notice-some-distortion-vibration-coming-out-the"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/todd1010/posts?page=4"}, {"label": "Audiogon: upgraded mccormack dna 1 or dennis had inspire sep", "url": "https://forum.audiogon.com/discussions/upgraded-mccormack-dna-1-or-dennis-had-inspire-sep"}, {"label": "phasetech.mseaudio.com", "url": "http://phasetech.mseaudio.com/PDFs/?pdf=1&product=5006"}, {"label": "houseofstereo.com: phase technology pc 3 5", "url": "https://houseofstereo.com/collections/all/products/phase-technology-pc-3-5"}]
-image: {"src": "../../assets/photos/fade-phase-technology-pc-3-5-1.webp", "alt": "The PC 3.5 in gloss black, its two woofers flanking the central module that carries the midrange and tweeter.", "fit": "cover", "tone": "graphite", "credit": "houseofstereo.com"}
-thumb: {"src": "../../assets/photos/fade-phase-technology-pc-3-5-1.webp", "alt": "The PC 3.5 in gloss black, its two woofers flanking the central module that carries the midrange and tweeter.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereo Times: Phase Technology PC-3.5 (2009)", "url": "https://stereotimes.com/post/phase-technology-pc3-5-loudspeakers/"}, {"label": "Secrets of Home Theater and High Fidelity: PC-3.5 review and measurements", "url": "https://hometheaterhifi.com/reviews/speaker/bookshelf/phase-technology-premier-collection-pc-3-5-lcr-speakers/"}, {"label": "Phase Technology: PC 3.5 data (PDF)", "url": "http://phasetech.mseaudio.com/PDFs/?pdf=1&product=5006"}, {"label": "House of Stereo: PC 3.5", "url": "https://houseofstereo.com/collections/all/products/phase-technology-pc-3-5"}, {"label": "Audiogon: speakers for $5,000 or less", "url": "https://forum.audiogon.com/discussions/5k-or-less-speakers-used-or-new"}, {"label": "Audiogon: distortion from a rear port", "url": "https://forum.audiogon.com/discussions/not-sure-of-term-but-i-notice-some-distortion-vibration-coming-out-the"}, {"label": "Audiogon: Dennis Had Inspire amplifier", "url": "https://forum.audiogon.com/discussions/upgraded-mccormack-dna-1-or-dennis-had-inspire-sep"}]
+image: {"src": "../../assets/photos/cut-phase-technology-pc-3-5-black.webp", "alt": "The PC 3.5 in gloss black: two woofers with grey mesh covers above and below a square module holding tweeter and midrange dome", "fit": "contain", "tone": "studio", "credit": "houseofstereo.com"}
+thumb: {"src": "../../assets/photos/cut-phase-technology-pc-3-5-black.webp", "alt": "The PC 3.5 in gloss black: two woofers with grey mesh covers above and below a square module holding tweeter and midrange dome", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -56,6 +56,10 @@ An LCR speaker holds two jobs with different furniture. As a left or right chann
 
 The rotating baffle is the PC 3.5's way around part of this. Lay the cabinet down, turn the module back, and the two smaller drivers keep their orientation to the room while the woofers move from above and below to left and right. At the upper crossover of 3.5 kHz a wavelength is only about 10 centimetres, so the relative position of midrange and tweeter counts for a good deal.
 
+![The PC 3.5 in natural cherry, showing the flat woofers and the square module between them that can be rotated](../../assets/photos/fade-phase-technology-pc-3-5-cherry.webp)
+
+*The cherry version. The square plate in the middle is the part that turns ninety degrees. Photo: hometheaterhifi.com.*
+
 Lower down the waves lengthen, to roughly half a metre at 700 Hz. There the module can do less. Two woofers spaced along a cabinet will behave differently along that axis than across it, and no amount of turning the domes changes the distance between them.
 
 A cradle base comes in the box, and an SST28 stand is optional. The 2009 reviewer got the best results on 24-inch stands with the grilles removed and the speakers placed where the resident reference monitors normally stood, and noted better imaging in a larger room. One owner uses Dynaudio Stand 20 supports filled with lead shot in an LCR system. The extra mass low down should make a tall, two-woofer cabinet harder to rock.
@@ -68,15 +72,15 @@ The Pinyon kept its advantage in space. It imaged more like a point source, whil
 
 The paperwork deserves the same scrutiny as the cabinet, because the published accounts do not always agree.
 
-The manufacturer puts the crossover points at 700 Hz and 3.5 kHz. The 2009 review gives 800 Hz and 3.5 kHz. A 100 Hz discrepancy at the lower point will not decide a purchase, though anyone planning to rework the network should establish which applies.
+The manufacturer puts the crossover points at 700 Hz and 3.5 kHz. The 2009 review gives 800 Hz and 3.5 kHz, and a later review in *Secrets of Home Theater and High Fidelity* gives 950 Hz and 4.5 kHz. The disagreement will not decide a purchase, though anyone planning to rework the network should establish which applies.
 
-Weight is stranger. The manufacturer lists 14.5 kg, or 32 lb, for each speaker, and a shipping weight of 17.2 kg, or 38 lb. The review gives 38 lb as the weight of each, a figure that looks suspiciously like the boxed one. Dimensions agree closely: 558.8 mm high, 200.7 mm wide and 312.4 mm deep, or 22 by 7.9 by 12.3 inches, against the review's 22 by 7⅞ by 12⁵⁄₁₆.
+Weight is stranger. The manufacturer lists 14.5 kg, or 32 lb, for each speaker, and a shipping weight of 17.2 kg, or 38 lb. The review gives 38 lb as the weight of each, a figure that looks suspiciously like the boxed one, while *Secrets* prints 28 lb. Dimensions agree closely: 558.8 mm high, 200.7 mm wide and 312.4 mm deep, or 22 by 7.9 by 12.3 inches, against the review's 22 by 7⅞ by 12⁵⁄₁₆.
 
 The warranty is the discrepancy that could cost money. The manufacturer states five years, limited; the review describes ten years, transferable. Rely on neither without written confirmation from the seller.
 
 Dates call for care too. The speaker was under review in November 2009, and dealer listings from 2017 and 2018 onward still present it as a three-way LCR or centre speaker. High-gloss black is the standard finish, with a magnetic black cloth grille; some listings add natural cherry or matte white. One ranking site estimates a release around 2021, which cannot be the debut of a product reviewed twelve years earlier. If a seller calls a pair recent, ask when it was made.
 
-One gap does bear on the purchase: no independent measurements exist for this model, so the quoted response, sensitivity and phase behaviour rest on the manufacturer's word. Some reassurance comes from how the speaker is made. According to the 2009 review, Phase Technology builds its drivers, crossovers and cabinets in-house and runs twelve quality-control and frequency-response tests on every unit before shipment. A design that depends on several drivers arriving together has every reason to want the driver, the filter and the box under one roof.
+Independent measurements do exist. *Secrets* measured the PC 3.5 above 300 Hz and called the listening-window response excellent, with a disturbance near 900 Hz that it traced to the crossover and only a small peak at 2.5 kHz. The reviewer also corrected its phase digitally and heard no difference. Sensitivity was not part of that test and still rests on the manufacturer's word. Further reassurance comes from how the speaker is made. According to the 2009 review, Phase Technology builds its drivers, crossovers and cabinets in-house and runs twelve quality-control and frequency-response tests on every unit before shipment. A design that depends on several drivers arriving together has every reason to want the driver, the filter and the box under one roof.
 
 ## What an Owner Found Behind the Port
 

@@ -14,15 +14,15 @@ summary: "Silence has a parts list. In the Creek EVO 100A it begins with a 360 W
 date: "2026-07-03"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,195"
+price: "$2,195 / US, Stereophile, 2015"
 priceUsd: 2195
 type: "Integrated Amplifier"
 pros: ["Intimate detail", "Quiet line inputs"]
 cons: ["Transformer buzz in one household", "Slightly generous balance on headphones"]
 pull: "He preferred the Creek for intimate detail and the Peachtree for large orchestral works."
-sources: [{"label": "creekaudio.com: Ruby Ruby2", "url": "https://www.creekaudio.com/wp-content/uploads/2021/02/Ruby-Ruby2.pdf"}, {"label": "creekaudio.com: Evolution 50100CD V1", "url": "https://www.creekaudio.com/wp-content/uploads/2016/04/Evolution-50100CD-V1.4.pdf"}, {"label": "creekaudio.com: product archive", "url": "https://creekaudio.com/product-archive/ruby-dac/"}, {"label": "Stereophile: creek evolution evo 100a integrated", "url": "https://stereophile.com/content/creek-evolution-evo-100a-integrated"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-589&lang=en"}, {"label": "Audiogon: apple airport express to dac", "url": "https://forum.audiogon.com/discussions/apple-airport-express-to-dac/post?postid=1387149#1387149"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/my-toroids-buzz.22587/"}, {"label": "AudioKarma: what to keep if you can only have two of them", "url": "https://audiokarma.org/forums/threads/what-to-keep-if-you-can-only-have-two-of-them.769942/page-2#post-17067527"}, {"label": "Steve Hoffman Music Forums: anyone have a creek integrated amp are you happy with it", "url": "https://forums.stevehoffman.tv/threads/anyone-have-a-creek-integrated-amp-are-you-happy-with-it.612487/#navigation"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/announce87637.html"}, {"label": "stereo.ru: homesound distributes epos creek", "url": "https://stereo.ru/news/homesound-distributes-epos-creek"}]
-image: {"src": "../../assets/photos/fade-creek-audio-evo-100a-2.webp", "alt": "With the lid off: the large toroidal transformer, circuit boards and heatsink fins sit behind a silver fascia with two large knobs and a small display", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
-thumb: {"src": "../../assets/photos/fade-creek-audio-evo-100a-2.webp", "alt": "With the lid off: the large toroidal transformer, circuit boards and heatsink fins sit behind a silver fascia with two large knobs and a small display", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Creek Evolution EVO 100A", "url": "https://www.stereophile.com/content/creek-evolution-evo-100a-integrated"}, {"label": "High Fidelity (Poland): Creek Evolution 100A", "url": "https://highfidelity.pl/@main-589&lang=en"}, {"label": "Creek: Evolution 50A, 100A and CD manual (PDF)", "url": "https://www.creekaudio.com/wp-content/uploads/2016/04/Evolution-50100CD-V1.4.pdf"}, {"label": "Creek: Ruby module (PDF)", "url": "https://www.creekaudio.com/wp-content/uploads/2021/02/Ruby-Ruby2.pdf"}, {"label": "Audio Science Review: my toroids buzz", "url": "https://www.audiosciencereview.com/forum/index.php?threads/my-toroids-buzz.22587/"}, {"label": "AudioKarma: which amplifier to keep", "url": "https://audiokarma.org/forums/threads/what-to-keep-if-you-can-only-have-two-of-them.769942/page-2"}, {"label": "Steve Hoffman Music Forums: Creek integrated owners", "url": "https://forums.stevehoffman.tv/threads/anyone-have-a-creek-integrated-amp-are-you-happy-with-it.612487/"}, {"label": "Audiogon: Creek and DACs", "url": "https://forum.audiogon.com/discussions/apple-airport-express-to-dac"}]
+image: {"src": "../../assets/photos/fade-creek-audio-evo-100a-open.webp", "alt": "An EVO 100A with its lid off on a show table: large toroidal transformer, circuit boards, silver front with two knobs and a small display", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/fade-creek-audio-evo-100a-open.webp", "alt": "An EVO 100A with its lid off on a show table: large toroidal transformer, circuit boards, silver front with two knobs and a small display", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -34,7 +34,7 @@ Creek says the relays are meant to do that. It has less to say about the owner w
 
 ## The price of quiet
 
-The EVO 100A arrived in the second half of 2014, a year after the smaller EVO 50A. Designed in the UK and made in China, it cost $2195 in the United States and 8300 PLN in Poland when the early reviews appeared; a later Russian price was 149,900 RUB. The case is slim, the front panel aluminium, the display OLED. Hi-Fi World went on to use one heavily as a reference amplifier. Nothing about the outline hints at how much of the interior is given over to keeping things apart.
+The EVO 100A arrived in the second half of 2014, a year after the smaller EVO 50A. Designed in the UK and made in China, it cost $2,195 in the United States and 8300 PLN in Poland when the early reviews appeared; a later Russian price was 149,900 RUB. The case is slim, the front panel aluminium, the display OLED. Hi-Fi World went on to use one heavily as a reference amplifier. Nothing about the outline hints at how much of the interior is given over to keeping things apart.
 
 The toroid comes first. Setting its windings in resin restrains their movement, which is one source of mechanical hum, and the Teflon at the mounting point is there to reduce the vibration that reaches the chassis. Reduce is the right verb. A washer is a small thing with a defined job.
 
@@ -74,9 +74,9 @@ The case sets its own terms. Over-temperature protection can trip if ventilation
 
 **The wiring.** Internal leads to the left and right binding posts differ in length, and the RCA sockets are not gold-plated. The reviewer who spotted both filed them as minor complaints, which seems the right drawer.
 
-![The rear panel: binding posts, RCA and XLR inputs and the IEC mains inlet, beneath a silver top with a vent grille](../../assets/photos/fade-creek-audio-evo-100a-1.webp)
+![The slim rear panel of the EVO 100A with eight speaker posts, RCA and XLR inputs, a removable module plate and the mains inlet](../../assets/photos/cut-creek-audio-evo-100a-back.webp)
 
-*The rear panel: binding posts, RCA and XLR inputs and the IEC mains inlet, beneath a silver top with a vent grille. Photo: tmraudio.com.*
+*Two pairs of speaker terminals, balanced and unbalanced inputs, and the plate that takes a DAC or tuner. Photo: tmraudio.com.*
 
 **The volume knob.** It sits too close to the 6.3 mm headphone jack. With a plug inserted, fingers and cable compete for the same space, and the remote becomes the easier choice.
 

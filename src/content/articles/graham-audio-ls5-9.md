@@ -10,19 +10,19 @@ tier: "high"
 category: "loudspeakers"
 product: "Graham Audio LS5/9"
 dek: "A BBC monitor from the 1980s made again, treble limit and all."
-summary: "The specification reads \"50Hz–16kHz (±3dB)\", and anyone used to modern loudspeaker literature will suspect a misprint. Treble is customarily quoted to 20kHz, often well beyond, and a loudspeaker costing several thousand dollars might be expected to claim at least the conventional limit of human hearing."
+summary: "A loudspeaker at $5,999 the pair that promises treble to 16kHz and no higher. The limit comes from the BBC, and so does most of what makes the LS5/9 worth hearing."
 date: "2026-07-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$5,999 / pair, US dealer"
+price: "$5,999 / pair, US; £3,839 UK, What Hi-Fi?, 2026"
 priceUsd: 5999
 type: "Bookshelf Speaker"
 pros: ["More nuanced than one owner's Harbeth SHL5+", "Tweeter level can be trimmed"]
 cons: ["Stops at sixteen kilohertz", "Not bright or forward, if that is what you want"]
 pull: "A tweeter level control survives, offering 1dB up or down."
-sources: [{"label": "The Absolute Sound: graham ls59 loudspeaker", "url": "https://www.theabsolutesound.com/articles/graham-ls59-loudspeaker/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-2151&lang="}, {"label": "Hi-Fi+: the great leap forward", "url": "https://hifiplus.com/articles/the-great-leap-forward/"}, {"label": "Naim Audio Community: marten speakers", "url": "https://community.naimaudio.com/t/marten-speakers/688/633?page=31"}, {"label": "diyAudio: non sibliant speakers", "url": "https://www.diyaudio.com/community/threads/non-sibliant-speakers.332700/"}, {"label": "Steve Hoffman Music Forums: musical fidelity bbc speakers ls5 9", "url": "https://forums.stevehoffman.tv/threads/musical-fidelity-bbc-speakers-ls5-9.1199283/"}, {"label": "Audiogon: graham ls5 9 differences about screws", "url": "https://forum.audiogon.com/discussions/graham-ls5-9-differences-about-screws"}, {"label": "grahamaudio.co.uk: graham audio ls5 9 review", "url": "https://www.grahamaudio.co.uk/post/graham-audio-ls5-9-review"}, {"label": "TMR Audio: graham audio ls5 9 bookshelf speakers 1", "url": "https://tmraudio.com/products/graham-audio-ls5-9-bookshelf-speakers-1"}]
-image: {"src": "../../assets/photos/fade-graham-audio-ls5-9-1.webp", "alt": "Light oak on a black metal stand, with the port at the upper right of the baffle and a plate that states the designation without further comment: LS5/9.", "fit": "cover", "tone": "graphite", "credit": "hificentre.com"}
-thumb: {"src": "../../assets/photos/fade-graham-audio-ls5-9-1.webp", "alt": "Light oak on a black metal stand, with the port at the upper right of the baffle and a plate that states the designation without further comment: LS5/9.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What Hi-Fi?: Graham Audio LS5/9 review (2026)", "url": "https://www.whathifi.com/speakers/hi-fi-speakers/graham-audio-ls5-9"}, {"label": "The Absolute Sound: Graham LS5/9", "url": "https://www.theabsolutesound.com/articles/graham-ls59-loudspeaker/"}, {"label": "High Fidelity (Poland): Graham Audio LS5/9", "url": "https://highfidelity.pl/@main-2151&lang="}, {"label": "Hi-Fi+: Triangle Signature Delta compared", "url": "https://hifiplus.com/articles/the-great-leap-forward/"}, {"label": "Naim Audio Community: Marten owners' thread", "url": "https://community.naimaudio.com/t/marten-speakers/688/633?page=31"}, {"label": "diyAudio: non-sibilant speakers", "url": "https://www.diyaudio.com/community/threads/non-sibliant-speakers.332700/"}, {"label": "Steve Hoffman Music Forums: Musical Fidelity LS5/9", "url": "https://forums.stevehoffman.tv/threads/musical-fidelity-bbc-speakers-ls5-9.1199283/"}, {"label": "Audiogon: Graham LS5/9 construction differences", "url": "https://forum.audiogon.com/discussions/graham-ls5-9-differences-about-screws"}, {"label": "Stone Audio: LS5/9 specifications", "url": "https://www.stoneaudio.co.uk/products/graham-audio-ls5-9-loudspeaker"}]
+image: {"src": "../../assets/photos/cut-graham-audio-ls5-9-stand.webp", "alt": "A Graham LS5/9 in light oak on a black metal stand, the port at the upper right of the baffle and the LS5/9 plate beside the tweeter", "fit": "contain", "tone": "studio", "credit": "hificentre.com"}
+thumb: {"src": "../../assets/photos/cut-graham-audio-ls5-9-stand.webp", "alt": "A Graham LS5/9 in light oak on a black metal stand, the port at the upper right of the baffle and the LS5/9 plate beside the tweeter", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -54,9 +54,9 @@ Between the two drivers, electrically speaking, stands Hughes's passive crossove
 
 Each finished pair is measured individually, and the assembler signs the rear. The grille, once held by Velcro, now locates on hidden magnets. Buyers of open-box stock should know that one prospective owner found what appeared to be two screws missing between the tweeter and the small vertical panel, and was told that the design had changed at some point. The dealer or manufacturer can settle which it is.
 
-![The pair in light veneer: dome above, grey cone below, and the round black opening that marks the reflex loading.](../../assets/photos/fade-graham-audio-ls5-9-2.webp)
+![A pair of Graham LS5/9 in cherry veneer, with grey cones, small domes behind mesh and the tweeter-level panel at the left](../../assets/photos/cut-graham-audio-ls5-9-pair.webp)
 
-*The pair in light veneer: dome above, grey cone below, and the round black opening that marks the reflex loading. Photo: hawthornestereo.com.*
+*The pair in cherry. The black strip beside the tweeter carries the level adjustment. Photo: hawthornestereo.com.*
 
 Support matters here, because a thin wall is a working part of the design and what it rests upon can alter its behaviour. Graham's own stands are spare constructions of relatively thin welded wire, on spikes, with the speakers secured by Blu-Tack at the four corners. Open "stool" stands in the Japanese manner also find favour, on the principle that the cabinet should be allowed to breathe. An LS5/9-optimised version of the Monitor Stand 600 has been listed with an optimum speaker height of 590mm. The common lesson is restraint: hold the box securely and do not smother it.
 
@@ -64,7 +64,7 @@ Support matters here, because a thin wall is a working part of the design and wh
 
 More than one maker has put the LS5/9 name on a cabinet. Rogers, whose original supplies the Graham's ancestry, has offered a 65th-anniversary version that omits the tweeter level control Graham retains. Musical Fidelity has issued a separate and cheaper LS5/9, listed at 50Hz–20kHz within ±4dB. Those additional four kilohertz have prompted at least one sceptic to ask whether a loudspeaker so specified can properly be called BBC at all. The question is pointed. It turns the apparent shortcoming of the Graham into a credential.
 
-The shared name has a practical hazard too. The figures of 460 x 275 x 285mm and 12kg belong to the Musical Fidelity, so anyone planning stands or shelf space for the Graham should confirm its size and weight with a dealer.
+The shared name has a practical hazard too. The two cabinets are nearly the same size: 460 x 275 x 285mm and 12kg for the Musical Fidelity, 460 x 280 x 275mm and 14kg for the Graham. The label at the front is the surer guide.
 
 Fidelity to a source also means fidelity to its irregularities. The Polish journal *High Fidelity* observed that the Graham's response is not flat, carrying emphasis around 2–3kHz and again at 11kHz, both inherited from the original Rogers. The first lies where the ear is acutely sensitive, and where consonants, bowed strings and brass acquire much of their edge. The second falls high enough to favour the sizzle of a cymbal over its body, and may help explain why a treble that stops at 16kHz need not sound dull. The same journal placed the overall balance closer to Harbeth's M30.1 than to the older M30 or the M40.1.
 
@@ -74,9 +74,9 @@ The contrast *Hi-Fi Plus* drew with the Triangle Signature Delta is broader. On 
 
 Within Graham's own catalogue the dearer LS8/1 reaches 20kHz, so the buyer who requires that number need not leave the house to find it. A listener who heard both the LS8/1 and the LS6 called them lovely. The LS5/9 keeps the old ceiling.
 
-![Two drivers to each cabinet, black bases below: the broadcaster's two-way arrangement in light wood veneer.](../../assets/photos/fade-graham-audio-ls5-9-3.webp)
+![Two slim floorstanding Graham LS5/9f loudspeakers in light wood on black plinths](../../assets/photos/fade-graham-audio-ls5-9-3.webp)
 
-*Two drivers to each cabinet, black bases below: the broadcaster's two-way arrangement in light wood veneer. Photo: hawthornestereo.com.*
+*The floorstanding LS5/9f, a sister model with the same pair of drivers in a taller cabinet. Photo: hawthornestereo.com.*
 
 ## What the Limit Costs
 
@@ -92,6 +92,6 @@ Small should not be taken to mean timid. At a retailer's demonstration on a Devi
 
 Adequate power comes first in choosing a partner. *High Fidelity* then advises an amplifier with little or no negative feedback, for a richly coloured tonal result, and itself used SPEC's RSP-501EX capacitor-based filter boxes with the speakers. A second Naim owner, running a 252, SuperCap DR and NAP 250 DR, reports that the Grahams "keep giving with every upgrade", and recommends the company's Fraim supports, Power-Line cables and Super Lumina looms. Another listener is replacing a Spendor SP2/2 with the LS5/9, evidence that the appeal extends to those already well acquainted with the British manner.
 
-The price has been quoted variously: a suggested $5,999 in one American dealer's listing, $6,999 when *The Absolute Sound* gave the speaker a Golden Ear award in 2017, and 17,900 złoty the pair in Poland. At any of those figures, a rival's marketing department would be tempted to round the treble upward.
+The price has moved about: $6,999 when *The Absolute Sound* gave the speaker a Golden Ear award in 2017, 17,900 złoty the pair in Poland, and £3,839 or $5,999 when *What Hi-Fi?* tested it in June 2026. That last review praised a natural midrange and clear insight, and warned that the speaker puts analysis before excitement. At any of those figures, a rival's marketing department would be tempted to round the treble upward.
 
 Graham's refusal to do so puts an awkward question to the buyer. Most of us shop for what a loudspeaker adds: another half-octave, a wider stage, a larger number at the end of the line. The BBC's engineers were asking what could be left out before a voice stopped sounding like its owner, and they settled the matter by going to hear the voice. Four decades on, the answer still fits in a cubic foot of thin birch. The sheet says sixteen. It means it.

@@ -14,14 +14,15 @@ summary: "The signal arrives at a WBT binding post, runs along copper hook-up wi
 date: "2026-07-07"
 updated: "2026-12-23"
 readMinutes: 10
-price: "€4,800 / v2 driver"
+price: "€4,800 / pair of v2 drivers, maker's list; £5,295 before VAT, UK dealer"
+priceUsd: 5500
 type: "Floorstanding Speaker"
 pros: ["No filter between amplifier and cone", "Large cone moves a short distance"]
 cons: ["Response is uneven on paper", "Some want more sweetness"]
 pull: "The design bets on moving a fair amount of air a short distance, under firm magnetic control."
-sources: [{"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=5933"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/cubeaudio7/2/"}, {"label": "Stereo Times: cube audio nenuphar loudspeakers by mike girardi", "url": "https://www.stereotimes.com/post/cube-audio-nenuphar-loudspeakers-by-mike-girardi/"}, {"label": "Audiogon: single driver speakers are they worth considering", "url": "https://forum.audiogon.com/discussions/single-driver-speakers-are-they-worth-considering/by_member?username=tkukielk"}, {"label": "diyAudio: high praise of 10 fullrange driver based loudspeaker", "url": "https://www.diyaudio.com/community/threads/high-praise-of-10-fullrange-driver-based-loudspeaker.349464/page-3"}, {"label": "Audiogon: symposium acoustics ultra 19 x 14 platform room treatments", "url": "https://www.audiogon.com/listings/lis9b9g3-symposium-acoustics-ultra-19-x-14-platform-room-treatments"}, {"label": "AudioKarma: open baffle epiphany", "url": "https://audiokarma.org/forums/threads/open-baffle-epiphany.566879/page-194#post-13475108"}, {"label": "cubeaudio.eu", "url": "https://cubeaudio.eu/products/f10-neo-v2?pr_prod_strat=similar&pr_rec_id=d8ba19ddd&pr_rec_pid=10565215158536&pr_ref_pid=10565232001288&pr_seq=uniform"}, {"label": "avplus.fi: cube audiolta kaksi uutta elementtia ja yksi lattiakaiutin", "url": "https://avplus.fi/cube-audiolta-kaksi-uutta-elementtia-ja-yksi-lattiakaiutin/"}]
-image: {"src": "../../assets/photos/fade-cube-audio-f10-neo-1.webp", "alt": "Gold cone, small central dome, square white plate and eight screw holes: the public face of the F10 Neo", "fit": "cover", "tone": "graphite", "credit": "kjfaudio.com"}
-thumb: {"src": "../../assets/photos/fade-cube-audio-f10-neo-1.webp", "alt": "Gold cone, small central dome, square white plate and eight screw holes: the public face of the F10 Neo", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Cube Audio: F10 Neo v2", "url": "https://cubeaudio.eu/products/f10-neo-v2"}, {"label": "Hifi Collective: F10 Neo V2, sold in pairs", "url": "https://hificollective.co.uk/drive-units/cube-audio-f10-neo.html"}, {"label": "6moons: Cube Audio Nenuphar v2", "url": "https://6moons.com/audioreview_articles/cubeaudio7/2/"}, {"label": "Stereo Times: Cube Audio Nenuphar", "url": "https://www.stereotimes.com/post/cube-audio-nenuphar-loudspeakers-by-mike-girardi/"}, {"label": "Mono and Stereo: Cube Audio", "url": "https://www.monoandstereo.com/?p=5933"}, {"label": "diyAudio: 10-inch full-range driver discussion", "url": "https://www.diyaudio.com/community/threads/high-praise-of-10-fullrange-driver-based-loudspeaker.349464/page-3"}, {"label": "Audiogon: are single-driver speakers worth considering?", "url": "https://forum.audiogon.com/discussions/single-driver-speakers-are-they-worth-considering"}, {"label": "AudioKarma: open baffle epiphany", "url": "https://audiokarma.org/forums/threads/open-baffle-epiphany.566879/page-194"}]
+image: {"src": "../../assets/photos/cut-cube-audio-f10-neo-face.webp", "alt": "The F10 Neo from the front: a gold paper main cone, smaller whizzer cones and a metal dome in a square white plate", "fit": "contain", "tone": "studio", "credit": "kjfaudio.com"}
+thumb: {"src": "../../assets/photos/cut-cube-audio-f10-neo-face.webp", "alt": "The F10 Neo from the front: a gold paper main cone, smaller whizzer cones and a metal dome in a square white plate", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -31,7 +32,7 @@ Consider what did not happen on the way. No capacitor was consulted. No inductor
 
 The appeal of the crossover-less loudspeaker is easily stated. The difficulty is that a single driver asked to cover nearly everything still has to divide the work somehow. Taking out the crossover did not take out the complexity, which has moved into paper, phenolic and 81 magnets.
 
-Cube Audio, whose drivers, cones and voice coils are made and assembled by hand in Poland, spent more than a year developing the F10 Neo, a 10-inch unit intended to outdo its own 8-inch designs. It powers the Nenuphar floorstander, which was priced at €16,900 a pair in one review and $14,900 in another, both from around 2018 to 2021. The driver is also sold on its own, listed in v2 form at €4,800; ask whether that buys one or two before reaching for a card. For an object defined by what it leaves out, quite a lot has gone in.
+Cube Audio, whose drivers, cones and voice coils are made and assembled by hand in Poland, spent more than a year developing the F10 Neo, a 10-inch unit intended to outdo its own 8-inch designs. It powers the Nenuphar floorstander, which was priced at €16,900 a pair in one review and $14,900 in another, both from around 2018 to 2021. The driver is also sold on its own, in v2 form, at €4,800 from the maker. A British dealer that lists it at £5,295 before tax says it comes only in pairs. For an object defined by what it leaves out, quite a lot has gone in.
 
 ## A Crossover Made of Paper
 
@@ -53,11 +54,11 @@ The family resemblance is to Lowther, the old British name in whizzer-equipped d
 
 ## Eighty-One Magnets and a Spring
 
-The motor is all neodymium: 81 magnets weighing 1,480 g. The complete driver weighs 6 kg, so roughly a quarter of it is magnet. Together they put 2.4 tesla across a 9 mm gap. A copper Faraday ring is included, and components are CNC-machined to a tolerance of 0.01 mm.
+The motor is all neodymium: 81 magnets weighing 1,480 g. The complete driver weighs 6 kg, so roughly a quarter of it is magnet. Together they put 2.4 tesla into a gap 9 mm high. A copper Faraday ring is included, and components are CNC-machined to a tolerance of 0.01 mm.
 
-![The working end: gold cone and copper-coloured dome in a white square frame, with finned magnet and red and black terminals behind](../../assets/photos/fade-cube-audio-f10-neo-2.webp)
+![The F10 Neo at an angle, with its white square frame, finned magnet housing and terminals behind the gold cone](../../assets/photos/cut-cube-audio-f10-neo-angle.webp)
 
-*The working end: gold cone and copper-coloured dome in a white square frame, with finned magnet and red and black terminals behind. Photo: refinedaudio.com.*
+*Most of the money is at the back: the finned housing holds the neodymium motor. Photo: refinedaudio.com.*
 
 The voice coil is underhung, meaning it is shorter than the magnetic gap in which it travels. Over ±3 mm it remains wholly within the field, so the force available for a given current stays consistent as the coil moves. The maximum is quoted as ±6 mm. The two numbers should not be confused: the first marks the region of orderly conduct, the second the threshold of damage.
 
@@ -67,7 +68,7 @@ The part that holds the coil centred is where Cube departs furthest from custom.
 
 The suspension, in other words, does very little to stop the cone. The motor and the amplifier do nearly all of it. The hoped-for reward lies in the quietest material, such as the last seconds of a held piano chord as its upper partials fade before its lower ones, which a lossier suspension might spend as heat. The price of that arrangement is dependence: the choice of amplifier matters more than usual.
 
-The remaining parameters will interest anyone holding a jigsaw. Free-air resonance is 40 Hz, compliance 0.74 mm/N, equivalent volume 53 litres and DC resistance 6 ohms. They are not an invitation to improvise. Cube's founder has advised against putting the F10 Neo into a generic box, and the published DIY plans are not the Nenuphar by another name: depth and port location differ. One owner went the custom route with Salk Sound cabinets, built to Cube's specification with a double MDF front baffle, which is the sensible end of independent thought.
+The remaining parameters will interest anyone holding a jigsaw. Cube gives a free-air resonance of 40 Hz, compliance of 0.74 mm/N, an equivalent volume of 53 litres and a DC resistance of 6 ohms. The British dealer prints a different set for the same v2 driver: 30 Hz, 127 litres, 346 cm² of cone and a total Q of 0.43. A box drawn from one sheet would be wrong for the other, so measure the pair in hand. The figures are not an invitation to improvise. Cube's founder has advised against putting the F10 Neo into a generic box, and the published DIY plans are not the Nenuphar by another name: depth and port location differ. One owner went the custom route with Salk Sound cabinets, built to Cube's specification with a double MDF front baffle, which is the sensible end of independent thought.
 
 Handwork has its homely side, too. A buyer of original-version OEM drivers, pulled from a Nenuphar during a v2 upgrade, found no decals on the back and some assembly residue on the magnet. Neither affects a Thiele/Small parameter, but at these prices the eye may wish to be consulted as well.
 
@@ -81,9 +82,9 @@ Cube specifically suggests amplifiers built around the 2A3, Px4 and 45 triodes. 
 
 The First Watt SIT-3 makes an instructive case. A Stereophile show report praised its balance between sweet and very clear, and one forum member considers its damping factor of 30 a good fit for so firmly controlled a driver. One owner nevertheless found it a tad too polite, preferring a PrimaLuna Evo 300, which sounded more alive and rarely needed to go beyond a quarter of its volume range. Those who have tried both the SIT-1 and SIT-3 are reported to favour the SIT-1 with the Nenuphar. A damping factor, it turns out, is a number and not a marriage certificate.
 
-![Black frame, amber-gold cone and finned rear heatsink: a good deal of metalwork for an amplifier of three watts to address](../../assets/photos/fade-cube-audio-f10-neo-3.webp)
+![The F10 Neo with a black frame, gold cone and finned magnet housing seen from the side](../../assets/photos/cut-cube-audio-f10-neo-black.webp)
 
-*Black frame, amber-gold cone and finned rear heatsink: a good deal of metalwork for an amplifier of three watts to address. Photo: kjfaudio.com.*
+*The same driver in black, a good deal of metalwork for three watts to address. Photo: kjfaudio.com.*
 
 Placement is pleasantly undemanding. Reviewers have had good results within 15 inches of the wall behind the speakers, without midrange overhang, and also in a favoured position spanning nearly a third of the room. The Acoustic Zen Crescendo, in one reviewer's experience, wanted at least 32 inches. In a small household, the 17-inch difference is a meaningful quantity of furniture.
 

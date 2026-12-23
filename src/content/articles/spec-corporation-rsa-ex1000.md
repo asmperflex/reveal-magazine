@@ -6,7 +6,7 @@ kind: "review"
 layout: "noir"
 ending: "night"
 next: "cards"
-tier: "high"
+tier: "ultra"
 category: "amplification"
 product: "Spec Corporation RSA-EX1000"
 dek: "A Japanese switching amplifier that keeps its remote receiver in a box outside."
@@ -14,20 +14,21 @@ summary: "The Spec Corporation RSA-EX1000 will not let its own remote-control re
 date: "2026-07-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€29,000"
+price: "€29,000 / Positive Feedback, 2025; $42,000 US, UltraAudio, 2026"
+priceUsd: 42000
 type: "Integrated Amplifier"
 pros: ["Transparent, with sweet highs", "Follows a bass line clearly"]
 cons: ["Extra box is an inconvenience", "LEDs are too bright for one reviewer"]
 pull: "The same assessment found it transparent, its highs sweet and well differentiated."
-sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-4874&"}, {"label": "Positive Feedback: spec rsa ex1000 integrated amplifier", "url": "https://positive-feedback.com/high-fidelity/spec-rsa-ex1000-integrated-amplifier/"}, {"label": "Positive Feedback: wojciech pacula", "url": "https://positive-feedback.com/author/wojciech-pacula/page/2/"}, {"label": "Hifisentralen (Norway): svadasprk finnes det en grense for hvor dry en produktbeskrivelse kan bli", "url": "https://www.hifisentralen.no/forumet/threads/svadaspr%c3%85k-finnes-det-en-grense-for-hvor-dr%c3%b8y-en-produktbeskrivelse-kan-bli.99504/page-15"}, {"label": "ultraaudio.com: spec rsa ex1000 integrated amplifier", "url": "https://ultraaudio.com/index.php/equipment-menu/1319-spec-rsa-ex1000-integrated-amplifier"}, {"label": "hifiverse.io", "url": "https://www.hifiverse.io/en/tags/spec"}]
-image: {"src": "../../assets/photos/fade-spec-corporation-rsa-ex1000-3.webp", "alt": "Gold numerals, one to five, beside a matte black knob; the amplifier offers five line inputs.", "fit": "cover", "tone": "graphite", "credit": "ultraaudio.com"}
-thumb: {"src": "../../assets/photos/fade-spec-corporation-rsa-ex1000-3.webp", "alt": "Gold numerals, one to five, beside a matte black knob; the amplifier offers five line inputs.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: SPEC RSA-EX1000 (2025)", "url": "https://positive-feedback.com/high-fidelity/spec-rsa-ex1000-integrated-amplifier/"}, {"label": "SoundStage! Ultra: Spec RSA-EX1000 (2026)", "url": "https://ultraaudio.com/index.php/equipment-menu/1319-spec-rsa-ex1000-integrated-amplifier"}, {"label": "High Fidelity (Poland): SPEC RSA-EX1000", "url": "https://highfidelity.pl/@main-4874&"}, {"label": "Hifiverse: SPEC", "url": "https://www.hifiverse.io/en/tags/spec"}, {"label": "Hifisentralen (Norway): on product descriptions", "url": "https://www.hifisentralen.no/forumet/threads/svadaspr%c3%85k-finnes-det-en-grense-for-hvor-dr%c3%b8y-en-produktbeskrivelse-kan-bli.99504/page-15"}]
+image: {"src": "../../assets/photos/fade-spec-corporation-rsa-ex1000-jack.webp", "alt": "The remote-control jack of the RSA-EX1000 with its black plug inserted, beside the caution label and the serial plate", "fit": "cover", "tone": "graphite", "credit": "ultraaudio.com"}
+thumb: {"src": "../../assets/photos/fade-spec-corporation-rsa-ex1000-jack.webp", "alt": "The remote-control jack of the RSA-EX1000 with its black plug inserted, beside the caution label and the serial plate", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
 The Spec Corporation RSA-EX1000 will not let its own remote-control receiver indoors. The receiver lives in a small external box, tethered to the amplifier by a 3.5mm lead and fed by its own IEC mains cable. Having gone to the trouble of building it, the manufacturer then advises that for the best sound you leave it disconnected.
 
-This is an integrated amplifier that declines a good many things. It has no digital-to-analogue converter, no phono stage and no Bluetooth. Its output transistors carry no heatsinks, and its audio signal never enters the circuit that takes your volume setting. Its maker even professes to add no "taste" of its own to the music.
+This is an integrated amplifier that costs €29,000 in Europe, $42,000 in North America, and declines a good many things. It has no digital-to-analogue converter, no phono stage and no Bluetooth. Its output transistors carry no heatsinks, and its audio signal never enters the circuit that takes your volume setting. Its maker even professes to add no "taste" of its own to the music.
 
 What sort of thinking treats a microprocessor as a contaminant? The answer begins with Tsutomu Banno, SPEC's chief engineer, whose premise concerns the very small. The timbre of an instrument, he holds, is formed by many overlapping harmonics at very low levels. They let a listener tell an oboe from a clarinet when both play the same note. Blur them between source and loudspeaker and the pitch survives, but the identity suffers. An amplifier that hopes to sound real must therefore protect the faintest part of the signal before it attends to anything else. Every refusal in this design can be read as a consequence of that idea. Whether every consequence is justified is a separate question.
 
@@ -41,9 +42,9 @@ The remote receiver falls to the same logic. It needs a small processor to read 
 
 One may approve of that last restriction as a safeguard and still find it tiresome by the second evening. As for the sonic benefit of unplugging the box, the same reviewer could not reliably hear a difference. A buyer may reasonably leave it connected.
 
-![The remote jack with its black plug inserted, beside the caution and serial labels: the one thread to the exiled receiver.](../../assets/photos/fade-spec-corporation-rsa-ex1000-2.webp)
+![The matte black input knob of the RSA-EX1000 with gold numerals one to five](../../assets/photos/fade-spec-corporation-rsa-ex1000-knob.webp)
 
-*The remote jack with its black plug inserted, beside the caution and serial labels: the one thread to the exiled receiver. Photo: ultraaudio.com.*
+*Five inputs, one matte black knob. Photo: ultraaudio.com.*
 
 <!-- cut -->
 
@@ -67,9 +68,9 @@ The analogy deserves a moment's care. A violin is built to resonate, because res
 
 Sceptics have been blunter. The language surrounding the wooden chassis has drawn mockery on the forums, as has the claim of a high signal-to-noise ratio. A gentler objection is aesthetic: the design uses wood and then leaves it off the top, the one surface where it might most have pleased the eye. What the owner looks down on instead is a plain grey panel above a black chassis. The restraint is consistent, if a little severe.
 
-![Black chassis and grey top seen from behind, with speaker terminals, RCA and XLR inputs, attenuation switches and remote jack.](../../assets/photos/fade-spec-corporation-rsa-ex1000-1.webp)
+![The back of the RSA-EX1000 with speaker terminals, three pairs of RCA inputs, four XLR sockets and two attenuation switches](../../assets/photos/cut-spec-corporation-rsa-ex1000-back.webp)
 
-*Black chassis and grey top seen from behind, with speaker terminals, RCA and XLR inputs, attenuation switches and remote jack. Photo: ultraaudio.com.*
+*Three pairs of RCA, two of XLR, and the small switches that lower the sensitivity. Photo: ultraaudio.com.*
 
 An amplifier that asks for trust in small things should be specified carefully in large ones, and here the published figures disagree. The manufacturer's ratings, as given by Positive Feedback, are 300 watts into 4 ohms and 150 watts into 8 ohms. UltraAudio and Hifiverse state 200 watts per channel into 4 ohms. Frequency response is 10 Hz to 30 kHz, within ±1 dB in one account and ±3 dB in another. Weight is 27 or 28 kilograms. The dimensions appear as 450 × 170 × 430 mm in one place and 450 × 180 × 523.5 mm in another, a gap in depth that could decide whether the amplifier fits a rack. The manufacturer claims total harmonic distortion of 0.02 per cent at 1 kHz and 80 per cent of output.
 

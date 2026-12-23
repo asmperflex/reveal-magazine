@@ -14,13 +14,15 @@ summary: "The platter of the EAT Forte S weighs 15 kg, rides on a ceramic ball, 
 date: "2026-07-05"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£5,998 / UK dealer, 2026; $12,899 US with C-Note arm and cartridge"
+priceUsd: 8000
 type: "Turntable"
 pros: ["Hard, low-friction bearing", "Heavy platter with magnetic support"]
 cons: ["Control unit failure reported by one owner", "Check spares and the supply version"]
 pull: "In the Forte S an inverted bearing sets a ceramic ball against a Teflon surface, a hard, smooth sphere on a slippery bed."
-sources: [{"label": "Hi-Fi+: eat fortissimo turntable", "url": "https://test.hifiplus.com/articles/eat-fortissimo-turntable/"}, {"label": "The Absolute Sound: eat to unveil new ultra high performance platter and tonearm at axpona 2019", "url": "https://test.theabsolutesound.com/articles/eat-to-unveil-new-ultra-high-performance-platter-and-tonearm-at-axpona-2019/"}, {"label": "Hifisentralen (Norway): venner af europeanaudioteam", "url": "https://www.hifisentralen.no/forumet/threads/venner-af-europeanaudioteam.96434/#post-3355068"}, {"label": "avcomfort.ru", "url": "https://www.avcomfort.ru/good101771.html"}, {"label": "pult.ae: eat forte s turntable piano black finish with f note vt tonearm", "url": "https://pult.ae/product/eat-forte-s-turntable-piano-black-finish-with-f-note-vt-tonearm"}]
-image: {"src": "../../assets/photos/fade-eat-forte-s-2.webp", "alt": "Forte S in gloss black, with brushed aluminium platter, two black posts capped in silver, and a three-button speed panel", "fit": "cover", "tone": "graphite", "credit": "EAT (European Audio Team)"}
-thumb: {"src": "../../assets/photos/fade-eat-forte-s-2.webp", "alt": "Forte S in gloss black, with brushed aluminium platter, two black posts capped in silver, and a three-button speed panel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stone Audio: EAT Forte S (UK)", "url": "https://www.stoneaudio.co.uk/products/eat-forte-s-turntable"}, {"label": "Audio Advisor: EAT Forte S with C-Note (US)", "url": "https://www.audioadvisor.com/products/eat-forte-s-with-c-note-tonearm"}, {"label": "Hi-Fi News: EAT Fortissimo and F-Note", "url": "https://www.hifinews.com/content/eat-fortissimof-note-turntablearm"}, {"label": "The Absolute Sound: EAT at Axpona 2019", "url": "https://www.theabsolutesound.com/articles/eat-to-unveil-new-ultra-high-performance-platter-and-tonearm-at-axpona-2019/"}, {"label": "Hifisentralen (Norway): EAT owners' thread", "url": "https://www.hifisentralen.no/forumet/threads/venner-af-europeanaudioteam.96434/"}, {"label": "Pult: EAT Forte S with F-Note VT", "url": "https://pult.ae/product/eat-forte-s-turntable-piano-black-finish-with-f-note-vt-tonearm"}]
+image: {"src": "../../assets/photos/fade-eat-forte-s-walnut-arm.webp", "alt": "A walnut Forte S from close up: carbon-fibre arm with chrome headshell and counterweight beside the thick aluminium platter and clamp", "fit": "cover", "tone": "graphite", "credit": "EAT (European Audio Team)"}
+thumb: {"src": "../../assets/photos/fade-eat-forte-s-walnut-arm.webp", "alt": "A walnut Forte S from close up: carbon-fibre arm with chrome headshell and counterweight beside the thick aluminium platter and clamp", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -32,9 +34,9 @@ One report is not a failure rate, and it would be unfair to treat it as one. It 
 
 ## What Was Taken Out
 
-The original Forte has been in the European Audio Team catalogue for over a dozen years. The Forte S followed its success as the small sibling, a more compact turntable that keeps much of the high-mass thinking. "Small" is relative. The Forte is 70 cm wide and the Forte S is 55 cm. Fifteen centimetres have gone, a little over a fifth of the original width, and for many equipment racks that decides whether the thing can be housed at all.
+The original Forte has been in the European Audio Team catalogue for over a dozen years. The Forte S followed its success as the small sibling, a more compact turntable that keeps much of the high-mass thinking. It costs £5,998 at a British dealer in 2026, and $12,899 in the United States with EAT's C-Note arm and a cartridge fitted, so it is aimed at someone who wants a heavy turntable and has a rack of ordinary width. "Small" is relative. The Forte is 70 cm wide and the Forte S is 55 cm. Fifteen centimetres have gone, a little over a fifth of the original width, and for many equipment racks that decides whether the thing can be housed at all.
 
-The saving came from the layout. On the Forte, two motors sit in separate housings. On the S, a single chassis of MDF, metal and sand takes in everything, with both motors mounted symmetrically to the right of the platter. The larger model needs two belts of different lengths; the smaller one does not.
+The saving came from the layout. On the Forte, two motors sit in separate housings. On the S, a single chassis of MDF, metal and sand takes in everything, with both motors mounted symmetrically beside the platter. The larger model needs two belts of different lengths; the smaller one does not.
 
 That is a real simplification. Belts of unequal length have unequal free spans, and free span helps to govern how a belt stretches and recovers under load. Remove the inequality and there is one less variable to manage.
 
@@ -56,9 +58,9 @@ The Fortissimo S shows how far EAT is prepared to take the idea. Its platter, ma
 
 Large metal discs also ring. Left alone, one will store vibration and release it late, under music that has already moved on. EAT treats the platter in two places: sorbothane, a soft polymer that turns vibration into small amounts of heat, on the underside, and a damping mat of recycled vinyl on the outer edge. The place to check their work is the tail of a sound, such as a struck piano string left to fade or a rimshot in a dry studio. Any ringing would blur the moment when the note stops.
 
-![A dark, high-gloss wood plinth carries the silver-rimmed platter, black mat and clamp, with a carbon-fibre arm tube to the right and a green status light in front](../../assets/photos/fade-eat-forte-s-1.webp)
+![The whole Forte S in dark macassar gloss, with its name on the control panel, a belt pulley at the left and a carbon-fibre arm at the right](../../assets/photos/melt-eat-forte-s-macassar.webp)
 
-*A dark, high-gloss wood plinth carries the silver-rimmed platter, black mat and clamp, with a carbon-fibre arm tube to the right and a green status light in front. Photo: EAT (European Audio Team).*
+*The Forte S entire, its name on the control panel at the front. Photo: EAT (European Audio Team).*
 
 Weight sends its bill to the bearing, where friction and wear grow with load. In the Forte S an inverted bearing sets a ceramic ball against a Teflon surface, a hard, smooth sphere on a slippery bed. The two neodymium magnets then push back against the platter's weight and reduce the pressure on that contact. The ball still bears some load, so the platter is relieved without being levitated. "Nearly" is the honest word in the title.
 
@@ -68,7 +70,7 @@ Beneath it all are four height-adjustable magnetic feet, which level the chassis
 
 Retailers do not entirely agree about the Forte S. Most of the differences are trivial. One or two deserve a question before an order is placed.
 
-**Motors.** There are two, but some descriptions call them AC and others DC. One retailer lists an 18 V DC power supply, which does not settle the matter, because a DC supply can feed electronics that drive either type. In daily use the distinction may never arise. For a service technician, or anyone sourcing a spare control unit, it is the first thing to establish.
+**Motors.** There are two. British and American dealers both call them AC motors, while other descriptions say DC. The supply is an external box, listed at 16 V by one shop and 18 V by another, and does not settle the matter, because it feeds electronics that can drive either type. In daily use the distinction may never arise. For a service technician, or anyone sourcing a spare control unit, it is the first thing to establish.
 
 **Speeds.** The display panel offers 33.3 and 45 rpm, plus on and off. One retailer's table says 33/48, almost certainly a misprint for 45.
 
@@ -88,9 +90,9 @@ The Forte S accepts a 12-inch tonearm of the buyer's choice, or can be supplied 
 
 The F-Note's geometry is conventional and tidy: 304.8 mm of effective length, made up of a 291.6 mm pivot-to-spindle distance and 13.2 mm of overhang, with an offset angle of 18°. The F-Note VT version uses a cardanic four-point bearing. VTA, tracking force and azimuth can all be adjusted without tools, and a laser assists with VTA calibration. For anyone whose shelves hold both thin and thick pressings, or whose cartridge is fussy about rake angle, the attraction is being able to find a good setting again after leaving it.
 
-![Walnut-veneer version with brushed aluminium platter, black mat and clamp, and a carbon-fibre arm with chrome headshell and counterweight](../../assets/photos/fade-eat-forte-s-3.webp)
+![Two motor pulleys with separate belts on a gloss-black motor housing, standing apart from the plinth of the larger EAT Forte](../../assets/photos/fade-eat-forte-original-motors.webp)
 
-*Walnut-veneer version with brushed aluminium platter, black mat and clamp, and a carbon-fibre arm with chrome headshell and counterweight. Photo: EAT (European Audio Team).*
+*For comparison, the larger Forte: both motors live in a housing of their own, the part the S folded into its plinth. Photo: EAT (European Audio Team).*
 
 Length has its own cost, and it appears in the effective mass. At 21.4 g, the F-Note is heavy, and that narrows the choice of cartridge. Arm mass and cartridge compliance form a resonant system, best placed between about 8 and 12 Hz, above most record warps and below the music. Take a cartridge and fixings weighing 10 g as an example. The moving total becomes about 31 g, and the target window calls for a compliance of roughly 6 to 13 µm/mN at 10 Hz.
 
@@ -100,7 +102,7 @@ Retailers list three packages:
 
 - a Pro-Ject 12-inch arm with a Jo No 5 cartridge
 
-- an EAT C-Note 12-inch carbon arm, without cartridge
+- an EAT C-Note carbon arm, given as 12 inches by one retailer and 10 by an American one, so ask which is fitted
 
 - an EAT F-Note VT, without cartridge
 

@@ -14,15 +14,15 @@ summary: "Lift the first box: 23.2 kilograms. Set it down, straighten your back,
 date: "2026-07-03"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$18,000 / pair"
+price: "$18,000 / US; $11,400 in 2005, $12,000 in 2006"
 priceUsd: 18000
 type: "Power Amplifier"
 pros: ["Warm, smooth and three-dimensional", "Low distortion at one watt"]
 cons: ["Transformer noise mentioned", "Looks did not please everyone"]
 pull: "The Sarastro system drew praise for its warmth, smooth midrange and three-dimensional soundstage."
-sources: [{"label": "Stereophile: artful artemis and mozartian verity", "url": "https://www.stereophile.com/content/artful-artemis-and-mozartian-verity"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/hkav_2008/part2/"}, {"label": "Dagogo: rmaf gallery 2 aydn clearsound audio devore fidelity", "url": "https://www.dagogo.com/2005-rmaf-gallery-2-aydn-clearsound-audio-devore-fidelity/"}, {"label": "Audiogon: tube artemis labs sp 1 artemis labs sp 1 2016 08 29 amplifiers 00852 az", "url": "https://www.audiogon.com/listings/tube-artemis-labs-sp-1-artemis-labs-sp-1-2016-08-29-amplifiers-00852-az"}, {"label": "diyAudio: dc filament supply test pdf", "url": "https://www.diyaudio.com/community/attachments/dc_filament_supply_test-pdf.828079/"}, {"label": "myav.com.tw", "url": "https://myav.com.tw/forum.php?mod=viewthread&tid=20441116&page=1&authorid=21842"}, {"label": "hifi.gxcnc.net", "url": "http://hifi.gxcnc.net/hifidb/view.html?type_x=amp&sort_num=51362&pagenum=179&pernum=18&method=1&searchvalue=&search=1&searchprice=7&indextype=1"}]
-image: {"src": "../../assets/photos/fade-artemis-labs-sp-1-1.webp", "alt": "From the wider Artemis Labs range, not the SP-1.", "fit": "cover", "tone": "graphite", "credit": "theac.co.uk"}
-thumb: {"src": "../../assets/photos/fade-artemis-labs-sp-1-1.webp", "alt": "From the wider Artemis Labs range, not the SP-1.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Artful Artemis and Mozartian Verity (2006)", "url": "https://www.stereophile.com/content/artful-artemis-and-mozartian-verity"}, {"label": "Enjoy the Music: Rocky Mountain Audio Fest 2005", "url": "https://www.enjoythemusic.com/rockymtn2005/sunday/page3.htm"}, {"label": "Enjoy the Music: Hong Kong show 2008", "url": "https://enjoythemusic.com/hkav_2008/part2/"}, {"label": "Dagogo: Rocky Mountain Audio Fest 2005", "url": "https://www.dagogo.com/2005-rmaf-gallery-2-aydn-clearsound-audio-devore-fidelity/"}, {"label": "Audiogon: used SP-1, 2016", "url": "https://www.audiogon.com/listings/tube-artemis-labs-sp-1-artemis-labs-sp-1-2016-08-29-amplifiers-00852-az"}, {"label": "Artemis Labs: SP-1 owner's manual", "url": "https://manualmachine.com/artemislabs/sp1/2321610-owners-manual"}, {"label": "myav.com.tw (Taiwan): owners' thread", "url": "https://myav.com.tw/forum.php?mod=viewthread&tid=20441116"}]
+image: {"src": "../../assets/photos/cut-artemis-labs-sp-1-pair.webp", "alt": "The two chassis of the Artemis Labs SP-1 side by side, each with a brushed metal front, a perforated window onto the valves and the SP-1 name", "fit": "contain", "tone": "studio", "credit": "Audiogon listing, 2016"}
+thumb: {"src": "../../assets/photos/cut-artemis-labs-sp-1-pair.webp", "alt": "The two chassis of the Artemis Labs SP-1 side by side, each with a brushed metal front, a perforated window onto the valves and the SP-1 name", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -46,9 +46,9 @@ The noise specification shows what the filtering buys. With the input grounded a
 
 ## A circuit cut to one valve
 
-The designer is John Atwood of One Electron, and his subject was the 300B-XLS. The ordinary 300B is a directly heated triode of great age and reputation. The XLS is its stronger relative, and it poses an awkward problem: a circuit drawn for the older valve may accept the newer one yet leave much of its ability unused. When the SP-1 appeared as the company's flagship, around 2006, it was described as the only amplifier released early that year to have been designed to the XLS specification.
+The designer is John Atwood of One Electron, and his subject was the 300B-XLS. The ordinary 300B is a directly heated triode of great age and reputation. The XLS is its stronger relative, and it poses an awkward problem: a circuit drawn for the older valve may accept the newer one yet leave much of its ability unused. When the SP-1 appeared as the company's flagship, around 2005 and 2006, it was described as the only amplifier released early that year to have been designed to the XLS specification.
 
-Hence the scale of the supply, and perhaps some of the price, which was quoted at $18,000 per pair, or $12,000 per pair in an earlier report.
+Hence the scale of the supply, and perhaps some of the price. It was listed at $11,400 when shown in Denver in 2005, $12,000 a year later and $18,000 in the end, always for the two boxes together. A used one was offered at $4,500 in 2016.
 
 The output stage is single-ended, has no negative feedback around it, and drives custom output transformers. Suitable valves include the KR 300BXLS and the Full Music 300B+. Power varies with the choice, from 13 to 18 watts at 5 per cent distortion, a looser limit than the one behind the manufacturer's 14. Anyone comparing the two ratings should compare the conditions first.
 
@@ -82,7 +82,11 @@ Nor does the amplifier welcome casual valve-swapping. One owner considering rare
 
 The manufacturer asks for loudspeakers of 90dB efficiency or higher. Treat that as the floor. A 93dB loudspeaker produces 93dB at a metre from its first watt, and a tenfold increase to ten watts adds only 10dB more. Every decibel of sensitivity given away has to be bought back from a very small account.
 
-Show demonstrations respected the arithmetic, using Verity Audio's Sarastro, Sarastro II, Finn and Leonore, with the Sarastro and Leonore both rated at 93dB. Artemis Labs' own LA-1 line preamplifier and PH-1 and PH-2 phono stages were frequent company, with Purist Audio Design cabling. Sources across various systems included Rega Jupiter and Aloia 11.0 CD players, a Galibier Gavier turntable with Schroder Reference arm and ZYX Airy-3 cartridge, and a Kondo IO-M cartridge.
+Show demonstrations respected the arithmetic, using Verity Audio's Sarastro, Sarastro II, Finn and Leonore, with the Sarastro and Leonore both rated at 93dB. Artemis Labs' own LA-1 line preamplifier and its phono stages, the PL-1 among them, were frequent company, with Purist Audio Design cabling. Sources across various systems included Rega Jupiter and Aloia 11.0 CD players, a Galibier Gavier turntable with Schroder Reference arm and ZYX Airy-3 cartridge, and a Kondo IO-M cartridge.
+
+![The silver case of the Artemis Labs PL-1 phono preamplifier with a valve compartment cut into its top](../../assets/photos/fade-artemis-labs-pl-1.webp)
+
+*From the same maker, the PL-1 phono stage that often travelled with the amplifier. Photo: theac.co.uk.*
 
 The Sarastro system drew praise for its warmth, smooth midrange and three-dimensional soundstage. Those qualities are plausible from a single-ended triode working into an efficient load, though a show system is a chain and no single link can claim the result. One reviewer met the other side of the same character, finding the midrange occasionally over-smooth and polite on an LP of a Rossini overture. That is a telling place to find it. Rossini builds his crescendos by repetition, and each return of the figure needs a little more rasp in the strings and more pepper in the winds; round those off and the music grows louder without growing more excited. A listener who lives for that mischief should take the same sort of LP to a demonstration.
 

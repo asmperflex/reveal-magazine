@@ -14,20 +14,21 @@ summary: "The Ergo AMT wants everything an electrostatic headphone has except th
 date: "2026-07-03"
 updated: "2026-12-23"
 readMinutes: 8
-price: "£600"
+price: "£600 / UK, headphone alone; €1,100–2,775 with amplifier, France"
+priceUsd: 950
 type: "Headphones"
 pros: ["Fast, clear treble", "Comfortable, with good separation"]
 cons: ["Light in deep bass", "Needs a powerful amplifier"]
 pull: "The Ergo was praised for comfort, immersion, clear treble and the separation of instruments."
-sources: [{"label": "Head-Fi: the ergo amt review 56k dont even try", "url": "https://www.head-fi.org/threads/the-ergo-amt-review-56k-dont-even-try.193982/#post-2326982"}, {"label": "Steve Hoffman Music Forums: ergo amt review", "url": "https://forums.stevehoffman.tv/threads/ergo-amt-review.90501/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=242470"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/topping-a90-headphone-amplifier-review.13592/page-89#post-606138"}, {"label": "on-mag.fr: test ergo amt l unique casque a transducteurs air motion transformer", "url": "https://www.on-mag.fr/index.php/topaudio/tests-auditions/12188-test-ergo-amt-l-unique-casque-a-transducteurs-air-motion-transformer"}, {"label": "diapasonmag.fr: diapason dor 2011 casque ergo amt et ampli amp2 5118", "url": "https://www.diapasonmag.fr/diapason-dor-hi-fi/casques/diapason-dor-2011-casque-ergo-amt-et-ampli-amp2-5118.html"}]
-image: {"src": "../../assets/photos/fade-ergo-amt-2.webp", "alt": "Dark grey Ergo AMT, showing the slotted grille on one side, the black pad on the other and the cable leaving the frame.", "fit": "cover", "tone": "graphite", "credit": "listening-sessions.com"}
-thumb: {"src": "../../assets/photos/fade-ergo-amt-2.webp", "alt": "Dark grey Ergo AMT, showing the slotted grille on one side, the black pad on the other and the cable leaving the frame.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "ON-mag (France): Ergo AMT test", "url": "https://www.on-mag.fr/index.php/topaudio/tests-auditions/12188-test-ergo-amt-l-unique-casque-a-transducteurs-air-motion-transformer"}, {"label": "Diapason (France): Diapason d'or 2011", "url": "https://www.diapasonmag.fr/diapason-dor-hi-fi/casques/diapason-dor-2011-casque-ergo-amt-et-ampli-amp2-5118.html"}, {"label": "Head-Fi: Ergo AMT owner's review", "url": "https://www.head-fi.org/threads/the-ergo-amt-review-56k-dont-even-try.193982/"}, {"label": "Steve Hoffman Music Forums: Ergo AMT review", "url": "https://forums.stevehoffman.tv/threads/ergo-amt-review.90501/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=242470"}, {"label": "Audio Science Review: headphone amplifier thread", "url": "https://www.audiosciencereview.com/forum/index.php?threads/topping-a90-headphone-amplifier-review.13592/page-89"}]
+image: {"src": "../../assets/photos/cut-ergo-amt-worn.webp", "alt": "The Ergo AMT standing open: a wide foam-lined headband and two flat slotted panels that hang beside the ears", "fit": "contain", "tone": "studio", "credit": "listening-sessions.com"}
+thumb: {"src": "../../assets/photos/cut-ergo-amt-worn.webp", "alt": "The Ergo AMT standing open: a wide foam-lined headband and two flat slotted panels that hang beside the ears", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 The Ergo AMT wants everything an electrostatic headphone has except the electricity.
 
-Its maker, the Swiss firm Precide, knew exactly what it was giving up. Precide had once distributed the Jecklin Float in Switzerland, and the AMT took the place of the electrostatic Float PS2 system. The aim was to keep the low moving mass and open radiation of that school while throwing out the high-voltage bias supply and the step-up transformer. Out they went. In their place came a proprietary four-pin connector and a load quoted at 3 ohms, and the owner was once again tied to a dedicated amplifier or an intermediate box. One kind of special apparatus had been exchanged for another.
+Its maker, the Swiss firm Precide, knew exactly what it was giving up. Precide had once distributed the Jecklin Float in Switzerland, and the AMT took the place of the electrostatic Float PS2 system. The aim was to keep the low moving mass and open radiation of that school while throwing out the high-voltage bias supply and the step-up transformer. Out they went. In their place came a proprietary four-pin connector and a load quoted at 3 ohms, and the owner was once again tied to a dedicated amplifier or an intermediate box. One kind of special apparatus had been exchanged for another. The headphone was £600 in Britain and could pass €2,000 in France once an amplifier was added, which makes it a purchase for someone who already knows electrostatics and wants out of the high voltage.
 
 ## The Inheritance
 
@@ -57,9 +58,9 @@ Position matters more than owners of closed headphones may expect. The AMT can f
 
 That trade is instructive. Moving the panels alters their distance and angle to the ear canal, and with them the amount of low-frequency output that arrives there. It also disturbs the geometry that gave the image its space. Each time the headphone goes on, the wearer finishes the acoustic design by hand.
 
-![The arched, foam-padded headband and slotted side panels of the Ergo AMT, with its cable and plug.](../../assets/photos/fade-ergo-amt-3.webp)
+![The Ergo AMT with its cable coiled in front, showing the black foam face of one panel and the slotted grille of the other](../../assets/photos/cut-ergo-amt-cable.webp)
 
-*The arched, foam-padded headband and slotted side panels of the Ergo AMT, with its cable and plug. Photo: en.homecinesolutions.fr.*
+*The arched headband, the open panels and the four-pin plug that fits no ordinary socket. Photo: en.homecinesolutions.fr.*
 
 ## The Boxes It Still Requires
 
@@ -77,9 +78,9 @@ Balanced drive has been discussed as well, using two identical amplifiers and a 
 
 Bass control, noise and treble balance all shift with the box at the other end of the cable. The sensible way to price an AMT is therefore as a system. The French press listed headphone and amplifier together at €1,100 to €2,775, depending on the amplifier, and a 2011 Diapason award cited €2,250 for the AMT with AMP2.
 
-![An Ergo AMT side panel with horizontal grille slots and blue logo, above a black amplifier with two knobs, a green LED and a jack socket.](../../assets/photos/fade-ergo-amt-1.webp)
+![An Ergo AMT resting on its black amplifier, which has two knobs and a socket in front](../../assets/photos/fade-ergo-amt-stand.webp)
 
-*An Ergo AMT side panel with horizontal grille slots and blue logo, above a black amplifier with two knobs, a green LED and a jack socket. Photo: head-fi.org.*
+*The headphone and the box it cannot do without. Photo: head-fi.org.*
 
 ## Where the Omega 2 Goes Further
 
