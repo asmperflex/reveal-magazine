@@ -21,8 +21,8 @@ pros: ["97 dB sensitivity", "Port eases placement near walls"]
 cons: ["Small amplifiers may not hold the bass", "The smaller Anima struck one listener as more coherent"]
 pull: "It says rather less about how firmly an amplifier must hold that cone when a bass drum asks it to start and, more awkwardly, to stop."
 sources: [{"label": "odeon-audio.com", "url": "https://www.odeon-audio.com/models/carnegie/?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail"}, {"label": "Stereophile: tubes and horns and rapture nat core odeon ps audio plus more", "url": "https://stereophile.com/content/tubes-and-horns-and-rapture-nat-core-odeon-ps-audio-plus-more"}, {"label": "Enjoy the Music: HIGH END 2024", "url": "https://www.enjoythemusic.com/HIGH_END_2024/Curkovic/"}, {"label": "Audiogon: odeon carnegie full range", "url": "https://www.audiogon.com/listings/lisbhecg-odeon-carnegie-full-range"}, {"label": "What's Best Forum: whats best in highly sensitive efficient speakers", "url": "https://www.whatsbestforum.com/threads/whats-best-in-highly-sensitive-efficient-speakers.12603/page-24#post-580854"}, {"label": "Audiogon: can anyone comment on current production odeon audio speakers", "url": "https://forum.audiogon.com/discussions/can-anyone-comment-on-current-production-odeon-audio-speakers"}, {"label": "Naim Audio Community: odeon audio", "url": "https://community.naimaudio.com/t/odeon-audio/14278"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good151740.html"}, {"label": "stereo.vn: vietnam high end show 2026 ongaku audio ra mat odeon audio cung he thong kondo", "url": "https://stereo.vn/tin-tuc/su-kien/vietnam-high-end-show-2026-ongaku-audio-ra-mat-odeon-audio-cung-he-thong-kondo-dau-bang-12648.html?amp=1"}]
-image: {"src": "../../assets/photos/fade-odeon-audio-carnegie-3.webp", "alt": "The sum in question: a horn tweeter, a horn midrange and a large black woofer in macassar veneer, on a black base plate.", "fit": "cover", "tone": "graphite", "credit": "Odeon Audio"}
-thumb: {"src": "../../assets/photos/fade-odeon-audio-carnegie-3.webp", "alt": "The sum in question: a horn tweeter, a horn midrange and a large black woofer in macassar veneer, on a black base plate.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-odeon-audio-carnegie-3.webp", "alt": "The sum in question: a horn tweeter, a horn midrange and a large black woofer in macassar veneer, on a black base plate.", "fit": "contain", "tone": "studio", "credit": "Odeon Audio"}
+thumb: {"src": "../../assets/photos/cut-odeon-audio-carnegie-3.webp", "alt": "The sum in question: a horn tweeter, a horn midrange and a large black woofer in macassar veneer, on a black base plate.", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -48,7 +48,7 @@ A related point has been raised about the Semper, a smaller three-way Odeon: com
 
 The Carnegie does its amplifying mechanically wherever it can. At the top, a one-inch compression driver with ring-radiator technology, a 38 mm Mylar diaphragm and a neodymium magnet producing 2.4 Tesla feeds a 22 cm spherical wave horn in birch multiplex. A strong field acting on a light diaphragm is a sound route to high efficiency, and the horn helps further by improving the coupling between that small surface and the air. The designer's stated concern is extended treble, so that overtones survive and one instrument can be told from another. The hardware suits the aim: when a viola and a violin play the same note, much of the difference between them lies in the structure above it.
 
-![Walnut from behind: black circular rear panels carrying the terminals, above a black plinth.](../../assets/photos/fade-odeon-audio-carnegie-1.webp)
+![Walnut from behind: black circular rear panels carrying the terminals, above a black plinth.](../../assets/photos/cut-odeon-audio-carnegie-1.webp)
 
 *Walnut from behind: black circular rear panels carrying the terminals, above a black plinth. Photo: Odeon Audio.*
 
@@ -64,7 +64,7 @@ Tweeter and midrange levels can be altered by means of plug connections on an ac
 
 The crossover is hand-wired point to point and mechanically secured, with components held to a maximum deviation of 1%. The list includes Jantzen, Miflex and Duelund oil-paper capacitors, Mundorf flat coils and non-magnetic resistors. Internal wiring is 7N single-crystal copper, 8 mm² to the woofer, with Teflon-insulated solid core for the middle and high frequencies. Drivers are measured after long running-in and selected in pairs. Of all these, the pairing and the tolerance have the clearest audible consequence: left and right speakers that match closely give a central voice its best chance of staying narrow and in one place.
 
-![A pair in burl wood, each with horn tweeter, horn midrange and black-coned woofer on a black plinth.](../../assets/photos/fade-odeon-audio-carnegie-4.webp)
+![A pair in burl wood, each with horn tweeter, horn midrange and black-coned woofer on a black plinth.](../../assets/photos/cut-odeon-audio-carnegie-4.webp)
 
 *A pair in burl wood, each with horn tweeter, horn midrange and black-coned woofer on a black plinth. Photo: Odeon Audio.*
 
@@ -79,10 +79,6 @@ The wider reputation of Odeon's horns is that they are acutely sensitive to room
 The Carnegie has kept varied company. At High End Munich it was shown with NAT Audio's Transmitter EVO monoblocks and Magnetostat SE preamplifier, in a room praised as one of the best there. The Vietnam High-End Show in 2026 brought Kondo Audio Note's Kagura2i monoblocks, G-1000i preamplifier and GE-10i phono stage, with a GINGA turntable. Hanoi's AV Show that year supplied an Innuos Zenith Next-Gen server and a McIntosh MCD12000 player as sources. At Munich in 2019, NEM electronics and a Reed turntable produced sound that was described, with admirable restraint, as "pretty good". A Las Vegas showroom has planned a demonstration with Trafomatic's Elysian GM-70 monoblocks, and the GM-70 is not a valve anyone would call dainty.
 
 The most provocative pairing comes from Rhapsody Audio in Brooklyn, where a video shows the Carnegie running from a Triode Labs 45. The 45 is a smaller proposition even than the 2A3, good for a couple of watts in single-ended service. Here is the maker's case in its boldest form, and it sits directly opposite the account of large Aries Cerat amplifiers being made to work for their supper. A video can establish that the thing was done. How loud, how deep and how well controlled are matters for the room itself. Anyone considering the Carnegie should take the intended amplifier to it, with the most demanding bass record they own, and listen at the level they actually use.
-
-![Angled for inspection: striped dark veneer, horn tweeter and midrange, and the large woofer over its black plinth.](../../assets/photos/fade-odeon-audio-carnegie-2.webp)
-
-*Angled for inspection: striped dark veneer, horn tweeter and midrange, and the large woofer over its black plinth. Photo: Odeon Audio.*
 
 The money at stake is considerable. Show coverage from Munich put the price at about $113,000 a pair, and a Russian dealer asks 17,267,800 roubles. A used demonstration pair has been listed at $75,000; a classified advertisement for a demonstrator noted minor wear from travel. Odeon's own Helix, shown beside the Carnegie in Munich, was listed at $21,000 a pair with 94 dB sensitivity. One listener, given unlimited funds, would sooner own the Aries Cerat Contendo Reference or Living Voice's Vox Olympian and Elysian, and Acapella's Lacampanella and Harlekin have been suggested as alternatives in the Carnegie's own price and size bracket.
 

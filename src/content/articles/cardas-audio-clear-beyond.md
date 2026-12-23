@@ -20,8 +20,8 @@ pros: ["Drew one listener into the music", "Low capacitance with full screening"
 cons: ["Lean in one system", "Exposes faults in the source"]
 pull: "Hold it at a distance and the cable can keep its extensive screening while paying less for it."
 sources: [{"label": "cardas.com", "url": "https://www.cardas.com/search?area=Insights&pagestring=Cable+Break-In&page=6&type=pages&content_id=12"}, {"label": "cardas.com: clear beyond", "url": "https://www.cardas.com/clear-beyond#:~:text=Clear%20%3E%3E-,Clear%20Beyond%20Interconnect,-Clear%20Beyond%20Interconnect"}, {"label": "cardas.com", "url": "https://www.cardas.com/search?type=pages&page=2&area=Insights&content_id=26&pagestring=Room+Setup"}, {"label": "Hi-Fi+: hi fi awards cables", "url": "https://hifiplus.com/articles/hi-fi-awards-cables/"}, {"label": "Hi-Fi+: cardas clear beyond headphone cable", "url": "https://test.hifiplus.com/articles/cardas-clear-beyond-headphone-cable/"}, {"label": "Stereophile: gramophone dreams 63 cardas beyond interconnect loudspeaker cable page 2", "url": "https://www.stereophile.com/content/gramophone-dreams-63-cardas-beyond-interconnect-loudspeaker-cable-page-2"}, {"label": "What's Best Forum: cardas audio cables", "url": "https://www.whatsbestforum.com/threads/cardas-audio-cables.29157/page-5"}, {"label": "Audiogon: cardas clear speaker cables", "url": "https://forum.audiogon.com/discussions/cardas-clear-speaker-cables/post?postid=2758555#2758555"}, {"label": "Naim Audio Community: english premier or international hifi views of the ear experimental assistant", "url": "https://community.naimaudio.com/t/english-premier-or-international-hifi-views-of-the-ear-experimental-assistant-referee/38767/463"}, {"label": "Audiogon: cardas audio clear beyond speaker cables 6 ft s b speaker", "url": "https://www.audiogon.com/listings/lisbj32f-cardas-audio-clear-beyond-speaker-cables-6-ft-s-b-speaker"}, {"label": "kronosav.com: cardas audio clear beyond speaker cable", "url": "https://www.kronosav.com/products/cardas-audio-clear-beyond-speaker-cable"}, {"label": "TMR Audio: cardas clear beyond headphone cable", "url": "https://tmraudio.com/products/cardas-clear-beyond-headphone-cable?search_query=headphone+amp&searchid=1972875"}]
-image: {"src": "../../assets/photos/fade-cardas-audio-clear-beyond-1.webp", "alt": "Two loops of blue, with gold-coloured XLR plugs, silver rings and white lettering along the jacket.", "fit": "cover", "tone": "graphite", "credit": "Cardas Audio"}
-thumb: {"src": "../../assets/photos/fade-cardas-audio-clear-beyond-1.webp", "alt": "Two loops of blue, with gold-coloured XLR plugs, silver rings and white lettering along the jacket.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-cardas-audio-clear-beyond-1.webp", "alt": "Two loops of blue, with gold-coloured XLR plugs, silver rings and white lettering along the jacket.", "fit": "contain", "tone": "studio", "credit": "Cardas Audio"}
+thumb: {"src": "../../assets/photos/cut-cardas-audio-clear-beyond-1.webp", "alt": "Two loops of blue, with gold-coloured XLR plugs, silver rings and white lettering along the jacket.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -45,9 +45,9 @@ That spacing is the most persuasive gesture in the design. A shield is useful ag
 
 The intent is specific all the same. Shielding and balanced geometry are aimed at quiet, and quiet is what allows the tail of a piano note, or the late reflections of a hall, to stay audible beneath whatever follows. If the cable is to make its case, it should make it there, in depth, separation and low-level information. Those are also the first qualities a poor room takes away. Hard walls, a noisy ventilator or a badly placed loudspeaker will cover them before the cable's merits have any bearing.
 
-![A blue lead with a black sleeve, fitted with a DIN plug, red and black RCA plugs and a spade ground lug.](../../assets/photos/fade-cardas-audio-clear-beyond-2.webp)
+![A relative from the same family, the Clear Beyond phono cable: DIN plug at one end, RCA plugs and a ground lug at the other](../../assets/photos/cut-cardas-audio-clear-beyond-2.webp)
 
-*A blue lead with a black sleeve, fitted with a DIN plug, red and black RCA plugs and a spade ground lug. Photo: Cardas Audio.*
+*A relative from the same family, the Clear Beyond phono cable: DIN plug at one end, RCA plugs and a ground lug at the other. Photo: Cardas Audio.*
 
 <!-- cut -->
 
@@ -65,9 +65,9 @@ The price is proportionate in a less classical sense. In 2017 Hi-Fi+ reported £
 
 What the money buys can be listed: very pure copper, a graded Litz construction, four conductors, two sizes of air-tube, a composite shield and skilled hand termination. Whether the list is audible depends on where the plugs go.
 
-![Gold-plated RCA plugs at one end of the blue pair, a small black connector with its clamp at the other.](../../assets/photos/fade-cardas-audio-clear-beyond-3.webp)
+![The paired version of the phono cable, with gold-plated RCA plugs and a small black DIN connector](../../assets/photos/cut-cardas-audio-clear-beyond-3.webp)
 
-*Gold-plated RCA plugs at one end of the blue pair, a small black connector with its clamp at the other. Photo: Cardas Audio.*
+*The paired version of the phono cable, with gold-plated RCA plugs and a small black DIN connector. Photo: Cardas Audio.*
 
 ## Too Much Beauty
 
@@ -86,10 +86,6 @@ The dissent is just as specific. In a system using a Lampizator Horizon 360 DAC 
 A sterner report came from someone who tried the Clear Beyond in two systems built around valves and vinyl. It sounded closed-in, dull and ordinary, and Audience's Front Row and Wywires Platinum were both preferred. The cable had more than 300 hours on it, so inexperience is no excuse. One could draw a pattern from this: a chain that already favours warmth and fullness has the least to gain, and perhaps something to lose.
 
 The pattern is not tidy. One listener found the interconnect a bit too lean. Another called Clear Beyond cables full, rich and powerful, and set them against Inakustik's, which came across as more refined, open, detailed and fast but less romantic and less full-bodied. Lean and full are opposite findings, and no appeal to different partners, rooms or expectations will quite reconcile them. The contradiction is best left standing. A cable is only ever heard as part of a circuit, and by a particular person.
-
-![Twin blue runs punctuated by copper clamps, with copper-coloured barrels at one end and small dark connectors at the other.](../../assets/photos/fade-cardas-audio-clear-beyond-4.webp)
-
-*Twin blue runs punctuated by copper clamps, with copper-coloured barrels at one end and small dark connectors at the other. Photo: Cardas Audio.*
 
 ## The Verdict, Amended
 

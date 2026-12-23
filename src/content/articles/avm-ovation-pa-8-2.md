@@ -54,7 +54,7 @@ Stereophile raised the purist's objection. Every plug-in module depends on a jun
 
 The output bays offer the one choice in the building that concerns character more than convenience. The solid-state card is a fully balanced, DC-coupled version of a redesigned Ovation transistor circuit. The tube card, also fully balanced, uses two AVM 803 T dual triodes with extra-long anodes, for which the company claims a life of several tens of thousands of hours. Both attenuate volume at the output, so a buyer choosing between them is choosing a circuit and not a different scheme of level control.
 
-![Behind the second door: two glass tubes among red capacitors and relays on a black board, shown with the PA 8.2's XLR and RCA outputs](../../assets/photos/fade-avm-ovation-pa-8-2-3.webp)
+![Behind the second door: two glass tubes among red capacitors and relays on a black board, shown with the PA 8.2's XLR and RCA outputs](../../assets/photos/cut-avm-ovation-pa-8-2-3.webp)
 
 *Behind the second door: two glass tubes among red capacitors and relays on a black board, shown with the PA 8.2's XLR and RCA outputs. Photo: the-ear.net.*
 
@@ -80,7 +80,7 @@ Line sources need a little more forethought. The inputs present 3.4k ohms on RCA
 
 The exterior is mostly disciplined. The casework is machined aluminium with no visible fasteners, the source and volume knobs turn on ball bearings, and a lamp at the rear reports whether the mains phase is correct. A class-A headphone amplifier waits behind the front socket. The unit arrives in a flight case with an aluminium remote, the RC 3, packed as though it might be going on tour.
 
-![The street elevation: black brushed front, two silver knobs, blue display, five input lamps and a headphone socket](../../assets/photos/fade-avm-ovation-pa-8-2-1.webp)
+![The street elevation: black brushed front, two silver knobs, blue display, five input lamps and a headphone socket](../../assets/photos/cut-avm-ovation-pa-8-2-1.webp)
 
 *The street elevation: black brushed front, two silver knobs, blue display, five input lamps and a headphone socket. Photo: the-ear.net.*
 

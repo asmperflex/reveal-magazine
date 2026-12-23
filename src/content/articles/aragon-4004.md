@@ -14,13 +14,15 @@ summary: "The repairer sets the meter to millivolts and finds the trimmer. It is
 date: "2026-06-03"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,695 / 4004 Mk II, US, 1990"
+priceUsd: 1695
 type: "Power Amplifier"
 pros: ["Preferred to an Adcom GFA-555", "Stable into low impedances"]
 cons: ["Repairs can cost more than sense allows", "A newer amplifier was quieter and cooler"]
 pull: "Against the Adcom GFA-555, another owner preferred the Aragon."
-sources: [{"label": "diyAudio: aragon 4004 mk2 output replacements", "url": "https://www.diyaudio.com/community/threads/aragon-4004-mk2-output-replacements.236802/#post-3512655"}, {"label": "AudioKarma: aragon 4004 mkii", "url": "https://audiokarma.org/forums/threads/aragon-4004-mkii.794934/"}, {"label": "Audiogon: aragon 4004 impedance", "url": "https://forum.audiogon.com/discussions/aragon-4004-impedance/by_member?username=jmcgrogan2"}, {"label": "Audiogon: solid state aragon 4004 2012 02 02 amplifiers 33903", "url": "https://www.audiogon.com/listings/solid-state-aragon-4004-2012-02-02-amplifiers-33903"}, {"label": "StereoNET: aragon 4004 mk ii stereo power amplifier", "url": "https://radar.stereonet.com/listing/30705-aragon-4004-mk-ii-stereo-power-amplifier"}, {"label": "ag-forum.herokuapp.com: aragon 4004 load capacity question", "url": "https://ag-forum.herokuapp.com/discussions/aragon-4004-load-capacity-question/post?postid=755307#755307"}]
-image: {"src": "../../assets/photos/fade-aragon-4004-1.webp", "alt": "The 4004 from the front: a black fascia, the power switch at its centre, a green LED at lower left and a raised, heatsink-like vent on top at the right.", "fit": "cover", "tone": "graphite", "credit": "sweetwater.com"}
-thumb: {"src": "../../assets/photos/fade-aragon-4004-1.webp", "alt": "The 4004 from the front: a black fascia, the power switch at its centre, a green LED at lower left and a raised, heatsink-like vent on top at the right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: aragon 4004 mk2 output replacements", "url": "https://www.diyaudio.com/community/threads/aragon-4004-mk2-output-replacements.236802/#post-3512655"}, {"label": "AudioKarma: aragon 4004 mkii", "url": "https://audiokarma.org/forums/threads/aragon-4004-mkii.794934/"}, {"label": "Audiogon: aragon 4004 impedance", "url": "https://forum.audiogon.com/discussions/aragon-4004-impedance"}, {"label": "Audiogon: solid state aragon 4004 2012 02 02 amplifiers 33903", "url": "https://www.audiogon.com/listings/solid-state-aragon-4004-2012-02-02-amplifiers-33903"}, {"label": "StereoNET: aragon 4004 mk ii stereo power amplifier", "url": "https://radar.stereonet.com/listing/30705-aragon-4004-mk-ii-stereo-power-amplifier"}, {"label": "ag-forum.herokuapp.com: aragon 4004 load capacity question", "url": "https://ag-forum.herokuapp.com/discussions/aragon-4004-load-capacity-question/post?postid=755307#755307"}, {"label": "Audio, October 1990: annual equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/90s/Audio-1990-10.pdf"}]
+image: {"src": "../../assets/photos/fade-aragon-4004-1.webp", "alt": "The 4004 from the front: a plain black fascia with the power switch at lower left and a V-shaped vent cut into the top edge", "fit": "cover", "tone": "graphite", "credit": "sweetwater.com"}
+thumb: {"src": "../../assets/photos/fade-aragon-4004-1.webp", "alt": "The 4004 from the front: a plain black fascia with the power switch at lower left and a V-shaped vent cut into the top edge", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -30,7 +32,7 @@ A watch regulator moves very little so that a rate can be corrected by very litt
 
 ## The Reading
 
-The 4004 appeared in 1987 from Mondial Designs, an American solid-state stereo power amplifier with a bipolar output stage biased in Class A/B. It was sold on high current, at a price below the grander names.
+The 4004 appeared in 1987 from Mondial Designs, an American solid-state stereo power amplifier with a bipolar output stage biased in Class A/B. It was sold on high current, at a price below the grander names: *Audio* listed the Mk II at $1,695 in its 1990 directory.
 
 Each channel carries eight output transistors, PNP and NPN, and each output emitter resistor is 0.33 ohm. The rails are reported at plus and minus 70 volts in one schematic discussion. A separate repair thread speaks of 140-volt rails, which is the same span counted end to end.
 
@@ -72,9 +74,9 @@ Other partners have been less predictable. A Yamaha RXZ-1, pressed into preamp d
 
 ## Where the Witnesses Part
 
-![A later version of the 4004: black brushed-aluminium front panel, silver lettering, the power switch at left, a central vent grille and four feet.](../../assets/photos/fade-aragon-4004-2.webp)
+![A 4004 MkII: black brushed front panel, silver lettering, the power switch at left and a vent let into the top](../../assets/photos/cut-aragon-4004-2.webp)
 
-*A later version of the 4004: black brushed-aluminium front panel, silver lettering, the power switch at left, a central vent grille and four feet. Photo: auralhifi.com.*
+*A 4004 MkII: black brushed front panel, silver lettering, the power switch at left and a vent let into the top. Photo: auralhifi.com.*
 
 Start with the transformers. The MKII is described as a true mono design with a separate transformer for each channel. One account says the 4004 uses a single toroid with separate windings; another notes two stacked transformers. Revisions may explain some of this. An owner can settle it for one unit by lifting the lid.
 
@@ -94,9 +96,9 @@ After it came the 8008BB, considered the true replacement, with 50 percent more 
 
 ## Thirty-Odd Years On
 
-![Another view of a later version, with its black brushed-metal case, vented top, left-hand power switch and silver legend reading aragon4004.](../../assets/photos/fade-aragon-4004-3.webp)
+![Another 4004 MkII, with its black brushed-metal case, notched top and silver legend](../../assets/photos/fade-aragon-4004-3.webp)
 
-*Another view of a later version, with its black brushed-metal case, vented top, left-hand power switch and silver legend reading aragon4004. Photo: ecoustics.com.*
+*Another 4004 MkII, with its black brushed-metal case, notched top and silver legend. Photo: ecoustics.com.*
 
 An unrestored 4004 is now an old machine, and its faults are those of one. Supply capacitors leak and their terminals corrode. Thermal grease dries. Output and driver transistors fail.
 

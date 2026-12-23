@@ -14,13 +14,15 @@ summary: "A signal leaving the Stanton ST.150 has to choose a door. It may go ou
 date: "2026-05-26"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$599 / later M2 version, US, 2017"
+priceUsd: 599
 type: "Turntable"
 pros: ["Excellent value with the right cartridge", "Heavy, solid build"]
 cons: ["A hum one user could not cure", "Speed stability trails a Technics SL-1200"]
 pull: "Then come the controls that change what the record is doing."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/11692-albus2/&pageNo=95"}, {"label": "AudioKarma: stanton str8 a giant killer wow", "url": "https://audiokarma.org/forums/threads/stanton-str8-a-giant-killer-wow.406393/"}, {"label": "Audiogon: turntable with detachable headshell", "url": "https://forum.audiogon.com/discussions/turntable-with-detachable-headshell?sort_order=desc"}, {"label": "Steve Hoffman Music Forums: what causes a platter to wobble", "url": "https://forums.stevehoffman.tv/threads/what-causes-a-platter-to-wobble.855904/#navigation"}, {"label": "guitarcenter.com: ST 150 Digital Turntable with S Tone Arm Regular 1318288926731.gc", "url": "https://www.guitarcenter.com/Stanton/ST-150-Digital-Turntable-with-S-Tone-Arm-Regular-1318288926731.gc"}, {"label": "musicstore.com: Stanton ST 150 High Torque Turntable", "url": "https://www.musicstore.com/en_OT/EUR/Stanton-ST-150-High-Torque-Turntable-/art-DJE0001176-000"}]
-image: {"src": "../../assets/photos/fade-stanton-st-150-1.webp", "alt": "Behind the working surface: RCA outputs, phono ground lug, brake control, AC inlet and power switch, with the tonearm at left (a later version of the ST.150 shown).", "fit": "cover", "tone": "graphite", "credit": "zzounds.com"}
-thumb: {"src": "../../assets/photos/fade-stanton-st-150-1.webp", "alt": "Behind the working surface: RCA outputs, phono ground lug, brake control, AC inlet and power switch, with the tonearm at left (a later version of the ST.150 shown).", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: stanton str8 a giant killer wow", "url": "https://audiokarma.org/forums/threads/stanton-str8-a-giant-killer-wow.406393/"}, {"label": "Audiogon: turntable with detachable headshell", "url": "https://forum.audiogon.com/discussions/turntable-with-detachable-headshell?sort_order=desc"}, {"label": "Steve Hoffman Music Forums: what causes a platter to wobble", "url": "https://forums.stevehoffman.tv/threads/what-causes-a-platter-to-wobble.855904/#navigation"}, {"label": "guitarcenter.com: ST 150 Digital Turntable with S Tone Arm Regular 1318288926731.gc", "url": "https://www.guitarcenter.com/Stanton/ST-150-Digital-Turntable-with-S-Tone-Arm-Regular-1318288926731.gc"}, {"label": "musicstore.com: Stanton ST 150 High Torque Turntable", "url": "https://www.musicstore.com/en_OT/EUR/Stanton-ST-150-High-Torque-Turntable-/art-DJE0001176-000"}, {"label": "Digital DJ Tips: Stanton ST.150 M2", "url": "https://digitaldjtips.com/?p=2491291"}]
+image: {"src": "../../assets/photos/cut-stanton-st-150-3.webp", "alt": "The ST.150 from the front: silver S-shaped arm, silver-rimmed platter and a Stanton mat on a black chassis", "fit": "contain", "tone": "studio", "credit": "hinhuatdj.com"}
+thumb: {"src": "../../assets/photos/cut-stanton-st-150-3.webp", "alt": "The ST.150 from the front: silver S-shaped arm, silver-rimmed platter and a Stanton mat on a black chassis", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -44,9 +46,9 @@ There are two start and stop buttons, and there is a button for reverse, which o
 
 The motor is a brushless, three-phase direct drive with 16 poles, governed by a quartz lock and stopped by an electronic brake. Stanton quotes a starting torque of more than 4.5 kgf-cm. Around it is a heavy steel chassis on adjustable feet, carrying a 332 mm die-cast aluminium platter. The official weight is 16.4 kg, about 36 pounds. One owner puts it at 40 and says the thing is "built like a tank," and we may forgive the extra four pounds to anyone who has had to lift it.
 
-![The working face in full: brushed black finish, silver arm, a pink-labelled record and blue-violet edge lighting (a later version of the ST.150).](../../assets/photos/fade-stanton-st-150-2.webp)
+![The later ST.150 M2 at work: brushed black finish, silver arm, a pink-labelled record and blue-violet edge lighting](../../assets/photos/fade-stanton-st-150-2.webp)
 
-*The working face in full: brushed black finish, silver arm, a pink-labelled record and blue-violet edge lighting (a later version of the ST.150). Photo: djtechtools.com.*
+*The later ST.150 M2 at work: brushed black finish, silver arm, a pink-labelled record and blue-violet edge lighting. Photo: djtechtools.com.*
 
 What does force buy? For a DJ the answer is plain: the platter gets up to speed quickly and holds its own against a hand. For a listener it is less so. A record left alone does not resist very much. Strong torque may help a motor shrug off the drag of a heavily modulated passage, but a large number at start-up does not tell us how evenly the platter turns once it is there.
 
@@ -82,9 +84,9 @@ The last matter lies under the record. The platter has a rim raised by about hal
 
 The ST.150 has many relatives. It shares its motor and plinth with the STR8.150 and belongs to the family built by Hanpin and sold under several names, among them the Pioneer PLX-1000, the Reloop 7000 and the Audio-Technica AT-LP240. They look alike and differ in features, a built-in preamp being one such difference. One owner observes that the Audio-Technica does without reverse and variable speed adjustment, costs a good deal less, and makes great sense for someone who will never stand behind a mixer. Within the same family, another owner feels that the extra asked for the Stanton's added bodywork is a bit much.
 
-![Two of a kind: silver arms, silver-rimmed platters, Stanton mats and ST.150 lettering on black chassis.](../../assets/photos/fade-stanton-st-150-3.webp)
+![The rear panel, here on the later M2: RCA outputs, ground lug, mains inlet and power switch, with the tonearm at left](../../assets/photos/cut-stanton-st-150-1.webp)
 
-*Two of a kind: silver arms, silver-rimmed platters, Stanton mats and ST.150 lettering on black chassis. Photo: hinhuatdj.com.*
+*The rear panel, here on the later M2: RCA outputs, ground lug, mains inlet and power switch, with the tonearm at left. Photo: zzounds.com.*
 
 Is it then a serious instrument for listening? Mapleshade Records thought enough of it to make a modified version its turntable of choice, and the claim made for that version is that it rivals decks costing up to $4,000. Forum veterans have met this with doubt. The doubt seems reasonable, and so does a distinction: whatever a modified deck may do is no evidence about the one that comes out of Stanton's box.
 

@@ -14,13 +14,15 @@ summary: "When *High Fidelity* took delivery of a pair of Octave Jubilee Mono SE
 date: "2026-05-28"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$80,000 / pair"
+priceUsd: 80000
 type: "Monoblock Power Amplifier"
 pros: ["Fast and precise, with a dense midrange", "Hum made a non-issue"]
 cons: ["Large and heavy", "Bias cannot be set in Eco mode"]
 pull: "In that company the Octave system was judged as precise, fast and dynamic as the best solid-state designs, with its dense middle register intact."
 sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-1177&lang="}, {"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/146?page=23"}, {"label": "Stereophile: tube power amp reviews 0", "url": "https://www.stereophile.com/category/tube-power-amp-reviews-0"}, {"label": "Audiogon: octave audio jubilee mono se tube", "url": "https://www.audiogon.com/listings/lisaa25e-octave-audio-jubilee-mono-se-tube"}, {"label": "AudioKarma: ul vs pentode tube life", "url": "https://audiokarma.org/forums/threads/ul-vs-pentode-tube-life.1053192/#post-16957137"}, {"label": "What's Best Forum: octave jubilee amplifiers", "url": "https://www.whatsbestforum.com/threads/octave-jubilee-amplifiers.33841/page-4#post-1112298"}, {"label": "octave.de: ba jubileemono se de", "url": "https://www.octave.de/fileadmin/user_upload/manuals/ba_jubileemono_se_de.pdf"}, {"label": "lowbeats.de: jubilee mono se referenzendstufe von octave", "url": "https://www.lowbeats.de/jubilee-mono-se-referenzendstufe-von-octave/"}]
-image: {"src": "../../assets/photos/fade-octave-jubilee-mono-se-2.webp", "alt": "Two towers, one vertical order: brushed aluminium, red-grey marble pattern and chrome valve tops.", "fit": "cover", "tone": "graphite", "credit": "safeandsoundhq.com"}
-thumb: {"src": "../../assets/photos/fade-octave-jubilee-mono-se-2.webp", "alt": "Two towers, one vertical order: brushed aluminium, red-grey marble pattern and chrome valve tops.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-octave-jubilee-mono-se-2.webp", "alt": "Two towers, one vertical order: brushed aluminium, red-grey marble pattern and chrome valve tops.", "fit": "contain", "tone": "studio", "credit": "safeandsoundhq.com"}
+thumb: {"src": "../../assets/photos/cut-octave-jubilee-mono-se-2.webp", "alt": "Two towers, one vertical order: brushed aluminium, red-grey marble pattern and chrome valve tops.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -58,7 +60,7 @@ Such loudspeakers are plainly expected. Octave rates the amplifier as stable dow
 
 The company also holds that pentode operation is kinder to output tubes than ultralinear. One forum sceptic has dismissed this as "advertising jive-talk", arguing that ultralinear connection reduces screen current and can itself extend tube life. The objection has a sound basis in how screen grids work. It does not quite settle the matter, because longevity in a finished amplifier also depends on operating point, heat, warm-up and protection. Here Octave has taken visible measures: soft-start power management, individual bias for every output tube, and electronic protection that acts within 0.2 seconds of a tube fault. The whole machine is arranged to look after its tubes. Whether pentode connection deserves any of the credit is a narrower question, and the sceptic may have the better of it.
 
-![The working face: a central black panel with knob, buttons and red LED display, flanked by silver panels, marble and chrome-capped tubes.](../../assets/photos/fade-octave-jubilee-mono-se-3.webp)
+![The working face: a central black panel with knob, buttons and red LED display, flanked by silver panels, marble and chrome-capped tubes.](../../assets/photos/cut-octave-jubilee-mono-se-3.webp)
 
 *The working face: a central black panel with knob, buttons and red LED display, flanked by silver panels, marble and chrome-capped tubes. Photo: safeandsoundhq.com.*
 
@@ -80,7 +82,7 @@ One former SE owner describes his loudspeakers as 94 dB sensitive, 4 ohms nomina
 
 Ownership begins at the back panel. Input sensitivity is 1.5 V in the official manual; the Japanese distributor lists 2 V for both RCA and XLR, apparently on a different basis. The same source gives input impedance as 90 kΩ on RCA and 15 kΩ on XLR, so a preamplifier with a high output impedance deserves a check before it is connected by the balanced route.
 
-![Behind the column: vertical heatsink fins, red and black binding posts, IEC inlet, trigger jack and ventilation slots above.](../../assets/photos/fade-octave-jubilee-mono-se-1.webp)
+![Behind the column: vertical heatsink fins, red and black binding posts, IEC inlet, trigger jack and ventilation slots above.](../../assets/photos/cut-octave-jubilee-mono-se-1.webp)
 
 *Behind the column: vertical heatsink fins, red and black binding posts, IEC inlet, trigger jack and ventilation slots above. Photo: safeandsoundhq.com.*
 

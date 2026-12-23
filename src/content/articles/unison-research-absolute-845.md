@@ -20,8 +20,8 @@ pros: ["Less reliance on feedback", "Copper that looks good and carries heat awa
 cons: ["Very heavy and very warm", "A high price for the second triode"]
 pull: "Its good looks have the advantage of being functional, since the copper that catches the light is also carrying away the heat."
 sources: [{"label": "unisonresearch.com", "url": "http://unisonresearch.com/prodotti/simply-845/"}, {"label": "unisonresearch.com", "url": "https://unisonresearch.com/en/prodotti/simply-845/"}, {"label": "AudioKarma: across the bench an electronic menagerie of diagnostic oddities plus photos and", "url": "https://audiokarma.org/forums/threads/across-the-bench-an-electronic-menagerie-of-diagnostic-oddities-plus-photos-and-design-analysis.1061536/page-47#post-17741379"}, {"label": "What's Best Forum: contenders for best tube integrated amp only the best elements of tube sound", "url": "https://www.whatsbestforum.com/threads/contenders-for-best-tube-integrated-amp-only-the-best-elements-of-tube-sound.18085/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/174507-die-sch%C3%B6nsten-verst%C3%A4rker-welche-sind-das-f%C3%BCr-euch/&postID=2779397#post2779397"}, {"label": "Steve Hoffman Music Forums: b amps are they really the best", "url": "https://forums.stevehoffman.tv/threads/300b-amps-are-they-really-the-best.1154619/page-39"}, {"label": "vickershifi.com", "url": "https://www.vickershifi.com/products/urab845"}, {"label": "auditorium.de: unison research absolute 845 tube amplifier", "url": "https://www.auditorium.de/en/hi-fi/components/amplifiers/integrated-amplifiers/stereo/unison-research-absolute-845-tube-amplifier"}]
-image: {"src": "../../assets/photos/fade-unison-research-absolute-845-1.webp", "alt": "Four large 845 triodes, two to a channel, flank the black capacitors and twin meters at the centre of the Absolute 845.", "fit": "cover", "tone": "graphite", "credit": "auditorium.de"}
-thumb: {"src": "../../assets/photos/fade-unison-research-absolute-845-1.webp", "alt": "Four large 845 triodes, two to a channel, flank the black capacitors and twin meters at the centre of the Absolute 845.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-unison-research-absolute-845-3.webp", "alt": "Curved copper-coloured panels and wooden cheeks enclose two large 845 triodes per channel, with the meters placed between them", "fit": "contain", "tone": "studio", "credit": "vickershifi.com"}
+thumb: {"src": "../../assets/photos/cut-unison-research-absolute-845-3.webp", "alt": "Curved copper-coloured panels and wooden cheeks enclose two large 845 triodes per channel, with the meters placed between them", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -78,10 +78,6 @@ Unison Research's argument for the single chassis is just as direct. A separate 
 There are five line inputs, two tape inputs, two tape outputs and loudspeaker terminals that permit bi-wiring. Input impedance is 47 kOhm, an easy load for most modern sources. Input sensitivity is not specified, so anyone with a low-output source should check the match before buying.
 
 Copper plates do two jobs, stiffening the structure and radiating heat from the output valves. Built-in meters simplify the adjustment of bias, a useful provision when two valves are meant to share one task. A pair drawing unequal current divides the work unequally, and as valves age their settings need checking. Here the job calls for a glance and a small correction, with no need for an external meter.
-
-![Curved copper-coloured panels and wooden cheeks enclose two large glass tubes per channel, with the meter placed between them.](../../assets/photos/fade-unison-research-absolute-845-3.webp)
-
-*Curved copper-coloured panels and wooden cheeks enclose two large glass tubes per channel, with the meter placed between them. Photo: vickershifi.com.*
 
 There is no remote control. Volume is changed at the amplifier, by hand. For a listener who sets a level and leaves it for the length of a record, this hardly matters. For one who adjusts between tracks, it will matter every evening, and the distance from chair to knob belongs among the costs.
 

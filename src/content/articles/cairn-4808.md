@@ -57,9 +57,9 @@ The engineering case for this is well understood. An ordinary potentiometer can 
 
 Connections are generous. There are six single-ended RCA inputs, counted as five plus tape, and one balanced XLR input, with two preamplifier outputs and one tape output. The pair of pre-outs is the most useful detail here, because it allows an external power amplifier and a subwoofer with suitable inputs to be fed at the same time without improvised splitters.
 
-![A later version of the Cairn 4808 seen from the rear: brushed silver aluminium casework, six round perforated vents on top, gold binding posts, XLR inputs, headphone jack and AC inlet.](../../assets/photos/fade-cairn-4808-1.webp)
+![The Cairn 4808 from the rear: brushed silver aluminium casework, six round vents on top, gold binding posts and a full row of RCA inputs](../../assets/photos/fade-cairn-4808-1.webp)
 
-*A later version of the Cairn 4808 seen from the rear: brushed silver aluminium casework, six round perforated vents on top, gold binding posts, XLR inputs, headphone jack and AC inlet. Photo: leboncoin.fr.*
+*The Cairn 4808 from the rear: brushed silver aluminium casework, six round vents on top, gold binding posts and a full row of RCA inputs. Photo: leboncoin.fr.*
 
 The amplifier pictured here is a later version of the model. Its sockets, the headphone jack among them, should not be taken for granted on an early unit.
 

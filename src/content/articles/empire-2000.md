@@ -14,6 +14,7 @@ summary: "Inside an Empire 2000, the coils stay where they were put, and so do t
 date: "2026-06-08"
 updated: "2026-12-23"
 readMinutes: 9
+price: "About $65 / used 2000E/III, 2012"
 type: "Phono Cartridge"
 pros: ["Exceptional detail and dynamics from the 2000Z", "Bass that goes deep"]
 cons: ["Original styli are nearly unobtainable", "Some replacements sound thin or dull"]
@@ -40,7 +41,7 @@ So when someone says "the 2000," which one is meant?
 
 Moving iron is a modest idea when it is stated plainly. A phono cartridge needs relative change in a magnetic circuit, and there are several ways to arrange for it. One may swing the coils, or swing the magnet, or leave both alone and let the cantilever do the disturbing. Empire took the third course. The argument for it is that whatever need not travel should not be made to, because every bit of mass at the moving end is mass the groove has to start, stop and reverse, thousands of times over in a second of music.
 
-The principle tells us where the designers chose to save weight. It does not tell us how a given sample will behave, and a buyer matching an arm and a phono stage should know that dependable figures for output, body weight and frequency response are hard to come by. A retail listing places the 2000 between roughly 1974 and 1980. For most of what lies beyond the topology, the best guides are the people who have bolted one to a headshell and lived with the result.
+The principle tells us where the designers chose to save weight. It does not tell us how a given sample will behave, and a buyer matching an arm and a phono stage should know that the figures differ from one member of the family to the next. An Empire chart reproduced by a collector gives the 2000E/III as 5 to 35,000 Hz with 35 dB of separation, and the 2000/S as 10 to 35,000 Hz with 30 dB, tracking at 0.75 to 1.25 grams. A retail listing places the 2000 between roughly 1974 and 1980. For most of what lies beyond the topology, the best guides are the people who have bolted one to a headshell and lived with the result.
 
 The topology does carry one practical convenience: the part that moves can be taken away from the parts that do not. Within the 2000E family the stylus assemblies interchange, so a body fitted with an elliptical E, E/II or E/III will also accept the conical S2000. The generator stays; the tip is replaced. It is an orderly arrangement, and it assumes, as such arrangements tend to, that there will always be tips to replace.
 
@@ -84,9 +85,9 @@ Aftermarket replacements exist, JICO and ViVid Line among them, but genuine Empi
 
 One stylus spits on consonants; another draws a curtain across the top of the range. A replacement brings its own cantilever, suspension and tip, precisely the elements that the moving-iron layout leaves to do all the moving. A verdict on a re-tipped 2000 is therefore partly, perhaps largely, a verdict on somebody else's stylus.
 
-![A later version of the model, shown with its clear plastic stylus guard on a black headshell with two silver screws; blue, white, red and green leads are visible.](../../assets/photos/fade-empire-2000-3.webp)
+![Another cartridge from the Empire 2000 family, with its clear stylus guard, on a black headshell; blue, white, red and green leads are visible](../../assets/photos/fade-empire-2000-3.webp)
 
-*A later version of the model, shown with its clear plastic stylus guard on a black headshell with two silver screws; blue, white, red and green leads are visible. Photo: audiokarma.org.*
+*Another cartridge from the Empire 2000 family, with its clear stylus guard, on a black headshell; blue, white, red and green leads are visible. Photo: audiokarma.org.*
 
 Age adds its own difficulty. Suspensions on examples thirty or forty years old are a recurring worry, since a hardened one may call for more tracking force than it did when new. The obvious remedy is to add weight, and on the 2000E/III that remedy soon meets a limit. One owner, who ran his at 1.5 grams, reported that the cage struck the record at about 1.8. The recommended range for the 2000E has been reported as 1 to 3 grams, and the 2000PE is cited at 1.25 to 1.5, but the upper end of a range for one variant is no permission for another. Begin within what the version in hand is known to accept, watch the clearance on a record you can afford to mark, and regard a need for much more as a sign that the stylus assembly is no longer what it was.
 

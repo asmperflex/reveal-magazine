@@ -20,8 +20,8 @@ pros: ["Tighter rhythm and stronger dynamics", "Works with converters from other
 cons: ["Input changes need the remote", "A rival was rounder and more lush"]
 pull: "A disc must still be spun, followed and read, and a mechanism that does so steadily should leave less for the later stages to put right."
 sources: [{"label": "playbackdesigns.com: PlaybackDesigns Dream MPT 8 ProductBrief", "url": "https://www.playbackdesigns.com/docs/productsheets/PlaybackDesigns_Dream_MPT-8_ProductBrief.pdf"}, {"label": "playbackdesigns.com", "url": "https://playbackdesigns.com/index.html"}, {"label": "playbackdesigns.com: PlaybackDesignsMPT 8+MPD 8 review taiwan", "url": "https://www.playbackdesigns.com/docs/reviews/20180820_Playback%20Designs%20MPT-8+MPD-8_review_taiwan.pdf"}, {"label": "The Absolute Sound: playback designs announces new dream series products", "url": "https://www.theabsolutesound.com/articles/playback-designs-announces-new-dream-series-products/"}, {"label": "Hi-Fi Advice: playback designs mpt 8 dream transport", "url": "https://www.hifi-advice.com/blog/review/digital-reviews/network-player-reviews/playback-designs-mpt-8-dream-transport/2/"}, {"label": "The Absolute Sound: axpona 2017 digital components headphones and personal audio", "url": "https://www.theabsolutesound.com/articles/axpona-2017-digital-components-headphones-and-personal-audio/"}, {"label": "What's Best Forum: hfa playback designs mpd 8 review with mpt 8", "url": "https://www.whatsbestforum.com/threads/hfa-playback-designs-mpd-8-review-with-mpt-8.40562/#post-1041860"}, {"label": "Audiogon: best method device to stream bluetooth to dac", "url": "https://forum.audiogon.com/discussions/best-method-device-to-stream-bluetooth-to-dac"}, {"label": "Naim Audio Community: ether regen first experience", "url": "https://community.naimaudio.com/t/ether-regen-first-experience/15874"}, {"label": "Hifisentralen (Norway): playback designs dream series", "url": "https://www.hifisentralen.no/forumet/threads/playback-designs-dream-series.92805/#post-2780231"}, {"label": "naspecaudio.com", "url": "http://naspecaudio.com/wp/wp-content/uploads/2024/07/2382dae2aba553007cf247bda952844f.pdf"}, {"label": "iavlife.com", "url": "https://iavlife.com/48201.html"}]
-image: {"src": "../../assets/photos/fade-playback-designs-mpt-8-1.webp", "alt": "Two red displays, one horizontal slot: the MPT-8's dark grey brushed-metal face keeps its ornament to a minimum", "fit": "cover", "tone": "graphite", "credit": "Playback Designs"}
-thumb: {"src": "../../assets/photos/fade-playback-designs-mpt-8-1.webp", "alt": "Two red displays, one horizontal slot: the MPT-8's dark grey brushed-metal face keeps its ornament to a minimum", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-playback-designs-mpt-8-1.webp", "alt": "Two red displays, one horizontal slot: the MPT-8's dark grey brushed-metal face keeps its ornament to a minimum", "fit": "contain", "tone": "studio", "credit": "Playback Designs"}
+thumb: {"src": "../../assets/photos/cut-playback-designs-mpt-8-1.webp", "alt": "Two red displays, one horizontal slot: the MPT-8's dark grey brushed-metal face keeps its ornament to a minimum", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -49,7 +49,7 @@ A second exit exists. The AES/EBU output handles PCM to 192kHz, and DSD by DoP, 
 
 A design that argues for containment ought to look contained. The MPT-8 measures 460 by 430 by 130mm and weighs 17kg. Its curved, ribbed metal chassis is made by Neal Feay, the fabricator Constellation also uses. The curves relieve what would otherwise be a plain slab, and the ribs give its surfaces a measured rhythm. Ribbing generally stiffens a panel, so the decoration has a plausible structural argument behind it.
 
-![Rounded front edges frame the slot-loading drive, while the red display reports its state without flourish: SACD 2CH STOPPED](../../assets/photos/fade-playback-designs-mpt-8-2.webp)
+![Rounded front edges frame the slot-loading drive, while the red display reports its state without flourish: SACD 2CH STOPPED](../../assets/photos/cut-playback-designs-mpt-8-2.webp)
 
 *Rounded front edges frame the slot-loading drive, while the red display reports its state without flourish: SACD 2CH STOPPED. Photo: Playback Designs.*
 
@@ -65,7 +65,7 @@ There are smaller matters. According to one owner, the manual recommends WD40 fo
 
 The rear panel states the ambition plainly. USB accepts PCM to 384kHz and DSD to 11.2MHz, as does a PLINK input. AES/EBU and coaxial S/PDIF each take PCM to 192kHz, with DSD by DoP, while TosLink stops at 96kHz PCM. The optional Stream-X2 module adds a network connection and USB storage. Other internal options include the Syrah music server and a Roon Core server. Hardware modules are fitted by the dealer; firmware can be updated by the user over USB.
 
-![The hub's many doors: USB audio, streamer USB and network, AES, Playlink, coax and TosLink share the rear panel with the IEC power inlet](../../assets/photos/fade-playback-designs-mpt-8-3.webp)
+![The hub's many doors: USB audio, streamer USB and network, AES, Playlink, coax and TosLink share the rear panel with the IEC power inlet](../../assets/photos/cut-playback-designs-mpt-8-3.webp)
 
 *The hub's many doors: USB audio, streamer USB and network, AES, Playlink, coax and TosLink share the rear panel with the IEC power inlet. Photo: Playback Designs.*
 

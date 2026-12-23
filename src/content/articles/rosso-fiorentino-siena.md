@@ -21,8 +21,8 @@ pros: ["Bass that starts and stops cleanly", "Ended one owner's search"]
 cons: ["Shows have treated it badly", "A gamble at the price, one voice says"]
 pull: "What the Siena asks of them is mostly time, and time is the one thing a show demonstration cannot give."
 sources: [{"label": "rossofiorentino.com", "url": "https://rossofiorentino.com/siena/"}, {"label": "Audiogon: full range rosso fiorentino siena italian 4 way speaker in custom brown", "url": "https://www.audiogon.com/listings/full-range-rosso-fiorentino-siena-italian-4-way-speaker-in-custom-brown-crocodile-leather-2017-05-27-speakers-33176-miami-fl"}, {"label": "What's Best Forum: delivery of rosso fiorentino siena 2 exceptional system", "url": "https://www.whatsbestforum.com/threads/delivery-of-rosso-fiorentino-siena-2-exceptional-system.31586/#post-682768"}, {"label": "hifivision.com: audition of a high end full analogue setup at av lounge chennai", "url": "https://www.hifivision.com/threads/audition-of-a-high-end-full-analogue-setup-at-av-lounge-chennai.69717/#post-780397"}, {"label": "Audiogon: rosso fiorentino electroacoustics siena full range", "url": "https://www.audiogon.com/listings/lisb3i11-rosso-fiorentino-electroacoustics-siena-full-range"}, {"label": "hfc.com.pl: ,rosso fiorentino i eversolo na avs2025", "url": "https://www.hfc.com.pl/wydarzenie/6136,rosso-fiorentino-i-eversolo-na-avs2025.html"}, {"label": "salonav.com: rosso fiorentino s lyubovyu k toskane", "url": "https://www.salonav.com/arch/2025/02/rosso-fiorentino-s-lyubovyu-k-toskane.htm"}]
-image: {"src": "../../assets/photos/fade-rosso-fiorentino-siena-1.webp", "alt": "A later version of the Siena in black, its tapered upper section with dome tweeter and midrange sitting above the twin-woofer lower cabinet on metal feet.", "fit": "cover", "tone": "graphite", "credit": "Rosso Fiorentino"}
-thumb: {"src": "../../assets/photos/fade-rosso-fiorentino-siena-1.webp", "alt": "A later version of the Siena in black, its tapered upper section with dome tweeter and midrange sitting above the twin-woofer lower cabinet on metal feet.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-rosso-fiorentino-siena-1.webp", "alt": "The Siena in black, its tapered upper section with dome tweeter and midrange sitting above the twin-woofer lower cabinet on metal feet.", "fit": "contain", "tone": "studio", "credit": "Rosso Fiorentino"}
+thumb: {"src": "../../assets/photos/cut-rosso-fiorentino-siena-1.webp", "alt": "The Siena in black, its tapered upper section with dome tweeter and midrange sitting above the twin-woofer lower cabinet on metal feet.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -46,9 +46,9 @@ The crossover hands over from woofers to midrange at 200 Hz, and from midrange t
 
 Jumpers are supplied to link the two modules, so one pair of speaker cables will do, or you may run separate cables to each. One owner uses Kaplan GS MKII cable for the midrange and tweeter connections, which tells us that the option gets used, if little about what it changes.
 
-![The later Siena in matte black, shown as two distinct parts: a slim upper tower for treble and midrange, and a two-driver bass cabinet on silver spikes.](../../assets/photos/fade-rosso-fiorentino-siena-3.webp)
+![The Siena in matte black, shown as two distinct parts: a slim upper tower for treble and midrange, and a two-driver bass cabinet on silver spikes.](../../assets/photos/cut-rosso-fiorentino-siena-3.webp)
 
-*The later Siena in matte black, shown as two distinct parts: a slim upper tower for treble and midrange, and a two-driver bass cabinet on silver spikes. Photo: Rosso Fiorentino.*
+*The Siena in matte black, shown as two distinct parts: a slim upper tower for treble and midrange, and a two-driver bass cabinet on silver spikes. Photo: Rosso Fiorentino.*
 
 <!-- cut -->
 
@@ -62,9 +62,9 @@ A stranger discrepancy is a 2025 description that gives the midrange a composite
 
 The question matters because there are two generations. The first Siena reached America around 2013, and the Siena 2 followed in the third quarter of 2020. A distributor says that only the general shape and the Scan Speak Revelator midrange carried over. Published figures do not always make clear which generation they describe, so confirm them for the pair in front of you. As for the newer treble, one enthusiast calls the top end of the Siena 2 exceptional and thinks the second-series changes well worth having. He does not credit the ribbon in particular, and neither can I.
 
-![A close view of a later Siena's matte black cabinet: the front baffle edge turns the corner, with a dome tweeter and a lower driver just in sight.](../../assets/photos/fade-rosso-fiorentino-siena-4.webp)
+![A close view of the Siena's matte black cabinet: the front baffle edge turns the corner, with a dome tweeter and a lower driver just in sight.](../../assets/photos/fade-rosso-fiorentino-siena-4.webp)
 
-*A close view of a later Siena's matte black cabinet: the front baffle edge turns the corner, with a dome tweeter and a lower driver just in sight. Photo: Rosso Fiorentino.*
+*A close view of the Siena's matte black cabinet: the front baffle edge turns the corner, with a dome tweeter and a lower driver just in sight. Photo: Rosso Fiorentino.*
 
 ## Slow to Impress
 
@@ -88,9 +88,9 @@ The systems people have built around it vary widely:
 
 - **EverSolo:** At a 2025 show, a Siena 2 was run from the DMP-F10 streamer and AMP-A10 class-AB amplifier. That tells us only that someone thought the match fit to be heard.
 
-![A later Siena in black gloss, seen against pale grey with a terracotta horse standing on top.](../../assets/photos/fade-rosso-fiorentino-siena-2.webp)
+![The Siena in black gloss, with a terracotta horse standing on top.](../../assets/photos/cut-rosso-fiorentino-siena-2.webp)
 
-*A later Siena in black gloss, seen against pale grey with a terracotta horse standing on top. Photo: Rosso Fiorentino.*
+*The Siena in black gloss, with a terracotta horse standing on top. Photo: Rosso Fiorentino.*
 
 ## The Gamble, and Who Should Decline
 

@@ -21,8 +21,8 @@ pros: ["Big, lush and smooth in high-output form", "Worth retipping, one owner f
 cons: ["Noisy with too little gain", "Rivals offer more detail and bass weight"]
 pull: "It needs that gain to arrive without too much noise, and it needs a load it can live with."
 sources: [{"label": "dynavector.com", "url": "https://www.dynavector.com/audio/20x2.php"}, {"label": "tonepublications.com: dynavector dv 20x2 low output moving coil cartridge", "url": "https://www.tonepublications.com/review/dynavector-dv-20x2-low-output-moving-coil-cartridge/"}, {"label": "tonepublications.com", "url": "https://www.tonepublications.com/tag/dynavector/#content"}, {"label": "Naim Audio Community: high ouput mc into nvc tt", "url": "https://community.naimaudio.com/t/high-ouput-mc-into-nvc-tt/43106/3"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125748-dynavector-xx2-mk2/&postID=1576717#post1576717"}, {"label": "AudioKarma: matching an mc cart to my new pre amp", "url": "https://audiokarma.org/forums/threads/matching-an-mc-cart-to-my-new-pre-amp.937009/"}, {"label": "Steve Hoffman Music Forums: help me pick a new cartridge", "url": "https://forums.stevehoffman.tv/threads/help-me-pick-a-new-cartridge.1211548/#navigation"}, {"label": "theaudiotailor.com.au: dynavector dv 20x2 moving coil cartridge", "url": "https://www.theaudiotailor.com.au/products/dynavector-dv-20x2-moving-coil-cartridge?pr_prod_strat=e5_desc&pr_rec_id=759193e96&pr_rec_pid=7178272112755&pr_ref_pid=8060519809139&pr_seq=uniform"}]
-image: {"src": "../../assets/photos/fade-dynavector-dv-20x2-1.webp", "alt": "Black body, a red-and-white DV LOW badge on one side and the model name on the other: the version that asks for help with gain", "fit": "cover", "tone": "graphite", "credit": "listenroom.com"}
-thumb: {"src": "../../assets/photos/fade-dynavector-dv-20x2-1.webp", "alt": "Black body, a red-and-white DV LOW badge on one side and the model name on the other: the version that asks for help with gain", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-dynavector-dv-20x2-1.webp", "alt": "Black body, a red-and-white DV LOW badge on one side and the model name on the other: the version that asks for help with gain", "fit": "contain", "tone": "studio", "credit": "listenroom.com"}
+thumb: {"src": "../../assets/photos/cut-dynavector-dv-20x2-1.webp", "alt": "Black body, a red-and-white DV LOW badge on one side and the model name on the other: the version that asks for help with gain", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -55,10 +55,6 @@ Whichever winding is chosen, the structure around it is the same. The body is so
 The purpose of the rigid body can be stated without much romance. A cartridge measures the movement of the stylus relative to everything that is supposed to be holding still. If the body flexes or rings, that movement is confused with the groove's. Stiff metal is meant to suppress the ringing and to give a secure seat against the headshell. How far it succeeds depends partly on that headshell, which is to say on something Dynavector did not make.
 
 The moving parts include a 6 mm cantilever of hard aluminium pipe and a Micro-Ridge nude diamond. A pipe is a sensible form for a part that must be both stiff and light. The Micro-Ridge profile has a very narrow contact edge, shaped to follow fine modulations that a rounder tip may pass over. It also asks more of the person installing it, since an edge of that kind has an intended angle.
-
-![The low-output DV-20X2, marked by its white DV tag reading LOW, with the stylus visible beneath the angled black body](../../assets/photos/fade-dynavector-dv-20x2-2.webp)
-
-*The low-output DV-20X2, marked by its white DV tag reading LOW, with the stylus visible beneath the angled black body. Photo: eligoaudioculture.com.*
 
 The published figures are orderly. Response is given as 20 Hz to 20 kHz, ±2 dB; channel separation as 25 dB and channel balance as 1.0 dB, both at 1 kHz. Tracking force is 1.8 to 2.2 grams. The official weight is 9.2 grams, though one retailer lists 8.6, a small disagreement that any pocket scale will settle before the counterweight is set.
 

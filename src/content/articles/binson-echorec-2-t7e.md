@@ -14,11 +14,12 @@ summary: "One of the most troublesome parts of a Binson Echorec can be a valve p
 date: "2026-06-10"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Magnetic Drum Echo Unit"
+price: "£4,980 / used and serviced, UK, inc. VAT"
+type: "Magnetic Disc Echo Unit"
 pros: ["A steel disc in place of worn tape", "Valve warmth its admirers call irreplaceable"]
 cons: ["Old wiring and valves need care", "Heavy, crowded chassis"]
 pull: "The admiration is a preference, and a coherent one."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/158696-em-81-ein-seltsamer-fall/&postID=2311125#post2311125"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/27607-lucaslz/"}, {"label": "collection.sciencemuseumgroup.org.uk", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8649071/"}, {"label": "smemmusic.ch", "url": "https://www.smemmusic.ch/de/node/743"}]
+sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/158696-em-81-ein-seltsamer-fall/&postID=2311125#post2311125"}, {"label": "collection.sciencemuseumgroup.org.uk", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8649071/"}, {"label": "smemmusic.ch", "url": "https://www.smemmusic.ch/de/node/743"}, {"label": "Soundgas: Binson Echorec 2 T7E", "url": "https://soundgas.com/products/binson-echorec-2-t7e-1"}]
 image: {"src": "../../assets/photos/fade-binson-echorec-2-t7e-1.webp", "alt": "The working face: an olive-green metallic cover sits above a black panel carrying six knobs, three white switches and a level indicator, the whole resting on its open black case.", "fit": "cover", "tone": "graphite", "credit": "smemmusic.ch"}
 thumb: {"src": "../../assets/photos/fade-binson-echorec-2-t7e-1.webp", "alt": "The working face: an olive-green metallic cover sits above a black panel carrying six knobs, three white switches and a level indicator, the whole resting on its open black case.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
@@ -32,7 +33,7 @@ In the Echorec, the disc is the frame: a recording surface meant to take the pla
 
 ## The Frame
 
-Bonfiglio Bini, Binson's founder, and the engineer Scarano Gaetano began from a maintenance problem. A tape echo draws a ribbon past its heads again and again, and the ribbon pays for the contact. Their answer was to change the form of the medium. A rigid disc of magnetised steel, roughly 10 centimetres in diameter and driven by a motor, carries the signal round from the point where it is recorded to the points where it is played back. The recording remains analogue and magnetic. The consumable strip is gone.
+Bonfiglio Bini, Binson's founder, and the engineer Gaetano Scarano began from a maintenance problem. A tape echo draws a ribbon past its heads again and again, and the ribbon pays for the contact. Their answer was to change the form of the medium. A rigid disc of magnetised steel, roughly 10 centimetres in diameter and driven by a motor, carries the signal round from the point where it is recorded to the points where it is played back. The recording remains analogue and magnetic. The consumable strip is gone.
 
 It is a tidy piece of design thinking because it alters one element and leaves the principle intact. Heads still magnetise a moving surface, and other heads still read it a moment later. The delay is still a distance travelled, now drawn as a circle on a solid part that occupies little room and holds its shape.
 
@@ -100,4 +101,4 @@ The association that drives demand can now be admitted. David Gilmour and Syd Ba
 
 Those who want the behaviour without the custodial duties can turn to modern recreations of this model, among them the Dawner Prince Boonar Tube Deluxe and the Gurus Echosex 2 T7E. One dealer maintains that no plug-in will quite replicate the original. A buyer need not settle that argument to see the trade. A recreation is a new building in an admired style. The T7E is the old one, with its frame, its services and whatever the previous occupants did to both.
 
-Some of those occupants replaced the control knobs, and originals are now rare. A collector will mind. But a knob is only the part of the machine that hands have touched, and hands leave changes behind them, as steel, valves and motor do to every note sent round the disc. Bini and Gaetano set out to defeat wear. What players came to prize was an echo that returns a little worn.
+Some of those occupants replaced the control knobs, and originals are now rare. A collector will mind. But a knob is only the part of the machine that hands have touched, and hands leave changes behind them, as steel, valves and motor do to every note sent round the disc. Bini and Scarano set out to defeat wear. What players came to prize was an echo that returns a little worn.

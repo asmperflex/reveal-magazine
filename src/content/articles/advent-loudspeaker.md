@@ -14,13 +14,15 @@ summary: "The awkward guest at the Advent's table is the Crown DC-300. One profe
 date: "2026-06-03"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$112 / each, when new"
+priceUsd: 112
 type: "Floorstanding Speaker"
 pros: ["Usable bass down to 30 Hz", "About half the cost of its target"]
 cons: ["Heavy bass with moderate power", "Slightly veiled beside a KLH Nine"]
 pull: "It is also possible that what one listener calls heavy, another calls full."
 sources: [{"label": "Stereophile: advent loudspeaker", "url": "https://www.stereophile.com/content/advent-loudspeaker"}, {"label": "Stereophile: smaller advent loudspeaker", "url": "https://www.stereophile.com/content/smaller-advent-loudspeaker"}, {"label": "Stereophile: smaller advent loudspeaker specifications", "url": "https://stereophile.com/content/smaller-advent-loudspeaker-specifications"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/the-new-advent-loudspeaker-review-vintage-speaker.24993/page-20"}, {"label": "Steve Hoffman Music Forums: wanted opinions vintage advent vs modern focal speakers", "url": "https://forums.stevehoffman.tv/threads/wanted-opinions-vintage-advent-vs-modern-focal-speakers.731362/"}, {"label": "diyAudio: advent loudspeaker", "url": "https://www.diyaudio.com/community/threads/advent-loudspeaker.256755/"}, {"label": "AudioKarma: advent loudspeaker newbie", "url": "https://audiokarma.org/forums/threads/advent-loudspeaker-newbie.850746/#post-12274216"}, {"label": "archive.org: ETI1979 12December djvu.txt", "url": "https://archive.org/stream/ETIA1979/ETI%201979-12%20December_djvu.txt"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/advent/loudspeaker/"}]
-image: {"src": "../../assets/photos/fade-advent-loudspeaker-1.webp", "alt": "Two Advents before a curtain, their dark wood-finish frames set around light grey cloth", "fit": "cover", "tone": "graphite", "credit": "vintagetechnologyarchive.com"}
-thumb: {"src": "../../assets/photos/fade-advent-loudspeaker-1.webp", "alt": "Two Advents before a curtain, their dark wood-finish frames set around light grey cloth", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-advent-loudspeaker-1.webp", "alt": "One Advent from the front: a dark wood-finish frame set around light grey cloth", "fit": "contain", "tone": "studio", "credit": "vintagetechnologyarchive.com"}
+thumb: {"src": "../../assets/photos/cut-advent-loudspeaker-1.webp", "alt": "One Advent from the front: a dark wood-finish frame set around light grey cloth", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
