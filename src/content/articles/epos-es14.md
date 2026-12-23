@@ -9,19 +9,21 @@ next: "index"
 tier: "high"
 category: "loudspeakers"
 product: "Epos ES14"
-dek: "A two-way with almost no crossover, and stands that must be right."
-summary: "Count the parts in the crossover and you will be finished before you have properly begun. There is a single 2.2µF bipolar capacitor in series with the tweeter, and after it nothing at all."
+dek: "A two-way with one capacitor for a crossover, and stands that must be right."
+summary: "Robin Marshall designed the ES14’s two drivers to meet without a filter between them, bar a single capacitor. It made the speaker a cult object, and it makes a worn driver very hard to replace."
 date: "2026-09-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£500 / pair, original"
-type: "Bookshelf Speaker"
+price: "about £500 / pair, UK; $1,100 in the US, 1988"
+type: "Two-way standmount loudspeaker"
+specs: [["Drivers", "200 mm polypropylene, 26 mm aluminium"], ["Crossover", "One capacitor"], ["Response", "36 Hz – 20 kHz ±3 dB"], ["Sensitivity", "87 dB/W/m"], ["Impedance", "8 Ω, 7 Ω minimum"], ["Size", "488 × 226 × 290 mm, 11 kg"]]
+specSource: "Figures from Epos and Stereophile. For official information, consult Epos."
 pros: ["Direct, lively sound", "Tweeter crossover reduced to a minimum"]
 cons: ["Some treble tizziness with certain amplifiers", "Stands make or break it"]
 pull: "It cared rather less about tonal balance or how far the response reached at either end."
-sources: [{"label": "epos-loudspeakers.com: archive download", "url": "https://www.epos-loudspeakers.com/archive-download/Epos-ES14.pdf"}, {"label": "epos-loudspeakers.com: Epos ES14N stereoplay", "url": "http://epos-loudspeakers.com/wp-content/uploads/2023/07/Epos_ES14N-stereoplay.pdf"}, {"label": "epos-loudspeakers.com: lp 2025 04 epos es 28n", "url": "https://epos-loudspeakers.com/wp-content/uploads/2025/05/lp-2025-04-epos-es-28n.pdf"}, {"label": "Hi-Fi+: epos es14n stand mount loudspeaker", "url": "https://test.hifiplus.com/articles/epos-es14n-stand-mount-loudspeaker/"}, {"label": "Naim Audio Community: epos es14s retiring from olive 72 140 hicap setup", "url": "https://community.naimaudio.com/t/epos-es14s-retiring-from-olive-72-140-hicap-setup/45521/11"}, {"label": "AudioKarma: epos 14 speakers tweeters too loud", "url": "https://audiokarma.org/forums/threads/epos-14-speakers-tweeters-too-loud.1100930/#post-18178748"}, {"label": "diyAudio: epos es14 2 way refit project", "url": "https://www.diyaudio.com/community/threads/epos-es14-2-way-refit-project.381779/"}, {"label": "Audiogon: epos es14 vs neat motive 2", "url": "https://forum.audiogon.com/discussions/epos-es14-vs-neat-motive-2"}, {"label": "richersounds.com: epos es14n semi matt black in store clearance", "url": "https://www.richersounds.com/epos-es14n-semi-matt-black-in-store-clearance/"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good138054.html"}]
-image: {"src": "../../assets/photos/fade-epos-es14-1.webp", "alt": "One dome, one cone and very little between them: the ES14 with its grille off, a turntable and record shelves behind.", "fit": "cover", "tone": "graphite", "credit": "community.naimaudio.com"}
-thumb: {"src": "../../assets/photos/fade-epos-es14-1.webp", "alt": "One dome, one cone and very little between them: the ES14 with its grille off, a turntable and record shelves behind.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Epos: original ES14 leaflet (PDF)", "url": "https://www.epos-loudspeakers.com/archive-download/Epos-ES14.pdf"}, {"label": "Stereoplay (Germany): Epos ES14N test", "url": "http://epos-loudspeakers.com/wp-content/uploads/2023/07/Epos_ES14N-stereoplay.pdf"}, {"label": "LP (Germany): Epos ES-28N test", "url": "https://epos-loudspeakers.com/wp-content/uploads/2025/05/lp-2025-04-epos-es-28n.pdf"}, {"label": "Hi-Fi+: Epos ES14N", "url": "https://hifiplus.com/articles/epos-es14n-stand-mount-loudspeaker/"}, {"label": "Naim Community: ES14s with an Olive system", "url": "https://community.naimaudio.com/t/epos-es14s-retiring-from-olive-72-140-hicap-setup/45521/11"}, {"label": "AudioKarma: Epos 14 tweeters too loud", "url": "https://audiokarma.org/forums/threads/epos-14-speakers-tweeters-too-loud.1100930/#post-18178748"}, {"label": "diyAudio: ES14 refit project", "url": "https://www.diyaudio.com/community/threads/epos-es14-2-way-refit-project.381779/"}, {"label": "Audiogon: Epos ES14 against Neat Motive 2", "url": "https://forum.audiogon.com/discussions/epos-es14-vs-neat-motive-2"}, {"label": "Richer Sounds: Epos ES14N", "url": "https://www.richersounds.com/epos-es14n-semi-matt-black-in-store-clearance/"}, {"label": "AV Comfort (Russia): Epos ES14", "url": "https://avcomfort.ru/good138054.html"}, {"label": "Stereophile: Epos ES 14 review", "url": "https://www.stereophile.com/content/epos-es-14-loudspeaker"}, {"label": "Stereophile: Epos ES 14 measurements", "url": "https://www.stereophile.com/content/epos-es-14-loudspeaker-measurements"}]
+image: {"src": "../../assets/photos/fade-epos-es14-room.webp", "alt": "An original Epos ES14 on an open stand beside a record shelf and turntable", "fit": "cover", "tone": "graphite", "credit": "community.naimaudio.com"}
+thumb: {"src": "../../assets/photos/fade-epos-es14-room.webp", "alt": "An original Epos ES14 on an open stand beside a record shelf and turntable", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -33,7 +35,7 @@ At Epos Acoustics, the company Robin Marshall founded, both were drawn under one
 
 ## The work moved upstream
 
-The ES14 was made from the late 1980s into the early 1990s and cost around £500 a pair, which was premium money for a British standmount. What the buyer saw was a plain wooden box, 488mm tall, 226mm wide and 290mm deep, weighing 11kg and finished in black ash, mahogany or walnut veneer. The money had gone into the things a filter would normally serve.
+The ES14 appeared around 1986 and was still on sale in the middle of the 1990s. It cost around £500 a pair in Britain, which was premium money for a standmount, and $1,100 in America in 1988, rising to $1,395 by 1995. What the buyer saw was a plain wooden box, 488mm tall, 226mm wide and 290mm deep, weighing 11kg and finished in black ash, mahogany or walnut veneer. The money had gone into the things a filter would normally serve.
 
 The larger unit is a 200mm bass and midrange driver with a cone of polypropylene, a highly stable plastic, on a synthetic rubber surround. Because it runs unfiltered, its manners at the top of its range are whatever the cone, surround and motor make them. A material that behaves consistently is a sensible place to begin when you have given yourself no means of correcting it later.
 
@@ -41,7 +43,7 @@ The motor is underhung: a short voice coil moves within a long magnet gap, here 
 
 Above sits a 26mm dome of aluminium alloy. Epos designed and built both units itself, and the chassis of the larger one forms part of the front baffle, so that driver and cabinet are in effect one object. Inside is metal bracing. Round the back are the port and two pairs of solid brass terminals for those who wish to bi-wire.
 
-All this was meant to draw the listener's attention away from the machinery and towards what was being played, by way of basic simplicity and elegant engineering. Drive units that fitted each other without corrective circuitry would, the company believed, bring the speaker into tighter contact with the amplifier, and transparency and focus would follow. Its chosen test was whether you could follow an individual line, the bass player, say, or the second guitar. It cared rather less about tonal balance or how far the response reached at either end. The official figure of 50Hz to 20kHz comes without a tolerance, so a buyer should read it as a description of territory and not as a promise of evenness within it.
+All this was meant to draw the listener's attention away from the machinery and towards what was being played, by way of basic simplicity and elegant engineering. Drive units that fitted each other without corrective circuitry would, the company believed, bring the speaker into tighter contact with the amplifier, and transparency and focus would follow. Its chosen test was whether you could follow an individual line, the bass player, say, or the second guitar. It cared rather less about tonal balance or how far the response reached at either end. The official figure of 50Hz to 20kHz comes without a tolerance. The one printed by Stereophile, 36Hz to 20kHz within 3dB, has one, and the magazine's own bench found the bass flat to about 50Hz and a sharp spike in the treble at 9.5kHz.
 
 <!-- cut -->
 
@@ -49,19 +51,19 @@ All this was meant to draw the listener's attention away from the machinery and 
 
 On paper the ES14 is an undemanding companion. Sensitivity is quoted at 87dB for one watt at one metre. The nominal impedance is 8 ohms, and the official word is that it never falls below 7 and has insignificant reactive components. Epos recommended amplifiers of 25 to 100 watts and rated power handling at 100 watts on speech and music. Nothing there would frighten a modest amplifier.
 
-The missing Zobel complicates the picture. One owner reported that the tweeter sounded too loud against the mid and bass, and fellow enthusiasts offered an explanation: with no network to flatten the tweeter's impedance, its output would rise with frequency when driven by a valve amplifier of high output impedance. Such an amplifier behaves a little as though a resistor stood in its path, so that where the speaker's impedance goes up, more of the signal voltage arrives at the speaker. A minimum of 7 ohms tells you that the amplifier will not be asked for punishing current. It says nothing about how high the curve may climb.
+The missing Zobel complicates the picture. One owner reported that the tweeter sounded too loud against the mid and bass, and fellow enthusiasts offered an explanation: with no network to flatten the tweeter's impedance, its output would rise with frequency when driven by a valve amplifier of high output impedance. Such an amplifier behaves a little as though a resistor stood in its path, so that where the speaker's impedance goes up, more of the signal voltage arrives at the speaker. A minimum of 7 ohms tells you that the amplifier will not be asked for punishing current. It says nothing about how high the curve may climb. Stereophile, which measured it, found large swings in the bass and upper midrange, and warned that a valve amplifier with a high output impedance would exaggerate both.
 
 The remedies proposed were series resistors, an L-pad, felt around the tweeter or a better capacitor. None is quite as innocent as it looks. Add resistance in series with that dome and you also shift the point at which the capacitor does its work, because in so short a circuit no part can be altered alone.
 
-Solid-state partners have their own lessons. The speaker was reportedly designed using Naim amplification, the manual recommended Naim's NAC A4 cable, and owners have had good results with a 42 and 110, with a NAC72, HiCap and NAP140, and with an 82, Supercap and 250. One called an LP12 feeding the 42 and 110 a cracking combination. Another heard a little too much tizziness on some recordings through a Naim 150, and found that a 250 settled it. A further owner speaks well of Exposure electronics from the same period, the 21 preamplifier with 18 monoblocks.
+Solid-state partners have their own lessons. The speaker was reportedly designed using Naim amplification, the manual recommended Naim's NAC A4 cable, and owners have had good results with a 42 and 110, with a NAC72, HiCap and NAP140, and with an 82, Supercap and 250. One called an LP12 feeding the 42 and 110 a cracking combination. Another heard a little too much tizziness on some recordings through a Naim 150, and found that a 250 settled it. The spike that Stereophile measured at 9.5kHz suggests that the recordings were not wholly to blame. A further owner speaks well of Exposure electronics from the same period, the 21 preamplifier with 18 monoblocks.
 
 That tale of the 150 and the 250 is the one to remember when shopping. With so little circuitry to soften what an amplifier does in the upper octaves, choosing the electronics comes close to choosing the treble. The 25 watts at the bottom of the recommended range tells you what will drive the speaker. It leaves open what will suit it.
 
 There is an old suspicion that a plastic cone and a metal dome can never quite agree, and that you end up hearing two different loudspeakers sharing one cabinet. One listener who raised the point went on to say that in this case they mesh beautifully. If so, the credit belongs to the drivers, since the capacitor has no means of arranging a marriage on their behalf.
 
-![Plain black box, black column stand: against white, the ES14 shows how little there is to look at beyond its two drive units.](../../assets/photos/fade-epos-es14-2.webp)
+![The Epos ES14N, a black standmount with a sloped and chamfered front, on its stand](../../assets/photos/cut-epos-es14n.webp)
 
-*Plain black box, black column stand: against white, the ES14 shows how little there is to look at beyond its two drive units. Photo: whathifi.com.*
+*The ES14N of 2023, a modern successor with a sloping front. It is not the speaker reviewed here. Photo: Epos, via whathifi.com.*
 
 ## A box that wants distance
 
@@ -75,18 +77,18 @@ Distance to the listener seems to matter as much as distance to the wall. One ow
 
 Others have gone their various ways. One tried Naim's SBLs and kept the Eposes, while another found that the SBL's mid and bass did not do it for him. One eventually moved to Heybrook Sextets. One changed to Sonus Faber's Olympica II and had no regrets.
 
-![A pair on metal stands, awaiting the part of the design no factory can supply: the space around them.](../../assets/photos/fade-epos-es14-3.webp)
+![Close view of two original Epos ES14 loudspeakers against a stone wall](../../assets/photos/fade-epos-es14-close.webp)
 
-*A pair on metal stands, awaiting the part of the design no factory can supply: the space around them. Photo: community.naimaudio.com.*
+*An original pair at close range. The metal plates of both drivers form most of the front. Photo: community.naimaudio.com.*
 
 ## What thirty-five years do to one part
 
-A crossover of one component has only one component to age, which sounds like good news until you measure it. Owners who have put meters to their capacitors after some thirty-five years report values of 2.56 to 2.68µF where 2.2 was intended. Treat the tweeter as a simple resistive load and the corner frequency moves in inverse proportion to the capacitance, which puts it roughly 14 to 18 per cent lower than designed. The dome is being asked to take on more of the range below. A real tweeter is more complicated than a resistor, and the audible result will not follow the arithmetic exactly, but there is no second or third part in the circuit to dilute the change.
+A crossover of one component has only one component to age, which sounds like good news until you measure it. Owners who have put meters to their capacitors after some thirty-five years report values of 2.56 to 2.68µF where 2.2 was intended. (Stereophile's 1995 sample carried a 2.4µF part, so it is worth reading the label before ordering.) Treat the tweeter as a simple resistive load and the corner frequency moves in inverse proportion to the capacitance, which puts it roughly 14 to 18 per cent lower than designed. The dome is being asked to take on more of the range below. A real tweeter is more complicated than a resistor, and the audible result will not follow the arithmetic exactly, but there is no second or third part in the circuit to dilute the change.
 
 The capacitor, at least, can be replaced. The larger driver is another matter. Several owners and a repair specialist describe failures at the joint between voice coil and bobbin, announced by clackety noises when the volume is high. Rubber surrounds can crack or come away, and ferrofluid can leak from the tweeter. The bass drivers are no longer made and are regarded as beyond repair, and because the chassis is part of the baffle, nothing else can easily be fitted in their place. Here is the true cost of doing without a filter in this particular way. Driver, box and crossover were built as one idea, and the idea does not readily survive the loss of a piece.
 
 Anyone buying a pair today should play them loud enough to listen for that noise, and look closely at the surrounds, before any money changes hands.
 
-The name has had a second life. In the 2020s FinkTeam launched the ES14N, which forum listeners have described as a capable modern loudspeaker that does not really sound like the original; one called it a historic name resurrected. An owner who auditioned it noted that its rear port still asks for thought about placement. As for replacing the old one in kind, a Naim dealer once put the figure at around £3,500 for new speakers of equivalent quality.
+The name has had a second life. In the 2020s Karl-Heinz Fink, who now owns the name, launched the ES14N at £3,750, which forum listeners have described as a capable modern loudspeaker that does not really sound like the original; one called it a historic name resurrected. An owner who auditioned it noted that its rear port still asks for thought about placement. As for replacing the old one in kind, a Naim dealer once put the figure at around £3,500 for new speakers of equivalent quality.
 
 That sum explains why people persevere with meters and soldering irons, but it does not settle what they are preserving. Fit a fresh 2.2µF capacitor and the circuit matches the drawing again, while the cone, surround and ferrofluid it serves are still decades older than the drawing assumed. Leave the old part in place and you hear a crossover nobody specified, though perhaps one that has aged in company with its drivers. Epos staked the ES14 on two units agreeing with each other without an arbiter. It was a fine bet on the day they left the factory, and every surviving pair has been quietly renegotiating the terms ever since.

@@ -9,20 +9,22 @@ next: "price"
 tier: "high"
 category: "amplification"
 product: "Fisher 500-C"
-dek: "A stereo receiver sold in great numbers, and measured with its limits in view."
-summary: "Owning a Fisher 500-C comes with a tenancy agreement, although nobody appears to have shown it to the original buyer. The first clauses concern your loudspeakers."
+dek: "A valve receiver sold by the hundred thousand, with house rules nobody printed."
+summary: "The Fisher 500-C put a tuner, a preamplifier and a valve amplifier on one chassis in 1964. It still sounds good within its limits, and Stereophile measured exactly where they are."
 date: "2026-09-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$369 / 1964"
+price: "$369 / US, 1964"
 priceUsd: 369
-type: "Stereo Receiver"
+type: "Valve stereo receiver"
+specs: [["Power", "30 W per channel, 8 Ω"], ["Output valves", "Four 7591"], ["Tuner", "FM stereo"], ["Response", "25 Hz – 25 kHz ±1.5 dB, claimed"], ["Size", "18.5 × 7.25 × 15 in"], ["Weight", "36.5 lb"]]
+specSource: "Figures from Fisher via Stereophile. For official information, consult the original Fisher manual."
 pros: ["Tuner, preamplifier and amplifier in one", "Abundant, with parts and advice to match"]
 cons: ["Channels drift apart at very low volume", "Old capacitors need replacing"]
 pull: "The offer, when it was made in 1964, sounded far less demanding."
-sources: [{"label": "Stereophile: fisher 500 c vintage stereo receiver measurements", "url": "https://stereophile.com/content/fisher-500-c-vintage-stereo-receiver-measurements"}, {"label": "Stereophile: fisher 500 c vintage stereo receiver", "url": "https://www.stereophile.com/content/fisher-500-c-vintage-stereo-receiver"}, {"label": "Stereophile", "url": "https://www.stereophile.com/comment/530025#comment-530025"}, {"label": "AudioKarma: proper electrolytic for fisher 500 c cap c98", "url": "https://audiokarma.org/forums/threads/proper-electrolytic-for-fisher-500-c-cap-c98.268184/#post-3261119"}, {"label": "Audiogon: quality of fisher tube receivers", "url": "https://forum.audiogon.com/discussions/quality-of-fisher-tube-receivers"}, {"label": "AudioKarma: back at it with a 500c", "url": "https://audiokarma.org/forums/threads/back-at-it-with-a-500c.1115090/#post-18589622"}, {"label": "AudioKarma: finished rehab to a stock fisher 500c", "url": "https://audiokarma.org/forums/threads/finished-rehab-to-a-stock-fisher-500c.1105814/#post-18343678"}, {"label": "archive.org: High Fidelity 1965 Jul djvu.txt", "url": "https://archive.org/stream/rm_High-Fidelity-1965-Jul/High-Fidelity-1965-Jul_djvu.txt"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/fisher/model-500/"}]
-image: {"src": "../../assets/photos/fade-fisher-500-c-1.webp", "alt": "One chassis, three jobs: brushed metal, black knobs and a blue dial, with the tubes and transformers in full view above", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-fisher-500-c-1.webp", "alt": "One chassis, three jobs: brushed metal, black knobs and a blue dial, with the tubes and transformers in full view above", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Fisher 500-C measurements", "url": "https://stereophile.com/content/fisher-500-c-vintage-stereo-receiver-measurements"}, {"label": "Stereophile: Fisher 500-C vintage receiver", "url": "https://www.stereophile.com/content/fisher-500-c-vintage-stereo-receiver"}, {"label": "Stereophile: reader comment on the 500-C", "url": "https://www.stereophile.com/comment/530025#comment-530025"}, {"label": "AudioKarma: the right capacitor for C98", "url": "https://audiokarma.org/forums/threads/proper-electrolytic-for-fisher-500-c-cap-c98.268184/#post-3261119"}, {"label": "Audiogon: quality of Fisher valve receivers", "url": "https://forum.audiogon.com/discussions/quality-of-fisher-tube-receivers"}, {"label": "AudioKarma: back at it with a 500-C", "url": "https://audiokarma.org/forums/threads/back-at-it-with-a-500c.1115090/#post-18589622"}, {"label": "AudioKarma: a stock 500-C restored", "url": "https://audiokarma.org/forums/threads/finished-rehab-to-a-stock-fisher-500c.1105814/#post-18343678"}, {"label": "High Fidelity, July 1965", "url": "https://archive.org/stream/rm_High-Fidelity-1965-Jul/High-Fidelity-1965-Jul_djvu.txt"}, {"label": "Vintage Technology Archive: Fisher 500", "url": "https://vintagetechnologyarchive.com/audio/fisher/model-500/"}]
+image: {"src": "../../assets/photos/cut-fisher-500c-chassis.webp", "alt": "A Fisher 500-C out of its case, with brushed metal front, blue dial and transformers behind", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/cut-fisher-500c-chassis.webp", "alt": "A Fisher 500-C out of its case, with brushed metal front, blue dial and transformers behind", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -48,9 +50,9 @@ Six watts is what remains when the load clause is broken. An output transformer 
 
 Even a compliant speaker has some influence over what you hear. Output impedance measures around 2 ohms in the bass and midrange and climbs to 9.3 ohms at 20kHz, so a loudspeaker whose own impedance wanders will draw a different tonal balance from this amplifier than from one with a very low output impedance. Where the speaker's impedance peaks, the response tends to rise with it; where it dips, the response recedes. The speaker becomes part of the circuit, and it is wise to choose one that behaves.
 
-![The house with its coat on: wood-veneer cabinet, illuminated scale, dark knobs and a perforated cover over the tubes](../../assets/photos/fade-fisher-500-c-2.webp)
+![A Fisher 500-C in its wood-veneer cabinet](../../assets/photos/cut-fisher-500c-cased.webp)
 
-*The house with its coat on: wood-veneer cabinet, illuminated scale, dark knobs and a perforated cover over the tubes. Photo: auralhifi.com.*
+*With its coat on: the optional wood cabinet. Photo: auralhifi.com.*
 
 One owner tried the 500-C with NHT 2.5i loudspeakers, rated at 87dB, and found that it could not drive them adequately. Three decibels is the difference between needing a given number of watts and needing twice as many, so falling short of the 90dB guideline is no rounding error to an amplifier of this size.
 
@@ -66,9 +68,9 @@ Records are another household. The phono stage has 40.4dB of gain and a RIAA res
 
 Those who stay with the internal stage will find the high-output Sumiko Blue Point Special a good match for its gain. A lower-output moving coil is better served by a step-up transformer, which lowers the noise floor. Those who want the equalisation right should use an outboard stage and the Aux input, and regard the original as a period feature.
 
-![The sitting tenant: walnut finish, brass-tone knobs and a blue dial that announces THE FISHER, in case the matter was in doubt](../../assets/photos/fade-fisher-500-c-3.webp)
+![A Fisher 500-C in walnut with its blue dial lit](../../assets/photos/fade-fisher-500c-lit.webp)
 
-*The sitting tenant: walnut finish, brass-tone knobs and a blue dial that announces THE FISHER, in case the matter was in doubt. Photo: holthill.com.*
+*Lit up in walnut, with a blue dial that announces THE FISHER, in case the matter was in doubt. Photo: holthill.com.*
 
 Channel separation is better than 70dB in the upper bass, declines lower down, and falls at 6dB per octave at high frequencies, where capacitive coupling lets each channel overhear the other. The leak is greatest in the treble, so a triangle placed hard left has a weaker claim to its corner than a cello does. An owner who reported very little separation at all, with a single input heard from both speakers, had a complaint of a different order, and one for the technician.
 

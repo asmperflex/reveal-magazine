@@ -10,23 +10,25 @@ tier: "high"
 category: "analogue"
 product: "DS Audio DS-W3"
 dek: "A cartridge that reads the groove with light, and still has to be aligned by hand."
-summary: "The magnet came early and stayed. In a moving-magnet or moving-coil cartridge the stylus moves, a voltage appears, and the groove is made to pay for it: in magnetic resistance, in eddy currents, in the mass that must be shifted at the end of a cantilever."
+summary: "The DS-W3 throws out the magnet and lights the groove instead. Listeners praise its space and calm, the bench finds a lively treble, and its equaliser costs twice as much as the cartridge."
 date: "2026-09-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$5,000"
+price: "$5,000 / US; £4,995 in the UK, equaliser extra"
 priceUsd: 5000
-type: "Phono Cartridge"
+type: "Optical phono cartridge"
+specs: [["Shading plate", "Beryllium, 0.74 mg"], ["Cantilever", "Boron, line-contact stylus"], ["Output", "Above 70 mV"], ["Channel separation", "24 dB at 1 kHz, measured"], ["Tracking force", "1.85–2.05 g, 1.95 g advised"], ["Weight", "7.9 g"]]
+specSource: "Figures from DS Audio and Hi-Fi News. For official information, consult DS Audio."
 pros: ["Clearly better than the DS-003", "Unhurried, with a firm foundation"]
-cons: ["Needs its own equaliser, at extra cost", "Working life is not documented"]
+cons: ["Needs its own equaliser, at twice the price", "Treble peak on the test bench"]
 pull: "What the light cannot do is excuse the owner from the older obligations of alignment, arm matching and taste."
-sources: [{"label": "The Absolute Sound: ds audio ds w3 optical cartridge", "url": "https://www.theabsolutesound.com/articles/ds-audio-ds-w3-optical-cartridge/"}, {"label": "Stereophile: spin doctor 11 alternative phono cartridge technologies and ds audio ds w3", "url": "https://www.stereophile.com/content/spin-doctor-11-alternative-phono-cartridge-technologies-and-ds-audio-ds-w3-optical-0"}, {"label": "Hi-Fi News: ds audio ds w3 cartridge light speed", "url": "https://www.hifinews.com/content/ds-audio-ds-w3-cartridge-light-speed?qt-related_posts=2#qt-related_posts"}, {"label": "Audiogon: what innovative unconventional cartridge designs can you recommend", "url": "https://forum.audiogon.com/discussions/what-innovative-unconventional-cartridge-designs-can-you-recommend?sort_order=asc"}, {"label": "What's Best Forum: kuzma tonearm for ds audio cartridges", "url": "https://www.whatsbestforum.com/threads/kuzma-tonearm-for-ds-audio-cartridges.38828/"}, {"label": "Audiogon: ds audio ds audio ds w3 phono equalizer for ds audio optical cartridges phono", "url": "https://www.audiogon.com/listings/lisbi3h7-ds-audio-ds-audio-ds-w3-phono-equalizer-for-ds-audio-optical-cartridges-phono"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/ds-audio.113560/"}, {"label": "ds-audio-w.biz", "url": "https://ds-audio-w.biz/news/1830/"}, {"label": "trackingangle.com: ds audio ds w3 optical phono cartridge", "url": "https://trackingangle.com/equipment/ds-audio-ds-w3-optical-phono-cartridge"}]
+sources: [{"label": "The Absolute Sound: DS Audio DS-W3", "url": "https://www.theabsolutesound.com/articles/ds-audio-ds-w3-optical-cartridge/"}, {"label": "Stereophile: Spin Doctor 11, the DS-W3 system", "url": "https://www.stereophile.com/content/spin-doctor-11-alternative-phono-cartridge-technologies-and-ds-audio-ds-w3-optical-0"}, {"label": "Hi-Fi News: DS Audio DS-W3 review and lab report", "url": "https://www.hifinews.com/content/ds-audio-ds-w3-cartridge"}, {"label": "Audiogon: unconventional cartridge designs", "url": "https://forum.audiogon.com/discussions/what-innovative-unconventional-cartridge-designs-can-you-recommend?sort_order=asc"}, {"label": "What’s Best Forum: Kuzma tonearm for DS Audio", "url": "https://www.whatsbestforum.com/threads/kuzma-tonearm-for-ds-audio-cartridges.38828/"}, {"label": "Audiogon: DS-W3 equaliser listing", "url": "https://www.audiogon.com/listings/lisbi3h7-ds-audio-ds-audio-ds-w3-phono-equalizer-for-ds-audio-optical-cartridges-phono"}, {"label": "Hifisentralen (Norway): DS Audio thread", "url": "https://www.hifisentralen.no/forumet/threads/ds-audio.113560/"}, {"label": "DS Audio: DS-W3 announcement", "url": "https://ds-audio-w.biz/news/1830/"}, {"label": "Tracking Angle: DS Audio DS-W3", "url": "https://trackingangle.com/equipment/ds-audio-ds-w3-optical-phono-cartridge"}]
 image: {"src": "../../assets/photos/fade-ds-audio-ds-w3-1.webp", "alt": "The DS-W3 above a record, gold lettering on black and a strip of red light along its flank", "fit": "cover", "tone": "graphite", "credit": "trackingangle.com"}
 thumb: {"src": "../../assets/photos/fade-ds-audio-ds-w3-1.webp", "alt": "The DS-W3 above a record, gold lettering on black and a strip of red light along its flank", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
-The magnet came early and stayed. In a moving-magnet or moving-coil cartridge the stylus moves, a voltage appears, and the groove is made to pay for it: in magnetic resistance, in eddy currents, in the mass that must be shifted at the end of a cantilever. Because the output follows velocity, the recording curve then has to be undone by the full severity of RIAA correction. Designers have refined every clause of this bargain. Few have refused to sign it.
+The magnet came early and stayed. In a moving-magnet or moving-coil cartridge the stylus moves, a voltage appears, and the groove is made to pay for it: in magnetic resistance, in eddy currents, in the mass that must be shifted at the end of a cantilever. Because the output follows velocity, the recording curve then has to be undone by the full severity of RIAA correction. Designers have refined every clause of this bargain. Few have refused to sign it, and those who do pay for the privilege: this cartridge is $5,000 before the $10,000 box it needs, and it is meant for someone who already owns a good arm and knows how to set it.
 
 DS Audio has refused three times over, and the DS-W3 belongs to the third generation of that refusal. Introduced around 2022 as the entry point to the company's Reference Level line, it sits above the DS-003 and below the Master 3 and Grand Master, borrowing technology from the last of these. It generates its signal from light, and it responds to how far the groove swings, where its magnetic ancestors respond to how fast. The aims are more accurate tracing, a lower noise floor and a continuity of presentation closer to tape. What the light cannot do is excuse the owner from the older obligations of alignment, arm matching and taste.
 
@@ -42,7 +44,7 @@ Sensing amplitude has a consequence downstream: the equalization required is sim
 
 ## The box it answers to
 
-The DS-W3 cannot be plugged into a conventional phono stage. Its LEDs need power and its signal needs its own equalization, so it must be partnered with an optical equalizer, also called an energizer. The cartridge costs $5,000; DS Audio's matching DS-W3 equalizer costs $10,000. In Britain the pair has been offered as a package at £12,995. Anyone weighing the cartridge is weighing a system, and two thirds of the American outlay sits on the shelf, well away from the arm.
+The DS-W3 cannot be plugged into a conventional phono stage. Its LEDs need power and its signal needs its own equalization, so it must be partnered with an optical equalizer, also called an energizer. The cartridge costs $5,000; DS Audio's matching DS-W3 equalizer costs $10,000. In Britain the two were £4,995 and £9,495 at launch, or £12,995 together. Anyone weighing the cartridge is weighing a system, and two thirds of the American outlay sits on the shelf, well away from the arm.
 
 The chassis measures 450 x 120 x 435mm and weighs 13.5kg. Its circuit boards are 2.0mm thick, up from 1.6mm, the copper tracks have doubled from 35 to 70 microns, and the power supply carries more capacitance. Thicker copper lowers resistance; larger reserves help steady a supply that has to light the lamps as well as feed the audio circuit.
 
@@ -56,9 +58,9 @@ Patience is also requested. The manual recommends leaving the equalizer powered 
 
 An equalizer is compulsory, but this one is not. DS Audio publishes the necessary specifications so that others can build optical stages, and several have. One owner using a Soulnote E-2 heard a rounder presentation than in earlier encounters with the marque, tonally close to a Benz LP-S through the same stage. Another reports an "enormously good" combination with the tube-based Mr. Nixie DS-Tube SuperCap, the W3 riding in a Rigid Float arm. Tracking Angle has reviewed the cartridge with Meitner's DS-EQ2, while a user of the WestminsterLab Monologue reports that its DS Audio optical card works amazingly well. If a change of box can round off the W3's manner, then any verdict on the cartridge is partly a verdict on what powers it.
 
-![Red stylus guard, green cantilever tip and silver headshell screw, with a black unit and its red LED blurred beyond](../../assets/photos/fade-ds-audio-ds-w3-2.webp)
+![The DS-W3 in a tonearm, its red strip lit, with the equaliser blurred behind it](../../assets/photos/fade-dsw3-rear.webp)
 
-*Red stylus guard, green cantilever tip and silver headshell screw, with a black unit and its red LED blurred beyond. Photo: ds-audio-w.biz.*
+*The cartridge in its arm, with the equaliser’s matching red light behind. Photo: hifistatement.net.*
 
 ## What the bench found
 

@@ -9,19 +9,21 @@ next: "index"
 tier: "high"
 category: "amplification"
 product: "Clones Audio 25PM"
-dek: "An amplifier cannot make silence."
-summary: "An amplifier cannot make silence. It can only receive it, then pass it on or spoil it."
+dek: "Two small boxes with 25 watts each, and a charm that depends on the company they keep."
+summary: "The 25PM is a hand-built pair of chip amplifiers from Hong Kong, once listed at €829. Its owners call it fast and engaging, and their reports show how much the preamplifier and loudspeakers contribute."
 date: "2026-09-15"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€829 / pair"
-type: "Power Amplifier"
+price: "€829 / pair, historic"
+type: "Solid-state mono power amplifiers"
+specs: [["Power", "25 W per channel"], ["Gain", "30 dB"], ["Form", "Two mono chassis"], ["Built", "By hand, Hong Kong"]]
+specSource: "Figures from published reviews and listings. For official information, consult Clones Audio."
 pros: ["Simple, musical and engaging", "Beat a far dearer valve setup for one owner"]
 cons: ["Twenty-five watts limits the partners", "It leans in a direction not everyone will want"]
 pull: "What simplicity does suggest is that the circuit's own voice may be modest beside the voices around it."
-sources: [{"label": "Stereo Times: clones audio api preamp and 55pm mono amps", "url": "https://stereotimes.com/post/clones-audio-api-preamp-and-55pm-mono-amps/"}, {"label": "High Fidelity (Poland): @listy 1948", "url": "https://highfidelity.pl/@listy-1948&lang="}, {"label": "6moons", "url": "http://6moons.com/audioreviews2/clones/2.html"}, {"label": "Audiogon: solid state clones audio ap2 25pm 2016 09 12 amplifiers 90012 los angeles ca", "url": "https://www.audiogon.com/listings/solid-state-clones-audio-ap2-25pm-2016-09-12-amplifiers-90012-los-angeles-ca"}, {"label": "Hifisentralen (Norway): clones audio tilbud nyheter", "url": "https://www.hifisentralen.no/forumet/threads/clones-audio-tilbud-nyheter.77765/"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/bastanis.46728/page-16#post-2126187"}, {"label": "soundex.ru", "url": "https://soundex.ru/forum/index.php?/topic/39581-%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B-%D0%B8%D0%BB%D0%B8-%D1%87%D1%82%D0%BE-%D1%82%D0%BE-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%D0%B5-clones-audio-ap-125pm/#comment-879813"}, {"label": "audio-markt.de: clones audio 18863", "url": "https://www.audio-markt.de/en/news/detail/clones-audio-18863"}]
-image: {"src": "../../assets/photos/fade-clones-audio-25pm-1.webp", "alt": "From the wider Clones Audio range, not the 25PM: a look beneath the lid.", "fit": "cover", "tone": "graphite", "credit": "Clones Audio"}
-thumb: {"src": "../../assets/photos/fade-clones-audio-25pm-1.webp", "alt": "From the wider Clones Audio range, not the 25PM: a look beneath the lid.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereo Times: Clones Audio preamplifier and 55PM", "url": "https://stereotimes.com/post/clones-audio-api-preamp-and-55pm-mono-amps/"}, {"label": "High Fidelity (Poland): letters page", "url": "https://highfidelity.pl/@listy-1948&lang="}, {"label": "6moons: Clones Audio", "url": "http://6moons.com/audioreviews2/clones/2.html"}, {"label": "Audiogon: AP2 and 25PM listing, 2016", "url": "https://www.audiogon.com/listings/solid-state-clones-audio-ap2-25pm-2016-09-12-amplifiers-90012-los-angeles-ca"}, {"label": "Hifisentralen (Norway): Clones Audio dealer news", "url": "https://www.hifisentralen.no/forumet/threads/clones-audio-tilbud-nyheter.77765/"}, {"label": "Hifisentralen (Norway): Bastanis thread", "url": "https://www.hifisentralen.no/forumet/threads/bastanis.46728/page-16#post-2126187"}, {"label": "Soundex (Russia): an amplifier for a second system", "url": "https://soundex.ru/forum/index.php?/topic/39581-%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B-%D0%B8%D0%BB%D0%B8-%D1%87%D1%82%D0%BE-%D1%82%D0%BE-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%D0%B5-clones-audio-ap-125pm/#comment-879813"}, {"label": "Audio-Markt (Germany): Clones Audio", "url": "https://www.audio-markt.de/en/news/detail/clones-audio-18863"}, {"label": "Hifi Pig: Clones Audio announce new monoblocks", "url": "https://www.hifipig.com/?p=10624"}]
+image: {"src": "../../assets/photos/fade-clones-preamp-inside.webp", "alt": "A Clones Audio component with its lid off, a related model and not the 25PM", "fit": "cover", "tone": "graphite", "credit": "Clones Audio"}
+thumb: {"src": "../../assets/photos/fade-clones-preamp-inside.webp", "alt": "A Clones Audio component with its lid off, a related model and not the 25PM", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 

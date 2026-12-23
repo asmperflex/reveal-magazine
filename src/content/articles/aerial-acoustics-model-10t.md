@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Aerial Acoustics Model 10T"
 dek: "A separate head on a steel rod, over a bass cabinet that wants a firm floor."
-summary: "Lift the head off an Aerial Model 10T and what remains is a tall box with a steel rod sticking out of the top. The rod is hardened, it projects about nine inches, and it carries the most considered part of the loudspeaker: a faceted block of cast stone holding the midrange and the tweeter."
+summary: "Aerial cast the head of its first loudspeaker in stone and put the woofer in a plain box. The saving went to the buyer, and the bill for amplifiers came later."
 date: "2026-09-11"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $5,000–6,000 / pair, original"
-priceUsd: 5000
-type: "Floorstanding Speaker"
-pros: ["Full, dynamic sound", "Benefits from rigid stands"]
+price: "$7,000 / pair, US, Stereophile review"
+priceUsd: 7000
+type: "Three-way floorstanding loudspeaker"
+specs: [["Drivers", "271 mm, 136 mm, 25 mm"], ["Response", "28 Hz – 20 kHz, −2 dB"], ["Sensitivity", "86 dB/2.83 V/m"], ["Impedance", "4 Ω, 3 Ω minimum"], ["Crossovers", "360 Hz and 2.7 kHz"], ["Size", "105 × 35 × 48 cm"]]
+specSource: "Figures from Stereophile. For official information, consult Aerial Acoustics."
+pros: ["Full, dynamic sound", "A head that can be aimed on its own"]
 cons: ["Boxy beside later models", "Lifeless with a weak amplifier"]
-pull: "\"Full-range\" is the designers' own ambition, and no published frequency limits can be offered here to put a number on it."
-sources: [{"label": "Stereophile: aerial acoustics model 8 loudspeaker", "url": "https://www.stereophile.com/content/aerial-acoustics-model-8-loudspeaker?qt-related_posts=2#qt-related_posts"}, {"label": "Stereophile: aerial acoustics 10t loudspeaker", "url": "https://stereophile.com/content/aerial-acoustics-10t-loudspeaker"}, {"label": "Stereophile", "url": "https://www.stereophile.com/floorloudspeakers/639/index6.html"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/aerial-acoustics-model-10t.859103/#post-12489592"}, {"label": "Audiogon: aerial replacement for 10t", "url": "https://forum.audiogon.com/discussions/aerial-replacement-for-10t/#masthead"}, {"label": "Audiogon: aerial acoustics model 10t full range", "url": "https://www.audiogon.com/listings/lisbbej2-aerial-acoustics-model-10t-full-range"}, {"label": "AudioKarma: ariel acoustics 20t omg wow", "url": "https://audiokarma.org/forums/threads/ariel-acoustics-20t-omg-wow.865192/#post-12624826"}, {"label": "lot-art.com: Aerial Acoustics 10T Speakers and MIT Terminator 2 BI Wire Speaker Cables 1990s", "url": "https://www.lot-art.com/auction-lots/Aerial-Acoustics-10T-Speakers-and-MIT-Terminator-2-BI-Wire-Speaker-Cables-1990s/itmgn50304-aerial_acoustic-30.6.24-ebth"}, {"label": "Audiogon: aerial 10t beware another look buyer s guide", "url": "http://forum.audiogonstaging.com/discussions/aerial-10t-beware-another-look-buyer-s-guide?sort_order=desc"}]
-image: {"src": "../../assets/photos/fade-aerial-acoustics-model-10t-1.webp", "alt": "A decorative illustration, included for atmosphere; it does not depict the Model 10T.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-aerial-acoustics-model-10t-1.webp", "alt": "A decorative illustration, included for atmosphere; it does not depict the Model 10T.", "fit": "cover", "tone": "graphite"}
+pull: "The stone head was made to add nothing of its own, and a speaker built on that principle has no means of hiding what the rest of the system fails to supply."
+sources: [{"label": "Stereophile: Aerial Model 8", "url": "https://www.stereophile.com/content/aerial-acoustics-model-8-loudspeaker?qt-related_posts=2#qt-related_posts"}, {"label": "Stereophile: Aerial 10T review", "url": "https://stereophile.com/content/aerial-acoustics-10t-loudspeaker"}, {"label": "Stereophile: Aerial Model 8, page 6", "url": "https://www.stereophile.com/floorloudspeakers/639/index6.html"}, {"label": "AudioKarma: Aerial Acoustics Model 10T", "url": "https://audiokarma.org/forums/threads/aerial-acoustics-model-10t.859103/"}, {"label": "Audiogon: a replacement for the 10T", "url": "https://forum.audiogon.com/discussions/aerial-replacement-for-10t"}, {"label": "Audiogon: used Model 10T listing", "url": "https://www.audiogon.com/listings/lisbbej2-aerial-acoustics-model-10t-full-range"}, {"label": "AudioKarma: hearing the Aerial 20T", "url": "https://audiokarma.org/forums/threads/ariel-acoustics-20t-omg-wow.865192/#post-12624826"}, {"label": "Lot-Art: auction of a 10T pair", "url": "https://www.lot-art.com/auction-lots/Aerial-Acoustics-10T-Speakers-and-MIT-Terminator-2-BI-Wire-Speaker-Cables-1990s/itmgn50304-aerial_acoustic-30.6.24-ebth"}, {"label": "Audiogon: Aerial 10T buyer’s guide", "url": "https://forum.audiogon.com/discussions/aerial-10t-beware-another-look-buyer-s-guide"}, {"label": "Stereophile: Aerial 10T specifications", "url": "https://www.stereophile.com/content/aerial-acoustics-10t-loudspeaker-specifications"}, {"label": "Stereophile: Aerial 10T measurements", "url": "https://www.stereophile.com/content/aerial-acoustics-10t-loudspeaker-measurements"}]
+image: {"src": "../../assets/photos/cut-aerial-10t.webp", "alt": "An Aerial Acoustics 10T in reddish wood with its black head standing on the bass cabinet", "fit": "contain", "tone": "studio", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/cut-aerial-10t.webp", "alt": "An Aerial Acoustics 10T in reddish wood with its black head standing on the bass cabinet", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -50,11 +52,11 @@ The plainness was policy. Michael Kelly, with David Marshall working on the cros
 
 The driver complement is a one-inch titanium-dome tweeter, a 5.3-inch midrange with a dual Kevlar and epoxy laminated cone, and a 10.7-inch woofer with a bi-laminate composite cone. Marshall's crossover joins them at 24 dB per octave, a slope steep enough to limit how much each driver must do outside its own band. The division of the cabinet helps too. Housed in cast stone, the midrange is kept apart from the air pressure the woofer generates in the box beneath it. One owner reports that the internal harness is 99.997 percent pure copper, a detail for those who like to know such things.
 
-"Full-range" is the designers' own ambition, and no published frequency limits can be offered here to put a number on it. Buyers who care about the bottom octave should judge the bass in a room, preferably their own.
+"Full-range" is the designers' own ambition, and the figures bear it out: 28 Hz to 20 kHz within 2 dB, and 6 dB down at 23 Hz. Stereophile's bench made that last point 19 Hz. Buyers who care about the bottom octave should judge the bass in a room, preferably their own.
 
 There is an entry on the other side of the ledger. A forum member with a manufacturing background has reported variable quality control on early bass cabinets. A brief can call for a cabinet beyond reproach; a production line still has to deliver it, box by box.
 
-On price, owners remember an original figure of roughly $5,000 to $6,000, rising to about $6,500 to $7,500, with one recalling $8,300 for a late version. The optional stands are remembered at around $600 to $700. These were serious sums. They were also well short of what the costliest rivals asked, which was the point.
+On price, Stereophile listed the pair at $7,000, with stands at $700. Owners remember an original figure of roughly $5,000 to $6,000, rising to about $6,500 to $7,500, with one recalling $8,300 for a late version. The optional stands are remembered at around $600 to $700. These were serious sums. They were also well short of what the costliest rivals asked, which was the point.
 
 <!-- cut -->
 
@@ -62,7 +64,7 @@ On price, owners remember an original figure of roughly $5,000 to $6,000, rising
 
 The head asks nothing of its owner beyond a turn of the wrist. The rest of the loudspeaker asks a great deal.
 
-Sensitivity is listed at 86 dB, and owners call the 10T inefficient. Nominal impedance is 4 ohms, with forum members reporting dips to around 3 ohms or below. An auction listing gives 50 watts as the minimum amplifier power and 100 as the recommended figure. Stereophile's John Atkinson is quoted as saying that the speaker will play reasonably loud with about 100 watts, and that tube amplifiers should drive it from their 4-ohm taps.
+Sensitivity is listed at 86 dB, a figure Stereophile measured exactly, and owners call the 10T inefficient. Nominal impedance is 4 ohms, and the same bench found dips to 3 ohms or below in the midbass and the middle treble. An auction listing gives 50 watts as the minimum amplifier power and 100 as the recommended figure. Stereophile's John Atkinson is quoted as saying that the speaker will play reasonably loud with about 100 watts, and that tube amplifiers should drive it from their 4-ohm taps.
 
 Read those numbers together. A wattage rating says little about how an amplifier behaves when the load falls and the demand for current rises, and owners' histories bear this out. One with a Classé CA-100 found the bass neither tight nor defined, the sort of looseness to expect when a big ported woofer is not held firmly in check. Another found the Classé CA151 sweeter, but the dynamics went missing and the speakers sounded lifeless. A third listener heard the Aerials turn strident and strained on an amplifier that had driven B&W M801s with ease.
 

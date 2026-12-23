@@ -10,19 +10,21 @@ tier: "high"
 category: "cables"
 product: "Shunyata Denali 6000/S v2"
 dek: "Quieter mains used to be paid for in dynamics. This one claims to have ended the arrangement."
-summary: "The amplifier, hungriest device in the rack, is usually the one sent back to the wall socket. That was the old bargain of power conditioning: quieter mains, paid for in compressed dynamics."
+summary: "The Denali 6000/S v2 filters six outlets separately and rates each for full current, so that even the amplifier can stay plugged in. Owners are divided on whether it should."
 date: "2026-09-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$6,000"
+price: "$6,000 / US"
 priceUsd: 6000
-type: "Power Conditioner"
+type: "Passive mains conditioner"
+specs: [["Outlets", "Six, in six isolated zones"], ["Maximum current", "20 A US, 16 A Europe"], ["Noise, input to output", "Over 50 dB, 100 kHz – 30 MHz"], ["Noise, zone to zone", "Over 60 dB"], ["Surge protection", "40,000 A, 8/50 µs"], ["Size", "43.2 × 25.4 × 11.2 cm, 7.95 kg"]]
+specSource: "Figures from Shunyata Research. For official information, consult Shunyata Research."
 pros: ["No squeeze on dynamics", "All outlets take high current"]
-cons: ["Does not regenerate the mains", "A dearer Everest sits above it"]
+cons: ["Does not regenerate the mains", "Superseded, so check supply"]
 pull: "Picture a cistern on the roof, filled steadily from the main and ready when every tap opens at once."
-sources: [{"label": "shunyata.com: denali 6000 s v2 my equipment likes this thing", "url": "https://shunyata.com/review_comments/denali-6000-s-v2-my-equipment-likes-this-thing/"}, {"label": "shunyata.com: review comments", "url": "https://shunyata.com/review_comments/denali-6000-s-v2/"}, {"label": "shunyata.com: denali 6000 s v2 sigma xc alpha nr v2", "url": "https://shunyata.com/review_comments/denali-6000-s-v2-sigma-xc-alpha-nr-v2/"}, {"label": "SoundStage!", "url": "https://soundstageultra.com/index.php?amp;amp;amp;amp;amp;Itemid=46&amp;start=60&start=160"}, {"label": "SoundStage!: shunyata research denali 6000s v2 power conditioner", "url": "https://mail.soundstageultra.com/index.php/equipment-menu/1161-shunyata-research-denali-6000s-v2-power-conditioner"}, {"label": "SoundStage!: shunyata research denali 6000s v2 power conditioner", "url": "https://www.soundstageultra.com/index.php/equipment-menu/1161-shunyata-research-denali-6000s-v2-power-conditioner?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "Audiogon: shunyata research denali 6000 s v2 ac distribution", "url": "https://www.audiogon.com/listings/lisbi78h-shunyata-research-denali-6000-s-v2-ac-distribution"}, {"label": "What's Best Forum: any experience with denali x", "url": "https://www.whatsbestforum.com/threads/any-experience-with-denali-x.41150/#post-1071645"}, {"label": "Audiogon: question about shunyata power conditioners", "url": "https://forum.audiogon.com/discussions/question-about-shunyata-power-conditioners/post?postid=2567977"}, {"label": "Audiogon: shunyata research denali 6000 s v2 ac distribution", "url": "https://www.audiogon.com/listings/lisbf1i7-shunyata-research-denali-6000-s-v2-ac-distribution"}, {"label": "TMR Audio: shunyata research denali 6000s v2 power conditioner 1", "url": "https://tmraudio.com/products/shunyata-research-denali-6000s-v2-power-conditioner-1"}, {"label": "referenceaudio.se: shunyata research denali 6000s v2", "url": "https://www.referenceaudio.se/produkt/shunyata-research-denali-6000s-v2?variant=18546"}]
-image: {"src": "../../assets/photos/fade-shunyata-denali-6000-s-v2-1.webp", "alt": "Brushed silver, embossed DENALI lettering, a rocker switch at the right and two small indicator dots: the Denali 6000/S v2 keeps its front panel spare.", "fit": "cover", "tone": "graphite", "credit": "Shunyata Research"}
-thumb: {"src": "../../assets/photos/fade-shunyata-denali-6000-s-v2-1.webp", "alt": "Brushed silver, embossed DENALI lettering, a rocker switch at the right and two small indicator dots: the Denali 6000/S v2 keeps its front panel spare.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Shunyata: owner comment, my equipment likes this", "url": "https://shunyata.com/review_comments/denali-6000-s-v2-my-equipment-likes-this-thing/"}, {"label": "Shunyata: owner comments on the Denali v2", "url": "https://shunyata.com/review_comments/denali-6000-s-v2/"}, {"label": "Shunyata: owner comment with Sigma XC and Alpha NR", "url": "https://shunyata.com/review_comments/denali-6000-s-v2-sigma-xc-alpha-nr-v2/"}, {"label": "SoundStage! Ultra: Denali 6000/S v2 review", "url": "https://www.soundstageultra.com/index.php/equipment-menu/1161-shunyata-research-denali-6000s-v2-power-conditioner"}, {"label": "Audiogon: Denali 6000/S v2 listing", "url": "https://www.audiogon.com/listings/lisbi78h-shunyata-research-denali-6000-s-v2-ac-distribution"}, {"label": "What’s Best Forum: experience with the Denali X", "url": "https://www.whatsbestforum.com/threads/any-experience-with-denali-x.41150/#post-1071645"}, {"label": "Audiogon: a question about Shunyata conditioners", "url": "https://forum.audiogon.com/discussions/question-about-shunyata-power-conditioners/post?postid=2567977"}, {"label": "Audiogon: second Denali 6000/S v2 listing", "url": "https://www.audiogon.com/listings/lisbf1i7-shunyata-research-denali-6000-s-v2-ac-distribution"}, {"label": "TMR Audio: Denali 6000/S v2", "url": "https://tmraudio.com/products/shunyata-research-denali-6000s-v2-power-conditioner-1"}, {"label": "Reference Audio (Sweden): Denali 6000/S v2", "url": "https://www.referenceaudio.se/produkt/shunyata-research-denali-6000s-v2?variant=18546"}, {"label": "Secrets of Home Theater: Denali 6000/S v2 and Typhon T2", "url": "https://hometheaterhifi.com/reviews/audio-accessory/power-conditioner/shunyata-denali-6000-s-v2-typhon-t2-power-distributors-with-sigma-xc-power-cord-and-typhon-t2-reference-umbilical/"}]
+image: {"src": "../../assets/photos/cut-denali-6000s-front.webp", "alt": "The Shunyata Denali 6000/S v2, a low silver box with the word Denali embossed on its front", "fit": "contain", "tone": "studio", "credit": "Shunyata Research"}
+thumb: {"src": "../../assets/photos/cut-denali-6000s-front.webp", "alt": "The Shunyata Denali 6000/S v2, a low silver box with the word Denali embossed on its front", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -44,9 +46,9 @@ Protection follows the same logic. In place of a fuse or a thermal breaker, the 
 
 Every outlet is rated for 20 amperes in the US and Asian versions, and 16 amperes in the European and Australian ones. The arithmetic deserves a plain statement. The maximum continuous input current is the same figure, so the six outlets share it. No socket is relegated to low-power duty, but six heavy loads cannot each draw the maximum together.
 
-![Rear panel of a 16-amp version, showing a UK-style outlet, the IEC inlet, a silver ground post and the Z3 HC 16A zone label.](../../assets/photos/fade-shunyata-denali-6000-s-v2-2.webp)
+![The lower rear of an upright Denali with a British outlet, mains inlet and ground post](../../assets/photos/fade-denali-tower-rear.webp)
 
-*Rear panel of a 16-amp version, showing a UK-style outlet, the IEC inlet, a silver ground post and the Z3 HC 16A zone label. Photo: Shunyata Research.*
+*The rear of an upright Denali, a sister model, with a British outlet and the ground post. Photo: Shunyata Research.*
 
 <!-- cut -->
 
@@ -76,9 +78,9 @@ The mechanical measures are more readily understood. The chassis combines steel 
 
 The case measures 17.0 inches wide, 10.0 deep and 4.4 high (43.2 × 25.4 × 11.2 cm). Two small confusions follow it around. One dealer listing gives the weight as 12.3 pounds; the official figure, echoed in professional review, is 17.5 pounds (7.95 kg). And one forum poster wondered whether everything behind the faceplate was plastic. It is metal throughout, as other owners have confirmed.
 
-![Brushed silver in front, dark grey along the side, four feet beneath: the metal enclosure around the potted subassemblies and internal damping panels.](../../assets/photos/fade-shunyata-denali-6000-s-v2-3.webp)
+![An upright Denali conditioner standing on four feet](../../assets/photos/cut-denali-tower.webp)
 
-*Brushed silver in front, dark grey along the side, four feet beneath: the metal enclosure around the potted subassemblies and internal damping panels. Photo: Shunyata Research.*
+*The upright Denali tower. The 6000/S reviewed here is the low version that fits on a shelf. Photo: Shunyata Research.*
 
 ## The Wall Socket, Revisited
 
@@ -88,7 +90,7 @@ The strongest challenge to the wall-socket habit comes from an owner who powers 
 
 Against that stands another owner's advice that power-hungry amplifiers often sound best plugged directly into the wall, with the conditioner reserved for sources. Neither report cancels the other. Amplifiers differ, and so do house circuits. The sensible procedure costs only patience: try the amplifier both ways, on the same cord, with the same recording at the same volume. Listen to whether a bass drum keeps its weight when the full orchestra enters above it, and whether the loudest bar still sounds larger than the one before.
 
-Elsewhere the comparisons are more one-sided. One owner removed a PS Audio P20, installed two Denali v2 units, and reported an immediate drop in noise, with performers easier to locate, a wider stage and a more natural presentation. Zone isolation offers a candidate explanation, since noise kept out of neighboring components cannot blur the low-level cues that place a voice in space. Two boxes, though, also bring more physical separation and a different grounding arrangement. The same owner acknowledged what the P20 does that the Denali cannot, which is regenerate AC. Where the incoming voltage itself is the trouble, a passive unit leaves it as it found it.
+Secrets of Home Theater and High Fidelity, which replaced an older Furman conditioner with the Denali, heard a veil lifted from voices and a boom removed from the bass, though it took no measurements. Elsewhere the comparisons are more one-sided. One owner removed a PS Audio P20, installed two Denali v2 units, and reported an immediate drop in noise, with performers easier to locate, a wider stage and a more natural presentation. Zone isolation offers a candidate explanation, since noise kept out of neighboring components cannot blur the low-level cues that place a voice in space. Two boxes, though, also bring more physical separation and a different grounding arrangement. The same owner acknowledged what the P20 does that the Denali cannot, which is regenerate AC. Where the incoming voltage itself is the trouble, a passive unit leaves it as it found it.
 
 Owners arriving from Shunyata's older Hydra Alpha and Hydra 6 describe a large step forward: smoother, more at ease, with more detail showing. Forum consensus also places the Denali above the Hydra Delta D6, though it costs nearly twice as much. In Shunyata's own range it sits below the $9,900 Everest 8000. One forum member has suggested that a Denali v2 paired with a Typhon T2 could match the original Everest, an intriguing notion that remains a single opinion.
 
