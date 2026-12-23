@@ -14,21 +14,25 @@ summary: "Imagine a corridor built to one exact width along its whole run, the p
 date: "2026-10-20"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$150"
+price: "$150 / 1.23 m, US, 2012"
 priceUsd: 150
 type: "Digital Coaxial Cable"
 pros: ["Held to a tight 75-ohm tolerance", "Adds clarity and energy in neutral systems"]
 cons: ["Its finest promise ends at the connector", "Extra detail is not to every listener's taste"]
 pull: "That is an honest remark, and it catches the moment when detail and preference part company."
-sources: [{"label": "6moons", "url": "http://6moons.com/audioreviews/blackcat2/2.html"}, {"label": "Dagogo: black cat announces silverstar 75 mk ii", "url": "https://www.dagogo.com/black-cat-announces-silverstar-75-mk-ii/"}, {"label": "Positive Feedback", "url": "https://www.positive-feedback.com/Issue65/brutus2.htm?utm_source=Blue+Coast+Records+Preferred+Customer&utm_campaign=2b7dfe3514-Preferred_Member_Update_RE_CES_Dayan_MQD1_20_2013&utm_medium=email"}, {"label": "Audiogon: stereolab digit 75 spdif black cat", "url": "https://forum.audiogon.com/discussions/stereolab-digit-75-spdif-black-cat/by_member?username=ghosthouse"}, {"label": "Audiogon: black cat cable silverstar 75 digital", "url": "https://www.audiogon.com/listings/lisahefb-black-cat-cable-silverstar-75-digital"}, {"label": "What's Best Forum: the first totaldac d1 twelve mk2 dac in hong kong", "url": "https://www.whatsbestforum.com/threads/the-first-totaldac-d1-twelve-mk2-dac-in-hong-kong.26402/page-4#post-560597"}, {"label": "Steve Hoffman Music Forums: dac market in korea", "url": "https://forums.stevehoffman.tv/threads/dac-market-in-korea.791913/#navigation"}, {"label": "stereo.ru: black cat silverstar75 mk ii", "url": "https://stereo.ru/news/black-cat-silverstar75-mk-ii"}, {"label": "jplay.eu", "url": "https://jplay.eu/forum/index.php?/topic/58-specification-for-a-high-end-dedicated-audio-pc/page-73"}]
-image: {"src": "../../assets/photos/fade-black-cat-cable-silverstar-75-75.webp", "alt": "Two metal RCA plugs with gold-coloured centre pins, the ends of a silver-white Silverstar 75, resting on a block of pale wood", "fit": "cover", "tone": "graphite", "credit": "audiostyle.net"}
-thumb: {"src": "../../assets/photos/fade-black-cat-cable-silverstar-75-75.webp", "alt": "Two metal RCA plugs with gold-coloured centre pins, the ends of a silver-white Silverstar 75, resting on a block of pale wood", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "6moons: Black Cat cables", "url": "http://6moons.com/audioreviews/blackcat2/2.html"}, {"label": "Positive Feedback: Brutus Awards 2012", "url": "https://www.positive-feedback.com/Issue65/brutus2.htm"}, {"label": "Dagogo: Silverstar 75 Mk. II announced, 2018", "url": "https://www.dagogo.com/black-cat-announces-silverstar-75-mk-ii/"}, {"label": "Part-Time Audiophile: the first Silverstar 75, 2011", "url": "https://parttimeaudiophile.com/2011/12/02/announcing-the-black-cat-silver-star-75/"}, {"label": "Audiogon: Silverstar 75 Mk. II and Analysis Plus compared", "url": "https://forum.audiogon.com/discussions/digital-cable-comparison-black-cat-silverstar-75-mkii-vs-analysis-plus"}, {"label": "Audiogon: Silverstar 75 listing", "url": "https://www.audiogon.com/listings/lisahefb-black-cat-cable-silverstar-75-digital"}, {"label": "What's Best Forum: a DAC system in Hong Kong", "url": "https://www.whatsbestforum.com/threads/the-first-totaldac-d1-twelve-mk2-dac-in-hong-kong.26402/page-4"}, {"label": "stereo.ru (Russia): Silverstar 75 Mk. II", "url": "https://stereo.ru/news/black-cat-silverstar75-mk-ii"}, {"label": "JPLAY forum: a dedicated audio computer", "url": "https://jplay.eu/forum/index.php?/topic/58-specification-for-a-high-end-dedicated-audio-pc/page-73"}]
+image: {"src": "../../assets/photos/fade-black-cat-cable-silverstar-adapters.webp", "alt": "A white Silverstar 75 looped on a wooden table round a small pale box, two metal adapters on the box and a gold-pinned RCA plug in front", "fit": "cover", "tone": "graphite", "credit": "audiostyle.net"}
+thumb: {"src": "../../assets/photos/fade-black-cat-cable-silverstar-adapters.webp", "alt": "A white Silverstar 75 looped on a wooden table round a small pale box, two metal adapters on the box and a gold-pinned RCA plug in front", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
 Imagine a corridor built to one exact width along its whole run, the plaster trued and the skirting set so that a person carrying a wide load need never turn a shoulder or check a stride. Black Cat's Silverstar 75 sets out to be that corridor for a digital signal. It is a true coaxial line held to 75 ohms within one ohm either way, wrapped in flat-wound metal foil and again in a woven shield of silver-plated copper. The two layers help keep the dimension steady and the signal inside. At each end sits a broadband 75-ohm BNC connector rated beyond 6 GHz, specified as seriously as the run between them.
 
 Then comes the doorway. The cable is supplied with BNC-to-RCA adapters, and there are listeners who argue that the door has been cut to a different width.
+
+![The white cable coiled on a wooden floor, with the name Silverstar! 75 printed on its sleeve](../../assets/photos/fade-black-cat-cable-silverstar-loop.webp)
+
+*The first version, with an adapter at each end. Photo: audiostyle.net.*
 
 ## A Standard Inherited
 
@@ -51,6 +55,10 @@ The original Silverstar 75 appeared around 2011 as an entry point in Black Cat's
 It is hand-built by Chris Sommovigo. Manufacturing was carried out in Japan before moving to the American state of Georgia around 2018. Specialist audio has a long tradition of this kind, in which the person whose ideas define a product also has a direct hand in assembling it. The arrangement has its virtues, chiefly that the builder knows precisely why each layer is there. It also asks the customer to think of an order as something to be made, with whatever patience that involves.
 
 The Mk. II was announced in April 2018 and stayed under a threshold of $300 per metre. Its additions were specific. It took a "lite" variant of the radio-frequency rejection materials used in the Digit-75 and TRØN Super-Reference cables, added a further shield of pure copper, and finished the whole with a braided jacket of multifilament nylon yarn. The word "lite" is a useful piece of candour. It tells the buyer that some of what the dearer cables carry has been passed down in reduced measure, and that the family hierarchy remains intact.
+
+![A red and black braided cable on dark cloth, its label reading Silverstar! 75 Mk. II beside a BNC plug](../../assets/photos/fade-black-cat-cable-silverstar-mk2.webp)
+
+*The Mk. II in its braided nylon jacket, ending here in a BNC plug. Photo: Black Cat Cable.*
 
 Buyers have a choice of ends: 75-ohm BNCs, the Lovecraft MINI RCA, or a combination. The standard lengths are 0.5, 1.0 and 1.5 metres. Forum posters have noted that the Mk. II appears to be made to order, and that anyone wanting the old 1.23-metre dimension would need to request it specially. None of this is inconvenient if one knows it in advance. It does mean that termination is a decision to take before ordering, with the sockets on one's own equipment checked and written down.
 
@@ -76,7 +84,7 @@ One user places the Silverstar towards the drier, more analytical end of the spe
 
 The caveat follows naturally. One owner warns that in an inherently bright system the cable's detail may be too much of a good thing, calling for some tuning in the upper frequencies. A buyer whose loudspeakers or room are forward in the treble should try to arrange a trial before committing.
 
-Against other cables the accounts are more pointed. On a Schiit Yggdrasil converter, one listener found that the Silverstar let more music through than an Analysis Plus Digital Oval, and with a much more exciting presentation. In a Naim arrangement, UnitiServe feeding DAC V-1, it improved on a Blue Jeans cable. With Oppo's BDP-95 and BDP-105 players in a desktop system, it has been found to work well on PCM output up to 192 kHz and 24 bits.
+Against other cables the accounts are more pointed. On a Schiit Yggdrasil converter, one listener found that the Silverstar let more music through than an Analysis Plus Digital Oval, and with a much more exciting presentation. In a Naim arrangement, UnitiServe feeding DAC V-1, it improved on a Blue Jeans cable. With Oppo's BDP-95 and BDP-105 players in a desktop system, it has been found to work well on PCM output up to 192 kHz and 24 bits. That verdict came from Positive Feedback, whose reviewer called it very smooth and gave it one of the magazine's awards for 2012.
 
 The Stereovox XV2 makes for the most interesting pairing. One user heard more detail from the Silverstar, and a soundstage that ran more continuously from left to right, yet confessed that on certain days he thought the XV2 the more musical. That is an honest remark, and it catches the moment when detail and preference part company. Another listener grouped the two together as more focused than a DH Labs D750 and far better than an old AudioQuest A/V digital cable. A used Stereovox Reference XV-Ultra, on the other hand, was judged a level above the already very good Silverstar.
 

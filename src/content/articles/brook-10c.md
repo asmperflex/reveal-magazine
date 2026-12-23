@@ -20,8 +20,8 @@ pros: ["Low-distortion triode output with bias control", "Rewards careful restor
 cons: ["Thirty watts arrive in class AB2, not class A", "Old capacitors must be replaced with care"]
 pull: "The textbook and the brochure were describing different things."
 sources: [{"label": "Audio Engineering, June 1947: Edinger on automatic bias control", "url": "https://www.tubecad.com/2007/12/15/High-Quality%20Audio%20Amplifier%20With%20Automatic%20Bias%20Control.pdf"}, {"label": "Radiomuseum: Brook 10C", "url": "https://www.radiomuseum.org/r/brook_10c.html"}, {"label": "Radiomuseum: Brook 10C3 system", "url": "https://radiomuseum.org/r/brook_10c3.html"}, {"label": "AudioKarma: Brook 10C 2A3 monoblock", "url": "https://audiokarma.org/forums/threads/brook-10c-2a3-monoblock.110177/"}, {"label": "AudioKarma: Brook 10C with 4B preamp", "url": "https://audiokarma.org/forums/threads/brook-10c-4b-preamp.845285/"}, {"label": "diyAudio: Brook 10C clone", "url": "https://www.diyaudio.com/community/threads/brook-10c-clone.182696/"}, {"label": "Audiogon: a pair of 10Cs in Australia", "url": "https://www.audiogon.com/listings/brook-10c-amplifers-pair-excellent-condition-australia"}]
-image: {"src": "../../assets/photos/fade-brook-10c-1.webp", "alt": "A Brook front view, from the wider range and not the 10C.", "fit": "cover", "tone": "graphite", "credit": "brookmays.com"}
-thumb: {"src": "../../assets/photos/fade-brook-10c-1.webp", "alt": "A Brook front view, from the wider range and not the 10C.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-brook-10c-pair.webp", "alt": "A pair of old Brook 10C chassis in bare metal, with large transformers at each end and tubes in rows between them", "fit": "cover", "tone": "graphite", "credit": "a seller in Australia, via Audiogon"}
+thumb: {"src": "../../assets/photos/fade-brook-10c-pair.webp", "alt": "A pair of old Brook 10C chassis in bare metal, with large transformers at each end and tubes in rows between them", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 

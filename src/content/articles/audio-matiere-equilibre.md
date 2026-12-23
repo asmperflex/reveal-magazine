@@ -21,8 +21,8 @@ pros: ["Voices stay clean when quiet and when loud", "A natural choice for the t
 cons: ["Power claims run from 52 to 225 watts", "Servicing is described as difficult"]
 pull: "A soprano begins a phrase so quietly that the tone seems to rest on breath alone."
 sources: [{"label": "Audiogon: Audio Matière Équilibre", "url": "https://forum.audiogon.com/discussions/audio-matiere-quilber"}, {"label": "Audiogon: Audio Matière and Audio Sculpture", "url": "https://forum.audiogon.com/discussions/audio-matiere-audio-sculpture"}, {"label": "Audiogon: amplifiers for the WATT/Puppy", "url": "https://forum.audiogon.com/discussions/amplification-for-wilson-watt-puppy-7s-or-8s/"}, {"label": "Audiogon: the CAT preamplifier", "url": "https://forum.audiogon.com/discussions/the-mighty-cat-preamp"}, {"label": "Audiogon: the best amplifier for Avalon", "url": "https://forum.audiogon.com/discussions/best-amp-for-avalon"}, {"label": "Audiogon: an original owner's Équilibre, 2012", "url": "https://www.audiogon.com/listings/audio-matiere-equilibre"}, {"label": "SkyFi Audio: Audio Sculpture Équilibre, with specification", "url": "https://skyfiaudio.com/products/audio-sculpture-equilibre-tube-amplifier"}]
-image: {"src": "../../assets/photos/fade-audio-matiere-equilibre-1.webp", "alt": "Decorative illustration, not a likeness of the Équilibre: an interlude between the voice and the workshop", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-audio-matiere-equilibre-1.webp", "alt": "Decorative illustration, not a likeness of the Équilibre: an interlude between the voice and the workshop", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-audio-matiere-equilibre-front.webp", "alt": "The amplifier from the front: a long black panel reading Audio Sculpture and Équilibre, with tubes at both ends and twelve black capacitors between them", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
+thumb: {"src": "../../assets/photos/fade-audio-matiere-equilibre-front.webp", "alt": "The amplifier from the front: a long black panel reading Audio Sculpture and Équilibre, with tubes at both ends and twelve black capacitors between them", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -60,6 +60,10 @@ A fellow enthusiast urged caution. High-power tube amplifiers, he noted, can mak
 
 Van Leeuwen came to Audio Matière from Jadis, where he had been a designer, and he owned the new marque as well as drawing its circuits. Some amplifiers say Audio Sculpture on the front and Audio Matière on the back; forum members take the two for one company. Its designs later passed to Audio Aero. A trail of names, then, with one designer's preoccupations running through them.
 
+![The corner of the front panel with the Audio Sculpture name in gold script under two large tubes](../../assets/photos/fade-audio-matiere-equilibre-badge.webp)
+
+*One of the amplifiers with Audio Sculpture on the front. Photo: skyfiaudio.com.*
+
 His aim with the Équilibre followed the Jadis tradition: a presentation that feels unforced and stays out of the way of the music, without the spotlit detail that makes a system sound like a system. The soprano is again a fair way to picture it. An amplifier built to impress might give her consonants extra bite and push her a step forward of the accompaniment. One built to this brief would let her get louder and leave it at that.
 
 In 1988 the company made its case in public. At that year's CES, the Équilibre was shown with Audio Matière's own Paraphrase preamplifier, driving Leedh loudspeakers. Other owners have gone outside the family for a front end. One ran his with CAT preamplifiers before moving to a Joule-Electra LA-300ME, which at least shows that the amplifier need not be confined to its original partner.
@@ -81,6 +85,10 @@ The valves explain the reputation for triodes. Each amplifier carries four KT88s
 Servicing is described as difficult. One suggestion is a possible repair contact in the Philadelphia area; another is that an Audio Aero service technician might take the work on. Treat both as telephone calls to make before buying, not after something fails. The transformers deserve particular attention during any inspection. Valves are consumables, and capacitors and resistors can usually be matched, but a failed hand-wound transformer means finding someone able to unpick the original and reproduce it.
 
 Resale is the other recurring worry, and a reasonable one. The next buyer will ask everything you asked. An owner can improve the answers by photographing the interior, keeping every service invoice and noting operating voltages while the amplifier is healthy. An hour of such dull work may do more for the amplifier's future value than a fresh set of valves.
+
+![Twelve black supply capacitors in rows between two metal screens, with tubes on either side](../../assets/photos/fade-audio-matiere-equilibre-capacitors.webp)
+
+*The supply capacitors stand in the open, which at least makes them easy to inspect. Photo: skyfiaudio.com.*
 
 Modified examples call for a different kind of care. Aftermarket "upgrades" have reportedly improved the amplifier's measured performance while stripping out some of its distinctive sound. There need be no paradox in this. A lower total distortion figure says little about which harmonics remain, or how their balance shifts as the level rises, and it is that shifting balance a crescendo lays bare. An amplifier can therefore measure better at one test point and still lose the steadiness for which somebody bought it.
 

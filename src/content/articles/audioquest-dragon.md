@@ -14,15 +14,15 @@ summary: "Half of the AudioQuest Dragon is insulated badly on purpose. In this f
 date: "2026-10-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$11,900 / 1 m balanced"
-priceUsd: 11900
+price: "$12,900 / 1 m XLR pair, US, 2026"
+priceUsd: 12900
 type: "Interconnect Cable"
 pros: ["Called the most transparent interconnect one reviewer had heard", "Rich with bass-heavy music and male voices"]
 cons: ["Can suit a warm system less well", "Costs more than many of the components it joins"]
 pull: "The Dragon accepts that the second job may require materials and structures that are far from passive."
-sources: [{"label": "audioquest.com: audioquest thunderbird and dragon receive the absolute sounds inaugural", "url": "https://www.audioquest.com/zh/blogs/%e6%96%b0%e9%97%bb%e4%b8%8e%e8%af%84%e8%ae%ba/audioquest-thunderbird-and-dragon-receive-the-absolute-sounds-inaugural-technology-of-the-year-award"}, {"label": "audioquest.com: dragon biwire combo speaker cable eu", "url": "https://www.audioquest.com/zh/products/dragon-biwire-combo-speaker-cable-eu"}, {"label": "audioquest.com: dragon zero speaker cable", "url": "https://www.audioquest.com/zh/products/dragon-zero-speaker-cable"}, {"label": "Stereophile: recommended components 2025 edition powerline accessories", "url": "https://www.stereophile.com/content/recommended-components-2025-edition-powerline-accessories"}, {"label": "The Absolute Sound: audioquest mythical creatures reborn", "url": "https://www.theabsolutesound.com/articles/audioquest-mythical-creatures-reborn/"}, {"label": "The Absolute Sound: audioquest dragon ac power cords", "url": "https://test.theabsolutesound.com/articles/audioquest-dragon-ac-power-cords/"}, {"label": "Head-Fi: clone wars audioquest dragon nordost odin xangsane sp 9001ag review", "url": "https://www.head-fi.org/threads/clone-wars-audioquest-dragon-nordost-odin-xangsane-sp-9001ag-review.978618/#post-18921197"}, {"label": "What's Best Forum: power cables adhere to audioquest niagara 7000 loom or nordost valhalla 2 loom", "url": "https://www.whatsbestforum.com/threads/power-cables-adhere-to-audioquest-niagara-7000-loom-or-nordost-valhalla-2-loom.40618/#post-1146753"}, {"label": "Audiogon: audioquest dragon 15 amp high current 1 5m braided ac cables", "url": "https://www.audiogon.com/listings/lisbf6jb-audioquest-dragon-15-amp-high-current-1-5m-braided-ac-cables"}, {"label": "Audiogon: audioques power cable dragon vs hurricane what difference in low frequ", "url": "https://forum.audiogon.com/discussions/audioques-power-cable-dragon-vs-hurricane-what-difference-in-low-frequ/"}, {"label": "oxfordaudio.co.uk: dragon high variable current power cable", "url": "https://www.oxfordaudio.co.uk/products/dragon-high-variable-current-power-cable?pr_prod_strat=e5_desc&pr_rec_id=ee071adb2&pr_rec_pid=9037192200459&pr_ref_pid=9037193904395&pr_seq=uniform"}, {"label": "audiotrends.com.au: audioquest dragon rca to rca cable", "url": "https://www.audiotrends.com.au/products/audioquest-dragon-rca-to-rca-cable#MainContent"}]
-image: {"src": "../../assets/photos/fade-audioquest-dragon-1.webp", "alt": "Two RCA Dragons with polished silver plug bodies and gold-tone rings, one marked in red and one in white, trailing their black inline boxes and green lights", "fit": "cover", "tone": "graphite", "credit": "AudioQuest"}
-thumb: {"src": "../../assets/photos/fade-audioquest-dragon-1.webp", "alt": "Two RCA Dragons with polished silver plug bodies and gold-tone rings, one marked in red and one in white, trailing their black inline boxes and green lights", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioQuest: Dragon RCA, construction and prices", "url": "https://www.audioquest.com/products/dragon-rca-interconnect-cable"}, {"label": "The Absolute Sound: Dragon interconnect", "url": "https://www.theabsolutesound.com/?p=53075"}, {"label": "The Absolute Sound: Mythical Creatures reborn", "url": "https://www.theabsolutesound.com/articles/audioquest-mythical-creatures-reborn/"}, {"label": "Stereophile: Recommended Components, fall 2026, cables", "url": "https://www.stereophile.com/content/recommended-components-fall-2026-edition-cables"}, {"label": "Positive Feedback: the Mythical Creature interconnects", "url": "https://positive-feedback.com/industry-news/audioquest-mythical-creature-interconnects/"}, {"label": "Head-Fi: Dragon, Odin and Xangsane compared", "url": "https://www.head-fi.org/threads/clone-wars-audioquest-dragon-nordost-odin-xangsane-sp-9001ag-review.978618/"}, {"label": "What's Best Forum: AudioQuest or Nordost", "url": "https://www.whatsbestforum.com/threads/power-cables-adhere-to-audioquest-niagara-7000-loom-or-nordost-valhalla-2-loom.40618/"}]
+image: {"src": "../../assets/photos/fade-audioquest-dragon-xlr.webp", "alt": "Two Dragon XLR plugs in polished silver, one with a red dragon and one with a black, on a dark reflecting surface", "fit": "cover", "tone": "graphite", "credit": "AudioQuest"}
+thumb: {"src": "../../assets/photos/fade-audioquest-dragon-xlr.webp", "alt": "Two Dragon XLR plugs in polished silver, one with a red dragon and one with a black, on a dark reflecting surface", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -52,9 +52,9 @@ It is a bold thing for a length of wire to lack. Engineers may wish to discuss h
 
 That does not make the claims false. Construction is a legitimate thing to describe, and the construction here is unusually specific. It does mean that the buyer cannot settle the matter against a rival on paper, and must do it the old way: two cables, one system, and an honest effort not to know which is which.
 
-![The balanced Dragon: a pair of polished XLR connectors with red and black Dragon logos, reflected in a dark surface](../../assets/photos/fade-audioquest-dragon-2.webp)
+![Two Dragon RCA plugs with gold-coloured rings, their black battery boxes showing green lights](../../assets/photos/fade-audioquest-dragon-rca.webp)
 
-*The balanced Dragon: a pair of polished XLR connectors with red and black Dragon logos, reflected in a dark surface. Photo: AudioQuest.*
+*The RCA version. The black box on each cable holds the 72-volt bias supply. Photo: AudioQuest.*
 
 ## Seventy-Two Volts of Atmosphere
 
@@ -72,7 +72,9 @@ The practical advice is the same in each case. A system that already leans warm 
 
 ## Transparent, or Merely Handsome?
 
-The strongest testimony for the defence comes from Robert Harley of The Absolute Sound, a reviewer of cables for 33 years. He gave the Dragon a Golden Ear award in 2022, and has called it the most significant advance in interconnects he had encountered. In 2025 he described it as the most transparent, revealing and musically rewarding interconnect he had heard. His account speaks of a luscious and fluid midrange, of singers untethered from the loudspeakers against a wholly silent backdrop, and of denser timbres and richer tone colour from bass to treble.
+The strongest testimony for the defence comes from Robert Harley of The Absolute Sound, a reviewer of cables for 33 years. Michael Fremer of Stereophile was nearly as keen in 2022: set against his TARA Labs reference, the balanced Dragon struck him as more open without being brighter, and faster without being leaner.
+
+Harley's was the fuller account. He gave the Dragon a Golden Ear award in 2022, and has called it the most significant advance in interconnects he had encountered. In 2025 he described it as the most transparent, revealing and musically rewarding interconnect he had heard. His account speaks of a luscious and fluid midrange, of singers untethered from the loudspeakers against a wholly silent backdrop, and of denser timbres and richer tone colour from bass to treble.
 
 Against this stands the forum contributor who considers the Dragon pretty far from dead neutral, though in a good way. The two positions are less irreconcilable than they look. Lower noise could well reveal tonal information that was previously masked, and a listener would experience that as richer colour. A cable with a gentle top and a generous lower register would also be experienced as richer colour. The word "transparent" cannot settle which has happened. A loan in one's own system, with familiar recordings and repeated swaps, has a better chance.
 
@@ -80,10 +82,6 @@ Comparisons help to draw the outline. The Xangsane SP-9001Ag, a silver-ribbon de
 
 The clearest dissent concerns the XLR version. Between a Gryphon Pandora preamplifier and Mephisto power amplifier, one listener found the Dragon less dynamic and less precise than Nordost's Valhalla 2, and preferred the Nordost for timbre as well. He also noted that adding a Nordost QKore6 grounding unit improved the comparison, a footnote which suggests that in cable matters the variables rarely queue up to be tested one at a time. His verdict still deserves its full weight. It is a specific result in a named system, and it lands on precisely the qualities, transient freedom and tone, that the Dragon's designers and supporters put forward.
 
-As for the bill, press coverage cites $11,900 for a one-metre balanced cable, and a forum poster's round figure of about $12,000 a metre agrees. An Australian dealer lists the RCA version at A$11,409. At such sums the question is no longer whether the Dragon is interesting, which it plainly is, but whether its particular balance is the one your system lacks. Those who want weight in voices, body in the bass and a forgiving top have good reason to arrange a loan. Those who prize incision should arrange one too, and bring the other contender.
-
-![Polished cylindrical plugs bearing the red and black Dragon logo, with braided black cable looping into the dark behind](../../assets/photos/fade-audioquest-dragon-3.webp)
-
-*Polished cylindrical plugs bearing the red and black Dragon logo, with braided black cable looping into the dark behind. Photo: AudioQuest.*
+As for the bill, a one-metre balanced pair was $11,900 when The Absolute Sound reviewed it and is $12,900 now. The same length with RCA plugs has gone from $9,500 to $10,500. At such sums the question is no longer whether the Dragon is interesting, which it plainly is, but whether its particular balance is the one your system lacks. Those who want weight in voices, body in the bass and a forgiving top have good reason to arrange a loan. Those who prize incision should arrange one too, and bring the other contender.
 
 One last detail sits where few owners will ever look. The Dragon's plugs are of extreme-purity Red Copper, finished directly in what AudioQuest calls Hanging-Silver: the parts are hung for plating rather than tumbled together. So the same cable that invites loss into its insulation goes to some trouble to avoid a few knocks on its contacts. Somebody has decided, surface by surface, what may be given up and what may not. The listener has the harder half of the task, which is to decide whether the thing that went missing was ever part of the music.

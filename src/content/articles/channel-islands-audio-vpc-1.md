@@ -21,8 +21,8 @@ pros: ["Very transparent for the money", "Simple, short signal path"]
 cons: ["Less dynamic drive than an active stage", "Sensitive to cables and to the source feeding it"]
 pull: "The passive has no buffer to stand between the source's limits and the demands of the cable and amplifier."
 sources: [{"label": "Secrets of Home Theater and High Fidelity: a tale of two pots, 2002", "url": "https://hometheaterhifi.com/volume_9_1/tale-of-two-pots-aura-channel-2-2002.html"}, {"label": "Audio Asylum: owner review of the VPC-1", "url": "https://www.audioasylum.com/reviews/Passive-Components/Channel-Islands-Audio/VPC-1/amp/18450.html"}, {"label": "Audio Asylum: a second owner review", "url": "https://www.audioasylum.com/reviews/Passive-Components/Channel-Islands-Audio/VPC-1/amp/66250.html"}, {"label": "Audio Asylum: VPC-1 in the solid-state preamplifier list", "url": "https://www.audioasylum.com/reviews/Preamplifier-SS/C-I-Audio/VPC-1/general/195429.html"}, {"label": "Audiogon: budget preamp for a computer system", "url": "https://forum.audiogon.com/discussions/budget-pre-amp-for-computer-office-system"}, {"label": "Audiogon: matching preamp to amp", "url": "https://forum.audiogon.com/discussions/matching-preamp-to-amp"}]
-image: {"src": "../../assets/photos/fade-channel-islands-audio-vpc-1-1.webp", "alt": "A front view from the wider Channel Islands Audio range, not the VPC-1 itself.", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-channel-islands-audio-vpc-1-1.webp", "alt": "A front view from the wider Channel Islands Audio range, not the VPC-1 itself.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-channel-islands-audio-vpc-1-front.webp", "alt": "The small VPC-1: a silver front with a two-way input switch and one large knob, on a ribbed black case", "fit": "contain", "tone": "studio", "credit": "hometheaterhifi.com"}
+thumb: {"src": "../../assets/photos/cut-channel-islands-audio-vpc-1-front.webp", "alt": "The small VPC-1: a silver front with a two-way input switch and one large knob, on a ribbed black case", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -50,6 +50,10 @@ An active preamplifier stands in the middle of the system and takes responsibili
 
 Take the source first. It looks into a 10 kOhm potentiometer, a more demanding load than a control of 50 or 100 kOhm would be. A source with a sturdy, high-current output will take this in its stride. A weaker one may sound thin in the bass or slack on large peaks, and the plank will receive the blame.
 
+![The green circuit board of the VPC-1 with its input sockets, volume control and switch](../../assets/photos/fade-channel-islands-audio-vpc-1-inside.webp)
+
+*Everything inside: sockets, a switch, the volume control and a few jumpers. Photo: hometheaterhifi.com.*
+
 The far bank asks two things. The amplifier's input impedance should be benign, which here means comfortably high. A low one sits in parallel with the lower part of the potentiometer and alters both the load on the source and the behaviour of the control. The amplifier should also be sensitive enough for the voltage available. A passive preamplifier offers unity gain at best: it can pass on what the source produces or reduce it, and that is the full list. Put a low-output source ahead of a low-sensitivity power amplifier and you may reach the end of the dial while the amplifier still has power in hand.
 
 Between the two runs the cable, which in a passive system becomes part of the circuit in a rather consequential way. The output impedance of the VPC-1 changes with the volume setting. For an ideal 10 kOhm control fed by a very low source impedance, it peaks at about 2.5 kOhm, where the wiper divides the track into electrical halves. That resistance, together with the capacitance of the interconnect and the amplifier's input, forms a simple low-pass filter.
@@ -57,6 +61,10 @@ Between the two runs the cable, which in a passive system becomes part of the ci
 No frequency response is specified, and a single figure would have been of limited use, since the answer depends so much on what you connect. The arithmetic is more helpful, though what follows are worked examples and not measurements. With 2.5 kOhm and a total capacitance of 200 picofarads, the response is 3 dB down at a little over 300 kHz, which need trouble nobody. Raise the capacitance to 2,000 picofarads, as a long run of high-capacitance cable might, and the corner falls to about 32 kHz. The loss at 20 kHz is then roughly 1.4 dB. That is no catastrophe, but it may take a little light off cymbals and leave the pluck of a string slightly blunted.
 
 The remedy is unglamorous. Keep the interconnects short and their capacitance as low as possible. Those with experience of simple potentiometers call this imperative, and they are not inclined to soften the word. Nordost cable was used in the period review, but the lesson concerns length and capacitance, whatever name is printed on the jacket. In practice it means arranging the furniture so that the preamplifier sits close to the power amplifier. Audiophiles have rearranged rooms for less.
+
+![The back of the VPC-1 with two pairs of RCA inputs and one pair of outputs](../../assets/photos/fade-channel-islands-audio-vpc-1-rear.webp)
+
+*Two inputs, one output and no mains socket. Photo: hometheaterhifi.com.*
 
 ## Crossings Reported
 

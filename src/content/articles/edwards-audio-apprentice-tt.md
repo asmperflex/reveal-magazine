@@ -14,14 +14,14 @@ summary: "A well-fed cat weighs about as much as the Edwards Audio Apprentice TT
 date: "2026-10-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£399"
+price: "£399 / UK, 2017"
 type: "Turntable"
 pros: ["Light laminated plinth resists ringing", "Quieter motor than the earlier version's"]
 cons: ["Phono stage not included in the sum", "Few ways to upgrade within the deck"]
 pull: "The laminate is meant to discourage it from having preferences."
-sources: [{"label": "High Fidelity (Poland)", "url": "https://www.highfidelity.pl/@main-2858&lang="}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-2929&lang="}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/165363-wenig-bekannte-plattenspieler-marken/&postID=2525794#post2525794"}, {"label": "diyAudio: which turntable to buy", "url": "https://www.diyaudio.com/community/threads/which-turntable-to-buy.324942/"}, {"label": "AudioKarma: hello from oklahoma", "url": "https://audiokarma.org/forums/threads/hello-from-oklahoma.1068211/#post-17342158"}, {"label": "Audiogon: edwards audio apprentice mm phono stage", "url": "https://www.audiogon.com/listings/edwards-audio-apprentice-mm-phono-stage"}, {"label": "hifitest.de: edwards audio apprentice tt 14787", "url": "https://www.hifitest.de/test/plattenspieler/edwards-audio-apprentice-tt-14787"}, {"label": "review.u-audio.com.tw", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1127"}]
-image: {"src": "../../assets/photos/fade-edwards-audio-apprentice-tt-1.webp", "alt": "The Apprentice TT in its working clothes: matte black plinth, clear acrylic platter and arm already mounted, against a teal backdrop.", "fit": "cover", "tone": "graphite", "credit": "hifitest.de"}
-thumb: {"src": "../../assets/photos/fade-edwards-audio-apprentice-tt-1.webp", "alt": "The Apprentice TT in its working clothes: matte black plinth, clear acrylic platter and arm already mounted, against a teal backdrop.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hifitest (Germany): Apprentice TT, 2017", "url": "https://www.hifitest.de/test/plattenspieler/edwards-audio-apprentice-tt-14787"}, {"label": "Analogue Seduction: Apprentice TT with A1 arm, description", "url": "https://analogueseduction.net/turntables/edwards-audio-apprentice-tt-turntable-with-a1-tonearm-and-c50-cartridge.html"}, {"label": "Hi-Fi Choice: Talk Electronics unveils Apprentice turntables", "url": "https://www.hifichoice.com/node/144392"}, {"label": "High Fidelity (Poland): the earlier Apprentice TT Lite", "url": "https://www.highfidelity.pl/@main-2858&lang="}, {"label": "U-Audio (Taiwan): the earlier Apprentice TT Lite, 2016", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1127"}, {"label": "Analog Forum (Germany): lesser-known turntable makers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/165363-wenig-bekannte-plattenspieler-marken/"}, {"label": "diyAudio: which turntable to buy", "url": "https://www.diyaudio.com/community/threads/which-turntable-to-buy.324942/"}, {"label": "AudioKarma: an owner's system", "url": "https://audiokarma.org/forums/threads/hello-from-oklahoma.1068211/"}]
+image: {"src": "../../assets/photos/cut-edwards-audio-apprentice-tt-deck.webp", "alt": "The Apprentice TT with its matte black waisted plinth, clear acrylic platter and black arm", "fit": "contain", "tone": "studio", "credit": "hifitest.de"}
+thumb: {"src": "../../assets/photos/cut-edwards-audio-apprentice-tt-deck.webp", "alt": "The Apprentice TT with its matte black waisted plinth, clear acrylic platter and black arm", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -55,7 +55,7 @@ So the plinth does not apologise for being light. It has a method. It also has a
 
 ## A Case of Mistaken Parentage
 
-Some of the confusion surrounding this deck is entirely understandable. There was an earlier Apprentice TT Lite, built on a Rega OEM basis and compared, reasonably enough, with the Rega Planar 1. When one manufacturer supplies the bones of another's product, comparisons follow, and so does a certain shorthand.
+Some of the confusion surrounding this deck is entirely understandable. There was an earlier Apprentice TT Lite, built on a Rega OEM basis and compared, reasonably enough, with the Rega Planar 1. Poland's High Fidelity reviewed that one and found it warm, full and good at keeping time, if not especially detailed. Between the two came a Mk2 announced at £300 to £380, on a solid 18 mm board. When one manufacturer supplies the bones of another's product, comparisons follow, and so does a certain shorthand.
 
 The shorthand has proved durable. In discussions of budget decks the Apprentice TT still turns up in the list of rebadged Regas, filed beside the NAD C556 and the Flexson VinylPlay. It is good company to be in, and the wrong company. The current model is a ground-up, in-house redesign that shares no parts with its predecessor. The plinth is the laminated affair described above. The arm is TALK's own. The motor has changed. One struggles to think what else would be required, short of a letter from a solicitor.
 
@@ -71,17 +71,17 @@ A uni-pivot balances the moving arm on a single point, where a conventional arm 
 
 The rest is housekeeping of the useful sort. The counterweight balances the arm and sets the downforce; the anti-skate counters the tendency of a pivoted arm to be drawn towards the centre of the record. With little friction at the pivot, the stylus is less hindered by the thing carrying it, and stands a better chance of keeping both groove walls in contact when a crowded passage arrives. Losing that contact is what turns a massed chorus to grit.
 
-![A closer view of the silver-rimmed platter and black arm, with the script lettering on the plinth left to make the introductions.](../../assets/photos/fade-edwards-audio-apprentice-tt-2.webp)
+![The black arm crossing the plinth, with the clear platter above it and the model name in white script](../../assets/photos/melt-edwards-audio-apprentice-tt-arm.webp)
 
-*A closer view of the silver-rimmed platter and black arm, with the script lettering on the plinth left to make the introductions. Photo: hifitest.de.*
+*The arm, the clear platter and the script lettering on the plinth. Photo: hifitest.de.*
 
 The arm height is fixed. It has been set for cartridges derived from Audio-Technica designs, namely the C50 and C100, and this is where the deck's politeness acquires a certain firmness. You may have any cartridge you like, provided you like the ones it was built around. A body of a different depth would leave the arm sitting at an angle to the record, with no adjustment to put it right. For the intended owner this is no hardship, and arguably a kindness, since it removes one of the ways a newcomer can get things wrong. The tinkerer should know about it before the money changes hands.
 
 The cartridge that arrives already installed is the Edwards Audio C50, a moving-magnet design based on the Audio-Technica AT3600 and AT93e. It is regarded as equivalent to the Rega Carbon, which shares the AT3600 ancestry, so one family resemblance has survived the separation after all. The choice is a practical one. A first cartridge has to cope with whatever comes home from the charity shop, including records bought for two pounds that have led interesting lives, and a familiar design is a sensible thing to send into that company. Anyone whose chief ambition is to extract the finest treble detail from a favourite pressing will probably be shopping further up the range.
 
-![White cartridge body, exposed stylus and four coloured wires running to copper terminals, all connected before the owner has found the scissors.](../../assets/photos/fade-edwards-audio-apprentice-tt-3.webp)
+![A white cartridge body under a black headshell, with four coloured wires](../../assets/photos/melt-edwards-audio-apprentice-tt-cartridge.webp)
 
-*White cartridge body, exposed stylus and four coloured wires running to copper terminals, all connected before the owner has found the scissors. Photo: hifitest.de.*
+*The cartridge comes wired and aligned before the owner has found the scissors. Photo: hifitest.de.*
 
 "Ready to play" comes with one footnote, which first-time buyers should read twice. There is no built-in phono stage. A moving-magnet cartridge produces a small signal that needs both amplification and RIAA equalisation before an ordinary line input can make sense of it. Plug the Apprentice straight into such an input and the result will be faint, thin and discouraging, through no fault of the deck.
 
@@ -89,7 +89,7 @@ The job can be done in either of two places. One owner has put a Parks Audio Puf
 
 ## What the Planar 1 Still Has
 
-One published review calls the deck simply but thoughtfully built, ready to play, classy-looking and sonically far ahead in its price class. The first three are readily squared with what one can see and read: a short list of parts, a cartridge already on the arm and a matte black plinth with script lettering that has not tried too hard. The fourth is a judgement about sound, which prospective owners should test with their own records and their own ears.
+Germany's Hifitest, in November 2017, called the deck simply but thoughtfully built, ready to play, classy-looking and sonically far ahead in its price class. The first three are readily squared with what one can see and read: a short list of parts, a cartridge already on the arm and a matte black plinth with script lettering that has not tried too hard. The same reviewer tried a felt mat on the bare acrylic platter and preferred to do without: it made the sound warmer and softer, and took some detail with it. The fourth is a judgement about sound, which prospective owners should test with their own records and their own ears.
 
 Changing speed is a more manual affair than some newcomers will expect. To go from 33 to 45 rpm, you move the belt by hand. There is no switch. At this price that is no scandal, and it has the virtue of leaving very little to fail. It does assume an owner who plays few singles, or who regards relocating a drive belt between songs as a pleasant interlude.
 

@@ -14,14 +14,15 @@ summary: "In the solid aluminium plinth of the Bowers & Wilkins 800 D3 there is 
 date: "2026-10-18"
 updated: "2026-12-23"
 readMinutes: 8
-price: "€30,000 / pair, 800 D3"
+price: "$30,000 / £23,500 / pair, 800 D3, 2016"
+priceUsd: 30000
 type: "Floorstanding Speaker"
 pros: ["Better clarity than the generation before", "The 803 D3 is singled out for value"]
-cons: ["Older models can be kinder to shrill recordings", "Load figures are not quoted: ask before choosing an amplifier"]
+cons: ["Older models can be kinder to shrill recordings", "Drops to 3 ohms, so it needs an amplifier with current"]
 pull: "A stiff aluminium shell, braced by its own fins, gives the rear wave less to set in motion."
-sources: [{"label": "auditorium.de: b w introduces new 800 diamond d3", "url": "https://www.auditorium.de/en/blog/b-w-introduces-new-800-diamond-d3"}, {"label": "blog.son-video.com: new bw 800 series diamond d3 top of the line english speakers", "url": "https://blog.son-video.com/en/2015/09/new-bw-800-series-diamond-d3-top-of-the-line-english-speakers/"}, {"label": "audiovenue.uk", "url": "https://www.audiovenue.uk/general/bw-800-diamonds-d3/"}, {"label": "hifi.nl: diamond d3 3daagse bij versnel hifi", "url": "https://hifi.nl/artikel/diamond-d3-3daagse-bij-versnel-hifi"}, {"label": "blog.son-video.com: nouvelles enceintes bw serie diamond 800 d3 le haut de gamme a langlaise", "url": "https://blog.son-video.com/2015/09/nouvelles-enceintes-bw-serie-diamond-800-d3-le-haut-de-gamme-a-langlaise/#comment-14714"}]
-image: {"src": "../../assets/photos/fade-bowers-wilkins-800-series-diamond-d3-2.webp", "alt": "A drive unit on its own: silver die-cast frame, black cone, a yellow inner section and a silver cylindrical stub, with no cabinet to hide the engineering", "fit": "cover", "tone": "graphite", "credit": "auditorium.de"}
-thumb: {"src": "../../assets/photos/fade-bowers-wilkins-800-series-diamond-d3-2.webp", "alt": "A drive unit on its own: silver die-cast frame, black cone, a yellow inner section and a silver cylindrical stub, with no cabinet to hide the engineering", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What Hi-Fi?: 800 D3 review and measurements", "url": "https://www.whathifi.com/reviews/bandw-800-d3"}, {"label": "Stereophile: 802 D3 Diamond review, 2016", "url": "https://stereophile.com/content/bowers-wilkins-802-d3-diamond-loudspeaker"}, {"label": "Stereophile: 802 D3 Diamond specifications", "url": "https://stereophile.com/content/bowers-wilkins-802-d3-diamond-loudspeaker-specifications"}, {"label": "Secrets of Home Theater and High Fidelity: 803 D3 review", "url": "https://hometheaterhifi.com/reviews/speaker/floor-standing/bw-803-d3-floor-standing-loudspeaker-review/"}, {"label": "Auditorium (Germany): the 800 Diamond D3", "url": "https://www.auditorium.de/en/blog/b-w-introduces-new-800-diamond-d3"}, {"label": "Son-Vidéo (France): the D3 range, September 2015", "url": "https://blog.son-video.com/en/2015/09/new-bw-800-series-diamond-d3-top-of-the-line-english-speakers/"}, {"label": "Audio Venue (UK): 800 Diamond D3", "url": "https://www.audiovenue.uk/general/bw-800-diamonds-d3/"}, {"label": "hifi.nl (Netherlands): D3 demonstration days", "url": "https://hifi.nl/artikel/diamond-d3-3daagse-bij-versnel-hifi"}]
+image: {"src": "../../assets/photos/cut-bowers-wilkins-800-series-diamond-d3-range.webp", "alt": "The D3 range in gloss black: three floorstanders, a stand-mounted speaker and two centre channels in a row", "fit": "contain", "tone": "studio", "credit": "auditorium.de"}
+thumb: {"src": "../../assets/photos/cut-bowers-wilkins-800-series-diamond-d3-range.webp", "alt": "The D3 range in gloss black: three floorstanders, a stand-mounted speaker and two centre channels in a row", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -49,17 +50,21 @@ The reasoning is easy enough to follow. The midrange is where voices live, along
 
 Lower down, the bass cones are of a type called Aerofoil. Their thickness varies across the surface, and inside is a syntactic core, a lightweight class of material usually made by holding tiny hollow spheres in a binder. A bass cone wants to be stiff and light at once, and putting material where the stresses are, instead of spreading it evenly, is a sensible way to get nearer to both. The 800 D3 has two of them, each ten inches across. The place to listen for the benefit is the difference between a kick drum and a low organ pipe. The first should be a knock with an edge and a quick end, the second a long pressure that holds its pitch.
 
+![A bass driver on its own, with a black cone in a silver ribbed frame](../../assets/photos/cut-bowers-wilkins-800-series-diamond-d3-woofer.webp)
+
+*A bass driver out of its cabinet, black cone uppermost. Photo: auditorium.de.*
+
 The cabinet was turned around, almost literally. In what the company calls a reverse-wrap design, the front and sides form one continuous curve, held by a solid aluminium spine. A curved panel is stiffer than a flat one of the same stuff, so it is harder for the bass drivers to set it humming. Inside, the Matrix bracing was revised in thicker solid plywood in place of MDF, with steel and aluminium added where the stresses gather. The crossover moved up out of the plinth and into the main body.
 
 None of these parts is supposed to make a sound of its own, and that is the idea. The stated goals were less cabinet coloration and distortion, a more neutral midrange and more precise bass, for listeners at home and for people mastering records. The 800 line is used in professional studios, Abbey Road and Skywalker Sound among them. A mastering engineer has practical reasons to want a box that adds little: warmth supplied by the loudspeaker is easily mistaken for warmth already on the recording, and the mistake goes out with every copy.
 
 ## What a Hertz Costs
 
-Now the money. At the top, the 800 D3 asks €30,000 a pair. Below it stand the 802 D3 at €22,000, the 803 D3 at €17,000, the 804 D3 at €9,000 and the 805 D3 at €6,000. One forum participant called the price increase that came with the D3 and D4 generations shocking, and I see no reason to argue him out of it.
+Now the money. At the top, the 800 D3 asked €30,000 a pair, or $30,000 in the United States and £23,500 in Britain. Below it stand the 802 D3 at €22,000, the 803 D3 at €17,000, the 804 D3 at €9,000 and the 805 D3 at €6,000. One forum participant called the price increase that came with the D3 and D4 generations shocking, and I see no reason to argue him out of it.
 
-![Six in gloss black: three floorstanders, a stand-mounted speaker and two centre channels on their stands, lined up like a family photograph](../../assets/photos/fade-bowers-wilkins-800-series-diamond-d3-1.webp)
+![Two 802 D3s without grilles, one gloss black and one reddish wood, each with a round head on top of the cabinet](../../assets/photos/cut-bowers-wilkins-800-series-diamond-d3-802.webp)
 
-*Six in gloss black: three floorstanders, a stand-mounted speaker and two centre channels on their stands, lined up like a family photograph. Photo: auditorium.de.*
+*The 802 D3, one step below the flagship, in gloss black and Rosenut. Photo: Bowers & Wilkins, via Stereophile.*
 
 The rungs are worth climbing slowly. The 805 D3, with its 6.5-inch Aerofoil driver, is quoted as reaching from 42 Hz to 28 kHz, within 3 dB either way. The 804 D3, a three-way floorstander with four drivers, two of them seven-inch bass units, goes down to 24 Hz on the same terms.
 
@@ -69,7 +74,9 @@ How close? In bass extension, the 802 D3 gains one hertz. That is a smaller step
 
 And the summit? The case for the flagship rests on cleanliness. One dealer's description credits it with better linearity than the 802 D3 and lower second- and third-order distortion, and so with greater clarity and realism. Those products are extra tones a driver adds an octave, and an octave and a fifth, above the note it was asked to play. Reduce them and a cello should sound a little less thickened, its upper partials more nearly the ones the instrument produced. Two ten-inch drivers can also deliver a given amount of bass with less travel than two eights, which is a plausible route to the improvement.
 
-Whether that is worth €8,000 more than the 802 D3 is something only a comparison in a suitable room can settle. Take your own recordings, and listen with amplification you know or could afford. Sensitivity and impedance are not quoted here for the 800 D3, so get both from the dealer before you commit to an amplifier.
+Whether that is worth €8,000 more than the 802 D3 is something only a comparison in a suitable room can settle. Take your own recordings, and listen with amplification you know or could afford. Choose it with some care. The maker says 90 dB and 8 ohms; What Hi-Fi? measured 89.5 dB, but found the impedance falling to 3 ohms at 350 and 700 Hz and staying mostly under 4 between 70 and 900. That is where most of the music is, so the amplifier needs current in hand as well as watts.
+
+The same magazine preferred the 800 to the 802 D3 for deeper bass with more grip, and thought its stereo image the best it had heard. It grumbled about the terminals, which are hard to tighten.
 
 Take some scepticism too. One forum commenter complained of a promotional article that read as the maker's marketing copied out and passed off as a review. It is an easy trap with a product that arrives with so good a story: seven years, a diamond, a famous studio or two. The story explains what the engineers were trying to do. It cannot tell you whether you will like the result.
 

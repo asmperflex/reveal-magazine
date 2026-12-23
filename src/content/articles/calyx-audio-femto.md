@@ -14,15 +14,15 @@ summary: "According to its designer, the Calyx Femto has no voice. Seungmok Yi s
 date: "2026-10-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$6,850"
+price: "$6,850 / US, 2013"
 priceUsd: 6850
 type: "Reference DAC"
 pros: ["Refined and resolving against cheaper rivals", "Preferred to a Berkeley Alpha by one listener"]
 cons: ["Volume control is better bypassed", "Sensitive to the power cord, by one account"]
 pull: "Measurement becomes less accurate at levels this low, so small differences between rival claims deserve caution."
-sources: [{"label": "High Fidelity (Poland)", "url": "https://www.highfidelity.pl/@main-354&lang=en"}, {"label": "SoundStage!", "url": "https://www.soundstagehifi.com/index.php?option=com_content&view=article&id=468:calyx-audio-femto-digital-to-analog-converter"}, {"label": "6moons", "url": "https://6moons.com/audioreviews/calyx4/1.html"}, {"label": "Head-Fi: calyx femto dac", "url": "https://www.head-fi.org/threads/calyx-femto-dac.612111/#_xfUid-2-1764628012"}, {"label": "What's Best Forum: calyx femto dac anyone tried one", "url": "https://www.whatsbestforum.com/threads/calyx-femto-dac-anyone-tried-one.8141/#post-162019"}, {"label": "Audiogon: da converters dac 2017 10 15 digital", "url": "https://www.audiogon.com/listings/da-converters-dac-2017-10-15-digital"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=49650&sid=7497c3b8b0e94f637d4e17fca8f85a83#p49650"}, {"label": "calyx.kr", "url": "https://www.calyx.kr/News/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6NTt9&bmode=view&idx=170007990&t=board&category="}, {"label": "on-mag.fr: calyx audio tout pour la musique numerique des dac usb les plus abordables aux", "url": "https://www.on-mag.fr/index.php/topaudio/actualites-news/11712-calyx-audio-tout-pour-la-musique-numerique-des-dac-usb-les-plus-abordables-aux-convertisseurs-high-end"}]
-image: {"src": "../../assets/photos/fade-calyx-audio-femto-1.webp", "alt": "Silver brushed aluminium, a dark glass window and the Femto name: the outside says very little, which is consistent with the brief.", "fit": "cover", "tone": "graphite", "credit": "singaporehifi.blogspot.com"}
-thumb: {"src": "../../assets/photos/fade-calyx-audio-femto-1.webp", "alt": "Silver brushed aluminium, a dark glass window and the Femto name: the outside says very little, which is consistent with the brief.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "SoundStage! Hi-Fi: Calyx Femto review, 2013", "url": "https://www.soundstagehifi.com/index.php?option=com_content&view=article&id=468:calyx-audio-femto-digital-to-analog-converter"}, {"label": "6moons: Calyx Femto review", "url": "https://6moons.com/audioreviews/calyx4/1.html"}, {"label": "High Fidelity (Poland): Calyx Femto review", "url": "https://www.highfidelity.pl/@main-354&lang=en"}, {"label": "Head-Fi: Calyx Femto DAC", "url": "https://www.head-fi.org/threads/calyx-femto-dac.612111/"}, {"label": "What's Best Forum: anyone tried the Femto?", "url": "https://www.whatsbestforum.com/threads/calyx-femto-dac-anyone-tried-one.8141/"}, {"label": "Audiogon: Femto listing", "url": "https://www.audiogon.com/listings/da-converters-dac-2017-10-15-digital"}, {"label": "Aktives Hören (Germany): Calyx Femto", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=49650"}, {"label": "On-mag (France): the Calyx range", "url": "https://www.on-mag.fr/index.php/topaudio/actualites-news/11712-calyx-audio-tout-pour-la-musique-numerique-des-dac-usb-les-plus-abordables-aux-convertisseurs-high-end"}]
+image: {"src": "../../assets/photos/fade-calyx-audio-femto-front.webp", "alt": "A silver Femto on a parquet floor, with the Calyx name cut into its lid and a dark glass window across the front", "fit": "cover", "tone": "graphite", "credit": "singaporehifi.blogspot.com"}
+thumb: {"src": "../../assets/photos/fade-calyx-audio-femto-front.webp", "alt": "A silver Femto on a parquet floor, with the Calyx name cut into its lid and a dark glass window across the front", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -56,9 +56,9 @@ Calyx's separation figures are correspondingly large: 144dB at 1kHz and 126dB at
 
 Power is generated on board. The supply has its own metal shield inside the chassis, with separate transformers for the digital and analogue sections. Digital circuitry is electrically busy and the analogue stage is sensitive, so each gets its own source. The shield addresses the other difficulty of an internal supply, which is that it lives next door to everything else.
 
-![Lid off: two labelled transformers, a green power board with its capacitors, heatsinks, ribbon cables and a silver shield plate. Much of the engineering here has nothing to do with femtoseconds.](../../assets/photos/fade-calyx-audio-femto-2.webp)
+![Lid off: two transformers and a green power board above, a long black circuit board below](../../assets/photos/fade-calyx-audio-femto-inside.webp)
 
-*Lid off: two labelled transformers, a green power board with its capacitors, heatsinks, ribbon cables and a silver shield plate. Much of the engineering here has nothing to do with femtoseconds. Photo: head-fi.org.*
+*Lid off: the supply at the top, the converter board along the bottom. Photo: head-fi.org.*
 
 <!-- cut -->
 
@@ -88,7 +88,7 @@ The harsher notes are fewer. One passing comment, relayed second-hand, was "too 
 
 Can the engineering explain this? Only in part. A design aimed at minimum noise, distortion and timing error has no stated intention of adding warmth, and a listener accustomed to a richer source may hear the absence as dryness. The conversion chips, the output stage or the partnering equipment could equally be responsible. "Unvoiced" describes what the designer set out to do. It cannot dictate what a listener hears.
 
-One further variable is under the owner's control. The Femto offers three selectable digital filters, given by one source as 50kHz, 60kHz and 70kHz, so it has at least three settings in which to be judged. 6moons noted that the owner's manual did not explain them. Try all three with level and source unchanged, and write down which you chose. The manual will not do it for you.
+One further variable is under the owner's control. The Femto offers three selectable digital filters, given by one source as 50kHz, 60kHz and 70kHz, so it has at least three settings in which to be judged. 6moons noted that the owner's manual did not explain them. SoundStage! Hi-Fi's reviewer preferred the first, which is the default; the second made cymbals on poor recordings a little splashier, and the third left voices slightly compressed. Try all three with level and source unchanged, and write down which you chose. The manual will not do it for you.
 
 Owners and auditioners have added their own verdicts, each with a sample size of one. A user of Bryston's BDP-1 digital player found the Femto a significant upgrade over the same company's BDA-1. A listener who heard it and the Berkeley Alpha DAC Series 2 through Boulder preamplification and power preferred the Femto. Somebody's brother, in London, traded in a dCS Debussy for one and claimed significantly superior performance. Somebody else reported better sound with a LessLoss DFPC Signature power cord. One brother and one power cord do not make a trend.
 
