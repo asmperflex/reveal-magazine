@@ -10,23 +10,27 @@ tier: "high"
 category: "digital"
 product: "Granite Audio Model 657 CD Player"
 dek: "A valve CD player whose owners keep talking about its transistor output."
-summary: "Begin with the disc, an ordinary Red Book compact disc of the sort that accumulates in alphabetical order until somebody borrows one. Follow what comes off it."
+summary: "The Granite 657 offers a valve output and a solid-state one from the same disc. It cost $2,900 in 2002, it is rare today, and owners disagree over which way the music should leave."
 date: "2026-09-15"
 updated: "2026-12-23"
 readMinutes: 9
-type: "CD Player"
+price: "$2,900 / US, 2002"
+priceUsd: 2900
+type: "CD player with valve and solid-state outputs"
+specs: [["Outputs", "Valve, variable; solid state, fixed"], ["Digital outputs", "Coaxial and optical"], ["Volume", "Manual, at the rear"], ["Controls", "Remote handset only"]]
+specSource: "Figures from owner reviews. For official information, consult Granite Audio."
 pros: ["Two outputs, valve and solid state", "Relaxed, detailed midrange"]
 cons: ["Rare on the used market", "Solid-state output needs a volume control or preamplifier"]
 pull: "A player may supply pitch and rhythm perfectly well while giving rather less of either."
-sources: [{"label": "Audiogon: granite audio model 657 tube cd player", "url": "http://forum.audiogonstaging.com/discussions/granite-audio-model-657-tube-cd-player/post?postid=196440#196440"}]
-image: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative interlude, not a likeness of the Model 657", "fit": "cover", "tone": "graphite", "credit": "maker"}
-thumb: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative interlude, not a likeness of the Model 657", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: Granite Audio Model 657 tube CD player", "url": "https://forum.audiogon.com/posts/196440"}, {"label": "Audio Asylum: owner review, May 2002", "url": "https://www.audioasylum.com/reviews/CD-Player-Recorder/Granite-Audio/657-Tube-CD-Player/digital/44685.html"}, {"label": "Audio Asylum: owner review, June 2002", "url": "https://www.audioasylum.com/reviews/CD-Player-Recorder/Granite-Audio/657-Tube-CD-Player/digital/45687.html"}, {"label": "Audiogon: used Granite 657 listing", "url": "https://www.audiogon.com/listings/granite-audio-657-cdp"}, {"label": "Audiogon: review of the Granite 650", "url": "https://forum.audiogon.com/discussions/review-granite-audio-650-cd-player"}]
+image: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative background. No photo of the Model 657 was available.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
+thumb: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative background. No photo of the Model 657 was available.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 Begin with the disc, an ordinary Red Book compact disc of the sort that accumulates in alphabetical order until somebody borrows one. Follow what comes off it. It leaves the spinning polycarbonate as a stream of numbers, is turned, as it must be if anyone is to hear it, from arithmetic into a voltage, and sets off towards the rear panel of the Granite Audio Model 657. A listener who has bought a tube CD player might reasonably expect it to proceed through the tubes and out into the room with no further business to discuss. Instead the road divides. One way leads to a variable output with a tube stage behind it, the other to a fixed output that is solid-state, and each has an equally good claim to be the way out.
 
-We shall leave it there for a moment.
+The player had a suggested price of $2,900 in 2002, and it was aimed at the owner of a large CD collection who wanted a richer sound from it. We shall leave the signal at the fork for a moment.
 
 Some owners have not. Where their accounts name a door, it is the solid-state one.
 
@@ -50,7 +54,7 @@ For now, the practical point is that the 657 gives its owner two output stages t
 
 One owner has taken the matter about as far from the advertised tube stage as the rear panel permits. The solid-state fixed output runs into a pair of variable attenuators, and those run straight into AtmaSphere monoblocks. The player's own variable output, which would seem to have been provided for very nearly this sort of occasion, is left to its thoughts.
 
-The route has its logic. A fixed output followed by attenuators separates two jobs, leaving the player to drive and the attenuators to set the level, and it allows the choice of the solid-state stage without giving up control of the volume. It also places a certain responsibility on the match between player, attenuators and amplifier inputs. Granite's output level and impedance are not among the figures we can supply, so anyone planning to copy the recipe should ask for both before buying the attenuators. If the result then sounds thin or short of drive, suspect the interface before the disc.
+The route has its logic. A fixed output followed by attenuators separates two jobs, leaving the player to drive and the attenuators to set the level, and it allows the choice of the solid-state stage without giving up control of the volume. It also places a certain responsibility on the match between player, attenuators and amplifier inputs. Granite's output level and impedance are not among the figures we could find, so anyone planning to copy the recipe should ask for both before buying the attenuators. If the result then sounds thin or short of drive, suspect the interface before the disc.
 
 A second owner's arrangement is more domestic. Here the 657 feeds an Audio Aero Prima Integrated amplifier, which drives Soliloquy 6.2i loudspeakers. The speaker cables are Kimber flat biwires, the power cord is a Michael Wolffe Source, and the interconnects are Z Squared alloy.
 
@@ -58,7 +62,7 @@ The list is useful chiefly as a description of a working household. It shows the
 
 The tubes themselves have not been neglected. One owner, after a first year with the player, replaced them with RAM super low noise types and reported a significant improvement. A year is long enough to know a component's habits well, which counts in favour of the report. Selected low-noise valves would be expected to do their most obvious work on hiss and on the quiet ends of notes, where a decaying cymbal or a room's reverberation has to compete with whatever the electronics are murmuring underneath. That is an expectation, and the owner's verdict was a broader one: the player got markedly better.
 
-It does suggest that the tube side of the house repays attention. Some owners may leave by the side gate, but at least one has been busy improving the front entrance. Anyone buying a used example should ask which tubes are fitted and how long they have been in service, since two players with the same badge may no longer be offering quite the same thing.
+It does suggest that the tube side of the house repays attention. Some owners may leave by the side gate, but at least one has been busy improving the front entrance. Sovtek valves were fitted at the factory, with a set of military-stock Philips spares in the box for one owner. Anyone buying a used example should ask which tubes are fitted and how long they have been in service, since two players with the same badge may no longer be offering quite the same thing.
 
 ## Grade A Company
 
@@ -74,7 +78,7 @@ The two qualifications carry the interest. Additional detail is easy to obtain i
 
 Elsewhere the field is left open. One owner ranks the Audio Aero Capitole, the Electrocompaniet and a high-drawer YBA among the top CD players, while having made no direct comparison between the Capitole and the Granite. It would be very easy to reason that because the Granite was preferred to one Audio Aero and to the Electrocompaniet, it must therefore stand in some settled relation to the Capitole. Hi-fi does not work by transitive arithmetic, and the Prima and the Capitole are different machines.
 
-The last obstacle is the plainest. One owner notes that a used Granite 657 is very difficult to find, since examples rarely appear on Audiogon. Scarcity can mean that owners are attached to their players, or that there were never many to let go. Either way, the would-be buyer may spend a long time refreshing a page. When one does surface, the questions to ask are about the tubes, the working condition of both outputs and the health of the disc drive, preferably before enthusiasm has done the negotiating.
+The last obstacle is the plainest. One owner notes that a used Granite 657 is very difficult to find, since examples rarely appear on Audiogon. Scarcity can mean that owners are attached to their players, or that there were never many to let go. Either way, the would-be buyer may spend a long time refreshing a page. One example did appear there at $650. The badge can confuse matters, since some rear panels read CDP 650. The remote handset must be with it as well, because the front panel has no buttons. When one does surface, the questions to ask are about the tubes, the working condition of both outputs and the health of the disc drive, preferably before enthusiasm has done the negotiating.
 
 ## What the Samsung Heard
 
@@ -88,7 +92,7 @@ But on some SACD material, and this album was the example, the higher-resolution
 
 It is worth picturing what those two words cover. The body is the large wooden box, the resonance that tells you the instrument is taller than the man playing it. The strings are the other end of the event: the finger's contact, the pluck, and the slight growl that gives each note its beginning and lets you follow one to the next. A player may supply pitch and rhythm perfectly well while giving rather less of either. According to this one comparison, the Samsung, playing the SACD, supplied more of both.
 
-Two cautions are in order. This was a contest between formats as much as between machines, since the SACD and the CD of an album may differ in ways that neither player is responsible for. And one album does not settle a library. Neither point rescues the slogan entirely. "SACD sound quality" is a specific thing to offer, and here was an owner, well disposed towards the 657, who put it next to SACD and heard a difference in the disc format's favour.
+Two cautions are in order. This was a contest between formats as much as between machines, since the SACD and the CD of an album may differ in ways that neither player is responsible for. And one album does not settle a library. Nor was the owner's verdict universal: another, reviewing the player in 2002, preferred its CDs to SACD on a Sony SCD-9000ES, which was a far more ambitious machine than the Samsung. Some readers wondered aloud at the time whether the early enthusiasm was disinterested. None of this rescues the slogan entirely. "SACD sound quality" is a specific thing to offer, and here was an owner, well disposed towards the 657, who put it next to SACD and heard a difference in the disc format's favour.
 
 It is a curious place for the shortfall to appear, given that the same model was preferred to the EMC-1 partly for its low frequencies, and to the Prima MKII partly for bass that was plentiful and did not boom. The findings need not quarrel. Having more weight than another CD player is one achievement; matching what an SACD reveals about the texture of a double bass is a different one.
 

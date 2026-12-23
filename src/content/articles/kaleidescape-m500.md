@@ -10,23 +10,25 @@ tier: "high"
 category: "digital"
 product: "Kaleidescape M500"
 dek: "A film library at the press of a button, provided the disc stays in the machine."
-summary: "Copy a Blu-ray to a Kaleidescape server, bit for bit, and you might suppose that the disc has finished its work. It has not."
+summary: "The Kaleidescape M500 copies Blu-rays to a server bit for bit, then asks to see the disc each time one is played. The library it opens is superb, and the condition attached to it is a strange one."
 date: "2026-09-20"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$3,995"
+price: "$3,995 / US; £2,995 in the UK"
 priceUsd: 3995
-type: "Network Streamer"
+type: "Blu-ray player and server client"
+specs: [["Role", "Imports discs, plays from a server"], ["Lossless audio", "Passed on as a bitstream"], ["HDMI", "Version 1.3"], ["Network", "Ethernet, 100/1000 Mbit/s"], ["Draw", "36 W typical, 27 W standby"], ["Size", "44.5 × 4.3 × 35.0 cm, 4.6 kg"]]
+specSource: "Figures from Kaleidescape. For official information, consult Kaleidescape."
 pros: ["Whole collection within reach", "Discs are copied bit for bit"]
 cons: ["Blu-ray discs must remain loaded", "Older processors may miss the lossless formats"]
 pull: "Any archivist knows the difference: an object that cannot be found is held in name only."
-sources: [{"label": "kaleidescape.com: Kaleidescape M500 Player", "url": "http://www.kaleidescape.com/wp-content/uploads/Kaleidescape-M500-Player.pdf"}, {"label": "kaleidescape.com: What are the M Class players", "url": "https://www.kaleidescape.com/support/article/What-are-the-M-Class-players"}, {"label": "kaleidescape.com: disc based product line", "url": "https://www.kaleidescape.com/disc-based-product-line/"}, {"label": "Audiogon: kaleidescape m500 blu ray dvd universal players", "url": "https://www.audiogon.com/listings/lis9e587-kaleidescape-m500-blu-ray-dvd-universal-players"}, {"label": "What's Best Forum: boulder amp from hell", "url": "https://www.whatsbestforum.com/threads/boulder-amp-from-hell.2493/page-11#post-496016"}, {"label": "Audiogon: kaleidescape k player m500 bluray blu ray dvd universal players", "url": "https://www.audiogon.com/listings/lis9g757-kaleidescape-k-player-m500-bluray-blu-ray-dvd-universal-players"}, {"label": "kaleidescape.co.uk: Kaleidescape M500 Player", "url": "http://www.kaleidescape.co.uk/files/datasheets/Kaleidescape-M500-Player.pdf"}, {"label": "soundandvision.com: kaleidescape m class blu ray server system", "url": "https://www.soundandvision.com/content/kaleidescape-m-class-blu-ray-server-system?qt-related_posts=2#qt-related_posts"}]
-image: {"src": "../../assets/photos/fade-kaleidescape-m500-1.webp", "alt": "The custodian's face: a silver fascia with its left panel left blank, blue-lit buttons and logo, a black lower band and a blue power button.", "fit": "cover", "tone": "graphite", "credit": "tweak.co.za"}
-thumb: {"src": "../../assets/photos/fade-kaleidescape-m500-1.webp", "alt": "The custodian's face: a silver fascia with its left panel left blank, blue-lit buttons and logo, a black lower band and a blue power button.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Kaleidescape: M500 data sheet", "url": "http://www.kaleidescape.com/wp-content/uploads/Kaleidescape-M500-Player.pdf"}, {"label": "Kaleidescape: what are the M-Class players?", "url": "https://www.kaleidescape.com/support/article/What-are-the-M-Class-players"}, {"label": "Kaleidescape: disc-based product line", "url": "https://www.kaleidescape.com/disc-based-product-line/"}, {"label": "Audiogon: used M500 listing", "url": "https://www.audiogon.com/listings/lis9e587-kaleidescape-m500-blu-ray-dvd-universal-players"}, {"label": "What’s Best Forum: system thread mentioning the M500", "url": "https://www.whatsbestforum.com/threads/boulder-amp-from-hell.2493/page-11#post-496016"}, {"label": "Audiogon: second used M500 listing", "url": "https://www.audiogon.com/listings/lis9g757-kaleidescape-k-player-m500-bluray-blu-ray-dvd-universal-players"}, {"label": "Kaleidescape UK: M500 data sheet", "url": "http://www.kaleidescape.co.uk/files/datasheets/Kaleidescape-M500-Player.pdf"}, {"label": "Sound & Vision: Kaleidescape M-Class Blu-ray server system", "url": "https://www.soundandvision.com/content/kaleidescape-m-class-blu-ray-server-system?qt-related_posts=2#qt-related_posts"}]
+image: {"src": "../../assets/photos/cut-kaleidescape-m500-m300.webp", "alt": "A Kaleidescape M500 with the smaller M300 player resting on top", "fit": "contain", "tone": "studio", "credit": "tweak.co.za"}
+thumb: {"src": "../../assets/photos/cut-kaleidescape-m500-m300.webp", "alt": "A Kaleidescape M500 with the smaller M300 player resting on top", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-Copy a Blu-ray to a Kaleidescape server, bit for bit, and you might suppose that the disc has finished its work. It has not. When the owner of a Kaleidescape M500 calls up that copy, the system wants to know that the original is still in the house, and it accepts only one form of proof: the disc itself, sitting in an M500 or in the accessory built to hold discs for this purpose.
+Copy a Blu-ray to a Kaleidescape server, bit for bit, and you might suppose that the disc has finished its work. It has not. When the owner of a Kaleidescape M500 calls up that copy, the system wants to know that the original is still in the house, and it accepts only one form of proof: the disc itself, sitting in an M500 or in the accessory built to hold discs for this purpose. The player cost $3,995, or about $14,000 with a server, and was meant for a house with several screens and a wall of films.
 
 Literate societies have always kept certain objects without using them. A deed lies folded in a drawer, unread since the afternoon it was signed; a deposit slip is retained against the day when a bank's memory and one's own disagree. The optical disc was made for livelier employment, to be spun and read and read again. In a house where its contents already live on a server, though, it survives chiefly as the thing one produces when asked by what right those contents are held.
 
@@ -60,9 +62,9 @@ Yet the catalogue has its favourites. Compact discs may be imported, but the rev
 
 Every archive must decide what it will interpret and what it will merely forward, and the M500 draws that line through the middle of the modern soundtrack. Dolby Digital and DTS it decodes itself, to 5.1 channels of PCM at 48kHz. Dolby TrueHD, DTS-HD Master Audio and Dolby Atmos it passes along as a bitstream, on the assumption that something further down the chain will know what to do with them. The coaxial and optical digital outputs are narrower still, being limited to core DTS or PCM, and the analogue RCA pair is stereo.
 
-![The terms in metal: HDMI, component, S-Video, RCA audio and optical connections, with Ethernet, USB, serial and infrared input beside the AC inlet.](../../assets/photos/fade-kaleidescape-m500-2.webp)
+![Rear panel of the M500 with HDMI, component, audio, Ethernet, USB and control sockets](../../assets/photos/cut-kaleidescape-m500-rear.webp)
 
-*The terms in metal: HDMI, component, S-Video, RCA audio and optical connections, with Ethernet, USB, serial and infrared input beside the AC inlet. Photo: tweak.co.za.*
+*The back of the M500, from HDMI to the control sockets an installer needs. Photo: tweak.co.za.*
 
 For an owner whose processor or receiver decodes the lossless formats, the arrangement costs little. The soundtrack arrives still encoded at a device equipped to open it, and from there the character of what is heard rests with that device's converters and channel processing, not with the player.
 
@@ -80,9 +82,9 @@ The physical terms are modest. The chassis occupies a single rack unit, measures
 
 On the length of the warranty the official sources disagree, one giving two years and another three, both extendable. The buyer should have the applicable figure in writing.
 
-![Angled for inspection: the white front panel and black top cover, with the Kaleidescape logo, blue-lit front and round power button at right.](../../assets/photos/fade-kaleidescape-m500-3.webp)
+![The slim M500 front panel with its disc slot, blue-lit buttons and logo](../../assets/photos/cut-kaleidescape-m500-front.webp)
 
-*Angled for inspection: the white front panel and black top cover, with the Kaleidescape logo, blue-lit front and round power button at right. Photo: Kaleidescape.*
+*One rack unit high: the M500 from the front. Photo: Kaleidescape.*
 
 The reviewer assessed the M500 in the company it was designed to keep, joined through a small router to a Kaleidescape 1U Server fitted with four 2TB drives. There the system's performance drew praise, along with the observation that the player could also serve as a Blu-ray machine in its own right so long as a server was connected. That last condition deserves underlining. One second-hand listing states flatly that the unit requires other Kaleidescape equipment to function. Anyone tempted by a used example, perhaps one offered without box or remote, is acquiring one department of an institution and should ask where the rest is to come from.
 

@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Audio Concepts Sapphire III"
 dek: "A small monitor that rewards one listener at a time."
-summary: "Slide down in the chair and the Sapphire III can take a slice out of the singer. The chest is still there and so are the consonants, but between them the voice has thinned, as though one plank had been lifted from a floor."
+summary: "ACI sold the Sapphire III direct, with a first-order crossover that images beautifully from one height and takes a slice out of the voice from another. Set the chair first, then judge it."
 date: "2026-09-17"
 updated: "2026-12-23"
 readMinutes: 9
 price: "$1,899 / pair, 1998"
 priceUsd: 1899
-type: "Bookshelf Speaker"
+type: "Two-way standmount"
+specs: [["Woofer", "7-inch Focal, Kevlar sandwich"], ["Tweeter", "1-inch Scan-Speak dome"], ["Sensitivity", "90 dB"], ["Response", "64 Hz – 20 kHz"], ["Impedance", "6 Ω"], ["Size", "16 × 10 × 10 inches, 28 lb"]]
+specSource: "Figures from ACI’s literature and owners. For official information, consult Audio Concepts."
 pros: ["Precise image from the right seat", "Warm and spacious beside a Joseph Audio rival"]
 cons: ["One good seat", "Used pairs are hard to find"]
 pull: "Seated correctly and given adequate power, the listener collects on the bargain."
-sources: [{"label": "Audiogon: best speaker small large for belcanto 40", "url": "https://forum.audiogon.com/discussions/best-speaker-small-large-for-belcanto-40"}, {"label": "AudioKarma: my personal speaker history 1970 2010", "url": "https://audiokarma.org/forums/threads/my-personal-speaker-history-1970-2010.321519/#post-3988992"}, {"label": "Audiogon: what is the one test track that tells you almost everything about a sys", "url": "https://forum.audiogon.com/discussions/what-is-the-one-test-track-that-tells-you-almost-everything-about-a-sys/post?postid=2892665#2892665"}, {"label": "AudioKarma: list the top 3 best sounding speakers you have ever owned", "url": "https://audiokarma.org/forums/threads/list-the-top-3-best-sounding-speakers-you-have-ever-owned.224310/page-61#post-13933965"}, {"label": "hifiengine.com: sapphire iii.shtml", "url": "https://www.hifiengine.com/manual_library/audio-concepts/sapphire-iii.shtml"}, {"label": "Audio Asylum", "url": "https://www.audioasylum.com/cgi/t.mpl?f=General&m=105281"}]
-image: {"src": "../../assets/photos/fade-audio-concepts-sapphire-iii-1.webp", "alt": "Black grilles, dark wood-finish side panels and a low-set ACI badge: the Sapphire III as a pair", "fit": "cover", "tone": "graphite", "credit": "electriccityrepair.com"}
-thumb: {"src": "../../assets/photos/fade-audio-concepts-sapphire-iii-1.webp", "alt": "Black grilles, dark wood-finish side panels and a low-set ACI badge: the Sapphire III as a pair", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: speakers for a Bel Canto amplifier", "url": "https://forum.audiogon.com/discussions/best-speaker-small-large-for-belcanto-40"}, {"label": "AudioKarma: a personal speaker history, 1970–2010", "url": "https://audiokarma.org/forums/threads/my-personal-speaker-history-1970-2010.321519/#post-3988992"}, {"label": "Audiogon: one test track that tells almost everything", "url": "https://forum.audiogon.com/discussions/what-is-the-one-test-track-that-tells-you-almost-everything-about-a-sys/post?postid=2892665#2892665"}, {"label": "AudioKarma: the best-sounding speakers owned", "url": "https://audiokarma.org/forums/threads/list-the-top-3-best-sounding-speakers-you-have-ever-owned.224310/page-61#post-13933965"}, {"label": "HiFi Engine: Audio Concepts Sapphire III", "url": "https://www.hifiengine.com/manual_library/audio-concepts/sapphire-iii.shtml"}, {"label": "Audio Asylum: Sapphire III discussion", "url": "https://www.audioasylum.com/cgi/t.mpl?f=General&m=105281"}]
+image: {"src": "../../assets/photos/cut-aci-sapphire-iii-grilles.webp", "alt": "A pair of ACI Sapphire III speakers with black grilles and dark wood sides", "fit": "contain", "tone": "studio", "credit": "electriccityrepair.com"}
+thumb: {"src": "../../assets/photos/cut-aci-sapphire-iii-grilles.webp", "alt": "A pair of ACI Sapphire III speakers with black grilles and dark wood sides", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
-Slide down in the chair and the Sapphire III can take a slice out of the singer. The chest is still there and so are the consonants, but between them the voice has thinned, as though one plank had been lifted from a floor. Piano notes that should climb evenly lose weight for a few steps and then recover it. Turning up the volume makes everything louder and leaves the gap where it was. The recording is sound, the amplifier is behaving, and both channels are correctly wired. The fault lies in the angle between the loudspeaker and the ear.
+Slide down in the chair and the Sapphire III can take a slice out of the singer. The chest is still there and so are the consonants, but between them the voice has thinned, as though one plank had been lifted from a floor. Piano notes that should climb evenly lose weight for a few steps and then recover it. Turning up the volume makes everything louder and leaves the gap where it was. The recording is sound, the amplifier is behaving, and both channels are correctly wired. The fault lies in the angle between the loudspeaker and the ear. At $1,899 a pair in 1998, and less a few years later, this was a speaker for one careful listener and one fixed chair.
 
 Put the ear back on the woofer's axis, by seat height or by speaker tilt, and the missing band should fill in. Nothing has been exchanged or repaired. The cause is the first-order crossover in this compact two-way, which the American firm Audio Concepts, or ACI, sold factory-direct around the turn of the century. The network that opens the hole off-axis is also central to what the speaker offers on it: phase coherence and a large, three-dimensional stage. ACI accepted a demanding geometry to get them.
 
@@ -56,9 +58,9 @@ These remarks sit plausibly beside the topology, where a small change of vertica
 
 Two owners report happier results. One, driving the pair with a Conrad-Johnson CAV 50, hears no brightness after a thirty-minute warm-up and describes sound that seems to come from all around the room. Another reports excellent results from an Audio Refinement Complete integrated amplifier with Kimber cable. Both accounts belong to particular systems, and neither cancels the sibilance heard elsewhere. They do suggest that the treble complaint depends on circumstances, which is reason enough to try difficult female vocals through one's own amplifier before settling the matter.
 
-![Grilles removed: the tweeter sits above a light yellow woofer cone, with wood side panels framing the black textured cabinets](../../assets/photos/fade-audio-concepts-sapphire-iii-2.webp)
+![The Sapphire III without grilles, a dome tweeter above a pale yellow woofer cone](../../assets/photos/cut-aci-sapphire-iii-open.webp)
 
-*Grilles removed: the tweeter sits above a light yellow woofer cone, with wood side panels framing the black textured cabinets. Photo: electriccityrepair.com.*
+*Without grilles: the damped soft dome above the Kevlar sandwich cone. Photo: electriccityrepair.com.*
 
 The enclosure measures 16 by 10 by 10 inches, and each speaker weighs 28 pounds. The box is built from three-quarter-inch high-density Willamette MDF, extensively braced and treated with two coats of a damping compound that ACI called Acoustical Magic. The name is more excitable than the purpose. Braces shorten unsupported spans and push panel resonances upward, while damping converts some of the remaining vibration into heat. The aim is to keep the walls from adding a late, quiet voice of their own.
 

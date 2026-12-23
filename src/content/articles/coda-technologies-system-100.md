@@ -9,28 +9,30 @@ next: "price"
 tier: "high"
 category: "amplification"
 product: "Coda Technologies System 100"
-dek: "Separation does not make the output section any quieter; it asks only that the noise be made somewhere else."
-summary: "The connectors on the cables that join the two halves of a Coda System 100 are XLRs, and they are misleading. Anyone who knows the plug will expect a balanced link."
+dek: "A Class A power amplifier in two boxes, so that the strong half cannot disturb the weak one."
+summary: "Coda gave the voltage stage of the System 100 one chassis and the output stage another. A 1993 review found low distortion, a very low output impedance and rectifiers that ran too hot."
 date: "2026-09-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$6,500"
+price: "$6,500 / US, 1993"
 priceUsd: 6500
-type: "Power Amplifier"
+type: "Two-chassis stereo amplifier"
+specs: [["Power", "100 W per channel, Class A, 8 Ω"], ["Bridged", "400 W into 8 Ω"], ["Output devices", "58 transistors per channel"], ["Gain", "26.5 dB"], ["Response", "DC – 100 kHz (−3 dB)"], ["Weight", "31.8 kg"]]
+specSource: "Figures from Audio magazine, March 1993. For official information, consult Coda."
 pros: ["Low output impedance, so consistent with any loudspeaker", "Separate supply keeps noise away"]
 cons: ["Rectifiers run too hot, one review found", "Draws a great deal at idle"]
 pull: "An amplifier that idles this generously deserves a sound outlet and open air around it."
-sources: [{"label": "Audiogon: coda sensibly priced reference performance amplifiers solid state", "url": "https://www.audiogon.com/listings/lisbidda-coda-sensibly-priced-reference-performance-amplifiers-solid-state"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/630?by_user=lcat#14476"}, {"label": "fleamarket.naver.com: market products", "url": "https://fleamarket.naver.com/market-products/01M62HPNDP380MVM3KGGMY763C"}, {"label": "Audiogon: coda equipment", "url": "http://forum.audiogonstaging.com/discussions/coda-equipment/post?postid=493908#493908"}]
-image: {"src": "../../assets/photos/fade-coda-technologies-system-100-1.webp", "alt": "A relative from the wider Coda Technologies range, not the System 100.", "fit": "cover", "tone": "graphite", "credit": "destinationhifi.com"}
-thumb: {"src": "../../assets/photos/fade-coda-technologies-system-100-1.webp", "alt": "A relative from the wider Coda Technologies range, not the System 100.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: Coda amplifiers listing", "url": "https://www.audiogon.com/listings/lisbidda-coda-sensibly-priced-reference-performance-amplifiers-solid-state"}, {"label": "Audiogon: Coda equipment", "url": "http://forum.audiogonstaging.com/discussions/coda-equipment/post?postid=493908#493908"}, {"label": "Audio magazine: Coda System 100 review (March 1993)", "url": "https://gammaelectronics.xyz/audio_03-1993_coda.html"}]
+image: {"src": "../../assets/photos/cut-coda-relative.webp", "alt": "A later Coda power amplifier from the S5 series, with a plain brushed front panel", "fit": "contain", "tone": "studio", "credit": "destinationhifi.com"}
+thumb: {"src": "../../assets/photos/cut-coda-relative.webp", "alt": "A later Coda power amplifier from the S5 series, with a plain brushed front panel", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
-The connectors on the cables that join the two halves of a Coda System 100 are XLRs, and they are misleading. Anyone who knows the plug will expect a balanced link. What passes through is an unbalanced audio signal, accompanied by a DC voltage that switches the amplifier between standby and operation. Mistake that cable for an ordinary one and you have misunderstood the amplifier, because the cable is where its central idea is put to the test.
+The connectors on the cables that join the two halves of a Coda System 100 are XLRs, and they are misleading. Anyone who knows the plug will expect a balanced link. The amplifier cost $6,500 in 1993 and was aimed at the owner of difficult loudspeakers who wanted Class A without giving up current. What passes through is an unbalanced audio signal, accompanied by a DC voltage that switches the amplifier between standby and operation. Mistake that cable for an ordinary one and you have misunderstood the amplifier, because the cable is where its central idea is put to the test.
 
 The idea concerns a boundary. On a schematic, one can draw a line between the stage that makes a signal larger and the stage that gives it the strength to move a load. In metal the line is less obliging. The two usually share an enclosure, a supply, a ground and a good deal of warm air, though one handles small, easily disturbed quantities and the other large, disturbing ones. Put a wall between them and the first is protected from the second. But whatever the wall divides must be joined again, and the joint becomes part of the amplifier.
 
-Coda Technologies built the wall. The System 100, a stereo power amplifier introduced in the early 1990s, places its input and voltage amplification in a unit called the 100v, and its output stages and power supply in another called the 100i. Two-conductor shielded cables run between them. The character of the design lies as much in that narrow passage as in either room.
+Coda Technologies, founded by former Threshold engineers, built the wall. The System 100, a stereo power amplifier introduced in the early 1990s, places its input and voltage amplification in a unit called the 100v, and its output stages and power supply in another called the 100i. Two-conductor shielded cables run between them. The character of the design lies as much in that narrow passage as in either room.
 
 ## The Wall
 
@@ -40,7 +42,7 @@ Distance is an old remedy. A magnetic field weakens away from its source, and a 
 
 Both chassis are built from machined aluminium plates bolted together. There is nothing mysterious in this. Plates give flat surfaces for mounting, and aluminium carries heat well and is not ferromagnetic. The metalwork is there to hold two kinds of work apart, and to hold each of them firmly.
 
-The arrangement also had a price in the ordinary sense: approximately $6,500 at its American launch. Two chassis mean two sets of panels, extra connectors and cables, and a second object for which the owner must find a place. The complete system weighs about 31.8 kg. A buyer in the early 1990s was being asked to pay for an idea about layout, and then to live with its furniture. That is fair enough, provided the idea is carried through to the circuit.
+The arrangement also had a price in the ordinary sense: approximately $6,500 at its American launch. Two chassis mean two sets of panels, extra connectors and cables, and a second object for which the owner must find a place. A further 100i could be added for $4,350. The complete system weighs about 31.8 kg. A buyer in the early 1990s was being asked to pay for an idea about layout, and then to live with its furniture. That is fair enough, provided the idea is carried through to the circuit.
 
 ## The Corridor
 

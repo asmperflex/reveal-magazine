@@ -10,21 +10,24 @@ tier: "high"
 category: "amplification"
 product: "Sherwood S-7900A"
 dek: "A receiver that left the way open for whoever would one day have to repair it."
-summary: "Take off the covers. Top and bottom together weigh about 5 kg, by one owner's account, and that is before any circuit comes into view."
+summary: "The S-7900A was the top of Sherwood’s American range in the 1970s: 60 watts a side, a fine tuner and circuit boards that can be reached from both sides. Half a century on, that last feature is the one that counts."
 date: "2026-09-17"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Stereo Receiver"
+price: "$400–500 class / US, 1974"
+type: "Stereo AM/FM receiver"
+specs: [["Power", "60 W per channel into 8 Ω"], ["Distortion", "0.1%, maker’s figure"], ["Output", "Direct-coupled Darlingtons"], ["Tuner", "Four-gang, FET front end"], ["Extras", "Dynaquad matrix, second tape loop"]]
+specSource: "Figures from Sherwood’s period literature. For official information, consult Sherwood."
 pros: ["Built to be repaired", "Excellent tuner, by one account"]
 cons: ["Hum and failed capacitors are common", "One owner saw flames from the vents"]
 pull: "One owner also cites an advertised 270 watts of dynamic power."
-sources: [{"label": "AudioKarma: sherwood receivers", "url": "https://audiokarma.org/forums/threads/sherwood-receivers.862232/page-2"}, {"label": "Steve Hoffman Music Forums: vintage receiver limiting modern cd player", "url": "https://forums.stevehoffman.tv/threads/vintage-receiver-limiting-modern-cd-player.809957/"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?tags/sherwood/"}, {"label": "AudioKarma", "url": "https://audiokarma.org/forums/threads/a-sherwood-s-7900a.722198/#post-9738194"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/sherwood/s-7900a/"}, {"label": "kijiji.ca: sherwood s 7900a receiver 1974 vintage top of the line made usa", "url": "https://www.kijiji.ca/v-systeme-de-son/city-of-toronto/sherwood-s-7900a-receiver-1974-vintage-top-of-the-line-made-usa/1735783387"}]
-image: {"src": "../../assets/photos/fade-sherwood-s-7900a-1.webp", "alt": "The working face and its lid: a slotted black top cover, brushed silver front, blue-lit dial window and the power cord trailing from the rear.", "fit": "cover", "tone": "graphite", "credit": "vintagetechnologyarchive.com"}
-thumb: {"src": "../../assets/photos/fade-sherwood-s-7900a-1.webp", "alt": "The working face and its lid: a slotted black top cover, brushed silver front, blue-lit dial window and the power cord trailing from the rear.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: Sherwood receivers", "url": "https://audiokarma.org/forums/threads/sherwood-receivers.862232/page-2"}, {"label": "Steve Hoffman Music Forums: vintage receiver with a modern CD player", "url": "https://forums.stevehoffman.tv/threads/vintage-receiver-limiting-modern-cd-player.809957/"}, {"label": "AudioKarma: a Sherwood S-7900A", "url": "https://audiokarma.org/forums/threads/a-sherwood-s-7900a.722198/#post-9738194"}, {"label": "Vintage Technology Archive: Sherwood S-7900A", "url": "https://vintagetechnologyarchive.com/audio/sherwood/s-7900a/"}, {"label": "Kijiji (Toronto): S-7900A listing", "url": "https://www.kijiji.ca/v-systeme-de-son/city-of-toronto/sherwood-s-7900a-receiver-1974-vintage-top-of-the-line-made-usa/1735783387"}, {"label": "HiFi-Wiki (Germany): Sherwood S-7900 A", "url": "https://hifi-wiki.com/index.php/Sherwood_S-7900_A"}]
+image: {"src": "../../assets/photos/fade-sherwood-s-7900a-front.webp", "alt": "The Sherwood S-7900A with its silver front, black dial and blue tuning meter", "fit": "cover", "tone": "graphite", "credit": "philcoradio.com"}
+thumb: {"src": "../../assets/photos/fade-sherwood-s-7900a-front.webp", "alt": "The Sherwood S-7900A with its silver front, black dial and blue tuning meter", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
-Take off the covers. Top and bottom together weigh about 5 kg, by one owner's account, and that is before any circuit comes into view. Set the metal down somewhere it will not be kicked, keep the screws in a dish, and look.
+Take off the covers. Top and bottom together weigh about 5 kg, by one owner's account, and that is before any circuit comes into view. Set the metal down somewhere it will not be kicked, keep the screws in a dish, and look. The Sherwood S-7900A was advertised in 1974 against receivers of $400 to $500, and it is now a purchase for someone who owns a soldering iron or knows a person who does.
 
 It is a curious thing for an object made in quantity, boxed, shipped and sold to people who mostly wished to hear the radio and play records, to have been arranged so that both sides of each circuit board could be reached, with side brackets stiffening a thick steel chassis around them, as though the makers took it for granted that one day somebody would come in with an iron and a meter and would need room to work. Who they imagined that person to be, a dealer's technician, a neighbourhood repairman, a patient owner at a kitchen table, the receiver does not say. It only leaves the way open, and assumes that whoever arrives will find a replacement for whatever has failed.
 
@@ -66,9 +69,9 @@ The supply ages too. The 7000 µF capacitors are old now, and preventive rebuild
 
 The gravest report concerns fire. One owner heard a hum and afterwards saw flames come from the top vents. He guessed that the protection board was at fault. A guess is what it remains, and one event does not describe a production run. Still, a machine of this age that begins to make a new noise should be switched off and unplugged before anyone theorises about it.
 
-![Silver faceplate, black dial panel and blue tuning meter: the knobs and buttons are where age is often felt first.](../../assets/photos/fade-sherwood-s-7900a-2.webp)
+![The S-7900A from above, with its slotted black cover and lit dial](../../assets/photos/fade-sherwood-s-7900a-lid.webp)
 
-*Silver faceplate, black dial panel and blue tuning meter: the knobs and buttons are where age is often felt first. Photo: philcoradio.com.*
+*The slotted cover that comes off first. Photo: vintagetechnologyarchive.com.*
 
 Some damage has nothing to do with the circuit. One receiver arrived from shipping with a damaged cabinet and broken mode and function switches, its chassis never fastened to the cabinet at all. So much steel, loose inside a wooden case, is its own hazard. Anyone buying at a distance should ask the seller about those fastenings before the carton is sealed.
 
@@ -84,9 +87,9 @@ On power, one owner finds that the S-7900A easily keeps up with some receivers r
 
 Others describe plainer satisfactions. One owner ran his through Sansui SP-1500 loudspeakers. Another, using Cerwin Vega R-26s, found both channels great on phono, AM and auxiliary, which is as much a diagnosis as a compliment: two healthy channels, through three different routes into the same amplifier. A further owner said his sounded great dead stock and needed only a dial pointer lamp. Such receivers are the lucky ones, and a buyer should not take their luck as the rule.
 
-![In its walnut-finish case, blue meter lit above the FM and AM scales: the exterior gives little hint of the work that may be waiting inside.](../../assets/photos/fade-sherwood-s-7900a-3.webp)
+![The S-7900A in its walnut-finish case with the blue meter lit](../../assets/photos/fade-sherwood-s-7900a-walnut.webp)
 
-*In its walnut-finish case, blue meter lit above the FM and AM scales: the exterior gives little hint of the work that may be waiting inside. Photo: philcoradio.com.*
+*In its walnut-finish case, with the meter lit above the FM and AM scales. Photo: philcoradio.com.*
 
 The S-7900A is regarded as the last mass-market receiver Sherwood made in the United States before the brand was sold to Inkel in 1980. One owner goes further and calls it probably the last made in the country by anyone. The wider claim is his, and the "probably" should stay attached. Neither version changes what is on the bench.
 

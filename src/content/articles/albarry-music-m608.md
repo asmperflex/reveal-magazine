@@ -10,22 +10,24 @@ tier: "high"
 category: "amplification"
 product: "Albarry Music M608"
 dek: "A small monoblock that welcomes a signal at five thousand ohms, and is choosy about who sends it."
-summary: "Half a volt is enough to drive the Albarry M608 to its full sixty watts. Getting that half volt to arrive intact is where the work begins."
+summary: "The Albarry M608 is a hand-built 60-watt British monoblock with a large supply and a low input impedance. The first makes it popular with loudspeakers, and the second makes preamplifiers matter."
 date: "2026-09-18"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£2,557 / each"
-type: "Monoblock Power Amplifier"
+price: "£2,995 / pair, UK, 2014"
+type: "Solid-state monoblocks"
+specs: [["Power", "60 W into 8 Ω"], ["Sensitivity", "500 mV"], ["Input impedance", "5.1 kΩ"], ["Response", "2 Hz – 110 kHz"], ["Size", "140 × 150 × 265 mm"], ["Weight", "14 kg per pair"]]
+specSource: "Figures from Albarry Music. For official information, consult Albarry Music."
 pros: ["Agile and quick", "Strong drive with the right source"]
 cons: ["Low input impedance troubles some preamplifiers", "Lacked grip with large Tannoys at a show"]
 pull: "He reported better drive, better bass and more detail."
-sources: [{"label": "theaudiobeat.com: nas2012 albarry music", "url": "https://www.theaudiobeat.com/nas2012/nas2012_albarry_music.htm"}, {"label": "Hi-Fi+: albarry m1108 power amplifiers", "url": "https://test.hifiplus.com/articles/albarry-m1108-power-amplifiers/"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/news/0712/"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-473.html?s=b484355ce553cfa78b1beeb72b56c235"}, {"label": "Audiogon: verity owners will rienzi s do justice to bass", "url": "https://forum.audiogon.com/discussions/verity-owners-will-rienzi-s-do-justice-to-bass/post?highlight=albarry&postid=31041#31041"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=5fdfe58a288f63dcffdc6bdf44a32fcd&t=473&pp=10&page=4"}, {"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/printthread.php?page=1&pp=50&t=473"}, {"label": "manualzz.com", "url": "https://www.manualzz.com/doc/58389166/#show"}, {"label": "playstereo.com: albarry music m608 mono bloc power amplifiers", "url": "https://www.playstereo.com/en/amplificatori-finali/1968-albarry-music-m608-mono-bloc-power-amplifiers.html"}]
-image: {"src": "../../assets/photos/fade-albarry-music-m608-1.webp", "alt": "One M608 monoblock in translucent red: the Albarry logo sits low on the side panel, with the internal parts faintly visible behind it.", "fit": "cover", "tone": "graphite", "credit": "playstereo.com"}
-thumb: {"src": "../../assets/photos/fade-albarry-music-m608-1.webp", "alt": "One M608 monoblock in translucent red: the Albarry logo sits low on the side panel, with the internal parts faintly visible behind it.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Audio Beat: Albarry at the 2012 National Audio Show", "url": "https://www.theaudiobeat.com/nas2012/nas2012_albarry_music.htm"}, {"label": "Hi-Fi+: Albarry M1108 power amplifiers (2014)", "url": "https://test.hifiplus.com/articles/albarry-m1108-power-amplifiers/"}, {"label": "Enjoy the Music: news, July 2012", "url": "https://enjoythemusic.com/news/0712/"}, {"label": "The Art of Sound: Albarry amplifiers", "url": "https://theartofsound.net/forum/archive/index.php/t-473.html"}, {"label": "Audiogon: Verity Rienzi owners on bass", "url": "https://forum.audiogon.com/discussions/verity-owners-will-rienzi-s-do-justice-to-bass/post?highlight=albarry&postid=31041#31041"}, {"label": "The Art of Sound: Albarry amplifiers, page 4", "url": "https://theartofsound.net/forum/printthread.php?t=473&pp=10&page=4"}, {"label": "The Art of Sound: Albarry amplifiers, page 1", "url": "https://www.theartofsound.net/forum/printthread.php?page=1&pp=50&t=473"}, {"label": "Manualzz: Albarry M608 manual", "url": "https://www.manualzz.com/doc/58389166/#show"}, {"label": "Playstereo: Albarry M608 monoblocks", "url": "https://www.playstereo.com/en/amplificatori-finali/1968-albarry-music-m608-mono-bloc-power-amplifiers.html"}]
+image: {"src": "../../assets/photos/cut-albarry-m608.webp", "alt": "An Albarry M608 monoblock, a small upright amplifier in translucent red acrylic", "fit": "contain", "tone": "studio", "credit": "playstereo.com"}
+thumb: {"src": "../../assets/photos/cut-albarry-m608.webp", "alt": "An Albarry M608 monoblock, a small upright amplifier in translucent red acrylic", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
-Half a volt is enough to drive the Albarry M608 to its full sixty watts. Getting that half volt to arrive intact is where the work begins.
+Half a volt is enough to drive the Albarry M608 to its full sixty watts. Getting that half volt to arrive intact is where the work begins. A pair was quoted at £2,995 in 2014, and it suits a listener who wants small, quick amplifiers and is willing to choose the preamplifier around them.
 
 The manual gives input sensitivity as 500mV, marked 0dB; a dealer's listing says 550mV. Take the manual's figure and apply it to an input impedance of 5.1kΩ. The current drawn is 98 microamps RMS, about 139 at the peak of a sine wave, and the power is a shade under 50 microwatts. On paper, few active circuits should be troubled by that.
 
@@ -85,7 +87,7 @@ The intended load is a moving-coil driver. Electrostatic loudspeakers need speci
 
 All of this fits into a remarkably small object. The metal case is shaped to serve as a heatsink and finished with red 4401 acrylic on the fascias and on the upper and lower slides. The manual gives the dimensions as 140mm high, 150mm wide and 265mm deep; a dealer lists the width as 158mm. The pair weighs 14kg, so each amplifier can be moved in one hand and placed close to its loudspeaker. With the casework doing the cooling, it should be given open air on all sides, which the red acrylic rather deserves in any case.
 
-The range is made by hand in the United Kingdom. A price of £2,557 each was reported at a show in 2012, and a later review quoted £2,995 "for the M608s", which leaves unclear whether that sum bought one amplifier or two. Confirm before budgeting.
+The range is made by hand in the United Kingdom. Prices have been reported untidily. A show report of 2012 gave £2,557 “each”. In 2014 Hi-Fi+ put the larger M1108 at £5,750 a pair and the M608s at £2,995, and one dealer lists the M608 at €3,900 a pair. The last two suggest that the sums are for a pair, but confirm before budgeting.
 
 ## What the Radford Asks of No One
 

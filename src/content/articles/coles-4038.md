@@ -9,22 +9,26 @@ next: "cards"
 tier: "high"
 category: "loudspeakers"
 product: "Coles 4038"
-dek: "Size was the provocation, but never the whole requirement."
-summary: "Nobody at the BBC commissioned a landmark. The Corporation wanted a microphone that took up less room than the one it had, and the Coles 4038 is what came back: a modest public building, put up for practical reasons, that has since acquired the status of a listed one."
+dek: "The BBC wanted a smaller microphone. Engineers have refused to let go of it."
+summary: "The Coles 4038 is a ribbon microphone drawn up by the BBC in the early 1950s and still made by hand. It is dark, heavy and fragile, and studios keep buying it."
 date: "2026-09-14"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Ribbon Microphone"
+price: "$1,762 / US; £874 before VAT in the UK"
+priceUsd: 1762
+type: "Ribbon microphone"
+specs: [["Response", "30 Hz – 15 kHz"], ["Pattern", "Figure of eight"], ["Sensitivity", "−65 dB re 1 V/Pa"], ["Impedance", "300 Ω"], ["Ribbon", "Aluminium, 0.6 micron"], ["Size", "197 × 83 × 61 mm, 1.08 kg"]]
+specSource: "Figures from Coles dealers. For official information, consult Coles Electroacoustics."
 pros: ["Warm and quiet for a ribbon", "Excellent as a stereo pair"]
 cons: ["Dull at a distance or into a low load", "Needs a sturdy stand"]
 pull: "Against one higher-priced ribbon, the Coles has been judged the warmer and quieter of the two."
-sources: [{"label": "facebook.com", "url": "https://www.facebook.com/groups/2165880873644305/posts/3052973011601749/?ref=fb_answers"}, {"label": "Steve Hoffman Music Forums: why was a ribbon mic used to record elvis presleys voice on his first 2 lps", "url": "https://forums.stevehoffman.tv/threads/why-was-a-ribbon-mic-used-to-record-elvis-presleys-voice-on-his-first-2-lps.172312/page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/there-is-no-absolute-sound-aka-the-importance-of-microphone-placement-during-recording.19034/page-3"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/heyaudiostudent/posts/24322789177349243/?ref=fb_answers"}, {"label": "vintageking.com: coles 4038 ribbon microphone", "url": "https://vintageking.com/pages/coles-4038-ribbon-microphone#legacy"}, {"label": "kmraudio.com: microphones best sellers", "url": "https://kmraudio.com/collections/microphones-best-sellers/products/coles-4038"}]
-image: {"src": "../../assets/photos/fade-coles-4038-1.webp", "alt": "The brief made visible: a perforated black head on a short stem, with a grey-banded lower body and a small round label.", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
-thumb: {"src": "../../assets/photos/fade-coles-4038-1.webp", "alt": "The brief made visible: a perforated black head on a short stem, with a grey-banded lower body and a small round label.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Steve Hoffman Music Forums: a ribbon microphone for Elvis Presley", "url": "https://forums.stevehoffman.tv/threads/why-was-a-ribbon-mic-used-to-record-elvis-presleys-voice-on-his-first-2-lps.172312/page-2"}, {"label": "Audio Science Review: microphone placement", "url": "https://www.audiosciencereview.com/forum/index.php?threads/there-is-no-absolute-sound-aka-the-importance-of-microphone-placement-during-recording.19034/page-3"}, {"label": "Vintage King: the Coles 4038 and its history", "url": "https://vintageking.com/pages/coles-4038-ribbon-microphone#legacy"}, {"label": "KMR Audio: Coles 4038", "url": "https://kmraudio.com/collections/microphones-best-sellers/products/coles-4038"}, {"label": "Vintage King: Coles 4038 price and contents", "url": "https://vintageking.com/coles-4038-single"}, {"label": "Canford: Coles 4038 specifications and price", "url": "https://www.canford.co.uk/Products/92-391_COLES-4038-MICROPHONE-Ribbon"}]
+image: {"src": "../../assets/photos/cut-coles-4038-front.webp", "alt": "A Coles 4038 ribbon microphone with its perforated black head on a short stem", "fit": "contain", "tone": "studio", "credit": "vintageking.com"}
+thumb: {"src": "../../assets/photos/cut-coles-4038-front.webp", "alt": "A Coles 4038 ribbon microphone with its perforated black head on a short stem", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-Nobody at the BBC commissioned a landmark. The Corporation wanted a microphone that took up less room than the one it had, and the Coles 4038 is what came back: a modest public building, put up for practical reasons, that has since acquired the status of a listed one. Nobody has altered it.
+Nobody at the BBC commissioned a landmark. The Corporation wanted a microphone that took up less room than the one it had, and the Coles 4038 is what came back: a modest public building, put up for practical reasons, that has since acquired the status of a listed one. Nobody has altered it. It costs $1,762 in the United States, and it is meant for the engineer who has ample clean gain and a reason to want a dark sound.
 
 The predecessor was the Marconi Type A, a ribbon microphone of considerable bulk. Television had made studio equipment visible, and something was needed that the camera could tolerate. The answer, a BBC design, appeared in 1952/1953 as the STC 4038. In 1972 production passed to Coles Electroacoustics, and the design crossed over untouched. It is still assembled by hand in Britain.
 
@@ -44,15 +48,15 @@ The outer wall is heavy-gauge perforated brass. Behind the perforations sits a f
 
 All those holes have a purpose beyond ventilation. A pressure-gradient transducer responds to the difference in pressure between the two faces of its ribbon, so both faces must be open to the room. Close off the back and the pattern is lost. The 4038 therefore has two fronts, and its casing must let sound through while disturbing it as little as possible. The shape was drawn to minimise internal reflections, which would otherwise return to the ribbon slightly late and write their own peaks and dips into the response.
 
-![Two layers of defence: the oval mesh grille sits above a black body, with a silver ring near the connector end.](../../assets/photos/fade-coles-4038-2.webp)
+![The head and body of a Coles 4038 seen at an angle](../../assets/photos/cut-coles-4038-side.webp)
 
-*Two layers of defence: the oval mesh grille sits above a black body, with a silver ring near the connector end. Photo: vintageking.com.*
+*Perforated brass outside, a fine Monel mesh behind it. Photo: vintageking.com.*
 
 At the centre is the ribbon itself, described as a one-inch piece of beaten aluminium 0.6 microns thick, damped and suspended in the gap between the pole pieces. A human hair is many tens of microns across. A ribbon this light has very little mass to set in motion or bring to rest, which serves the brief's demand for freedom from transient distortion. It also has very little substance with which to resist a sudden blast of air. The virtue and the weakness are one property.
 
 Around it, a magnet of Ticonal, an alloy of the alnico family, provides the field. A toroidal transformer couples the ribbon to the line, and its magnetic shielding, together with hum-neutralising wiring, reduces stray magnetic fields by 30 to 40 dB. In a broadcast building full of mains cabling, that was a practical provision. It remains one in any studio, because the gain this microphone needs will amplify hum as willingly as it amplifies a cello.
 
-Two details complete the elevation. A rotating hinge permits 90 degrees of tilt, so the ribbon's sensitive faces can be aimed at the player and its deaf edges at whatever is best left out. The output leaves by a 4069 three-pin jack plug, a fitting of its own period. Anyone expecting a standard XLR connection needs the 4071B or 4072 adapter, sold separately.
+Two details complete the elevation. A rotating hinge permits 90 degrees of tilt, so the ribbon's sensitive faces can be aimed at the player and its deaf edges at whatever is best left out. The output leaves by a 4069 three-pin jack plug, a fitting of its own period. Anyone expecting a standard XLR connection needs an adapter. It was long sold separately, and the larger dealers now include one.
 
 <!-- cut -->
 
@@ -72,9 +76,9 @@ The most revealing evidence of life inside the building concerns drums. One work
 
 Two 4038s make a different building altogether. Crossed at 90 degrees, with one ribbon as close above the other as possible, a pair of figure-of-eights forms a Blumlein array. Because the ribbons occupy nearly the same point, left and right are distinguished chiefly by level, which gives instruments stable lateral positions. Because each also hears behind itself, the room arrives as part of the picture. For a string quartet the logic is plain: four players can be seated across the front quadrant, and the balance between them adjusted by moving chairs. Used this way, the pair has earned praise for its stereo image.
 
-![A matched silhouette, twice over: two perforated heads, each with its own XLR cable and gold stand adapter.](../../assets/photos/fade-coles-4038-3.webp)
+![Two Coles 4038 microphones side by side, each with a cable and stand adapter](../../assets/photos/fade-coles-4038-pair.webp)
 
-*A matched silhouette, twice over: two perforated heads, each with its own XLR cable and gold stand adapter. Photo: shop.funky-junk.com.*
+*A pair, ready to be crossed as a Blumlein array. Photo: shop.funky-junk.com.*
 
 One engineer's comparison with DPA omnidirectional microphones is instructive because it produced no clean winner. The image from the Coles Blumlein pair was liked, but it came as a trade, since the same session showed the bass roll-off to which velocity microphones are prone. The physics is familiar. At a distance, proximity effect no longer props up the bottom octaves, whereas an omni, responding to pressure alone, keeps its low-frequency reach as it moves back. The ribbons showed where the players sat, and gave up some of the floor beneath them to do so.
 
@@ -92,7 +96,7 @@ The third concerns distance. Proximity effect is pronounced, and a singer or bas
 
 The fourth concerns expectation. The low-mid colour and softened top are part of the structure, and they will not suit every style. Even the room-microphone question is disputed: the 4038 has been proposed for that duty in a live room, and also judged the least suitable candidate on account of its frequency response. Both positions are intelligible. A dark ribbon at a distance, with little help from proximity, may calm a bright room and leave a dull one duller still. Nor does a soft treble guarantee a soft result from struck metal. One user found the transients of a glockenspiel too "ping-y".
 
-The last condition is financial. The price has risen considerably over the years, and the accessories are both expensive and essential. The XLR adapter and the stand fitting belong in the original calculation, and doubly so for anyone contemplating a pair.
+The last condition is financial. The price has risen considerably over the years, and the accessories are essential. Vintage King includes both the XLR adapter and the stand fitting in its $1,762. Canford, in Britain, includes the XLR adapter at £874 before tax. Not every seller does, and a used microphone may come with neither, so the question belongs in the original calculation, and doubly so for anyone contemplating a pair.
 
 Who, then, should move in? Someone recording brass, strings, piano or drums from a sensible distance, with ample quiet gain and a room worth hearing from both sides. Someone who wants this colour in particular, and will handle a sub-micron ribbon with the care its thickness implies.
 

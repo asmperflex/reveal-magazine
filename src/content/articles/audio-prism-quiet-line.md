@@ -9,30 +9,32 @@ next: "cards"
 tier: "high"
 category: "cables"
 product: "Audio Prism Quiet Line"
-dek: "Nobody seems to buy one Quiet Line."
-summary: "Nobody seems to buy one Quiet Line. The wall plug from Audio Prism is sold, discussed and argued over in groups, and one forum poster puts a number on the habit: at least four before any difference becomes noticeable, eight for best performance."
+dek: "A mains filter that plugs in beside the current, and is sold to be used by the handful."
+summary: "The Quiet Line is a small mains filter that sits across the supply and not in its path. Owners and one magazine agree that it needs company: four to begin with, eight for the full effect."
 date: "2026-09-22"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$44.99 / each, four or more"
+price: "$44.99 each / MkIII, US retail"
 priceUsd: 44.99
-type: "Power Conditioner"
+type: "Parallel mains filter"
+specs: [["Connection", "Parallel, in a spare outlet"], ["Stated range", "Mid-audio to several hundred MHz"], ["MkIII voltage", "100–250 V"], ["MkIII weight", "About 55 g"]]
+specSource: "Figures from Elusive Disc. For official information, consult Audio Prism."
 pros: ["Inexpensive to begin", "Sharpens a television picture, by two accounts"]
 cons: ["Best bought in quantity", "Does little against heavy interference"]
 pull: "The pattern holds all the same: an inexpensive device that asks to be bought in a rather less inexpensive quantity."
-sources: [{"label": "AudioKarma: cost cutting or how far below msrp did your system cost you", "url": "https://audiokarma.org/forums/threads/cost-cutting-or-how-far-below-msrp-did-your-system-cost-you.968078/#post-14985679"}, {"label": "What's Best Forum: how do i know if my current ac is good or bad", "url": "https://www.whatsbestforum.com/threads/how-do-i-know-if-my-current-ac-is-good-or-bad.26283/page-3#post-597599"}, {"label": "Audiogon: entry level power solutions", "url": "https://forum.audiogon.com/discussions/entry-level-power-solutions/post?postid=555898#555898"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/2193?by_user=astewart8944#82405"}, {"label": "elusivedisc.com: audioprism quiet line mkiii power filter 220 240v schuko 1 each", "url": "https://elusivedisc.com/audioprism-quiet-line-mkiii-power-filter-220-240v-schuko-1-each/"}, {"label": "AudioAsylum.com", "url": "https://www.AudioAsylum.com/audio/tweaks/messages//5254.html"}]
-image: {"src": "../../assets/photos/fade-audio-prism-quiet-line-1.webp", "alt": "A later version of the Quiet Line: a black plastic box with the silver logo and maker's name on its front label", "fit": "cover", "tone": "graphite", "credit": "geckocarcare.com"}
-thumb: {"src": "../../assets/photos/fade-audio-prism-quiet-line-1.webp", "alt": "A later version of the Quiet Line: a black plastic box with the silver logo and maker's name on its front label", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: system costs and discounts, including the Quiet Line", "url": "https://audiokarma.org/forums/threads/cost-cutting-or-how-far-below-msrp-did-your-system-cost-you.968078/#post-14985679"}, {"label": "What’s Best Forum: how to tell whether the mains supply is good", "url": "https://www.whatsbestforum.com/threads/how-do-i-know-if-my-current-ac-is-good-or-bad.26283/page-3#post-597599"}, {"label": "Audiogon: entry-level power solutions", "url": "https://forum.audiogon.com/discussions/entry-level-power-solutions/post?postid=555898#555898"}, {"label": "Elusive Disc: AudioPrism Quiet Line MkIII", "url": "https://elusivedisc.com/audioprism-quiet-line-mkiii-power-filter-220-240v-schuko-1-each/"}, {"label": "Audio Asylum: Quiet Line discussion (1999)", "url": "https://www.AudioAsylum.com/audio/tweaks/messages//5254.html"}, {"label": "SoundStage!: Audio Prism Quiet Line review (September 1998)", "url": "http://www.soundstagenetwork.com/revequip/db04.htm"}]
+image: {"src": "../../assets/photos/cut-quiet-line-lf-1.webp", "alt": "Audio Prism Quiet Line LF-1 MK II, a small black plug-in box with a silver label", "fit": "contain", "tone": "studio", "credit": "hifido.co.jp"}
+thumb: {"src": "../../assets/photos/cut-quiet-line-lf-1.webp", "alt": "Audio Prism Quiet Line LF-1 MK II, a small black plug-in box with a silver label", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
-Nobody seems to buy one Quiet Line. The wall plug from Audio Prism is sold, discussed and argued over in groups, and one forum poster puts a number on the habit: at least four before any difference becomes noticeable, eight for best performance.
+Nobody seems to buy one Quiet Line. The wall plug from Audio Prism is sold, discussed and argued over in groups, and one forum poster puts a number on the habit: at least four before any difference becomes noticeable, eight for best performance. It is a remedy for the listener who suspects the household mains and would rather begin with a small bill than a large one.
 
-The price of that company depends on whom you ask. A retail listing for the MkIII shows $44.99 each for four or more, and also $39.99 each for four or more, which puts the entry quartet at either $179.96 or $159.96. Forum posts cite $18.95 apiece, $27.50 apiece, and a pack of eight for $300, or $37.50 each. Four might therefore cost $75.80 or $110 at the posters' single-unit prices, while eight at the listing's rates would run to $319.92 or $359.92. None of these should be taken as today's price, since the listing itself calls the product discontinued. The pattern holds all the same: an inexpensive device that asks to be bought in a rather less inexpensive quantity.
+The price of that company has risen over the years. SoundStage! gave $200 for a box of eight in 1998, and forum posts cite $18.95 or $27.50 apiece and $300 for eight. The current MkIII, with the American plug, is listed by Elusive Disc at $44.99, so an entry quartet comes to about $180 and a box of eight to about $360. The pattern holds all the same: an inexpensive device that asks to be bought in a rather less inexpensive quantity.
 
 What, then, can one of them do?
 
-It weighs 2.7 ounces.
+It weighs about two ounces.
 
 It plugs into the wall, and nothing runs through it on the way to your amplifier. That last point is either the whole idea or the whole problem.
 
@@ -46,9 +48,9 @@ The first half needs more care. The stated operating range runs from the mid-aud
 
 A photograph of an opened unit, from a later version of the model, shows what the job is thought to require. Three dark blue film capacitors share a green circuit board with an orange capacitor, a banded resistor and a fuse, and the two plug blades sit at the base. It is a short parts list, and brevity is no fault in a circuit with a narrow task. It should not be read as a guide to every generation of the product.
 
-![Inside a later version: three dark blue film capacitors, an orange capacitor, a banded resistor and a fuse on a green circuit board](../../assets/photos/fade-audio-prism-quiet-line-2.webp)
+![The Quiet Line opened: three dark blue film capacitors, an orange capacitor, a resistor and a fuse on a green circuit board](../../assets/photos/cut-quiet-line-inside.webp)
 
-*Inside a later version: three dark blue film capacitors, an orange capacitor, a banded resistor and a fuse on a green circuit board. Photo: capamthanh.com.*
+*Inside a later Quiet Line: three film capacitors, a smaller orange one, a resistor and a fuse. Photo: capamthanh.com.*
 
 The parallel arrangement has one very practical consequence. Because the Quiet Line does not ask to replace anything, it can be added to a system that already has a conditioner or a surge suppressor. Owners report a benefit even with other filtering in place. That is their testimony, and other houses may not repeat it, but nothing in the topology obliges a buyer to choose between the two.
 
@@ -70,13 +72,15 @@ Another poster reports that the Quiet Lines sharpen the colour and picture of th
 
 What might the ears expect? A filter of this type adds nothing to the signal, so any audible change has to come from interference being taken away. The place to listen is where music leaves interference uncovered: the rest between two piano chords, the last second of a cymbal's decay, the air around a solo voice before the accompaniment enters. If a faint grain or buzz has been sitting there, its reduction should be noticeable, and the ends of notes easier to follow. If nothing was intruding on those moments, I would expect very little.
 
-![A later version, its silver label reading Quiet Line and LF-1 MK II](../../assets/photos/fade-audio-prism-quiet-line-3.webp)
+![A Quiet Line filter with its silver logo and maker’s name on the front label](../../assets/photos/fade-quiet-line-carpet.webp)
 
-*A later version, its silver label reading Quiet Line and LF-1 MK II. Photo: hifido.co.jp.*
+*A later version of the filter, small enough to disappear behind a refrigerator. Photo: geckocarcare.com.*
 
 ## Evidence Against, and for the Defence
 
 The case against begins with a lamp. One forum poster borrowed a few Quiet Lines from a dealer to tackle radio-frequency interference from a halogen lamp with a built-in dimmer, and found no difference. This is an awkward failure. A dimmer is precisely the kind of source the design philosophy names, and RFI is precisely what the filter is meant to reduce. Perhaps the interference was travelling by a route the plugs could not reach, or perhaps it was simply too strong for them. Neither explanation would have comforted the owner of the lamp.
+
+A magazine had better luck with the same culprit. When SoundStage! tried the filters in 1998, one of them silenced the hash of a lamp dimmer on Audio Prism’s own detector. That is a meter falling quiet and not a loudspeaker, and it leaves the two reports side by side.
 
 A second witness states that Quiet Lines did nothing for major noise from water pumps and motors, though they helped with smaller noise. I find this believable in both halves. It is the profile of a modest remedy: some effect on minor disturbances, none on a heavy offender. Anyone whose complaint is a loud buzz every time the pump starts should take it as a ruling.
 
@@ -86,7 +90,7 @@ The fourth concerns the company's own instrument. Audio Prism's related Noise Sn
 
 Now the defence. The retailer cites a test by Wide Screen Review in which four Quiet Lines gave the best noise suppression and improvement in sound quality, at the lowest cost, among the power line conditioner products tested. Eight units, it adds, made the noise floor roughly twice as quiet as four. The news arrives second-hand, through a party with something to sell, and "twice as quiet" is a phrase that wants a decibel figure beside it. Yet this was a comparative test, and its finding that quantity matters agrees with what the more committed owners say.
 
-The other exhibit is simpler. After a few months, a SoundStage reviewer pulled all the filters out, found the difference dramatic, and could not wait to put them back. I give weight to this procedure. Many tweaks impress on the day of installation, when the buyer is listening hard and hoping. Removal after months is a sterner trial, because by then the excitement has gone and whatever is missed has to be missed on its merits. It falls short of a blind test, but it asks a better question than most first impressions do.
+The other exhibit is simpler. The SoundStage! reviewer judged a box of eight to bring perhaps a third to a half of the benefit of conditioners costing $500 or more, and advised two to four near the system with the rest beside the sources of noise. After a few months the same reviewer pulled all the filters out, found the difference dramatic, and could not wait to put them back. I give weight to this procedure. Many tweaks impress on the day of installation, when the buyer is listening hard and hoping. Removal after months is a sterner trial, because by then the excitement has gone and whatever is missed has to be missed on its merits. It falls short of a blind test, but it asks a better question than most first impressions do.
 
 Here my doubt gives some ground, though not all of it. I am prepared to believe that several Quiet Lines can lower line noise audibly in some houses. I am not prepared to promise that yours is among them.
 
@@ -98,7 +102,7 @@ Others would spend the money elsewhere. Some regard dedicated circuits as the mo
 
 The case for the Quiet Line is narrower and reasonably good. It requires no electrician. It can join a system that already has protection or filtering, and it can be moved from outlet to outlet until it either helps or plainly does not. Forum opinion recommends it for entry-level systems as a low-cost first step on the power side, and that seems the right place for it.
 
-A few particulars matter to anyone shopping for old stock. References to the Quiet Line on the forums go back to 1999, so several versions may turn up. The retailer describes the MkIII as a new, improved one, with better noise reduction and an LED power indicator. The listing in question is for a 220–240V version with a Schuko plug; it calls the MkIII universal with an adapter, while conceding that the proper plug works better. It leaves the rated-voltage field blank, so confirm the rating of any particular unit before plugging it in, especially a second-hand one. The same listing cites a Stereophile recommendation and an Absolute Sound Golden Ear Award. Both are honourable distinctions, and neither will tell you what is on your mains.
+A few particulars matter to anyone shopping. The Quiet Line has been about since at least 1998, so several versions may turn up second-hand. The retailer describes the MkIII as a new, improved one, with better noise reduction and an LED power indicator. The version with the American plug is rated for 100 to 250 volts and remains on sale. The separate version with a Schuko plug, for 220 to 240 volts, is marked as discontinued by the same shop, which calls the MkIII universal with an adapter while conceding that the proper plug works better. Confirm the rating of a second-hand unit before plugging it in. The retailer also cites a Stereophile recommendation and an Absolute Sound Golden Ear Award. Both are honourable distinctions, and neither will tell you what is on your mains.
 
 If you try the Quiet Line, try at least four, on terms that let you return them if such terms can be had. Put them by the refrigerator, near the television and beside the fluorescent lights, and keep one for the line that feeds the system. Leave them there for a few weeks, until you have stopped thinking about them. Then borrow the SoundStage reviewer's method and pull them all out on an ordinary evening, with a record you know well.
 

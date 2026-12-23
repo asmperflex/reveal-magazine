@@ -9,20 +9,22 @@ next: "price"
 tier: "high"
 category: "amplification"
 product: "Leben CS-300XS"
-dek: "Fifteen watts, a tone of real density and a bias that cannot be adjusted."
-summary: "Leben gave away power on purpose. The four EL84 output valves in the CS-300XS run in a self-biasing circuit, and the company says it uses self-bias even at the cost of specified output power."
+dek: "Fifteen watts, a tone of real density and valves you can change without a meter."
+summary: "Leben gave up power so that the owner of a CS-300XS could swap its valves on a Sunday afternoon. The tone wins friends easily, and the headphone socket is where the arguments start."
 date: "2026-09-15"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$3,995"
+price: "$3,995 / US; £3,950 in the UK, 2024"
 priceUsd: 3995
-type: "Integrated Amplifier"
+type: "Valve integrated amplifier"
+specs: [["Power", "2 × 15 W"], ["Output valves", "Four EL84, self-biased"], ["Distortion", "0.7% at 10 W"], ["Response", "15 Hz – 100 kHz, −2 dB"], ["Speaker taps", "4, 6 and 8 Ω"], ["Size", "360 × 140 × 270 mm, 10.5 kg"]]
+specSource: "Figures from Leben dealers. For official information, consult Leben."
 pros: ["Dense, textured tone", "Excellent with headphones"]
 cons: ["Bright with the wrong valves", "Little travel on the volume control with sensitive loads"]
 pull: "An amplifier can colour what it is given, but it cannot supply body that the source never delivered."
-sources: [{"label": "Positive Feedback: todays fresh catch the leben hi fi stereo company cs 300f integrated amplifier", "url": "https://jeffsplace.positive-feedback.com/todays-fresh-catch-the-leben-hi-fi-stereo-company-cs-300f-integrated-amplifier/"}, {"label": "Audiogon: tube amp recommendations to drive klipsch forte iii", "url": "https://forum.audiogon.com/discussions/tube-amp-recommendations-to-drive-klipsch-forte-iii"}, {"label": "Head-Fi: where can i buy a leben cs 300xs", "url": "https://www.head-fi.org/threads/where-can-i-buy-a-leben-cs-300xs.530319/#post-7151085"}, {"label": "Audiogon: leben hi fi stereo co cs 300xs solid state", "url": "https://www.audiogon.com/listings/lisbi941-leben-hi-fi-stereo-co-cs-300xs-solid-state"}, {"label": "Steve Hoffman Music Forums: aurorasound leben integrated tube amps", "url": "https://forums.stevehoffman.tv/threads/aurorasound-leben-integrated-tube-amps.1200802/"}, {"label": "audio.com.pl: graham audio ls5 9f i leben cs 300xs jak gra zlote polaczenie odsluchy w", "url": "https://audio.com.pl/aktualnosci/promocje-prezentacje/32192-graham-audio-ls5-9f-i-leben-cs-300xs-jak-gra-zlote-polaczenie-odsluchy-w-poznaniu"}, {"label": "pinknoise.be: leben cs 300xs", "url": "https://pinknoise.be/en/leben-cs-300xs/"}]
-image: {"src": "../../assets/photos/fade-leben-cs-300xs-2.webp", "alt": "Gold front, green stripes and wooden cheeks: four knobs, two toggles, one headphone jack and a pair of red and green indicators, beneath a black vented top.", "fit": "cover", "tone": "graphite", "credit": "pinknoise.be"}
-thumb: {"src": "../../assets/photos/fade-leben-cs-300xs-2.webp", "alt": "Gold front, green stripes and wooden cheeks: four knobs, two toggles, one headphone jack and a pair of red and green indicators, beneath a black vented top.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Jeff’s Place: the Leben CS-300F", "url": "https://jeffsplace.positive-feedback.com/todays-fresh-catch-the-leben-hi-fi-stereo-company-cs-300f-integrated-amplifier/"}, {"label": "Audiogon: valve amplifiers for the Klipsch Forte III", "url": "https://forum.audiogon.com/discussions/tube-amp-recommendations-to-drive-klipsch-forte-iii"}, {"label": "Head-Fi: where to buy a CS-300XS", "url": "https://www.head-fi.org/threads/where-can-i-buy-a-leben-cs-300xs.530319/#post-7151085"}, {"label": "Audiogon: used CS-300XS listing", "url": "https://www.audiogon.com/listings/lisbi941-leben-hi-fi-stereo-co-cs-300xs-solid-state"}, {"label": "Steve Hoffman Music Forums: Aurorasound and Leben", "url": "https://forums.stevehoffman.tv/threads/aurorasound-leben-integrated-tube-amps.1200802/"}, {"label": "Audio (Poland): Graham LS5/9F and the CS-300XS", "url": "https://audio.com.pl/aktualnosci/promocje-prezentacje/32192-graham-audio-ls5-9f-i-leben-cs-300xs-jak-gra-zlote-polaczenie-odsluchy-w-poznaniu"}, {"label": "Pink Noise (Belgium): Leben CS-300XS", "url": "https://pinknoise.be/en/leben-cs-300xs/"}, {"label": "Hi-Fi+: Leben CS-300XS review", "url": "https://hifiplus.com/articles/leben-cs300xs-integrated-amplifier/"}]
+image: {"src": "../../assets/photos/fade-leben-cs300-glow.webp", "alt": "A Leben CS-300X with gold front, green stripes and wooden cheeks", "fit": "cover", "tone": "graphite", "credit": "pinknoise.be"}
+thumb: {"src": "../../assets/photos/fade-leben-cs300-glow.webp", "alt": "A Leben CS-300X with gold front, green stripes and wooden cheeks", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -64,11 +66,11 @@ With the Klipsch Forte III, one owner found that the CS-300XS had "oodles more s
 
 The less efficient DeVore O/Baby divides opinion. A dealer handling both brands says customers run it with the 300XS, have fun and report no trouble. Another enthusiast worries that 15 watts may run out of steam, and the CS-600 or CS-600X has been suggested as the better fit. Room size, listening distance and preferred level could reconcile these positions. No specification fixes any of them.
 
-![Oak-finished floorstanders, each with a tweeter and mid-woofer, flank a black-and-wood rack of gold-faced components.](../../assets/photos/fade-leben-cs-300xs-1.webp)
+![A Leben amplifier on the top shelf of a rack between two oak loudspeakers](../../assets/photos/fade-leben-cs300-room.webp)
 
-*Oak-finished floorstanders, each with a tweeter and mid-woofer, flank a black-and-wood rack of gold-faced components. Photo: audio.com.pl.*
+*A dealer’s room in Poznań, with the Leben on the top shelf. Photo: audio.com.pl.*
 
-In a small room, one owner finds that the Leben drives Tannoy Cheviots plenty loud. He nonetheless prefers his McIntosh MC275 for deeper bass and more sparkle at the top, while saying he could easily live with the Japanese amplifier. A Polish dealer, after extensive testing, names the CS-300XS the best partner for the Graham Audio LS5/9F. An owner of the Omega Super 8 Alnico calls that combination "fantastic". A seller, whose enthusiasm should be weighed accordingly, reports spectacular sound with the Focal Alto and KEF Reference 1 Meta, clean and bright with a touch of valve warmth.
+In a small room, one owner finds that the Leben drives Tannoy Cheviots plenty loud. He nonetheless prefers his McIntosh MC275 for deeper bass and more sparkle at the top, while saying he could easily live with the Japanese amplifier. Hi-Fi+, reviewing the amplifier in 2024 at £3,950, drove Klipsch RP-8000F II and Audio Note AN-J loudspeakers with it, and even the 87 dB Neat Petite Classic, and praised its weighty, tuneful bass. A Polish dealer, after extensive testing, names the CS-300XS the best partner for the Graham Audio LS5/9F. An owner of the Omega Super 8 Alnico calls that combination "fantastic". A seller, whose enthusiasm should be weighed accordingly, reports spectacular sound with the Focal Alto and KEF Reference 1 Meta, clean and bright with a touch of valve warmth.
 
 The Luxman comparison is the most instructive because it records what is surrendered. Against the MQ-88uC, the Leben is described as more forward, more fun and harder-hitting, but it gives up some detail, finesse and agility, and its images are less convincingly three-dimensional. Nor does it throw as large a stage as an LM805ia. A forward balance can bring a singer or a snare drum a step closer to the chair. With a lively speaker or a bright set of valves, that step may be one too many. Among other EL84 amplifiers, the Luxman SQ-N150 has been proposed as a close rival, with five fewer watts and the phono stage the Leben omits.
 

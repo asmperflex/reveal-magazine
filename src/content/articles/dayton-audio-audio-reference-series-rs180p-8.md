@@ -8,27 +8,29 @@ ending: "debate"
 next: "feature"
 tier: "high"
 category: "loudspeakers"
-product: "Dayton Audio Audio Reference Series RS180P-8"
-dek: "A paper cone with a little Kevlar, asked for detail and smoothness at once."
-summary: "Paper carries the groceries home and filters the coffee. Kevlar is what people name when they mean a vest that stops things."
+product: "Dayton Audio Reference Series RS180P-8"
+dek: "A paper cone with a little Kevlar, sold bare to people who build their own."
+summary: "Dayton Audio stiffened a paper cone with Kevlar and glass fibre and sold it, box and filter not included, to home builders. Voice Coil’s bench shows what it does well and where it stops."
 date: "2026-09-16"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$72"
-priceUsd: 72
-type: "Woofer"
+price: "$79.98 / each, US"
+priceUsd: 79.98
+type: "7-inch bass-midrange drive unit"
+specs: [["Bandwidth", "45 Hz – 8 kHz"], ["Sensitivity", "89.8 dB/2.83 V/m"], ["Resonance", "45.8 Hz"], ["Total Q", "0.34"], ["Travel (Xmax)", "6 mm"], ["Power", "60 W RMS, 90 W maximum"]]
+specSource: "Figures from Parts Express. For official information, consult Dayton Audio."
 pros: ["Smooth paper cone, easy to cross over", "Natural voices in finished designs"]
 cons: ["Limited travel in the bass", "Low sensitivity after baffle correction"]
 pull: "It cannot make a 7-inch driver any smaller."
-sources: [{"label": "AudioKarma: idea for a two way speaker build opinions and help please", "url": "https://audiokarma.org/forums/threads/idea-for-a-two-way-speaker-build-opinions-and-help-please.928565/#post-14094395"}, {"label": "diyAudio: a bookshelf multi way point source horn", "url": "https://www.diyaudio.com/community/threads/a-bookshelf-multi-way-point-source-horn.285030/page-69#post-4676118"}, {"label": "audioxpress.com: test bench dayton audio rs180p 8 7 reference series midwoofer", "url": "https://audioxpress.com/article/test-bench-dayton-audio-rs180p-8-7-reference-series-midwoofer"}, {"label": "parts-express.com: Paper SLASH Kevlar", "url": "https://www.parts-express.com/brand/Dayton-Audio,Linkplay/conematerial/Paper%20--SLASH--%20Kevlar/nominaldiameter/7?display=list"}]
-image: {"src": "../../assets/photos/fade-dayton-audio-audio-reference-series-rs180p-8-1.webp", "alt": "The RS180P-8 head-on: a dark cone set in a black frame, with mounting holes around the rim.", "fit": "cover", "tone": "graphite", "credit": "parts-express.com"}
-thumb: {"src": "../../assets/photos/fade-dayton-audio-audio-reference-series-rs180p-8-1.webp", "alt": "The RS180P-8 head-on: a dark cone set in a black frame, with mounting holes around the rim.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: an idea for a two-way speaker build", "url": "https://audiokarma.org/forums/threads/idea-for-a-two-way-speaker-build-opinions-and-help-please.928565/#post-14094395"}, {"label": "diyAudio: a bookshelf multi-way point-source horn", "url": "https://www.diyaudio.com/community/threads/a-bookshelf-multi-way-point-source-horn.285030/page-69#post-4676118"}, {"label": "audioXpress: Voice Coil test bench, RS180P-8", "url": "https://audioxpress.com/article/test-bench-dayton-audio-rs180p-8-7-reference-series-midwoofer"}, {"label": "Parts Express: Dayton Audio 7-inch paper and Kevlar drivers", "url": "https://www.parts-express.com/brand/Dayton-Audio,Linkplay/conematerial/Paper%20--SLASH--%20Kevlar/nominaldiameter/7?display=list"}, {"label": "Parts Express: RS180P-8 specifications and price", "url": "https://parts-express.com/Dayton-Audio-RS180P-8-7-Reference-Paper-Woofer-8-Ohm-295-365"}]
+image: {"src": "../../assets/photos/cut-dayton-rs180p-front.webp", "alt": "The Dayton Audio RS180P-8 head-on, a dark paper cone in a black six-hole frame", "fit": "contain", "tone": "studio", "credit": "parts-express.com"}
+thumb: {"src": "../../assets/photos/cut-dayton-rs180p-front.webp", "alt": "The Dayton Audio RS180P-8 head-on, a dark paper cone in a black six-hole frame", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
 Paper carries the groceries home and filters the coffee. Kevlar is what people name when they mean a vest that stops things. Glass fiber holds small boats together and fills the walls of cold houses. Each has a settled working life that has nothing to do with music, yet all three turn up in the diaphragm of one 7-inch driver, which must shuttle back and forth as often as a couple of thousand times a second while keeping, as nearly as a cone can, its shape.
 
-The order of events is the curious part. Dayton Audio's Reference Series began with aluminum, and the paper cone came afterward. That reverses the usual history of diaphragms, in which paper comes first and metal arrives to correct it. The later arrival is called the RS180P-8. It is sold bare, without cabinet or crossover, to people who build their own loudspeakers, at about $72 from Parts Express against a suggested price of $85.99.
+The order of events is the curious part. Dayton Audio's Reference Series began with aluminum, and the paper cone came afterward. That reverses the usual history of diaphragms, in which paper comes first and metal arrives to correct it. The later arrival is called the RS180P-8. It is sold bare, without cabinet or crossover, to people who build their own loudspeakers, through Parts Express. It was about $72 for much of its life, against a suggested price of $85.99. The shop now lists it at $79.98, and the suggested price has moved to $103.99.
 
 ## After Aluminum
 
@@ -58,9 +60,9 @@ The limits are just as instructive. By the Klippel criteria, Bl fell to 82 perce
 
 The rest of the hardware is sober. The cast-aluminum frame has six spokes, each only 10 mm wide, so that less metal stands behind the cone to throw sound back into it. There are no pole, peripheral or back-plate vents; a black, heat-emissive coating on the motor parts helps carry warmth away instead. Terminals are gold-plated. Power handling is rated at 60 watts RMS and 90 watts maximum.
 
-![Two views: the paper cone in its black frame at left, and at right the rear of the driver on a cardboard box.](../../assets/photos/fade-dayton-audio-audio-reference-series-rs180p-8-2.webp)
+![Front and rear views of the RS180P-8, the rear one resting on its cardboard box](../../assets/photos/fade-dayton-rs180p-ap.webp)
 
-*Two views: the paper cone in its black frame at left, and at right the rear of the driver on a cardboard box. Photo: audioxpress.com.*
+*The driver from the front, and from behind on its own box. Photo: audioxpress.com.*
 
 ## What the Builder Inherits
 

@@ -9,24 +9,28 @@ next: "feature"
 tier: "high"
 category: "amplification"
 product: "Ayon Audio Crossfire"
-dek: "A single-ended valve integrated with thirty watts, and everything placed to serve them."
-summary: "Two people, first of all. The Crossfire III weighs 45 kilograms, the Evo integrated 46, and most of it hangs toward the rear, where an unwary pair of hands won't expect it."
+dek: "A single-ended integrated with thirty watts, and everything placed to serve them."
+summary: "The Crossfire asks for two people to lift it, open air above it and loudspeakers that need no more than thirty watts. In return its owners describe body, momentum and a tone that is just warm enough."
 date: "2026-09-22"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Integrated Amplifier"
+price: "$18,395 list / Evo integrated, US"
+priceUsd: 18395
+type: "Single-ended valve integrated"
+specs: [["Power", "30 W per channel"], ["Output tube", "One AA62B per channel"], ["Feedback", "0 dB"], ["Bandwidth", "8 Hz – 40 kHz (−3 dB)"], ["Size", "52 × 42 × 25 cm"], ["Weight", "46 kg"]]
+specSource: "Figures from Ayon Audio for the Evo integrated. For official information, consult Ayon Audio."
 pros: ["Detailed, with deep bass and momentum", "Just warm enough"]
 cons: ["Special output tubes are costly", "Some reports question quality control"]
 pull: "A user described it as typical of a single-ended tube amplifier: just warm."
-sources: [{"label": "ayonaudio.com: ayon audio crossfire evo integrated", "url": "https://www.ayonaudio.com/ayon-audio-crossfire-evo-integrated/"}, {"label": "ayonaudio.com: ayon audio crossfire iii review high fidelity", "url": "https://www.ayonaudio.com/ayon-audio-crossfire-iii-review-high-fidelity/"}, {"label": "ayonaudio.com: ayon audio crossfire evo review soundrebels", "url": "https://www.ayonaudio.com/ayon-audio-crossfire-evo-review-soundrebels/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-485&lang=en"}, {"label": "The Absolute Sound: ayon audio crossfire iii pa power amplifier", "url": "https://www.theabsolutesound.com/articles/ayon-audio-crossfire-iii-pa-power-amplifier/"}, {"label": "Enjoy the Music: Ayon Audio Crossfire EVO Monoblock Power Amplifier Review", "url": "https://enjoythemusic.com/superioraudio/equipment/0815/Ayon_Audio_Crossfire_EVO_Monoblock_Power_Amplifier_Review.htm"}, {"label": "Audiogon: move to tubes ayon crossfire or triton various", "url": "https://forum.audiogon.com/discussions/move-to-tubes-ayon-crossfire-or-triton-various/"}, {"label": "What's Best Forum: low watt amplifiers in either stereo or mono recommendations", "url": "https://www.whatsbestforum.com/threads/low-watt-amplifiers-in-either-stereo-or-mono-recommendations.17891/page-4#post-347737"}, {"label": "Audiogon: ayon audio ayon crossfire p a stereo amp tube", "url": "https://www.audiogon.com/listings/lisa4h4e-ayon-audio-ayon-crossfire-p-a-stereo-amp-tube"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/112767-mastersound-compact-845-vs-ayon-crossfire-ii-kennt-jemand-beide-oder-zumindest-d/"}, {"label": "ayonaudio.pl: crossfire evo delta pa", "url": "https://ayonaudio.pl/produkty/crossfire-evo-delta-pa/"}, {"label": "ayonaudiousadirect.com: ayon crossfire iii pa", "url": "https://www.ayonaudiousadirect.com/product/ayon-crossfire-iii-pa/"}]
-image: {"src": "../../assets/photos/fade-ayon-audio-crossfire-1.webp", "alt": "A later version of the Crossfire from the front: centre meter, chrome valve covers, red Ayon logo.", "fit": "cover", "tone": "graphite", "credit": "ayonaudio.pl"}
-thumb: {"src": "../../assets/photos/fade-ayon-audio-crossfire-1.webp", "alt": "A later version of the Crossfire from the front: centre meter, chrome valve covers, red Ayon logo.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Ayon Audio: Crossfire Evo integrated", "url": "https://www.ayonaudio.com/ayon-audio-crossfire-evo-integrated/"}, {"label": "High Fidelity: Crossfire III review, on Ayon’s site", "url": "https://www.ayonaudio.com/ayon-audio-crossfire-iii-review-high-fidelity/"}, {"label": "SoundRebels: Crossfire Evo review, on Ayon’s site", "url": "https://www.ayonaudio.com/ayon-audio-crossfire-evo-review-soundrebels/"}, {"label": "High Fidelity (Poland): Ayon Crossfire", "url": "https://highfidelity.pl/@main-485&lang=en"}, {"label": "The Absolute Sound: Crossfire III PA (2019)", "url": "https://www.theabsolutesound.com/articles/ayon-audio-crossfire-iii-pa-power-amplifier/"}, {"label": "Enjoy the Music: Crossfire Evo monoblocks (2015)", "url": "https://enjoythemusic.com/superioraudio/equipment/0815/Ayon_Audio_Crossfire_EVO_Monoblock_Power_Amplifier_Review.htm"}, {"label": "Audiogon: Ayon Crossfire or Triton", "url": "https://forum.audiogon.com/discussions/move-to-tubes-ayon-crossfire-or-triton-various/"}, {"label": "What’s Best Forum: low-watt amplifiers", "url": "https://www.whatsbestforum.com/threads/low-watt-amplifiers-in-either-stereo-or-mono-recommendations.17891/page-4#post-347737"}, {"label": "Audiogon: used Crossfire PA listing", "url": "https://www.audiogon.com/listings/lisa4h4e-ayon-audio-ayon-crossfire-p-a-stereo-amp-tube"}, {"label": "Analog Forum (Germany): Mastersound Compact 845 against Crossfire II", "url": "https://www.analog-forum.de/wbboard/index.php?thread/112767-mastersound-compact-845-vs-ayon-crossfire-ii-kennt-jemand-beide-oder-zumindest-d/"}, {"label": "Ayon Audio Poland: Crossfire Evo Delta PA", "url": "https://ayonaudio.pl/produkty/crossfire-evo-delta-pa/"}, {"label": "Ayon Audio USA Direct: Crossfire III PA", "url": "https://www.ayonaudiousadirect.com/product/ayon-crossfire-iii-pa/"}, {"label": "TNT-Audio: Ayon Crossfire review (April 2009)", "url": "https://www.tnt-audio.com/ampli/ayon_crossfire_e.html"}]
+image: {"src": "../../assets/photos/cut-ayon-crossfire-integrated.webp", "alt": "The first Ayon Crossfire integrated amplifier, with two large output tubes in front of three chrome transformer covers", "fit": "contain", "tone": "studio", "credit": "TNT-Audio"}
+thumb: {"src": "../../assets/photos/cut-ayon-crossfire-integrated.webp", "alt": "The first Ayon Crossfire integrated amplifier, with two large output tubes in front of three chrome transformer covers", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-Two people, first of all. The Crossfire III weighs 45 kilograms, the Evo integrated 46, and most of it hangs toward the rear, where an unwary pair of hands won't expect it. Then a tape measure: 52 by 42 centimetres, 25 high, and a depth that may defeat a standard rack. Leave open air above and around it, for the heat is continuous. Keep it out of reach of children and pets. Leave room for your own hand, too, because the power switch is hidden underneath, near the front left foot. Press it, and allow a minute for the start-up sequence to finish.
+Two people, first of all. The Ayon Crossfire III weighs 45 kilograms, the Evo integrated 46, and most of it hangs toward the rear, where an unwary pair of hands won't expect it. Then a tape measure: 52 by 42 centimetres, 25 high, and a depth that may defeat a standard rack. Leave open air above and around it, for the heat is continuous. Keep it out of reach of children and pets. Leave room for your own hand, too, because the power switch is hidden underneath, near the front left foot. Press it, and allow a minute for the start-up sequence to finish.
 
-All this for 30 watts per channel. The circuit explains why. In a single-ended triode stage running pure Class A, there is no second device to share the signal swing or cancel what the first one adds. Each output tube conducts all the time and dissipates heavily whether or not anything is playing. With no negative feedback, nothing tidies up after a sagging supply or a modest output transformer, so both must be built large enough to be right on their own. Large transformers are heavy. So are chokes, and so are the enclosures around them.
+All this for 30 watts per channel, and for a buyer whose loudspeakers need no more. The first version cost about €8,500 in 2009. The Evo integrated is listed in the United States at $18,395, and one dealer has shown it at $15,640. The circuit explains why. In a single-ended triode stage running pure Class A, there is no second device to share the signal swing or cancel what the first one adds. Each output tube conducts all the time and dissipates heavily whether or not anything is playing. With no negative feedback, nothing tidies up after a sagging supply or a modest output transformer, so both must be built large enough to be right on their own. Large transformers are heavy. So are chokes, and so are the enclosures around them.
 
 ## A Bigger Bottle
 
@@ -36,7 +40,7 @@ The 300B is admired for its midrange and limited by its output. A larger triode 
 
 The word to watch is "wider". It does not mean open.
 
-The model has moved through the original Crossfire, the II, the III and an Evo generation, and its driver tubes changed along the way. The first version used the 6H30, the second the Tung-Sol 6SL7. The III uses two 6H30s and four 6SJ7s, with a 5U4G rectifier, a new gain stage and a revised third-generation power supply. There is also a stereo power amplifier, the III PA, reviewed in June 2019, and a pair of Evo monoblocks. What was heard from one of these does not automatically carry to another, so the comments below are tied to the version that prompted them. The photographs show a later version, and its layout should not be read as a diagram of the III.
+The model has moved through the original Crossfire, the II, the III and an Evo generation, and its driver tubes changed along the way. The first version used the 6H30, the second the Tung-Sol 6SL7. The III uses two 6H30s and four 6SJ7s, with a 5U4G rectifier, a new gain stage and a revised third-generation power supply. There is also a stereo power amplifier, the III PA, reviewed in June 2019, and a pair of Evo monoblocks. What was heard from one of these does not automatically carry to another, so the comments below are tied to the version that prompted them. The opening photograph and the rear view here show the first integrated version. It has its mains switch at the back and four RCA line inputs, so neither picture should be read as a diagram of the III.
 
 The signal path is kept very short, with no solid-state devices, followers or buffers in it. Internal wiring is a silver-copper matrix. Ayon makes its own output transformers: wide-bandwidth, wound in multiple layers and sealed with an anti-resonance compound. Tube sockets are beryllium copper, binding posts and input jacks are WBT NextGen, and the XLR connectors come from Neutrik.
 
@@ -58,9 +62,9 @@ What Ayon wants from this supply is a quiet background, controlled bass and the 
 
 Bias is set externally with the help of an analogue millivolt meter, and there is a VU meter as well. On the III, a microcontroller adjusts volume by switching analogue resistors in 1.5 dB steps, and a metal remote is supplied. Connections comprise three RCA line inputs, one XLR input, a direct input and a pre-out. Input impedance is 100 kilohms at 1 kHz, an easy load for most sources. Ayon does not specify input sensitivity for the integrated, which matters to anyone with an unusually quiet or loud source; the 600 mV figure sometimes seen belongs to the Evo monoblock.
 
-![A later version of the Crossfire from behind: two sets of binding posts, RCA and XLR inputs, IEC mains inlet.](../../assets/photos/fade-ayon-audio-crossfire-2.webp)
+![Rear of the first Crossfire: four line inputs, direct input, speaker posts and mains switch below three chrome covers](../../assets/photos/cut-ayon-crossfire-rear.webp)
 
-*A later version of the Crossfire from behind: two sets of binding posts, RCA and XLR inputs, IEC mains inlet. Photo: ayonaudiousadirect.com.*
+*The first Crossfire from behind, with four line inputs and a direct input. Photo: Ayon Audio.*
 
 ## What Thirty Watts Will Drive
 
@@ -84,13 +88,13 @@ Cables drew comment, too. With the Evo monoblocks, one reviewer found Siltech si
 
 Recordings get similar treatment. The amplifier does not sugarcoat poor ones. Differences in quality are obvious, though the lesser discs remain enjoyable.
 
-![A later version of the Crossfire: glass output tubes with red Ayon logo, small signal tubes, chrome-capped transformer covers.](../../assets/photos/fade-ayon-audio-crossfire-3.webp)
+![The Crossfire PA power amplifier, with a centre meter and no volume or source controls on its front](../../assets/photos/cut-ayon-crossfire-pa.webp)
 
-*A later version of the Crossfire: glass output tubes with red Ayon logo, small signal tubes, chrome-capped transformer covers. Photo: ayonaudio.pl.*
+*The Crossfire as a power amplifier, the PA, with a meter where the integrated has its controls. Photo: ayonaudio.pl.*
 
 ## Living With It
 
-**Output tubes.** One review puts the AA62B at around $900 each. A forum estimate puts a pair at about €1,000. Since the two disagree so widely, budget from a current quotation. The tube is not widely available and may be obtainable only through Ayon. The III PA review gives a rated life of 5,000 hours, which at three hours a day is a little over four and a half years. There is no tube timer, so keep a log.
+**Output tubes.** One review puts the AA62B at around $900 each. A forum estimate puts a pair at about €1,000, and TNT-Audio gave €350 each in 2009. Since these disagree so widely, budget from a current quotation. The tube is not widely available and may be obtainable only through Ayon. The III PA review gives a rated life of 5,000 hours, which at three hours a day is a little over four and a half years. There is no tube timer, so keep a log.
 
 **Tube rolling.** The manual advises against it. One owner recommends replacing the stock tubes with upmarket versions for best sound. Read the warranty terms before siding with the owner.
 

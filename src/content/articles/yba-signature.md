@@ -10,19 +10,21 @@ tier: "high"
 category: "amplification"
 product: "YBA Signature"
 dek: "A French integrated with two pairs of terminals, and two opinions on damping."
-summary: "Two pairs of loudspeaker terminals sit on the YBA Signature integrated amplifier, and they are not duplicates. Output A has a high damping factor and, by the distributor's account, a clear and transparent sound."
+summary: "The YBA Signature gives its owner one output with a firm grip and another with a looser one. At $24,000, choosing between them is part of what is being sold."
 date: "2026-09-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$24,000"
+price: "$24,000 / US list"
 priceUsd: 24000
-type: "Integrated Amplifier"
+type: "Class A-derived integrated amplifier"
+specs: [["Power", "200 W into 8 Ω, 400 W into 4 Ω"], ["As a mono amplifier", "650 W, per distributor"], ["Speaker outputs", "A, high damping; B, low"], ["Transformer", "1,000 VA"], ["Chassis", "Milled from one aluminium block"]]
+specSource: "Figures from a YBA distributor. For official information, consult YBA."
 pros: ["A choice of output character", "Milled aluminium chassis"]
 cons: ["The better output depends on the loudspeaker", "Two pairs of terminals leave room for doubt"]
 pull: "A designer who offers two answers may be admitting that the right one depends on a load he cannot see."
-sources: [{"label": "Audiogon: yba signature 200w ch alpha class a new save 20 solid state", "url": "https://www.audiogon.com/listings/lisb18f5-yba-signature-200w-ch-alpha-class-a-new-save-20-solid-state"}, {"label": "Hifisentralen (Norway): yba signature power amp", "url": "https://www.hifisentralen.no/forumet/classifieds/yba-signature-power-amp.245988"}, {"label": "What's Best Forum: interesting vivid listening rooms world wide show us yours", "url": "https://www.whatsbestforum.com/threads/interesting-vivid-listening-rooms-world-wide-show-us-yours.17311/page-3#post-327077"}, {"label": "Audiogon: solid state yba signature 2016 10 10 amplifiers 60642 chicago il", "url": "https://www.audiogon.com/listings/solid-state-yba-signature-2016-10-10-amplifiers-60642-chicago-il"}, {"label": "ybahifi.com: Signature Mono Power Amplifier Info sheet", "url": "https://ybahifi.com/wp-content/uploads/2017/07/Signature-Mono-Power-Amplifier-Info-sheet.pdf"}, {"label": "youraudio.eu: yba signature cd player", "url": "https://www.youraudio.eu/portfolio-collections/yba/yba-signature-cd-player"}]
-image: {"src": "../../assets/photos/fade-yba-signature-1.webp", "alt": "Wood-panelled sides, black lower woofers and a glass rack of silver components. How these speakers' impedance moves with frequency will decide how much the choice of terminals matters.", "fit": "cover", "tone": "graphite", "credit": "tmhaudio.com"}
-thumb: {"src": "../../assets/photos/fade-yba-signature-1.webp", "alt": "Wood-panelled sides, black lower woofers and a glass rack of silver components. How these speakers' impedance moves with frequency will decide how much the choice of terminals matters.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: YBA Signature integrated, new", "url": "https://www.audiogon.com/listings/lisb18f5-yba-signature-200w-ch-alpha-class-a-new-save-20-solid-state"}, {"label": "Hifisentralen (Norway): YBA Signature power amplifier", "url": "https://www.hifisentralen.no/forumet/classifieds/yba-signature-power-amp.245988"}, {"label": "What’s Best Forum: listening rooms worldwide", "url": "https://www.whatsbestforum.com/threads/interesting-vivid-listening-rooms-world-wide-show-us-yours.17311/page-3#post-327077"}, {"label": "Audiogon: YBA Signature listing, 2016", "url": "https://www.audiogon.com/listings/solid-state-yba-signature-2016-10-10-amplifiers-60642-chicago-il"}, {"label": "YBA: Signature mono power amplifier data sheet", "url": "https://ybahifi.com/wp-content/uploads/2017/07/Signature-Mono-Power-Amplifier-Info-sheet.pdf"}, {"label": "Your Audio: YBA Signature CD player", "url": "https://www.youraudio.eu/portfolio-collections/yba/yba-signature-cd-player"}]
+image: {"src": "../../assets/photos/fade-yba-separates-a.webp", "alt": "A dealer’s listening room with YBA separate components on a glass rack between tall loudspeakers", "fit": "cover", "tone": "graphite", "credit": "tmhaudio.com"}
+thumb: {"src": "../../assets/photos/fade-yba-separates-a.webp", "alt": "A dealer’s listening room with YBA separate components on a glass rack between tall loudspeakers", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -82,9 +84,9 @@ Another account concerns Signature separates. Lars Christian Løchen, in an owne
 
 The older association is with Focal's Utopia loudspeakers, French with French, which YBA amplification has historically been used to drive. As a place to begin an audition, it has tradition on its side.
 
-![Glossy red floorstanders flank three shelves of silver electronics on a black rack. The carpet has already cast its vote on the treble.](../../assets/photos/fade-yba-signature-2.webp)
+![Silver YBA separates on a black rack between glossy red loudspeakers](../../assets/photos/fade-yba-separates-b.webp)
 
-*Glossy red floorstanders flank three shelves of silver electronics on a black rack. The carpet has already cast its vote on the treble. Photo: tmhaudio.com.*
+*Another dealer’s system. The components with the orange badge are YBA separates, not the integrated reviewed here. Photo: tmhaudio.com.*
 
 ## Signed, Not Returnable
 

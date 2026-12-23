@@ -10,18 +10,20 @@ tier: "high"
 category: "loudspeakers"
 product: "Diatone DS-5000"
 dek: "A boron midrange, a very large magnet and a bass that depends on the room."
-summary: "A loudspeaker with a 40-centimetre woofer ought to be safe from comparison with a mini-monitor. The Diatone DS-5000 is not."
+summary: "Diatone claimed 20 Hz for its 1982 flagship, and one owner says it measures like a mini-monitor. Both may be right, and the walls of the house decide between them."
 date: "2026-09-16"
 updated: "2026-12-23"
 readMinutes: 9
 price: "¥495,000 / each, 1982"
-type: "Floorstanding Speaker"
+type: "Four-way standmount loudspeaker"
+specs: [["Drivers", "40 cm, 25 cm, 6.5 cm and 2.3 cm"], ["Crossovers", "300 Hz, 1.25 kHz, 4 kHz"], ["Sensitivity", "93 dB/W/m"], ["Impedance", "6 Ω"], ["Maximum input", "250 W"], ["Weight", "87 kg each"]]
+specSource: "Figures from Audio-Database. For official information, consult Mitsubishi Electric."
 pros: ["Fine boron midrange and treble", "Still rated with modern dear loudspeakers"]
-cons: ["Lean bass in many rooms", "Sensitivity is not stated"]
+cons: ["Lean bass in many rooms", "87 kg apiece, and hard to find outside Japan"]
 pull: "With this speaker the disagreement is the better evidence, because it has a shape."
-sources: [{"label": "AudioKarma: some woofers from diatone speakers", "url": "https://audiokarma.org/forums/threads/some-woofers-from-diatone-speakers.95901/page-3#post-16073204"}, {"label": "AudioKarma: yamaha ns 2000 impressions of a legend", "url": "https://audiokarma.org/forums/threads/yamaha-ns-2000-impressions-of-a-legend.286891/page-2"}, {"label": "AudioKarma: mitsubishi diatone speaker line", "url": "https://audiokarma.org/forums/threads/mitsubishi-diatone-speaker-line.383209/#post-4841546"}, {"label": "AudioKarma: yamaha ns 1000m vs mitsubishi diatones", "url": "https://audiokarma.org/forums/threads/yamaha-ns-1000m-vs-mitsubishi-diatones.770449/page-2#post-15097672"}, {"label": "dastereo.ru: akustika diatone kak mitsubishi pajero tolko akustika", "url": "https://dastereo.ru/t/akustika-diatone-kak-mitsubishi-pajero-tolko-akustika/21390/2431"}, {"label": "1001hifi.info: diatone ds 5000 1984 grandage speaker", "url": "https://www.1001hifi.info/2022/10/diatone-ds-5000-1984-grandage-speaker.html"}]
-image: {"src": "../../assets/photos/fade-diatone-ds-5000-1.webp", "alt": "Twin DS-5000s in dark wood, their brass-ringed drivers, broad woofers and round bass ports presented face on, each cabinet riding on wooden casters", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-diatone-ds-5000-1.webp", "alt": "Twin DS-5000s in dark wood, their brass-ringed drivers, broad woofers and round bass ports presented face on, each cabinet riding on wooden casters", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: some woofers from Diatone speakers", "url": "https://audiokarma.org/forums/threads/some-woofers-from-diatone-speakers.95901/page-3#post-16073204"}, {"label": "AudioKarma: Yamaha NS-2000, impressions of a legend", "url": "https://audiokarma.org/forums/threads/yamaha-ns-2000-impressions-of-a-legend.286891/page-2"}, {"label": "AudioKarma: the Mitsubishi Diatone line", "url": "https://audiokarma.org/forums/threads/mitsubishi-diatone-speaker-line.383209/#post-4841546"}, {"label": "AudioKarma: Yamaha NS-1000M against the Diatones", "url": "https://audiokarma.org/forums/threads/yamaha-ns-1000m-vs-mitsubishi-diatones.770449/page-2#post-15097672"}, {"label": "DaStereo (Russia): Diatone loudspeakers", "url": "https://dastereo.ru/t/akustika-diatone-kak-mitsubishi-pajero-tolko-akustika/21390/2431"}, {"label": "1001 Hi-Fi: Diatone DS-5000", "url": "https://www.1001hifi.info/2022/10/diatone-ds-5000-1984-grandage-speaker.html"}, {"label": "Audio-Database (Japan): Diatone DS-5000", "url": "https://audio-database.com/MITSUBISHI-DIATONE/diatoneds/ds-5000-e.html"}]
+image: {"src": "../../assets/photos/cut-diatone-ds5000-pair.webp", "alt": "A pair of Diatone DS-5000 loudspeakers with brass-ringed drivers and dark wood cabinets", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-diatone-ds5000-pair.webp", "alt": "A pair of Diatone DS-5000 loudspeakers with brass-ringed drivers and dark wood cabinets", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -33,7 +35,7 @@ That puzzle lies underneath a longer-running quarrel, over whether the later DS-
 
 It is tempting to treat disagreement among owners as noise, something to be averaged out until a verdict appears. With this speaker the disagreement is the better evidence, because it has a shape. The places where people part company over the DS-5000 are largely the places where its design leaves something for the household to decide.
 
-Take the V9000 again. Those who see the later model as the senior one have its place in the sequence on their side, along with the reasonable expectation that a maker returning to familiar diaphragm materials would have learned something in the interval. Those who see a restyling point to that very familiarity. The man who calls them roughly equal attaches his condition about amplification, and it deserves to be taken seriously. The impedance is 6 ohms and the maximum input 250 watts, while four drivers divided at three points put a network of some complexity between the amplifier and the cones. Sensitivity is not specified, so a buyer cannot work out from the numbers how much power his own room will ask for. He will have to try the amplifier he means to use, at the levels he means to use it.
+Take the V9000 again. Those who see the later model as the senior one have its place in the sequence on their side, along with the reasonable expectation that a maker returning to familiar diaphragm materials would have learned something in the interval. Those who see a restyling point to that very familiarity. The man who calls them roughly equal attaches his condition about amplification, and it deserves to be taken seriously. The impedance is 6 ohms and the maximum input 250 watts, while four drivers divided at three points put a network of some complexity between the amplifier and the cones. Sensitivity is given as 93 dB for one watt at one metre, which is generous and suggests that power is not the difficulty. The network may be. A buyer will have to try the amplifier he means to use, at the levels he means to use it.
 
 About the DS-8000 there is far less argument. The settled view on the forums is that it belongs to a later, budget-minded series with no real relation to the DS-5000, whatever the numbering may suggest, and that the older speaker is both the more universal of the two and the better realised. By "universal" one takes them to mean that it is less particular about what it is asked to play. A four-way design with a large woofer and two hard domes is at least arranged to pursue that.
 
@@ -75,9 +77,9 @@ The cabinet continues the argument in wood. The baffle is lauan plywood, the oth
 
 The DS-5000 appeared in 1982 as the flagship of Diatone's 50x series, at 495,000 yen for each cabinet, or some 990,000 yen the pair. After the A&D brand disappeared in 1991, Diatone moved to building to order. Outside Japan the speaker is hard to come by, and one owner, writing that the larger Diatones were sold only at home, records that he had to import his to Australia. Anyone inclined to follow him should remember that each cabinet weighs 87 kilograms and measures 635 millimetres wide, 1,050 high and 460 deep. There are two of them.
 
-![The black rear terminal panel, with two pairs of gold-plated binding posts in grey and red and a label reading DIATONE DS-5000, serial 12739](../../assets/photos/fade-diatone-ds-5000-2.webp)
+![The rear terminal panel of a Diatone DS-5000 with two pairs of binding posts](../../assets/photos/fade-diatone-ds5000-terminals.webp)
 
-*The black rear terminal panel, with two pairs of gold-plated binding posts in grey and red and a label reading DIATONE DS-5000, serial 12739. Photo: hifido.co.jp.*
+*The rear panel, with separate terminals for the woofer. The plate confirms 6 ohms and 250 watts of music power. Photo: hifido.co.jp.*
 
 Larger claims circulate, as they do around any scarce object. One owner reports that an audiophile friend reckoned it would take more than $40,000 to match or better the DS-5000. A forum member holds that it sounds better than Pioneer's Exclusive 2402. Another owner believes it could challenge some Wilson Audio models, while adding, to his credit, that his comparison was not made under ideal conditions. His caution might usefully be extended to the other two. With a speaker whose lowest notes are made jointly with the building, a ranking that leaves out the building has left out one of the contestants.
 

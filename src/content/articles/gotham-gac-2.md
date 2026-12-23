@@ -9,24 +9,28 @@ next: "cards"
 tier: "high"
 category: "cables"
 product: "Gotham GAC-2"
-dek: "A studio cable bought by the reel, and the reason it lies so quietly."
-summary: "Three hundred metres of Gotham's GAC-2, in its double-shielded 10301 form, weigh 6.20 kilograms on the spool. The slimmer-conductored 40102 mini is listed at 6.00."
+dek: "A Swiss studio cable bought by the metre, and the reason it lies so quietly."
+summary: "Gotham’s GAC-2 is sold by the drum to studios and by the metre to anyone with a soldering iron. Its two opposed screens and fine strands explain why home builders keep returning to it."
 date: "2026-09-22"
 updated: "2026-12-23"
 readMinutes: 8
-type: "Interconnect Cable"
+price: "$0.49 per foot / GAC-2/1 at Redco, US"
+priceUsd: 0.49
+type: "Bulk interconnect cable"
+specs: [["Conductors", "2 × 25 strands of 0.10 mm copper"], ["Section", "0.19 mm² (24 AWG)"], ["Screen", "Two bare-copper wire layers"], ["Capacitance", "Below 75 pF/m between conductors"], ["Weight", "6.20 kg per 300 m"]]
+specSource: "Figures from Gotham for the 10301. For official information, consult Gotham."
 pros: ["Good bass weight and dynamics", "Flexible double screen"]
 cons: ["Needs to be terminated", "Small differences do not travel between systems"]
 pull: "Where a single wrap might open slightly as the cable bends, the counter-wound layer lies across the gap."
-sources: [{"label": "gothamcable.com", "url": "https://gothamcable.com/en/gothamcables/installationanalog/10202gac2foilpvc"}, {"label": "gothamcable.com", "url": "https://gothamcable.com/en/gothamcables/installationanalog/10301gac21pvc?appview=1"}, {"label": "gothamcable.com: GAC 21 mini", "url": "https://gothamcable.com/en/gothamcables/balancedanalog/40102-GAC-21-mini?appview=1"}, {"label": "hifivision.com: rotm winner of nov 2014 various diy interconnects by jls001", "url": "https://www.hifivision.com/threads/rotm-winner-of-nov-2014-various-diy-interconnects-by-jls001.55758/#top"}, {"label": "Audiogon: really long xlr", "url": "https://forum.audiogon.com/discussions/really-long-xlr/post?postid=2599369"}, {"label": "What's Best Forum: latest activity", "url": "https://www.whatsbestforum.com/whats-new/latest-activity?before_id=1353721"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/147278-phonokabel-f%C3%BCr-thorens-roksan-und-co/&postID=1980080#post1980080"}, {"label": "gothamaudiousa.com", "url": "https://www.gothamaudiousa.com/products/10122-gac-2?pr_prod_strat=e5_desc&pr_rec_id=f23a60b88&pr_rec_pid=7533564199017&pr_ref_pid=7536378216553&pr_seq=uniform"}, {"label": "gothamasia.com", "url": "https://gothamasia.com/en/gothamcables/stereoanalog?pagePreview=1"}]
-image: {"src": "../../assets/photos/fade-gotham-gac-2-1.webp", "alt": "A coiled pair of purple-jacketed GAC-2 RCA interconnects on grey fabric, their black plug housings marked with red and blue rings", "fit": "cover", "tone": "graphite", "credit": "quartzacoustic.com"}
-thumb: {"src": "../../assets/photos/fade-gotham-gac-2-1.webp", "alt": "A coiled pair of purple-jacketed GAC-2 RCA interconnects on grey fabric, their black plug housings marked with red and blue rings", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Gotham: 10202 GAC-2/foil", "url": "https://gothamcable.com/en/gothamcables/installationanalog/10202gac2foilpvc"}, {"label": "Gotham: 10301 GAC-2/1", "url": "https://gothamcable.com/en/gothamcables/installationanalog/10301gac21pvc?appview=1"}, {"label": "Gotham: 40102 GAC-2/1 mini", "url": "https://gothamcable.com/en/gothamcables/balancedanalog/40102-GAC-21-mini?appview=1"}, {"label": "HiFiVision: home-made interconnects compared (2014)", "url": "https://www.hifivision.com/threads/rotm-winner-of-nov-2014-various-diy-interconnects-by-jls001.55758/#top"}, {"label": "Audiogon: really long XLR runs", "url": "https://forum.audiogon.com/discussions/really-long-xlr/post?postid=2599369"}, {"label": "Analog Forum (Germany): phono cable for Thorens and Roksan", "url": "https://www.analog-forum.de/wbboard/index.php?thread/147278-phonokabel-f%C3%BCr-thorens-roksan-und-co/&postID=1980080#post1980080"}, {"label": "Gotham Audio USA: 10122 GAC-2", "url": "https://www.gothamaudiousa.com/products/10122-gac-2?pr_prod_strat=e5_desc&pr_rec_id=f23a60b88&pr_rec_pid=7533564199017&pr_ref_pid=7536378216553&pr_seq=uniform"}, {"label": "Gotham Asia: stereo analogue cables", "url": "https://gothamasia.com/en/gothamcables/stereoanalog?pagePreview=1"}, {"label": "Redco: Gotham GAC-2/1 price per foot", "url": "https://www.redco.com/Gotham-GAC-2-1-Professional-balanced-installation-cable-with-small-diameter-and-double-shield.html"}]
+image: {"src": "../../assets/photos/fade-gotham-gac-2-coil.webp", "alt": "A coiled pair of purple-jacketed GAC-2 interconnects with black RCA plugs ringed in red and blue", "fit": "cover", "tone": "graphite", "credit": "quartzacoustic.com"}
+thumb: {"src": "../../assets/photos/fade-gotham-gac-2-coil.webp", "alt": "A coiled pair of purple-jacketed GAC-2 interconnects with black RCA plugs ringed in red and blue", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
 Three hundred metres of Gotham's GAC-2, in its double-shielded 10301 form, weigh 6.20 kilograms on the spool. The slimmer-conductored 40102 mini is listed at 6.00. Divide the first figure by its length and each metre comes to a little under 21 grams; the second gives exactly 20. These are spool weights, so whatever belongs to the reel is folded into the sum, and the cable itself can weigh no more than that. A two-metre stereo pair would draw four metres from the drum, at most some 80 grams of wire before a plug is fitted. The rest waits for other rooms, other runs, other hands.
 
-That is the scale on which this Swiss cable was conceived. GAC-2 is professional stock for balanced installation and microphone lines, sold by the reel and adopted by home builders because it costs little and solders easily. The 10301 measures 3.5 millimetres across, a PVC skin over two layers of bare copper wire shield. Inside, each conductor is a bundle of 25 strands, every strand a tenth of a millimetre thick, together making 0.19 square millimetres, or 24 AWG, within polyethylene insulation. When that insulation is stripped, the strands are meant to stay gathered and not splay into a small copper brush. It is a modest design aim. Anyone who has coaxed a stray filament away from a solder cup will understand why it was wanted.
+That is the scale on which this Swiss cable was conceived. GAC-2 is professional stock for balanced installation and microphone lines, sold by the reel and adopted by home builders because it costs little and solders easily. Redco in the United States asks $0.49 a foot for the 10301, and $0.41 by the drum. The 10561 Ultra Pro was listed in Europe at about $12 a metre. The 10301 measures 3.5 millimetres across, a PVC skin over two layers of bare copper wire shield. Inside, each conductor is a bundle of 25 strands, every strand a tenth of a millimetre thick, together making 0.19 square millimetres, or 24 AWG, within polyethylene insulation. When that insulation is stripped, the strands are meant to stay gathered and not splay into a small copper brush. It is a modest design aim. Anyone who has coaxed a stray filament away from a solder cup will understand why it was wanted.
 
 ## One Name, Several Cables
 
@@ -74,9 +78,9 @@ The listening reports are best read as entries in a workshop book: one owner, on
 
 Below the Gotham, Reference Lab's RMIC05 received 7.5; GAC-2 uncovered more detail and drew a clearer left-to-right separation. The Helusound AES/EBU cable from Helukabel also scored 7.5, yielding to GAC-2 in bass weight and dynamics. AudioArt's IC-3 was placed at 6, behind it in resolution and treble. Such scores record a preference, and no table of ohms and picofarads will reproduce them. A quarter of a point, in particular, is too fine a margin to carry from one equipment rack to another.
 
-![Two black GAC-2 RCA plugs with silver pins, one ringed in blue and one in red, beside the coiled purple cable on a textured grey surface](../../assets/photos/fade-gotham-gac-2-2.webp)
+![Two black RCA plugs with silver pins, ringed in blue and red, beside the coiled purple cable](../../assets/photos/fade-gotham-gac-2-plugs.webp)
 
-*Two black GAC-2 RCA plugs with silver pins, one ringed in blue and one in red, beside the coiled purple cable on a textured grey surface. Photo: quartzacoustic.com.*
+*GAC-2 made up as a pair of RCA leads by a small workshop; Gotham sells the cable itself by the metre. Photo: quartzacoustic.com.*
 
 A listener using the 1040X was held by its lifelike rhythm and by the way it followed small rises and falls in loudness, yet missed body and tone in the upper bass and lower midrange. That is a meaningful absence: it is the region that gives a cello its chest and a baritone much of his warmth. The 1040X was also reported to be more dynamically expressive than the Ultra Pro 10561. Anyone tempted to treat lower capacitance as an automatic promotion should notice that this verdict ran the other way.
 

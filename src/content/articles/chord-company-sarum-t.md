@@ -9,24 +9,27 @@ next: "feature"
 tier: "high"
 category: "cables"
 product: "Chord Company Sarum T"
-dek: "When the headline difference is the dielectric, the inference is not hard to draw."
-summary: "Begin at the plug, where a white FEP jacket meets ChorAlloy-plated brass and slips inside it. Now travel inward."
+dek: "The headline change is in the insulation, exactly where nobody can look."
+summary: "The Sarum T is the older Sarum with a new material around its wires. Owners with Naim systems are its natural public, and the cable one step above costs about twice as much."
 date: "2026-09-18"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Interconnect Cable"
+price: "£2,800 / 1 m RCA pair, UK"
+type: "Hand-built interconnect"
+specs: [["Conductors", "Silver-plated oxygen-free copper"], ["Insulation", "Taylon"], ["Geometry", "Super ARAY"], ["Plating", "ChorAlloy"], ["Standard length", "1 m"]]
+specSource: "Figures from Chord Company. For official information, consult Chord Company."
 pros: ["At home with Naim systems", "Low noise from its insulation and screening"]
 cons: ["ChordMusic is a clear step above", "Descriptions often concern its siblings"]
 pull: "If the Sarum T has a natural habitat, it is a sitting room with a Naim system in it."
-sources: [{"label": "chord.co.uk", "url": "https://chord.co.uk/tag/award/"}, {"label": "chord.co.uk", "url": "https://chord.co.uk/blog/page/11/"}, {"label": "chord.co.uk: product review chord sarum ear dec 2017", "url": "https://chord.co.uk/pl/recenzje/product-review-chord-sarum-ear-dec-2017/"}, {"label": "Naim Audio Community: chord cables", "url": "https://community.naimaudio.com/t/chord-cables/36619/160"}, {"label": "What's Best Forum: chord company high end vienna 2026", "url": "https://www.whatsbestforum.com/threads/chord-company-high-end-vienna-2026.42556/#post-1136577"}, {"label": "Naim Audio Community: powerblock bar", "url": "https://community.naimaudio.com/t/powerblock-bar/36277/162"}, {"label": "oxfordaudio.co.uk: sarum t super aray aes ebu", "url": "https://www.oxfordaudio.co.uk/products/sarum-t-super-aray-aes-ebu?pr_prod_strat=e5_desc&pr_rec_id=c89803b0c&pr_rec_pid=9036922126603&pr_ref_pid=9037173555467&pr_seq=uniform"}, {"label": "audiot.co.uk: p 25669 chord company sarum t super aray interconnect audio t.aspx", "url": "https://audiot.co.uk/p-25669-chord-company-sarum-t-super-aray-interconnect-audio-t.aspx"}]
-image: {"src": "../../assets/photos/fade-chord-company-sarum-t-1.webp", "alt": "Where the story starts: a loose loop of white braided Sarum T, its metal DIN plug nearest the eye", "fit": "cover", "tone": "graphite", "credit": "theaudiobarn.co.uk"}
-thumb: {"src": "../../assets/photos/fade-chord-company-sarum-t-1.webp", "alt": "Where the story starts: a loose loop of white braided Sarum T, its metal DIN plug nearest the eye", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Chord Company: awards", "url": "https://chord.co.uk/tag/award/"}, {"label": "Chord Company: news", "url": "https://chord.co.uk/blog/page/11/"}, {"label": "The Ear: Sarum review (December 2017), on Chord’s site", "url": "https://chord.co.uk/pl/recenzje/product-review-chord-sarum-ear-dec-2017/"}, {"label": "Naim Audio Community: Chord cables", "url": "https://community.naimaudio.com/t/chord-cables/36619/160"}, {"label": "What’s Best Forum: Chord Company at HIGH END Vienna 2026", "url": "https://www.whatsbestforum.com/threads/chord-company-high-end-vienna-2026.42556/#post-1136577"}, {"label": "Naim Audio Community: Powerblock bar", "url": "https://community.naimaudio.com/t/powerblock-bar/36277/162"}, {"label": "Oxford Audio: Sarum T AES/EBU", "url": "https://www.oxfordaudio.co.uk/products/sarum-t-super-aray-aes-ebu?pr_prod_strat=e5_desc&pr_rec_id=c89803b0c&pr_rec_pid=9036922126603&pr_ref_pid=9037173555467&pr_seq=uniform"}, {"label": "Audio T: Sarum T interconnect", "url": "https://audiot.co.uk/p-25669-chord-company-sarum-t-super-aray-interconnect-audio-t.aspx"}, {"label": "StereoNET: Chord Company Sarum T XLR review (October 2023)", "url": "https://www.stereonet.com/au/reviews/chord-company-sarum-t-analogue-xlr-cables-review"}]
+image: {"src": "../../assets/photos/cut-chord-sarum-t-din-xlr.webp", "alt": "A Chord Sarum T lead with a five-pin DIN plug at one end and XLR plugs at the other", "fit": "contain", "tone": "studio", "credit": "theaudiobarn.co.uk"}
+thumb: {"src": "../../assets/photos/cut-chord-sarum-t-din-xlr.webp", "alt": "A Chord Sarum T lead with a five-pin DIN plug at one end and XLR plugs at the other", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Begin at the plug, where a white FEP jacket meets ChorAlloy-plated brass and slips inside it. Now travel inward. Past the outer skin that the hand touches and the carpet brushes lies a shield which, in this DIN form, is built up in five layers, with acoustic and damping material, precision foil and braid all named among them. Beneath the last of that careful swaddling runs silver-plated, oxygen-free copper, in the arrangement Chord Company calls Super ARAY. And there, between the metal and everything else, is Taylon.
 
-The eye can go no further. Taylon is Chord's own material, and the thing that most clearly separates the Sarum T from the Sarum that came before it sits exactly where nobody can look without taking a knife to an expensive cable. We are asked to care a great deal about a layer we will never see. It is a fair thing to ask, provided we are allowed some questions in return.
+The eye can go no further. Taylon is Chord's own material, and the thing that most clearly separates the Sarum T from the Sarum that came before it sits exactly where nobody can look without taking a knife to an expensive cable. We are asked to care a great deal about a layer we will never see. It is a fair thing to ask, provided we are allowed some questions in return. A metre pair with RCA plugs has been listed at £2,800 and the balanced version at £3,150, so the questions belong to someone whose system is already finished.
 
 ## The Layer You Cannot See
 
@@ -48,9 +51,9 @@ The Sarum T is built by hand rather than mass-produced, and its ingredients can 
 
 Then the shielding, where the counting grows untidy. The DIN version is specified with five layers. A Russian report, meanwhile, speaks of two screens on the Sarum T against six on ChordMusic. The two accounts may well be counting different things, since a damping layer is a layer without being a screen, and the five-layer figure is best attached to the DIN construction for which it is given. Either way, the conductors are guarded mechanically as well as electrically, and Chord evidently regards both kinds of guarding as part of the sound.
 
-![A pair of light blue-grey braided leads with silver DIN connectors, black sleeves and a single red ring, the white labels naming them Sarum T](../../assets/photos/fade-chord-company-sarum-t-2.webp)
+![A pale braided Chord Sarum lead with silver DIN plugs and white labels](../../assets/photos/cut-chord-sarum-din.webp)
 
-*A pair of light blue-grey braided leads with silver DIN connectors, black sleeves and a single red ring, the white labels naming them Sarum T. Photo: audiosanctuary.co.uk.*
+*An earlier Sarum with DIN plugs, before the T was added to the name. Photo: audiosanctuary.co.uk.*
 
 At the ends, the contact surfaces are plated in ChorAlloy. The RCA plugs have a high-performance PTFE surround, so the material that was shown the door inside the cable still has a post at the entrance, while the DIN connectors use the plated brass with which we began. The balanced version deserves a word of its own. It is a dedicated XLR design with an adapted conductor layout, not the single-ended cable with different plugs fitted, and those who run balanced equipment should ask for it by name.
 
@@ -76,11 +79,11 @@ If the Sarum T has a natural habitat, it is a sitting room with a Naim system in
 
 The neighbours bear this out. One runs a Sarum T interconnect on a Naim 552 preamplifier, with Sarum T mains leads elsewhere, and regards this level of the range as the point where the money is most sensibly spent. Another has gone most of the way to a full loom, with DIN interconnects and speaker cables in place and XLR leads planned for the 300 DR, and reports being very happy. These are contented owners describing their own arrangements. That is worth something, though contentment after purchase is a common condition and not quite the same as a comparison.
 
-![Grey braided leads with red and black plugs at one end, a spade-terminated earth wire alongside and a right-angle connector at the other](../../assets/photos/fade-chord-company-sarum-t-3.webp)
+![A grey braided tonearm lead with RCA plugs, an earth wire and a right-angled connector](../../assets/photos/cut-chord-sarum-t-tonearm.webp)
 
-*Grey braided leads with red and black plugs at one end, a spade-terminated earth wire alongside and a right-angle connector at the other. Photo: classaaudio.com.au.*
+*The Sarum T made up as a tonearm lead, with its separate earth wire. Photo: classaaudio.com.au.*
 
-As for character, *The Ear* found high resolution and excellent timing, with the flow of the music left intact, and that last clause is the interesting one. A cable that sharpens the edges of notes can easily leave a performance sounding like a series of well-lit events, each admirable and none much connected to the next. The aims here, stable phase behaviour from the dielectric and less high-frequency disturbance from the geometry, point the other way, toward detail that arrives in time and in proportion, so that the bass player and the drummer remain audibly in the same conversation. Whether they do so in your system is a matter the construction can suggest but cannot decide.
+As for character, StereoNET tried the balanced version in 2023, called it very clean and neutral, and preferred it to Nordost’s Heimdall 2. *The Ear* found high resolution and excellent timing, with the flow of the music left intact, and that last clause is the interesting one. A cable that sharpens the edges of notes can easily leave a performance sounding like a series of well-lit events, each admirable and none much connected to the next. The aims here, stable phase behaviour from the dielectric and less high-frequency disturbance from the geometry, point the other way, toward detail that arrives in time and in proportion, so that the bass player and the drummer remain audibly in the same conversation. Whether they do so in your system is a matter the construction can suggest but cannot decide.
 
 Patience is advised. One owner found that the Sarum T needed a fair amount of running-in before it gave of its best. Some of that may be the listener settling in as much as the cable, but the practical lesson is the same: do not pass judgement on the first evening.
 
