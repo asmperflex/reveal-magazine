@@ -10,27 +10,27 @@ tier: "high"
 category: "loudspeakers"
 product: "EMI DLS-529X"
 dek: "A 1970s EMI judged by the control of its bass, and by what its mesh does to the treble."
-summary: "The argument over the EMI DLS-529X begins at 4500 Hz, where a pair of 7 cm cone tweeters, type 99110B, takes over from an elliptical woofer. One camp hears these small units as harsh and finds that they roll off early."
+summary: "A British two-way of around 1970 with an elliptical woofer, a pair of small cone tweeters and a metal mesh that is part of the acoustics. Take the veil off and, by report, it stops working."
 date: "2026-11-29"
 updated: "2026-12-23"
 readMinutes: 8
 type: "Loudspeaker"
-pros: ["Bass judged by control and pitch definition", "Smooth manner, with harshness deliberately kept out"]
-cons: ["Some owners wish for a more open, transparent treble", "Around fifty years of service: component values may have drifted"]
+pros: ["Efficient enough for small vintage amplifiers, by one owner's comparison", "Sealed bass, judged by control and pitch definition", "A surround that has outlived most of its rivals"]
+cons: ["The treble strikes some owners as less than smooth or extended", "Fifty-year-old crossover capacitors need checking", "A 4-ohm load, with no published curve"]
 pull: "Harshness is precisely what EMI set out to avoid."
-sources: [{"label": "AudioKarma: emi dls529x", "url": "https://audiokarma.org/forums/threads/emi-dls529x.170513/"}, {"label": "AudioKarma: beautiful vintage jensen tf 3 speakers", "url": "https://audiokarma.org/forums/threads/beautiful-vintage-jensen-tf-3-speakers.380255/#post-4796864"}, {"label": "community.classicspeakerpages.net: restore early ish ar 5 pair", "url": "https://community.classicspeakerpages.net/topic/16100-restore-early-ish-ar-5-pair/#elShareItem_1321921207_menu"}, {"label": "kodo-alma.blogspot.com: emi dls 529", "url": "http://kodo-alma.blogspot.com/2011/12/emi-dls-529.html?m=1#more"}]
+sources: [{"label": "AudioKarma: EMI DLS529X", "url": "https://audiokarma.org/forums/threads/emi-dls529x.170513/"}, {"label": "AudioKarma: Jensen TF-3 speakers", "url": "https://audiokarma.org/forums/threads/beautiful-vintage-jensen-tf-3-speakers.380255/#post-4796864"}, {"label": "Classic Speaker Pages: AR-5 restoration", "url": "https://community.classicspeakerpages.net/topic/16100-restore-early-ish-ar-5-pair/#elShareItem_1321921207_menu"}, {"label": "Kodo Alma (Japan): EMI DLS-529 in detail", "url": "http://kodo-alma.blogspot.com/2011/12/emi-dls-529.html?m=1"}, {"label": "diyAudio: DLS529 drivers and crossover", "url": "https://www.diyaudio.com/community/threads/e-m-i-dls529-two-way-4ohm-drivers-are-the-emi-319.256418"}]
 image: {"src": "../../assets/photos/fade-emi-dls-529x-1.webp", "alt": "An ornament for a loudspeaker best known behind its mesh.", "fit": "cover", "tone": "graphite", "credit": "maker"}
 thumb: {"src": "../../assets/photos/fade-emi-dls-529x-1.webp", "alt": "An ornament for a loudspeaker best known behind its mesh.", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
-The argument over the EMI DLS-529X begins at 4500 Hz, where a pair of 7 cm cone tweeters, type 99110B, takes over from an elliptical woofer. One camp hears these small units as harsh and finds that they roll off early. Some owners put it more gently, wishing only for a treble that was more open and transparent.
+The argument over the EMI DLS-529X begins at 4500 Hz, where a pair of 7 cm cone tweeters, type 99110B, takes over from an elliptical woofer. One camp, in an AudioKarma discussion, finds the treble neither smooth nor extended, and the owner of a related EMI model calls its tweeters harsh and early to roll off. Others put it more gently, wishing only for a treble that was more open and transparent. The question matters to anyone who meets a pair second-hand, which is now the only way to meet one; no original price has come to light, and no agreed one exists today.
 
 The other camp asks what exactly is being heard after some fifty years of service. Between amplifier and tweeter sits a crossover whose capacitors have aged along with everything else. A capacitor that has drifted from its value, or gained internal resistance, alters what a tweeter receives and therefore what it is blamed for. On this view, at least part of the hardness and part of the shortened top belong to the network and have been charged to the driver.
 
 ## The Ellipse and Its Inner Metal
 
-The dispute concerns the upper register, but the character of this British loudspeaker, a product of the late 1960s and 1970s, is set lower down. Its woofer, the 92390AL, is an elliptical unit measuring 13 by 9 inches, with a pulp outer cone and an inner elliptical section of aluminium. Together they form a mechanical two-way, full-range driver in which the division of labour is built into the moving parts.
+The dispute concerns the upper register, but the character of this British loudspeaker, usually placed in the late 1960s and 1970s, is set lower down. (One Japanese collector reads the serial number of his alnico pair as 1961.) Its woofer, the 92390AL, is an elliptical unit measuring 13 by 9 inches, with a pulp outer cone and an inner elliptical section of aluminium. Together they form a mechanical two-way, full-range driver in which the division of labour is built into the moving parts.
 
 The principle is familiar. At low frequencies the whole diaphragm is asked to move together and shift air. As frequency rises, a light, stiff central section can continue to radiate while the outer region contributes progressively less. Much therefore happens in the cone itself before the electrical network intervenes. The 92390AL reaches its 4500 Hz handover as a driver conceived with upper frequencies in mind.
 
@@ -64,7 +64,7 @@ The soundstage is also said to stay relatively consistent across listening posit
 
 ## Ferrite After Alnico
 
-The suffix marks a change of magnet. Early examples of the DLS-529 used alnico; the DLS-529X, the later variant, uses ferrite. The letter is small, but it matters to those who rank the two.
+The suffix marks a change of magnet. Early examples of the DLS-529 used alnico; the DLS-529X, the later variant, generally uses ferrite, though alnico examples with the same badge are reported. The letter is small, but it matters to those who rank the two.
 
 The general view places the ferrite version below its alnico predecessor. It is an opinion to be recorded without inflation, because no measured comparison accompanies it. The ferrite implementation is, by the same body of opinion, well executed. Second place within one family is a narrower matter than a fault.
 
@@ -80,7 +80,7 @@ Yet one forum member has likened the high-end sheen of the Jensen TF-3C to that 
 
 The network that divides the signal is designated 4500/4, and it is the natural first place to look when the treble disappoints. Capacitors are perishable in a way that a magnet or a sheet of plywood generally is not. Testing them is a modest job for a competent technician, and replacing those found out of tolerance removes one variable from the argument. Values should follow the originals. The old parts are worth keeping, so that every step can be traced and, if necessary, reversed.
 
-Elsewhere the materials have fared unevenly. The surround, a nylon-based rubberised material, is noted for surviving fifty years, which may spare the owner one of the commoner repairs in old loudspeakers. The elliptical woofer can nonetheless sag with time, its weight drawing the moving assembly out of true. The known remedy is to rotate the cone through 180 degrees, so that gravity begins to work from the other side.
+Elsewhere the materials have fared unevenly. The surround, a nylon-based rubberised material, is noted for surviving fifty years, which may spare the owner one of the commoner repairs in old loudspeakers. The elliptical woofer can nonetheless sag with time, its weight drawing the moving assembly out of true. One owner of a related model cured it by rotating the driver through 180 degrees, so that gravity begins to work from the other side.
 
 One poster reports that the cabinets on his pair are a little rough and will require some work if he keeps them. Veneer can be repaired, but the internal volume should be left as it is, the damping bags returned to their places and the mesh preserved unaltered. A restorer who improves the box in the ordinary sense may undo the loudspeaker, much as an overzealous cleaner can take the coating off a lens along with the dirt.
 

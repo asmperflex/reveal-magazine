@@ -140,18 +140,19 @@ def save(d):
 
 def deal(pieces, todo, tries=400):
     """Choose a frame for each piece in `todo`: the best fit for its content that the law allows, the least seen first.
-    A crowded stretch can run out of frames; then deal again with a little chance (fixed seed, so the result is repeatable)."""
+    A crowded stretch can run out of frames; then deal again with a little chance (fixed seed, so the result is repeatable).
+    Every other turn deals from the newest piece back, so that a long batch behind the shelf meets the settled pieces first."""
     asked = {d['_id']: (d.get('layout'), d.get('ending'), d.get('next')) for d in todo}
     for turn in range(tries):
-        stuck = _deal(pieces, todo, random.Random(turn), 0 if turn == 0 else 1 + turn / 40)
+        stuck = _deal(pieces, todo, random.Random(turn), 0 if turn == 0 else 1 + turn / 40, back=turn % 2 == 1)
         if not stuck: return
         for d in todo: d['layout'], d['ending'], d['next'] = asked[d['_id']]
     raise SystemExit(f'{stuck}: no page frame left that has not been used within {WINDOW} pieces. Design a new layout or ending; do not lower the law.')
 
 
-def _deal(pieces, todo, rnd, chance):
+def _deal(pieces, todo, rnd, chance, back=False):
     waiting = {d['_id'] for d in todo}
-    for i, d in enumerate(pieces):
+    for i, d in reversed(list(enumerate(pieces))) if back else enumerate(pieces):
         if d['_id'] not in waiting: continue
         settled = lambda x: x['_id'] not in waiting
         around = [x for x in pieces[max(0, i - WINDOW):i] + pieces[i + 1:i + 1 + WINDOW] if settled(x)]
@@ -159,7 +160,7 @@ def _deal(pieces, todo, rnd, chance):
         beside = [x for x in pieces[max(0, i - 1):i] + pieces[i + 1:i + 2] if settled(x)]
         taken = {frame(x) for x in around}
         n = lambda k, v, xs: sum(x.get(k) == v for x in xs)
-        recent = [x for x in pieces[max(0, i - 10):i] if settled(x)]
+        recent = [x for x in (pieces[i + 1:i + 11] if back else pieces[max(0, i - 10):i]) if settled(x)]
         best = None
         for lay, a in layouts(d).items():
             for end, b in endings(d).items():

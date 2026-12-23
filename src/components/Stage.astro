@@ -24,6 +24,6 @@ const ws = img ? [...new Set(widths.filter((w) => w < img.src.width).concat(Math
   ) : (
     <div class="np" aria-hidden="true">{top && <small>{top}</small>}<b>{name}</b><i>Reveal</i></div>
   )}
-  {credit && img?.credit && <small class="credit">{tr('Photo')}: {img.credit}</small>}
+  {credit && img?.credit && <small class="credit">{img.credit.startsWith('Illustration') ? img.credit : `${tr('Photo')}: ${img.credit}`}</small>}
   <slot />
 </div>

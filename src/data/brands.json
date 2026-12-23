@@ -626,7 +626,7 @@
   "id": "eico",
   "name": "Eico",
   "origin": "United States",
-  "dek": "American maker of amplifiers sold as kits or ready built.",
+  "dek": "American maker of valve amplifiers and test gear, sold as kits or ready built.",
   "tier": "high",
   "creed": "First in Reveal: the Eico HF-81.",
   "philosophy": "Reveal's first piece on this house looks at the Eico HF-81.",
@@ -645,7 +645,7 @@
  {
   "id": "darlington-labs",
   "name": "Darlington Labs",
-  "origin": "United States",
+  "origin": "Roslindale, Massachusetts, USA",
   "dek": "Small American maker of phono preamplifiers.",
   "tier": "high",
   "creed": "First in Reveal: the Darlington Labs MP-7.",
@@ -1091,7 +1091,7 @@
   "id": "horning",
   "name": "Hørning",
   "origin": "Denmark",
-  "dek": "Danish loudspeaker maker.",
+  "dek": "Danish maker of high-efficiency floorstanding loudspeakers.",
   "tier": "high",
   "creed": "First in Reveal: the Hørning Perikles.",
   "philosophy": "Reveal's first piece on this house looks at the Hørning Perikles.",
@@ -1111,7 +1111,7 @@
   "id": "emi",
   "name": "EMI",
   "origin": "United Kingdom",
-  "dek": "British loudspeaker maker.",
+  "dek": "British electronics and record company that also made loudspeaker drive units.",
   "tier": "high",
   "creed": "First in Reveal: the EMI DLS-529X.",
   "philosophy": "Reveal's first piece on this house looks at the EMI DLS-529X.",
@@ -1120,8 +1120,8 @@
  {
   "id": "grace-design",
   "name": "Grace Design",
-  "origin": "United States",
-  "dek": "American maker of amplifiers.",
+  "origin": "Lyons, Colorado, USA",
+  "dek": "American maker of monitor controllers, preamplifiers and headphone amplifiers for studios.",
   "tier": "high",
   "creed": "First in Reveal: the Grace Design m905.",
   "philosophy": "Reveal's first piece on this house looks at the Grace Design m905.",
@@ -1140,8 +1140,8 @@
  {
   "id": "design-acoustics",
   "name": "Design Acoustics",
-  "origin": "United States",
-  "dek": "American loudspeaker maker.",
+  "origin": "California, USA",
+  "dek": "American maker of wide-dispersion loudspeakers in the 1970s and after.",
   "tier": "high",
   "creed": "First in Reveal: the Design Acoustics D-12.",
   "philosophy": "Reveal's first piece on this house looks at the Design Acoustics D-12.",
@@ -3366,6 +3366,1926 @@
   "tier": "high",
   "creed": "First in Reveal: the Eastern Electric Minimax DAC.",
   "philosophy": "Reveal's first piece on this house looks at the Eastern Electric Minimax DAC.",
+  "hallmarks": []
+ },
+ {
+  "id": "immedia",
+  "name": "Immedia",
+  "origin": "United States",
+  "dek": "American maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Immedia RPM-2.",
+  "philosophy": "Reveal's first piece on this house looks at the Immedia RPM-2.",
+  "hallmarks": []
+ },
+ {
+  "id": "charisma-audio",
+  "name": "Charisma Audio",
+  "origin": "Canada",
+  "dek": "Canadian maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Charisma Audio Signature One.",
+  "philosophy": "Reveal's first piece on this house looks at the Charisma Audio Signature One.",
+  "hallmarks": []
+ },
+ {
+  "id": "jamo",
+  "name": "Jamo",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Jamo Concert 8.",
+  "philosophy": "Reveal's first piece on this house looks at the Jamo Concert 8.",
+  "hallmarks": []
+ },
+ {
+  "id": "klein-hummel",
+  "name": "Klein + Hummel",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Klein + Hummel O 500 C.",
+  "philosophy": "Reveal's first piece on this house looks at the Klein + Hummel O 500 C.",
+  "hallmarks": []
+ },
+ {
+  "id": "duson",
+  "name": "Duson",
+  "origin": "Netherlands",
+  "dek": "Dutch maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Duson PA50.",
+  "philosophy": "Reveal's first piece on this house looks at the Duson PA50.",
+  "hallmarks": []
+ },
+ {
+  "id": "tsakiridis-devices",
+  "name": "Tsakiridis Devices",
+  "origin": "Greece",
+  "dek": "Greek maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Tsakiridis Devices Aeolos.",
+  "philosophy": "Reveal's first piece on this house looks at the Tsakiridis Devices Aeolos.",
+  "hallmarks": []
+ },
+ {
+  "id": "dunlavy-audio-labs",
+  "name": "Dunlavy Audio Labs",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Dunlavy Audio Labs SC-VI.",
+  "philosophy": "Reveal's first piece on this house looks at the Dunlavy Audio Labs SC-VI.",
+  "hallmarks": []
+ },
+ {
+  "id": "klotz",
+  "name": "Klotz",
+  "origin": "Germany",
+  "dek": "German maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Klotz MC5000.",
+  "philosophy": "Reveal's first piece on this house looks at the Klotz MC5000.",
+  "hallmarks": []
+ },
+ {
+  "id": "mastersound",
+  "name": "Mastersound",
+  "origin": "Italy",
+  "dek": "Italian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Mastersound Dueundici.",
+  "philosophy": "Reveal's first piece on this house looks at the Mastersound Dueundici.",
+  "hallmarks": []
+ },
+ {
+  "id": "gale",
+  "name": "Gale",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Gale GS401A.",
+  "philosophy": "Reveal's first piece on this house looks at the Gale GS401A.",
+  "hallmarks": []
+ },
+ {
+  "id": "lexicon",
+  "name": "Lexicon",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Lexicon MC-12.",
+  "philosophy": "Reveal's first piece on this house looks at the Lexicon MC-12.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-consulting",
+  "name": "Audio Consulting",
+  "origin": "Switzerland",
+  "dek": "Swiss maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio Consulting R-evolution Minima.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio Consulting R-evolution Minima.",
+  "hallmarks": []
+ },
+ {
+  "id": "gold-note",
+  "name": "Gold Note",
+  "origin": "Italy",
+  "dek": "Italian maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Gold Note Pianosa.",
+  "philosophy": "Reveal's first piece on this house looks at the Gold Note Pianosa.",
+  "hallmarks": []
+ },
+ {
+  "id": "jico",
+  "name": "Jico",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Jico Clipper.",
+  "philosophy": "Reveal's first piece on this house looks at the Jico Clipper.",
+  "hallmarks": []
+ },
+ {
+  "id": "custom-design",
+  "name": "Custom Design",
+  "origin": "United Kingdom",
+  "dek": "British stand maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Custom Design FS 104 Signature.",
+  "philosophy": "Reveal's first piece on this house looks at the Custom Design FS 104 Signature.",
+  "hallmarks": []
+ },
+ {
+  "id": "harwood-acoustics",
+  "name": "Harwood Acoustics",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Harwood Acoustics LS3/5a.",
+  "philosophy": "Reveal's first piece on this house looks at the Harwood Acoustics LS3/5a.",
+  "hallmarks": []
+ },
+ {
+  "id": "joseph-audio",
+  "name": "Joseph Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Joseph Audio Pearl3.",
+  "philosophy": "Reveal's first piece on this house looks at the Joseph Audio Pearl3.",
+  "hallmarks": []
+ },
+ {
+  "id": "audia-flight",
+  "name": "Audia Flight",
+  "origin": "Italy",
+  "dek": "Italian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audia Flight Strumento N°1.",
+  "philosophy": "Reveal's first piece on this house looks at the Audia Flight Strumento N°1.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-experience",
+  "name": "Audio Experience",
+  "origin": "Hong Kong",
+  "dek": "Hong Kong maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio Experience Symphonies Plus.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio Experience Symphonies Plus.",
+  "hallmarks": []
+ },
+ {
+  "id": "meridian",
+  "name": "Meridian",
+  "origin": "United Kingdom",
+  "dek": "British maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Meridian 808 Reference Digital Disc Player.",
+  "philosophy": "Reveal's first piece on this house looks at the Meridian 808 Reference Digital Disc Player.",
+  "hallmarks": []
+ },
+ {
+  "id": "fyne-audio",
+  "name": "Fyne Audio",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Fyne Audio F1-12.",
+  "philosophy": "Reveal's first piece on this house looks at the Fyne Audio F1-12.",
+  "hallmarks": []
+ },
+ {
+  "id": "argon-audio",
+  "name": "Argon Audio",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Argon Audio Forte A4.",
+  "philosophy": "Reveal's first piece on this house looks at the Argon Audio Forte A4.",
+  "hallmarks": []
+ },
+ {
+  "id": "lansche-audio",
+  "name": "Lansche Audio",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Lansche Audio No. 7.2.",
+  "philosophy": "Reveal's first piece on this house looks at the Lansche Audio No. 7.2.",
+  "hallmarks": []
+ },
+ {
+  "id": "weiss",
+  "name": "Weiss",
+  "origin": "Switzerland",
+  "dek": "Swiss maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Weiss DAC502.",
+  "philosophy": "Reveal's first piece on this house looks at the Weiss DAC502.",
+  "hallmarks": []
+ },
+ {
+  "id": "cec",
+  "name": "CEC",
+  "origin": "Japan",
+  "dek": "Japanese maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the CEC TL0 3.0.",
+  "philosophy": "Reveal's first piece on this house looks at the CEC TL0 3.0.",
+  "hallmarks": []
+ },
+ {
+  "id": "volti-audio",
+  "name": "Volti Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Volti Audio Rival.",
+  "philosophy": "Reveal's first piece on this house looks at the Volti Audio Rival.",
+  "hallmarks": []
+ },
+ {
+  "id": "karlson",
+  "name": "Karlson",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Karlson K15.",
+  "philosophy": "Reveal's first piece on this house looks at the Karlson K15.",
+  "hallmarks": []
+ },
+ {
+  "id": "leema-acoustics",
+  "name": "Leema Acoustics",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Leema Acoustics Pyxis.",
+  "philosophy": "Reveal's first piece on this house looks at the Leema Acoustics Pyxis.",
+  "hallmarks": []
+ },
+ {
+  "id": "brodmann",
+  "name": "Brodmann",
+  "origin": "Austria",
+  "dek": "Austrian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Brodmann F1.",
+  "philosophy": "Reveal's first piece on this house looks at the Brodmann F1.",
+  "hallmarks": []
+ },
+ {
+  "id": "franc-audio-accessories",
+  "name": "Franc Audio Accessories",
+  "origin": "Poland",
+  "dek": "Polish maker of supports and room equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Franc Audio Accessories Classic.",
+  "philosophy": "Reveal's first piece on this house looks at the Franc Audio Accessories Classic.",
+  "hallmarks": []
+ },
+ {
+  "id": "usher-audio",
+  "name": "Usher Audio",
+  "origin": "Taiwan",
+  "dek": "Taiwanese loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Usher Audio BE-10.",
+  "philosophy": "Reveal's first piece on this house looks at the Usher Audio BE-10.",
+  "hallmarks": []
+ },
+ {
+  "id": "roksan",
+  "name": "Roksan",
+  "origin": "United Kingdom",
+  "dek": "British maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Roksan Xerxes.",
+  "philosophy": "Reveal's first piece on this house looks at the Roksan Xerxes.",
+  "hallmarks": []
+ },
+ {
+  "id": "penaudio",
+  "name": "Penaudio",
+  "origin": "Finland",
+  "dek": "Finnish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Penaudio Serenade Signature.",
+  "philosophy": "Reveal's first piece on this house looks at the Penaudio Serenade Signature.",
+  "hallmarks": []
+ },
+ {
+  "id": "schiit-audio",
+  "name": "Schiit Audio",
+  "origin": "United States",
+  "dek": "American maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Schiit Audio Yggdrasil.",
+  "philosophy": "Reveal's first piece on this house looks at the Schiit Audio Yggdrasil.",
+  "hallmarks": []
+ },
+ {
+  "id": "ocean-way-audio",
+  "name": "Ocean Way Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ocean Way Audio HR4.",
+  "philosophy": "Reveal's first piece on this house looks at the Ocean Way Audio HR4.",
+  "hallmarks": []
+ },
+ {
+  "id": "doxa",
+  "name": "Doxa",
+  "origin": "Norway",
+  "dek": "Norwegian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Doxa Model 70.",
+  "philosophy": "Reveal's first piece on this house looks at the Doxa Model 70.",
+  "hallmarks": []
+ },
+ {
+  "id": "audiosolutions",
+  "name": "AudioSolutions",
+  "origin": "Lithuania",
+  "dek": "Lithuanian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the AudioSolutions Vantage 5th Anniversary.",
+  "philosophy": "Reveal's first piece on this house looks at the AudioSolutions Vantage 5th Anniversary.",
+  "hallmarks": []
+ },
+ {
+  "id": "ascendo",
+  "name": "Ascendo",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ascendo System M-S.",
+  "philosophy": "Reveal's first piece on this house looks at the Ascendo System M-S.",
+  "hallmarks": []
+ },
+ {
+  "id": "aura",
+  "name": "Aura",
+  "origin": "South Korea",
+  "dek": "Korean maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Aura Note.",
+  "philosophy": "Reveal's first piece on this house looks at the Aura Note.",
+  "hallmarks": []
+ },
+ {
+  "id": "firestone-audio",
+  "name": "Firestone Audio",
+  "origin": "Taiwan",
+  "dek": "Taiwanese electronics maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Firestone Audio Fubar IV.",
+  "philosophy": "Reveal's first piece on this house looks at the Firestone Audio Fubar IV.",
+  "hallmarks": []
+ },
+ {
+  "id": "my-sonic-lab",
+  "name": "My Sonic Lab",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the My Sonic Lab Ultra Eminent BC.",
+  "philosophy": "Reveal's first piece on this house looks at the My Sonic Lab Ultra Eminent BC.",
+  "hallmarks": []
+ },
+ {
+  "id": "audiophile-base",
+  "name": "Audiophile Base",
+  "origin": "United Kingdom",
+  "dek": "British rack maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audiophile Base Equipment Rack.",
+  "philosophy": "Reveal's first piece on this house looks at the Audiophile Base Equipment Rack.",
+  "hallmarks": []
+ },
+ {
+  "id": "straight-wire",
+  "name": "Straight Wire",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Straight Wire Maestro.",
+  "philosophy": "Reveal's first piece on this house looks at the Straight Wire Maestro.",
+  "hallmarks": []
+ },
+ {
+  "id": "angstrom-research",
+  "name": "Angstrom Research",
+  "origin": "Italy",
+  "dek": "Italian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Angstrom Research Stella.",
+  "philosophy": "Reveal's first piece on this house looks at the Angstrom Research Stella.",
+  "hallmarks": []
+ },
+ {
+  "id": "revox",
+  "name": "Revox",
+  "origin": "Switzerland",
+  "dek": "Swiss tape recorder maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Revox B77.",
+  "philosophy": "Reveal's first piece on this house looks at the Revox B77.",
+  "hallmarks": []
+ },
+ {
+  "id": "collaro",
+  "name": "Collaro",
+  "origin": "United Kingdom",
+  "dek": "British tape recorder maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Collaro Studio.",
+  "philosophy": "Reveal's first piece on this house looks at the Collaro Studio.",
+  "hallmarks": []
+ },
+ {
+  "id": "aesthetix",
+  "name": "Aesthetix",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Aesthetix Atlas.",
+  "philosophy": "Reveal's first piece on this house looks at the Aesthetix Atlas.",
+  "hallmarks": []
+ },
+ {
+  "id": "beveridge",
+  "name": "Beveridge",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Beveridge Model 2.",
+  "philosophy": "Reveal's first piece on this house looks at the Beveridge Model 2.",
+  "hallmarks": []
+ },
+ {
+  "id": "q-acoustics",
+  "name": "Q Acoustics",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Q Acoustics Concept 300.",
+  "philosophy": "Reveal's first piece on this house looks at the Q Acoustics Concept 300.",
+  "hallmarks": []
+ },
+ {
+  "id": "eximus",
+  "name": "Eximus",
+  "origin": "South Korea",
+  "dek": "Korean maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Eximus DP-100.",
+  "philosophy": "Reveal's first piece on this house looks at the Eximus DP-100.",
+  "hallmarks": []
+ },
+ {
+  "id": "zu-audio",
+  "name": "Zu Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Zu Audio Druid Mk.VI.",
+  "philosophy": "Reveal's first piece on this house looks at the Zu Audio Druid Mk.VI.",
+  "hallmarks": []
+ },
+ {
+  "id": "akai",
+  "name": "Akai",
+  "origin": "Japan",
+  "dek": "Japanese tape recorder maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Akai GX-747.",
+  "philosophy": "Reveal's first piece on this house looks at the Akai GX-747.",
+  "hallmarks": []
+ },
+ {
+  "id": "sony",
+  "name": "Sony",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Sony TA-NR1.",
+  "philosophy": "Reveal's first piece on this house looks at the Sony TA-NR1.",
+  "hallmarks": []
+ },
+ {
+  "id": "brinkmann-audio",
+  "name": "Brinkmann Audio",
+  "origin": "Germany",
+  "dek": "German maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Brinkmann Audio Balance.",
+  "philosophy": "Reveal's first piece on this house looks at the Brinkmann Audio Balance.",
+  "hallmarks": []
+ },
+ {
+  "id": "isophon",
+  "name": "Isophon",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Isophon Europa II.",
+  "philosophy": "Reveal's first piece on this house looks at the Isophon Europa II.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-aero",
+  "name": "Audio Aero",
+  "origin": "France",
+  "dek": "French maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio Aero La Fontaine.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio Aero La Fontaine.",
+  "hallmarks": []
+ },
+ {
+  "id": "goldenear-technology",
+  "name": "GoldenEar Technology",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the GoldenEar Technology Triton One.",
+  "philosophy": "Reveal's first piece on this house looks at the GoldenEar Technology Triton One.",
+  "hallmarks": []
+ },
+ {
+  "id": "artisan-fidelity",
+  "name": "Artisan Fidelity",
+  "origin": "United States",
+  "dek": "American maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Artisan Fidelity Statement.",
+  "philosophy": "Reveal's first piece on this house looks at the Artisan Fidelity Statement.",
+  "hallmarks": []
+ },
+ {
+  "id": "technical-brain",
+  "name": "Technical Brain",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Technical Brain TBP-Zero/EX.",
+  "philosophy": "Reveal's first piece on this house looks at the Technical Brain TBP-Zero/EX.",
+  "hallmarks": []
+ },
+ {
+  "id": "linkwitz-lab",
+  "name": "Linkwitz Lab",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Linkwitz Lab LX521.",
+  "philosophy": "Reveal's first piece on this house looks at the Linkwitz Lab LX521.",
+  "hallmarks": []
+ },
+ {
+  "id": "zyx",
+  "name": "ZYX",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the ZYX Ultimate 100.",
+  "philosophy": "Reveal's first piece on this house looks at the ZYX Ultimate 100.",
+  "hallmarks": []
+ },
+ {
+  "id": "amari-acoustics",
+  "name": "Amari Acoustics",
+  "origin": "China",
+  "dek": "Chinese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Amari Acoustics LP-10MK.",
+  "philosophy": "Reveal's first piece on this house looks at the Amari Acoustics LP-10MK.",
+  "hallmarks": []
+ },
+ {
+  "id": "norma-audio",
+  "name": "Norma Audio",
+  "origin": "Italy",
+  "dek": "Italian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Norma Audio REVO IPA-140.",
+  "philosophy": "Reveal's first piece on this house looks at the Norma Audio REVO IPA-140.",
+  "hallmarks": []
+ },
+ {
+  "id": "green-mountain-audio",
+  "name": "Green Mountain Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Green Mountain Audio Callisto.",
+  "philosophy": "Reveal's first piece on this house looks at the Green Mountain Audio Callisto.",
+  "hallmarks": []
+ },
+ {
+  "id": "castle-acoustics",
+  "name": "Castle Acoustics",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Castle Acoustics Howard S3.",
+  "philosophy": "Reveal's first piece on this house looks at the Castle Acoustics Howard S3.",
+  "hallmarks": []
+ },
+ {
+  "id": "bruel-kjaer",
+  "name": "Brüel & Kjær",
+  "origin": "Denmark",
+  "dek": "Danish maker of measurement instruments.",
+  "tier": "high",
+  "creed": "First in Reveal: the Brüel & Kjær Type 4133.",
+  "philosophy": "Reveal's first piece on this house looks at the Brüel & Kjær Type 4133.",
+  "hallmarks": []
+ },
+ {
+  "id": "daedalus-audio",
+  "name": "Daedalus Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Daedalus Audio Ulysses.",
+  "philosophy": "Reveal's first piece on this house looks at the Daedalus Audio Ulysses.",
+  "hallmarks": []
+ },
+ {
+  "id": "nagaoka",
+  "name": "Nagaoka",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Nagaoka MP-500.",
+  "philosophy": "Reveal's first piece on this house looks at the Nagaoka MP-500.",
+  "hallmarks": []
+ },
+ {
+  "id": "icon-audio",
+  "name": "Icon Audio",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Icon Audio Stereo 40 MkIV.",
+  "philosophy": "Reveal's first piece on this house looks at the Icon Audio Stereo 40 MkIV.",
+  "hallmarks": []
+ },
+ {
+  "id": "melco",
+  "name": "Melco",
+  "origin": "Japan",
+  "dek": "Japanese maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Melco N1Z.",
+  "philosophy": "Reveal's first piece on this house looks at the Melco N1Z.",
+  "hallmarks": []
+ },
+ {
+  "id": "palmer",
+  "name": "Palmer",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Palmer ORBIT 11.",
+  "philosophy": "Reveal's first piece on this house looks at the Palmer ORBIT 11.",
+  "hallmarks": []
+ },
+ {
+  "id": "totaldac",
+  "name": "Totaldac",
+  "origin": "France",
+  "dek": "French maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Totaldac d1-direct.",
+  "philosophy": "Reveal's first piece on this house looks at the Totaldac d1-direct.",
+  "hallmarks": []
+ },
+ {
+  "id": "emotiva",
+  "name": "Emotiva",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Emotiva XPA-1.",
+  "philosophy": "Reveal's first piece on this house looks at the Emotiva XPA-1.",
+  "hallmarks": []
+ },
+ {
+  "id": "kimber-kable",
+  "name": "Kimber Kable",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Kimber Kable Select KS-1036.",
+  "philosophy": "Reveal's first piece on this house looks at the Kimber Kable Select KS-1036.",
+  "hallmarks": []
+ },
+ {
+  "id": "scansonic-hd",
+  "name": "Scansonic HD",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Scansonic HD MB6B.",
+  "philosophy": "Reveal's first piece on this house looks at the Scansonic HD MB6B.",
+  "hallmarks": []
+ },
+ {
+  "id": "vovox",
+  "name": "Vovox",
+  "origin": "Switzerland",
+  "dek": "Swiss maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Vovox Sonorus Direct S.",
+  "philosophy": "Reveal's first piece on this house looks at the Vovox Sonorus Direct S.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-developments",
+  "name": "Audio Developments",
+  "origin": "United Kingdom",
+  "dek": "British maker of recording equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio Developments AD147.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio Developments AD147.",
+  "hallmarks": []
+ },
+ {
+  "id": "kii-audio",
+  "name": "Kii Audio",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Kii Audio Kii THREE.",
+  "philosophy": "Reveal's first piece on this house looks at the Kii Audio Kii THREE.",
+  "hallmarks": []
+ },
+ {
+  "id": "art-audio",
+  "name": "Art Audio",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Art Audio Diavolo.",
+  "philosophy": "Reveal's first piece on this house looks at the Art Audio Diavolo.",
+  "hallmarks": []
+ },
+ {
+  "id": "orpheus-lab",
+  "name": "Orpheus Lab",
+  "origin": "Switzerland",
+  "dek": "Swiss maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Orpheus Lab Heritage Ultimate.",
+  "philosophy": "Reveal's first piece on this house looks at the Orpheus Lab Heritage Ultimate.",
+  "hallmarks": []
+ },
+ {
+  "id": "quad",
+  "name": "Quad",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Quad ESL-57.",
+  "philosophy": "Reveal's first piece on this house looks at the Quad ESL-57.",
+  "hallmarks": []
+ },
+ {
+  "id": "camelot-technology",
+  "name": "Camelot Technology",
+  "origin": "United States",
+  "dek": "American maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Camelot Technology Dragon Pro.",
+  "philosophy": "Reveal's first piece on this house looks at the Camelot Technology Dragon Pro.",
+  "hallmarks": []
+ },
+ {
+  "id": "gauder-akustik",
+  "name": "Gauder Akustik",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Gauder Akustik DARC.",
+  "philosophy": "Reveal's first piece on this house looks at the Gauder Akustik DARC.",
+  "hallmarks": []
+ },
+ {
+  "id": "kuzma",
+  "name": "Kuzma",
+  "origin": "Slovenia",
+  "dek": "Slovenian maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Kuzma Stabi XL.",
+  "philosophy": "Reveal's first piece on this house looks at the Kuzma Stabi XL.",
+  "hallmarks": []
+ },
+ {
+  "id": "mit-cables",
+  "name": "MIT Cables",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the MIT Cables Oracle MA-X.",
+  "philosophy": "Reveal's first piece on this house looks at the MIT Cables Oracle MA-X.",
+  "hallmarks": []
+ },
+ {
+  "id": "acoustique-quality",
+  "name": "Acoustique Quality",
+  "origin": "Czech Republic",
+  "dek": "Czech loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Acoustique Quality AQ Passion.",
+  "philosophy": "Reveal's first piece on this house looks at the Acoustique Quality AQ Passion.",
+  "hallmarks": []
+ },
+ {
+  "id": "alon",
+  "name": "Alon",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Alon Circe.",
+  "philosophy": "Reveal's first piece on this house looks at the Alon Circe.",
+  "hallmarks": []
+ },
+ {
+  "id": "bastanis",
+  "name": "Bastanis",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Bastanis Imperial Uno.",
+  "philosophy": "Reveal's first piece on this house looks at the Bastanis Imperial Uno.",
+  "hallmarks": []
+ },
+ {
+  "id": "cabasse",
+  "name": "Cabasse",
+  "origin": "France",
+  "dek": "French loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Cabasse La Sphère.",
+  "philosophy": "Reveal's first piece on this house looks at the Cabasse La Sphère.",
+  "hallmarks": []
+ },
+ {
+  "id": "rowen",
+  "name": "Rowen",
+  "origin": "Switzerland",
+  "dek": "Swiss maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Rowen Absolute One.",
+  "philosophy": "Reveal's first piece on this house looks at the Rowen Absolute One.",
+  "hallmarks": []
+ },
+ {
+  "id": "nakamichi",
+  "name": "Nakamichi",
+  "origin": "Japan",
+  "dek": "Japanese tape recorder maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Nakamichi 1000ZXL.",
+  "philosophy": "Reveal's first piece on this house looks at the Nakamichi 1000ZXL.",
+  "hallmarks": []
+ },
+ {
+  "id": "stax",
+  "name": "Stax",
+  "origin": "Japan",
+  "dek": "Japanese headphone maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Stax SR-009.",
+  "philosophy": "Reveal's first piece on this house looks at the Stax SR-009.",
+  "hallmarks": []
+ },
+ {
+  "id": "furman",
+  "name": "Furman",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Furman Reference IT-20.",
+  "philosophy": "Reveal's first piece on this house looks at the Furman Reference IT-20.",
+  "hallmarks": []
+ },
+ {
+  "id": "basis-audio",
+  "name": "Basis Audio",
+  "origin": "United States",
+  "dek": "American maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Basis Audio Ovation.",
+  "philosophy": "Reveal's first piece on this house looks at the Basis Audio Ovation.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-by-van-alstine",
+  "name": "Audio by Van Alstine",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio by Van Alstine FET Valve CFR Preamplifier.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio by Van Alstine FET Valve CFR Preamplifier.",
+  "hallmarks": []
+ },
+ {
+  "id": "ambience",
+  "name": "Ambience",
+  "origin": "Australia",
+  "dek": "Australian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ambience Reference 1600.",
+  "philosophy": "Reveal's first piece on this house looks at the Ambience Reference 1600.",
+  "hallmarks": []
+ },
+ {
+  "id": "bluesound",
+  "name": "Bluesound",
+  "origin": "Canada",
+  "dek": "Canadian maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Bluesound NODE.",
+  "philosophy": "Reveal's first piece on this house looks at the Bluesound NODE.",
+  "hallmarks": []
+ },
+ {
+  "id": "constellation-audio",
+  "name": "Constellation Audio",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Constellation Audio Altair II.",
+  "philosophy": "Reveal's first piece on this house looks at the Constellation Audio Altair II.",
+  "hallmarks": []
+ },
+ {
+  "id": "spectral-audio",
+  "name": "Spectral Audio",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Spectral DMA-360.",
+  "philosophy": "Reveal's first piece on this house looks at the Spectral DMA-360.",
+  "hallmarks": []
+ },
+ {
+  "id": "dbx",
+  "name": "dbx",
+  "origin": "United States",
+  "dek": "American maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the dbx DriveRack VENU360.",
+  "philosophy": "Reveal's first piece on this house looks at the dbx DriveRack VENU360.",
+  "hallmarks": []
+ },
+ {
+  "id": "azurahorn",
+  "name": "Azurahorn",
+  "origin": "Australia",
+  "dek": "Australian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Azurahorn AH-425.",
+  "philosophy": "Reveal's first piece on this house looks at the Azurahorn AH-425.",
+  "hallmarks": []
+ },
+ {
+  "id": "koetsu",
+  "name": "Koetsu",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Koetsu Urushi.",
+  "philosophy": "Reveal's first piece on this house looks at the Koetsu Urushi.",
+  "hallmarks": []
+ },
+ {
+  "id": "musical-design",
+  "name": "Musical Design",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Musical Design D-75.",
+  "philosophy": "Reveal's first piece on this house looks at the Musical Design D-75.",
+  "hallmarks": []
+ },
+ {
+  "id": "neat-acoustics",
+  "name": "Neat Acoustics",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Neat Acoustics Ultimatum XL10.",
+  "philosophy": "Reveal's first piece on this house looks at the Neat Acoustics Ultimatum XL10.",
+  "hallmarks": []
+ },
+ {
+  "id": "acurus",
+  "name": "Acurus",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Acurus A200.",
+  "philosophy": "Reveal's first piece on this house looks at the Acurus A200.",
+  "hallmarks": []
+ },
+ {
+  "id": "esoteric",
+  "name": "Esoteric",
+  "origin": "Japan",
+  "dek": "Japanese maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Esoteric Grandioso D1X.",
+  "philosophy": "Reveal's first piece on this house looks at the Esoteric Grandioso D1X.",
+  "hallmarks": []
+ },
+ {
+  "id": "first-watt",
+  "name": "First Watt",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the First Watt F1.",
+  "philosophy": "Reveal's first piece on this house looks at the First Watt F1.",
+  "hallmarks": []
+ },
+ {
+  "id": "steinway-lyngdorf",
+  "name": "Steinway Lyngdorf",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Steinway Lyngdorf Model D.",
+  "philosophy": "Reveal's first piece on this house looks at the Steinway Lyngdorf Model D.",
+  "hallmarks": []
+ },
+ {
+  "id": "luxman",
+  "name": "Luxman",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Luxman L-509X.",
+  "philosophy": "Reveal's first piece on this house looks at the Luxman L-509X.",
+  "hallmarks": []
+ },
+ {
+  "id": "avondale-audio",
+  "name": "Avondale Audio",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Avondale Audio Grad One.",
+  "philosophy": "Reveal's first piece on this house looks at the Avondale Audio Grad One.",
+  "hallmarks": []
+ },
+ {
+  "id": "leak",
+  "name": "Leak",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Leak Stereo 20.",
+  "philosophy": "Reveal's first piece on this house looks at the Leak Stereo 20.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-magic",
+  "name": "Audio Magic",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio Magic Oracle.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio Magic Oracle.",
+  "hallmarks": []
+ },
+ {
+  "id": "equi-tech",
+  "name": "Equi=Tech",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Equi=Tech Model Q.",
+  "philosophy": "Reveal's first piece on this house looks at the Equi=Tech Model Q.",
+  "hallmarks": []
+ },
+ {
+  "id": "dignity-audio",
+  "name": "Dignity Audio",
+  "origin": "Origin not confirmed",
+  "dek": "Maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Dignity Audio DA08SE.",
+  "philosophy": "Reveal's first piece on this house looks at the Dignity Audio DA08SE.",
+  "hallmarks": []
+ },
+ {
+  "id": "goldring",
+  "name": "Goldring",
+  "origin": "United Kingdom",
+  "dek": "British maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Goldring G1042.",
+  "philosophy": "Reveal's first piece on this house looks at the Goldring G1042.",
+  "hallmarks": []
+ },
+ {
+  "id": "pro-ject",
+  "name": "Pro-Ject",
+  "origin": "Austria",
+  "dek": "Austrian maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Pro-Ject RPM 10.",
+  "philosophy": "Reveal's first piece on this house looks at the Pro-Ject RPM 10.",
+  "hallmarks": []
+ },
+ {
+  "id": "atlas-cables",
+  "name": "Atlas Cables",
+  "origin": "United Kingdom",
+  "dek": "British maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Atlas Cables Ascent.",
+  "philosophy": "Reveal's first piece on this house looks at the Atlas Cables Ascent.",
+  "hallmarks": []
+ },
+ {
+  "id": "hansen-audio",
+  "name": "Hansen Audio",
+  "origin": "Canada",
+  "dek": "Canadian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Hansen Audio The King V2.",
+  "philosophy": "Reveal's first piece on this house looks at the Hansen Audio The King V2.",
+  "hallmarks": []
+ },
+ {
+  "id": "bespoke-audio-company",
+  "name": "Bespoke Audio Company",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Bespoke Audio Passive Preamplifier.",
+  "philosophy": "Reveal's first piece on this house looks at the Bespoke Audio Passive Preamplifier.",
+  "hallmarks": []
+ },
+ {
+  "id": "wadia",
+  "name": "Wadia",
+  "origin": "United States",
+  "dek": "American maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Wadia 2000 Decoding Computer.",
+  "philosophy": "Reveal's first piece on this house looks at the Wadia 2000 Decoding Computer.",
+  "hallmarks": []
+ },
+ {
+  "id": "advance-paris",
+  "name": "Advance Paris",
+  "origin": "France",
+  "dek": "French maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Advance Paris X-i75.",
+  "philosophy": "Reveal's first piece on this house looks at the Advance Paris X-i75.",
+  "hallmarks": []
+ },
+ {
+  "id": "spatial-audio",
+  "name": "Spatial Audio",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Spatial Audio X5.",
+  "philosophy": "Reveal's first piece on this house looks at the Spatial Audio X5.",
+  "hallmarks": []
+ },
+ {
+  "id": "moonriver-audio",
+  "name": "Moonriver Audio",
+  "origin": "Sweden",
+  "dek": "Swedish maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Moonriver Audio Model 404 Reference.",
+  "philosophy": "Reveal's first piece on this house looks at the Moonriver Audio Model 404 Reference.",
+  "hallmarks": []
+ },
+ {
+  "id": "bose",
+  "name": "Bose",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Bose 901.",
+  "philosophy": "Reveal's first piece on this house looks at the Bose 901.",
+  "hallmarks": []
+ },
+ {
+  "id": "chario",
+  "name": "Chario",
+  "origin": "Italy",
+  "dek": "Italian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Chario Academy Serendipity.",
+  "philosophy": "Reveal's first piece on this house looks at the Chario Academy Serendipity.",
+  "hallmarks": []
+ },
+ {
+  "id": "ferrograph",
+  "name": "Ferrograph",
+  "origin": "United Kingdom",
+  "dek": "British tape recorder maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ferrograph Series 7.",
+  "philosophy": "Reveal's first piece on this house looks at the Ferrograph Series 7.",
+  "hallmarks": []
+ },
+ {
+  "id": "threshold",
+  "name": "Threshold",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Threshold SA/12e.",
+  "philosophy": "Reveal's first piece on this house looks at the Threshold SA/12e.",
+  "hallmarks": []
+ },
+ {
+  "id": "finkteam",
+  "name": "FinkTeam",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the FinkTeam Borg.",
+  "philosophy": "Reveal's first piece on this house looks at the FinkTeam Borg.",
+  "hallmarks": []
+ },
+ {
+  "id": "epicure",
+  "name": "Epicure",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Epicure EPI 100.",
+  "philosophy": "Reveal's first piece on this house looks at the Epicure EPI 100.",
+  "hallmarks": []
+ },
+ {
+  "id": "fostex",
+  "name": "Fostex",
+  "origin": "Japan",
+  "dek": "Japanese headphone maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Fostex TH900mk2.",
+  "philosophy": "Reveal's first piece on this house looks at the Fostex TH900mk2.",
+  "hallmarks": []
+ },
+ {
+  "id": "victor",
+  "name": "Victor",
+  "origin": "Japan",
+  "dek": "Japanese maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Victor XL-Z999EX.",
+  "philosophy": "Reveal's first piece on this house looks at the Victor XL-Z999EX.",
+  "hallmarks": []
+ },
+ {
+  "id": "klangfilm",
+  "name": "Klangfilm",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Klangfilm Eurodyn.",
+  "philosophy": "Reveal's first piece on this house looks at the Klangfilm Eurodyn.",
+  "hallmarks": []
+ },
+ {
+  "id": "backes-muller",
+  "name": "Backes & Müller",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Backes & Müller BM 50.",
+  "philosophy": "Reveal's first piece on this house looks at the Backes & Müller BM 50.",
+  "hallmarks": []
+ },
+ {
+  "id": "accustic-arts",
+  "name": "Accustic Arts",
+  "origin": "Germany",
+  "dek": "German maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Accustic Arts Tube DAC II.",
+  "philosophy": "Reveal's first piece on this house looks at the Accustic Arts Tube DAC II.",
+  "hallmarks": []
+ },
+ {
+  "id": "primaluna",
+  "name": "PrimaLuna",
+  "origin": "Netherlands",
+  "dek": "Dutch maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the PrimaLuna EVO 400.",
+  "philosophy": "Reveal's first piece on this house looks at the PrimaLuna EVO 400.",
+  "hallmarks": []
+ },
+ {
+  "id": "wavac-audio-lab",
+  "name": "Wavac Audio Lab",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Wavac Audio Lab SH-833.",
+  "philosophy": "Reveal's first piece on this house looks at the Wavac Audio Lab SH-833.",
+  "hallmarks": []
+ },
+ {
+  "id": "heco",
+  "name": "Heco",
+  "origin": "Germany",
+  "dek": "German loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Heco The New Statement.",
+  "philosophy": "Reveal's first piece on this house looks at the Heco The New Statement.",
+  "hallmarks": []
+ },
+ {
+  "id": "abrahamsen",
+  "name": "Abrahamsen",
+  "origin": "Norway",
+  "dek": "Norwegian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Abrahamsen V2.0.",
+  "philosophy": "Reveal's first piece on this house looks at the Abrahamsen V2.0.",
+  "hallmarks": []
+ },
+ {
+  "id": "lyra",
+  "name": "Lyra",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Lyra Atlas.",
+  "philosophy": "Reveal's first piece on this house looks at the Lyra Atlas.",
+  "hallmarks": []
+ },
+ {
+  "id": "allnic-audio",
+  "name": "Allnic Audio",
+  "origin": "South Korea",
+  "dek": "Korean maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Allnic Audio H-1500.",
+  "philosophy": "Reveal's first piece on this house looks at the Allnic Audio H-1500.",
+  "hallmarks": []
+ },
+ {
+  "id": "ear-yoshino",
+  "name": "EAR Yoshino",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the EAR Yoshino M-100A.",
+  "philosophy": "Reveal's first piece on this house looks at the EAR Yoshino M-100A.",
+  "hallmarks": []
+ },
+ {
+  "id": "feliks-audio",
+  "name": "Feliks Audio",
+  "origin": "Poland",
+  "dek": "Polish electronics maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Feliks Audio Envy.",
+  "philosophy": "Reveal's first piece on this house looks at the Feliks Audio Envy.",
+  "hallmarks": []
+ },
+ {
+  "id": "dynaudio",
+  "name": "Dynaudio",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Dynaudio Consequence.",
+  "philosophy": "Reveal's first piece on this house looks at the Dynaudio Consequence.",
+  "hallmarks": []
+ },
+ {
+  "id": "hovland",
+  "name": "Hovland",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Hovland HP-100.",
+  "philosophy": "Reveal's first piece on this house looks at the Hovland HP-100.",
+  "hallmarks": []
+ },
+ {
+  "id": "albedo",
+  "name": "Albedo",
+  "origin": "Italy",
+  "dek": "Italian loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Albedo Acclara.",
+  "philosophy": "Reveal's first piece on this house looks at the Albedo Acclara.",
+  "hallmarks": []
+ },
+ {
+  "id": "horning-hybrid-systems",
+  "name": "Hørning Hybrid Systems",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Hørning Hybrid Systems Eufrodite Ellipse.",
+  "philosophy": "Reveal's first piece on this house looks at the Hørning Hybrid Systems Eufrodite Ellipse.",
+  "hallmarks": []
+ },
+ {
+  "id": "wireworld",
+  "name": "Wireworld",
+  "origin": "United States",
+  "dek": "American maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Wireworld Platinum Eclipse 10.",
+  "philosophy": "Reveal's first piece on this house looks at the Wireworld Platinum Eclipse 10.",
+  "hallmarks": []
+ },
+ {
+  "id": "lowther",
+  "name": "Lowther",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Lowther Acousta 115.",
+  "philosophy": "Reveal's first piece on this house looks at the Lowther Acousta 115.",
+  "hallmarks": []
+ },
+ {
+  "id": "reed",
+  "name": "Reed",
+  "origin": "Lithuania",
+  "dek": "Lithuanian maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Reed 3P.",
+  "philosophy": "Reveal's first piece on this house looks at the Reed 3P.",
+  "hallmarks": []
+ },
+ {
+  "id": "ars-sonum",
+  "name": "Ars-Sonum",
+  "origin": "Spain",
+  "dek": "Spanish maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ars-Sonum Filarmonia.",
+  "philosophy": "Reveal's first piece on this house looks at the Ars-Sonum Filarmonia.",
+  "hallmarks": []
+ },
+ {
+  "id": "chesky",
+  "name": "Chesky",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Chesky LC1.",
+  "philosophy": "Reveal's first piece on this house looks at the Chesky LC1.",
+  "hallmarks": []
+ },
+ {
+  "id": "resonessence-labs",
+  "name": "Resonessence Labs",
+  "origin": "Canada",
+  "dek": "Canadian maker of digital sources.",
+  "tier": "high",
+  "creed": "First in Reveal: the Resonessence Labs Invicta.",
+  "philosophy": "Reveal's first piece on this house looks at the Resonessence Labs Invicta.",
+  "hallmarks": []
+ },
+ {
+  "id": "isoclean",
+  "name": "Isoclean",
+  "origin": "Asia",
+  "dek": "Asian maker of mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Isoclean PT-3030G.",
+  "philosophy": "Reveal's first piece on this house looks at the Isoclean PT-3030G.",
+  "hallmarks": []
+ },
+ {
+  "id": "graham-audio",
+  "name": "Graham Audio",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Graham Audio LS5/9.",
+  "philosophy": "Reveal's first piece on this house looks at the Graham Audio LS5/9.",
+  "hallmarks": []
+ },
+ {
+  "id": "robert-koda",
+  "name": "Robert Koda",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Robert Koda K-15.",
+  "philosophy": "Reveal's first piece on this house looks at the Robert Koda K-15.",
+  "hallmarks": []
+ },
+ {
+  "id": "hana",
+  "name": "Hana",
+  "origin": "Japan",
+  "dek": "Japanese maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Hana Umami Red.",
+  "philosophy": "Reveal's first piece on this house looks at the Hana Umami Red.",
+  "hallmarks": []
+ },
+ {
+  "id": "tyler-acoustics",
+  "name": "Tyler Acoustics",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Tyler Acoustics Taylo Reference Monitor.",
+  "philosophy": "Reveal's first piece on this house looks at the Tyler Acoustics Taylo Reference Monitor.",
+  "hallmarks": []
+ },
+ {
+  "id": "cube-audio",
+  "name": "Cube Audio",
+  "origin": "Poland",
+  "dek": "Polish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Cube Audio F10 Neo.",
+  "philosophy": "Reveal's first piece on this house looks at the Cube Audio F10 Neo.",
+  "hallmarks": []
+ },
+ {
+  "id": "audio-analogue",
+  "name": "Audio Analogue",
+  "origin": "Italy",
+  "dek": "Italian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audio Analogue Puccini Anniversary.",
+  "philosophy": "Reveal's first piece on this house looks at the Audio Analogue Puccini Anniversary.",
+  "hallmarks": []
+ },
+ {
+  "id": "spec-corporation",
+  "name": "Spec Corporation",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Spec Corporation RSA-EX1000.",
+  "philosophy": "Reveal's first piece on this house looks at the Spec Corporation RSA-EX1000.",
+  "hallmarks": []
+ },
+ {
+  "id": "ypsilon",
+  "name": "Ypsilon",
+  "origin": "Greece",
+  "dek": "Greek maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ypsilon PST 100.",
+  "philosophy": "Reveal's first piece on this house looks at the Ypsilon PST 100.",
+  "hallmarks": []
+ },
+ {
+  "id": "elipson",
+  "name": "Elipson",
+  "origin": "France",
+  "dek": "French loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Elipson BS 50.",
+  "philosophy": "Reveal's first piece on this house looks at the Elipson BS 50.",
+  "hallmarks": []
+ },
+ {
+  "id": "bob-carver",
+  "name": "Bob Carver",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Bob Carver Crimson 275.",
+  "philosophy": "Reveal's first piece on this house looks at the Bob Carver Crimson 275.",
+  "hallmarks": []
+ },
+ {
+  "id": "eat",
+  "name": "EAT",
+  "origin": "Czech Republic",
+  "dek": "Czech maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the EAT Forte S.",
+  "philosophy": "Reveal's first piece on this house looks at the EAT Forte S.",
+  "hallmarks": []
+ },
+ {
+  "id": "gradient",
+  "name": "Gradient",
+  "origin": "Finland",
+  "dek": "Finnish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Gradient Revolution.",
+  "philosophy": "Reveal's first piece on this house looks at the Gradient Revolution.",
+  "hallmarks": []
+ },
+ {
+  "id": "hypex",
+  "name": "Hypex",
+  "origin": "Netherlands",
+  "dek": "Dutch maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Hypex NC1200.",
+  "philosophy": "Reveal's first piece on this house looks at the Hypex NC1200.",
+  "hallmarks": []
+ },
+ {
+  "id": "morel",
+  "name": "Morel",
+  "origin": "Israel",
+  "dek": "Israeli loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Morel Fat Lady.",
+  "philosophy": "Reveal's first piece on this house looks at the Morel Fat Lady.",
+  "hallmarks": []
+ },
+ {
+  "id": "kudos-audio",
+  "name": "Kudos Audio",
+  "origin": "United Kingdom",
+  "dek": "British loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Kudos Audio Titan 808.",
+  "philosophy": "Reveal's first piece on this house looks at the Kudos Audio Titan 808.",
+  "hallmarks": []
+ },
+ {
+  "id": "artemis-labs",
+  "name": "Artemis Labs",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Artemis Labs SP-1.",
+  "philosophy": "Reveal's first piece on this house looks at the Artemis Labs SP-1.",
+  "hallmarks": []
+ },
+ {
+  "id": "ergo",
+  "name": "Ergo",
+  "origin": "Switzerland",
+  "dek": "Swiss headphone maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the ERGO AMT.",
+  "philosophy": "Reveal's first piece on this house looks at the ERGO AMT.",
+  "hallmarks": []
+ },
+ {
+  "id": "creek-audio",
+  "name": "Creek Audio",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Creek Audio EVO 100A.",
+  "philosophy": "Reveal's first piece on this house looks at the Creek Audio EVO 100A.",
+  "hallmarks": []
+ },
+ {
+  "id": "harman-kardon",
+  "name": "Harman Kardon",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Harman Kardon Citation XX.",
+  "philosophy": "Reveal's first piece on this house looks at the Harman Kardon Citation XX.",
+  "hallmarks": []
+ },
+ {
+  "id": "fane",
+  "name": "Fane",
+  "origin": "United Kingdom",
+  "dek": "British driver maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Fane Studio 12L.",
+  "philosophy": "Reveal's first piece on this house looks at the Fane Studio 12L.",
+  "hallmarks": []
+ },
+ {
+  "id": "heil",
+  "name": "Heil",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Heil AMT 1.",
+  "philosophy": "Reveal's first piece on this house looks at the Heil AMT 1.",
+  "hallmarks": []
+ },
+ {
+  "id": "almarro",
+  "name": "Almarro",
+  "origin": "Japan",
+  "dek": "Japanese maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Almarro A318.",
+  "philosophy": "Reveal's first piece on this house looks at the Almarro A318.",
+  "hallmarks": []
+ },
+ {
+  "id": "modwright-instruments",
+  "name": "ModWright Instruments",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the ModWright Instruments KWA 150 SE.",
+  "philosophy": "Reveal's first piece on this house looks at the ModWright Instruments KWA 150 SE.",
+  "hallmarks": []
+ },
+ {
+  "id": "shure",
+  "name": "Shure",
+  "origin": "United States",
+  "dek": "American microphone maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Shure SM7B.",
+  "philosophy": "Reveal's first piece on this house looks at the Shure SM7B.",
+  "hallmarks": []
+ },
+ {
+  "id": "audiostatic",
+  "name": "Audiostatic",
+  "origin": "Netherlands",
+  "dek": "Dutch loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audiostatic ES-100.",
+  "philosophy": "Reveal's first piece on this house looks at the Audiostatic ES-100.",
+  "hallmarks": []
+ },
+ {
+  "id": "sugden",
+  "name": "Sugden",
+  "origin": "United Kingdom",
+  "dek": "British maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Sugden A21SE Signature.",
+  "philosophy": "Reveal's first piece on this house looks at the Sugden A21SE Signature.",
+  "hallmarks": []
+ },
+ {
+  "id": "nht",
+  "name": "NHT",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the NHT 3.3.",
+  "philosophy": "Reveal's first piece on this house looks at the NHT 3.3.",
+  "hallmarks": []
+ },
+ {
+  "id": "karan-acoustics",
+  "name": "Karan Acoustics",
+  "origin": "Serbia",
+  "dek": "Serbian maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Karan Acoustics KA M 2000.",
+  "philosophy": "Reveal's first piece on this house looks at the Karan Acoustics KA M 2000.",
+  "hallmarks": []
+ },
+ {
+  "id": "sutherland-engineering",
+  "name": "Sutherland Engineering",
+  "origin": "United States",
+  "dek": "American maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Sutherland Engineering PH-2000.",
+  "philosophy": "Reveal's first piece on this house looks at the Sutherland Engineering PH-2000.",
+  "hallmarks": []
+ },
+ {
+  "id": "sae",
+  "name": "SAE",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the SAE A501.",
+  "philosophy": "Reveal's first piece on this house looks at the SAE A501.",
+  "hallmarks": []
+ },
+ {
+  "id": "ecosse",
+  "name": "Ecosse",
+  "origin": "United Kingdom",
+  "dek": "British maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Ecosse The Legend.",
+  "philosophy": "Reveal's first piece on this house looks at the Ecosse The Legend.",
+  "hallmarks": []
+ },
+ {
+  "id": "phase-technology",
+  "name": "Phase Technology",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Phase Technology PC 3.5.",
+  "philosophy": "Reveal's first piece on this house looks at the Phase Technology PC 3.5.",
+  "hallmarks": []
+ },
+ {
+  "id": "audes",
+  "name": "Audes",
+  "origin": "Estonia",
+  "dek": "Estonian maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Audes ST-900DC.",
+  "philosophy": "Reveal's first piece on this house looks at the Audes ST-900DC.",
+  "hallmarks": []
+ },
+ {
+  "id": "esprit",
+  "name": "Esprit",
+  "origin": "France",
+  "dek": "French maker of cables and mains equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Esprit Eterna Signature.",
+  "philosophy": "Reveal's first piece on this house looks at the Esprit Eterna Signature.",
+  "hallmarks": []
+ },
+ {
+  "id": "phase-linear",
+  "name": "Phase Linear",
+  "origin": "United States",
+  "dek": "American maker of amplifiers.",
+  "tier": "high",
+  "creed": "First in Reveal: the Phase Linear 700.",
+  "philosophy": "Reveal's first piece on this house looks at the Phase Linear 700.",
+  "hallmarks": []
+ },
+ {
+  "id": "alphason",
+  "name": "Alphason",
+  "origin": "United Kingdom",
+  "dek": "British rack maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Alphason Aria.",
+  "philosophy": "Reveal's first piece on this house looks at the Alphason Aria.",
+  "hallmarks": []
+ },
+ {
+  "id": "sumiko",
+  "name": "Sumiko",
+  "origin": "United States",
+  "dek": "American maker of record-playing equipment.",
+  "tier": "high",
+  "creed": "First in Reveal: the Sumiko Celebration 40.",
+  "philosophy": "Reveal's first piece on this house looks at the Sumiko Celebration 40.",
+  "hallmarks": []
+ },
+ {
+  "id": "innersound",
+  "name": "Innersound",
+  "origin": "United States",
+  "dek": "American loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Innersound Kachina.",
+  "philosophy": "Reveal's first piece on this house looks at the Innersound Kachina.",
+  "hallmarks": []
+ },
+ {
+  "id": "bang-olufsen",
+  "name": "Bang & Olufsen",
+  "origin": "Denmark",
+  "dek": "Danish loudspeaker maker.",
+  "tier": "high",
+  "creed": "First in Reveal: the Bang & Olufsen Beolab 90.",
+  "philosophy": "Reveal's first piece on this house looks at the Bang & Olufsen Beolab 90.",
   "hallmarks": []
  }
 ]

@@ -12,7 +12,7 @@ Cả hai đều **không tự lên site**. Site chỉ đổi khi PR được mer
 
 > **23/12/2026, lệnh của Cheetah cho mọi bài từ số 11 trở đi:** đưa **nguyên văn**, không kiểm số liệu, không sửa câu chữ và ảnh, **miễn luật nội dung** của cổng kiểm duyệt (nguồn, từ cấm, độ dài, dấu cắt, số mục). `tools/editorial_gate.py` tự miễn cho bài có số từ 11 trong `pipeline/imported.json`. Vẫn giữ: bài có ảnh, khung trang không lặp trong 30 bài, 2 đến 4 bài một ngày, xếp **đúng thứ tự số** (số nhỏ gần ngày mới hơn).
 >
-> Bài 11 đến 300 đã lên theo cách này. Script: `convert-nguyen-van.py`, `meta.txt`, `new.txt` trong thư mục dự án `anh-thay-the/`. Mỗi bài mới cần một dòng khung (hãng, nước, giá, câu dẫn, câu trích, hai ưu, hai nhược); thân bài và ảnh giữ nguyên. Đưa tiếp từ 301: thêm dòng vào `new.txt`, chạy script, rồi `tools/shelve.py` với các slug theo thứ tự số.
+> Bài 11 đến 500 đã lên theo cách này. Script: `convert-nguyen-van.py`, `meta.txt`, `new.txt` trong thư mục dự án `anh-thay-the/`. Mỗi bài mới cần một dòng khung (hãng, nước, giá, câu dẫn, câu trích, hai ưu, hai nhược); thân bài và ảnh giữ nguyên. Thư mục dừng ở 500. Có bài mới từ 501: thêm dòng vào `new.txt`, chạy script, rồi `tools/shelve.py` với các slug theo thứ tự số.
 > Phần quy trình có kiểm tra và biên tập ở dưới (PowerShell, `PROMPT.md`) chỉ dùng khi Cheetah yêu cầu kiểm bài.
 
 ## Chạy trên PowerShell

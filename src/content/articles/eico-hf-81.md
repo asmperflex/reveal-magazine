@@ -10,17 +10,19 @@ tier: "high"
 category: "amplification"
 product: "Eico HF-81"
 dek: "Fourteen watts from the late 1950s, and a budget that went into the iron. What came later in the circuit is the owner's to put right."
-summary: "Every inexpensive amplifier is a record of what somebody decided not to pay for. The Eico HF-81 is unusually legible."
+summary: "A $69.95 kit from around 1960 with fourteen watts a side, first-rate output transformers and economies almost everywhere else. Stereophile thought it fantastic; its owners keep the soldering iron warm."
 date: "2026-11-29"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$69.95 / US, kit, c.1960; $109.95 assembled"
+priceUsd: 69.95
 type: "Integrated Amplifier"
-pros: ["Owners say it competes at a fraction of the cost of dearer amplifiers", "Output transformers are where the money went"]
-cons: ["Heater hum is the standing complaint, loudest with very sensitive speakers", "One owner reports a phono section that hums a lot"]
+pros: ["Output transformers are where the money went", "Stereophile, in 2006, preferred a restored one to most triode amplifiers of like power", "Point-to-point wiring that can be repaired"]
+cons: ["Heater hum is the standing complaint, loudest with very sensitive speakers", "The power transformer runs hot on today's mains voltage", "Restoration can cost many times the old price"]
 pull: "The company paid for what a home builder could not easily improve, and economised on much that a later owner could replace."
-sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/category/historical?page=9"}, {"label": "Stereophile", "url": "http://stereophile.com/taxonomy/term-p/142?page=17"}, {"label": "Audiogon: is the eico hf 81 really that good", "url": "https://forum.audiogon.com/discussions/is-the-eico-hf-81-really-that-good?sort_order=desc"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/im-confused-about-todays-amplifiers.62172/page-2"}, {"label": "hifivision.com: vintage from 1959 eico hf 81 tube integrated amplifier el84 output tubes", "url": "https://www.hifivision.com/threads/vintage-from-1959-eico-hf-81-tube-integrated-amplifier-el84-output-tubes.103538/"}, {"label": "AudioKarma: a little help for eicos hf 81", "url": "https://audiokarma.org/forums/threads/a-little-help-for-eicos-hf-81.614222/#post-8115436"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/eico/"}, {"label": "psaudio.com: eico eico", "url": "https://www.psaudio.com/blogs/copper/eico-eico?_ss=r"}]
-image: {"src": "../../assets/photos/fade-eico-hf-81-81.webp", "alt": "Eico HF-81 integrated amplifier: two output sections and a stereo preamplifier on one chassis.", "fit": "cover", "tone": "graphite", "credit": "jeffsplace.positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-eico-hf-81-81.webp", "alt": "Eico HF-81 integrated amplifier: two output sections and a stereo preamplifier on one chassis.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: is the eico hf 81 really that good", "url": "https://forum.audiogon.com/discussions/is-the-eico-hf-81-really-that-good?sort_order=desc"}, {"label": "Audio Science Review: modern and vintage amplifiers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/im-confused-about-todays-amplifiers.62172/page-2"}, {"label": "hifivision.com: vintage from 1959 eico hf 81 tube integrated amplifier el84 output tubes", "url": "https://www.hifivision.com/threads/vintage-from-1959-eico-hf-81-tube-integrated-amplifier-el84-output-tubes.103538/"}, {"label": "AudioKarma: a little help for eicos hf 81", "url": "https://audiokarma.org/forums/threads/a-little-help-for-eicos-hf-81.614222/#post-8115436"}, {"label": "Vintage Technology Archive: Eico", "url": "https://vintagetechnologyarchive.com/audio/eico/"}, {"label": "PS Audio Copper: Eico", "url": "https://www.psaudio.com/blogs/copper/eico-eico?_ss=r"}, {"label": "Stereophile: Eico HF-81 review (2006)", "url": "https://www.stereophile.com/content/eico-hf-81-integrated-amplifier"}, {"label": "Stereophile: Eico HF-81 specifications and original prices", "url": "https://www.stereophile.com/content/eico-hf-81-integrated-amplifier-specifications"}, {"label": "Stereophile: Eico HF-81 measurements", "url": "https://www.stereophile.com/content/eico-hf-81-integrated-amplifier-measurements"}]
+image: {"src": "../../assets/photos/cut-eico-hf-81-front.webp", "alt": "The Eico HF-81 with its brass-coloured front plate, black knobs and perforated cover", "fit": "contain", "tone": "studio", "credit": "skyfiaudio.com"}
+thumb: {"src": "../../assets/photos/cut-eico-hf-81-front.webp", "alt": "The Eico HF-81 with its brass-coloured front plate, black knobs and perforated cover", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -30,7 +32,7 @@ Set out as a ledger, the route reads like this. Input loading: a value modern mo
 
 ## The Route
 
-The HF-81 is a stereo integrated amplifier from the late 1950s; sources place it between 1957 and 1959. Most were sold as kits, though some left the factory wired. It offered an affordable way into stereo, which meant two of nearly everything on one chassis, plus the switching to manage it.
+The HF-81 is a stereo integrated amplifier from the late 1950s; Stereophile dates its introduction to 1959, and other sources go back as far as 1957. Around 1960 it was $69.95 as a kit and $109.95 assembled. Today it is for someone who owns efficient loudspeakers and does not mind a restoration: Stereophile, in 2006, found examples at $300 to $800, and put the total with full restoration at under $2,000. It offered an affordable way into stereo, which meant two of nearly everything on one chassis, plus the switching to manage it.
 
 The preamplifier is complete, with equalisation for both a moving-magnet cartridge and a tape head. Each produces a small voltage that needs gain and frequency correction before anything else can happen to it, and noise or hum admitted here is amplified by the stages that follow. That makes this the most exposed station on the route, a point to which the ledger will return.
 
@@ -40,9 +42,15 @@ The balance control, also described as "focus," sets the relative level of the c
 
 Each channel ends in a push-pull pair of EL84s, the American 6BQ5, rated at 14 watts. Push-pull operation cancels much of the even-order distortion generated within the pair, along with most of the standing DC magnetisation in the transformer core. The second point matters to a designer watching costs: a transformer that need not tolerate a large net DC can do more with its iron.
 
-The iron is where the reputation lives. The output transformers are widely regarded as the sonic heart of the amplifier. In any such component, primary inductance governs how well the bottom octaves hold up, while leakage inductance and winding capacitance shape the behaviour at the top. No frequency-response figure is documented here, so none is offered. The recorded output taps are 16 ohms and, on later units, 32 ohms. Check the markings on the example in front of you before connecting anything, because the match between tap and loudspeaker determines the load the EL84s see.
+The iron is where the reputation lives. The output transformers are widely regarded as the sonic heart of the amplifier. In any such component, primary inductance governs how well the bottom octaves hold up, while leakage inductance and winding capacitance shape the behaviour at the top. Eico claimed 10 Hz to 100 kHz within half a decibel at one watt. Stereophile's laboratory, with an elderly sample, found one channel 3 dB down at 20 kHz. The output taps are 4, 8, 16 and 32 ohms. Check the markings on the example in front of you before connecting anything, because the match between tap and loudspeaker determines the load the EL84s see.
+
+Clipping, when it comes, is soft: Stereophile's laboratory reached 17.5 watts on the 8-ohm tap at 3 per cent distortion.
 
 All of it is wired point to point on a large chassis. Components can be reached, measured and replaced without lifting a circuit-board trace, because there are no traces to lift. What was a convenience for the kit builder is now a convenience for whoever inherits the soldering.
+
+![The Eico HF-81 with its cover off: output transformers, EL84 and 12AX7 valves crowded on one chassis](../../assets/photos/fade-eico-hf-81-inside.webp)
+
+*With the cover off, the ledger can be read at a glance: iron at the edges, valves between. Photo: an owner, via Reddit.*
 
 The design brief can be read off the chassis. Money went to the transformers, the circuit and the switching. It did not go to the supply, the small parts or the suppression of hum.
 
@@ -56,7 +64,7 @@ Push-pull helps. Ripple arriving equally at both halves of an output pair tends 
 
 The small-signal valves also have AC on their heaters, which places mains-frequency voltage close to a cathode and a grid inside an envelope whose purpose is gain. A single hum-balance control is provided. Its null is necessarily a compromise among several valves.
 
-Eico's figure for hum and noise is 75 dB below rated output. One restorer calls that bottom of the barrel, and reports that original units barely met it.
+Eico's figure for hum and noise is 75 dB below rated output. One restorer calls that bottom of the barrel, and reports that original units barely met it. Stereophile measured 70.6 dB, A-weighted, against a different and lower reference.
 
 Arithmetic makes the number concrete. Seventy-five decibels below 14 watts is a little under half a microwatt. Into a loudspeaker rated at 90 dB for one watt at one metre, that comes to roughly 26 dB of sound pressure at a metre, per speaker. Into a horn system rated at 100 dB, it comes to roughly 36 dB. The first may pass beneath the noise floor of an ordinary room; the second is far less likely to go unnoticed at night. The calculation assumes the specification is met and says nothing about how the noise is weighted.
 
@@ -82,6 +90,10 @@ A sensible restoration begins with the joints and the wiring, checked against th
 
 **Service note, at the speaker terminals:** the vintage strips do not welcome modern spade lugs, and adapters are often needed.
 
+![Back of an Eico HF-81: perforated cage, screw-terminal strips for the loudspeakers, phono sockets and a captive mains lead](../../assets/photos/fade-eico-hf-81-rear.webp)
+
+*The strips in question. The output taps are here, so read the legend before connecting anything. Photo: Jeff’s Place, Positive Feedback.*
+
 Then comes the restorer's dilemma. The ledger shows where Eico saved, and the temptation is to correct every saving with film capacitors of pedigree and costly resistors. Some owners hold that wholesale upgrading can worsen the original voicing. The idea is plausible enough: an old circuit's tonal balance reflects all its parts, tolerances and imperfections included. Change them together and there is no telling which change did what.
 
 The conservative method is to replace what is faulty or unsafe, measure, listen, and stop. Improvements beyond that are best made one at a time and kept reversible. Keep the removed parts in a labelled bag. It costs almost nothing, a point Eico would have appreciated.
@@ -102,7 +114,7 @@ Owners have set the HF-81 against a long list. The Pilot 602 is a natural compar
 
 The McIntosh comparisons are more pointed. One HF-81 owner says he is not missing much beside his 75–100 wpc McIntosh MA6200, despite the Eico's 14 watts. "Despite" is doing honest work there: the report cannot extend to levels the smaller amplifier cannot reach. Separately, rebuilt Eico HF-32s are rated above a McIntosh MC 240. The Eico was preferred to a Jolida 302B. The Manley Stingray is heard as more extended and cleaner, and the Eico is kept anyway.
 
-Restored examples have also been placed beside Fi 2A3 monoblocks and tube amplifiers from Cary, Wright Sound Labs and Conrad Johnson. Owners say it competes, at a fraction of the cost. These are verdicts from their own rooms and loudspeakers, not controlled trials. Those wanting related Eico hardware have the HF-12 monoblocks, the HF-35 and the HF-22 to consider.
+The strongest press verdict came from *Stereophile* in 2006, whose reviewer called a restored HF-81 a "fantastic-sounding amplifier", able to beat most single-ended triodes of similar power, and used it even with MBL 116 loudspeakers. Restored examples have also been placed beside Fi 2A3 monoblocks and tube amplifiers from Cary, Wright Sound Labs and Conrad Johnson. Owners say it competes, at a fraction of the cost. These are verdicts from their own rooms and loudspeakers, not controlled trials. Those wanting related Eico hardware have the HF-12 monoblocks, the HF-35 and the HF-22 to consider.
 
 Two items remain open. The first is reputation. Some regarded Eico in its day as a budget, second-tier kit supplier, and sceptics question the present enthusiasm. The one does not settle the other. A budget company can specify a good transformer, and a collector's interest does not prove that it did.
 
