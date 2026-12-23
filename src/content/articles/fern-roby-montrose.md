@@ -14,15 +14,15 @@ summary: "How much damping can a plinth absorb before the music goes with it? A 
 date: "2026-10-23"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,950"
+price: "$4,950 / without arm, US, 2016"
 priceUsd: 4950
 type: "Turntable"
 pros: ["Quiet background with its dynamics intact", "Shares bearing and control with a dearer model"]
 cons: ["A heavily damped plinth is a matter of taste", "Arm and options raise the price quickly"]
 pull: "A damped plinth can only take energy away; it cannot hold a tempo."
-sources: [{"label": "fernandroby.com: montrose turntable", "url": "https://www.fernandroby.com/products/p/montrose-turntable"}, {"label": "fernandroby.com: the montrose heirloom turntable 1", "url": "https://www.fernandroby.com/products/p/the-montrose-heirloom-turntable-1?utm_id=evergreen&utm_content=square_5"}, {"label": "Stereophile: fern roby audio modwright instruments", "url": "https://stereophile.com/content/fern-roby-audio-modwright-instruments"}, {"label": "Positive Feedback: montrose turntable from fern roby", "url": "https://positive-feedback.com/audio-discourse/montrose-turntable-from-fern-roby/"}, {"label": "Positive Feedback: fern roby montrose turntable", "url": "https://positive-feedback.com/audio-discourse/fern-roby-montrose-turntable/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/165363-wenig-bekannte-plattenspieler-marken/&postID=2524489#post2524489"}, {"label": "diyAudio: a turntable with a richlite plinth and a steampunk design vibe", "url": "https://www.diyaudio.com/community/threads/a-turntable-with-a-richlite-plinth-and-a-steampunk-design-vibe.391473/#post-7154064"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/vinylturntables/posts/2031104653990638"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/26413-a-m/&pageNo=42"}, {"label": "analogplanet.com: fern roby montrose heirloom turntable", "url": "https://www.analogplanet.com/content/fern-roby-montrose-heirloom-turntable?qt-related_posts=0#qt-related_posts"}, {"label": "hifitest.de: fern und roby montrose 16326", "url": "https://www.hifitest.de/test/plattenspieler/fern-und-roby-montrose-16326"}]
-image: {"src": "../../assets/photos/fade-fern-roby-montrose-1.webp", "alt": "Twelve round inserts ring the platter, with brass accents set against a black body on four dark feet.", "fit": "cover", "tone": "graphite", "credit": "Fern & Roby"}
-thumb: {"src": "../../assets/photos/fade-fern-roby-montrose-1.webp", "alt": "Twelve round inserts ring the platter, with brass accents set against a black body on four dark feet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Fern & Roby: Montrose", "url": "https://www.fernandroby.com/products/p/montrose-turntable"}, {"label": "Fern & Roby: Montrose Heirloom", "url": "https://www.fernandroby.com/products/p/the-montrose-heirloom-turntable-1"}, {"label": "Positive Feedback: living with the Montrose", "url": "https://positive-feedback.com/audio-discourse/montrose-turntable-from-fern-roby/"}, {"label": "Positive Feedback: Montrose review", "url": "https://positive-feedback.com/audio-discourse/fern-roby-montrose-turntable/"}, {"label": "Analog Planet: Montrose Heirloom", "url": "https://www.analogplanet.com/content/fern-roby-montrose-heirloom-turntable"}, {"label": "Stereophile: Fern & Roby with ModWright", "url": "https://stereophile.com/content/fern-roby-audio-modwright-instruments"}, {"label": "Hifitest (Germany): Montrose", "url": "https://www.hifitest.de/test/plattenspieler/fern-und-roby-montrose-16326"}, {"label": "diyAudio: a Richlite plinth", "url": "https://www.diyaudio.com/community/threads/a-turntable-with-a-richlite-plinth-and-a-steampunk-design-vibe.391473/"}, {"label": "Analog Forum (Germany): lesser-known turntable makers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/165363-wenig-bekannte-plattenspieler-marken/"}]
+image: {"src": "../../assets/photos/cut-fern-roby-montrose-front.webp", "alt": "The black Montrose from the front: brass weights set in the platter, a brass speed knob at the left and the arm at the right", "fit": "contain", "tone": "studio", "credit": "Fern & Roby"}
+thumb: {"src": "../../assets/photos/cut-fern-roby-montrose-front.webp", "alt": "The black Montrose from the front: brass weights set in the platter, a brass speed knob at the left and the arm at the right", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -34,7 +34,7 @@ Shown at RMAF 2016, the base Montrose was the least expensive table in the maker
 
 ## Paper, Resin, Brass
 
-At 500 mm wide, 140 mm high and 360 mm deep, the base Montrose is a low, broad rectangle that does not try to look lighter than it is. How heavy it is depends on whom you ask: a German review puts it at about 16 kg, or 35 lb, while an owner reports 45 to 50 lb. Either way, it wants a sturdy stand, and a second pair of hands makes installation easier.
+At 500 mm wide, 140 mm high and 360 mm deep, the base Montrose is a low, broad rectangle that does not try to look lighter than it is. How heavy it is depends on whom you ask: a German review puts it at about 16 kg, or 35 lb, the maker says 40 lb and an owner reports 45 to 50. Either way, it wants a sturdy stand, and a second pair of hands makes installation easier.
 
 The industrial design takes its cue from vintage cameras. The reference is apt. A good old camera puts its controls where the hand expects them and lets metal, covering and glass remain distinct from one another. The Montrose follows the same habit. Black composite reads as structure; brass reads as weight and as fitting. The platter's round inserts give the top surface a regular count, like the engraved marks on a lens barrel. A bubble level is built into the plinth, with threaded spikes and isolation discs beneath, so levelling needs no tool borrowed from the kitchen drawer.
 
@@ -44,9 +44,9 @@ The materials carry an acoustic argument too. Richlite is there for its internal
 
 The passive side of the Montrose, then, is aimed at calm. Whether calm becomes lethargy is the matter at issue.
 
-![Matte black on dark footers: a gold-coloured cartridge at the right answers the brass ring on the left.](../../assets/photos/fade-fern-roby-montrose-2.webp)
+![The deck side on, a low black plinth on four round feet](../../assets/photos/cut-fern-roby-montrose-side.webp)
 
-*Matte black on dark footers: a gold-coloured cartridge at the right answers the brass ring on the left. Photo: Fern & Roby.*
+*Side on, the plinth is a low black slab on four round feet. Photo: Fern & Roby.*
 
 <!-- cut -->
 
@@ -62,9 +62,9 @@ All this is the active counterweight to the passive damping. A damped plinth can
 
 The word "modular" also suits the broader policy, since upgrades are designed to be retrofitted. A buyer is not asked to treat the first purchase as the final form of the object, a sensible courtesy in a product built from separable parts.
 
-![A carbon-look arm, red cartridge body and silver counterweight stand out above a platter that appears light grey.](../../assets/photos/fade-fern-roby-montrose-3.webp)
+![The deck from the arm side, with a red cartridge body and a silver counterweight](../../assets/photos/cut-fern-roby-montrose-end.webp)
 
-*A carbon-look arm, red cartridge body and silver counterweight stand out above a platter that appears light grey. Photo: Fern & Roby.*
+*From the arm side: a red cartridge body and a silver counterweight. Photo: Fern & Roby.*
 
 ## Either Side of the Uncanny Valley
 
@@ -78,13 +78,13 @@ One blunter phrase belongs beside this. A forum contributor called Richlite "dea
 
 The cartridge does much of the deciding. The maker has recommended Soundsmith's Zephyr MIMC, and one reviewer found the match synergistic: dynamic, quiet and engaging. The quiet is what one would hope a damped support would protect, while the dynamic quality answers the fear of deadness. A German reviewer used both Denon's DL-103 GL and Transrotor's Merlot successfully, with the Denon bringing warmth and an opulent sort of detail. A buyer who wants fuller tonal colour has a direction there. One who puts contrast and quiet first has another in the Zephyr.
 
-The arm is the link between these choices and the plinth. It is a unipivot, resting on a single bearing point, with adjustable vertical tracking angle and azimuth. The first alters how the stylus sits in the groove from front to back, and with it the balance between treble and bass. The second sets it upright from side to side, which governs how cleanly the left and right channels stay apart. The original arm was Fern & Roby's own; some later versions use the Schröder CB, made by Thrax.
+The arm is the link between these choices and the plinth. It is a unipivot, resting on a single bearing point, with adjustable vertical tracking angle and azimuth. The first alters how the stylus sits in the groove from front to back, and with it the balance between treble and bass. The second sets it upright from side to side, which governs how cleanly the left and right channels stay apart. The original arm was Fern & Roby's own; the table is now supplied only with the Schröder CB.
 
 The table has kept varied company. At RMAF 2016, with a Soundsmith Dogwood cartridge, a T211 integrated amplifier and Voxativ 9.87 speakers, the sound was full-bodied and rich. A show system reported by Stereophile paired the unipivot version and a Sculpture A A.3P Ebony cartridge with a Modwright KWH 225i integrated amplifier and The Raven III loudspeakers. One client installation shows a Hana SL with a Linear Tube Audio Z10 and Black Cat cables. An owner has had excellent results with a Heed phono stage, PS Audio BHK Signature preamplifier and amplifier, and Vandersteen loudspeakers. Few of these systems have much in common beyond the thing spinning the record, which suggests a source that does not depend on a single partner.
 
-![Brass-finished platter, central clamp and brass feet set warm metal against the black plinth.](../../assets/photos/fade-fern-roby-montrose-4.webp)
+![The solid brass platter and record weight of the Heirloom version](../../assets/photos/fade-fern-roby-montrose-brass.webp)
 
-*Brass-finished platter, central clamp and brass feet set warm metal against the black plinth. Photo: Fern & Roby.*
+*The solid brass platter and record weight of the Heirloom version. Photo: Fern & Roby.*
 
 ## What the Workshop Asks of You
 

@@ -1,6 +1,6 @@
 ---
 title: "Can Two 2A3s Really Make Thirty Watts?"
-seoTitle: "Brook 10C review: owners' reports"
+seoTitle: "Brook 10C review: owners' reports and price"
 brand: "brook"
 kind: "review"
 layout: "split"
@@ -9,16 +9,17 @@ next: "feature"
 tier: "high"
 category: "amplification"
 product: "Brook 10C"
-dek: "A push-pull amplifier from the triode years, and a power claim that deserves a second look."
+dek: "A push-pull amplifier from the triode years, a doubtful power claim, and the engineer's own answer."
 summary: "The capacitors are toasted. That is the owner's word for them, and he adds that the whole Brook 10C is highly suspect, with cigarette residue left behind by some earlier life."
 date: "2026-10-21"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$800 / used pair, one listing"
 type: "Power Amplifier"
 pros: ["Low-distortion triode output with bias control", "Rewards careful restoration"]
-cons: ["Thirty watts is an optimistic claim", "Old capacitors must be replaced with care"]
-pull: "One forum member has openly questioned the claim, and the question deserves to stand."
-sources: [{"label": "AudioKarma: brook 10c 2a3 monoblock", "url": "https://audiokarma.org/forums/threads/brook-10c-2a3-monoblock.110177/"}, {"label": "Audiogon: brook 10c amplifers pair excellent condition australia", "url": "https://www.audiogon.com/listings/brook-10c-amplifers-pair-excellent-condition-australia"}, {"label": "diyAudio: brook 10c clone", "url": "https://www.diyaudio.com/community/threads/brook-10c-clone.182696/"}, {"label": "AudioKarma: brook 10c 4b preamp", "url": "https://audiokarma.org/forums/threads/brook-10c-4b-preamp.845285/#post-18588740"}, {"label": "radiomuseum.org: brook 10c", "url": "https://www.radiomuseum.org/r/brook_10c.html?language_id=1"}, {"label": "atlas.immobilienscout24.de: borken zum brook 10c", "url": "https://atlas.immobilienscout24.de/adresse/46325-borken-zum-brook-10c"}]
+cons: ["Thirty watts arrive in class AB2, not class A", "Old capacitors must be replaced with care"]
+pull: "The textbook and the brochure were describing different things."
+sources: [{"label": "Audio Engineering, June 1947: Edinger on automatic bias control", "url": "https://www.tubecad.com/2007/12/15/High-Quality%20Audio%20Amplifier%20With%20Automatic%20Bias%20Control.pdf"}, {"label": "Radiomuseum: Brook 10C", "url": "https://www.radiomuseum.org/r/brook_10c.html"}, {"label": "Radiomuseum: Brook 10C3 system", "url": "https://radiomuseum.org/r/brook_10c3.html"}, {"label": "AudioKarma: Brook 10C 2A3 monoblock", "url": "https://audiokarma.org/forums/threads/brook-10c-2a3-monoblock.110177/"}, {"label": "AudioKarma: Brook 10C with 4B preamp", "url": "https://audiokarma.org/forums/threads/brook-10c-4b-preamp.845285/"}, {"label": "diyAudio: Brook 10C clone", "url": "https://www.diyaudio.com/community/threads/brook-10c-clone.182696/"}, {"label": "Audiogon: a pair of 10Cs in Australia", "url": "https://www.audiogon.com/listings/brook-10c-amplifers-pair-excellent-condition-australia"}]
 image: {"src": "../../assets/photos/fade-brook-10c-1.webp", "alt": "A Brook front view, from the wider range and not the 10C.", "fit": "cover", "tone": "graphite", "credit": "brookmays.com"}
 thumb: {"src": "../../assets/photos/fade-brook-10c-1.webp", "alt": "A Brook front view, from the wider range and not the 10C.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
@@ -36,17 +37,17 @@ One forum member has openly questioned the claim, and the question deserves to s
 
 Still, the dispute is smaller than it sounds. Between 15 and 30 watts lies 3 dB, which is useful when an orchestra reaches full cry but will not turn a difficult loudspeaker into an easy one. Method is the more interesting matter. If the figure is real, something in this circuit is persuading a pair of small triodes to work well beyond their textbook conditions.
 
-A relative suggests how. One forum member has pointed to a 1947 Brook amplifier using push-pull 6B4 tubes, possibly a Fairchild product designed by Lincoln Walsh, which used sliding bias to reach 30 watts. The 6B4 is closely akin to the 2A3, with a 6.3-volt filament in place of a 2.5-volt one. Under sliding bias, the operating point of the output tubes moves with the signal. The stage can idle within its dissipation limits, then shift to conditions better suited to large swings when the music asks for them.
+Brook told anyone who cared to read it what that something was. In June 1947 J. R. Edinger, of Brook Electronics, described the company's amplifier in the journal Audio Engineering. A pair of 2A3s, or their 6.3-volt relatives the 6B4G, runs in pure class A up to about 5 watts. Above that it slides into class AB2, where the grids are allowed to draw current, and carries on to 30 watts with less than 2.5 per cent distortion.
 
-A cousin's achievement is not proof of paternity. The 6B4 amplifier's own origins are given only as a possibility, and nothing about it obliges the 10C to work the same way. It does dispose of one easy conclusion: that nobody at the time had a method for drawing thirty watts from tubes like these.
+The textbook and the brochure were describing different things. The 15 watts belongs to a stage whose grids never draw current. The 30 belongs to one whose grids do, and which has been given a driver strong enough to feed them. It is still a maker's figure, printed by a maker's man, but it comes with a method and a distortion reading, which is more than most power claims of any period can say.
 
 <!-- cut -->
 
-## A Bias Nobody Quite Explains
+## A Bias That Watches
 
 The individually sold 10C carries eleven tubes, and one of them, a 7N7 dual triode, is assigned to bias control. That is an extravagant allocation. A designer content with a cathode resistor, or with a simple negative supply and a potentiometer, has no need to spend an active device on the job. Its presence suggests a bias that is managed, perhaps one that responds to what the amplifier is doing.
 
-Here even the enthusiasts falter. One forum member called the arrangement unusual and admitted that he did not fully understand it. It would be convenient to announce that the 7N7 slides the bias just as the 6B4 design did. That is a reasonable inference, and it will remain one until somebody traces the wiring and watches the bias voltage while the amplifier is driven.
+One forum member called the arrangement unusual and admitted that he did not fully understand it. Edinger's article does the explaining. The current of both output tubes passes through a small pilot resistor. The voltage across it is amplified by two stages, and the result sets the grid bias. The clever part is what the circuit listens to: the lowest point the current reaches, and not its average, with a long time constant to steady it. A loud passage raises the average current, and a simpler automatic bias would take that for trouble and choke the stage just when it was needed. This one holds still.
 
 The rest of the signal path is better described. A 7A4 triode sits ahead of the output stage in this version. According to forum accounts, the 10C is direct-coupled from a cathode follower and uses a driver coupling transformer shunted by a capacitor. Each choice bears on the power question.
 
@@ -88,6 +89,6 @@ The testimony has its limits. It is one restorer's view of one amplifier through
 
 A second installation points the same way. One owner's 10C came with a large horn system: two 15-inch JBL 150-4 drivers in a bass horn, and a Stephens Tru-Sonic driver on a ten-cell horn filled with tar. A forum member suggested that the 2A3s would like horns. The logic is sound. A horn turns more of each watt into sound, so a triode amplifier can spend its evenings well inside its limits, where the argument between 15 and 30 rarely comes up. The tar has its own part to play. It damps the ringing of the horn's cells, a metallic colour that would otherwise sit on top of voices and brass whatever amplifier was driving them.
 
-Where does this leave the number? Unproven, but harder to dismiss than it was at the outset. The 6B4 design shows that a route to thirty watts was known at Brook. The 10C gives a whole tube to its bias and takes evident trouble over the drive to its output grids. A restorer who has had one running talks about extension and control, which are what such trouble ought to buy. One may decline to believe the rating until a load resistor and a meter have had their say, and still concede that the claim has earned the test. I concede that much.
+Where does this leave the number? Explained, though not independently measured. Edinger's article shows that a route to thirty watts was known at Brook. The 10C gives a whole tube to its bias and takes evident trouble over the drive to its output grids. A restorer who has had one running talks about extension and control, which are what such trouble ought to buy. One may still wait for a load resistor and a meter to have their say on a particular eighty-year-old example. The first five of those watts are the purest, and with the right loudspeaker they may be all that anyone hears.
 
-The market has been less patient. One forum member cites a pair of 10Cs selling on eBay for $12,000, and another listing with a reserve well over $10,000. Those sums buy scarcity, a respected name and an argument that has outlived its maker. Whether they also buy thirty watts is a question that somebody, with new capacitors and a steady hand on the variac, could answer in an afternoon. It is curious how seldom the owners of a famous number seem in a hurry to check it.
+The market cannot agree on a price. One forum member cites a pair of 10Cs selling on eBay for $12,000, and another listing with a reserve well over $10,000; a pair in Australia was once listed on Audiogon at $800. The larger sums buy scarcity, a respected name and an argument that has outlived its maker. Whether they also buy thirty watts is a question that somebody, with new capacitors and a steady hand on the variac, could answer in an afternoon. It is curious how seldom the owners of a famous number seem in a hurry to check it.

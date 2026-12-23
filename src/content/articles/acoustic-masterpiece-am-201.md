@@ -1,6 +1,6 @@
 ---
 title: "Glass Under Timber: Acoustic Masterpiece AM-201"
-seoTitle: "Acoustic Masterpiece AM-201 review: owners' reports"
+seoTitle: "Acoustic Masterpiece AM-201 review: owners' reports and price"
 brand: "acoustic-masterpiece"
 kind: "review"
 layout: "classic"
@@ -14,13 +14,15 @@ summary: "Most valve amplifiers put their glass on show. The Acoustic Masterpiec
 date: "2026-10-23"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$2,995 / US, 2003"
+priceUsd: 2995
 type: "Integrated Amplifier"
 pros: ["Quiet, with 86 dB signal-to-noise measured", "Works with a subwoofer from the speaker terminals"]
 cons: ["No remote, line output or headphone socket", "Older volume controls can crackle"]
 pull: "In a medium-sized room, with loudspeakers of 86–87 dB sensitivity or higher, the available power is a natural fit."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/148158-verst%C3%A4rkersuche-f%C3%BCr-odeon-midas/&postID=2005099#post2005099"}, {"label": "Audiogon: recommend a small tube amp for bedroom use", "url": "https://forum.audiogon.com/discussions/recommend-a-small-tube-amp-for-bedroom-use/post?highlight=acoustic%2Bmasterpiece&postid=773678#773678"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/1054?by_user=mjw55#25434"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/16685-onkel-don/"}, {"label": "airtight-am.net", "url": "https://www.airtight-am.net/products/am201.html"}, {"label": "audio.com.pl: acoustic masterpiece am 201", "url": "https://audio.com.pl/testy/stereo/wzmacniacze-stereo/920-acoustic-masterpiece-am-201#image-el-1"}]
-image: {"src": "../../assets/photos/fade-acoustic-masterpiece-am-201-2.webp", "alt": "Silver face and timber roof: the AM-201 with its amber meter window and vented red wood cover, a piece of glass stemware for company", "fit": "cover", "tone": "graphite", "credit": "quinceton.com"}
-thumb: {"src": "../../assets/photos/fade-acoustic-masterpiece-am-201-2.webp", "alt": "Silver face and timber roof: the AM-201 with its amber meter window and vented red wood cover, a piece of glass stemware for company", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: AM-201 review, 2003", "url": "https://positive-feedback.com/Issue8/acousticmasterpiece.htm"}, {"label": "Audio (Poland): AM-201 test, June 2011", "url": "https://audio.com.pl/testy/stereo/wzmacniacze-stereo/920-acoustic-masterpiece-am-201"}, {"label": "Air Tight: AM-201", "url": "https://www.airtight-am.net/products/am201.html"}, {"label": "Audio Database: AM-201", "url": "https://audio-database.com/AIRTIGHT/amp/am-201-e.html"}, {"label": "Analog Forum (Germany): an amplifier for Odeon Midas", "url": "https://www.analog-forum.de/wbboard/index.php?thread/148158-verst%C3%A4rkersuche-f%C3%BCr-odeon-midas/"}, {"label": "Audiogon: a small tube amp for the bedroom", "url": "https://forum.audiogon.com/discussions/recommend-a-small-tube-amp-for-bedroom-use"}]
+image: {"src": "../../assets/photos/fade-acoustic-masterpiece-am-201-glass.webp", "alt": "The AM-201 at an angle: a silver front, a red wooden cover with vents and an amber meter, a violet glass beside it", "fit": "cover", "tone": "graphite", "credit": "quinceton.com"}
+thumb: {"src": "../../assets/photos/fade-acoustic-masterpiece-am-201-glass.webp", "alt": "The AM-201 at an angle: a silver front, a red wooden cover with vents and an amber meter, a violet glass beside it", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -50,9 +52,9 @@ Of the eleven valves beneath the lid, eight do the heavy work. They are EL84 pen
 
 The EL84, known also as the 6BQ5 or 6P14, is a modest output valve, and doubling the usual pair in each channel is a familiar way of asking more power of it without moving to a larger type. Manley has taken the same course. The Leben CS-300 X-S, meanwhile, has been cited in a professional review of the AM-201 as an example of how well the valve performs when it is applied with care.
 
-![Power and bias test to the left, volume and input selector to the right, and the meter between them beneath black top vents](../../assets/photos/fade-acoustic-masterpiece-am-201-3.webp)
+![The brushed front at close range, with a lit meter and four knobs](../../assets/photos/fade-acoustic-masterpiece-am-201-meter.webp)
 
-*Power and bias test to the left, volume and input selector to the right, and the meter between them beneath black top vents. Photo: hark.paris.*
+*Power and bias test at the left, volume and input at the right, and the meter between them. Photo: audio.com.pl.*
 
 <!-- cut -->
 
@@ -66,13 +68,13 @@ Sensitivity is high. A mere 0.15 V was enough for maximum output, against an off
 
 ## What the Modesty Sounds Like
 
-The professional review describes an upper midrange that is slightly emphasised and a treble whose attack is gently softened. One listener, contrasting it with the Melody AN211, called the Melody much the more neutral of the two and the AM-201 centred on the midrange, its highs somewhat subdued, in the manner long associated with valves.
+The Polish review describes an upper midrange that is slightly emphasised and a treble whose attack is gently softened. Two writers at Positive Feedback shared an AM-201 in 2003 and disagreed. One found it warm, sweet and inviting, and strong enough for his Zu Druids. The other found it warm and lush but light in the bass and, in the end, uninvolving. One listener, contrasting it with the Melody AN211, called the Melody much the more neutral of the two and the AM-201 centred on the midrange, its highs somewhat subdued, in the manner long associated with valves.
 
 These descriptions overlap without being identical. Together they suggest an amplifier that brings voices, reeds and bowed strings half a step toward the listener while taking some of the sting from a struck cymbal or a plucked steel string, so that the initial click yields a little to the tone that follows it. The measured bandwidth, which reaches 41 kHz before it is 3 dB down, indicates that this softness is no simple matter of the top octave being cut away.
 
-![A round meter, four knobs and a single horizontal line across brushed silver: the whole of the public face](../../assets/photos/fade-acoustic-masterpiece-am-201-1.webp)
+![The silver front panel seen square on, with four vents in the cover above](../../assets/photos/cut-acoustic-masterpiece-am-201-front.webp)
 
-*A round meter, four knobs and a single horizontal line across brushed silver: the whole of the public face. Photo: audio.com.pl.*
+*The public face with the meter unlit. Photo: hark.paris.*
 
 Space is where the witnesses disagree. One owner feels that the amplifier reaches its limit in spatial resolution and in the finest treble detail, and would move to a larger Air Tight if funds permitted. Against him stands a listener with twenty-five years of LS3/5a experience, reported by a friend to have preferred the AM-201 to the many amplifiers he had tried, and to have called the result controlled, beautiful, loud and hyper-spatial.
 
@@ -92,7 +94,7 @@ Upstream, owners have partnered the amplifier with a Lumin Mini streamer, a Meit
 
 ## Inheritance and Supply
 
-The AM-201 was the first integrated amplifier from Acoustic Masterpiece, the more affordable marque of A&M Ltd. It stood close enough to the parent name to borrow its seriousness, and far enough from it, in price and position, to leave the senior line undisturbed. Its purpose was plain: a compact push-pull EL84 amplifier with automatic bias, suited to CD and DVD players, that a person could install and use without acquiring a hobby along with it. It has since been discontinued.
+The AM-201 was the first integrated amplifier from Acoustic Masterpiece, the more affordable marque of A&M Ltd. It stood close enough to the parent name to borrow its seriousness, and far enough from it, in price and position, to leave the senior line undisturbed. It cost $2,995 in the United States in 2003 and 13,500 złoty in Poland in 2011. Its purpose was plain: a compact push-pull EL84 amplifier with automatic bias, suited to CD and DVD players, that a person could install and use without acquiring a hobby along with it. It has since been discontinued.
 
 A later version, the H, followed. One account holds that the original transformers ceased to be made after about twenty years, that Air Tight was obliged to turn to a new supplier, and that this change probably occasioned the new model. Its author had not compared the two, though he mentioned a report that the newer one was found better.
 

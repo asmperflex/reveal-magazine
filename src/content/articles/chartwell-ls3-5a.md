@@ -1,6 +1,6 @@
 ---
 title: "Inside the Van, Seventy-Five Centimetres From the Work"
-seoTitle: "Chartwell LS3/5a review: owners' reports"
+seoTitle: "Chartwell LS3/5a review: owners' reports and price"
 brand: "chartwell"
 kind: "review"
 layout: "poster"
@@ -14,13 +14,15 @@ summary: "An outside-broadcast van is a poor place to listen and a worse place t
 date: "2026-10-23"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$2,990 / pair, Graham version, US, 2019"
+priceUsd: 2990
 type: "Bookshelf Speaker"
 pros: ["Forgiving of poor recordings", "Speech and voices rendered with great care"]
 cons: ["Less detail than a rival Falcon to one owner", "Originals are scarce and priced accordingly"]
 pull: "Those two demands produced the BBC's LS3/5a."
-sources: [{"label": "Enjoy the Music: gini ls35a", "url": "https://enjoythemusic.com/magazine/equipment/1007/gini_ls35a.htm"}, {"label": "Hi-Fi News: rogers ls35a 1495", "url": "https://www.hifinews.com/content/rogers-ls35a-%C2%A31495?qt-related_posts=0#qt-related_posts"}, {"label": "Steve Hoffman Music Forums: just heard the new graham chartwell ls3 5 wow", "url": "https://forums.stevehoffman.tv/threads/just-heard-the-new-graham-chartwell-ls3-5-wow.602759/"}, {"label": "AudioKarma: considering ls3 5a a few questions", "url": "https://audiokarma.org/forums/threads/considering-ls3-5a-a-few-questions.421264/page-2#post-6609438"}, {"label": "Audiogon: graham audio ls3 5a speaker", "url": "https://www.audiogon.com/listings/lisbegii-graham-audio-ls3-5a-speaker"}, {"label": "Audiogon: rogers ls3 5a value", "url": "https://forum.audiogon.com/discussions/rogers-ls3-5a-value/by_member?username=jimmyblues1959"}, {"label": "grahamaudio.co.uk: chartwell ls35a", "url": "https://www.grahamaudio.co.uk/loudspeakers/chartwell-ls35a"}, {"label": "soundofstrings.com.hk: graham audio chartwell ls3 5a speaker", "url": "https://soundofstrings.com.hk/en/product/graham-audio-chartwell-ls3-5a-speaker/"}]
-image: {"src": "../../assets/photos/fade-chartwell-ls3-5a-1.webp", "alt": "A light cherry cabinet with black cloth grille, the small brass-coloured CHARTWELL badge at upper right.", "fit": "cover", "tone": "graphite", "credit": "artetson.ca"}
-thumb: {"src": "../../assets/photos/fade-chartwell-ls3-5a-1.webp", "alt": "A light cherry cabinet with black cloth grille, the small brass-coloured CHARTWELL badge at upper right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Falcon and Graham LS3/5a compared, 2019", "url": "https://www.stereophile.com/content/listening-199-falcon-graham-ls35a"}, {"label": "Graham Audio: Chartwell LS3/5a", "url": "https://www.grahamaudio.co.uk/loudspeakers/chartwell-ls35a"}, {"label": "Sound on Sound: Chartwell LS3/5, 2016", "url": "https://www.soundonsound.com/reviews/graham-audio-chartwell-ls35"}, {"label": "Hi-Fi News: Rogers LS3/5a", "url": "https://www.hifinews.com/content/rogers-ls35a-%C2%A31495"}, {"label": "Enjoy the Music: Gini Systems LS3/5a kit", "url": "https://enjoythemusic.com/magazine/equipment/1007/gini_ls35a.htm"}, {"label": "Steve Hoffman Music Forums: the new Graham Chartwell LS3/5", "url": "https://forums.stevehoffman.tv/threads/just-heard-the-new-graham-chartwell-ls3-5-wow.602759/"}, {"label": "AudioKarma: considering an LS3/5a", "url": "https://audiokarma.org/forums/threads/considering-ls3-5a-a-few-questions.421264/"}, {"label": "Audiogon: Rogers LS3/5a value", "url": "https://forum.audiogon.com/discussions/rogers-ls3-5a-value"}]
+image: {"src": "../../assets/photos/cut-chartwell-ls3-5a-open.webp", "alt": "The Graham Chartwell LS3/5a in cherry, one with its grille and one without: a small woofer and a tweeter ringed in felt", "fit": "contain", "tone": "studio", "credit": "hawthornestereo.com"}
+thumb: {"src": "../../assets/photos/cut-chartwell-ls3-5a-open.webp", "alt": "The Graham Chartwell LS3/5a in cherry, one with its grille and one without: a small woofer and a tweeter ringed in felt", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -46,9 +48,9 @@ It is easy to assume that a broadcast monitor exists to draw a flat line. This o
 
 Seven names built it under licence: the BBC itself, Chartwell, Goodmans, Harbeth, KEF, Rogers and Spendor. Together they accounted for approximately 100,000 pairs. Few specifications are tested so severely, because cabinets, drivers and crossovers all have tolerances, and seven makers give those tolerances seven chances to accumulate.
 
-![Two walnut-finished cabinets, front-on, with black cloth grilles and small square badges. The design was meant to let any licensed unit partner any other.](../../assets/photos/fade-chartwell-ls3-5a-2.webp)
+![An older pair in walnut with black cloth grilles and small square badges](../../assets/photos/cut-chartwell-ls3-5a-walnut-pair.webp)
 
-*Two walnut-finished cabinets, front-on, with black cloth grilles and small square badges. The design was meant to let any licensed unit partner any other. Photo: skyfiaudio.com.*
+*An early pair in walnut. Any licensed unit was meant to partner any other. Photo: skyfiaudio.com.*
 
 Nor did the design stand entirely still. Early production presented a 15 Ω load; later versions moved to 11 Ω with the FL6/38 SP2128 crossover. From around 1987 KEF supplied computer-matched drivers and crossovers, which shifted part of the matching work from the licensees to the component source.
 
@@ -64,11 +66,11 @@ In 1998 KEF stopped making the T27 and the B110, and licensed production of the 
 
 The survivors are ageing. Surrounds dry out, crossover components drift, and matched replacement drivers are difficult to find. A tired pair may still charm its owner, but it is no longer a dependable witness to what the BBC approved.
 
-Graham Audio later revived the Chartwell name for a BBC-licensed recreation designed by Derek Hughes, who worked on both the LS3/5 and the LS3/5a. He developed the crossover from original BBC curves made at Kingswood Warren, and it was tested in Southampton University's anechoic chamber. The KEF drivers could not be brought back, so bespoke units from Volt and Seas take their place: a 110 mm mid-bass driver and a 19 mm fabric dome tweeter.
+Graham Audio later revived the Chartwell name for a BBC-licensed recreation, $2,990 a pair when Stereophile tried it in 2019, designed by Derek Hughes, who worked on both the LS3/5 and the LS3/5a. He developed the crossover from original BBC curves made at Kingswood Warren, and it was tested in Southampton University's anechoic chamber. The KEF drivers could not be brought back, so bespoke units from Volt and Seas take their place: a 110 mm mid-bass driver and a 19 mm fabric dome tweeter.
 
-![Twin cherry cabinets with black grilles; the right-hand unit shows its small tweeter above a single black-surrounded woofer.](../../assets/photos/fade-chartwell-ls3-5a-3.webp)
+![Two small loudspeakers without grilles on blue cloth: the pale one has a felt-ringed tweeter, the rosewood one does not](../../assets/photos/fade-chartwell-ls3-5a-siblings.webp)
 
-*Twin cherry cabinets with black grilles; the right-hand unit shows its small tweeter above a single black-surrounded woofer. Photo: hawthornestereo.com.*
+*The LS3/5a at left, with its felt surround, and its elder sibling the LS3/5. Photo: Stereophile.*
 
 The cabinet follows the classic BBC thin-wall method, with mass-loaded panels of 12 mm birch plywood. Rockwool damps the air inside and is held in place by upholstery. The rear panel is fixed, a perforated metal grille protects the tweeter, and the cloth front attaches with Velcro. Graham describes the result as a dual-sealed enclosure.
 
@@ -100,7 +102,7 @@ Repertoire matters as much as wattage. Heavy rock and metal at high levels ask f
 
 The P3ESR is the obvious modern rival. One listener who compared the two thought Harbeth owners would recognise the Chartwell's flavour. He expected longer acquaintance to separate them on upper-range transparency, bass depth and the size of the upper-bass bump, and he preferred the Harbeth for its seductive midrange. Someone else found the Harbeth overly laid back, its dynamics crushed. Between them they describe a choice of temperament more than a ranking.
 
-Falcon's LS3/5a sets a subtler problem. An owner familiar with both hears more detail from the Falcon and more forgiveness of bad recordings from the Chartwell. In the van, detail wins, because finding faults is the job. At home, with a shelf of flawed but beloved discs, a little mercy may be the better qualification.
+Falcon's LS3/5a sets a subtler problem. An owner familiar with both hears more detail from the Falcon and more forgiveness of bad recordings from the Chartwell. Stereophile's Art Dudley set the two side by side and heard much the same division: the Falcon more open and more insightful, the Graham with a slightly stronger sense of melodic flow, and startlingly good in Mahler for its size. In the van, detail wins, because finding faults is the job. At home, with a shelf of flawed but beloved discs, a little mercy may be the better qualification.
 
 ATC's SCM7 v.3 has been judged small in scale and more mechanical beside the Chartwell, which seems less confined by its dimensions. The published bass limit does not explain that impression. A likelier contributor is the warmth traditionally tuned into the LS3/5a's bass, since a little extra energy above the point where a small box gives up can suggest a larger one. That is inference, but it fits what listeners describe.
 

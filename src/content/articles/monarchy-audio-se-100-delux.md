@@ -14,15 +14,15 @@ summary: "Somebody at Monarchy Audio decided that the output transistors would n
 date: "2026-10-22"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $1,179 / each"
+price: "$1,179 / each, US, 2002"
 priceUsd: 1179
 type: "Power Amplifier"
 pros: ["Smooth, unforced sound", "Generous output stage in a modest box"]
 cons: ["Treble is reticent to one listener, sweet to another", "Limits show against stronger rivals"]
 pull: "It is curious that an amplifier faulted by one listener for reticent treble should be praised by another for sweet treble."
-sources: [{"label": "Secrets of Home Theater and High Fidelity: monarchy se 100 se 160 amplifiers 3 2004", "url": "https://hometheaterhifi.com/volume_11_1/monarchy-se-100-se-160-amplifiers-3-2004.html"}, {"label": "Stereo Times", "url": "https://stereotimes.com/post/category/amplifiers/page/27/"}, {"label": "SoundStage!: end of the road speaker upgrade", "url": "https://www.soundstagehifi.com/index.php/opinion/57-general/reader-feedback/437-end-of-the-road-speaker-upgrade"}, {"label": "Audiogon: ss amps that sound like tubes", "url": "https://forum.audiogon.com/discussions/ss-amps-that-sound-like-tubes/#masthead"}, {"label": "Audiogon: monarchy audio se 100 deluxe solid state", "url": "https://www.audiogon.com/listings/lisbih8e-monarchy-audio-se-100-deluxe-solid-state"}, {"label": "AudioKarma: what are you listening to right now and more", "url": "https://audiokarma.org/forums/threads/what-are-you-listening-to-right-now-and-more.278564/page-21519#post-12887504"}, {"label": "Audiogon: ps audio hca 2 vs monarchy se100 delux s", "url": "https://forum.audiogon.com/discussions/ps-audio-hca-2-vs-monarchy-se100-delux-s?sort_order=desc"}, {"label": "audioreview.com: monarchy audio", "url": "http://www.audioreview.com/product/amplification/amplifiers/monarchy-audio/se-100-deluxe.html"}, {"label": "ag-forum.herokuapp.com: mono amps 2", "url": "https://ag-forum.herokuapp.com/discussions/mono-amps-2/post?postid=833681#833681"}]
-image: {"src": "../../assets/photos/fade-monarchy-audio-se-100-delux-1.webp", "alt": "A later version of the SE-100 Delux: two black monoblocks on a wooden table, with finned heatsinks, top vents and side handles", "fit": "cover", "tone": "graphite", "credit": "theartofsound.net"}
-thumb: {"src": "../../assets/photos/fade-monarchy-audio-se-100-delux-1.webp", "alt": "A later version of the SE-100 Delux: two black monoblocks on a wooden table, with finned heatsinks, top vents and side handles", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereo Times: SE-100 Delux review, 2002", "url": "https://stereotimes.com/?p=4047"}, {"label": "Secrets of Home Theater and High Fidelity: SE-100 and SE-160, 2004", "url": "https://hometheaterhifi.com/volume_11_1/monarchy-se-100-se-160-amplifiers-3-2004.html"}, {"label": "Enjoy the Music: SE-100 Delux Mk 2, 2009", "url": "https://www.enjoythemusic.com/magazine/equipment/1109/monarchy_audio_se_100_delux_mk2.htm"}, {"label": "SoundStage!: SE-100 Delux follow-up", "url": "https://www.soundstage.com/revequip/monarchy_se100delux_followup.htm"}, {"label": "Audiogon: PS Audio HCA-2 and SE-100 Delux compared", "url": "https://forum.audiogon.com/discussions/ps-audio-hca-2-vs-monarchy-se100-delux-s"}, {"label": "Audiogon: solid-state amps that sound like tubes", "url": "https://forum.audiogon.com/discussions/ss-amps-that-sound-like-tubes/"}, {"label": "AudioReview: SE-100 Deluxe owner reviews", "url": "http://www.audioreview.com/product/amplification/amplifiers/monarchy-audio/se-100-deluxe.html"}, {"label": "Audio Asylum: SE-100 Delux", "url": "https://www.audioasylum.com/reviews/Amplifier-SS/Monarchy-Audio/100SE-Delux/amp/41614.html"}]
+image: {"src": "../../assets/photos/fade-monarchy-audio-se-100-delux-pair.webp", "alt": "Two black SE-100 Delux Mk 2 monoblocks on a wooden table, with rows of vents on top and fins at the sides", "fit": "cover", "tone": "graphite", "credit": "theartofsound.net"}
+thumb: {"src": "../../assets/photos/fade-monarchy-audio-se-100-delux-pair.webp", "alt": "Two black SE-100 Delux Mk 2 monoblocks on a wooden table, with rows of vents on top and fins at the sides", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -80,11 +80,11 @@ Tube preamplifiers were a popular choice, and a logical one if the aim was to re
 
 Input sensitivity was not published in the material available to us, so a buyer planning to use a passive or low-gain preamplifier should confirm that it can drive the monoblocks to full output. Anyone whose preamplifier offers a true balanced output should try that connection first, given the lower noise floor the reviewer obtained.
 
-The used market is the sensible place to shop. Monarchy later issued MkII versions and sold factory-refurbished units directly, so a buyer should establish exactly which variant is on offer and what work it has had.
+The used market is the sensible place to shop. Monarchy later issued a Mk 2, still $1,179 each in 2009, with a delay relay to stop the turn-on thump and a layout and wiring revised to cut hum. Enjoy the Music found it much quieter than the earlier version. The company also sold factory-refurbished units directly, so a buyer should establish exactly which variant is on offer and what work it has had.
 
-![A later version of the SE-100 Delux: round Monarchy Audio badge, power switch with red indicator and black brushed finish, with a second unit partly visible at right](../../assets/photos/fade-monarchy-audio-se-100-delux-2.webp)
+![The front of an SE-100 Delux Mark 2: round badge, power switch and curved handles](../../assets/photos/fade-monarchy-audio-se-100-delux-badge.webp)
 
-*A later version of the SE-100 Delux: round Monarchy Audio badge, power switch with red indicator and black brushed finish, with a second unit partly visible at right. Photo: theartofsound.net.*
+*The later Mark 2, known by its curved front handles. Photo: theartofsound.net.*
 
 Ownership carried conditions. One owner reported transformer hum as well as low-level hum through the speakers, and another noted a little hum at the loudspeaker. A turn-on thump was also recorded, which argues for powering the monoblocks up after everything ahead of them and shutting them down first.
 
