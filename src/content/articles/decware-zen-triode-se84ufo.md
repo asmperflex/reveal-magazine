@@ -14,15 +14,15 @@ summary: "Put your ear to the mouth of a 96-decibel loudspeaker with a valve amp
 date: "2026-10-24"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$995"
-priceUsd: 995
+price: "$1,195 / base, maker, 2026"
+priceUsd: 1195
 type: "Integrated Amplifier"
 pros: ["Very low hum for a single-ended triode", "Lifetime warranty"]
 cons: ["Two watts limits the choice of loudspeakers", "One owner was let down by the support"]
 pull: "A speaker that makes a generous noise from a single watt cannot tell a cello from a fault, and will deliver both faithfully."
-sources: [{"label": "decware.com: cgi bin", "url": "https://decware.com/cgi-bin/yabb22/YaBB.pl?num=1510365943"}, {"label": "decware.com", "url": "https://www.decware.com/newsite/SE84UFO21manual.pdf"}, {"label": "decware.com", "url": "https://www.decware.com/newsite/SE84CKC.html"}, {"label": "Stereo Times: decware super zen triode se84ufo amplifier", "url": "https://stereotimes.com/post/decware-super-zen-triode-se84ufo-amplifier/#respond"}, {"label": "Stereophile: gramophone dreams 46 decware zen triode amplifier", "url": "https://www.stereophile.com/content/gramophone-dreams-46-decware-zen-triode-amplifier"}, {"label": "Stereo Times", "url": "https://www.stereotimes.com/post/author/frankalles/#content"}, {"label": "Audiogon: tube decware super zen triode se84ufo 2017 07 24 amplifiers", "url": "https://www.audiogon.com/listings/tube-decware-super-zen-triode-se84ufo-2017-07-24-amplifiers"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/14017-spika/&pageNo=3"}, {"label": "Steve Hoffman Music Forums: decware zen triode is the audiophiliac component of the year", "url": "https://forums.stevehoffman.tv/threads/decware-zen-triode-is-the-audiophiliac-component-of-the-year.1034527/page-2#navigation"}, {"label": "Audiogon: decware and set low power tube amps with hi efficency speakers", "url": "https://forum.audiogon.com/discussions/decware-and-set-low-power-tube-amps-with-hi-efficency-speakers"}, {"label": "TMR Audio: decware audio zen triode se84ufo stereo tube power amplifier 1", "url": "https://tmraudio.com/products/decware-audio-zen-triode-se84ufo-stereo-tube-power-amplifier-1"}, {"label": "StereoNET: 87 amplifiers receivers", "url": "https://www.stereonet.com/forums/classifieds/category/87-amplifiers-receivers/page/56"}]
-image: {"src": "../../assets/photos/fade-decware-zen-triode-se84ufo-1.webp", "alt": "Glass tubes with metal bases above a black chassis: the SE84UFO in sepia", "fit": "cover", "tone": "graphite", "credit": "decwareproducts.com"}
-thumb: {"src": "../../assets/photos/fade-decware-zen-triode-se84ufo-1.webp", "alt": "Glass tubes with metal bases above a black chassis: the SE84UFO in sepia", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Gramophone Dreams 46, Decware Zen Triode", "url": "https://www.stereophile.com/content/gramophone-dreams-46-decware-zen-triode-amplifier"}, {"label": "Decware: SE84UFO order page and price", "url": "https://www.decwareproducts.com/product-page/test-amp"}, {"label": "Decware: SE84UFO2.1 manual", "url": "https://www.decware.com/newsite/SE84UFO21manual.pdf"}, {"label": "Stereo Times: Super Zen Triode SE84UFO", "url": "https://stereotimes.com/post/decware-super-zen-triode-se84ufo-amplifier/"}, {"label": "Steve Hoffman Music Forums: Audiophiliac component of the year", "url": "https://forums.stevehoffman.tv/threads/decware-zen-triode-is-the-audiophiliac-component-of-the-year.1034527/"}, {"label": "Audiogon: Decware and SET amps with efficient speakers", "url": "https://forum.audiogon.com/discussions/decware-and-set-low-power-tube-amps-with-hi-efficency-speakers"}, {"label": "Decware forum: SE84UFO", "url": "https://decware.com/cgi-bin/yabb22/YaBB.pl?num=1510365943"}, {"label": "TMR Audio: used SE84UFO", "url": "https://tmraudio.com/products/decware-audio-zen-triode-se84ufo-stereo-tube-power-amplifier-1"}]
+image: {"src": "../../assets/photos/fade-decware-zen-triode-se84ufo-dark.webp", "alt": "Four glass tubes on a black chassis, lit from the side against darkness", "fit": "cover", "tone": "graphite", "credit": "decwareproducts.com"}
+thumb: {"src": "../../assets/photos/fade-decware-zen-triode-se84ufo-dark.webp", "alt": "Four glass tubes on a black chassis, lit from the side against darkness", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -44,13 +44,13 @@ Quiet can also be lost after the box is opened. Connect several mains-powered co
 
 ## Two Resistors, One Capacitor
 
-The method here is subtraction. The signal path contains two resistors and one capacitor, and that is the list. In each channel, one half of a small twin triode, normally a 6N1P, takes the incoming signal and drives a single output tube, which drives a transformer, which drives the speaker. The wiring runs point to point, with no circuit boards. Nor is there any negative feedback, which is to say that none of the output is sent back to the input to correct what came before. The base price is $995; options such as a Jupiter Beeswax film capacitor in that lone position, or stepped volume attenuators, add to it.
+The method here is subtraction. The signal path contains two resistors and one capacitor, and that is the list. In each channel, one half of a small twin triode, normally a 6N1P, takes the incoming signal and drives a single output tube, which drives a transformer, which drives the speaker. The wiring runs point to point, with no circuit boards. Nor is there any negative feedback, which is to say that none of the output is sent back to the input to correct what came before. The base price is $1,195, up from $995 when Stereophile's Herb Reichert wrote about the amplifier in 2021; options such as a Jupiter Beeswax film capacitor in that lone position, or stepped volume attenuators, add to it.
 
 The case for such austerity is that fewer parts leave fewer chances to shift the timing of one frequency against another, or to add other distortions. It has been offered as the reason the Zen sounds so quick when a string is plucked or a stick meets a rim. The reasoning is plausible, but subtraction should not be confused with vanishing distortion. Total harmonic distortion is given as 2.24 percent at one watt, a good deal higher than a typical transistor amplifier would admit to, and part of the character you are choosing.
 
-![Four tubes on the textured black deck, with the transformer cover at rear right](../../assets/photos/fade-decware-zen-triode-se84ufo-2.webp)
+![The amplifier from above: rectifier at the back, two output tubes and the small input tube in front](../../assets/photos/fade-decware-zen-triode-se84ufo-tubes.webp)
 
-*Four tubes on the textured black deck, with the transformer cover at rear right. Photo: decwareproducts.com.*
+*The large rectifier stands behind two output tubes and one small input tube. Photo: decwareproducts.com.*
 
 Much depends on the output transformers. Decware makes its own, called UFO, with 29-gauge laminations of M-6 grain-oriented steel, and puts a switch on the back to choose between a tap for speakers of 6 to 16 ohms and one for 2 to 6. The manual quotes a frequency response of 20Hz to 80kHz. Clarity and bandwidth were the reasons for adopting the Russian 6P15P, a tube originally meant for video, and for the Hazen Grid Mod, which connects the output tube's suppressor grid (the one nearest the plate) to its cathode through a capacitor.
 

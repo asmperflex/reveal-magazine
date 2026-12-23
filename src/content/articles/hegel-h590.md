@@ -14,14 +14,14 @@ summary: "An apochromatic lens is an exercise in refusal. A simpler optic lets e
 date: "2026-10-25"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£9,000"
+price: "£9,000 / UK, 2018"
 type: "Integrated Amplifier"
 pros: ["Abundant current and control", "Consistently clean, well engineered"]
 cons: ["Some listeners miss involvement", "Slight upper-midrange forwardness reported before warm-up"]
 pull: "If a speaker is lean, abundant current will control it without fattening it."
-sources: [{"label": "hegel.com", "url": "https://www.hegel.com/en/products/discontinued/h590?tmpl=component&print=1"}, {"label": "support.hegel.com: 14 h590 ip control codes", "url": "https://support.hegel.com/component/jdownloads/send/3-files/14-h590-ip-control-codes"}, {"label": "hegel.com: h390 and h590 are now roon ready", "url": "https://www.hegel.com/en/news/352-h390-and-h590-are-now-roon-ready?tmpl=component&print=1&layout=default"}, {"label": "High Fidelity (Poland)", "url": "https://www.highfidelity.pl/@main-864&lang=en"}, {"label": "Hi-Fi News", "url": "https://www.hifinews.com/taxonomy/term-a/772?page=4"}, {"label": "Hi-Fi+: hegel music systems h590 integrated amplifier", "url": "https://test.hifiplus.com/articles/hegel-music-systems-h590-integrated-amplifier/"}, {"label": "Audiogon: hegel 390 or the 590", "url": "https://forum.audiogon.com/discussions/hegel-390-or-the-590/post?postid=2844471"}, {"label": "What's Best Forum: one box dac streamer to replace separates", "url": "https://www.whatsbestforum.com/threads/one-box-dac-streamer-to-replace-separates.40113/page-3#post-1094628"}, {"label": "Naim Audio Community", "url": "https://community.naimaudio.com/t/sn3-upgradeitis/38583/11"}, {"label": "Audiogon: hegel h590 301 watts at 8 ohms solid state", "url": "https://www.audiogon.com/listings/lisbh4hb-hegel-h590-301-watts-at-8-ohms-solid-state"}, {"label": "hegel.mx", "url": "https://www.hegel.mx/h590"}, {"label": "TMR Audio: hegel h590 integrated amplifier dac 2", "url": "https://tmraudio.com/products/hegel-h590-integrated-amplifier-dac-2"}]
-image: {"src": "../../assets/photos/fade-hegel-h590-1.webp", "alt": "A centred logo, two knobs marked Source and Volume, and a display reading Network 64: the black fascia states its business and stops.", "fit": "cover", "tone": "graphite", "credit": "Hegel"}
-thumb: {"src": "../../assets/photos/fade-hegel-h590-1.webp", "alt": "A centred logo, two knobs marked Source and Volume, and a display reading Network 64: the black fascia states its business and stops.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hegel: H590", "url": "https://www.hegel.com/en/products/discontinued/h590"}, {"label": "Hi-Fi News: Hegel H590 review", "url": "https://www.hifinews.com/content/hegel-reference-h590-amplifiernetwork-dac"}, {"label": "Hi-Fi News: H590 lab report", "url": "https://www.hifinews.com/content/hegel-reference-h590-amplifiernetwork-dac-lab-report"}, {"label": "Hi-Fi+: Hegel H590", "url": "https://hifiplus.com/articles/hegel-music-systems-h590-integrated-amplifier/"}, {"label": "High Fidelity (Poland): Hegel H590", "url": "https://www.highfidelity.pl/@main-864&lang=en"}, {"label": "Audiogon: Hegel 390 or the 590", "url": "https://forum.audiogon.com/discussions/hegel-390-or-the-590"}, {"label": "What's Best Forum: one-box DAC and streamer", "url": "https://www.whatsbestforum.com/threads/one-box-dac-streamer-to-replace-separates.40113/"}, {"label": "Naim Audio Community: Supernait 3 upgrades", "url": "https://community.naimaudio.com/t/sn3-upgradeitis/38583"}, {"label": "Hegel: Roon Ready update", "url": "https://www.hegel.com/en/news/352-h390-and-h590-are-now-roon-ready"}]
+image: {"src": "../../assets/photos/cut-hegel-h590-front.webp", "alt": "The black H590 from the front: a centred logo, two knobs marked Source and Volume and a small display", "fit": "contain", "tone": "studio", "credit": "Hegel"}
+thumb: {"src": "../../assets/photos/cut-hegel-h590-front.webp", "alt": "The black H590 from the front: a centred logo, two knobs marked Source and Volume and a small display", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -39,9 +39,9 @@ SoundEngine2 goes after what remains. Hegel's particular concern is the dynamic,
 
 Around that idea sit two others with tidy trade names. DualAmp separates the stage that provides voltage gain from the stage that delivers current, so that each can be designed for its own job. DualPower extends the division to the supply, giving the input and voltage-gain circuits their own transformer windings and regulation, apart from those feeding the output devices. The intent is plain: when a bass drum makes a sudden demand on the rails, the delicate end of the amplifier should not hear about it. The preamplifier follows the same temperament, with hand-matched transistor pairs and Hegel's own volume attenuator, stepping in 1 dB increments from 0 to 99.
 
-![Lid off: toroidal transformer, large capacitors and heatsink fins, with numbered markers one to three picking out points of the layout.](../../assets/photos/fade-hegel-h590-3.webp)
+![Lid off: a toroidal transformer, large capacitors and heatsink fins](../../assets/photos/fade-hegel-h590-3.webp)
 
-*Lid off: toroidal transformer, large capacitors and heatsink fins, with numbered markers one to three picking out points of the layout. Photo: 7review.com.*
+*Lid off: one large toroidal transformer, a bank of capacitors and a heatsink along each side. Photo: 7review.com.*
 
 The official rating is 301 watts per channel into 8 ohms at 1 kHz and 1 per cent distortion. Hi-Fi News put it on the bench and found 310 watts into 8 ohms and 590 into 4, continuous. Under dynamic conditions the figures ran to 325 watts, 640 watts and 1.24 kilowatts into 8, 4 and 2 ohms, and finally 2.29 kilowatts, or 47.8 amps, into a single ohm. That last load is below Hegel's stated 2-ohm minimum, and nobody should go shopping for 1-ohm loudspeakers on the strength of it. It does show how much current is held in reserve.
 
@@ -57,9 +57,9 @@ The case is assembled from bolted aluminium plates, 43 centimetres wide, 17.1 hi
 
 Outside, the decisions are severe: two knobs, one display, one logo. The restraint is handsome in the way of a laboratory instrument, and it offers the eye nothing to linger on. The four feet are small, and at this price they look like the item settled last.
 
-![Red and black speaker terminals, XLR and RCA inputs, BNC, optical, USB and network ports: the household's entire traffic, arranged on one black panel.](../../assets/photos/fade-hegel-h590-2.webp)
+![The rear panel: speaker terminals, XLR and RCA inputs, optical, USB and network sockets](../../assets/photos/cut-hegel-h590-rear.webp)
 
-*Red and black speaker terminals, XLR and RCA inputs, BNC, optical, USB and network ports: the household's entire traffic, arranged on one black panel. Photo: hifisound.co.uk.*
+*The rear panel, with the RCA sockets set close together. Photo: hifisound.co.uk.*
 
 Turn it round and the inventory is generous. Analogue sources get two XLR and three RCA inputs. Digital ones get BNC and RCA coaxial, three optical, USB and a network socket. Going the other way are a BNC digital output and both fixed and variable line outputs on RCA. Generosity is not the same as comfort, however. High Fidelity judged the RCA sockets to be of middling quality and set close enough together to shut out bulky interconnects. The complaint stings more because that magazine, in its own system, generally preferred RCA to the balanced connection.
 

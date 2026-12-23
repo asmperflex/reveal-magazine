@@ -14,15 +14,15 @@ summary: "A converter makes errors. This one is built to subtract them."
 date: "2026-10-26"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$166,420"
+price: "$166,420 / US, 2023"
 priceUsd: 166420
 type: "Reference DAC"
 pros: ["Error correction ahead of conversion", "Upgradeable boards"]
 cons: ["No volume control on board", "Future upgrades have no stated price"]
 pull: "Noise on the supply rails is a small signal applied without it, and if the second is large enough, the first is wasted."
-sources: [{"label": "wadax.eu", "url": "https://wadax.eu/reference/#main-content"}, {"label": "landing.wadax.eu: reference transport", "url": "http://landing.wadax.eu/reference-transport/#content"}, {"label": "wadax.eu", "url": "https://wadax.eu/?q=news/his-theaudiobeatcom-review-atlantis-reference-dac-roy-gregory-comments"}, {"label": "Stereophile", "url": "https://stereophile.com/writer/119%2c%20155494%2c%20108?page=33"}, {"label": "Enjoy the Music: AXPONA 2024 Show Report", "url": "https://enjoythemusic.com/AXPONA_2024/Weaver/AXPONA_2024_Show_Report/page3.htm"}, {"label": "Stereophile: wadax impresses and satisfies munich", "url": "https://stereophile.com/content/wadax-impresses-and-satisfies-munich"}, {"label": "What's Best Forum: first listen to wadax", "url": "https://www.whatsbestforum.com/threads/first-listen-to-wadax.42435/#post-1133837"}, {"label": "Audiogon: dac comparison msb select vs dcs vivaldi apex vs wadax atlantis r", "url": "https://forum.audiogon.com/discussions/2023-dac-comparison-msb-select-vs-dcs-vivaldi-apex-vs-wadax-atlantis-r/"}, {"label": "What's Best Forum: calibrating the atlantis reference dac and server", "url": "https://www.whatsbestforum.com/threads/calibrating-the-atlantis-reference-dac-and-server.38461/"}, {"label": "diapasonmag.fr: diapason dor 2023 dac serveur wadax atlantis reference liaison akasa 51778", "url": "https://www.diapasonmag.fr/diapason-dor-hi-fi/lecteurs-reseaux-et-serveurs/diapason-dor-2023-dac-serveur-wadax-atlantis-reference-liaison-akasa-51778.html#post-51778"}, {"label": "referencesounds.nl", "url": "https://www.referencesounds.nl/en/brands/wadax/#refcontact"}]
-image: {"src": "../../assets/photos/fade-wadax-atlantis-reference-dac-owners-1.webp", "alt": "Two matching black units with brushed silver top panels, each with a small round indicator on its front face, on a dark reflective surface", "fit": "cover", "tone": "graphite", "credit": "Wadax"}
-thumb: {"src": "../../assets/photos/fade-wadax-atlantis-reference-dac-owners-1.webp", "alt": "Two matching black units with brushed silver top panels, each with a small round indicator on its front face, on a dark reflective surface", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Wadax: Reference series", "url": "https://wadax.eu/reference/"}, {"label": "The Audio Beat: Atlantis Reference DAC, 2020", "url": "https://theaudiobeat.com/equipment/wadax_atlantis_reference.htm"}, {"label": "The Absolute Sound: Atlantis Reference DAC", "url": "https://www.theabsolutesound.com/?p=47431"}, {"label": "Stereophile: Wadax at Munich 2023", "url": "https://stereophile.com/content/wadax-impresses-and-satisfies-munich"}, {"label": "Diapason (France): Diapason d'Or 2023", "url": "https://www.diapasonmag.fr/diapason-dor-hi-fi/lecteurs-reseaux-et-serveurs/diapason-dor-2023-dac-serveur-wadax-atlantis-reference-liaison-akasa-51778.html"}, {"label": "Enjoy the Music: AXPONA 2024", "url": "https://enjoythemusic.com/AXPONA_2024/Weaver/AXPONA_2024_Show_Report/page3.htm"}, {"label": "What's Best Forum: first listen to Wadax", "url": "https://www.whatsbestforum.com/threads/first-listen-to-wadax.42435/"}, {"label": "What's Best Forum: calibrating the DAC and server", "url": "https://www.whatsbestforum.com/threads/calibrating-the-atlantis-reference-dac-and-server.38461/"}, {"label": "Audiogon: MSB Select, dCS Vivaldi Apex and Wadax compared", "url": "https://forum.audiogon.com/discussions/2023-dac-comparison-msb-select-vs-dcs-vivaldi-apex-vs-wadax-atlantis-r/"}]
+image: {"src": "../../assets/photos/cut-wadax-atlantis-reference-dac-whole.webp", "alt": "The complete Wadax Atlantis Reference DAC: a wide control unit with a round display between two power supplies", "fit": "contain", "tone": "studio", "credit": "Wadax"}
+thumb: {"src": "../../assets/photos/cut-wadax-atlantis-reference-dac-whole.webp", "alt": "The complete Wadax Atlantis Reference DAC: a wide control unit with a round display between two power supplies", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -34,7 +34,7 @@ All that effort serves an operation nobody can see: working out what a conversio
 
 ## The Admission
 
-Wadax introduced the Atlantis Reference DAC in 2019, placing it above the original Atlantis DAC. It costs $166,420 in the United States and €186,000 in France.
+Wadax introduced the Atlantis Reference DAC in 2019, placing it above the original Atlantis DAC. It cost $145,000 when The Audio Beat reviewed it in November 2020. By May 2023 the American figure was $166,420; in France it has been €186,000.
 
 For that sum, the design opens with a concession. A conversion chip does not behave identically under all conditions; it has non-linearities, and they shift with load, which is to say with what the chip is being asked to do at that moment. Wadax holds that these errors, along with others in conventional decoding, contaminate the signal both during conversion and after it. The audible result is the old complaint of "digital sound."
 
@@ -60,9 +60,9 @@ The power supply shows how seriously the second task was taken. It is dual-mono,
 
 Timing belongs to the Zepto Reference clock, with a stated total jitter of 12 fs, while the digital circuitry is time-aligned to 100 ps. A femtosecond is a thousandth of a picosecond, so the figures look mismatched until one sees that they describe different things. The first is the instability of the clock itself. The second is how closely signals keep step as they move through the circuitry.
 
-![Four black, silver-topped cabinets bearing the WM monogram, arranged beside a silver-framed control panel with a round dial and push buttons](../../assets/photos/fade-wadax-atlantis-reference-dac-owners-2.webp)
+![The two separate power supply cabinets, black with silver tops](../../assets/photos/fade-wadax-atlantis-reference-dac-supplies.webp)
 
-*Four black, silver-topped cabinets bearing the WM monogram, arranged beside a silver-framed control panel with a round dial and push buttons. Photo: Wadax.*
+*The two power supplies, one for each channel. Photo: Wadax.*
 
 Left and right are kept apart completely, physically as well as electrically, in a fully balanced circuit. What one channel draws from its supply, or radiates into the space around it, should never reach the other. Leakage between channels tends to pull images toward the centre, so this separation is one plausible reason for the wider stage that listeners report.
 
@@ -84,13 +84,13 @@ Another owner ignores most of this. He feeds a Dart preamplifier at 1 V and 600 
 
 A third owner, with Tidal La Assoluta loudspeakers and Tripoint Audio grounding, reports that tuning the DAC and Server had a greater sonic effect than he had expected. The lesson is procedural. Change one setting at a time, write it down, and distrust any audition conducted at a single setting in an unfamiliar system.
 
-![Dark front panel with a round window marked PCM 96K and OPTICAL, and buttons for SPDIF BNC, SPDIF RCA, AES-EBU, PHASE and MUTE](../../assets/photos/fade-wadax-atlantis-reference-dac-owners-3.webp)
+![The control unit at an angle, its round window showing PCM 96K and OPTICAL](../../assets/photos/fade-wadax-atlantis-reference-dac-panel.webp)
 
-*Dark front panel with a round window marked PCM 96K and OPTICAL, and buttons for SPDIF BNC, SPDIF RCA, AES-EBU, PHASE and MUTE. Photo: Wadax.*
+*The control unit from the side, its round window reading PCM 96K and OPTICAL. Photo: Wadax.*
 
 The front panel is better served than the listening chair. It has a 5-inch capacitive touch display, but there is no built-in volume control, and forum critics also object to the lack of a remote. The three output levels are for matching; they will not turn down a loud record. Anyone hoping to connect straight to a power amplifier will need level control somewhere upstream, or tolerant neighbours. Most buyers should budget for a preamplifier.
 
-One such system has been heard in public. At the Munich show, Jason Victor Serinus listened to the Wadax through a D'Agostino Momentum HD preamplifier, Momentum M400 MxV monoblocks and Magico M6 loudspeakers.
+One such system has been heard in public. At the 2023 Munich show, Jason Victor Serinus of Stereophile listened to the Wadax through a D'Agostino Momentum HD preamplifier, Momentum M400 MxV monoblocks and Magico M6 loudspeakers. He thought little of it on the first day. On the second he heard a lively top, depth and detail, and a Bob Dylan SACD that sounded the most truthful he had known it.
 
 ## The Proprietary Links
 
@@ -98,9 +98,9 @@ The conventional inputs are generous. USB accepts 32 to 384 kHz at 16, 24 or 32 
 
 Then come the inputs that belong to Wadax alone. The Native Reference Wadax Link carries native PCM and DSD over three AES-EBU connections, and an optical module called Akasa is available as an option. One forum member puts the consequence plainly: the DAC's high ceiling depends on these proprietary interfaces, and running it from USB is not ideal.
 
-![Black chassis with polished silver trim, showing a round display reading PCM 44.1 and OPTICAL, a blue-ringed button and controls marked BNC and PHASE](../../assets/photos/fade-wadax-atlantis-reference-dac-owners-4.webp)
+![Close view of the round display reading PCM 44.1 and OPTICAL, with a blue-ringed button](../../assets/photos/fade-wadax-atlantis-reference-dac-owners-4.webp)
 
-*Black chassis with polished silver trim, showing a round display reading PCM 44.1 and OPTICAL, a blue-ringed button and controls marked BNC and PHASE. Photo: Wadax.*
+*The display and input buttons at close range. Photo: Wadax.*
 
 An owner who moved from a Taiko Extreme server over USB to the Atlantis Reference Server over Akasa called the difference "night and day." Two things changed at once, the server and the link, so the credit cannot easily be divided. A sceptic answers that the Akasa cable is an off-the-shelf Neutrik part, nicely packaged, while allowing that this does not make the DAC a poor one. Both may be right. A cable can have ordinary origins and still keep a server's electrical noise away from a converter, since glass carries no ground current.
 

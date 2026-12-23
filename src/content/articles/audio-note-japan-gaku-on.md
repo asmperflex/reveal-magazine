@@ -20,15 +20,17 @@ type: "Monoblock Power Amplifier"
 pros: ["Scale, ease and flow at low volume", "Not restricted to horns in one owner's experience"]
 cons: ["Forty-five watts, at nearly $2,800 each", "Output figures on paper do not agree"]
 pull: "This is the ordinary bargain of single-ended Class A."
-sources: [{"label": "Audiogon: the best speaker you ever heard", "url": "https://forum.audiogon.com/discussions/the-best-speaker-you-ever-heard?page=8&sort_order=asc"}, {"label": "highperformancestereo.com", "url": "https://www.highperformancestereo.com/catalogsearch/result/index/?___from_store=english&___store=english&cat=14&dir=desc&limit=50&mode=list&order=price&q=b"}, {"label": "extremehifi.com: audio note gaku on 931w", "url": "https://www.extremehifi.com/product/audio-note-gaku-on-931w"}]
-image: {"src": "../../assets/photos/fade-audio-note-japan-gaku-on-1.webp", "alt": "Two tall output valves flank a smaller one on the Gaku-On's copper-coloured deck, with black transformer covers for company.", "fit": "cover", "tone": "graphite", "credit": "extremehifi.com"}
-thumb: {"src": "../../assets/photos/fade-audio-note-japan-gaku-on-1.webp", "alt": "Two tall output valves flank a smaller one on the Gaku-On's copper-coloured deck, with black transformer covers for company.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Sound & Vision: Audio Note Gaku-On review", "url": "https://www.soundandvision.com/content/audio-note-gaku-monoblock-power-amp"}, {"label": "Home Technology Review: the 1993 Gaku-On review", "url": "https://hometechnologyreview.com/audio-note-gaku-on-monoblock-power-amplifiers-reviewed/"}, {"label": "Audiogon: the best speaker you ever heard", "url": "https://forum.audiogon.com/discussions/the-best-speaker-you-ever-heard"}, {"label": "Extreme Hifi: Gaku-On listing", "url": "https://www.extremehifi.com/product/audio-note-gaku-on-931w"}, {"label": "High Fidelity (Poland): Kondo Gakuoh II", "url": "https://highfidelity.pl/@main-1335&lang=en"}]
+image: {"src": "../../assets/photos/cut-audio-note-japan-gaku-on-front.webp", "alt": "The Gaku-On from the front: two tall output valves and one small one on a copper deck, with three black covers behind", "fit": "contain", "tone": "studio", "credit": "waldenhighend.com"}
+thumb: {"src": "../../assets/photos/cut-audio-note-japan-gaku-on-front.webp", "alt": "The Gaku-On from the front: two tall output valves and one small one on a copper deck, with three black covers behind", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 The price was $250,000 a pair, according to a forum post. The manufacturer rated each monoblock at approximately 45 watts. Divide one by the other and every watt costs nearly $2,800. On its face, the sum is absurd.
 
 Then one reads the parts list. Each chassis holds two 211 directly heated triodes working in parallel, single-ended and in pure Class A, with no negative feedback to tidy their behaviour. Two more valves rectify the supply. Black Gate capacitors sit alongside Audio Note's own silver foil types, the resistors are tantalum, the wire is silver, and the transformers use what the maker called the finest core materials. All of it served an aim Audio Note stated openly: sonic performance ahead of technical specification.
+
+A review published in February 1993 gave the British price as about £128,000 a pair, roughly $190,000 at the time, so the forum's figure is steep but not fanciful.
 
 The money went somewhere, and very little of it went into watts. Whether it went to the right place depends on a loudspeaker.
 
@@ -54,9 +56,9 @@ That choice has a likely audible consequence. A single-ended triode stage produc
 
 <!-- cut -->
 
-![Three black covers and three glass valves, two tall and one small: the visible anatomy of a 45-watt monoblock.](../../assets/photos/fade-audio-note-japan-gaku-on-2.webp)
+![The Gaku-On from behind, with two rectifier valves in grey sleeves, a black chassis and a copper top plate](../../assets/photos/cut-audio-note-japan-gaku-on-rear.webp)
 
-*Three black covers and three glass valves, two tall and one small: the visible anatomy of a 45-watt monoblock. Photo: waldenhighend.com.*
+*Seen from behind: two rectifiers in grey sleeves, and the output valves half hidden by the covers. Photo: decoaudioshop.co.uk.*
 
 The absence of feedback also leaves the output stage with less grip on the load than a heavily corrected design would have. A loudspeaker whose impedance rises and falls across the band will, to some degree, redraw the amplifier's tonal balance in its own image. Two Gaku-On owners with different speakers are therefore not hearing quite the same instrument.
 
@@ -68,10 +70,6 @@ The transformers deserve the closest attention. In a conventional single-ended a
 
 Set all this against the exterior. Each amplifier weighs 27.5 kilograms and measures 305 millimetres high, 305 wide and 640 deep, a shape that will overhang many a hi-fi shelf. Its appearance has been described as rather ordinary, and the verdict is understandable. The copper-coloured top and the glass catch the eye for a moment; the expensive things are wound beneath covers or soldered out of sight.
 
-![Seen from behind: a black chassis under a copper top plate, grey-sleeved output valves, and the plain business of power switch and IEC inlet.](../../assets/photos/fade-audio-note-japan-gaku-on-3.webp)
-
-*Seen from behind: a black chassis under a copper top plate, grey-sleeved output valves, and the plain business of power switch and IEC inlet. Photo: decoaudioshop.co.uk.*
-
 ## What Forty-Five Watts Will and Won't Move
 
 Every watt in the sum is conditional on the load. The amplifier is rated into 4 and 8 ohms, yet reviewers have cautioned that it is poorly suited to low-impedance or power-hungry loudspeakers. The two statements can live together. A nominal rating is a label on a speaker; the music meets the actual impedance curve, dips and all, and a zero-feedback single-ended stage has limited means of arguing with it.
@@ -82,7 +80,7 @@ Now consider the opposite case. One listener reports a large dedicated horn syst
 
 The engineering makes the report credible. High-efficiency horns need very little power to reach a convincing level, so the output stage can spend the evening in its first few watts, where a single-ended triode's distortion is low. Triamplification divides the labour as well, giving each pair a narrower band to look after. A quiet passage can then keep its contrasts, the difference between a soft note and a softer one, without the volume being raised to find them. Three pairs, one should add, also multiply the outlay. The price per watt does not improve in triplicate.
 
-Horns are not the only evidence. A forum post holds that the Gaku-On can drive real-world speakers, and one reviewer, hearing it through a WATT/Puppy, was reminded of the EAR Yoshino XXXB. That is a single recollection about one pairing. It suggests that a dynamic box speaker is not ruled out. It does not show that any box speaker will do.
+Horns are not the only evidence. The 1993 reviewer had his best results with the little BBC LS3/5A, a small and rather insensitive box, played for its midrange and treble. He called the amplifier among the sweetest, warmest and most holographic he had heard, and its bass taut and extended but slower than a good transistor design's. A forum post holds that the Gaku-On can drive real-world speakers, and one reviewer, hearing it through a WATT/Puppy, was reminded of the EAR Yoshino XXXB. That is a single recollection about one pairing. It suggests that a dynamic box speaker is not ruled out. It does not show that any box speaker will do.
 
 The prudent buyer therefore starts with the loudspeaker: its sensitivity, its impedance minima, the size of the room and the levels actually played there. Only then does 45 watts become either ample or short.
 

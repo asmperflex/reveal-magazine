@@ -14,14 +14,14 @@ summary: "A belt-driven turntable asks a motor that vibrates to share a board wi
 date: "2026-10-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€2,199"
+price: "$2,695 / with cartridge, US, 2020"
 type: "Turntable"
 pros: ["Motor kept apart from the platter", "Preferred to dearer decks by one owner"]
 cons: ["Bundled cartridge needs attention to its match", "Outboard speed control is a further purchase"]
-pull: "The Music Hall Cruise Control 2.0 speed box has been described as a large sonic upgrade for minimal cost."
-sources: [{"label": "Steve Hoffman Music Forums: music hall mmf 7 3 mmf 9 3 owners please help", "url": "https://forums.stevehoffman.tv/threads/music-hall-mmf-7-3-mmf-9-3-owners-please-help.1215717/"}, {"label": "Audiogon: music hall mmf 9 3 upgrades", "url": "https://forum.audiogon.com/discussions/music-hall-mmf-9-3-upgrades"}, {"label": "Audiogon: music hall mmf 9 3 turntables", "url": "https://www.audiogon.com/listings/lisbh9ci-music-hall-mmf-9-3-turntables"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/139513-musichall-mmf-9-3/&postID=1810425#post1810425"}, {"label": "crutchfield.com: Music Hall MMF 9 3 Gloss Black", "url": "https://www.crutchfield.com/S-3i0VP3a96rv/p_82393OQTGB/Music-Hall-MMF-9-3-Gloss-Black.html?tp=75887?&amp;#customer-reviews-tab"}, {"label": "mister-hifi.nl: music hall mmf 9 3", "url": "https://mister-hifi.nl/en/product/platenspelers/platenspeler/music-hall-mmf-9-3/#scrolltotop"}]
-image: {"src": "../../assets/photos/fade-music-hall-mmf-9-3-1.webp", "alt": "The walnut-finished MMF-9.3 from behind: stacked plinth layers, a black felt mat on a grey platter, and gold RCA jacks in view.", "fit": "cover", "tone": "graphite", "credit": "vinylsound.com"}
-thumb: {"src": "../../assets/photos/fade-music-hall-mmf-9-3-1.webp", "alt": "The walnut-finished MMF-9.3 from behind: stacked plinth layers, a black felt mat on a grey platter, and gold RCA jacks in view.", "fit": "cover", "tone": "graphite"}
+pull: "The motor has been sent to its corner."
+sources: [{"label": "Positive Feedback: MMF-9.3 review, 2016", "url": "https://positive-feedback.com/reviews/hardware-reviews/music-hall-mmf-9-3-turntable/"}, {"label": "Positive Feedback: MMF-9.3 walnut review, 2020", "url": "https://positive-feedback.com/reviews/hardware-reviews/music-hall-mmf-9-3-turntable-2/"}, {"label": "Steve Hoffman Music Forums: MMF-7.3 and MMF-9.3 owners", "url": "https://forums.stevehoffman.tv/threads/music-hall-mmf-7-3-mmf-9-3-owners-please-help.1215717/"}, {"label": "Audiogon: MMF-9.3 upgrades", "url": "https://forum.audiogon.com/discussions/music-hall-mmf-9-3-upgrades"}, {"label": "Analog Forum (Germany): Music Hall MMF-9.3", "url": "https://www.analog-forum.de/wbboard/index.php?thread/139513-musichall-mmf-9-3/"}, {"label": "Mister Hifi: specifications and price", "url": "https://mister-hifi.nl/en/product/platenspelers/platenspeler/music-hall-mmf-9-3/"}]
+image: {"src": "../../assets/photos/cut-music-hall-mmf-9-3-rear.webp", "alt": "The walnut MMF-9.3 from behind: three separate plinths, a black felt mat on a grey platter and gold RCA sockets below", "fit": "contain", "tone": "studio", "credit": "vinylsound.com"}
+thumb: {"src": "../../assets/photos/cut-music-hall-mmf-9-3-rear.webp", "alt": "The walnut MMF-9.3 from behind: three separate plinths, a black felt mat on a grey platter and gold RCA sockets below", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -29,7 +29,7 @@ A belt-driven turntable asks a motor that vibrates to share a board with a stylu
 
 The usual remedies are partial. The belt filters some of what the motor produces, and a soft mount absorbs some more. A heavier platter smooths the rotation; compliant feet deal with what arrives from the furniture. Each helps, and each leaves a path open. Music Hall's answer in the MMF-9.3 is to divide the deck into three MDF plinths, separate them with Sorbothane hemispheres, and put the motor on a puck of its own.
 
-The deck is a fully manual belt drive with two speeds, 33⅓ and 45 rpm, selected by electronic push-button. A dealer has listed it at €2,199, and a used example has been offered at $2,295. The version designated OQT arrives with an Ortofon Quintet Black moving coil already mounted; a Goldring Eroica LX low-output moving coil is the option. The lower two thirds of the machine are easy to describe. The part that needs thought is at the far end of the tonearm.
+The deck is a fully manual belt drive with two speeds, 33⅓ and 45 rpm, selected by electronic push-button. It cost $2,300 with a Goldring moving coil when Positive Feedback reviewed it in 2016, and $2,695 in walnut in 2020. A Dutch dealer has listed it at €2,199. The version designated OQT arrives with an Ortofon Quintet Black moving coil already mounted; a Goldring Eroica LX low-output moving coil is the option. The lower two thirds of the machine are easy to describe. The part that needs thought is at the far end of the tonearm.
 
 ## Three Boards, One Exile
 
@@ -43,9 +43,9 @@ The platter is acrylic, 1 inch thick, 11.81 inches in diameter and 6 lb (2.7 kg)
 
 The published figures are speed deviation of ±0.06 percent, wow and flutter of ±0.10 percent, and rumble printed, rather awkwardly, as "max >-72 dB". The whole assembly measures 18.25 by 13.25 by 7.25 inches with the dust cover closed, and weighs 40 lb. Check the shelf before you check the wiring.
 
-![Three walnut-finish slats, a closed clear acrylic cover, and the black motor cylinder standing apart at front left.](../../assets/photos/fade-music-hall-mmf-9-3-2.webp)
+![The deck under its clear cover, with the motor cylinder standing apart at front left](../../assets/photos/cut-music-hall-mmf-9-3-lid.webp)
 
-*Three walnut-finish slats, a closed clear acrylic cover, and the black motor cylinder standing apart at front left. Photo: rio.com.au.*
+*Three walnut slats under a clear cover, with the motor standing apart at front left. Photo: rio.com.au.*
 
 Long-term ownership raises a question about the soft parts. On the earlier MMF-9.1, the Sorbothane pucks between the boards were reported to have flattened over time, and the forum member who raised the matter wondered whether the 9.3 does anything about it. We have found no answer from the manufacturer. A compressed hemisphere presents a broader, stiffer contact than a round one, so a used buyer has good reason to look between the layers.
 
@@ -65,13 +65,15 @@ The supplied Quintet Black weighs 9 g. With screws, the total comes to about 18 
 
 One school of forum opinion holds that the arm effectively rules out most moving coils, and that even many modern moving magnets are too stiff for it. That is the strong form of the argument. The arithmetic supports the caution, though each cartridge has to be judged on its own numbers.
 
-![A silver platter edge, the carbon-fibre arm, coloured cartridge leads and a green level indicator against high-gloss black.](../../assets/photos/fade-music-hall-mmf-9-3-3.webp)
+![Close view of the carbon-fibre arm, platter edge and green level on the gloss black version](../../assets/photos/fade-music-hall-mmf-9-3-arm.webp)
 
-*A silver platter edge, the carbon-fibre arm, coloured cartridge leads and a green level indicator against high-gloss black. Photo: vinylsound.com.*
+*The gloss black version: carbon-fibre arm, coloured cartridge leads and the built-in level. Photo: vinylsound.com.*
 
 The most pointed report concerns the supplied cartridge itself. One listener found the Quintet Black rather closed-in on top on a Pro-Ject arm judged too light for it, and said that a Benz ACE did much better there. The arm in question was the longer version of this one, on what the owner calls a "10er", so the result does not transfer automatically to the 9cc on an MMF-9.3. Nor does a mismatch near 10 Hz explain, by itself, a dulled treble. Still, the comment tells a buyer where to listen: to cymbals, to the air around a violin's upper harmonics, and to whether the sound opens out as the pitch climbs or draws in. The cartridge's own rating of 20 to 20,000 Hz, ±1.5 dB, cannot settle the matter, since it says nothing about the particular arm underneath.
 
 Other owners have gone elsewhere. One buyer chose the MMF-9.3 with a Dynavector 10x5 Mk II, a high-output moving coil, into a Dynavector P75 Mk IV phono stage. The Ortofon 2M series, the 2M Black included, has been recommended as fitting the headshell well. A Goldring Elite has been suggested as a likely fit, with a more present sound than a Grado. And one user reports running a Lyra Delos on Pro-Ject arms and finding that they take well to better cartridges, a useful corrective to the gloomier view. Physical fit and a good resonance match are separate tests. A recommendation for one does not settle the other.
+
+The Goldring version has the better press. Two Positive Feedback reviewers, four years apart, used the deck with the Eroica LX, whose output is 0.5 mV. The first heard deeper and more powerful bass than from his own Technics SP-10 MkII with an SME arm. The second set it against his memory of Pro-Ject's own XPM 9 Carbon, which shares the motor and arm, and preferred the fuller body and tone of the Music Hall. Neither found the top closed-in, which points the earlier complaint at the cartridge or its match and away from the deck.
 
 The Quintet Black brings its own requirements. Its output is 0.3 mV, which calls for a high-gain moving-coil phono stage, and the recommended load is above 20 ohms. The deck has no phono stage built in. Tracking force is 2.1 to 2.5 g, with 2.3 g recommended. The signal leaves through gold-plated RCA sockets and a detachable phono cable, so the cable can be changed without opening anything.
 
@@ -83,7 +85,7 @@ Music Hall's Roy Hall reportedly discourages aftermarket modification, on the vi
 
 Owners, being owners, have other ideas. An MMF-7 user reported that the bare platter on that model sounded poor and generated static, and fitted a Herbie's mat. The Teac Washi sheet has also come up among people with other Music Hall decks. A mat is a cheap and reversible experiment on the 9.3's acrylic platter, but it changes the height of the record surface, so check VTA afterwards.
 
-The Music Hall Cruise Control 2.0 speed box has been described as a large sonic upgrade for minimal cost. That report concerns the 9.1 and its AC motor. The 9.3 uses a DC motor, and neither the result nor the compatibility should be assumed to carry across. Separately, one owner found the stock 15 V DC motor running slightly fast, which sits uneasily beside the specified ±0.06 percent. A strobe disc or a test record will show which applies to the sample on your shelf.
+The Music Hall Cruise Control 2.0 speed box has been described as a large sonic upgrade for minimal cost. That report concerns the 9.1 and its AC motor. The 9.3 uses a DC motor, and neither the result nor the compatibility should be assumed to carry across. Separately, one owner found the stock 15 V DC motor running slightly fast, which sits uneasily beside the specified ±0.06 percent. A Positive Feedback reviewer put a strobe light on another sample and found both speeds correct. A strobe disc or a test record will show which applies to the sample on your shelf.
 
 The Oracle Audio damping kit for the 9cc arm drew a detailed complaint from one owner: too much added anti-skate, silicone whose viscosity shifted with temperature, and music with the life drawn out of it. A fluid that behaves differently on a cold morning is an odd thing to add to an arm that already asks for careful adjustment.
 
