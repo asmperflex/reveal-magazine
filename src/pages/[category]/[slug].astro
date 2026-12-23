@@ -5,6 +5,8 @@ import Stage from '../../components/Stage.astro';
 import Ending from '../../components/Ending.astro';
 import Onward from '../../components/Onward.astro';
 import { rhythms } from '../../lib-rhythm';
+import Gate from '../../components/Gate.astro';
+import PdfCopy from '../../components/PdfCopy.astro';
 import Share from '../../components/Share.astro';
 import { CATS, KIND, url, fmtDate, plate, tr } from '../../lib';
 export async function getStaticPaths() {
@@ -32,6 +34,8 @@ const jsonld = {
   '@context': 'https://schema.org', '@type': d.kind === 'review' ? 'Review' : 'Article',
   headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal editorial panel' },
+  // The part behind the reading gate (components/Gate.astro), declared so that search engines index the full text.
+  ...(process.env.REVEAL_MAIL === '1' ? { isAccessibleForFree: false, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
   ...((d.kind === 'review' || d.kind === 'profile') && d.product ? { itemReviewed: { '@type': 'Product', name: d.product } } : {}),
 };
 const toc = headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text.replace(/^The verdict$/, 'Verdict') }));
@@ -39,7 +43,7 @@ const short = d.products?.map((p) => p.short) ?? [];
 const [priceMain, ...priceRest] = (d.price ?? '').split(' / ');
 const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
 ---
-<Base title={d.seoTitle ?? d.title} description={d.summary} cat={d.category} type="article" jsonld={jsonld} progress={d.kind !== 'compare'}>
+<Base title={d.seoTitle ?? d.title} description={d.summary} cat={d.category} type="article" jsonld={jsonld} progress={d.kind !== 'compare'} gate>
 {d.kind === 'compare' ? (
   <div class={`duel end-${r.ending}`}>
   <section class="night" style="padding-bottom:clamp(48px,6vw,88px)">
@@ -62,6 +66,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
       {d.sample && <p class="sample" style="margin-top:20px">{tr('Sample values for layout review.')}</p>}
     </div>
   </section>}
+  <Gate whole>
   <section class="band stone d-tables">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Specifications')}</span><h2>{tr('The numbers, side by side')}</h2></div></div>
@@ -76,8 +81,10 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Our counsel')}</span><h2>{tr('Which one is yours?')}</h2></div></div>
       <div class="choose stone" style="background:var(--line)">{d.choose!.map((x, i) => <div><h3 class={`k${i + 1}`}>{x.title}</h3><p>{x.text}</p></div>)}</div>
+      <PdfCopy slug={e.id} title={d.title} />
     </div>
   </section>
+  </Gate>
   </div>
 ) : (
   <article class={`lay-${lay}`}>
@@ -115,7 +122,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
               <ol>{d.tiers.map((t, i) => <li><span class="tn">{['I', 'II', 'III', 'IV'][i]}</span><div><h3>{t.name}</h3><b class="band-p">{t.band}</b><p><em>{tr('Examples.')}</em> {t.examples}</p><p><em>{tr('What the money buys.')}</em> {t.gains}</p>{t.slugs.length > 0 && <p class="tl">{t.slugs.filter((x) => tierLinks[x]).map((x) => <a href={tierLinks[x].href}>{tierLinks[x].title}</a>)}</p>}</div></li>)}</ol>
               <p class="cite">{tr('Ref. price bands in US dollars, for reference only; they vary by market.')}</p>
             </div>)}
-          <Content />
+          <Gate><Content /></Gate>
           {houses.length > 0 && (
             <div class="houses">
               <h2 id="houses">{tr('The houses in this piece')}</h2>
@@ -124,6 +131,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
           <Ending d={d} kind={r.ending} brand={brand} toc={toc} cat={c.name} />
           {d.ask && <p class="ask"><small>{tr('A question to take with you')}</small>{d.ask}</p>}
           {d.sources.length > 0 && (<><h2 id="sources">{tr('Sources')}</h2><ul class="src">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</li>)}</ul></>)}
+          <PdfCopy slug={e.id} title={d.title} />
           <div class="share-end"><Share href={canonical} title={d.title} /></div>
           {d.ai && <p class="sample">{tr('This piece was written by Reveal’s AI from the reviews published on this site, then read and approved by the editorial board before publication.')}</p>}
           {d.sample && <p class="sample">{tr('This text is sample copy written for layout review; the final version is synthesised from the listed sources and approved by the editors.')}</p>}

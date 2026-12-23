@@ -1,0 +1,13 @@
+---
+// One slim line, address and button: the same record wherever an address is asked for (PDF copy, reading gate).
+// offers: adds the small consent box. Without it, news and offers are only proposed in the letter itself (server/letter.ts).
+interface Props { id: string; button: string; send?: string; offers?: boolean }
+const { id, button, send = 'send', offers = false } = Astro.props;
+---
+<div class="line">
+  <label class="vh" for={id}>Your email address</label>
+  <input id={id} name="email" type="email" placeholder="Your email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" enterkeyhint={send as any} required maxlength="254" aria-describedby={`${id}-msg`} />
+  <button class="go" type="submit">{button}</button>
+</div>
+<input class="trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+{offers && <p class="tick"><label><input name="letters" type="checkbox" /><span>Send me news and offers too</span></label><a href="/privacy/">Privacy</a></p>}

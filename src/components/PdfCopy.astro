@@ -1,0 +1,45 @@
+---
+// "PDF copy" at the end of every piece, one quiet line: typeset PDF, sent to the reader's mailbox (functions/api/pdf.ts).
+// Shown only where the mail desk is connected (REVEAL_MAIL=1 at build time): no dead buttons.
+import MailFields from './MailFields.astro';
+interface Props { slug: string; title: string }
+const { slug, title } = Astro.props;
+const on = process.env.REVEAL_MAIL === '1';
+---
+{on && (
+  <div class="pdfcopy" data-slug={slug}>
+    <button class="ask-pdf" type="button" aria-expanded="false" aria-label={`PDF copy of ${title}, by email`}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8l4.5 4.5v12.5H6zM14 3.5V8h4.5M12 11v6m-2.5-2.5L12 17l2.5-2.5" /></svg>PDF copy</button>
+    <form class="mailform" novalidate hidden><MailFields id="pdf-email" button="Send" /></form>
+    <p class="msg" id="pdf-email-msg" role="status"></p>
+    <button class="swap" type="button" hidden>Change</button>
+  </div>)}
+<script>
+  import { known, send } from '../scripts/mail';
+  const box = document.querySelector<HTMLElement>('.pdfcopy');
+  if (box) {
+    const $ = <T extends HTMLElement>(s: string) => box.querySelector<T>(s)!;
+    const ask = $<HTMLButtonElement>('.ask-pdf'), form = $<HTMLFormElement>('form'), email = $<HTMLInputElement>('[name=email]'), go = $<HTMLButtonElement>('.go'), msg = $('.msg'), swap = $('.swap');
+    const say = (t: string, bad = false) => { msg.textContent = t; msg.classList.toggle('bad', bad); email.setAttribute('aria-invalid', String(bad)); };
+    const open = () => { form.hidden = false; ask.hidden = swap.hidden = true; ask.setAttribute('aria-expanded', 'true'); email.focus(); };
+    const greet = () => { const to = known(); if (to) { say(`to ${to}`); swap.hidden = false; } };
+    greet(); addEventListener('reveal:open', greet); // the gate has just learnt the address
+
+    const post = async (fields?: HTMLElement) => {
+      ask.disabled = go.disabled = true; say('Sending…');
+      const a = await send('/api/pdf', { slug: box.dataset.slug }, fields);
+      ask.disabled = go.disabled = false;
+      if (a.ok) {
+        form.hidden = true; ask.hidden = swap.hidden = false; ask.setAttribute('aria-expanded', 'false');
+        say(`On its way to ${a.to}`);
+      } else { if (a.need === 'email') open(); say(a.error!, true); }
+    };
+    ask.addEventListener('click', () => (known() ? post() : open())); // first press: the browser offers the reader's own address
+    swap.addEventListener('click', () => { fetch('/api/pdf', { method: 'DELETE' }).catch(() => {}); say(''); open(); });
+    email.addEventListener('input', () => say(''));
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      if (!email.checkValidity()) { say('Please check the email address.', true); return email.focus(); }
+      post(form);
+    });
+  }
+</script>

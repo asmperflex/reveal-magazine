@@ -21,10 +21,21 @@ concurrency:
 env:
   CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
   PAGES_PROJECT: reveal-magazine
+  # The reading gate and the PDF mail switch themselves on once the secret SMTP_PASSWORD exists (docs/PDF-MAIL.md).
+  SMTP_USER: ${{ vars.SMTP_USER || 'amsperflex@gmail.com' }}
+  SMTP_HOST: ${{ vars.SMTP_HOST }}
+  SMTP_PORT: ${{ vars.SMTP_PORT }}
+  MAIL_FROM: ${{ vars.MAIL_FROM }}
+  MAIL_REPLY_TO: ${{ vars.MAIL_REPLY_TO || vars.SMTP_USER || 'amsperflex@gmail.com' }}
+  MAIL_POSTAL: ${{ vars.MAIL_POSTAL }}
+  MAIL_DAILY_CAP: ${{ vars.MAIL_DAILY_CAP }}
+  REVEAL_CONTACT: ${{ vars.MAIL_REPLY_TO || vars.SMTP_USER || 'amsperflex@gmail.com' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      MAIL_ON: ${{ secrets.SMTP_PASSWORD != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -37,7 +48,15 @@ jobs:
       - name: Editorial gate (docs/editorial/STYLEBOOK.md)
         run: python3 tools/editorial_gate.py
       - run: npm ci
-      - run: npm run build:all
+      - name: Build with the PDF edition, the reading gate and the PDF mail
+        run: npm run pdf
+        env:
+          REVEAL_MAIL: '1'
+      - name: QA - reading gate and PDF mail, end to end
+        run: node tools/mail/test.mjs
+      - name: Build without them (mail desk not connected yet)
+        if: env.MAIL_ON != 'true'
+        run: npm run build:all
       - name: QA - internal links
         run: python3 tools/linkcheck.py dist
       - uses: actions/upload-artifact@v4
@@ -50,6 +69,8 @@ jobs:
     needs: build
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
+    env:
+      MAIL_ON: ${{ secrets.SMTP_PASSWORD != '' }}
     permissions:
       contents: write
     environment:
@@ -73,6 +94,12 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: npx --yes wrangler@4 pages project create "$PAGES_PROJECT" --production-branch main || echo "Project exists (or could not be created); continuing."
+      - name: Mail desk (database, key, bindings)
+        if: env.MAIL_ON == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: node tools/mail/setup.mjs
       - name: Deploy English (production)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -92,9 +119,23 @@ jobs:
               code=$(curl -s -o /dev/null -w '%{http_code}' "$u"); [ "$code" = 200 ] && ok=1 && break; sleep 10; done
             echo "$u -> $code" | tee -a "$GITHUB_STEP_SUMMARY"; [ -n "$ok" ] || exit 1
           done
+          if [ "$MAIL_ON" = true ]; then # answers 401 (who are you?) only when the function, the database and the key are all there
+            for i in 1 2 3 4 5 6; do code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Origin: https://reveal-magazine.pages.dev' -H 'Content-Type: application/json' -d '{}' https://reveal-magazine.pages.dev/api/join); [ "$code" = 401 ] && break; sleep 10; done
+            echo "mail desk -> $code (expect 401)" | tee -a "$GITHUB_STEP_SUMMARY"; [ "$code" = 401 ] || exit 1
+          fi
           code=; for i in 1 2 3 4 5 6; do
             code=$(curl -s -o /dev/null -w '%{http_code}' https://vi.reveal-magazine.pages.dev/legal/); [ "$code" = 301 ] && break; sleep 10; done
           echo "https://vi.reveal-magazine.pages.dev/legal/ -> $code (expect 301 to English)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Real letter to our own mailbox (only when the commit message says [test letter])
+        if: env.MAIL_ON == 'true' && contains(github.event.head_commit.message, '[test letter]')
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          code=$(curl -s -o answer.json -w '%{http_code}' -X POST -H 'Origin: https://reveal-magazine.pages.dev' -H 'Content-Type: application/json' -d "{\"slug\":\"dartzeel-nhb-468\",\"email\":\"$SMTP_USER\"}" https://reveal-magazine.pages.dev/api/pdf)
+          echo "::notice title=Test letter::$code $(head -c 300 answer.json)"
+          rows=$(npx --yes wrangler@4 d1 execute reveal-readers --remote --json --command "SELECT (SELECT COUNT(*) FROM readers WHERE email = '$SMTP_USER') AS saved, (SELECT COUNT(*) FROM sends WHERE slug = 'dartzeel-nhb-468') AS sent" | jq -c '.[0].results[0]')
+          echo "::notice title=Address book::$rows"
+          [ "$code" = 200 ] && [ "$(jq .saved <<<"$rows")" = 1 ]
       - name: Tag this release
         run: |
           TAG="release-$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d-%H%M)"

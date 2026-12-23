@@ -1,0 +1,54 @@
+---
+// The reading gate. A new reader sees about a third of a piece; the lines after it fade until they cannot be read, and an address opens
+// everything, here and in every piece after it. The whole text stays in the page (search engines read it; without JavaScript nothing is hidden).
+//   <Gate><Content /></Gate>   splits the text at its cut mark, or after about a third of the words when a piece has no mark
+//   <Gate whole>…</Gate>       everything inside is held back (comparisons: the tables and the counsel)
+// Active only with REVEAL_MAIL=1. Layouts/Base puts the class "gated" on <html> before the first paint, unless the reader is known.
+import { splitThird } from '../lib-gate';
+import MailFields from './MailFields.astro';
+interface Props { whole?: boolean }
+const { whole = false } = Astro.props;
+const on = process.env.REVEAL_MAIL === '1';
+const html = await Astro.slots.render('default');
+const [free, held] = whole ? ['', html] : splitThird(html);
+---
+{!on ? <Fragment set:html={html} /> : <>
+  <Fragment set:html={free} />
+  <div class:list={['held', whole && 'whole']} set:html={held} />
+  {held && (
+    <form class="gate mailform" novalidate>
+      <p class="lead">Read on with your email.</p>
+      <MailFields id="gate-email" send="go" button="Continue" offers />
+      <p class="msg" id="gate-email-msg" role="status"></p>
+    </form>)}
+</>}
+<script>
+  import { known, send } from '../scripts/mail';
+  const root = document.documentElement, gate = document.querySelector<HTMLFormElement>('.gate'), held = document.querySelector<HTMLElement>('.held');
+  if (gate && held && root.classList.contains('gated')) {
+    const email = gate.querySelector<HTMLInputElement>('[name=email]')!, go = gate.querySelector<HTMLButtonElement>('.go')!, msg = gate.querySelector<HTMLElement>('.msg')!;
+    const say = (t: string, bad = false) => { msg.textContent = t; msg.classList.toggle('bad', bad); email.setAttribute('aria-invalid', String(bad)); };
+    held.inert = true;
+    const open = () => {
+      held.inert = false; root.classList.remove('gated'); root.classList.add('opened');
+      held.tabIndex = -1; held.focus({ preventScroll: true }); // the reading place stays where it was
+      dispatchEvent(new Event('reveal:open')); dispatchEvent(new Event('scroll'));
+    };
+    // Contents links that point below the fade lead to the invitation instead of nowhere.
+    document.addEventListener('click', (ev) => {
+      const a = (ev.target as HTMLElement).closest<HTMLAnchorElement>('.toc a[href^="#"]'), to = a && document.getElementById(decodeURIComponent(a.hash.slice(1)));
+      if (to && root.classList.contains('gated') && (held.contains(to) || !to.offsetParent)) { ev.preventDefault(); gate.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); }
+    });
+    addEventListener('pageshow', () => { if (known() && root.classList.contains('gated')) open(); }); // back from another piece, opened meanwhile
+    email.addEventListener('input', () => say(''));
+    gate.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      if (!email.checkValidity()) { say('Please check the email address.', true); return email.focus(); }
+      go.disabled = true; say('One moment…');
+      const a = await send('/api/join', { page: location.pathname }, gate);
+      go.disabled = false;
+      if (a.ok || a.status >= 429) open(); // our own trouble is never the reader's: the piece opens all the same
+      else say(a.error!, true);
+    });
+  }
+</script>

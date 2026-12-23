@@ -14,7 +14,7 @@ import Glyph from './Glyph.astro';
         </div></div>
       </div>
       <div><h4>{tr('Sections')}</h4>{Object.entries(CATS).map(([k, c]) => <a href={`/${k}/`}>{c.name}</a>)}</div>
-      <div><h4>{tr('The journal')}</h4><a href="/daily/">{tr('The archive')}</a><a href="/compare/">{tr('Compare components')}</a><a href="/brands/">{tr('Brands & philosophies')}</a><a href="/#method">{tr('How we work')}</a><a href="/search/">{tr('Search')}</a><a href="/rss.xml">{tr('RSS feed')}</a><a href="/sitemap/">{tr('Sitemap')}</a><a href="/legal/">{tr('Legal notice')}</a></div>
+      <div><h4>{tr('The journal')}</h4><a href="/daily/">{tr('The archive')}</a><a href="/compare/">{tr('Compare components')}</a><a href="/brands/">{tr('Brands & philosophies')}</a><a href="/#method">{tr('How we work')}</a><a href="/search/">{tr('Search')}</a><a href="/rss.xml">{tr('RSS feed')}</a><a href="/sitemap/">{tr('Sitemap')}</a><a href="/legal/">{tr('Legal notice')}</a>{process.env.REVEAL_MAIL === '1' && <a href="/privacy/">Privacy</a>}</div>
     </div>
     <p class="legal">© {new Date().getFullYear()} Reveal. {tr('For reference only. Specifications, prices, measurements, ratings, owner reports and assessments published by Reveal are reference information for readers, not professional advice, and carry no warranty of accuracy or completeness. For official information, consult the manufacturer’s own documentation or an authorised dealer. All prices are reference prices. Product names, photographs and trademarks belong to their owners and are credited where shown.')}</p>
   </div>
