@@ -20,7 +20,7 @@ pros: ["Refinement and detail, a Dutch team wrote", "Smooth passage out of Class
 cons: ["Input and speaker terminals crowded together", "Rivals judged better value in the same test"]
 pull: "Duson intended the glide from one condition to the other to be smooth."
 sources: [{"label": "World Radio History: magazine archive: Hi Fi World 1993 12", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1993/Hi-Fi-World-1993-12.pdf"}, {"label": "ronald.beetz.nl: hifi 03", "url": "https://ronald.beetz.nl/tom/hifi_03.html"}, {"label": "high-endforum.nl: duson set voor 2995 gulden cdtunerversterker", "url": "https://www.high-endforum.nl/topic/1966-duson-set-voor-2995-gulden-cdtunerversterker"}, {"label": "carousell.com.my: portable music players", "url": "https://www.carousell.com.my/audio/portable-music-players/amplifier-stereo/q-6022/"}, {"label": "acousticend.pl: sprzet audio", "url": "https://acousticend.pl/sprzet-audio/duson-pa-75/"}]
-image: {"src": "../../assets/photos/fade-duson-pa50-1.webp", "alt": "Decorative illustration, not a photograph of the PA50: a prelude to eight watts of Class A and the glide into Class AB.", "fit": "cover", "tone": "graphite", "credit": "maker"}
+image: {"src": "../../assets/photos/fade-duson-pa50-1.webp", "alt": "Decorative illustration, not a photograph of the PA50: a prelude to eight watts of Class A and the glide into Class AB.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
 thumb: {"src": "../../assets/photos/fade-duson-pa50-1.webp", "alt": "Decorative illustration, not a photograph of the PA50: a prelude to eight watts of Class A and the glide into Class AB.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
