@@ -14,21 +14,21 @@ summary: "Follow the horn back to its narrow end and the furniture runs out. Up 
 date: "2026-11-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$80,000 / quoted among enthusiasts"
-priceUsd: 80000
+price: "$53,000 / pair, US, Stereophile, 2008"
+priceUsd: 53000
 type: "Horn Loudspeaker"
-pros: ["Works with a few watts", "Slightly ahead of OMA's Monarch in the midrange, says one review"]
-cons: ["Large, and limited to twenty-five standard pairs", "Relies on vintage drivers in finite supply"]
+pros: ["100 dB sensitivity: a few watts are enough", "A shade ahead of OMA's Monarch in the midrange, says Fidelity"]
+cons: ["82 inches tall, and it wants a medium to large room", "The maker states no bass limit; vintage drivers are finite"]
 pull: "The difficulty with vintage parts is that the past has stopped production."
-sources: [{"label": "oswaldsmillaudio.com", "url": "https://oswaldsmillaudio.com/loudspeakers"}, {"label": "What's Best Forum: anyone heard the oswalds mill ac 1s", "url": "https://www.whatsbestforum.com/threads/anyone-heard-the-oswalds-mill-ac-1s.18166/#post-330874"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/11flat6/posts?page=3"}, {"label": "What's Best Forum: found music 2a3 amplifier", "url": "https://www.whatsbestforum.com/threads/found-music-2a3-amplifier.4279/page-2#post-72223"}, {"label": "fidelity-magazine.com: oswalds mill audio", "url": "https://www.fidelity-magazine.com/oswalds-mill-audio/"}, {"label": "oswaldsmillaudio.oswaldsmill.com", "url": "https://www.oswaldsmillaudio.oswaldsmill.com/ac1"}]
-image: {"src": "../../assets/photos/fade-oma-ac1-1.webp", "alt": "Two walnut horn loudspeakers, tapered below and flared above, keeping company with weathered wooden doors and a red rug", "fit": "cover", "tone": "graphite", "credit": "oswaldsmillaudio.oswaldsmill.com"}
-thumb: {"src": "../../assets/photos/fade-oma-ac1-1.webp", "alt": "Two walnut horn loudspeakers, tapered below and flared above, keeping company with weathered wooden doors and a red rug", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Oswalds Mill Audio: loudspeakers", "url": "https://oswaldsmillaudio.com/loudspeakers"}, {"label": "What's Best Forum: has anyone heard the Oswalds Mill AC1?", "url": "https://www.whatsbestforum.com/threads/anyone-heard-the-oswalds-mill-ac-1s.18166/#post-330874"}, {"label": "Audiogon: a member's posts on OMA", "url": "https://forum.audiogon.com/users/11flat6/posts?page=3"}, {"label": "What's Best Forum: Found Music 2A3 amplifier", "url": "https://www.whatsbestforum.com/threads/found-music-2a3-amplifier.4279/page-2#post-72223"}, {"label": "Fidelity: Oswalds Mill Audio", "url": "https://www.fidelity-magazine.com/oswalds-mill-audio/"}, {"label": "Oswalds Mill Audio: AC1", "url": "https://www.oswaldsmillaudio.oswaldsmill.com/ac1"}, {"label": "Stereophile: Oswald Mill Audio AC1 at RMAF 2008", "url": "https://stereophile.com/content/oswald-mill-audio-ac1"}, {"label": "Mono and Stereo: the AC1's 15th anniversary (2022)", "url": "https://www.monoandstereo.com/oma-ac1-speakers-15th-anniversary/"}]
+image: {"src": "../../assets/photos/fade-oma-ac1-2.webp", "alt": "A pair of AC1s in dark-stained wood: many-sided horns aloft, a ribbon tweeter and one large woofer in each cabinet, with a turntable and valve amplifiers on a red table between them", "fit": "cover", "tone": "graphite", "credit": "Oswalds Mill Audio"}
+thumb: {"src": "../../assets/photos/fade-oma-ac1-2.webp", "alt": "A pair of AC1s in dark-stained wood: many-sided horns aloft, a ribbon tweeter and one large woofer in each cabinet, with a turntable and valve amplifiers on a red table between them", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
-Follow the horn back to its narrow end and the furniture runs out. Up to that point the AC1 is all Pennsylvania hardwood, an inch thick, joined like a good cabinet and finished by hand with oil and wax, and a visitor might suppose it to be wholly of its maker's own devising. At the throat, however, waits a compression driver that Oswalds Mill Audio did not design and did not build. It is a vintage RCA unit made for movie theatres, for audiences who had paid to see the picture and presumably gave the loudspeaker no thought at all. Without it, that splendid horn would be a very handsome way of directing nothing at anybody.
+Follow the horn back to its narrow end and the furniture runs out. Up to that point the AC1 is all Pennsylvania hardwood, an inch thick, joined like a good cabinet and finished by hand with oil and wax, and a visitor might suppose it to be wholly of its maker's own devising. At the throat, however, waits a compression driver that Oswalds Mill Audio did not design and did not build. It is a vintage RCA unit, made between the late 1940s and the early 1960s for movie theatres, for audiences who had paid to see the picture and presumably gave the loudspeaker no thought at all. Without it, that splendid horn would be a very handsome way of directing nothing at anybody.
 
-Standard production stops at twenty-five pairs.
+Standard production stops at twenty-five pairs. At $53,000 a pair when it was first shown, and rather more since, the AC1 is for someone with a large room, a small valve amplifier and no wish to hide either.
 
 What OMA does control, it controls closely. The timber may be walnut, cherry, chestnut, tiger maple or ash. The straight-sided midrange horn is made from the same hardwood as the enclosure beneath it, so that the two read as one piece of work. Each pair occupies about a month, and the process could in principle be repeated for as long as there are trees in Pennsylvania and people who know what to do with them. The midrange drivers are another matter.
 
@@ -54,17 +54,17 @@ The second virtue claimed for the shape is directivity. A conical horn aims its 
 
 The midrange horn is designated a 300 Hz conical. Maximum horn width is 29 inches (74 cm) and maximum depth 32 inches (81 cm), the dimensions of a piece of furniture that expects to be consulted about where it goes.
 
-![Dark wooden cabinets, round horn mouths aloft and a single woofer apiece, with a turntable and valve amplifiers on a red table](../../assets/photos/fade-oma-ac1-2.webp)
+![Two walnut horn loudspeakers, tapered below and flared above, keeping company with weathered wooden doors and a red rug](../../assets/photos/fade-oma-ac1-1.webp)
 
-*Dark wooden cabinets, round horn mouths aloft and a single woofer apiece, with a turntable and valve amplifiers on a red table. Photo: oswaldsmillaudio.oswaldsmill.com.*
+*The AC1 in walnut, with its conical horn turned to the room. Photo: Oswalds Mill Audio.*
 
 The timber deserves a sober word. Solid hardwood is an unfashionable choice for loudspeaker cabinets, which more often rely on manufactured panels chosen for their uniformity. Solid boards move with the seasons and have to be joined by someone who has anticipated that they will, which is where the fine-furniture joinery earns its keep. An inch of walnut or cherry is not going to be inert, and no sensible person should claim that any wooden box is. What the owner gets is a structure put together as a good table or chest would be, with a finish that can be renewed by the ordinary means one applies to such things.
 
 Where wood will not do, OMA turns to steel. The custom brackets and grille are cut by waterjet, which shapes metal with a high-pressure stream and without the heat of a torch. The fifteenth-anniversary version, in Pennsylvania walnut, adds copper stands and horn throats of cast bronze. The throat is where the driver hands the sound to the horn, a small and busy junction, and bronze makes a dense, substantial thing of it. Whether an ear could pick it out blindfold is a question on which I would not stake the copper.
 
-![Bevelled walnut, two black brackets with triangular cutouts and a grey metal cylinder: the workshop end of the business](../../assets/photos/fade-oma-ac1-3.webp)
+![Bevelled walnut above and below, joined by two dark steel brackets with triangular cut-outs](../../assets/photos/fade-oma-ac1-3.webp)
 
-*Bevelled walnut, two black brackets with triangular cutouts and a grey metal cylinder: the workshop end of the business. Photo: oswaldsmillaudio.oswaldsmill.com.*
+*Horn above, cabinet below: the waterjet-cut steel brackets that hold the two together. Photo: Oswalds Mill Audio.*
 
 ## Two and a Half Watts
 
@@ -80,13 +80,13 @@ OMA is forthright about size. It rejects the industry's habit of shrinking louds
 
 ## Where the Midrange Is Argued
 
-Comparison begins at home. Set directly against OMA's own Monarch in one professional review, the AC1 came out slightly ahead in the midrange, an advantage credited to its RCA compression driver and ribbon tweeter. Slightly is the operative word, and it is to the judgement's credit that it did not reach for a larger one.
+Comparison begins at home. Set directly against OMA's own Monarch in *Fidelity* magazine, the AC1 came out slightly ahead in the midrange, an advantage credited to its RCA compression driver and ribbon tweeter. Slightly is the operative word, and it is to the judgement's credit that it did not reach for a larger one.
 
 There is a dissenting view, and it is an interesting one. One hobbyist holds that a home-built system, using RCA 1428 or 1443 field-coil midrange drivers on conical horns by Bill Woods, betters both the AC1 and OMA's larger Imperia through the critical middle band. A field-coil driver replaces the permanent magnet with an electromagnet that needs its own supply, an arrangement with devoted followers and an extra set of things to get right. This is one listener's preference and should be weighed as such. It is also hardly a rebellion against the premise, since the winning recipe calls for an RCA driver on a conical horn. The quarrel is over which RCA part, and who should be holding the saw.
 
-The prices quoted among enthusiasts are $80,000 for the AC1 and $400,000 for the Imperia, figures to be confirmed with the maker before anyone moves money about. The Imperia is the bigger and more ambitious design. Beside it the AC1 may be regarded as the modest one, a description that will startle whoever has to find space for it. A do-it-yourself horn system may well cost less in money. It will ask for knowledge, patience, a source of drivers and a tolerant household, and it will not arrive oiled and waxed.
+When *Stereophile* met the AC1 at the Rocky Mountain Audio Fest in 2008 it cost $53,000 a pair, and the magazine's Stephen Mejias thought that almost a bargain; he also noted that so large an object seemed to vanish from the room. The prices quoted among enthusiasts since are $80,000 for the AC1 and $400,000 for the Imperia, figures to be confirmed with the maker before anyone moves money about. The Imperia is the bigger and more ambitious design. Beside it the AC1 may be regarded as the modest one, a description that will startle whoever has to find space for it. A do-it-yourself horn system may well cost less in money. It will ask for knowledge, patience, a source of drivers and a tolerant household, and it will not arrive oiled and waxed.
 
-The most useful testimony comes from a man who has heard the AC1 both at OMA's Brooklyn loft and at its Pennsylvania mill, and who says he would most definitely buy it if his listening room were larger. I would trade a page of adjectives for that sentence. He liked it enough to want it, and he knew the size of his room. A horn loudspeaker of this height wants a listener far enough back for woofer, midrange and tweeter to come together as a single source, and it wants a ceiling that does not regard 208 centimetres as a personal affront. OMA itself recommends medium to large rooms.
+The most useful testimony comes from someone who has heard the AC1 both at OMA's Brooklyn loft and at its Pennsylvania mill, and who would most definitely buy it, given a larger listening room. I would trade a page of adjectives for that sentence. It comes from a person who liked the thing enough to want it, and who knew the size of the room at home. A horn loudspeaker of this height wants a listener far enough back for woofer, midrange and tweeter to come together as a single source, and it wants a ceiling that does not regard 208 centimetres as a personal affront. OMA itself recommends medium to large rooms.
 
 Anyone with the space should take a few well-known voices to an audition, ask for a low-powered valve amplifier, the single-ended triode being the obvious candidate, and resist the idea that more watts must be an improvement merely because they can be had. The verdict will turn on that borrowed midrange, as it should.
 

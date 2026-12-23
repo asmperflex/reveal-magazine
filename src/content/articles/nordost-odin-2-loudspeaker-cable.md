@@ -1,6 +1,6 @@
 ---
 title: "What Does Thirty Thousand Dollars of Nothing Sound Like?"
-seoTitle: "Nordost Odin 2 review: owners' reports and price"
+seoTitle: "Nordost Odin 2 loudspeaker cable review: owners' reports and price"
 brand: "nordost"
 kind: "review"
 layout: "essay"
@@ -8,27 +8,27 @@ ending: "checklist"
 next: "house"
 tier: "high"
 category: "cables"
-product: "Nordost Odin 2"
-dek: "On these terms, praise for the Odin 2 is a description of things that did not happen."
-summary: "The Nordost Odin 2 does nothing. That is the compliment."
+product: "Nordost Odin 2 loudspeaker cable"
+dek: "The best thing said of this loudspeaker cable is that nothing happened. At this price, that deserves a closer look."
+summary: "Nordost's top loudspeaker cable costs $29,999 for a metre pair, and its admirers praise it for leaving no trace. It is for systems where every other part is already in place."
 date: "2026-11-21"
 updated: "2026-12-23"
 readMinutes: 9
 price: "$29,999 / 1 m pair, US"
 priceUsd: 29999
 type: "Speaker Cable"
-pros: ["Praised for purity, resolution and transient speed", "Conductors of silver-plated solid-core copper"]
-cons: ["Each additional half metre costs almost $4,000 more", "How far such changes can be heard is open to argument"]
+pros: ["Praised for purity, resolution and speed", "Fuller-bodied than the first Odin, by one reviewer’s account", "Spade or banana ends, in half-metre steps from one to four metres"]
+cons: ["Each additional half metre adds $3,999", "Reveals faults upstream and cures none", "Some rivals give richer overtones and a grander bass"]
 pull: "How far such changes can be heard or measured is a matter on which a thoughtful owner may wish to keep an open mind."
-sources: [{"label": "nordost.com: hi fi+230ECAWARDS Cable Nordost", "url": "https://www.nordost.com/assets/images/review-images/review-pdf/hi-fi+%20230%20EC%20AWARDS-Cable-Nordost.pdf"}, {"label": "nordost.com: Odin2Instructionmanual 22 web FR", "url": "https://www.nordost.com/downloads/multiLanguage/Odin%202%20Instruction%20manual_22_web_FR.pdf"}, {"label": "nordost.com: reviews supremeReference", "url": "https://www.nordost.com/reviews-supremeReference.php"}, {"label": "The Absolute Sound: nordost odin 2 interconnect and speaker cable supreme reference range", "url": "https://www.theabsolutesound.com/articles/nordost-odin-2-interconnect-and-speaker-cable-supreme-reference-range/"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/articles/page/101/"}, {"label": "Hi-Fi+: nordost odin 2 cables", "url": "https://test.hifiplus.com/articles/nordost-odin-2-cables/"}, {"label": "Naim Audio Community: mains cables shootout on naim full 500dr system including nd555 2 x 555psdrs", "url": "https://community.naimaudio.com/t/mains-cables-shootout-on-naim-full-500dr-system-including-nd555-2-x-555psdrs-and-552dr/45393/449"}, {"label": "Audiogon: how is this possible must be counterfeits", "url": "https://forum.audiogon.com/discussions/how-is-this-possible-must-be-counterfeits/by_member?username=ghdprentice"}, {"label": "What's Best Forum: coming soon high end balanced interconnect shootout odin 2 valhalla 2 aq dragon", "url": "https://www.whatsbestforum.com/threads/coming-soon-high-end-balanced-interconnect-shootout-odin-2-valhalla-2-aq-dragon-stealth-sakra-v17le-ansuz-d2-more.37322/page-2#post-929024"}, {"label": "Audiogon: nordost odin 2 supreme reference powercord 1 25m with us plug 2018 model ac", "url": "https://www.audiogon.com/listings/lisba3b8-nordost-odin-2-supreme-reference-powercord-1-25m-with-us-plug-2018-model-ac-cables"}, {"label": "nordost.bg: nordost odin 2 speaker cables", "url": "https://nordost.bg/shop/nordost/shop/loudspeaker-cables/nordost-odin-2-speaker-cables/"}, {"label": "nordost.vn: ODIN ODIN 2", "url": "http://nordost.vn/san-pham/ODIN-ODIN-2"}]
-image: {"src": "../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-1.webp", "alt": "Flat translucent ribbons, dark striping, walnut blocks with round gold medallions: the Odin 2 set against black.", "fit": "cover", "tone": "graphite", "credit": "Nordost"}
-thumb: {"src": "../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-1.webp", "alt": "Flat translucent ribbons, dark striping, walnut blocks with round gold medallions: the Odin 2 set against black.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi+: awards, issue 230", "url": "https://www.nordost.com/assets/images/review-images/review-pdf/hi-fi+%20230%20EC%20AWARDS-Cable-Nordost.pdf"}, {"label": "Nordost: Odin 2 instruction manual", "url": "https://www.nordost.com/downloads/multiLanguage/Odin%202%20Instruction%20manual_22_web_FR.pdf"}, {"label": "Nordost: Supreme Reference reviews", "url": "https://www.nordost.com/reviews-supremeReference.php"}, {"label": "The Absolute Sound: Odin 2 interconnect and speaker cable", "url": "https://www.theabsolutesound.com/articles/nordost-odin-2-interconnect-and-speaker-cable-supreme-reference-range/"}, {"label": "Hi-Fi+: Nordost Odin 2 cables", "url": "https://test.hifiplus.com/articles/nordost-odin-2-cables/"}, {"label": "Naim Audio Community: mains cables shootout", "url": "https://community.naimaudio.com/t/mains-cables-shootout-on-naim-full-500dr-system-including-nd555-2-x-555psdrs-and-552dr/45393/449"}, {"label": "Audiogon: spotting counterfeits", "url": "https://forum.audiogon.com/discussions/how-is-this-possible-must-be-counterfeits"}, {"label": "What’s Best Forum: interconnect shootout", "url": "https://www.whatsbestforum.com/threads/coming-soon-high-end-balanced-interconnect-shootout-odin-2-valhalla-2-aq-dragon-stealth-sakra-v17le-ansuz-d2-more.37322/page-2#post-929024"}, {"label": "Audiogon: Odin 2 power cord listing", "url": "https://www.audiogon.com/listings/lisba3b8-nordost-odin-2-supreme-reference-powercord-1-25m-with-us-plug-2018-model-ac-cables"}, {"label": "Nordost Bulgaria: Odin 2 speaker cables", "url": "https://nordost.bg/shop/nordost/shop/loudspeaker-cables/nordost-odin-2-speaker-cables/"}, {"label": "Nordost Vietnam: Odin 2", "url": "http://nordost.vn/san-pham/ODIN-ODIN-2"}]
+image: {"src": "../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-coil.webp", "alt": "A coil of flat pale Odin 2 loudspeaker cable with walnut blocks and gold medallions, on black", "fit": "cover", "tone": "graphite", "credit": "Nordost"}
+thumb: {"src": "../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-coil.webp", "alt": "A coil of flat pale Odin 2 loudspeaker cable with walnut blocks and gold medallions, on black", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
 The Nordost Odin 2 does nothing.
 
-That is the compliment. One reviewer concluded that this loudspeaker cable does nothing to the sound of a system, and does that nothing better than almost every other cable. The claim is modest in its wording and very large in its meaning. An amplifier enlarges a signal, a loudspeaker turns it into moving air, and between them lies a length of conductor whose finest ambition is to leave no trace of itself. It should not warm a cello or sharpen a snare. It should add no opinion about the recording, and leave the components at either end free to be what they are. On these terms, praise for the Odin 2 is a description of things that did not happen.
+That is the compliment. It is also the sales pitch, at $29,999 for a one-metre pair, and it is addressed to the owner whose components cost five figures apiece. One reviewer concluded that this loudspeaker cable does nothing to the sound of a system, and does that nothing better than almost every other cable. The claim is modest in its wording and very large in its meaning. An amplifier enlarges a signal, a loudspeaker turns it into moving air, and between them lies a length of conductor whose finest ambition is to leave no trace of itself. It should not warm a cello or sharpen a snare. It should add no opinion about the recording, and leave the components at either end free to be what they are. On these terms, praise for the Odin 2 is a description of things that did not happen.
 
 Yet an absence of this kind has to be built, and the building is elaborate. There are twenty-six conductors, each held in a carefully arranged relationship to its insulation. There are spacing tubes, a hollow core, wooden blocks bearing serial numbers and arrows, and terminations developed as part of the whole. A thing that does nothing would seem to need no direction; this one is directional. A thing without character would seem to need no family; this one was conceived to work with its siblings. None of this disproves the verdict. A very quiet room also requires a great deal of construction. But it does suggest that "nothing" is the name of a result, reached through a long series of decisions, each of which somebody could have made differently.
 
@@ -52,9 +52,9 @@ A wire is usually imagined as indifferent to its own shape. The Odin 2 is treate
 
 Total Signal Control is the most visible part of this. Black and white tubes separate the send and return conductors, fixing their positions and helping to protect them from radio-frequency and electromagnetic interference. Wooden resonance blocks at both ends carry the serial number and the direction of travel. The terminations are either Nordost's gold-plated HOLO:PLUG spades of 8.5 mm or low-mass gold-plated Z-plug bananas, and both are regarded as part of the electrical and mechanical tuning. A published review that partnered these cables with Wilson Duette S2 loudspeakers used the spades. For most owners the binding posts will decide.
 
-![Two engraved wooden terminations, marked "ODIN 2" and "O2 0233", rest with their flat silver braids on a wooden surface.](../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-3.webp)
+![Two wooden blocks engraved “ODIN 2” on flat silver ribbon cable](../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-blocks.webp)
 
-*Two engraved wooden terminations, marked "ODIN 2" and "O2 0233", rest with their flat silver braids on a wooden surface. Photo: skyfiaudio.com.*
+*The resonance blocks carry the serial number, one of the things to check on a used pair. Photo: skyfiaudio.com.*
 
 These details have acquired a second use. One forum member reports counterfeit Odin 2 interconnects on AliExpress, made of different materials and, he says, veiled, less dynamic and less detailed in sound. Signs of the genuine article have been offered on the forums too: two wooden pieces at each end, hollow plugs only, and lengths that refuse to be round, such as 1.025 metres. Apply them with care. The reported fakes were interconnects, while the loudspeaker cable is listed in tidy half-metre steps from one to four metres. Still, there is something curious in the idea that a component prized for having no character might be recognised by an odd number of millimetres.
 
@@ -68,9 +68,9 @@ Neutrality is easiest to understand by comparison, and the nearest comparison is
 
 Valhalla 2 has been described as coming dangerously close to that first Odin. Next to the Odin 2, however, the same cable "almost sounds broken". A forum user, more colloquially, called the flagship "Valhalla 2 on steroid". The two remarks do not quite describe the same thing. One implies that a fault has been repaired, the other that familiar qualities have been intensified. Nothing, it seems, can be heard as correction or as more.
 
-![White flat braids with dark stripes and gold spades, coiled in a light wood box lined in black.](../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-2.webp)
+![A white flat loudspeaker cable with gold spades coiled in a light wooden case](../../assets/photos/fade-nordost-odin-2-loudspeaker-cable-box.webp)
 
-*White flat braids with dark stripes and gold spades, coiled in a light wood box lined in black. Photo: contrado-audio.nl.*
+*A pair in its case, with spades fitted. Photo: contrado-audio.nl.*
 
 Rivals make a different bargain. Some high-end competitors, by one reviewer's account, deliver more overtones around each note, a silkier background and a grander bass. A listener may reasonably want these. Harmonic richness around a piano chord is a pleasure, and so is weight beneath an orchestra. The case for the Odin 2 would be that such qualities belong to the recording and the equipment, and that a cable which supplies them is editing. The case against is that nobody hears a signal except through a whole system in a particular room, and that a more sumptuous cable may bring that whole closer to what its owner knows from live music. Neutrality is a respectable preference. It remains one preference among several.
 

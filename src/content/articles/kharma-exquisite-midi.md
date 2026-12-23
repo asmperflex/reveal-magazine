@@ -14,15 +14,15 @@ summary: "One owner of the Kharma Exquisite Midi found that its diamond tweeter 
 date: "2026-11-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$85,000 / The Absolute Sound"
+price: "$85,000 / pair, version 2.1, The Absolute Sound"
 priceUsd: 85000
 type: "Floorstanding Speaker"
-pros: ["Denser, warmer and more romantic than two named rivals, a reviewer found", "Clarity and refinement praised by one owner"]
-cons: ["\"Too hot\" for one listener in a live room", "Tweeter can sound prominent with some transistor amplifiers"]
+pros: ["Denser, warmer and more romantic than an Estelon and a Wilson, a reviewer found", "Deep, clean bass from a cabinet that fits a living room", "Midrange clarity praised by one owner above a Kharma 3.2"]
+cons: ["Too hot for one listener in a live room", "Lacks bite on aggressive rock", "Tweeter can stand out with some transistor amplifiers"]
 pull: "Owners and the 3.0 reviewer describe a balance on the warm side of neutral, neither clinical nor analytical."
-sources: [{"label": "kharma.com: kharma downloads", "url": "https://kharma.com/kharma-downloads/"}, {"label": "monoandstereo.com: kharma exquisites diamond dome technology", "url": "https://www.monoandstereo.com/kharma-exquisites-diamond-dome-technology/"}, {"label": "Audiogon: kharma exquisite reference vs midi opinions pls", "url": "https://forum.audiogon.com/discussions/kharma-exquisite-reference-vs-midi-opinions-pls"}, {"label": "Audiogon: kharma midi full range", "url": "https://www.audiogon.com/listings/lisa5gf7-kharma-midi-full-range"}, {"label": "What's Best Forum: kharma exquisite classique", "url": "https://www.whatsbestforum.com/threads/kharma-exquisite-classique.9881/page-2#post-256106"}, {"label": "Hifisentralen (Norway): kharma exquisite midi 2 1 the absolute sound", "url": "https://www.hifisentralen.no/forumet/threads/kharma-exquisite-midi-2-1-the-absolute-sound.100108/#post-3169458"}, {"label": "audio.com.pl: kharma excuisite midi 3 0", "url": "https://audio.com.pl/testy/stereo/kolumny-glosnikowe/4051-kharma-excuisite-midi-3-0"}, {"label": "hifi-voice.com: pass labs x3508", "url": "https://www.hifi-voice.com/testy-a-recenze/zesilovace-koncove/2156-pass-labs-x3508.html"}]
-image: {"src": "../../assets/photos/fade-kharma-exquisite-midi-1.webp", "alt": "A later version of the Exquisite Midi: champagne finish, vertical grooves and walnut flanks, with paired woofers and midranges arranged about a central tweeter.", "fit": "cover", "tone": "graphite", "credit": "hifireport.com"}
-thumb: {"src": "../../assets/photos/fade-kharma-exquisite-midi-1.webp", "alt": "A later version of the Exquisite Midi: champagne finish, vertical grooves and walnut flanks, with paired woofers and midranges arranged about a central tweeter.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Kharma: downloads", "url": "https://kharma.com/kharma-downloads/"}, {"label": "Mono and Stereo: the Exquisite diamond dome", "url": "https://www.monoandstereo.com/kharma-exquisites-diamond-dome-technology/"}, {"label": "Audiogon: Exquisite Reference vs Midi", "url": "https://forum.audiogon.com/discussions/kharma-exquisite-reference-vs-midi-opinions-pls"}, {"label": "Audiogon: a Kharma Midi for sale", "url": "https://www.audiogon.com/listings/lisa5gf7-kharma-midi-full-range"}, {"label": "What's Best Forum: Kharma Exquisite Classique", "url": "https://www.whatsbestforum.com/threads/kharma-exquisite-classique.9881/page-2#post-256106"}, {"label": "Hifisentralen (Norway): Exquisite Midi 2.1", "url": "https://www.hifisentralen.no/forumet/threads/kharma-exquisite-midi-2-1-the-absolute-sound.100108/#post-3169458"}, {"label": "Audio (Poland): Exquisite Midi 3.0 review", "url": "https://audio.com.pl/testy/stereo/kolumny-glosnikowe/4051-kharma-excuisite-midi-3-0"}, {"label": "Hi-Fi Voice: Pass Labs X350.8", "url": "https://www.hifi-voice.com/testy-a-recenze/zesilovace-koncove/2156-pass-labs-x3508.html"}, {"label": "The Absolute Sound: Exquisite Midi review", "url": "https://www.theabsolutesound.com/articles/kharma-exquisite-midi-loudspeaker"}, {"label": "Kharma: Exquisite Midi 3.0", "url": "https://kharma.com/products/exquisite/exquisite-midi-3-0/"}]
+image: {"src": "../../assets/photos/cut-kharma-exquisite-midi-1.webp", "alt": "The Kharma Exquisite Midi 3.0 in gloss black with dark wood sides, tweeter above a midrange and two woofers", "fit": "contain", "tone": "studio", "credit": "Kharma"}
+thumb: {"src": "../../assets/photos/cut-kharma-exquisite-midi-1.webp", "alt": "The Kharma Exquisite Midi 3.0 in gloss black with dark wood sides, tweeter above a midrange and two woofers", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -32,15 +32,15 @@ Both descriptions carry the same name, and they cannot both be a fixed property 
 
 ## Which Midi, and Driven by What?
 
-The Midi is the smallest model in Kharma's Exquisite Collection, below the Reference and Grand. The original Exquisite line dates back to 1996, and the Midi itself has passed through several versions, 2.1, 3.0 and 4.0 among them. One 2.1 pair on the second-hand market was bought new in 2016. "The Midi" is therefore a family name, and any remark about its sound needs a version number beside it. Owners often forget to supply one.
+The Midi sits below the Reference and Grand in Kharma's Exquisite Collection. *The Absolute Sound* gave $85,000 for the 2.1 it reviewed, so this is a speaker for someone who wants flagship materials in a cabinet about 40 inches tall. The original Exquisite line dates back to 1996, and the Midi itself has passed through several versions, 2.1, 3.0 and 4.0 among them. One 2.1 pair on the second-hand market was bought new in 2016. "The Midi" is therefore a family name, and any remark about its sound needs a version number beside it. Owners often forget to supply one.
 
 Amplification matters at least as much. The Midi was reportedly voiced with Lamm tube amplifiers, and if that is so, its treble level was judged with valves driving the diamond. An amplifier with a different output impedance and distortion character could easily present the same tweeter in a harsher light, which would fit the experience of the owner who heard it step forward on solid state.
 
 That does not convict transistors as a class. One long-term owner favours mid-power tube amplifiers but is also happy with relatively low-power solid-state designs. Another, running Tenor hybrids, could hardly find fault. Tubes, transistors and a mixture of the two have all produced contented Midi owners, so the individual amplifier and its match appear to count for more than the device inside it.
 
-The load is described as nominally 4 ohms. No sensitivity figure is quoted for the Midi, so a buyer with a small amplifier should insist on trying it with the speaker before paying for either. Comparisons offer some guidance. The Midi has been called "a little more needy of power" than the Kharma 3.2, yet an easier load than the Magico Mini or the MBL 101E. Listeners who set it against the MBL also judged the Kharma more dynamic with low-to-mid-powered amplifiers, and found the MBL's imaging less pinpoint.
+The load is described as nominally 4 ohms. *The Absolute Sound* lists 90 dB for the 2.1, which is helpful, though 4 ohms still asks for current, and a buyer with a small amplifier should try it with the speaker before paying for either. Comparisons offer some guidance. The Midi has been called "a little more needy of power" than the Kharma 3.2, yet an easier load than the Magico Mini or the MBL 101E. Listeners who set it against the MBL also judged the Kharma more dynamic with low-to-mid-powered amplifiers, and found the MBL's imaging less pinpoint.
 
-The Magico comparison is a matter of temperament. Forum opinion on the Mini 2 held the Kharma to be the more natural and balanced of the two, and some heard the Magico as more aggressive. One owner said he could live long-term with either.
+The Magico comparison is a matter of temperament. Forum opinion on the Mini 2 held the Kharma to be the more natural and balanced of the two, and some heard the Magico as more aggressive. One owner could have lived long-term with either.
 
 The room has its own say. A live one returns more high-frequency energy to the listening seat than a damped one, so an extended tweeter is judged by its reflections as well as its direct output. Bare floors and glass may explain some of that "too hot".
 
@@ -58,11 +58,11 @@ Early Midis paired it with a ceramic midrange, identified by enthusiasts as an A
 
 The 4.0 goes further with an "F Driver" form of the Omega 7. Its neodymium motor eliminates iron in order to reduce eddy currents, a known source of distortion in magnetic circuits, and both cones and voice-coil formers are carbon fibre. A switch between bi-wire and single-wire connection replaces the usual bridge connector.
 
-![Three-quarter view: a gloss-black baffle, the tweeter uppermost, dark wood veneer along the flank and gold-tipped feet below.](../../assets/photos/fade-kharma-exquisite-midi-2.webp)
+![Rear foot of the Kharma Exquisite Midi 3.0 with its terminal panel and copper-ringed supports](../../assets/photos/fade-kharma-exquisite-midi-2.webp)
 
-*Three-quarter view: a gloss-black baffle, the tweeter uppermost, dark wood veneer along the flank and gold-tipped feet below. Photo: Kharma.*
+*The base of the Midi 3.0, with its terminal panel and copper-ringed feet. Photo: Kharma.*
 
-The cabinet is high-pressure laminate, or HPL, and the description of the 4.0 claims that its plates damp mechanical vibration to almost zero. The 3.0 reviewer is more measured. He describes dense laminate and very hard wood, with no tendency to resonate. One owner puts the weight at around 220 pounds, roughly 100 kg, which is worth knowing before anyone volunteers to help with the stairs.
+The cabinet is high-pressure laminate, or HPL, and the description of the 4.0 claims that its plates damp mechanical vibration to almost zero. The 3.0 reviewer is more measured. He describes dense laminate and very hard wood, with no tendency to resonate. The 2.1 is listed at 180 pounds each, and one owner puts the weight nearer 220, which is worth knowing before anyone volunteers to help with the stairs.
 
 Beneath the 4.0 sit diamond-tipped stands with what Kharma calls a Spike Disc Suspension System, in which Carborundum balls bear against a flat diamond. The contact area is kept very small, to limit the vibration passing between cabinet and floor.
 
@@ -80,11 +80,11 @@ The change of midrange driver complicates every generalisation. A warm verdict o
 
 The most useful comparisons come from within the family.
 
-One owner lived with both the Midi and the Exquisite 1D. He found the Midi more extended in the treble and slightly better in the midrange, with faster bass that reached below 30 Hz in his room, against about 40 Hz for the 1D. Yet the 1D was fuller and weightier, with a taller soundstage, qualities he put down largely to its much bigger cabinet. It was also less fussy about amplification.
+One owner lived with both the Midi and the Exquisite 1D. The Midi was the more extended in the treble and slightly better in the midrange, with faster bass that reached below 30 Hz in that room, against about 40 Hz for the 1D. Yet the 1D was fuller and weightier, with a taller soundstage, qualities put down largely to its much bigger cabinet. It was also less fussy about amplification.
 
 So the smaller speaker goes lower and the larger one sounds bigger. There is no paradox in that. Extension describes where the bass ends; weight describes how much of it there is on the way down. An organ pedal tests the first. A cello section, or the left hand of a concert grand, tests the second, and that is where a Midi owner may occasionally feel the missing litres.
 
-Another owner compared the Midi with the Reference 1A and 1D. By his account the ceramic midrange and diamond tweeter are identical across those models, which leaves the low end to separate them. The Reference sounded more relaxed under load and hit harder, which he credited to larger drivers. The Midi's bass was tighter and better articulated.
+Another owner compared the Midi with the Reference 1A and 1D. By that account the ceramic midrange and diamond tweeter are identical across those models, which leaves the low end to separate them. The Reference sounded more relaxed under load and hit harder, which was credited to larger drivers. The Midi's bass was tighter and better articulated.
 
 The 3.0 adds an oddity of its own. It has a single bass-reflex tunnel, yet the reviewer observed that the woofers behave as if working in different resonant systems.
 
@@ -92,13 +92,9 @@ In-room reports of the bottom octave are generous. Besides the owner who found 2
 
 Room size sets the practical limit. One owner uses the Midi in a space of about 14 by 22 feet and would consider the Reference for anything bigger. A large dedicated room may need more speaker to energise the lowest bass fully, even if one dealer says the Midi can easily fill a room. The strongest argument for the model is domestic. One owner credits it with the impact and sound image of a larger speaker in a form that fits a living room far more readily than its big siblings. Another kept a pair at home for four months and pronounced them very nice, which by the standards of audio forums is almost English in its restraint.
 
-![A later version of the Midi in dark gloss and burl wood: twin woofers, midrange and tweeter, standing on black feet.](../../assets/photos/fade-kharma-exquisite-midi-3.webp)
-
-*A later version of the Midi in dark gloss and burl wood: twin woofers, midrange and tweeter, standing on black feet. Photo: cloneyaudio.com.*
-
 Placement needs some floor space. The 3.0 review warns against pushing the speakers directly against a wall if spatial reproduction matters, though it adds that worries about bass reinforcement may sometimes be unfounded. The sensible course is to set the distance by listening for depth first and judge the bass afterwards. One owner also suggests that the low end, tight as it is, may benefit from a dedicated amplifier in some setups. That means another chassis, more cable and one more thing to get wrong.
 
-The midrange receives the clearest praise. One owner said its clarity and refinement surpassed those of the Kharma CRM 3.2, until then the best he had heard in that respect. The 3.2 asks a little less of its amplifier, so the gain is not free.
+The midrange receives the clearest praise. One owner said its clarity and refinement surpassed those of the Kharma CRM 3.2, until then that listener's best in that respect. The 3.2 asks a little less of its amplifier, so the gain is not free.
 
 ## Who Should Walk Away
 

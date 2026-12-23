@@ -8,21 +8,21 @@ ending: "night"
 next: "house"
 tier: "high"
 category: "digital"
-product: "dCS Vivaldi"
+product: "dCS Vivaldi DAC"
 dek: "A converter that shuffles its own latches so that small errors never settle, and that has been improved more than once."
 summary: "A mason working with irregular stone does not pretend that the stones are alike. One is a little long."
 date: "2026-11-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$34,999 / DAC alone, US"
+price: "$34,999 / DAC alone, US, 2013"
 priceUsd: 34999
 type: "Reference DAC"
-pros: ["Very low distortion measured", "A choice of filters, and a mapping system that spreads small errors"]
-cons: ["Dim small buttons without backlight", "Some listeners prefer rivals for musical character"]
+pros: ["Linearity error not measurable below -120 dBFS", "Six PCM filters and user-chosen Mappers", "Upgraded twice since 2012 without being replaced"]
+cons: ["Small buttons with no backlight", "Too analytical for some listeners", "APEX upgrade cost £6,000 on top"]
 pull: "Ease is a modest word and a useful one."
-sources: [{"label": "dcsaudio.com: mqa vivaldi update released", "url": "https://dcsaudio.com/edit/mqa-vivaldi-update-released"}, {"label": "dcsaudio.com: apex upgrade", "url": "https://dcsaudio.com/apex-upgrade"}, {"label": "The Absolute Sound: an impressive debut the new dcs vivaldi", "url": "https://test.theabsolutesound.com/articles/an-impressive-debut-the-new-dcs-vivaldi/"}, {"label": "Stereophile: dcs vivaldi digital playback system measurements", "url": "https://stereophile.com/content/dcs-vivaldi-digital-playback-system-measurements"}, {"label": "The Absolute Sound: dcs vivaldi version 20", "url": "https://www.theabsolutesound.com/articles/dcs-vivaldi-version-20/"}, {"label": "Audiogon: considering adding a dcs rossini apex dac and clock vs vivaldi vs moon", "url": "https://forum.audiogon.com/discussions/considering-adding-a-dcs-rossini-apex-dac-and-clock-vs-vivaldi-vs-moon?sort_order=desc"}, {"label": "What's Best Forum: dcs vivaldi or wadax studio dac or others", "url": "https://www.whatsbestforum.com/threads/dcs-vivaldi-or-wadax-studio-dac-or-others.42828/#post-1154164"}, {"label": "Naim Audio Community: dcs varese", "url": "https://community.naimaudio.com/t/dcs-varese/38632/72"}, {"label": "Audiogon: dcs vivaldi dac certified pre owned in silver da converters", "url": "https://www.audiogon.com/listings/lisb8ee7-dcs-vivaldi-dac-certified-pre-owned-in-silver-da-converters"}, {"label": "taiyoinc.jp: vivaldi apex dac v2", "url": "http://www.taiyoinc.jp/download/manual/dcs/img/vivaldi-apex_dac_v2.1.pdf"}, {"label": "apps.apple.com: dcs vivaldi 2 0", "url": "https://apps.apple.com/us/app/dcs-vivaldi-2-0/id1129127762"}]
-image: {"src": "../../assets/photos/fade-dcs-vivaldi-dac-1.webp", "alt": "Silver casework, a black display reading VIVALDI DAC, five small buttons and a round knob: the front gives little away about the latches behind it.", "fit": "cover", "tone": "graphite", "credit": "dCS"}
-thumb: {"src": "../../assets/photos/fade-dcs-vivaldi-dac-1.webp", "alt": "Silver casework, a black display reading VIVALDI DAC, five small buttons and a round knob: the front gives little away about the latches behind it.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "dCS: MQA update for the Vivaldi", "url": "https://dcsaudio.com/edit/mqa-vivaldi-update-released"}, {"label": "dCS: APEX upgrade", "url": "https://dcsaudio.com/apex-upgrade"}, {"label": "The Absolute Sound: debut of the Vivaldi", "url": "https://test.theabsolutesound.com/articles/an-impressive-debut-the-new-dcs-vivaldi/"}, {"label": "Stereophile: Vivaldi measurements", "url": "https://stereophile.com/content/dcs-vivaldi-digital-playback-system-measurements"}, {"label": "The Absolute Sound: Vivaldi version 2.0", "url": "https://www.theabsolutesound.com/articles/dcs-vivaldi-version-20/"}, {"label": "Audiogon: Rossini APEX and clock vs Vivaldi vs Moon", "url": "https://forum.audiogon.com/discussions/considering-adding-a-dcs-rossini-apex-dac-and-clock-vs-vivaldi-vs-moon?sort_order=desc"}, {"label": "What's Best Forum: Vivaldi or Wadax Studio", "url": "https://www.whatsbestforum.com/threads/dcs-vivaldi-or-wadax-studio-dac-or-others.42828/#post-1154164"}, {"label": "Naim Audio Community: dCS Varèse", "url": "https://community.naimaudio.com/t/dcs-varese/38632/72"}, {"label": "Audiogon: a used Vivaldi DAC in silver", "url": "https://www.audiogon.com/listings/lisb8ee7-dcs-vivaldi-dac-certified-pre-owned-in-silver-da-converters"}, {"label": "Taiyo International (Japan): Vivaldi APEX DAC manual", "url": "http://www.taiyoinc.jp/download/manual/dcs/img/vivaldi-apex_dac_v2.1.pdf"}, {"label": "App Store: dCS Vivaldi 2.0 app", "url": "https://apps.apple.com/us/app/dcs-vivaldi-2-0/id1129127762"}, {"label": "Stereophile: Vivaldi specifications and prices", "url": "https://www.stereophile.com/content/dcs-vivaldi-digital-playback-system-specifications"}, {"label": "Stereophile: Vivaldi review by John Atkinson", "url": "https://www.stereophile.com/content/dcs-vivaldi-digital-playback-system"}]
+image: {"src": "../../assets/photos/fade-dcs-vivaldi-dac-1.webp", "alt": "The silver dCS Vivaldi DAC at an angle, with a black display reading VIVALDI DAC, small buttons and a round knob", "fit": "cover", "tone": "graphite", "credit": "dCS"}
+thumb: {"src": "../../assets/photos/fade-dcs-vivaldi-dac-1.webp", "alt": "The silver dCS Vivaldi DAC at an angle, with a black display reading VIVALDI DAC, small buttons and a round knob", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -34,7 +34,7 @@ The wall went up in 2012. The mason has been back twice since, first with new in
 
 ## Load Distributed
 
-The Vivaldi succeeded the Scarlatti at the top of the dCS range and came in four boxes: Transport, Upsampler, Master Clock and the DAC considered here. The DAC alone was priced at $34,999 to $35,999, the full stack at roughly $108,500 to $110,000.
+The Vivaldi succeeded the Scarlatti at the top of the dCS range and came in four boxes: Transport, Upsampler, Master Clock and the DAC considered here. The DAC alone was priced at $34,999 to $35,999, the full stack at roughly $108,500 to $110,000. That was money for an owner whose amplifier and loudspeakers were already of the same class.
 
 Its conversion scheme, the Ring DAC, is dCS's own, and here it reached its third generation. Incoming audio is oversampled, digitally filtered and re-encoded as five bits of noise-shaped data, which the Mapper distributes across the array. The latch outputs drive balanced currents through the resistors, and a balanced mixing amplifier and filter stage combines them into the analogue signal. Many nearly equal elements share the load. Their differences, which might have emerged as distortion tied to the signal, are broken up before they can.
 
@@ -70,9 +70,9 @@ That figure is the maker's. Other changes have been measured independently of th
 
 At the top of the audioband, separation is 113dB against the original's 118dB at 20kHz. Not every number moved in the flattering direction, though a leak that small is unlikely to trouble anyone's stereo image.
 
-![A later version of the model, seen from the rear: balanced and unbalanced analogue outputs, AES, SPDIF and BNC digital inputs, USB, and an IEC mains inlet.](../../assets/photos/fade-dcs-vivaldi-dac-2.webp)
+![Rear of the silver dCS Vivaldi DAC, with analogue outputs at left, digital inputs in the middle and a mains inlet at right](../../assets/photos/cut-dcs-vivaldi-dac-2.webp)
 
-*A later version of the model, seen from the rear: balanced and unbalanced analogue outputs, AES, SPDIF and BNC digital inputs, USB, and an IEC mains inlet. Photo: audioexcellence.ca.*
+*The rear panel: analogue outputs at the left, then AES, SPDIF and word-clock sockets. Photo: Audio Excellence.*
 
 The rear panel assumes an owner with a good many sources. Four AES/EBU inputs can be used in dual pairs for PCM up to 384kHz and for DSD encrypted by dCS. Three SPDIF inputs, two on RCA and one on BNC, are joined by a Toslink, an SDIF-2 and an asynchronous USB port that accepts PCM to 24/384 and DSD over PCM. A variable digital volume control allows the DAC to drive a power amplifier directly. The heaviest load dCS permits is 600 ohms, and it recommends 10k to 100k ohms.
 
@@ -94,19 +94,19 @@ One owner ran a Vivaldi in a Naim 552/500 system before moving away from Naim, a
 
 The harder comparison is within the family. One owner heard the Vivaldi DAC, clock and upsampler as a clear step up from the Rossini and clock in weight, soundstage size and resolution, but guessed that the gap from Moon to Rossini was the greater one. That comparison also changes the number of boxes, so the Upsampler's share of the credit cannot be separated from the DAC's. Another owner found the Vivaldi slightly more dynamic, on a considerably higher-end system, and suspected that a lesser one might not expose the difference.
 
-Then the charge against. One listener, JDMIII, found the dCS too analytical and too harsh in his system, and preferred both Wadax units to the Rossini and the Vivaldi. Another heard even the top dCS as a little artificial. Ron Resnick puts the Vivaldi in the "accuracy camp" and prefers the Varese, Wadax or MSB for what he calls "musical character". That is not a measurement, but it is a report of something, and it should not be waved away. A converter can be very linear and still present an instrument in a way that a given listener, with given speakers, does not wish to live with.
+Then the charge against. One listener found the dCS too analytical and too harsh at home, and preferred both Wadax units to the Rossini and the Vivaldi. Another heard even the top dCS as a little artificial. A third, on What's Best Forum, puts the Vivaldi in the "accuracy camp" and prefers the Varèse, Wadax or MSB for "musical character". That is not a measurement, but it is a report of something, and it should not be waved away. A converter can be very linear and still present an instrument in a way that a given listener, with given speakers, does not wish to live with.
 
 Others hear the opposite. One listener describes dCS as very natural and neutral, with no need of room tweaking; another holds that loudspeakers are the real difficulty in a room. When a dealer set a Wadax Studio against a Rossini APEX, all five listeners preferred the dCS. The Vivaldi was not in that contest, so it settles nothing here, except that the preference does not run one way.
 
-On APEX itself, an owner named Rene reported more blackness, sharper focus and sturdier, more stable placement of instruments. If a stiffer reference supply and a more symmetrical summing stage do their work, this is roughly where one would expect to hear it: in the quiet between notes, and in images that hold their position. It remains one owner's account of one upgrade.
+On APEX itself, one owner reported more blackness, sharper focus and sturdier, more stable placement of instruments. If a stiffer reference supply and a more symmetrical summing stage do their work, this is roughly where one would expect to hear it: in the quiet between notes, and in images that hold their position. It remains one owner's account of one upgrade.
 
 ## Who Should Not Buy It
 
-![A later version of the model, with front display, five buttons and round knob, and XLR, BNC and USB connectors at the rear.](../../assets/photos/fade-dcs-vivaldi-dac-3.webp)
+![The four dCS Vivaldi boxes stacked in red light](../../assets/photos/fade-dcs-vivaldi-dac-3.webp)
 
-*A later version of the model, with front display, five buttons and round knob, and XLR, BNC and USB connectors at the rear. Photo: dCS.*
+*The full stack of four, with the DAC second from the top. Photo: Stereophile.*
 
-Anyone who shares Mr Resnick's priorities should hear the Wadax and MSB alternatives first, along with the Varese, which has been described as essentially two Vivaldi DACs in mono mode with twice the sampling range. The Esoteric Grandioso N1, MSB Cascade and Palisade, T+A SDX 3100 HV and an Ideon stack have also been put forward at this level.
+Anyone who shares those priorities should hear the Wadax and MSB alternatives first, along with the Varèse, which has been described as essentially two Vivaldi DACs in mono mode with twice the sampling range. The Esoteric Grandioso N1, MSB Cascade and Palisade, T+A SDX 3100 HV and an Ideon stack have also been put forward at this level.
 
 If the rest of the system is modest, hesitate. What separates this DAC from the Rossini may not survive the amplifier and loudspeakers that follow it.
 
@@ -114,7 +114,7 @@ Patience is a requirement too. Settling on filter and Upsampler options can take
 
 Domestic matters count for more than the price might suggest. The small buttons and their labels have no backlight, which makes them awkward in a dim room, and the remote is no better lit. The four boxes together weigh about 148lb, and one enthusiast has warned that moving to the stack means redoing the entire rack.
 
-On the used market, establish whether the unit is an APEX before discussing money. One forum contributor advises buying nothing else, and calls the change substantial enough that he would not want to go back.
+On the used market, establish whether the unit is an APEX before discussing money. One forum contributor advises buying nothing else, and calls the change too substantial to go back on.
 
 Some will object to the company and not the circuit. The GoldenSound controversy, concerning dCS's conduct over the Bartók, has been given as a reason to stay away. Others note that dCS apologised and regard the matter as resolved. Buyers will weigh that for themselves.
 
