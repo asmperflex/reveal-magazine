@@ -23,8 +23,8 @@ pros: ["Tames the earlier model's bass hump", "Ports can be tuned to the room"]
 cons: ["Bass still needs care in placement", "A smaller sibling may offer most of it"]
 pull: "A large room that absorbs low frequencies generously may welcome the ports open."
 sources: [{"label": "Raidho: earlier products", "url": "https://www.raidho.dk/de/products-old/td6"}, {"label": "Raidho: the later TD6", "url": "https://www.raidho.dk/products/td6"}, {"label": "The Absolute Sound: Raidho D-5.1", "url": "https://www.theabsolutesound.com/articles/raidho-d-51/"}, {"label": "Stereophile: dealer events, Cambridge, Canada", "url": "https://www.stereophile.com/content/dealer-events-cambridge-canada-thursday?qt-related_posts=0#qt-related_posts"}, {"label": "Audiogon: used D-5.1 listing", "url": "https://www.audiogon.com/listings/lisa2cda-for-trade-raidho-acoustics-d5-1-loudspeakers-walnut-burl-full-range"}, {"label": "VnExpress (Vietnam): the D-5.1 shown in Hanoi", "url": "https://vnexpress.net/loa-cao-2-met-gia-5-7-ty-tai-ha-noi-3508340.html"}, {"label": "Abtec (New Zealand): Raidho D-5.1", "url": "https://www.abtec.co.nz/product/8852-RAIDHO-ACOUSTICS-D5-1"}]
-image: {"src": "../../assets/photos/fade-raidho-d-5-1-drivers.webp", "alt": "The Raidho D-5.1 in dark grey with burl sides, its drivers stacked in one vertical line", "fit": "cover", "tone": "graphite", "credit": "bestofhighend.com"}
-thumb: {"src": "../../assets/photos/fade-raidho-d-5-1-drivers.webp", "alt": "The Raidho D-5.1 in dark grey with burl sides, its drivers stacked in one vertical line", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-raidho-d-5-1-pair.webp", "alt": "A pair of Raidho D-5.1 loudspeakers in reddish-brown burl with black baffles", "fit": "contain", "tone": "studio", "credit": "audio-absolute.com"}
+thumb: {"src": "../../assets/photos/cut-raidho-d-5-1-pair.webp", "alt": "A pair of Raidho D-5.1 loudspeakers in reddish-brown burl with black baffles", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -86,9 +86,9 @@ Even the location of the ports is reported differently from one dealer to the ne
 
 The physical facts are blunt. The D-5.1 weighs 165 kg. It stands 1,950 mm tall, 250 mm wide and 680 mm deep, growing to 2,085 mm in height and 815 mm in depth once feet and spikes are counted. The Brazilian listing offers 2,010 by 250 by 670 mm. By any of these accounts it is a narrow object, taller than most of the people who will own it, to be positioned with care and then, preferably, left alone.
 
-![A pair of D-5.1 loudspeakers in reddish-brown burl with black baffles](../../assets/photos/cut-raidho-d-5-1-pair.webp)
+![The drivers of a D-5.1 stacked in one vertical line in a dark grey baffle](../../assets/photos/fade-raidho-d-5-1-drivers.webp)
 
-*The D-5.1 in burl veneer, the dearer of the finishes. Photo: audio-absolute.com.*
+*The line of drivers in a dark grey baffle. The burl veneer shown at the top of the page is the dearer finish. Photo: bestofhighend.com.*
 
 The prices carry their own variant readings. *The Absolute Sound* gives $225,000 in black and $250,000 in walnut burl. Dealer listings show $236,000, with a walnut premium of $29,500 against the magazine's $25,000. Whichever column one consults, the choice of veneer costs nearly as much as the upgrade from a D-5.
 

@@ -22,8 +22,8 @@ pros: ["Coherent and full in scale", "Loyal, long-term owners"]
 cons: ["Needs an amplifier with current to spare", "Bass-heavy when setup is wrong"]
 pull: "The amplifier did not earn the Sovereign's reputation; it controls access to it."
 sources: [{"label": "diyAudio: a newcomer from Taipei with Duntechs", "url": "https://www.diyaudio.com/community/threads/newby-from-taipei-city-taiwan.425474/"}, {"label": "Audiogon: Duntech Sovereign 2001 listing", "url": "https://www.audiogon.com/listings/lis9e19h-duntech-sovereign-2001-full-range"}, {"label": "AudioKarma: loudspeakers in American Psycho", "url": "https://audiokarma.org/forums/threads/kefs-in-the-film-american-psycho.176088/#post-2014176"}, {"label": "Electronics Australia, January 1993: Sovereign review", "url": "https://archive.org/stream/EA1993/EA%201993-01%20January_djvu.txt"}, {"label": "TMR Audio: Duntech to Dunlavy, a Colorado connection", "url": "https://tmraudio.com/blogs/the-gearhead/duntech-to-dunlavy-legend-with-a-colorado-connection#chat"}, {"label": "High End News: Duntech Sovereign review", "url": "https://highendnews.info/reviews/DuntechSovereign-eng.htm"}]
-image: {"src": "../../assets/photos/fade-duntech-sovereign-pair.webp", "alt": "A pair of Duntech Sovereigns in light wood veneer seen from above, with blue felt round the drivers", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-duntech-sovereign-pair.webp", "alt": "A pair of Duntech Sovereigns in light wood veneer seen from above, with blue felt round the drivers", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-duntech-sovereign-pair.webp", "alt": "A pair of Duntech Sovereigns in light wood veneer seen from above, with blue felt round the drivers", "fit": "contain", "tone": "studio", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/cut-duntech-sovereign-pair.webp", "alt": "A pair of Duntech Sovereigns in light wood veneer seen from above, with blue felt round the drivers", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 

@@ -23,8 +23,8 @@ pros: ["Two outputs, valve and solid state", "Relaxed, detailed midrange"]
 cons: ["Rare on the used market", "Solid-state output needs a volume control or preamplifier"]
 pull: "A player may supply pitch and rhythm perfectly well while giving rather less of either."
 sources: [{"label": "Audiogon: Granite Audio Model 657 tube CD player", "url": "https://forum.audiogon.com/posts/196440"}, {"label": "Audio Asylum: owner review, May 2002", "url": "https://www.audioasylum.com/reviews/CD-Player-Recorder/Granite-Audio/657-Tube-CD-Player/digital/44685.html"}, {"label": "Audio Asylum: owner review, June 2002", "url": "https://www.audioasylum.com/reviews/CD-Player-Recorder/Granite-Audio/657-Tube-CD-Player/digital/45687.html"}, {"label": "Audiogon: used Granite 657 listing", "url": "https://www.audiogon.com/listings/granite-audio-657-cdp"}, {"label": "Audiogon: review of the Granite 650", "url": "https://forum.audiogon.com/discussions/review-granite-audio-650-cd-player"}]
-image: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative interlude, not a likeness of the Model 657", "fit": "cover", "tone": "graphite", "credit": "maker"}
-thumb: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative interlude, not a likeness of the Model 657", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative background. No photo of the Model 657 was available.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
+thumb: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative background. No photo of the Model 657 was available.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 

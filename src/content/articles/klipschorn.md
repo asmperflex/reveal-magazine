@@ -23,8 +23,8 @@ pros: ["Enormous scale from very little power", "In continuous development since
 cons: ["Needs two good corners", "Shouty with the wrong amplifier"]
 pull: "Bass makes this expensive in space."
 sources: [{"label": "Klipsch: the 80th Anniversary Klipschorn", "url": "https://next.klipsch.com/au/news/80-years-of-legendary-sound-klipsch-unlocks-the-vault-to-release-limited-edition-two-way-klipschorn/"}, {"label": "Klipsch: the new Klipschorn and La Scala", "url": "https://www.klipsch.com/intl/news/klipsch-unveils-next-gen-klipschorn-la-scala-with-enhanced-design-engineering-stunning-new-finish-hand-assembled-in-hope-ar-learn-more"}, {"label": "Klipsch: 80 years at Audio Advice Live", "url": "https://next.klipsch.com/au/news/klipsch-showcases-80-years-of-legendary-american-sound-at-audio-advice-live/"}, {"label": "Stereophile: Klipschorn AK6", "url": "https://www.stereophile.com/content/klipsch-klipschorn-ak6-loudspeaker"}, {"label": "The Absolute Sound: the 12 most significant loudspeakers", "url": "https://www.theabsolutesound.com/articles/the-12-most-significant-loudspeakers-of-all-time/"}, {"label": "Hi-Fi News: Klipschorn AK6", "url": "https://www.hifinews.com/content/klipsch-klipschorn-ak6-loudspeaker-cornerstone"}, {"label": "AudioKarma: are these Klipschorns?", "url": "https://audiokarma.org/forums/threads/are-these-klipschorns.610358/#post-8057964"}, {"label": "Audio Engineering Society paper on the Jubilee (PDF)", "url": "https://www.audiosciencereview.com/forum/index.php?attachments/aes-jubilee-pdf.32576/"}, {"label": "diyAudio: Klipsch K-horn", "url": "https://www.diyaudio.com/community/threads/klipsch-k-horn.161653/#post-2098074"}, {"label": "Audiogon: used Klipschorns, what to look for", "url": "https://forum.audiogon.com/discussions/used-klipschorns-what-to-look-for"}, {"label": "Klipsch Canada: Klipschorn AK7", "url": "https://www.klipsch.ca/products/klipschhorn-ak7"}, {"label": "Klipsch: 2018 data sheet (PDF)", "url": "https://klipsch-mexico.com/wp-content/uploads/2022/02/Klipschorn-2018-Spec-Sheet-v02.en_.es-1.pdf"}, {"label": "Henley Audio (UK): Klipschorn AK7", "url": "https://www.henleyaudio.co.uk/brands/klipsch/products/klipschorn-ak7-floorstanding-speakers/"}]
-image: {"src": "../../assets/photos/fade-klipschorn-room.webp", "alt": "A Klipschorn in reddish wood in the corner of a dark, stone-walled room", "fit": "cover", "tone": "graphite", "credit": "Klipsch"}
-thumb: {"src": "../../assets/photos/fade-klipschorn-room.webp", "alt": "A Klipschorn in reddish wood in the corner of a dark, stone-walled room", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-klipschorn-anniversary.webp", "alt": "Two 80th Anniversary Klipschorns, a limited two-way edition, on either side of a long wooden sideboard", "fit": "cover", "tone": "graphite", "credit": "Klipsch"}
+thumb: {"src": "../../assets/photos/fade-klipschorn-anniversary.webp", "alt": "Two 80th Anniversary Klipschorns, a limited two-way edition, on either side of a long wooden sideboard", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -82,9 +82,9 @@ The crossover, priced at $3,499, is a digital processor derived from Klipsch's J
 
 The founder would have recognised the impulse, having taken an early interest in active networks. In 2026 the company followed it back to his original concept. The 80th Anniversary Limited Edition is a two-way Klipschorn: the K-33-E woofer in its folded horn below, and above it a K-5-K horn with a 2-inch throat, driven by a 4-inch compression driver that shares the Jubilee's motor structure. An external active DSP crossover is included. With one large driver taking the whole upper range, the handover to a separate tweeter at 4.5 kHz is gone, and with it one of the seams that owners have spent decades trying to smooth.
 
-![Two 80th Anniversary Klipschorns with brass inlay on either side of a long wooden sideboard](../../assets/photos/fade-klipschorn-anniversary.webp)
+![A Klipschorn in reddish wood in the corner of a dark, stone-walled room](../../assets/photos/fade-klipschorn-room.webp)
 
-*The two-way 80th Anniversary edition, with its horn standing free on top. Photo: Klipsch.*
+*The regular three-way Klipschorn in its corner. The pair at the top of the page is the two-way Anniversary edition, with its horn standing free. Photo: Klipsch.*
 
 The dress is ceremonial, with Tigerwood veneer, brass inlay and a sandcast aluminium horn. The price is $24,998 per pair, and Klipsch will build 280 pairs for the entire world.
 
