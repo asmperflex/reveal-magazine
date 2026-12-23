@@ -10,19 +10,19 @@ tier: "high"
 category: "digital"
 product: "Aurender W20SE"
 dek: "Batteries feed the audio circuits while two transformers do the heavy work. A server built to keep the mains at a distance."
-summary: "The walls are machined aluminium. The mains is not admitted to the audio quarters."
+summary: "A $22,000 music server that runs its audio circuits on batteries and its network through two transformers. It has no converter and no Roon, and what it does for your system depends on the DAC you own."
 date: "2026-11-27"
 updated: "2026-12-23"
 readMinutes: 9
 price: "$22,000 / £22,900, at review"
 priceUsd: 22000
 type: "Network Streamer"
-pros: ["Audio circuits run from batteries, isolated from the mains", "Praised for clarity and control of the bass", "Clocking from the MC20 improved it further, one owner reports"]
-cons: ["Some converters prefer one connection to another", "One owner found a disc transport more detailed and richer in tone"]
+pros: ["Audio circuits run from batteries, isolated from the mains", "Bass control and refined treble praised by The Absolute Sound", "AES and S/PDIF outputs can upsample; USB is left untouched"]
+cons: ["Not Roon Ready, and no analogue outputs", "The headline upsampling never reaches the USB output", "One owner found a disc transport more detailed and richer in tone"]
 pull: "That smoothness may be a virtue with a bright DAC and bright speakers."
-sources: [{"label": "ask.aurender.com: W20SE Quick Start Guide", "url": "https://ask.aurender.com/hc/en-us/articles/25260376427159-W20SE-Quick-Start-Guide"}, {"label": "The Absolute Sound: aurender w20se music server", "url": "https://www.theabsolutesound.com/articles/aurender-w20se-music-server/"}, {"label": "Hi-Fi News: aurender w20se network audio library", "url": "https://hifinews.com/content/aurender-w20se-network-audio-library?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page&qt-related_posts=2#qt-related_posts"}, {"label": "Hi-Fi News: aurender w20se network audio library lab report", "url": "https://hifinews.com/content/aurender-w20se-network-audio-library-lab-report"}, {"label": "What's Best Forum: grimm mu1 or aurender w20se", "url": "https://www.whatsbestforum.com/threads/grimm-mu1-or-aurender-w20se.42659/#post-1143433"}, {"label": "Audiogon: aurender w20se media servers", "url": "https://www.audiogon.com/listings/lisbfh9a-aurender-w20se-media-servers"}, {"label": "Audiogon: streamers and their fuses", "url": "https://forum.audiogon.com/discussions/streamers-and-their-fuses/by_member?username=1971gto455ho"}, {"label": "What's Best Forum: denafrips terminator plus 15th with aurender w20se", "url": "https://www.whatsbestforum.com/threads/denafrips-terminator-plus-15th-with-aurender-w20se.42402/#post-1129569"}, {"label": "aurender.su", "url": "https://aurender.su/w20se/"}, {"label": "aurender.jp: w20 special edition", "url": "https://aurender.jp/products/w20-special-edition/"}]
-image: {"src": "../../assets/photos/fade-aurender-w20se-1.webp", "alt": "The street entrance: a silver façade with two amber source level meters, a blue-lit power button, four buttons on the right and a black finned heatsink on the left.", "fit": "cover", "tone": "graphite", "credit": "choiceaudio.com"}
-thumb: {"src": "../../assets/photos/fade-aurender-w20se-1.webp", "alt": "The street entrance: a silver façade with two amber source level meters, a blue-lit power button, four buttons on the right and a black finned heatsink on the left.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "ask.aurender.com: W20SE Quick Start Guide", "url": "https://ask.aurender.com/hc/en-us/articles/25260376427159-W20SE-Quick-Start-Guide"}, {"label": "The Absolute Sound: W20SE review", "url": "https://www.theabsolutesound.com/articles/aurender-w20se-music-server/"}, {"label": "Hi-Fi News: W20SE review", "url": "https://hifinews.com/content/aurender-w20se-network-audio-library"}, {"label": "Hi-Fi News: W20SE lab report", "url": "https://hifinews.com/content/aurender-w20se-network-audio-library-lab-report"}, {"label": "What’s Best Forum: Grimm MU1 or Aurender W20SE?", "url": "https://www.whatsbestforum.com/threads/grimm-mu1-or-aurender-w20se.42659/#post-1143433"}, {"label": "Audiogon: listing for a used W20SE", "url": "https://www.audiogon.com/listings/lisbfh9a-aurender-w20se-media-servers"}, {"label": "Audiogon: streamers and their fuses", "url": "https://forum.audiogon.com/discussions/streamers-and-their-fuses"}, {"label": "What’s Best Forum: Denafrips Terminator Plus with the W20SE", "url": "https://www.whatsbestforum.com/threads/denafrips-terminator-plus-15th-with-aurender-w20se.42402/#post-1129569"}, {"label": "Aurender (Russia): W20SE", "url": "https://aurender.su/w20se/"}, {"label": "Aurender (Japan): W20 Special Edition", "url": "https://aurender.jp/products/w20-special-edition/"}]
+image: {"src": "../../assets/photos/cut-aurender-w20se-front.webp", "alt": "The Aurender W20SE in silver: two amber level meters behind black glass, a blue-lit power button and black cooling fins down the side", "fit": "contain", "tone": "studio", "credit": "choiceaudio.com"}
+thumb: {"src": "../../assets/photos/cut-aurender-w20se-front.webp", "alt": "The Aurender W20SE in silver: two amber level meters behind black glass, a blue-lit power button and black cooling fins down the side", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -36,15 +36,11 @@ Begin with the power, since Aurender evidently did. The audio circuits run from 
 
 Not everything inside lives on batteries. The processor, the storage and the other non-audio sections draw from a linear power supply, newly designed for this model, where the original W20 used a switching supply. So the headline needs a small qualification: the W20SE still has a mains inlet and still very much wants it used. What the design controls is which residents may deal with the wall socket directly.
 
-The processor is a dual-core AMD part rated at 18W, attended by 4GB of RAM. These are modest figures, but Aurender built the machine for audio from the ground up, with no repurposed computer architecture, and a music transport has little use for the muscle one buys to render video or lose at chess. Official consumption is 35W in play, 70W at peak and 2.5W in standby. The *Hi-Fi News* laboratory measured 22W in play and 2W in standby, which is a pleasant direction in which to be wrong.
+Published accounts of the processor differ: one listing gives a dual-core AMD part with 4GB of RAM, *Hi-Fi News* describes an Intel quad-core board. Either is modest, but Aurender built the machine for audio from the ground up, with no repurposed computer architecture, and a music transport has little use for the muscle one buys to render video or lose at chess. Official consumption is 35W in play, 70W at peak and 2.5W in standby. The *Hi-Fi News* laboratory measured 22W in play and 2W in standby, which is a pleasant direction in which to be wrong.
 
 Storage amounts to 4TB of solid-state memory as standard, with 8TB or 16TB available, plus a separate 1TB solid-state cache. Both live in the machined aluminium vault, there for quieter operation. The USB output, a USB Audio Class 2.0 affair, occupies a plug-in module of its own, again for the sake of isolation. One begins to see the household rule: each potential source of trouble gets its own room, and the door is kept shut.
 
 The whole establishment measures 430 by 127 by 370mm and weighs 21kg, or about 46.5lb. It is not a thing one moves on a whim.
-
-![The service entrance, with numbered callouts: mains inlet and switch, XLR and BNC sockets, USB ports and Ethernet, flanked by heatsink fins.](../../assets/photos/fade-aurender-w20se-2.webp)
-
-*The service entrance, with numbered callouts: mains inlet and switch, XLR and BNC sockets, USB ports and Ethernet, flanked by heatsink fins. Photo: Aurender.*
 
 <!-- cut -->
 
@@ -52,7 +48,7 @@ The whole establishment measures 430 by 127 by 370mm and weighs 21kg, or about 4
 
 Every grand house keeps a clock in the hall, and this one is kept warm. An oven-controlled crystal oscillator governs the dual-wire AES/EBU, the coaxial outputs on both RCA and BNC, and the TosLink. An all-digital phase-locked loop, implemented in an FPGA, is there to keep jitter down.
 
-The same preference for hardware over software applies to signal processing. PCM can be upsampled to 176.4 or 192kHz, or to 352.8 or 384kHz over dual-wire AES, and DSD can be converted to PCM at 88.2, 176.4 or 352.8kHz. The FPGA does this work, and does it only for the AES and S/PDIF outputs. USB remains bit-perfect and leaves the data as it found it. The Absolute Sound calls MQA Core decoding standard; Aurender's Japanese page offers it as an option and its Russian page calls it an upgrade.
+The same preference for hardware over software applies to signal processing. PCM can be upsampled to 176.4 or 192kHz, or to 352.8 or 384kHz over dual-wire AES, and DSD can be converted to PCM at 88.2, 176.4 or 352.8kHz. The FPGA does this work, and does it only for the AES and S/PDIF outputs. USB remains bit-perfect and leaves the data as it found it. *The Absolute Sound* calls MQA Core decoding standard; Aurender's Japanese page offers it as an option and its Russian page calls it an upgrade.
 
 The distinction matters when choosing a door. Over USB, the W20SE accepts that your DAC has its own ideas about filtering and declines to argue. Aurender's Japanese specification quotes up to 32-bit/768kHz and native DSD512 there, while a US dealer listing stops at 384kHz, with DSD256 native and DSD128 by DoP. It would be prudent to confirm which applies before building a library, or an argument, around the larger number. Single-wire AES and S/PDIF carry PCM to 192kHz and DSD64 by DoP; dual-wire AES doubles both, to 384kHz and DSD128.
 
@@ -74,11 +70,11 @@ The Jay's Audio CDT3-MK3 has served as the visiting barrister for the prosecutio
 
 Even the tonal character refuses to stay put. One owner heard the W20SE as centred on the midrange in one system and weighted towards the upper frequencies in another. A digital transport hands its bits and its timing to a DAC that then has the casting vote, and the cable, the chosen output and the upsampling setting can all change between houses. Anyone buying on the strength of another person's adjectives is buying that person's sitting room as well.
 
-Against its own predecessor the picture is more settled. Compared with the original W20, the SE is reported to be smoother and more analogue-like, with greater dimensionality, treble that sits better with the rest of the range, and freedom from sibilance. PCM upsampling is considered the most important of the improvements. That places much of the credit on the FPGA and, by extension, on the AES and S/PDIF outputs, since USB never sees the upsampler. The linear supply replacing the old switcher is a sensible further suspect, though the reports do not isolate its contribution. A W20 owner contemplating the move with a USB-only DAC should therefore listen first, as the headline improvement would be leaving by a door that system does not use.
+Against its own predecessor the picture is more settled. Robert Harley of *The Absolute Sound*, comparing it with the original W20, found the SE smoother, with a more refined treble, less sibilance, a larger stage and better defined bass. He called PCM upsampling the most important of the improvements. That places much of the credit on the FPGA and, by extension, on the AES and S/PDIF outputs, since USB never sees the upsampler. The linear supply replacing the old switcher is a sensible further suspect, though the reports do not isolate its contribution. A W20 owner contemplating the move with a USB-only DAC should therefore listen first, as the headline improvement would be leaving by a door that system does not use.
 
-![Another view round the back: IEC inlet and power switch, XLR, optical, coaxial, word clock, LAN and USB, with black fins on both flanks.](../../assets/photos/fade-aurender-w20se-3.webp)
+![The back of a silver W20SE: mains inlet, isolated USB audio socket, two XLR outputs, optical and coaxial outputs, word clock input and network port between black fins](../../assets/photos/cut-aurender-w20se-back.webp)
 
-*Another view round the back: IEC inlet and power switch, XLR, optical, coaxial, word clock, LAN and USB, with black fins on both flanks. Photo: aurenderamerica.com.*
+*The service entrance. The two XLRs carry dual-wire AES; the network socket at lower right is the one marked as doubly isolated. Photo: aurenderamerica.com.*
 
 ## The Neighbours
 

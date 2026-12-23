@@ -19,8 +19,8 @@ pros: ["Efficient enough for small vintage amplifiers, by one owner's comparison
 cons: ["The treble strikes some owners as less than smooth or extended", "Fifty-year-old crossover capacitors need checking", "A 4-ohm load, with no published curve"]
 pull: "Harshness is precisely what EMI set out to avoid."
 sources: [{"label": "AudioKarma: EMI DLS529X", "url": "https://audiokarma.org/forums/threads/emi-dls529x.170513/"}, {"label": "AudioKarma: Jensen TF-3 speakers", "url": "https://audiokarma.org/forums/threads/beautiful-vintage-jensen-tf-3-speakers.380255/#post-4796864"}, {"label": "Classic Speaker Pages: AR-5 restoration", "url": "https://community.classicspeakerpages.net/topic/16100-restore-early-ish-ar-5-pair/#elShareItem_1321921207_menu"}, {"label": "Kodo Alma (Japan): EMI DLS-529 in detail", "url": "http://kodo-alma.blogspot.com/2011/12/emi-dls-529.html?m=1"}, {"label": "diyAudio: DLS529 drivers and crossover", "url": "https://www.diyaudio.com/community/threads/e-m-i-dls529-two-way-4ohm-drivers-are-the-emi-319.256418"}]
-image: {"src": "../../assets/photos/fade-emi-dls-529x-1.webp", "alt": "An ornament for a loudspeaker best known behind its mesh.", "fit": "cover", "tone": "graphite", "credit": "maker"}
-thumb: {"src": "../../assets/photos/fade-emi-dls-529x-1.webp", "alt": "An ornament for a loudspeaker best known behind its mesh.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-emi-dls-529x-side.webp", "alt": "An EMI DLS-529 in dark walnut seen from the corner, with a woven metal mesh recessed in its front", "fit": "contain", "tone": "studio", "credit": "Kodo Alma (Japan)"}
+thumb: {"src": "../../assets/photos/cut-emi-dls-529x-side.webp", "alt": "An EMI DLS-529 in dark walnut seen from the corner, with a woven metal mesh recessed in its front", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -49,6 +49,10 @@ The impedance is given as 4 ohms, and this deserves attention alongside the effi
 ## A Chamber Woven in Wire
 
 The front of the DLS-529X carries a fine woven metal mesh with a transmission of under 40 per cent. By the ordinary logic of loudspeaker design, this looks like an obstruction. A grille is usually expected to protect the drivers and otherwise stay out of the way. Here, most of the screen is closed.
+
+![The front of an EMI DLS-529: a walnut frame around a woven metal mesh, the drivers just visible behind it](../../assets/photos/cut-emi-dls-529x-front.webp)
+
+*The mesh from the front. In this light the drivers just show behind it. Photo: Kodo Alma (Japan).*
 
 EMI intended it so. The mesh was engineered to form an acoustic chamber in front of the drivers and to act as an acoustic lens. A partly closed screen placed close to a radiating surface can present a resistive boundary, so that the air between cone and wire becomes part of the load against which the cone works. The drivers were evidently meant to be heard through that loading, with their behaviour shaped by it.
 
