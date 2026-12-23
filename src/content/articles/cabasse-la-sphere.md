@@ -20,8 +20,8 @@ pros: ["All four drivers share one axis", "Each unit calibrated in an anechoic c
 cons: ["Tweeter level measured low", "Slightly dark, and very expensive"]
 pull: "Sharing an axis is only half the job, because four diaphragms mounted in this way do not naturally share a starting line."
 sources: [{"label": "Cabasse: company brochure (PDF)", "url": "http://www.cabasse.com/documents/cabasse_us.pdf"}, {"label": "Cabasse: High End Munich 2025 press release (PDF)", "url": "https://www.cabasse.com/wp-content/uploads/2025/05/CP-CABASSE-HIGH-END-MUNICH-FR.pdf"}, {"label": "Stereophile: La Sphère measurements", "url": "https://www.stereophile.com/content/cabasse-la-sph%c3%a8re-powered-loudspeaker-measurements"}, {"label": "Stereophile: La Sphère, manufacturer's comment", "url": "https://www.stereophile.com/content/cabasse-la-sph232re-powered-loudspeaker-manufacturers-comment"}, {"label": "Stereophile: La Sphère, associated equipment", "url": "https://stereophile.com/content/cabasse-la-sph%C3%A8re-powered-loudspeaker-associated-equipment"}, {"label": "Aktives Hören (Germany): coaxial and point-source speakers", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=251594&hilit=ripol"}, {"label": "Audiogon: unusual speakers that sound good", "url": "https://forum.audiogon.com/discussions/the-most-unique-style-speakers-that-sound-good/"}, {"label": "Analog Forum (Germany): reference loudspeakers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/64504-lautsprecher-referenz/&pageNo=25"}, {"label": "The Art of Sound: La Sphère", "url": "https://theartofsound.net/forum/printthread.php?t=5786&pp=10"}, {"label": "LowBeats: La Sphère EVO", "url": "https://www.lowbeats.de/en/cabasse-la-sphere-evo-klangkugel-setzt-erneut-massstaebe/"}, {"label": "Stereo (Germany): La Sphère EVO", "url": "https://www.stereo.de/news/cabasse-la-sphere-evo-4-wege-aktiv-system/"}, {"label": "Stereophile: La Sphère review, 2008", "url": "https://www.stereophile.com/content/cabasse-la-sph%C3%A8re-powered-loudspeaker"}]
-image: {"src": "../../assets/photos/fade-cabasse-la-sphere-evo-chamber.webp", "alt": "The later La Sphère EVO in an anechoic chamber: matte black sphere, textured grille and central circular driver, poised on a chrome wire stand.", "fit": "cover", "tone": "graphite", "credit": "lowbeats.de"}
-thumb: {"src": "../../assets/photos/fade-cabasse-la-sphere-evo-chamber.webp", "alt": "The later La Sphère EVO in an anechoic chamber: matte black sphere, textured grille and central circular driver, poised on a chrome wire stand.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-cabasse-la-sphere-original.webp", "alt": "The original La Sphère in silver, whole on its twisted stand and close up, with slots round the edge for the 22-inch woofer", "fit": "cover", "tone": "graphite", "credit": "Cabasse, via Stereophile"}
+thumb: {"src": "../../assets/photos/fade-cabasse-la-sphere-original.webp", "alt": "The original La Sphère in silver, whole on its twisted stand and close up, with slots round the edge for the 22-inch woofer", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -39,10 +39,6 @@ The sphere also houses a 55 cm woofer, or 22 inches in the old money, in a seale
 
 Underneath is a stand designed with Sylvain Dubuisson: die-cast aluminium, a loaded composite base plate, and absorbers that layer aluminium with elastomer. Its unglamorous duty is to hold the sphere still and to discourage its vibrations from becoming acquainted with the floor. One Audiogon member has described La Sphère as the only stand-mount speaker able to keep up with giant floorstanders. It is classed as a floorstander itself. The remark is nevertheless a fair account of the silhouette, and of the 22 inches concealed within it.
 
-![The original La Sphère in silver: the slots around the edge let the 22-inch woofer speak, and the three smaller drivers sit at the centre](../../assets/photos/fade-cabasse-la-sphere-original.webp)
-
-*The original La Sphère in silver: the slots around the edge let the 22-inch woofer speak, and the three smaller drivers sit at the centre. Photo: Cabasse, via Stereophile.*
-
 <!-- cut -->
 
 ## Four Drivers, One Address
@@ -55,9 +51,9 @@ Sharing an axis is only half the job, because four diaphragms mounted in this wa
 
 Digital does it with a short pause for thought. Latency is about 10 milliseconds, equivalent to moving the speakers back some 9 feet, and has been judged small enough not to trouble a film soundtrack. The processor also converts incoming analogue signals at 24 bits and 48 kHz, a rate the designer chose for conversion precision. The price of that choice is a steep roll-off above 22 kHz. A tweeter claimed linear to 25 kHz is thus fed by a converter that closes the door a little early. Those who buy loudspeakers by the last kilohertz may wish to take this up with their younger selves.
 
-![The later La Sphère EVO on its twisted chrome stand, beside a television showing a Dolby Atmos menu](../../assets/photos/fade-cabasse-la-sphere-2.webp)
+![The later La Sphère EVO in an anechoic chamber: a matte black sphere on a chrome wire stand](../../assets/photos/fade-cabasse-la-sphere-evo-chamber.webp)
 
-*The later La Sphère EVO on its twisted chrome stand, beside a television showing a Dolby Atmos menu. Photo: lowbeats.de.*
+*The later La Sphère EVO under test in an anechoic chamber. Photo: lowbeats.de.*
 
 Next, the amplifiers. Each speaker needs four. Cabasse supplies digital models of 300 and 1000 watts, with 1000 watts assigned to the woofer, and a complete set of eight totals 5200 watts. Because the system is active, the usual sums about sensitivity and impedance do not arise. Nobody is expecting your favourite single-ended triode.
 

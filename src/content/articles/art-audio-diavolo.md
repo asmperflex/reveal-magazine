@@ -72,10 +72,6 @@ Set against the Audio Note Meishu, a 300B integrated, the Diavolo was found by o
 
 A 1999 comparison with the Wavelength Cardinal XS gave the Diavolo the advantage in power, dynamics and bass, and gave the Cardinal the finesse. The writer placed both toward the analytical side of the SET family.
 
-![Not the Diavolo: a black control unit with a perforated cover and a row of knobs, photographed with a power amplifier's valves behind it](../../assets/photos/fade-art-audio-diavolo-2.webp)
-
-*Not the Diavolo: a black control unit with a perforated cover and a row of knobs, photographed with a power amplifier's valves behind it. Photo: 6moons.com.*
-
 Within Art Audio's own range, the Symphony II is described as sweeter, more intimate and more concerned with the treble. The Diavolo is more neutral, more powerful and reaches lower, although one reviewer heard it as "slightly dry" beside its stablemate.
 
 Then the Carissa, built on the 845, moves the reference point. It is judged the more linear amplifier, with an enormous stage, and next to it the Diavolo sounds like a 300B in the familiar sense, lush through the middle. So an amplifier called neutral in one comparison is called typical of its valve in another. Both can be true. Neutrality is measured from wherever one is standing.

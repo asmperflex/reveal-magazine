@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Constellation Audio Altair II"
 dek: "An 84-pound preamplifier whose second version finally gained controls on the front."
-summary: "The Constellation Altair II is a two-box solid-state line stage with separate supplies for each channel, given as $78,000 by Stereophile. It suits owners of a large balanced system who want low noise and fine control. Reports disagree on which volume control is fitted, so ask before buying."
+summary: "The Constellation Altair II is a two-box solid-state line stage with separate supplies for each channel, given as $78,000 by Stereophile. It suits owners of a large balanced system who want low noise and fine control. The volume control uses optically controlled resistors, which need warming up."
 date: "2026-07-27"
 updated: "2026-12-23"
 readMinutes: 9
@@ -44,10 +44,6 @@ The remote is where the new civility stops short. It cannot call up a particular
 
 The back panel asks for a different kind of attention. In keeping with the dual-mono construction, it is laid out symmetrically, with left and right channels on opposite sides. The scheme is logical, orderly and contrary to the reflex of anyone accustomed to finding left and right paired beside each input number. The manual warns that cabling it in the conventional manner can produce incorrect connections. Label the leads before the chassis goes into its final position.
 
-![The same layout on a sister model, the Perseus phono stage, whose name is on the label: left and right at opposite ends, and a separate supply below with three cables](../../assets/photos/fade-constellation-audio-altair-ii-rear.webp)
-
-*The same layout on a sister model, the Perseus phono stage, whose name is on the label: left and right at opposite ends, and a separate supply below with three cables. Photo: audiohoanghai.com.*
-
 Two balanced and two single-ended outputs, plus recording outputs, complete a panel generous enough for an elaborate system. The cost of that generosity is legibility, and it is paid once, on installation day.
 
 <!-- cut -->
@@ -72,13 +68,13 @@ The published figures describe the intended result. Frequency response is 10 Hz 
 
 ## The Disputed Dial
 
-The volume knob is the part of the machine the hand knows best. What it commands is a matter of disagreement.
+The volume knob is the part of the machine the hand knows best. What it commands has been a matter of disagreement.
 
 Constellation's official brochures describe a control built from 48 optically controlled resistors, governed by a microprocessor, adjustable in increments of 0.1 dB and accompanied by a thermal tracking circuit. These are light-dependent resistors, or LDRs: elements whose resistance changes with the light falling on them. Their attraction is that level can be set without a wiper dragging across a track or a bank of mechanical contacts standing in the signal's way. Their difficulty is that they are analogue creatures, sensitive to temperature and time, which is why a tracking circuit and a processor are there to supervise them.
 
 A professional review of the Altair II tells a different story. It states that the original's LDR control took a long time to stabilise, and that the second version moved to a monolithic stepped attenuator under digital control. If so, the revision went deeper than its face, and the statement that the audio circuit was preserved needs an asterisk at its most conspicuous point. If the brochures are right, the touchscreen is a new instrument for operating the old mechanism.
 
-The two accounts cannot be reconciled from the outside. A prospective owner should ask which volume control is fitted to the particular unit, by serial number, and ask for the answer in writing.
+The maker has the better evidence. The current owner's manual for the Altair II still names light-dependent resistors as the volume control, and says that they reach their best only after warming up. That settles what is fitted, and it asks for a little patience with the first record of the evening.
 
 The question has practical weight. Official documentation says the LDR control needs eight hours of continuous operation to reach its best linearity, and can show a slight imbalance between left and right during the first 15 to 30 minutes. A singer meant to stand midway between the loudspeakers could, in that interval, lean a little to one side. Constellation recommends leaving the unit powered on, which one may regard as a charming ritual or as a tolerance that a flagship asks its owner to accommodate.
 

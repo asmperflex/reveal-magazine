@@ -14,13 +14,13 @@ summary: "A small black cone rated to carry 10,000 pounds and sold for about $60
 date: "2026-10-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $60 / set of three, US, figure quoted by users"
+price: "$60 / set of three, US, SoundStage!, late 1990s"
 priceUsd: 60
 type: "Isolation Cones"
 pros: ["Cheap to try and easy to take away again", "Rounded tip spares the shelf; 1/4\"-20 thread screws into speakers and amplifiers", "Firmer bass and sharper focus reported under several valve preamplifiers"]
 cons: ["Listeners disagree about its character, and some hear nothing", "Said to muddy a system that is already warm", "Its own resonance can become audible on a poor rack"]
 pull: "One owner reported that placement and direction both made a noticeable difference, and preferred points down."
-sources: [{"label": "AudioKarma: how to fix the cones under an amplifier", "url": "https://audiokarma.org/forums/threads/dumb-black-diamond-racing-question.290346/"}, {"label": "Audiogon: cones and pucks with a BAT valve amplifier", "url": "https://forum.audiogon.com/discussions/bdr-cones-pucks-with-bat-tube-amp"}, {"label": "Audiogon: listing for Mk3 and Mk4 cones", "url": "https://www.audiogon.com/listings/black-diamond-racing-cones-mk-3b-and-4"}, {"label": "What's Best Forum: a primer on isolating components from vibration", "url": "https://www.whatsbestforum.com/threads/a-primer-on-isolating-audio-components-from-vibration.42102/page-6#post-1120650"}, {"label": "HiFi Club (Korea): product page", "url": "https://www.hificlub.co.kr/shop-products?bmode=view&idx=170471959"}, {"label": "HiFi4All (Denmark): forum thread", "url": "https://www.hifi4all.dk/forum/forum_posts.asp?TID=68626&PN=20&TPN=2"}]
+sources: [{"label": "AudioKarma: how to fix the cones under an amplifier", "url": "https://audiokarma.org/forums/threads/dumb-black-diamond-racing-question.290346/"}, {"label": "Audiogon: cones and pucks with a BAT valve amplifier", "url": "https://forum.audiogon.com/discussions/bdr-cones-pucks-with-bat-tube-amp"}, {"label": "Audiogon: listing for Mk3 and Mk4 cones", "url": "https://www.audiogon.com/listings/black-diamond-racing-cones-mk-3b-and-4"}, {"label": "What's Best Forum: a primer on isolating components from vibration", "url": "https://www.whatsbestforum.com/threads/a-primer-on-isolating-audio-components-from-vibration.42102/page-6#post-1120650"}, {"label": "HiFi Club (Korea): product page", "url": "https://www.hificlub.co.kr/shop-products?bmode=view&idx=170471959"}, {"label": "HiFi4All (Denmark): forum thread", "url": "https://www.hifi4all.dk/forum/forum_posts.asp?TID=68626&PN=20&TPN=2"}, {"label": "SoundStage!: Black Diamond Racing Pyramid Cones review", "url": "https://www.soundstagenetwork.com/das_bdr.htm"}]
 image: {"src": "../../assets/photos/fade-black-diamond-racing-cones.webp", "alt": "Three glossy cones from Black Diamond Racing on an oak surface, one tipped over to show the brass thread in its base", "fit": "cover", "tone": "graphite", "credit": "jackvandijk.nl"}
 thumb: {"src": "../../assets/photos/fade-black-diamond-racing-cones.webp", "alt": "Three glossy cones from Black Diamond Racing on an oak surface, one tipped over to show the brass thread in its base", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
@@ -42,7 +42,7 @@ Its physical manners are easier to establish. The tip is rounded, so it will not
 
 Not everyone found the fixing obvious. One owner, planning to put the cones under an SAE Mark 31B amplifier with the points aimed at the shelf, as BDR directs, had to ask how to secure a cone to the amp in the first place. It is a pleasingly ordinary question, and it recalls what this hobby looks like from the floor: a heavy component tipped on its side, a handful of hardware, and a thread that may or may not correspond to anything already tapped into the metal.
 
-One practical gap remains. We found no published height or diameter for the cone, so anyone working with a tight shelf should ask the seller before ordering.
+Size is seldom an obstacle. SoundStage!, reviewing the cones in the 1990s, described them as about an inch and a half tall and the same across the base, and gave the price as $60 for three. The reviewer heard only a subtle gain from the Mk 3 under a converter, and a large one from the Mk 4 under a pair of B&W 803 loudspeakers. He also warned about stability, and found carpet harder going than a bare floor.
 
 ## Two Temperatures
 

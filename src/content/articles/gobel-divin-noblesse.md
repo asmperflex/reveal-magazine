@@ -21,8 +21,8 @@ pros: ["Texture and tune come forward together", "Preferred to Tidal and Stenhei
 cons: ["Needs matched amplifiers and cables", "Demanding on room and budget"]
 pull: "Of everything a loudspeaker can be asked to produce, silence may well be the most expensive."
 sources: [{"label": "The Absolute Sound: Göbel Divin Noblesse and Divin Sovereign", "url": "https://www.theabsolutesound.com/articles/gobel-high-end-divin-noblesse-loudspeaker-and-divin-sovereign-subwoofer/"}, {"label": "Stereophile: Göbel at High End Munich 2019", "url": "https://stereophile.com/content/g%c3%b6bel-loudspeakers-cables-engstr%c3%b6m-pre-and-power-wadax-digital-kronos-turntable-zyx"}, {"label": "The Audio Beat: a visit to Göbel", "url": "https://www.theaudiobeat.com/visits/gobel.htm"}, {"label": "What's Best Forum: Divin Noblesse with Unison Research and CH Precision", "url": "https://www.whatsbestforum.com/threads/g%C3%B6bel-high-end-divin-noblesse-unison-research-absolute-845-ch-precision-c1-dac.27058/"}, {"label": "Audiogon: Göbel and the bending wave", "url": "https://forum.audiogon.com/discussions/gobel-and-the-bending-wave/"}, {"label": "What's Best Forum: Göbel at AXPONA 2023", "url": "https://www.whatsbestforum.com/threads/gobel-bending-wave-axpona-2023.36169/"}, {"label": "What's Best Forum: Göbel Divin Marquis", "url": "https://www.whatsbestforum.com/threads/g%C3%B6bel-divin-marquis.30103/page-8"}, {"label": "Göbel: Divin Noblesse", "url": "http://goebel-high-end.de/products/divin-noblesse.html"}, {"label": "Audioholics: AXPONA high-end report", "url": "https://www.audioholics.com/tower-speaker-reviews/axpona-hi-end"}]
-image: {"src": "../../assets/photos/fade-gobel-divin-noblesse-facet.webp", "alt": "A facet of the gloss black cabinet with a triangular panel of dark fabric and the edge of a woofer surround", "fit": "cover", "tone": "graphite", "credit": "goebel-high-end.de"}
-thumb: {"src": "../../assets/photos/fade-gobel-divin-noblesse-facet.webp", "alt": "A facet of the gloss black cabinet with a triangular panel of dark fabric and the edge of a woofer surround", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-gobel-divin-noblesse-pair.webp", "alt": "A pair of Göbel Divin Noblesse loudspeakers in black lacquer, one from the back and one from the front, with two woofers, two midrange drivers and a central tweeter", "fit": "cover", "tone": "graphite", "credit": "The Absolute Sound / Göbel"}
+thumb: {"src": "../../assets/photos/fade-gobel-divin-noblesse-pair.webp", "alt": "A pair of Göbel Divin Noblesse loudspeakers in black lacquer, one from the back and one from the front, with two woofers, two midrange drivers and a central tweeter", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -77,10 +77,6 @@ The alternatives help to place the thing. John Atkinson set the smaller Marquis 
 ## What It Asks of You
 
 The practical demands are less open to argument. One professional installation took two days, nearly all of it spent on placement. Each speaker weighs 260 kg, or 300 kg in its flight case. This is not an object one nudges a few centimetres after supper to see what happens. Floors, stairs, doorways and lifts need checking before money changes hands.
-
-![A pair of Göbel Divin loudspeakers at the Munich show in May 2019. The report accompanying the picture discusses the Noblesse, but does not say which Divin is standing in the room](../../assets/photos/fade-gobel-divin-munich-2019.webp)
-
-*A pair of Göbel Divin loudspeakers at the Munich show in May 2019. The report accompanying the picture discusses the Noblesse, but does not say which Divin is standing in the room. Photo: Stereophile.*
 
 Room size deserves the same attention. The factory listening room for the Noblesse is about 540 square feet with 12-foot ceilings, and one visitor heard the model in a space roughly 8 to 10 metres wide. These are examples, not minimums, but a tall column of five drivers wants distance in which to cohere, and bass that reaches 21 Hz wants volume of air and some care about boundaries. Those wishing to add to it can turn to Göbel's Divin Sovereign subwoofers, with 18-inch drivers, 2500 W of built-in amplification and DSP control, fed low-pass filtered from a second line-level output.
 
