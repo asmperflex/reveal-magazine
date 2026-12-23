@@ -866,51 +866,72 @@
   "id": "enacom",
   "name": "Enacom",
   "origin": "Japan",
-  "dek": "Japanese maker of small noise filters for audio.",
+  "dek": "Small noise filters by Kiuchi Kazuo of Combak, the Japanese house behind Harmonix.",
   "tier": "high",
-  "creed": "First in Reveal: the Enacom Speaker Noise Filter.",
-  "philosophy": "Reveal's first piece on this house looks at the Enacom Speaker Noise Filter.",
-  "hallmarks": []
+  "creed": "Quieten the wire, leave the music.",
+  "philosophy": "Enacom is the filter line of Combak, Kiuchi Kazuo's Japanese company, better known for its Harmonix tuning accessories. Its sealed copper cylinders sit across a connection instead of in it, and the maker asks the ear to do the judging.",
+  "hallmarks": [
+   "Parallel filters, never in the signal's way",
+   "Sealed copper cylinders",
+   "A sister line to Harmonix"
+  ]
  },
  {
   "id": "chris-sommovigo",
   "name": "Chris Sommovigo",
   "origin": "United States",
-  "dek": "American cable designer, also behind Black Cat Cable.",
+  "dek": "American cable designer, founder of Black Cat Cable and Stereolab.",
   "tier": "high",
-  "creed": "First in Reveal: the Chris Sommovigo TRØN.",
-  "philosophy": "Reveal's first piece on this house looks at the Chris Sommovigo TRØN.",
-  "hallmarks": []
+  "creed": "First get the impedance right.",
+  "philosophy": "Chris Sommovigo built digital cables around their characteristic impedance and wrapped them against interference in both directions. He made the finest of them himself, to order. Since his death in 2022 Black Cat Cable has continued under Mayu Sommovigo.",
+  "hallmarks": [
+   "Impedance held to the last centimetre",
+   "QuieTex noise-absorbing layers",
+   "Made to order by hand"
+  ]
  },
  {
   "id": "dali",
   "name": "DALI",
   "origin": "Denmark",
-  "dek": "Danish loudspeaker maker.",
+  "dek": "Danish Audiophile Loudspeaker Industries: wood-fibre cones and hybrid ribbon tweeters.",
   "tier": "high",
-  "creed": "First in Reveal: the DALI Epicon 8.",
-  "philosophy": "Reveal's first piece on this house looks at the DALI Epicon 8.",
-  "hallmarks": []
+  "creed": "In admiration of music.",
+  "philosophy": "Danish Audiophile Loudspeaker Industries has built its own drivers and cabinets in Denmark for decades. It prefers materials that keep quiet, soft surrounds and wide dispersion, so that a listener need not sit in one exact spot.",
+  "hallmarks": [
+   "Red-brown wood-fibre cones",
+   "Soft dome and ribbon side by side",
+   "Placed straight, without toe-in"
+  ],
+  "founded": 1983
  },
  {
   "id": "acoustic-plan",
   "name": "Acoustic Plan",
-  "origin": "Germany",
-  "dek": "German maker of hybrid and valve electronics.",
+  "origin": "Konstanz, Germany",
+  "dek": "Claus Jäckle's small German house of hybrid and valve electronics.",
   "tier": "high",
-  "creed": "First in Reveal: the Acoustic Plan Mantra.",
-  "philosophy": "Reveal's first piece on this house looks at the Acoustic Plan Mantra.",
-  "hallmarks": []
+  "creed": "Valves to sing, transistors to carry.",
+  "philosophy": "AcousticPlan is the work of the designer Claus Jäckle in Konstanz, on the Bodensee. Its amplifiers let valves set the tone and ask transistors to supply the current without adding a voice of their own, in small cabinets with a blue front.",
+  "hallmarks": [
+   "The blue front panel",
+   "Valve inputs, solid-state outputs",
+   "Handmade in Germany"
+  ]
  },
  {
   "id": "oma",
   "name": "Oswalds Mill Audio",
   "origin": "Pennsylvania, USA",
   "dek": "American maker of horn loudspeakers in wood, slate and iron.",
-  "tier": "high",
-  "creed": "First in Reveal: the OMA AC1.",
-  "philosophy": "Reveal's first piece on this house looks at the OMA AC1.",
-  "hallmarks": []
+  "tier": "ultra",
+  "creed": "Scale needs size.",
+  "philosophy": "Jonathan Weiss's Oswalds Mill Audio works from a mill in Pennsylvania and a loft in Brooklyn. It builds large conical-horn loudspeakers from local hardwood, around theatre-grade drivers, and defends physical size as a condition of musical scale.",
+  "hallmarks": [
+   "Straight-sided conical horns",
+   "Solid Pennsylvania hardwood",
+   "Sensitivity for low-powered valves"
+  ]
  },
  {
   "id": "marantz",
@@ -1325,42 +1346,59 @@
  {
   "id": "burmester",
   "name": "Burmester",
-  "origin": "Germany",
-  "dek": "German loudspeaker maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Burmester Reference Line BC350.",
-  "philosophy": "Reveal's first piece on this house looks at the Burmester Reference Line BC350.",
-  "hallmarks": []
+  "origin": "Berlin, Germany",
+  "dek": "Berlin maker of chromed reference electronics and the loudspeakers to go with them.",
+  "tier": "ultra",
+  "creed": "Art for the ear.",
+  "philosophy": "Dieter Burmester, an engineer and musician, founded the company in Berlin in 1977. It still builds complete systems by hand, from amplifiers and sources to loudspeakers, and works with partners as far apart as Porsche and the porcelain makers of KPM.",
+  "hallmarks": [
+   "Mirror-chrome front panels",
+   "Air Motion Transformer tweeters",
+   "Whole systems from one house"
+  ],
+  "founded": 1977
  },
  {
   "id": "b-k-components",
   "name": "B&K Components",
-  "origin": "United States",
-  "dek": "American maker of amplifiers.",
+  "origin": "Buffalo, New York, USA",
+  "dek": "American maker of MOSFET power amplifiers for stereo and the home cinema.",
   "tier": "high",
-  "creed": "First in Reveal: the B&K Components Reference 200.7.",
-  "philosophy": "Reveal's first piece on this house looks at the B&K Components Reference 200.7.",
-  "hallmarks": []
+  "creed": "Current first, channels after.",
+  "philosophy": "B&K Components made its name in upstate New York with solid, plainly dressed MOSFET amplifiers at moderate prices, then carried the same circuit ideas into multi-channel models. The brand is no longer active, and its amplifiers live on through repair.",
+  "hallmarks": [
+   "Lateral MOSFET output stages",
+   "Class A predrivers",
+   "Plain black faces, heavy transformers"
+  ]
  },
  {
   "id": "ballfinger",
   "name": "Ballfinger",
-  "origin": "Germany",
-  "dek": "German tape recorder maker.",
+  "origin": "Düsseldorf, Germany",
+  "dek": "Newly designed open-reel tape machines from Düsseldorf and Krefeld.",
   "tier": "high",
-  "creed": "First in Reveal: the Ballfinger M 063.",
-  "philosophy": "Reveal's first piece on this house looks at the Ballfinger M 063.",
-  "hallmarks": []
+  "creed": "A new machine for an old medium.",
+  "philosophy": "Roland Schneider's Ballfinger designs open-reel recorders from a blank sheet instead of restoring old ones: milled plates, direct-drive motors, front panels laid out on a grid. The machines are made in the Rhineland.",
+  "hallmarks": [
+   "Direct-drive transports",
+   "Grid-ordered silver panels",
+   "Built in Düsseldorf and Krefeld"
+  ]
  },
  {
   "id": "fountek",
   "name": "Fountek",
   "origin": "China",
-  "dek": "Chinese loudspeaker maker.",
+  "dek": "Chinese maker of true-ribbon tweeters and small drive units.",
   "tier": "high",
-  "creed": "First in Reveal: the Fountek NeoPro5i.",
-  "philosophy": "Reveal's first piece on this house looks at the Fountek NeoPro5i.",
-  "hallmarks": []
+  "creed": "Almost no weight to move.",
+  "philosophy": "Fountek builds ribbon tweeters, from small home units to professional ones, that aim at the finer points of European ribbons for less money. They are drive units for people who will design the rest themselves.",
+  "hallmarks": [
+   "True aluminium ribbons",
+   "Neodymium motors",
+   "Made for builders"
+  ]
  },
  {
   "id": "innuos",

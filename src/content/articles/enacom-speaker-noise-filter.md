@@ -17,12 +17,12 @@ readMinutes: 10
 price: "$99 / pair, 2005"
 priceUsd: 99
 type: "Speaker Noise Filter"
-pros: ["Sweeter upper midrange and added clarity for one listener", "Costs only patience to try"]
-cons: ["First fear of one reviewer was that detail had gone missing", "Not a tone control"]
+pros: ["Sweeter upper midrange and added clarity for one listener", "A small outlay, tried and removed in a minute"]
+cons: ["The maker gives no component values, so the load is unknown", "Very subtle, and no cure for a bright system, says one Audiogon poster"]
 pull: "Stay with it, and the tail of the chord may prove to be just as long, only easier to follow down into the quiet."
-sources: [{"label": "Positive Feedback", "url": "https://positive-feedback.com/Issue19/enacom.htm"}, {"label": "Stereophile: noise speakers ever use enacom filters", "url": "https://stereophile.com/content/noise-speakers-ever-use-enacom-filters"}, {"label": "Audiogon: enacom speaker filters", "url": "https://forum.audiogon.com/discussions/enacom-speaker-filters"}, {"label": "What's Best Forum: the fabulous silversmith fidelium speaker cable", "url": "https://www.whatsbestforum.com/threads/the-fabulous-silversmith-fidelium-speaker-cable.31388/page-2#post-683914"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/909?page=3"}, {"label": "Steve Hoffman Music Forums: opinions about dynaudio sumiko ocos speaker cable", "url": "https://forums.stevehoffman.tv/threads/opinions-about-dynaudio-sumiko-ocos-speaker-cable.1186318/"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=6599"}, {"label": "combak.net", "url": "https://www.combak.net/review/HiFiHiVi343/HiFiHiVi343English.htm"}]
-image: {"src": "../../assets/photos/fade-enacom-speaker-noise-filter-1.webp", "alt": "A pair of Speaker Enacoms: black cylinders with copper-coloured end caps and silver lettering, each with its own short black and white leads.", "fit": "cover", "tone": "graphite", "credit": "stereoplanet.ro"}
-thumb: {"src": "../../assets/photos/fade-enacom-speaker-noise-filter-1.webp", "alt": "A pair of Speaker Enacoms: black cylinders with copper-coloured end caps and silver lettering, each with its own short black and white leads.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: Enacom filters, by Larry Cox (issue 19, 2005)", "url": "https://positive-feedback.com/Issue19/enacom.htm"}, {"label": "Stereophile: a reader asks about noisy speakers and Enacom filters", "url": "https://stereophile.com/content/noise-speakers-ever-use-enacom-filters"}, {"label": "Audiogon: Enacom speaker filters", "url": "https://forum.audiogon.com/discussions/enacom-speaker-filters"}, {"label": "What's Best Forum: Silversmith Fidelium speaker cable", "url": "https://www.whatsbestforum.com/threads/the-fabulous-silversmith-fidelium-speaker-cable.31388/page-2#post-683914"}, {"label": "Audiogon: a member's system with an Enacom speaker tweak", "url": "https://www.audiogon.com/systems/909?page=3"}, {"label": "Steve Hoffman Music Forums: Dynaudio and Sumiko OCOS speaker cable", "url": "https://forums.stevehoffman.tv/threads/opinions-about-dynaudio-sumiko-ocos-speaker-cable.1186318/"}, {"label": "U-Audio (Taiwan): Enacom Limited Edition, 2019", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=6599"}, {"label": "HiVi, in English at combak.net: Enacom", "url": "https://www.combak.net/review/HiFiHiVi343/HiFiHiVi343English.htm"}]
+image: {"src": "../../assets/photos/cut-enacom-speaker-noise-filter-1.webp", "alt": "A pair of Speaker Enacoms: black cylinders with copper-coloured end caps and silver lettering, each with its own short black and white leads.", "fit": "contain", "tone": "studio", "credit": "stereoplanet.ro"}
+thumb: {"src": "../../assets/photos/cut-enacom-speaker-noise-filter-1.webp", "alt": "A pair of Speaker Enacoms: black cylinders with copper-coloured end caps and silver lettering, each with its own short black and white leads.", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -66,7 +66,7 @@ That is the case for the filter, and it is consistent with what a device aimed a
 
 The two outcomes can feel alike for the first ten minutes. They part company over a week. If the brushes still scratch, if the violin's bow still catches at the start of a stroke, then what left was probably not music. If every cymbal in the collection has begun to sound like the same cymbal, it probably was. Matched levels, familiar recordings and an unhurried return to the bare terminals will say more than any single evening of enthusiasm.
 
-![The sealed black cylinder with its copper-coloured end caps and black-and-white lead, the wire ends stripped ready for the terminals.](../../assets/photos/fade-enacom-speaker-noise-filter-2.webp)
+![The sealed black cylinder with its copper-coloured end caps and black-and-white lead, the wire ends stripped ready for the terminals.](../../assets/photos/cut-enacom-speaker-noise-filter-2.webp)
 
 *The sealed black cylinder with its copper-coloured end caps and black-and-white lead, the wire ends stripped ready for the terminals. Photo: springair.de.*
 
