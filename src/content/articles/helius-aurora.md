@@ -14,14 +14,15 @@ summary: "Put the shortest Helius Aurora on a Garrard 401 and the first thing yo
 date: "2026-05-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "HK$13,800 / 9-inch"
+price: "HK$13,800 / 9-inch, about $1,770"
+priceUsd: 1770
 type: "Tonearm"
 pros: ["Steady placement and good detail", "Straightforward adjustments"]
 cons: ["Nine inches is tight on a Garrard 401", "Bearings must be set just right"]
 pull: "An arm that cannot sit at its correct distance cannot be aligned as its designer intended, however good its bearings."
-sources: [{"label": "Audiogon: best vintage or modern tonearms for denon dp 80", "url": "https://forum.audiogon.com/discussions/best-vintage-or-modern-tonearms-for-denon-dp-80/post?postid=893487"}, {"label": "What's Best Forum: dynavector dv505 and my way to this exotic tonearm", "url": "https://www.whatsbestforum.com/threads/dynavector-dv505-and-my-way-to-this-exotic-tonearm.36605/#post-1133769"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43693-wer-ist-ein-garrardista/&postID=2032650#post2032650"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?40482-Recommend-me-a-decent-arm-with-detachable-headshell"}, {"label": "github.com: intents rings demo", "url": "https://github.com/aurora-is-near/intents-rings-demo"}, {"label": "soundglory.com: aurora tonearm 9 inch", "url": "https://soundglory.com/en/product/aurora-tonearm-9-inch/"}]
-image: {"src": "../../assets/photos/fade-helius-aurora-1.webp", "alt": "Gloss black, chrome fittings and a silver disc at the rear: the Aurora with its headshell leads bare, waiting for a cartridge", "fit": "cover", "tone": "graphite", "credit": "recordclean.com.au"}
-thumb: {"src": "../../assets/photos/fade-helius-aurora-1.webp", "alt": "Gloss black, chrome fittings and a silver disc at the rear: the Aurora with its headshell leads bare, waiting for a cartridge", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: best vintage or modern tonearms for denon dp 80", "url": "https://forum.audiogon.com/discussions/best-vintage-or-modern-tonearms-for-denon-dp-80/post?postid=893487"}, {"label": "What's Best Forum: dynavector dv505 and my way to this exotic tonearm", "url": "https://www.whatsbestforum.com/threads/dynavector-dv505-and-my-way-to-this-exotic-tonearm.36605/#post-1133769"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43693-wer-ist-ein-garrardista/&postID=2032650#post2032650"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?40482-Recommend-me-a-decent-arm-with-detachable-headshell"}, {"label": "soundglory.com: aurora tonearm 9 inch", "url": "https://soundglory.com/en/product/aurora-tonearm-9-inch/"}, {"label": "Hi-Fi Answers", "url": "https://www.hifianswers.com/2023/01/helius-designs-their-aurora-tone-arm/"}]
+image: {"src": "../../assets/photos/cut-helius-aurora-1.webp", "alt": "Gloss black, chrome fittings and a silver disc at the rear: the Aurora with its headshell leads bare, waiting for a cartridge", "fit": "contain", "tone": "studio", "credit": "recordclean.com.au"}
+thumb: {"src": "../../assets/photos/cut-helius-aurora-1.webp", "alt": "Gloss black, chrome fittings and a silver disc at the rear: the Aurora with its headshell leads bare, waiting for a cartridge", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -43,7 +44,7 @@ Owners of VPI turntables face a stricter test. One of them puts the Aurora forwa
 
 The Aurora follows the design concept of the Omega, the dearer Helius arm. Inheritance is a favourite word in this trade, and a slippery one. A family name can mean shared engineering, or shared styling and little else. The parts are a better guide than the surname.
 
-The bearings run on tungsten-steel balls, said to give good dynamic balance. It is a sensible material to name, being hard and resistant to wear, and a tonearm bearing has a thankless job. It must let the arm ride over warps and follow the inward spiral of the groove with as little friction as possible, yet hold it firmly enough that the cartridge's own vibration does not set the assembly chattering. Those requirements pull against each other. Too loose, and the arm rattles; too tight, and the stylus has to drag it along. Hard balls help a bearing keep its shape over years of use, but how well it resolves that quarrel depends on how closely it is fitted and adjusted. The material is a good beginning, and the claim about balance remains a claim.
+The bearings run on tungsten-carbide balls, said to give good dynamic balance. It is a sensible material to name, being hard and resistant to wear, and a tonearm bearing has a thankless job. It must let the arm ride over warps and follow the inward spiral of the groove with as little friction as possible, yet hold it firmly enough that the cartridge's own vibration does not set the assembly chattering. Those requirements pull against each other. Too loose, and the arm rattles; too tight, and the stylus has to drag it along. Hard balls help a bearing keep its shape over years of use, but how well it resolves that quarrel depends on how closely it is fitted and adjusted. The material is a good beginning, and the claim about balance remains a claim.
 
 <!-- cut -->
 
@@ -63,7 +64,7 @@ A photographer would understand the appeal at once. Changing a lens takes a mome
 
 That freedom has a price. A removable shell adds one more electrical junction in the path of a very small signal, and one more mechanical joint between stylus and bearing. A tarnished contact can cost a channel. A shell that rocks in its collar undoes the alignment it was meant to preserve. Helius is right to talk about its contacts, because this is where such a design earns its keep or squanders it.
 
-![From headshell to junction box: braided shielding, blue wires at the RCA connections, and the Aurora's black cylindrical base](../../assets/photos/fade-helius-aurora-2.webp)
+![From headshell to junction box: braided shielding, blue wires at the RCA connections, and the Aurora's black cylindrical base](../../assets/photos/cut-helius-aurora-2.webp)
 
 *From headshell to junction box: braided shielding, blue wires at the RCA connections, and the Aurora's black cylindrical base. Photo: audiocompaniet.no.*
 
@@ -79,7 +80,7 @@ Others have put the thing to work without much fuss. One user runs an Aurora int
 
 The most valuable advice from any of these voices is also the least flattering to any arm, this one included: choose the cartridge first, and let it guide the choice of arm. A low-compliance cartridge, one with a stiff suspension, needs an arm of medium or high mass. The reason is mechanical. Arm mass and cartridge compliance together form a resonance. Let it fall too low and warps and footfalls will excite it, so that woofers pump at nothing audible; let it climb too high and it intrudes upon the lowest notes. The same speaker calls the current Aurora and Omega great arms, but the condition stands ahead of the compliment.
 
-It leaves one piece of homework. Helius's effective-mass figure for the Aurora is not something we can quote here, so ask for it before paying, and ask for the exact length and headshell version you intend to buy. A longer tube or a removable shell may well change the answer.
+It leaves one piece of homework. Neither the dealer’s page nor the published notices of the arm give its effective mass, so ask Helius for the figure before paying, and ask for the exact length and headshell version you intend to buy. A longer tube or a removable shell may well change the answer.
 
 ## What the Dynavector Sees
 

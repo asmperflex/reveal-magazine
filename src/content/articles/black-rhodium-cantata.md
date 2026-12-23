@@ -14,14 +14,15 @@ summary: "The wire is 0.25 mm across, and it is palladium. It runs inside a PTFE
 date: "2026-04-26"
 updated: "2026-12-23"
 readMinutes: 10
-price: "£2,800–7,200 / Cantata S"
+price: "£2,800–7,200 / Cantata S, by length"
+priceUsd: 3600
 type: "Interconnect Cable"
 pros: ["Quick bass and a deep stage are the aim", "Low-loss insulation"]
 cons: ["The documents are inconsistent", "Benefits rest on the maker's word"]
 pull: "Untidy documents do not show that a cable fails to perform."
-sources: [{"label": "blackrhodium.co.uk: product information sheets", "url": "http://www.blackrhodium.co.uk/PDFs/product-information-sheets/cantata.pdf"}, {"label": "blackrhodium.co.uk", "url": "http://www.blackrhodium.co.uk/Black%20Rhodium%20Webiste%20Pics/Black%20Rhodium%20high%20end%20brochure.pdf"}, {"label": "Audiogon: where next from gamut d200i", "url": "https://forum.audiogon.com/discussions/where-next-from-gamut-d200i/by_member?username=fuzztone"}, {"label": "blackrhodium.ru", "url": "http://blackrhodium.ru/br/1310410464/br_list/br_list/1"}, {"label": "stereo.ru: black rhodium cantata s sale", "url": "https://stereo.ru/news/black-rhodium-cantata-s-sale"}]
-image: {"src": "../../assets/photos/fade-black-rhodium-cantata-1.webp", "alt": "A later version of the Cantata in RCA form: black braid, red and white plugs, red and black label bands, and black cable ties on the sleeves.", "fit": "cover", "tone": "graphite", "credit": "stereo.ru"}
-thumb: {"src": "../../assets/photos/fade-black-rhodium-cantata-1.webp", "alt": "A later version of the Cantata in RCA form: black braid, red and white plugs, red and black label bands, and black cable ties on the sleeves.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "blackrhodium.co.uk: product information sheets", "url": "http://www.blackrhodium.co.uk/PDFs/product-information-sheets/cantata.pdf"}, {"label": "blackrhodium.co.uk", "url": "http://www.blackrhodium.co.uk/Black%20Rhodium%20Webiste%20Pics/Black%20Rhodium%20high%20end%20brochure.pdf"}, {"label": "blackrhodium.ru", "url": "http://blackrhodium.ru/br/1310410464/br_list/br_list/1"}, {"label": "stereo.ru: black rhodium cantata s sale", "url": "https://stereo.ru/news/black-rhodium-cantata-s-sale"}]
+image: {"src": "../../assets/photos/cut-black-rhodium-cantata-1.webp", "alt": "The Cantata S, the later limited edition, in RCA form: black braid, red and white plugs, red and black label bands, and black cable ties on the sleeves.", "fit": "contain", "tone": "studio", "credit": "stereo.ru"}
+thumb: {"src": "../../assets/photos/cut-black-rhodium-cantata-1.webp", "alt": "The Cantata S, the later limited edition, in RCA form: black braid, red and white plugs, red and black label bands, and black cable ties on the sleeves.", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -51,7 +52,7 @@ The insulation stands on firmer ground. PTFE is a low-loss dielectric, and an ai
 
 <!-- cut -->
 
-![Two black braided interconnects with red bands, chrome RCA plugs and red and white insulators. One is labelled Cantata S, the later limited edition.](../../assets/photos/fade-black-rhodium-cantata-2.webp)
+![Two black braided interconnects with red bands, chrome RCA plugs and red and white insulators. One is labelled Cantata S, the later limited edition.](../../assets/photos/cut-black-rhodium-cantata-2.webp)
 
 *Two black braided interconnects with red bands, chrome RCA plugs and red and white insulators. One is labelled Cantata S, the later limited edition. Photo: zouchaudio.co.uk.*
 
@@ -77,9 +78,9 @@ Against this stand two figures that are admirably clear about what they describe
 
 It is at this point that scepticism reaches its height and then, somewhat to its own annoyance, begins to ease. Untidy documents do not show that a cable fails to perform. They show that the prose was not proofread as strictly as one would like. Underneath lies a construction that can be described part by part: a named metal at a stated gauge, a dielectric with a deliberate geometry, a screen with a defined termination, identified plugs and two capacitance values. Many of the claims remain open. The object itself is not vague.
 
-![A pair of black braided Cantata interconnects with red-banded sleeves, silver RCA plugs and red insulators.](../../assets/photos/fade-black-rhodium-cantata-3.webp)
+![A pair of black braided Cantata S interconnects with red-banded sleeves, silver RCA plugs and red insulators.](../../assets/photos/cut-black-rhodium-cantata-3.webp)
 
-*A pair of black braided Cantata interconnects with red-banded sleeves, silver RCA plugs and red insulators. Photo: hifipig.com.*
+*A pair of black braided Cantata S interconnects with red-banded sleeves, silver RCA plugs and red insulators. Photo: hifipig.com.*
 
 ## What the witnesses say
 

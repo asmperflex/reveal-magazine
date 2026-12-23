@@ -21,8 +21,8 @@ pros: ["Great value with a Plinius for one listener", "Smoother than a Kimber ri
 cons: ["Stiff and awkward to route", "Can exaggerate a bright system"]
 pull: "Perhaps the sceptic is right, and it is a generous helping of copper with the rest supplied by the system and the listener."
 sources: [{"label": "analysis-plus.com", "url": "http://www.analysis-plus.com/pdfs/soundstagedec2001.pdf"}, {"label": "analysis-plus.com", "url": "http://www.analysis-plus.com/pdfs/goodsoundreview.pdf"}, {"label": "analysis-plus.com", "url": "http://www.analysis-plus.com/pdfs/onsoundandmusic2004.pdf"}, {"label": "Audiogon: analysis plus oval 9", "url": "https://forum.audiogon.com/discussions/analysis-plus-oval-9/post?postid=2732081"}, {"label": "Steve Hoffman Music Forums: analysis plus oval 9 black mesh advice", "url": "https://forums.stevehoffman.tv/threads/analysis-plus-oval-9-black-mesh-advice.1064910/"}, {"label": "Audiogon: analysis plus inc black mesh oval 9 speaker", "url": "https://www.audiogon.com/listings/lisbhe50-analysis-plus-inc-black-mesh-oval-9-speaker"}, {"label": "AudioKarma: analysis plus oval 9s vs kimber 8tc speaker cables", "url": "https://audiokarma.org/forums/threads/analysis-plus-oval-9%E2%80%99s-vs-kimber-8tc-speaker-cables.858448/"}, {"label": "analysis-plus.ru", "url": "https://www.analysis-plus.ru/articles/2138"}, {"label": "TMR Audio: analysis plus oval 9 speaker cables 10ft pair", "url": "https://tmraudio.com/products/analysis-plus-oval-9-speaker-cables-10ft-pair"}]
-image: {"src": "../../assets/photos/fade-analysis-plus-oval-9-1.webp", "alt": "Analysis Plus Oval 9 in purple and black, loosely coiled, with heat-shrink ends and gold-plated spades. Consult the printing before kneeling.", "fit": "cover", "tone": "graphite", "credit": "analysis.plus"}
-thumb: {"src": "../../assets/photos/fade-analysis-plus-oval-9-1.webp", "alt": "Analysis Plus Oval 9 in purple and black, loosely coiled, with heat-shrink ends and gold-plated spades. Consult the printing before kneeling.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-analysis-plus-oval-9-1.webp", "alt": "A pair of Black Mesh Oval 9 cables, flat, dark and coiled, with black and yellow leads and gold-plated banana plugs", "fit": "cover", "tone": "graphite", "credit": "audiogon.com"}
+thumb: {"src": "../../assets/photos/fade-analysis-plus-oval-9-1.webp", "alt": "A pair of Black Mesh Oval 9 cables, flat, dark and coiled, with black and yellow leads and gold-plated banana plugs", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -42,9 +42,9 @@ The dimensions are agreeably concrete. One Russian review puts the whole cable a
 
 Appearances vary. Some examples wear mesh sleeving; others let the copper show through. The sensible buyer will ask which version is on offer and how it is terminated, rather than assume.
 
-![Clear jacketing over copper-toned conductors, finished with black and yellow sleeves and gold-plated plugs: an Oval 9 with little to hide.](../../assets/photos/fade-analysis-plus-oval-9-3.webp)
+![One end of a Black Mesh Oval 9: dark braid, a printed sleeve, and black and yellow leads finished in gold-plated bananas](../../assets/photos/cut-analysis-plus-oval-9-3.webp)
 
-*Clear jacketing over copper-toned conductors, finished with black and yellow sleeves and gold-plated plugs: an Oval 9 with little to hide. Photo: analysis.plus.*
+*One end of a Black Mesh Oval 9: dark braid, a printed sleeve, and black and yellow leads finished in gold-plated bananas. Photo: audioadvisor.com.*
 
 At trade shows the company makes its case with an oscilloscope, inviting visitors to observe how well a square wave keeps its leading edge. A square wave is a stern examiner. Its sharp corner is built from a long ladder of higher frequencies, and anything that saws the top off that ladder will round the corner. A clean edge is therefore a respectable thing to show.
 
@@ -73,10 +73,6 @@ Owners' pairings suggest it gets along with a fair variety of company. A listene
 Against these sits the case of the Von Schweikert VR33, wired with Analysis Plus cable and short of bass. The cable's part in the affair was never established. Loudspeaker placement, the room and the amplifier were all available for questioning.
 
 The third witness hears neither warmth nor glare. Having used the mesh-sleeved cable and matching jumpers on B&W 804 Nautilus, this one called the result very neutral and clear. The witness was also selling the cable, and sellers are seldom moved to describe things otherwise.
-
-![Silver-grey braid, black sleeves, white heat-shrink and forked gold-plated spades. The witnesses agree on rather less than this.](../../assets/photos/fade-analysis-plus-oval-9-2.webp)
-
-*Silver-grey braid, black sleeves, white heat-shrink and forked gold-plated spades. The witnesses agree on rather less than this. Photo: analysis.plus.*
 
 ## The company it keeps
 

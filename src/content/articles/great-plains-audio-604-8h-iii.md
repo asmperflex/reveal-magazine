@@ -14,11 +14,13 @@ summary: "An owner selling a pair of Great Plains Audio 604-8H-III speakers puts
 date: "2026-05-05"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,799 / each, US, maker’s shop"
+priceUsd: 1799
 type: "Coaxial Speaker Driver"
 pros: ["Works with small amplifiers", "Level controls for the horn"]
 cons: ["Needs a large cabinet", "Forward upper midrange for some"]
 pull: "Putting a horn in the middle of a woofer buys something and costs something."
-sources: [{"label": "Audiogon: full range great plains audio model 604 8h iii full range custom built cabinets", "url": "https://www.audiogon.com/listings/full-range-great-plains-audio-model-604-8h-iii-full-range-custom-built-cabinets-gorgeous-flamed-ma-2012-12-13-speakers-28815-asheville-nc"}, {"label": "AudioKarma: altec 604 8h iii gpa mcintosh dream system", "url": "https://audiokarma.org/forums/threads/altec-604-8h-iii-gpa-mcintosh-dream-system.716559/page-3#post-9670536"}, {"label": "diyAudio: yet another great plains audio 604 8h iii build and a crossover question", "url": "https://www.diyaudio.com/community/threads/yet-another-great-plains-audio-604-8h-iii-build-and-a-crossover-question.337988/"}, {"label": "Audiogon: diy high end speakers", "url": "https://forum.audiogon.com/discussions/diy-high-end-speakers/post?postid=233317#233317"}, {"label": "forums.melaudia.net", "url": "https://www.forums.melaudia.net/printthread.php?tid=9499&page=3"}, {"label": "petoindominique.fr: plans enceintes3 get", "url": "https://petoindominique.fr/hp/plans_enceintes3_get.php?enc=0423"}]
+sources: [{"label": "Audiogon: full range great plains audio model 604 8h iii full range custom built cabinets", "url": "https://www.audiogon.com/listings/full-range-great-plains-audio-model-604-8h-iii-full-range-custom-built-cabinets-gorgeous-flamed-ma-2012-12-13-speakers-28815-asheville-nc"}, {"label": "AudioKarma: altec 604 8h iii gpa mcintosh dream system", "url": "https://audiokarma.org/forums/threads/altec-604-8h-iii-gpa-mcintosh-dream-system.716559/page-3#post-9670536"}, {"label": "diyAudio: yet another great plains audio 604 8h iii build and a crossover question", "url": "https://www.diyaudio.com/community/threads/yet-another-great-plains-audio-604-8h-iii-build-and-a-crossover-question.337988/"}, {"label": "Audiogon: diy high end speakers", "url": "https://forum.audiogon.com/discussions/diy-high-end-speakers/post?postid=233317#233317"}, {"label": "forums.melaudia.net", "url": "https://www.forums.melaudia.net/printthread.php?tid=9499&page=3"}, {"label": "petoindominique.fr: plans enceintes3 get", "url": "https://petoindominique.fr/hp/plans_enceintes3_get.php?enc=0423"}, {"label": "Great Plains Acoustics", "url": "https://greatplainsacoustics.com/products/604-8h-iii"}, {"label": "diyAudio: has anyone tried the GPA 604", "url": "https://www.diyaudio.com/community/threads/great-plains-audio-604.319823/"}]
 image: {"src": "../../assets/photos/fade-great-plains-audio-604-8h-iii-1.webp", "alt": "Walnut veneer, an angled top and a large black coaxial driver with its central phase plug, with a second speaker just entering the frame", "fit": "cover", "tone": "graphite", "credit": "esoteric-hifi.com"}
 thumb: {"src": "../../assets/photos/fade-great-plains-audio-604-8h-iii-1.webp", "alt": "Walnut veneer, an angled top and a large black coaxial driver with its central phase plug, with a second speaker just entering the frame", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
@@ -33,6 +35,8 @@ The modelled figure at least tells us where it stands: it is a calculation for o
 The name on the driver is Great Plains Audio, but the family resemblance is Altec's, and the connection is a practical one. Altec Lansing closed in 1998, and William Hanushak, who had worked there in loudspeaker manufacture and design, bought the tooling and the rights, the 604 series among them. The 604 is what its admirers call a duplex: a woofer with a compression driver mounted coaxially behind a horn, which pokes forward through the middle of the cone, so that low and high frequencies set out from very nearly the same place.
 
 The horn is where the editing shows. The 604-8K carried the Mantaray, whereas the 604-8H took up the type that UREI had used on its version of the 604 in the 1970s. It left out the blue foam, which testing had found to be unnecessary, and one has to admire an improvement that consists of taking something away and leaving it away. The magnets on both the woofer and the compression driver are ferrite. The older 604E Series II used alnico and a multicell horn, and there are enthusiasts who still prefer the alnico 604E and see no reason to apologise for it.
+
+The maker’s own shop has listed the driver at $1,799 each, so a pair comes to about $3,600 before anyone has bought a sheet of plywood.
 
 If all these suffixes blur together, you are in good company. One forum member, comparing the generations, assumed that the 604-8H-III wore the Mantaray, although the history of the 604-8H gives it the UREI-style horn, and a Rev. 2 of the III has been mentioned in discussion as well. Anyone shopping second-hand would do well to look at the horn itself before trusting the letters.
 
@@ -58,7 +62,7 @@ There is a limit to the friendliness, however. For its own box the same page nam
 
 Larger amplifiers have their advocates too. One member suggested that a good Accuphase Class A design would open a "whole new world of sound" with Altecs. McIntosh turns up often in these conversations: one person proposed the MC152, and the owner of a related 604-8G system listed MC40 amplifiers with a Conrad-Johnson PV10A preamplifier. Yet another voice was not convinced that the speakers and McIntosh equipment suited each other at all. With this much sensitivity, the choice has less to do with finding enough power than with finding an amplifier whose first few watts you enjoy, because those are the ones you will mostly be hearing.
 
-![Seen from the side and behind: the black cast frame, the central compression driver with its round black label and brass ring, and two pairs of terminals](../../assets/photos/fade-great-plains-audio-604-8h-iii-2.webp)
+![Seen from the side and behind: the black cast frame, the central compression driver with its round black label and brass ring, and two pairs of terminals](../../assets/photos/cut-great-plains-audio-604-8h-iii-2.webp)
 
 *Seen from the side and behind: the black cast frame, the central compression driver with its round black label and brass ring, and two pairs of terminals. Photo: greatplainsacoustics.com.*
 
@@ -78,9 +82,9 @@ Putting a horn in the middle of a woofer buys something and costs something. Wha
 
 What it costs is that the protruding horn disturbs the waves around it. This is a familiar difficulty with coaxials of the kind, and measurements have shown variations of +3 and -6 dB from diffraction. That is not a small ripple. It could leave one band of a voice or a violin standing proud while its neighbour steps back, although how objectionable that sounds will depend on where you sit and which way the cabinets point.
 
-![A closer study of a dark cone with its grey notched surround and small mesh-covered centre dome, a gold-toned ring showing below](../../assets/photos/fade-great-plains-audio-604-8h-iii-3.webp)
+![The 604-8H-III from the front: the paper cone and notched gasket, with the black horn of the treble unit standing at the centre and the magnets below](../../assets/photos/cut-great-plains-audio-604-8h-iii-3.webp)
 
-*A closer study of a dark cone with its grey notched surround and small mesh-covered centre dome, a gold-toned ring showing below. Photo: greatplainsacoustics.com.*
+*The 604-8H-III from the front: the paper cone and notched gasket, with the black horn of the treble unit standing at the centre and the magnets below. Photo: greatplainsacoustics.com.*
 
 Which way they point turns out to be a favourite subject. One member suggested listening nearfield, with the cabinets toed in and their fronts shimmed by about half an inch. Another recalled that several 604 users had recommended a shim for 620 cabinets loaded with the 604-8G, and one owner simply used more toe-in. None of this costs much beyond a few offcuts and an afternoon. Since a horn's balance changes as you move off its axis, small changes of angle are a reasonable first response to any hardness in the upper midrange, before anyone starts ordering capacitors. The knobs come next.
 

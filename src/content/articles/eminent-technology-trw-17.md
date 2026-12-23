@@ -14,15 +14,15 @@ summary: "The lowest stops of a pipe organ are never finished in the workshop. A
 date: "2026-04-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$12,900"
+price: "$12,900 / US, before installation"
 priceUsd: 12900
 type: "Subwoofer"
 pros: ["The only real choice for infrasonic bass, admirers say", "Goes where cones cannot"]
 cons: ["Installation can double the cost", "Makes the house complain"]
 pull: "What the listener hears is the room complaining."
-sources: [{"label": "Stereophile: eminent technology", "url": "https://stereophile.com/content/eminent-technology?__cf_chl_rt_tk=pvkvNw1xCGnTIeIhRY1z3PlcJyPIzX8BBcX6V9.zYVI-1793940982-1.0.1.1-mQBj6ge_cea4NYVnkF_qkc.52fUpqntVQTiBhNnnmzM"}, {"label": "The Absolute Sound: eminent technology lft 8c building a great 15k system", "url": "https://test.theabsolutesound.com/articles/eminent-technology-lft-8c-building-a-great-15k-system/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/?page=1399"}, {"label": "Audiogon: eminent technology lft 8b in harry s system", "url": "https://forum.audiogon.com/discussions/eminent-technology-lft-8b-in-harry-s-system?highlight=eminent%2Btechnology"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/bass-output-through-the-hole-in-the-wall.61354/"}, {"label": "What's Best Forum: what are the best movie scenes to test and show off sub woofers", "url": "https://www.whatsbestforum.com/threads/what-are-the-best-movie-scenes-to-test-and-show-off-sub-woofers.21716/page-4"}, {"label": "AudioKarma: 40 000 watt stereo literally blows your hair back", "url": "https://audiokarma.org/forums/threads/40-000-watt-stereo-literally-blows-your-hair-back.815569/page-4#post-11466904"}, {"label": "soundandvision.com: eminent technology trw 17 rotary subwoofer", "url": "https://www.soundandvision.com/content/eminent-technology-trw-17-rotary-subwoofer?qt-related_posts=0"}, {"label": "slashgear.com: eminent subwoofer boasts unheard of 0 40hz range 197494", "url": "https://www.slashgear.com/eminent-subwoofer-boasts-unheard-of-0-40hz-range-197494/"}]
-image: {"src": "../../assets/photos/fade-eminent-technology-trw-17-1.webp", "alt": "The TRW-17's rotor: four black blades on silver struts around a spherical silver hub, with the black motor behind on its wooden base", "fit": "cover", "tone": "graphite", "credit": "soundandvision.com"}
-thumb: {"src": "../../assets/photos/fade-eminent-technology-trw-17-1.webp", "alt": "The TRW-17's rotor: four black blades on silver struts around a spherical silver hub, with the black motor behind on its wooden base", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: eminent technology lft 8c building a great 15k system", "url": "https://test.theabsolutesound.com/articles/eminent-technology-lft-8c-building-a-great-15k-system/"}, {"label": "Audiogon: eminent technology lft 8b in harry s system", "url": "https://forum.audiogon.com/discussions/eminent-technology-lft-8b-in-harry-s-system?highlight=eminent%2Btechnology"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/bass-output-through-the-hole-in-the-wall.61354/"}, {"label": "What's Best Forum: what are the best movie scenes to test and show off sub woofers", "url": "https://www.whatsbestforum.com/threads/what-are-the-best-movie-scenes-to-test-and-show-off-sub-woofers.21716/page-4"}, {"label": "AudioKarma: 40 000 watt stereo literally blows your hair back", "url": "https://audiokarma.org/forums/threads/40-000-watt-stereo-literally-blows-your-hair-back.815569/page-4#post-11466904"}, {"label": "soundandvision.com: eminent technology trw 17 rotary subwoofer", "url": "https://www.soundandvision.com/content/eminent-technology-trw-17-rotary-subwoofer?qt-related_posts=0"}, {"label": "slashgear.com: eminent subwoofer boasts unheard of 0 40hz range 197494", "url": "https://www.slashgear.com/eminent-subwoofer-boasts-unheard-of-0-40hz-range-197494/"}, {"label": "Stereophile: Eminent Technology", "url": "https://stereophile.com/content/eminent-technology"}]
+image: {"src": "../../assets/photos/cut-eminent-technology-trw-17-1.webp", "alt": "The TRW-17's rotor: four black blades on silver struts around a spherical silver hub, with the black motor behind on its wooden base", "fit": "contain", "tone": "studio", "credit": "soundandvision.com"}
+thumb: {"src": "../../assets/photos/cut-eminent-technology-trw-17-1.webp", "alt": "The TRW-17's rotor: four black blades on silver struts around a spherical silver hub, with the black motor behind on its wooden base", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -86,7 +86,7 @@ Next, the rear. Front and back waves have opposite polarity, and if they meet th
 
 Then the electronics. A motor controller runs the rotor, a separate amplifier drives the pitch mechanism, and a crossover hands over the band. The suggested setting is 20 Hz at 18 dB per octave, a slope that by itself puts the output roughly 18 dB down by 40 Hz.
 
-![The rotor assembly mounted above its black cabinet, with the IEC inlet and binding posts on the lower panel](../../assets/photos/fade-eminent-technology-trw-17-2.webp)
+![The rotor assembly mounted above its black cabinet, with the IEC inlet and binding posts on the lower panel](../../assets/photos/cut-eminent-technology-trw-17-2.webp)
 
 *The rotor assembly mounted above its black cabinet, with the IEC inlet and binding posts on the lower panel. Photo: soundandvision.com.*
 

@@ -18,9 +18,9 @@ type: "Interconnect Cable"
 pros: ["Rejects interference very well", "A full, detailed midrange in one valve system"]
 cons: ["May soften the treble in high-impedance circuits", "Less open than a Kimber for one owner"]
 pull: "Owners of valve preamplifiers and expensive disc players solder XLRs to it and wonder whether they have found a bargain or a filter."
-sources: [{"label": "canare.com", "url": "https://www.canare.com/analogaudiocable?ip=119.8.54.182&os=Windows"}, {"label": "AudioKarma: estimated pf capacitance for l4e6s cable", "url": "https://audiokarma.org/forums/threads/estimated-pf-capacitance-for-l4e6s-cable.986617/#post-15388917"}, {"label": "Audiogon: xlr s using canare l 4e6s between bryston amp proc", "url": "https://forum.audiogon.com/discussions/xlr-s-using-canare-l-4e6s-between-bryston-amp-proc?sort_order=desc"}, {"label": "Naim Audio Community: cable recommendations", "url": "https://community.naimaudio.com/t/cable-recommendations/669/19"}, {"label": "What's Best Forum: balanced xlr cables long run audiophile grade but not priced as such", "url": "https://www.whatsbestforum.com/threads/balanced-xlr-cables-long-run-audiophile-grade-but-not-priced-as-such.8731/page-2"}, {"label": "canare.eu: star quad microphone cables single", "url": "https://canare.eu/products/cables/star-quad-microphone-cables-single/"}, {"label": "canare.bg: canare l 4e6 star quad microphone cables single braided shield", "url": "https://canare.bg/shop/canare/en/cables/canare-l-4e6-star-quad-microphone-cables-single-braided-shield/"}]
-image: {"src": "../../assets/photos/fade-canare-l-4e6s-1.webp", "alt": "Black L-4E6S, coiled and terminated in XLRs with gold-coloured pins: stage wire dressed for the rack", "fit": "cover", "tone": "graphite", "credit": "proaudiola.com"}
-thumb: {"src": "../../assets/photos/fade-canare-l-4e6s-1.webp", "alt": "Black L-4E6S, coiled and terminated in XLRs with gold-coloured pins: stage wire dressed for the rack", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: estimated pf capacitance for l4e6s cable", "url": "https://audiokarma.org/forums/threads/estimated-pf-capacitance-for-l4e6s-cable.986617/#post-15388917"}, {"label": "Audiogon: xlr s using canare l 4e6s between bryston amp proc", "url": "https://forum.audiogon.com/discussions/xlr-s-using-canare-l-4e6s-between-bryston-amp-proc?sort_order=desc"}, {"label": "Naim Audio Community: cable recommendations", "url": "https://community.naimaudio.com/t/cable-recommendations/669/19"}, {"label": "What's Best Forum: balanced xlr cables long run audiophile grade but not priced as such", "url": "https://www.whatsbestforum.com/threads/balanced-xlr-cables-long-run-audiophile-grade-but-not-priced-as-such.8731/page-2"}, {"label": "canare.eu: star quad microphone cables single", "url": "https://canare.eu/products/cables/star-quad-microphone-cables-single/"}, {"label": "canare.bg: canare l 4e6 star quad microphone cables single braided shield", "url": "https://canare.bg/shop/canare/en/cables/canare-l-4e6-star-quad-microphone-cables-single-braided-shield/"}, {"label": "canare.com", "url": "https://www.canare.com/analogaudiocable"}]
+image: {"src": "../../assets/photos/cut-canare-l-4e6s-1.webp", "alt": "Black L-4E6S, coiled and terminated in XLRs with gold-coloured pins: stage wire dressed for the rack", "fit": "contain", "tone": "studio", "credit": "proaudiola.com"}
+thumb: {"src": "../../assets/photos/cut-canare-l-4e6s-1.webp", "alt": "Black L-4E6S, coiled and terminated in XLRs with gold-coloured pins: stage wire dressed for the rack", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -40,7 +40,7 @@ Around the quad sits a dense braided copper shield with 94 per cent coverage, it
 
 The rest of the data reads like a stores inventory: 6.0 mm outside diameter, 4.8 kg per 100 metres, a dielectric strength of 500 V AC for one minute, a choice of ten jacket colours. On a crowded stage, those colours tell one line from another in a hurry. The cable is sold in bulk and ready terminated, and it has been a fixture of professional audio for so long that nobody in the trade would think it exotic.
 
-![The quad laid open: printed jacket, braid, two white and two blue conductors, bare copper at the ends](../../assets/photos/fade-canare-l-4e6s-2.webp)
+![The quad laid open: printed jacket, braid, two white and two blue conductors, bare copper at the ends](../../assets/photos/cut-canare-l-4e6s-2.webp)
 
 *The quad laid open: printed jacket, braid, two white and two blue conductors, bare copper at the ends. Photo: markertek.com.*
 
@@ -74,7 +74,7 @@ Not everyone is converted. One owner with extensive professional experience call
 
 A third verdict comes from the turntable. One owner comparing leads between deck and phono stage found Kimber's MST-Cu more open and dynamic than the Canare. A phono cartridge is a very different source from a line output, and it is here that the case for the L-4E6S becomes hardest to make.
 
-![Jacket, braid, pale filler and the twisted white and blue conductors, seen at the cut](../../assets/photos/fade-canare-l-4e6s-3.webp)
+![Jacket, braid, pale filler and the twisted white and blue conductors, seen at the cut](../../assets/photos/cut-canare-l-4e6s-3.webp)
 
 *Jacket, braid, pale filler and the twisted white and blue conductors, seen at the cut. Photo: audiophonics.fr.*
 

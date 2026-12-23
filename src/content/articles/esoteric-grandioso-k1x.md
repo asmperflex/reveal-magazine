@@ -14,20 +14,21 @@ summary: "The Grandioso K1X weighs 35 kilograms and draws 30 watts. More than a 
 date: "2026-05-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "¥3,190,000"
+price: "¥3,190,000 / Japan with tax, 2019; $36,000 in the US"
+priceUsd: 36000
 type: "SACD Player"
 pros: ["Open, three-dimensional sound is the aim", "Benefits from an external supply"]
 cons: ["35 kilograms on the shelf", "One owner reports a ground-loop problem with a companion unit"]
 pull: "The aim is easy to state and hard to verify, since few buyers will ever have heard the master."
-sources: [{"label": "esoteric.jp", "url": "https://www.esoteric.jp/en/product/k1x/feature"}, {"label": "esoteric.jp", "url": "https://www.esoteric.jp/en/product/k1x/download"}, {"label": "esoteric.jp", "url": "https://www.esoteric.jp/jp/product/k1x/spec"}, {"label": "Audiogon: has anyone heard esoteric k 01xs and k 01xd or grandioso k1x", "url": "https://forum.audiogon.com/discussions/has-anyone-heard-esoteric-k-01xs-and-k-01xd-or-grandioso-k1x/post?postid=2779458#2779458"}, {"label": "What's Best Forum: grandioso k1x the two esoteric revolutions installed", "url": "https://www.whatsbestforum.com/threads/grandioso-k1x-the-two-esoteric-revolutions-installed.28725/page-3"}, {"label": "Audiogon: esoteric audio grandioso k1x cd sacd player cd sacd players", "url": "https://www.audiogon.com/listings/lisb6867-esoteric-audio-grandioso-k1x-cd-sacd-player-cd-sacd-players"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/drdavid/posts"}, {"label": "teac.co.jp", "url": "https://www.teac.co.jp/int/support/news/6201"}, {"label": "dchav.com.cn", "url": "http://www.dchav.com.cn/qygw/shownews3.asp?id=721"}]
-image: {"src": "../../assets/photos/fade-esoteric-grandioso-k1x-1.webp", "alt": "The K1X from the front: brushed silver, a motorized disc slot, and a blue display one second into track one.", "fit": "cover", "tone": "graphite", "credit": "Esoteric"}
-thumb: {"src": "../../assets/photos/fade-esoteric-grandioso-k1x-1.webp", "alt": "The K1X from the front: brushed silver, a motorized disc slot, and a blue display one second into track one.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "esoteric.jp", "url": "https://www.esoteric.jp/en/product/k1x/feature"}, {"label": "esoteric.jp", "url": "https://www.esoteric.jp/en/product/k1x/download"}, {"label": "esoteric.jp", "url": "https://www.esoteric.jp/jp/product/k1x/spec"}, {"label": "Audiogon: has anyone heard esoteric k 01xs and k 01xd or grandioso k1x", "url": "https://forum.audiogon.com/discussions/has-anyone-heard-esoteric-k-01xs-and-k-01xd-or-grandioso-k1x/post?postid=2779458#2779458"}, {"label": "What's Best Forum: grandioso k1x the two esoteric revolutions installed", "url": "https://www.whatsbestforum.com/threads/grandioso-k1x-the-two-esoteric-revolutions-installed.28725/page-3"}, {"label": "Audiogon: esoteric audio grandioso k1x cd sacd player cd sacd players", "url": "https://www.audiogon.com/listings/lisb6867-esoteric-audio-grandioso-k1x-cd-sacd-player-cd-sacd-players"}, {"label": "teac.co.jp", "url": "https://www.teac.co.jp/int/support/news/6201"}, {"label": "dchav.com.cn", "url": "http://www.dchav.com.cn/qygw/shownews3.asp?id=721"}, {"label": "SoundStage! Ultra", "url": "https://www.soundstagenetwork.com/ultra/index.php/equipment-menu/1016-esoteric-grandioso-k1x-sacd-cd-player-dac-and-grandioso-ps1-power-supply"}]
+image: {"src": "../../assets/photos/cut-esoteric-grandioso-k1x-1.webp", "alt": "The K1X from the front: brushed silver, a motorized disc slot, and a blue display one second into track one.", "fit": "contain", "tone": "studio", "credit": "Esoteric"}
+thumb: {"src": "../../assets/photos/cut-esoteric-grandioso-k1x-1.webp", "alt": "The K1X from the front: brushed silver, a motorized disc slot, and a blue display one second into track one.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 The Grandioso K1X weighs 35 kilograms and draws 30 watts. More than a third of that weight belongs to one assembly, whose only job is to hold a disc still while spinning it. Esoteric put this machine on sale on September 9, 2019, when much of the industry had stopped thinking about disc transports at all.
 
-It was the company's flagship one-box Super Audio CD and CD player, placed above the K-01XD and below the P1X and D1X separates. The Japanese price was ¥3,190,000, tax included; one American enthusiast put the US figure at $36,000. It took a Gold Prize in the Audio Excellence Award 2020, and it has since been discontinued.
+It was the company's flagship one-box Super Audio CD and CD player, placed above the K-01XD and below the P1X and D1X separates. The Japanese price was ¥3,190,000, tax included, and SoundStage! Ultra gave the American one as $36,000 in early 2021, with another $15,000 for the external power supply. It took a Gold Prize in the Audio Excellence Award 2020, and it has since been discontinued.
 
 Esoteric's stated aim is to recreate the original master sound. The K1X brings what the company calls two "revolutions" into a single enclosure: a new transport, the VRDS-ATLAS, and a converter built from discrete parts. The aim is easy to state and hard to verify, since few buyers will ever have heard the master. The reasoning, at least, can be examined. If reading a disc and converting its data are two halves of one task, there is a case for doing both under one roof. Yet once the machine reached its owners, a number of them concluded that one roof was not enough.
 
@@ -55,13 +56,13 @@ Timing comes from the Grandioso Custom VCXO II, a crystal oscillator with a cent
 
 Esoteric's official figures are a signal-to-noise ratio of 113 dB, distortion of 0.0007 percent at 1 kHz, and a frequency range of 5 Hz to 75 kHz. All three apply to Super Audio CD at full level, through the XLR output with the F2 DSD filter setting.
 
-"Discrete" can suggest that nothing integrated lies anywhere in the signal's path. Buyers should not assume so. The word describes the converter, and one enthusiast states that the output stage beyond it uses twelve single MUSES03 operational amplifiers. Another has considered exchanging them for OPA627 or AD744 parts, but hesitates to void the warranty on a player he values at around $40,000. The hesitation seems wise.
+"Discrete" can suggest that nothing integrated lies anywhere in the signal's path. Buyers should not assume so. The word describes the converter, and one enthusiast states that the output stage beyond it uses twelve single MUSES03 operational amplifiers. Another has considered exchanging them for OPA627 or AD744 parts, but hesitates to void the warranty on a player of this price. The hesitation seems wise.
 
 Those who moved up from the K-01XD describe instrumental layers that are easier to tell apart, fuller harmonics, a wider and deeper stage, and bass that starts faster and lands harder. The K1X is said to bring a heavier-duty version of the transport, a different converter, and a better supply, clock and chassis. With so many changes at once, no owner can say which one he is hearing.
 
 One listener who knew Esoteric's P-03, D-03 and G-0s separates says the K-01XD already bettered that stack by a fair amount, and that the K1X belongs to another class again. Someone else ranks it alongside the digital players and converters of MSB and dCS.
 
-![The rear panel: XLR and RCA outputs, optical, coaxial and USB inputs, a 10 MHz clock socket and two DC inlets.](../../assets/photos/fade-esoteric-grandioso-k1x-2.webp)
+![The rear panel: XLR and RCA outputs, optical, coaxial and USB inputs, a 10 MHz clock socket and two DC inlets.](../../assets/photos/melt-esoteric-grandioso-k1x-2.webp)
 
 *The rear panel: XLR and RCA outputs, optical, coaxial and USB inputs, a 10 MHz clock socket and two DC inlets. Photo: Esoteric.*
 
@@ -77,7 +78,7 @@ The second is generosity of supply. Of the four toroidal transformers, separate 
 
 Esoteric wanted finer low-frequency resolution and a more open, three-dimensional sound from all this. Owners' remarks about the bass and the depth of the stage point the same way, though agreement is short of proof. The 30-watt draw puts the hardware in perspective: this is a great deal of storage serving a very modest appetite.
 
-![Lid off: green circuit boards, large capacitors, a silver transformer shield, and gold-plated RCA and XLR connectors at the rear.](../../assets/photos/fade-esoteric-grandioso-k1x-3.webp)
+![Lid off: green circuit boards, large capacitors, a silver transformer shield, and gold-plated RCA and XLR connectors at the rear.](../../assets/photos/cut-esoteric-grandioso-k1x-3.webp)
 
 *Lid off: green circuit boards, large capacitors, a silver transformer shield, and gold-plated RCA and XLR connectors at the rear. Photo: Esoteric.*
 

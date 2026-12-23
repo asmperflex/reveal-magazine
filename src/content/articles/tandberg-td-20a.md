@@ -14,7 +14,7 @@ summary: "A caretaker stands in a stairwell with a broken window catch in his pa
 date: "2026-04-29"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$1,500"
+price: "$1,500 / US, about 1978"
 priceUsd: 1500
 type: "Tape Recorder"
 pros: ["Quiet, dynamic and transparent", "High signal-to-noise ratio"]
@@ -54,9 +54,9 @@ The German service specialist Herr Schmidt, whose name recurs wherever these mac
 
 A recording circuit is set up for a particular tape as a door is hung in a particular frame. The manual states that the TD 20A was adjusted for Maxell UD XL, so an owner using another stock must either choose one that sits close to that setting or have the machine set up afresh. One forum answer recommends RMGI SM 911 or LPR-35 as compatible in bias with Maxell XL1 settings; another owner had his deck re-biased for RMG LPR35. Neither course is exotic. Both acknowledge that the deck's equalization and bias were drawn around a material, and that a change of material is a small alteration to the building.
 
-![A later version of the model, with black faceplate, silver push buttons, two VU meters and two silver metal take-up reels on a black base.](../../assets/photos/fade-tandberg-td-20a-2.webp)
+![The later TD 20A SE, with black faceplate, silver push buttons, two VU meters and two silver metal take-up reels on a black base.](../../assets/photos/cut-tandberg-td-20a-2.webp)
 
-*A later version of the model, with black faceplate, silver push buttons, two VU meters and two silver metal take-up reels on a black base. Photo: skyfiaudio.com.*
+*The later TD 20A SE, with black faceplate, silver push buttons, two VU meters and two silver metal take-up reels on a black base. Photo: skyfiaudio.com.*
 
 Set against a contemporary, the Tandberg is again distinguished by what it records. One man who knows the Sony TC-755 credits it with a bulletproof mechanical drive and great playback, and says that it never made recordings like a Tandberg, which he remembers as costing $1,800 in 1980. There is a ceiling, though, and a former dealer marks it: neither Tandberg nor Revox could faithfully handle tapes recorded on professional Ampex machines, whose headroom and signal-to-noise performance lay beyond them. This was a very good house. It was never a concert hall.
 
@@ -84,9 +84,9 @@ Next door stands the Revox, A-77 or B-77, a building of standard sections whose 
 
 Yet the same circle repeatedly recommends the Revox for its parts, its ease of service and its long-term reliability. One member adds that the Revox heads gave a flatter response and lasted longer, and that its tape speed was usually the more accurate, which complicates any easy division into a gifted house and a dull one.
 
-![A later version of the model: black front panel with two VU meters, silver knobs, push buttons and the tops of the reels in view.](../../assets/photos/fade-tandberg-td-20a-3.webp)
+![The later TD 20A SE: black front panel with two VU meters, silver knobs, push buttons and the tops of the reels in view.](../../assets/photos/fade-tandberg-td-20a-3.webp)
 
-*A later version of the model: black front panel with two VU meters, silver knobs, push buttons and the tops of the reels in view. Photo: skyfiaudio.com.*
+*The later TD 20A SE: black front panel with two VU meters, silver knobs, push buttons and the tops of the reels in view. Photo: skyfiaudio.com.*
 
 Those weighing a purchase also raise the Pioneer 707 and the Tascam 32 and 42B, and there too the availability of parts tends to decide. An owner of the Tandberg 10XD says that he always wanted to move up to the 20A, while another member considers the reel tables of the older 10X, which a parts seller offers, the better components. Desire and prudence live on the same street.
 

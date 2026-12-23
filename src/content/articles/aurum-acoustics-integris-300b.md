@@ -20,9 +20,9 @@ type: "Active Loudspeaker System"
 pros: ["Nothing left to match or doubt", "Valves spared the bass"]
 cons: ["The maker has fallen silent", "Little freedom to change anything"]
 pull: "Such quiet has to be engineered, and the engineering is strict."
-sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/ces2008/010808int/index.html?qt-related_posts=2#qt-related_posts"}, {"label": "SoundStage!: cardas golden reference", "url": "http://mail.soundstageultra.com/equipment/cardas_golden_reference.htm"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/montreal2005/phil2/"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/5028?by_user=lapierre#71750"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/vargus"}, {"label": "Audiogon: aurum acoustics integris cdp", "url": "https://forum.audiogon.com/discussions/aurum-acoustics-integris-cdp/post?postid=222476#222476"}, {"label": "aurumacoustics.com: active300B manual 2006", "url": "http://www.aurumacoustics.com/active300B_manual_2006.pdf"}, {"label": "canadianhifi.com: aurum acoustics complete", "url": "https://canadianhifi.com/shop/classic-audio/aurum-acoustics-complete/?add-to-cart=51202"}]
-image: {"src": "../../assets/photos/fade-aurum-acoustics-integris-300b-1.webp", "alt": "From the wider Aurum Acoustics range, not the Integris 300B.", "fit": "cover", "tone": "graphite", "credit": "canadianhifi.com"}
-thumb: {"src": "../../assets/photos/fade-aurum-acoustics-integris-300b-1.webp", "alt": "From the wider Aurum Acoustics range, not the Integris 300B.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/ces2008/010808int/index.html?qt-related_posts=2#qt-related_posts"}, {"label": "SoundStage!: cardas golden reference", "url": "http://mail.soundstageultra.com/equipment/cardas_golden_reference.htm"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/montreal2005/phil2/"}, {"label": "Audiogon: aurum acoustics integris cdp", "url": "https://forum.audiogon.com/discussions/aurum-acoustics-integris-cdp/post?postid=222476#222476"}, {"label": "aurumacoustics.com: active300B manual 2006", "url": "http://www.aurumacoustics.com/active300B_manual_2006.pdf"}, {"label": "canadianhifi.com: aurum acoustics complete", "url": "https://canadianhifi.com/shop/classic-audio/aurum-acoustics-complete/?add-to-cart=51202"}, {"label": "Stereo Times: Integris Active 300B", "url": "https://stereotimes.com/post/aurum-acoustics-integris-active-300b-fully-integrated-audio-system"}]
+image: {"src": "../../assets/photos/cut-aurum-acoustics-integris-300b-1.webp", "alt": "The loudspeaker of an Integris Active 300B system, in figured golden veneer, as offered by a Canadian dealer.", "fit": "contain", "tone": "studio", "credit": "canadianhifi.com"}
+thumb: {"src": "../../assets/photos/cut-aurum-acoustics-integris-300b-1.webp", "alt": "The loudspeaker of an Integris Active 300B system, in figured golden veneer, as offered by a Canadian dealer.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -47,6 +47,10 @@ The price of this tidiness is that nothing can be casually altered. A passive lo
 ## Five Watts, Properly Employed
 
 The midrange drivers and the tweeters each have their own single-ended stereo amplifier, using directly heated 300B triodes and offering five watts per channel. In a market where amplifiers are often sold by the hundred watts, this looks like a clerical error. The arithmetic says otherwise.
+
+![The Integris electronics on their stand: the CD player and preamplifier above, and below it the amplifier with its four 300B valves and five small triodes](../../assets/photos/fade-aurum-acoustics-integris-300b-2.webp)
+
+*The Integris electronics on their stand: the CD player and preamplifier above, and below it the amplifier with its four 300B valves and five small triodes. Photo: canadianhifi.com.*
 
 The midrange driver is a 6-inch B&C unit with a treated pulp cone and a quoted efficiency of 98dB. If that figure is read in the usual way, for one watt at one metre, five watts adds about 7dB, and 105dB at a metre is a great deal of level for a domestic room. None of the five watts is spent warming a crossover network on the way. The amplifier is also relieved of almost everything below 310Hz, where recorded music tends to make its heaviest demands on power.
 
@@ -76,7 +80,7 @@ A closed system comes with a way of living, and Aurum set it out plainly. The ca
 
 The amplifier weighs 70 pounds, with much of that towards the rear, so two people are advised for unpacking and installation. It prefers an open-sided rack, since valves require air. Aurum offered an isolation rack with Golden Sound ceramic cones for those who wished to have the furniture decided for them as well.
 
-Naturally, someone broke the rules. An owner who signed himself vargus ran the system with the Integris CDP, but also with an Audio Aero Prestige SACD player and a Clearaudio Avantgarde Magnum turntable carrying an Insider Reference cartridge. He used Crystal Cable Ultra interconnects and Richard Gray power conditioning. Having disregarded advice on two fronts, he reported long-term satisfaction. There is no sign that anything exploded. It seems that even a closed house can leave its occupant a window to open, provided it is opened upstream.
+Naturally, someone broke the rules. One owner ran the system with the Integris CDP, but also with an Audio Aero Prestige SACD player and a Clearaudio Avantgarde Magnum turntable carrying an Insider Reference cartridge. He used Crystal Cable Ultra interconnects and Richard Gray power conditioning. Having disregarded advice on two fronts, he reported long-term satisfaction. There is no sign that anything exploded. It seems that even a closed house can leave its occupant a window to open, provided it is opened upstream.
 
 ## The Quiet Afterwards
 

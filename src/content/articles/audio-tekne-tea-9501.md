@@ -20,8 +20,8 @@ pros: ["Wins the warmest praise for its tone", "Nothing to adjust"]
 cons: ["RIAA accuracy only within 1.5 dB", "Tuning means changing the cartridge"]
 pull: "No ladder of resistances, no row of miniature switches, no evening spent moving from 100 ohms to 220 and back again in search of a preference."
 sources: [{"label": "The Absolute Sound: high end audio in japan part two tubes and horns from audio tekne", "url": "https://www.theabsolutesound.com/articles/high-end-audio-in-japan-part-two-tubes-and-horns-from-audio-tekne/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-638&lang=en"}, {"label": "Positive Feedback: hardware reviews", "url": "https://positive-feedback.com/reviews/hardware-reviews/audio-tekne/"}, {"label": "What's Best Forum: current best bet sota phono", "url": "https://www.whatsbestforum.com/threads/current-%E2%80%9Cbest-bet%E2%80%9D-sota-phono.33921/page-3"}, {"label": "soundrebels.com: audio tekne 3", "url": "https://soundrebels.com/audio-tekne-3/"}, {"label": "audioshark.org: end of the road audio tekne system of dreams", "url": "https://www.audioshark.org/threads/end-of-the-road-audio-tekne-system-of-dreams.8906/"}]
-image: {"src": "../../assets/photos/fade-audio-tekne-tea-9501-1.webp", "alt": "The grey-blue face of the TEA-9501, with gold-coloured knobs, selector and input controls, a red power button and tall tube shields standing above.", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-audio-tekne-tea-9501-1.webp", "alt": "The grey-blue face of the TEA-9501, with gold-coloured knobs, selector and input controls, a red power button and tall tube shields standing above.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-audio-tekne-tea-9501-3.webp", "alt": "The rear of the TEA-9501: XLR output, balanced/unbalanced switch, attenuator toggle and the five-pin socket through which power arrives.", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
+thumb: {"src": "../../assets/photos/fade-audio-tekne-tea-9501-3.webp", "alt": "The rear of the TEA-9501: XLR output, balanced/unbalanced switch, attenuator toggle and the five-pin socket through which power arrives.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -59,9 +59,9 @@ Imai is also an advocate of push-pull operation, a method in which two halves of
 
 The LC equalisation belongs to the same argument. Inductors and capacitors can shape the RIAA curve without relying on the series resistances of a conventional passive network, and admirers of the method hear in it a firmer, fuller presentation. The price is that inductors are awkward components, with resistance and capacitance of their own, and holding an LC curve to very fine limits is difficult work. The ±1.5 dB figure should be read with that in mind.
 
-![Valves glow beneath the perforated, vented cover of the grey-blue chassis, with gold lettering across the front.](../../assets/photos/fade-audio-tekne-tea-9501-2.webp)
+![The Audio Tekne system as reviewed: six grey-blue chassis on the floor, the TFA-9501 linestage recognisable by its row of gold knobs.](../../assets/photos/fade-audio-tekne-tea-9501-2.webp)
 
-*Valves glow beneath the perforated, vented cover of the grey-blue chassis, with gold lettering across the front. Photo: positive-feedback.com.*
+*The Audio Tekne system as reviewed: six grey-blue chassis on the floor, the TFA-9501 linestage recognisable by its row of gold knobs. Photo: positive-feedback.com.*
 
 Around all this Imai deploys anti-vibration carbon elements, a sensible precaution where valves and very low-level signals share an enclosure. The enclosure itself is one of two, since the TEA-9501 is a dual-mono design with a separate chassis for each channel. Each measures 750 mm wide, 225 mm high and 240 mm deep. Each weighs 63 kg. Left and right therefore share no metalwork, although they do return to a common source for their power.
 
@@ -71,9 +71,9 @@ That source is the TFA-9501, the companion linestage, which houses the supply. T
 
 The rear panel makes the dependence visible in the form of a five-pin power socket. Around it, the provisions are more accommodating. Inputs and outputs are offered on both RCA and XLR, a switch selects balanced or unbalanced working, and there is an attenuator toggle. Output is quoted at 1.6 V rms as standard, with a maximum of 13 V rms, and power consumption at 70 W.
 
-![The rear of the TEA-9501: XLR output, balanced/unbalanced switch, attenuator toggle and the five-pin socket through which power arrives.](../../assets/photos/fade-audio-tekne-tea-9501-3.webp)
+![The companion TFA-9501 linestage, whose red button switches on the supply for the phono stage.](../../assets/photos/fade-audio-tekne-tea-9501-1.webp)
 
-*The rear of the TEA-9501: XLR output, balanced/unbalanced switch, attenuator toggle and the five-pin socket through which power arrives. Photo: positive-feedback.com.*
+*The companion TFA-9501 linestage, whose red button switches on the supply for the phono stage. Photo: positive-feedback.com.*
 
 The logic of the closed house extends to the wiring. Audio Tekne's own cables have been preferred in use, and aftermarket Harmonix leads were judged to degrade the sound. This need not mean that the latter are poor cables. A system built around many transformers can be particular about the capacitance and impedance it is asked to drive, and a maker who designs the whole chain has presumably voiced it with his own wire in place. The same thinking appears at its fullest in a top-line Audio Tekne system with the SP-9301S loudspeakers, which was described as sweet and coherent: two words that suggest parts agreeing with one another.
 

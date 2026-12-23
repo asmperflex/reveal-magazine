@@ -14,7 +14,7 @@ summary: "The drive unit in the Eclipse TD712zMK2 does not touch the cabinet aro
 date: "2026-05-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$10,600 / pair"
+price: "$10,600 / pair, US, 2015"
 priceUsd: 10600
 type: "Bookshelf Speaker"
 pros: ["Precise, quick and spacious", "No crossover at all"]
@@ -70,7 +70,7 @@ Little of this can be seen in a showroom, yet it accounts for the shape that can
 
 The first TD712z arrived in 2004. The MK2 followed in February 2009 as flagship of the TD range, and it reads as a reply to correspondence. The original was said to have less bass power than conventional hi-fi speakers, and there were requests for a simpler way to adjust its angle.
 
-The first reply is volume, in the architect's sense. The MK2's enclosure holds about 50 per cent more air than its predecessor's. That lowers the back pressure behind the cone, so the diaphragm meets less resistance as it tries to make long wavelengths. The specified range moved from 40 Hz–20 kHz to 35 Hz–26 kHz.
+The first reply is volume, in the architect's sense. The MK2's enclosure holds about 50 per cent more air than its predecessor's. That lowers the back pressure behind the cone, so the diaphragm meets less resistance as it tries to make long wavelengths. The specified range moved from 40 Hz–20 kHz to 35 Hz–26 kHz, with both sets of limits quoted at −10 dB.
 
 The condition attached was that transient response should not suffer. There are familiar ways to coax more low-frequency output from a small speaker, and several of them trade time behaviour for extension: the bass goes deeper, and also hangs on longer. Eclipse's account is that it sought the additional depth while holding to its original priority. The concession was made inside the theory.
 
@@ -82,7 +82,7 @@ The second reply is a screw. The earlier arrangement required tools at four poin
 
 Beneath the head, the stand is part of the loudspeaker. It is made of extruded and die-cast aluminium and filled with kiln-dried sand, which adds mass and damping to a column that might otherwise ring. The mounting uses three spikes in all-point contact, and the base has an integrated spike-on-insulator foot. Since the driver's support runs to this pillar, replacing it with something prettier would mean replacing a working part.
 
-Two heights are listed. The Regular stands 1000 mm tall and weighs 25 kg. The Short stands 611 mm and weighs 18 kg. Both measure 347 mm wide and 431 mm deep. Impedance is 6 ohms, but Eclipse's published figures leave out sensitivity, so anyone with a low-powered amplifier should try the pairing before paying for it. In the United States the price was set at $10,600 per pair.
+Two heights are listed. The Regular stands 1000 mm tall and weighs 25 kg. The Short stands 611 mm and weighs 18 kg. Both measure 347 mm wide and 431 mm deep. Impedance is 6 ohms. The original TD712z was specified, and measured by Stereophile, at 83.5 dB, which is low, so anyone with a low-powered amplifier should try the pairing before paying for it. In the United States the price was set at $10,600 per pair, against $7,000 for the original.
 
 That is a large sum for two small cones, and it invites comparison with conventional speakers on the very terms the design ranks lowest. Its best defence is a chair pulled close. The speaker is recommended for nearfield use, and its imaging has drawn praise in very small rooms. Sitting near raises the proportion of direct sound against reflections from the walls, and it lets modest acoustic output arrive at a useful level. Both suit a single source built around timing.
 

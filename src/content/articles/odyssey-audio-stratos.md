@@ -14,15 +14,15 @@ summary: "The amplifier is on, and nothing is playing. This is the hardest thing
 date: "2026-04-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,375"
+price: "$1,375 / stereo, US"
 priceUsd: 1375
 type: "Power Amplifier"
 pros: ["Compared well with amplifiers at many times its price", "Warm side of neutral"]
 cons: ["Repairs were slow for some owners", "One owner heard it give up when played loud"]
 pull: "A design that stays in production for decades need not recover the cost of a new enclosure every few seasons."
 sources: [{"label": "odysseyaudio.com: Odyssey unified usersmanual 1", "url": "http://odysseyaudio.com/wp-content/uploads/2021/03/Odyssey-unified-usersmanual-1.pdf"}, {"label": "The Absolute Sound: product of the year awards solid state power amps", "url": "https://www.theabsolutesound.com/articles/2014-product-of-the-year-awards-solid-state-power-amps/"}, {"label": "The Absolute Sound: editors choice power amplifiers 1000 3000", "url": "https://test.theabsolutesound.com/articles/2017-editors-choice-power-amplifiers-1000-3000/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?slideshowtimer=4&page=2632"}, {"label": "Audiogon: amps is odyssey worth it", "url": "https://forum.audiogon.com/discussions/amps-is-odyssey-worth-it"}, {"label": "Audiogon: solid state odyssey audio stratos 2018 01 17 amplifiers", "url": "https://www.audiogon.com/listings/solid-state-odyssey-audio-stratos-2018-01-17-amplifiers"}, {"label": "AudioKarma: odyssey amp thread", "url": "https://audiokarma.org/forums/threads/odyssey-amp-thread.674118/page-4#post-17032281"}, {"label": "hifivision.com: odyssey stratos", "url": "https://www.hifivision.com/threads/odyssey-stratos.8181/"}, {"label": "bidspotter.com: lot 7880de27 d095 4a33 948f b50e0051df33", "url": "https://www.bidspotter.com/en-us/auction-catalogues/excess/catalogue-id-auctio2-10151/lot-7880de27-d095-4a33-948f-b50e0051df33"}, {"label": "TMR Audio: odyssey audio stratos extreme mono power amplifier silver pair full factory", "url": "https://tmraudio.com/products/odyssey-audio-stratos-extreme-mono-power-amplifier-silver-pair-full-factory-upgrades"}]
-image: {"src": "../../assets/photos/fade-odyssey-audio-stratos-1.webp", "alt": "The accused, seen head-on: black brushed aluminium, the Odyssey logo and Stratos lettering, and not a display or control in sight.", "fit": "cover", "tone": "graphite", "credit": "audio-exchange.com"}
-thumb: {"src": "../../assets/photos/fade-odyssey-audio-stratos-1.webp", "alt": "The accused, seen head-on: black brushed aluminium, the Odyssey logo and Stratos lettering, and not a display or control in sight.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-odyssey-audio-stratos-1.webp", "alt": "The accused, seen head-on: black brushed aluminium, the Odyssey logo and Stratos lettering, and not a display or control in sight.", "fit": "contain", "tone": "studio", "credit": "audio-exchange.com"}
+thumb: {"src": "../../assets/photos/cut-odyssey-audio-stratos-1.webp", "alt": "The accused, seen head-on: black brushed aluminium, the Odyssey logo and Stratos lettering, and not a display or control in sight.", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 

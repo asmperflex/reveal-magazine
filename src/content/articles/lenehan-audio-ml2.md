@@ -14,14 +14,15 @@ summary: "The room an ML2 asks for, assembled from what its owners say of their 
 date: "2026-04-27"
 updated: "2026-12-23"
 readMinutes: 9
-price: "A$4,500–5,500 / pair"
+price: "A$4,500–5,500 / pair, by version"
+priceUsd: 3300
 type: "Bookshelf Speaker"
 pros: ["Dynamic and clear from an inert cabinet", "Compared by one owner with a Rockport"]
 cons: ["Versions differ greatly", "Asks a lot of floor and amplifier"]
 pull: "An admission of this kind has a value that praise lacks."
-sources: [{"label": "Dagogo: lenehan ml1 reference bookshelf speaker review", "url": "https://www.dagogo.com/lenehan-ml1-reference-bookshelf-speaker-review/#comment-180403"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/8721?by_user=cymbop"}, {"label": "Audiogon: the best speaker for a small room at any price point", "url": "https://forum.audiogon.com/discussions/the-best-speaker-for-a-small-room-at-any-price-point/post?highlight=rega%2Belex&postid=1767112#1767112"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/pitt-giblin-speakers-spinorama-available.65981/page-3#post-2671184"}, {"label": "Audiogon: so i just bought a hegel h390 and", "url": "https://forum.audiogon.com/discussions/so-i-just-bought-a-hegel-h390-and/by_member?username=rixthetrick"}, {"label": "StereoNET: lenehan audio ml2 reference update bookshelf loudspeakers", "url": "https://radar.stereonet.com/listing/22747-lenehan-audio-ml2-reference-update-bookshelf-loudspeakers"}, {"label": "Audiophile Style: lenehan ml2 linited edition", "url": "https://audiophilestyle.com/forums/topic/13600-lenehan-ml2-linited-edition/#comment-183984"}]
-image: {"src": "../../assets/photos/fade-lenehan-audio-ml2-1.webp", "alt": "A Lenehan ML2 in black high gloss, with angled front baffle, a single tweeter above a white-surround woven-cone driver, and brass screws on show.", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-lenehan-audio-ml2-1.webp", "alt": "A Lenehan ML2 in black high gloss, with angled front baffle, a single tweeter above a white-surround woven-cone driver, and brass screws on show.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: lenehan ml1 reference bookshelf speaker review", "url": "https://www.dagogo.com/lenehan-ml1-reference-bookshelf-speaker-review/#comment-180403"}, {"label": "Audiogon: the best speaker for a small room at any price point", "url": "https://forum.audiogon.com/discussions/the-best-speaker-for-a-small-room-at-any-price-point/post?highlight=rega%2Belex&postid=1767112#1767112"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/pitt-giblin-speakers-spinorama-available.65981/page-3#post-2671184"}, {"label": "StereoNET: lenehan audio ml2 reference update bookshelf loudspeakers", "url": "https://radar.stereonet.com/listing/22747-lenehan-audio-ml2-reference-update-bookshelf-loudspeakers"}, {"label": "Audiophile Style: lenehan ml2 linited edition", "url": "https://audiophilestyle.com/forums/topic/13600-lenehan-ml2-linited-edition/#comment-183984"}]
+image: {"src": "../../assets/photos/cut-lenehan-audio-ml2-1.webp", "alt": "A Lenehan ML2 in black high gloss, with angled front baffle, a single tweeter above a white-surround woven-cone driver, and brass screws on show.", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-lenehan-audio-ml2-1.webp", "alt": "A Lenehan ML2 in black high gloss, with angled front baffle, a single tweeter above a white-surround woven-cone driver, and brass screws on show.", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 

@@ -14,13 +14,15 @@ summary: "Sixty O-rings. Purpose-moulded rubber, presenting 120 strands, distrib
 date: "2026-04-20"
 updated: "2026-12-23"
 readMinutes: 10
+price: "£22,500 / UK, Hi-Fi News, 2009"
+priceUsd: 35000
 type: "Turntable"
 pros: ["Superb control of vibration", "Built to last a lifetime"]
 cons: ["Too analytical beside a Lenco for one owner", "The arm lacks azimuth adjustment"]
 pull: "Listeners who find that dull are not mishearing, and those who find it honest are not imagining things."
-sources: [{"label": "sme.co.uk", "url": "https://sme.co.uk/product/mk2-model-30-12/"}, {"label": "sme.co.uk: MODEL 30 12 apr 18", "url": "https://sme.co.uk/audio/wp-content/uploads/sites/1/2019/12/MODEL-30_12-apr-18.pdf"}, {"label": "sme.co.uk", "url": "https://sme.co.uk/heritage/"}, {"label": "What's Best Forum: sme turntables", "url": "https://www.whatsbestforum.com/threads/sme-turntables.10449/#post-190554"}, {"label": "Audiogon: clearaudio innovation wood or sme 20 3", "url": "https://forum.audiogon.com/discussions/clearaudio-innovation-wood-or-sme-20-3/by_member?username=peterayer"}, {"label": "Audiogon: turntables sme 30 platter only 2013 09 26 analog 22101", "url": "https://www.audiogon.com/listings/turntables-sme-30-platter-only-2013-09-26-analog-22101"}, {"label": "What's Best Forum: please help me decide on one of these tables", "url": "https://www.whatsbestforum.com/threads/please-help-me-decide-on-one-of-these-tables.23007/page-2"}, {"label": "cadencedistribution.co.uk: sme model 30 2 mk ii", "url": "https://cadencedistribution.co.uk/product/sme-model-30-2-mk-ii/#brx-footer"}, {"label": "hifi.fan", "url": "https://hifi.fan/sme/products"}]
-image: {"src": "../../assets/photos/fade-sme-model-30-12-owners-1.webp", "alt": "A later version of the Model 30/12: black deck, platter and tonearm on four tall black feet, with the separate power unit, its POWER switch and 33/45 buttons, at left", "fit": "cover", "tone": "graphite", "credit": "SME"}
-thumb: {"src": "../../assets/photos/fade-sme-model-30-12-owners-1.webp", "alt": "A later version of the Model 30/12: black deck, platter and tonearm on four tall black feet, with the separate power unit, its POWER switch and 33/45 buttons, at left", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "sme.co.uk", "url": "https://sme.co.uk/product/mk2-model-30-12/"}, {"label": "sme.co.uk: MODEL 30 12 apr 18", "url": "https://sme.co.uk/audio/wp-content/uploads/sites/1/2019/12/MODEL-30_12-apr-18.pdf"}, {"label": "sme.co.uk", "url": "https://sme.co.uk/heritage/"}, {"label": "What's Best Forum: sme turntables", "url": "https://www.whatsbestforum.com/threads/sme-turntables.10449/#post-190554"}, {"label": "Audiogon: turntables sme 30 platter only 2013 09 26 analog 22101", "url": "https://www.audiogon.com/listings/turntables-sme-30-platter-only-2013-09-26-analog-22101"}, {"label": "What's Best Forum: please help me decide on one of these tables", "url": "https://www.whatsbestforum.com/threads/please-help-me-decide-on-one-of-these-tables.23007/page-2"}, {"label": "cadencedistribution.co.uk: sme model 30 2 mk ii", "url": "https://cadencedistribution.co.uk/product/sme-model-30-2-mk-ii/#brx-footer"}, {"label": "hifi.fan", "url": "https://hifi.fan/sme/products"}]
+image: {"src": "../../assets/photos/cut-sme-model-30-12-owners-1.webp", "alt": "A later version of the Model 30/12: black deck, platter and tonearm on four tall black feet, with the separate power unit, its POWER switch and 33/45 buttons, at left", "fit": "contain", "tone": "studio", "credit": "SME"}
+thumb: {"src": "../../assets/photos/cut-sme-model-30-12-owners-1.webp", "alt": "A later version of the Model 30/12: black deck, platter and tonearm on four tall black feet, with the separate power unit, its POWER switch and 33/45 buttons, at left", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -72,9 +74,9 @@ The platter's top is an iso-damp surface, diamond-turned with a fine scroll, and
 
 One owner of a 30/2 did not care for the result. He reported a zingy sound, poor record support and fractured record centres, and moved to a leather mat with a brass weight. A leather mat with a 2kg brass weight is also credited with a warmer sound than the clamp gives. The change alters what the vinyl rests on and how it is held, a plausible place for tonal character to shift. The fractures deserve attention regardless of taste: tighten the clamp with care, and with an eye on the particular pressing.
 
-![The Model 30/12 on black conical isolation feet, fitted with a black platter mat and an S-shaped tonearm, the separate control unit to the left](../../assets/photos/fade-sme-model-30-12-owners-2.webp)
+![The Model 30/12 on black conical isolation feet, fitted with a black platter mat and an SME tonearm, the separate control unit to the left](../../assets/photos/cut-sme-model-30-12-owners-2.webp)
 
-*The Model 30/12 on black conical isolation feet, fitted with a black platter mat and an S-shaped tonearm, the separate control unit to the left. Photo: SME.*
+*The Model 30/12 on black conical isolation feet, fitted with a black platter mat and an SME tonearm, the separate control unit to the left. Photo: SME.*
 
 A ground rubber belt runs to the sub-platter from a crowned stainless-steel pulley, and the motor sits on urethane mounts. Which motor is another matter. One account gives a custom bi-phase AC synchronous unit; a later SME document describes a three-phase brushless outrunner with eight-pole neodymium magnets and Hall sensors. On paper these are different machines, and a prospective owner should ask which one is fitted to the deck on offer.
 

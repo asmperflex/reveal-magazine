@@ -78,7 +78,7 @@ The Revival amplifiers make the most direct claim to continuity. They recreate t
 
 The STA-25 uses variable fixed bias. Its test points sit near an opening through which the potentiometer shafts are turned with a screwdriver, and owners' discussions give 2 volts as the target. Confirm that against the version in hand. Bias drifts with age: one service case found the output valves "a good way out," a condition that calls for adjustment or for the replacement of tired resistors and capacitors. A 3-amp mains fuse has been suggested, on the grounds that current consumption is similar to the STA-15's, but the correct rating should be verified for the particular unit.
 
-![A Radford badge on the cream cover, four valves in view, and two bias adjustment panels that will want visiting](../../assets/photos/fade-radford-sta-25-3.webp)
+![A Radford badge on the cream cover, four valves in view, and two bias adjustment panels that will want visiting](../../assets/photos/cut-radford-sta-25-3.webp)
 
 *A Radford badge on the cream cover, four valves in view, and two bias adjustment panels that will want visiting. Photo: retrotone.co.uk.*
 
