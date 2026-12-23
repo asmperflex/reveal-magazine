@@ -14,15 +14,15 @@ summary: "To one listener it is \"the HD800 you always wanted.\" Another has alr
 date: "2026-11-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,999"
+price: "$1,999 / US, at launch"
 priceUsd: 1999
 type: "Headphones"
 pros: ["Very light at 270 grams", "Spacious, open presentation"]
 cons: ["Listeners disagree about the bass", "The cable is stiff and passes on noise"]
 pull: "Much of the later quarrel over bass may be read as a disagreement about where that bargain was struck."
-sources: [{"label": "audio-technica.com: ath adx5000", "url": "https://www.audio-technica.com/es-ar/headphones/best-for/audiophile/ath-adx5000"}, {"label": "audio-technica.com: ath adx5000", "url": "https://www.audio-technica.com/en-eu/headphones/type/open-back/ath-adx5000"}, {"label": "audio-technica.com: ath adx5000", "url": "https://www.audio-technica.com/en/ath-adx5000"}, {"label": "Hi-Fi News: audio technica ath adx5000 headphones lab report", "url": "https://www.hifinews.com/content/audio-technica-ath-adx5000-headphones-lab-report?qt-related_posts=2#qt-related_posts"}, {"label": "Hi-Fi News: audio technica ath adx5000 headphones", "url": "https://www.hifinews.com/content/audio-technica-ath-adx5000-headphones"}, {"label": "Hi-Fi News: audio technica ath adx5000 headphones page 2", "url": "https://www.hifinews.com/content/audio-technica-ath-adx5000-headphones-page-2?qt-related_posts=1#qt-related_posts"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/audio-technica-ath-adx5000-review-headphone.24070/"}, {"label": "Head-Fi: audio technica ath adx5000 mini review", "url": "https://www.head-fi.org/threads/audio-technica-ath-adx5000-mini-review.957852/#post-18850732"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=243890&sid=d0cf569afd89b6509ccd4fef1d6451cb#p243890"}, {"label": "Naim Audio Community: show us your headphones", "url": "https://community.naimaudio.com/t/show-us-your-headphones/8095/785"}, {"label": "audio-technica.com.cn", "url": "http://www.audio-technica.com.cn/index.php?op=productdetails&pid=1177"}, {"label": "audio-technica.com.hk", "url": "https://audio-technica.com.hk/index.php?lang=eng&op=productdetails&pid=1185"}]
-image: {"src": "../../assets/photos/fade-audio-technica-ath-adx5000-1.webp", "alt": "The ATH-ADX5000 from the front: a honeycomb grille over the open cup, a padded black headband, and the cable leaving from below.", "fit": "cover", "tone": "graphite", "credit": "moon-audio.com"}
-thumb: {"src": "../../assets/photos/fade-audio-technica-ath-adx5000-1.webp", "alt": "The ATH-ADX5000 from the front: a honeycomb grille over the open cup, a padded black headband, and the cable leaving from below.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio-Technica: ATH-ADX5000", "url": "https://www.audio-technica.com/en/ath-adx5000"}, {"label": "Hi-Fi News: ATH-ADX5000 review", "url": "https://www.hifinews.com/content/audio-technica-ath-adx5000-headphones"}, {"label": "Hi-Fi News: ATH-ADX5000 lab report", "url": "https://www.hifinews.com/content/audio-technica-ath-adx5000-headphones-lab-report"}, {"label": "Audio Science Review: ATH-ADX5000 measurements", "url": "https://www.audiosciencereview.com/forum/index.php?threads/audio-technica-ath-adx5000-review-headphone.24070/"}, {"label": "Head-Fi: ATH-ADX5000 mini review and discussion", "url": "https://www.head-fi.org/threads/audio-technica-ath-adx5000-mini-review.957852/"}, {"label": "Aktives Hören (Germany): headphone discussion", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=243890"}, {"label": "Naim Audio Community: show us your headphones", "url": "https://community.naimaudio.com/t/show-us-your-headphones/8095/785"}, {"label": "Audio-Technica Hong Kong: ATH-ADX5000", "url": "https://audio-technica.com.hk/index.php?lang=eng&op=productdetails&pid=1185"}]
+image: {"src": "../../assets/photos/cut-audio-technica-adx5000-angle.webp", "alt": "The ATH-ADX5000 at an angle: a honeycomb grille over the open cup, silver slider, black headband and two cables leaving from below.", "fit": "contain", "tone": "studio", "credit": "upscaleaudio.com"}
+thumb: {"src": "../../assets/photos/cut-audio-technica-adx5000-angle.webp", "alt": "The ATH-ADX5000 at an angle: a honeycomb grille over the open cup, silver slider, black headband and two cables leaving from below.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -50,7 +50,7 @@ Around this assembly sits what the company calls Core Mount Technology, which po
 
 <!-- cut -->
 
-![Honeycomb mesh and a central dome: the open face of one earcup, with the cable leaving from the bottom.](../../assets/photos/fade-audio-technica-ath-adx5000-3.webp)
+![Honeycomb mesh and a central dome: the open face of one earcup, with the cable leaving from the bottom.](../../assets/photos/cut-audio-technica-adx5000-side.webp)
 
 *Honeycomb mesh and a central dome: the open face of one earcup, with the cable leaving from the bottom. Photo: moon-audio.com.*
 
@@ -68,9 +68,9 @@ The most flattering comparison reaches to electrostatics. One owner found that t
 
 Here the dissent is plentiful. Some owners call the bass lean, or almost non-existent, particularly with genres that depend on it; others hear it as tight and well controlled but not full. Sibilance is reported on female vocals and poorly recorded material, and several owners mention shoutiness or etch, although some still find the treble gentler than the HD800's. And there are the lower mids. Multiple listeners hear a hollow there, which would rob male voices of chest and leave the consonants and upper harmonics comparatively exposed. A baritone heard that way keeps his diction and loses some of his size.
 
-![Black cups, silver headband sliders and suede-look pads: the lightweight frame behind owners' accounts of long, comfortable sessions.](../../assets/photos/fade-audio-technica-ath-adx5000-2.webp)
+![The headphone in profile, with the silver slider above and the cable below.](../../assets/photos/cut-audio-technica-adx5000-front.webp)
 
-*Black cups, silver headband sliders and suede-look pads: the lightweight frame behind owners' accounts of long, comfortable sessions. Photo: upscaleaudio.com.*
+*In profile: the light frame, metal slider and soft pads behind owners' accounts of long, comfortable sessions. Photo: moon-audio.com.*
 
 The amplifiers gathered around the headphone hint at what some owners were trying to correct. The AudioValve Solaris, iFi's Pro iCAN in its tube+ mode and McIntosh amplification are all mentioned for foundation, a more forward bass or a warmer texture. Elsewhere one finds a Pass Labs HPA-1 with a Soekris 2541 converter, a Bryston BHA-1, a Naim Headline, a Lehmann Audio combination, a Topping A90 and D90 MQA stack, and an AK SE200 used in balanced mode. The list spans several schools of design and settles on none of them.
 

@@ -14,15 +14,15 @@ summary: "Sonus faber gives the Aida an official sensitivity of 92 dB SPL for 2.
 date: "2026-10-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$130,000 / pair, original"
+price: "$130,000 / pair, second version, US, 2018"
 priceUsd: 130000
 type: "Floorstanding Speaker"
 pros: ["Warm, gracious character", "Comes to life with solid-state power"]
-cons: ["Impedance dips to 2.23 ohms", "Asks for an amplifier with real reserves"]
+cons: ["Impedance dips to 2.23 ohms and wants an amplifier with real reserves", "Images are less tightly focused than a rival Wilson's"]
 pull: "No amplifier brochure lists this among the running costs."
-sources: [{"label": "sonusfaber.com: tech specs", "url": "https://www.sonusfaber.com/en/products/aida/tech-specs"}, {"label": "sonusfaber.com", "url": "https://www.sonusfaber.com/en/products/aida/details"}, {"label": "sonusfaber.com: specifiche tecniche", "url": "https://www.sonusfaber.com/it/prodotti/aida/specifiche-tecniche"}, {"label": "Stereophile: sonus faber aida loudspeaker measurements", "url": "https://stereophile.com/content/sonus-faber-aida-loudspeaker-measurements"}, {"label": "The Absolute Sound: mcintosh group presents new products at nyc event part two", "url": "https://staging.theabsolutesound.com/articles/mcintosh-group-presents-new-products-at-nyc-event-part-two/"}, {"label": "Stereophile: sonus faber aida loudspeaker page 2", "url": "https://www.stereophile.com/content/sonus-faber-aida-loudspeaker-page-2"}, {"label": "What's Best Forum: sonus faber aida vs lilium", "url": "https://www.whatsbestforum.com/threads/sonus-faber-aida-vs-lilium.39339/"}, {"label": "Audiogon: sf aida or evidence platinum w momentum pre amp", "url": "https://forum.audiogon.com/discussions/sf-aida-or-evidence-platinum-w-momentum-pre-amp?highlight=aidas"}, {"label": "Audiogon: sonus faber aida g2 full range", "url": "https://www.audiogon.com/listings/lisbicd8-sonus-faber-aida-g2-full-range"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/which-speakers-are-the-classical-music-pros-using.12225/page-11#post-863752"}, {"label": "vietnamplus.vn: sonus faber ra mat cap loa co gia toi 79000 bang post142008.vnp", "url": "https://www.vietnamplus.vn/sonus-faber-ra-mat-cap-loa-co-gia-toi-79000-bang-post142008.vnp"}, {"label": "worldwidestereo.com: sonus faber aida ii floorstanding speakers pair walnut", "url": "https://www.worldwidestereo.com/products/sonus-faber-aida-ii-floorstanding-speakers-pair-walnut"}]
-image: {"src": "../../assets/photos/fade-sonus-faber-aida-1.webp", "alt": "The Aida from the front: black baffle, curved flank and pale horizontal lines across dark veneer, none of it hinting at the current required.", "fit": "cover", "tone": "graphite", "credit": "Sonus faber"}
-thumb: {"src": "../../assets/photos/fade-sonus-faber-aida-1.webp", "alt": "The Aida from the front: black baffle, curved flank and pale horizontal lines across dark veneer, none of it hinting at the current required.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Sonus faber Aida review", "url": "https://www.stereophile.com/content/sonus-faber-aida-loudspeaker"}, {"label": "Stereophile: Aida, page 2", "url": "https://www.stereophile.com/content/sonus-faber-aida-loudspeaker-page-2"}, {"label": "Stereophile: Aida measurements", "url": "https://www.stereophile.com/content/sonus-faber-aida-loudspeaker-measurements"}, {"label": "Stereophile: the original Aida at CES 2012", "url": "https://www.stereophile.com/content/sonus-faber-aida"}, {"label": "Sonus faber: Aida technical specifications", "url": "https://www.sonusfaber.com/en/products/aida/tech-specs"}, {"label": "Sonus faber: Aida details", "url": "https://www.sonusfaber.com/en/products/aida/details"}, {"label": "The Absolute Sound: McIntosh Group event, New York", "url": "https://staging.theabsolutesound.com/articles/mcintosh-group-presents-new-products-at-nyc-event-part-two/"}, {"label": "What's Best Forum: Aida against Lilium", "url": "https://www.whatsbestforum.com/threads/sonus-faber-aida-vs-lilium.39339/"}, {"label": "Audiogon: Aida or Evidence Platinum", "url": "https://forum.audiogon.com/discussions/sf-aida-or-evidence-platinum-w-momentum-pre-amp"}, {"label": "World Wide Stereo: Aida II", "url": "https://www.worldwidestereo.com/products/sonus-faber-aida-ii-floorstanding-speakers-pair-walnut"}]
+image: {"src": "../../assets/photos/fade-sonus-faber-aida-room.webp", "alt": "A pair of Aidas in a brick-walled room with McIntosh electronics between them.", "fit": "cover", "tone": "graphite", "credit": "Sonus faber"}
+thumb: {"src": "../../assets/photos/fade-sonus-faber-aida-room.webp", "alt": "A pair of Aidas in a brick-walled room with McIntosh electronics between them.", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -66,7 +66,7 @@ Here adjustment becomes a liability as well as a virtue. One listener found that
 
 One owner reported leaving High and Low at their middle positions and Depth at 2. It is a sensible thing to know and a risky thing to copy, since his room is not yours. Those who say that room and setup make a huge difference with a speaker of this size seem to be on firm ground. Another member assumes that the room should also be precisely tuned, "if done right", a phrase that has emptied many bank accounts.
 
-![With the top open, the Aida shows bare internal panels, wiring and a copper-wound coil, the less photogenic half of the joinery.](../../assets/photos/fade-sonus-faber-aida-2.webp)
+![With the top open, the Aida shows bare internal panels, wiring and a copper-wound coil.](../../assets/photos/fade-sonus-faber-aida-open.webp)
 
 *With the top open, the Aida shows bare internal panels, wiring and a copper-wound coil, the less photogenic half of the joinery. Photo: Sonus faber.*
 
@@ -76,7 +76,7 @@ The cabinet has its own measures. Its double-curved walls are cross-grained Afri
 
 ## What the Number Was Hiding
 
-The second-generation Aida appeared at the Warsaw show in November 2017. It kept the enclosure dimensions of the 2011 original and replaced the internal acoustic design and the driver set. The original cost $130,000 a pair, carbon-fibre pedestals included; the Aida II was listed at $160,000. A UK launch figure of £79,000 has also been reported. Each speaker stands 1725 mm tall and weighs 165 kg, so it arrives by freight and is best put in the right place the first time.
+The second-generation Aida appeared at the Warsaw show in November 2017. It kept the enclosure dimensions of the 2011 original and replaced the internal acoustic design and the driver set. The original was $120,000 a pair in early 2012. The new one was $130,000 when Stereophile reviewed it, pedestals included, and a US dealer has since listed it at $160,000. A UK launch figure of £79,000 has also been reported. Each speaker stands 1725 mm tall and weighs 165 kg, so it arrives by freight and is best put in the right place the first time.
 
 Stereophile's Michael Fremer compared the Aida II directly with his reference Wilson Audio Alexx. He heard a larger, more immersive soundstage from the Sonus faber in every dimension, and bass drum strikes that were more visceral and better defined. Its in-room response was smoother and more even through the midrange and treble. The Alexx placed its images with tighter focus and had slightly more output below 20 Hz.
 
@@ -86,10 +86,10 @@ Other comparisons turn on the bass. A reviewer who had previously used the Wilso
 
 Not everyone is persuaded. One forum member has said that the Aida II may lack ultimate bass punch beside some rivals, though Fremer's bass drum argues the other way. Another finds the Aida a little laid-back next to Dynaudio's Evidence Platinum and prefers the Dane. Both are fair things to want. A speaker whose response slopes gently, and which sends some of its output rearward, is unlikely to suit a listener who likes everything at the front of the queue.
 
-![A pair in gloss black beside McIntosh electronics, a brick wall and a rug, looking entirely at ease about the electricity.](../../assets/photos/fade-sonus-faber-aida-3.webp)
+![An Aida between bookshelves: black baffle, curved flank and pale lines across dark veneer.](../../assets/photos/fade-sonus-faber-aida-library.webp)
 
-*A pair in gloss black beside McIntosh electronics, a brick wall and a rug, looking entirely at ease about the electricity. Photo: Sonus faber.*
+*Black baffle, curved flank and pale lines across dark veneer, none of it hinting at the current required. Photo: Sonus faber.*
 
 So the 92 dB stands, an accurate answer to a narrow question about voltage. The wider question has to be asked at home, with a serious amplifier on loan and an afternoon set aside for three small knobs. Anyone hoping that high sensitivity will excuse the amplifier they already own should ask it before the crates are opened, not after.
 
-Livio Cucuzza, who handled the industrial design, and Paolo Tezzon, the chief acoustic engineer, regard the speaker as a musical instrument. The description is apt in one respect they may not have intended. Instruments reward the player who has the means and the patience, and are indifferent to the one who has only admired them in the case.
+Livio Cucuzza drew the Aida and Paolo Tezzon, the chief acoustic engineer, voiced it. Admirers of the house like to call its loudspeakers musical instruments, a phrase Stereophile's reviewer thinks inexact, since the cabinets are tuned and not played. In one respect it fits. Instruments reward the player who has the means and the patience, and are indifferent to the one who has only admired them in the case.

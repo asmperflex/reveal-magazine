@@ -14,14 +14,14 @@ summary: "Lay a palm against the side panel during a slow bass line and you shou
 date: "2026-11-02"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£1,250 / pair"
+price: "from £1,199 / pair, UK, 2015"
 type: "Bookshelf Speaker"
-pros: ["Lightly damped cabinet aims for speed and detail", "Called fabulous value in review"]
-cons: ["Not for filling a large room at high level", "Sparse crossover leaves driver faults nowhere to hide"]
+pros: ["Lightly built cabinet aims for speed and detail", "Easy load that small triode amplifiers can manage"]
+cons: ["Bass and level are limited in a large room", "One reviewer found piano hard and the balance not entirely neutral"]
 pull: "The invitation is addressed to the listener with a small triode amplifier, a modest space and a taste for moderate volume."
-sources: [{"label": "Hi-Fi+: win a pair of red russell k red 100 loudspeakers worth 1250 must be won", "url": "https://test.hifiplus.com/articles/win-a-pair-of-red-russell-k-red-100-loudspeakers-worth-1250-must-be-won/"}, {"label": "Enjoy the Music: hifi plus", "url": "https://enjoythemusic.com/hifi_plus/135/editorial.htm"}, {"label": "Naim Audio Community: blue tack or gel pads", "url": "https://community.naimaudio.com/t/blue-tack-or-gel-pads/33346/78"}, {"label": "Naim Audio Community: atc scm19 vs dynaudio special 40", "url": "https://community.naimaudio.com/t/atc-scm19-vs-dynaudio-special-40/6946/7"}, {"label": "Naim Audio Community: mixing 200 series with 300 series", "url": "https://community.naimaudio.com/t/mixing-200-series-with-300-series/42742/30"}, {"label": "Naim Audio Community: big system change your thoughts observations appreciated", "url": "https://community.naimaudio.com/t/big-system-change-your-thoughts-observations-appreciated/43719/127"}, {"label": "russellk.be: hi fireview russell k red 100", "url": "https://www.russellk.be/en/reviews-en/hi-fireview-russell-k-red-100/"}, {"label": "richersounds.com: russell k red 100 natural oak in store clearance", "url": "https://www.richersounds.com/russell-k-red-100-natural-oak-in-store-clearance/"}]
-image: {"src": "../../assets/photos/fade-russell-k-red-100-1.webp", "alt": "Twin stand-mounts in oak veneer with black baffles: a dome tweeter above a single mid-bass cone in front, the metal terminal plate behind.", "fit": "cover", "tone": "graphite", "credit": "audiot.co.uk"}
-thumb: {"src": "../../assets/photos/fade-russell-k-red-100-1.webp", "alt": "Twin stand-mounts in oak veneer with black baffles: a dome tweeter above a single mid-bass cone in front, the metal terminal plate behind.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi+: Russell K Red 100 review (2015)", "url": "https://hifiplus.com/articles/russell-k-red-100/"}, {"label": "The Ear: Russell K Red 100 review (2014)", "url": "https://the-ear.net/hardware_review/russell-k-red-100-loudspeaker/"}, {"label": "Hi-Fi+: Red 100 award and reader competition", "url": "https://test.hifiplus.com/articles/win-a-pair-of-red-russell-k-red-100-loudspeakers-worth-1250-must-be-won/"}, {"label": "Naim Audio Community: stands and isolation for the Red 100", "url": "https://community.naimaudio.com/t/blue-tack-or-gel-pads/33346/78"}, {"label": "Naim Audio Community: ATC SCM19 against Dynaudio Special 40", "url": "https://community.naimaudio.com/t/atc-scm19-vs-dynaudio-special-40/6946/7"}, {"label": "Naim Audio Community: mixing 200 and 300 series", "url": "https://community.naimaudio.com/t/mixing-200-series-with-300-series/42742/30"}, {"label": "Russell K: Hi-Fi review of the Red 100", "url": "https://www.russellk.be/en/reviews-en/hi-fireview-russell-k-red-100/"}, {"label": "Richer Sounds: Red 100 in natural oak", "url": "https://www.richersounds.com/russell-k-red-100-natural-oak-in-store-clearance/"}]
+image: {"src": "../../assets/photos/cut-russell-k-red-100-oak.webp", "alt": "A Red 100 pair in natural oak: soft-dome tweeter above a single mid-bass cone at the front, the round terminal plate at the back.", "fit": "contain", "tone": "studio", "credit": "audiot.co.uk"}
+thumb: {"src": "../../assets/photos/cut-russell-k-red-100-oak.webp", "alt": "A Red 100 pair in natural oak: soft-dome tweeter above a single mid-bass cone at the front, the round terminal plate at the back.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -31,7 +31,7 @@ This loudspeaker weighs 10kg. Its walls are 16mm MDF, and inside there is no wad
 
 ## The Permitted Motion
 
-The Red 100 was the first product to carry the Russell K name, a two-way, two-driver stand-mount designed in the UK and built in Poland. A debut often reveals what its maker has been wanting to say, and Kauffman's was an argument with the cabinets he distrusted. He associated thick, heavily damped enclosures with coloration and with sluggishness, a sense that the music has waded through something on its way to the listener. A massive wall can be very quiet, but whatever energy it does take up it may hold and return on its own schedule. Damping material in the path of the rear wave, meanwhile, absorbs without much regard for which parts of the signal we might have wished to keep.
+The Red 100 was the first product to carry the Russell K name, a two-way, two-driver stand-mount designed in the UK and built in Poland. Kauffman had spent years designing for Morel, whose Fat Lady flagship was his. In 2015 *Hi-Fi+* listed the pair at £1,199 in the standard finish, £1,399 in wood veneer and £1,599 in piano gloss, stands not included. A debut often reveals what its maker has been wanting to say, and Kauffman's was an argument with the cabinets he distrusted. He associated thick, heavily damped enclosures with coloration and with sluggishness, a sense that the music has waded through something on its way to the listener. A massive wall can be very quiet, but whatever energy it does take up it may hold and return on its own schedule. Damping material in the path of the rear wave, meanwhile, absorbs without much regard for which parts of the signal we might have wished to keep.
 
 His answer was to build thinner and leave the inside bare. The front baffle is a somewhat sturdier 19mm, which puts the extra thickness where the two drive units are bolted and where a firm anchorage matters most. Elsewhere the panels have their freedom, though it is a supervised freedom. Braces cross the interior above and below the woofer, pierced by apertures that do a second job, acting as tuned acoustic loading for the air that must pass through them. A brace in a conventional box is there to restrain. Here it also shapes.
 
@@ -49,7 +49,7 @@ The treatment of the tweeter is the unusual part. A tweeter generally needs to b
 
 ![A red matte front, with the silk dome on its black plate above the broad black surround of the woofer.](../../assets/photos/fade-russell-k-red-100-3.webp)
 
-*A red matte front, with the silk dome on its black plate above the broad black surround of the woofer. Photo: the-ear.net.*
+*A red matte front, with the silk dome on its black plate above the broad black surround of the woofer. Photo: The Ear.*
 
 Both drive units use ferrite magnets, and both carry copper Faraday rings to cancel distortion arising within the motor itself. That matters in a design of such economy, because a sparse crossover offers few places to hide the faults of a driver. The soft dome and the treated paper cone must be well behaved on their own account, above all around the handover. A voice carries much of its consonant edge there, and a violin much of its bite, and slopes as moderate as these leave both units audibly sharing the work over a fairly broad span.
 
@@ -65,7 +65,7 @@ Energy, however, must go somewhere. One owner reports that the thin walls, the s
 
 It follows that the stand is part of the loudspeaker in all but name. Under a heavily damped design, the support chiefly holds the box at the right height. Under this one, it receives what the cabinet passes down and has some say in what happens next. The manufacturer produces a specialist stand for the purpose. One listener considers the SolidSteel 60 a very good match, and another found that Something Solid's stands worked well with a borrowed pair. Two favourable reports do not make a rule, but they do make a case for hearing speaker and stand together before paying for either. A sideboard or a bookshelf would be asking the furniture to join the band.
 
-![The gloss black pair, one turned to show its dome and woofer, the other its binding posts.](../../assets/photos/fade-russell-k-red-100-2.webp)
+![The gloss black pair, one turned to show its dome and woofer, the other its binding posts.](../../assets/photos/cut-russell-k-red-100-black.webp)
 
 *The gloss black pair, one turned to show its dome and woofer, the other its binding posts. Photo: homemedialimited.co.uk.*
 
@@ -79,7 +79,7 @@ A cabinet that is encouraged to respond will have a temperament, and not everyon
 
 Outside the family, a listener who tried both the Red 100 and ATC's SCM11 placed the Russell K a very close second. One owner moved to the Kudos Super 20A and called it a "more grown up" replacement, a phrase that concedes something to each side, since growing up usually means gaining composure and occasionally means losing a little mischief. Another is contemplating ATC's active SCM40A, and another is moving on in favour of something larger. Rooms change, as do appetites, and a 10kg stand-mount cannot be expected to answer the wish for a much bigger loudspeaker.
 
-Hi-Fi+ found the Red 100 "not an easy speaker to classify", and nonetheless "highly recommended, and fabulous value" at £1,250, with particular regard for the way it makes music fun to listen to. The difficulty of classification seems right. This is a reflex design that aspires to the manners of a sealed one, built lightly where convention builds heavily. Even the finishes decline to settle the matter, running from sober oak veneers to Walnut Burl, Piano Black and High-Gloss White.
+Hi-Fi+ found the Red 100 "not an easy speaker to classify", and nonetheless "highly recommended, and fabulous value" at £1,250, with particular regard for the way it makes music fun to listen to. *The Ear* was as taken with its dynamics and attack, and franker about the cost: piano had a hard sound and lacked the full harmonics of a grand, bass was limited in volume, and the balance was not entirely neutral. The difficulty of classification seems right. This is a reflex design that aspires to the manners of a sealed one, built lightly where convention builds heavily. Even the finishes decline to settle the matter, running from sober oak veneers to Walnut Burl, Piano Black and High-Gloss White.
 
 What it asks of a buyer is modest but firm. Give it a small or medium-sized room. Begin where Hi-Fi+ suggests, about 30cm from the rear wall and toed in slightly, and adjust from there by ear. Put it on proper stands, stable and level. Above all, audition it with the music you play late at night as well as the music you play to impress, because a forward temperament shows itself differently in each.
 

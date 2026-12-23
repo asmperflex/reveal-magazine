@@ -9,20 +9,20 @@ next: "house"
 tier: "high"
 category: "loudspeakers"
 product: "Magnepan Magneplanar MG20.7"
-dek: "The less mass there is to move, the less there is to argue about. The size of the panel follows."
+dek: "A door-sized sheet of film, and the amplifier, the floor and the patience it asks for."
 summary: "A 25 Hz wave is roughly 45 feet long. Magnepan's Magneplanar MG20.7 proposes to launch it from a sheet of plastic film, held in a frame two inches deep, with no box behind it."
 date: "2026-11-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$21,995 / pair"
+price: "$13,850 / pair at launch; later $21,995"
 priceUsd: 21995
 type: "Floorstanding Speaker"
 pros: ["True planar scale with a light diaphragm", "Held up against far dearer systems in review"]
-cons: ["Bass is a matter of area, and area takes room", "Terminals are not made for spade lugs"]
+cons: ["Measured sensitivity is about 6 dB below the claim", "Bass is a matter of area, and area takes room", "Terminals are not made for spade lugs"]
 pull: "A listener who wants the violins to remain violins when the brass comes in over them has reason to lean the other."
-sources: [{"label": "usaudiomart.com: magnepan mg 207", "url": "https://www.usaudiomart.com/details/650086169-magnepan-mg-207/"}, {"label": "save-av.com: magnepan mg20 7i new speaker 24000", "url": "https://www.save-av.com/product/magnepan-mg20-7i-new-speaker-24000/"}, {"label": "rapalloav.co.nz: magnepan mg20 7 planar ribbon loudspeaker wood trim", "url": "https://www.rapalloav.co.nz/product/magnepan-mg20-7-planar-ribbon-loudspeaker-wood-trim/"}, {"label": "usaudiomart.com", "url": "https://www.usaudiomart.com/search.php?keywords=magnepan&sortby=price_desc&page=1"}, {"label": "usaudiomart.com: magnepan magneplanar mg207 with mye steel stands will deliver read for details", "url": "https://www.usaudiomart.com/details/650232196-magnepan-magneplanar-mg207-with-mye-steel-stands-will-deliver-read-for-details/?ref=search&q=magneplanar"}]
-image: {"src": "../../assets/photos/fade-magnepan-magneplanar-mg20-7-1.webp", "alt": "A family face, seen head-on: another speaker from the wider Magnepan range, not the MG20.7", "fit": "cover", "tone": "graphite", "credit": "Magnepan"}
-thumb: {"src": "../../assets/photos/fade-magnepan-magneplanar-mg20-7-1.webp", "alt": "A family face, seen head-on: another speaker from the wider Magnepan range, not the MG20.7", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi News: Magneplanar 20.7 review", "url": "https://www.hifinews.com/content/magnepan-magneplanar-207-loudspeaker"}, {"label": "Hi-Fi News: Magneplanar 20.7 lab report", "url": "https://www.hifinews.com/content/magnepan-magneplanar-207-loudspeaker-lab-report"}, {"label": "The Absolute Sound: Magnepan 20.7 review", "url": "https://www.theabsolutesound.com/articles/magnepan-207-loudspeaker"}, {"label": "Magnepan: 20.7", "url": "https://magnepan.com/products/magnepan-20-7"}, {"label": "Save AV: MG20.7i, with a 2015 review of the 20.7", "url": "https://www.save-av.com/product/magnepan-mg20-7i-new-speaker-24000/"}, {"label": "Rapallo AV (New Zealand): MG20.7", "url": "https://www.rapalloav.co.nz/product/magnepan-mg20-7-planar-ribbon-loudspeaker-wood-trim/"}, {"label": "US Audio Mart: owner's MG20.7", "url": "https://www.usaudiomart.com/details/650086169-magnepan-mg-207/"}, {"label": "US Audio Mart: owner's MG20.7 on Mye stands", "url": "https://www.usaudiomart.com/details/650232196-magnepan-magneplanar-mg207-with-mye-steel-stands-will-deliver-read-for-details/"}]
+image: {"src": "../../assets/photos/cut-magnepan-mg20-7-pair.webp", "alt": "The MG20.7 from the front and the side: a black panel 79 inches tall and barely two inches deep, on a low curved foot.", "fit": "contain", "tone": "studio", "credit": "Hi-Fi News"}
+thumb: {"src": "../../assets/photos/cut-magnepan-mg20-7-pair.webp", "alt": "The MG20.7 from the front and the side: a black panel 79 inches tall and barely two inches deep, on a low curved foot.", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -30,7 +30,7 @@ A 25 Hz wave is roughly 45 feet long. Magnepan's Magneplanar MG20.7 proposes to 
 
 Most of the industry would call that asking for trouble. Planar loudspeakers have long been doubted in the bass, and some makers have answered the doubt by standing a cone woofer in an enclosure beneath a panel. The hybrid gains weight and impact at the bottom. It also asks two quite different machines, one a thin driven sheet open to the room on both faces and the other a piston loading a box, to agree on where one ends and the other begins.
 
-The MG20.7, which was drawing coverage in *The Absolute Sound* by 2015 at the latest, declines the bargain. It is a three-way dipole with no cone and no cabinet, its bass made by the same broad method as its midrange: film, conductor and magnet. The US retail price is listed at $21,995, while a listing that includes GST reads $58,999. Either sum buys a great many conventional loudspeakers. Here it buys a pair of tall, shallow frames that ask for floor, air and a patient owner. Used listings from 2024 to 2026 show that such owners are still to be found.
+The MG20.7, which was drawing coverage in *The Absolute Sound* by 2015 at the latest, declines the bargain. It is a three-way dipole with no cone and no cabinet, its bass made by the same broad method as its midrange: film, conductor and magnet. It cost $13,850 a pair in its early years and $21,995 on later US lists; a New Zealand listing that includes GST reads $58,999. Any of those sums buys a great many conventional loudspeakers. Here it buys a pair of tall, shallow frames that ask for floor, air and a patient owner. Used listings from 2024 to 2026 show that such owners are still to be found.
 
 ## The Reason It Is Big
 
@@ -52,7 +52,7 @@ One owner calls the 20.7 the largest one-piece speaker in the current lineup, se
 
 The treble belongs to a true ribbon, tall and narrow. In a true ribbon the conductor is itself the radiating surface, so there is no dome, former or separate voice coil to be set in motion. Its narrow width favors broad horizontal dispersion, while its height keeps the source long in the vertical plane. A struck cymbal asks a tweeter to start at once and then to fade without adding a ring of its own. The less mass there is to move, the less there is to argue with either instruction.
 
-The midrange is a quasi-ribbon: a very low-mass Mylar diaphragm suspended between rows of magnets on both sides. Here a film carries the conductor. With magnets facing it front and rear, the diaphragm works in a more even field whichever way it moves, and its lightness suits the region where voices, reeds and bowed strings declare their identity. The "t" at the end of a sung word and the grain of rosin at a change of bow are both small, abrupt events. They survive best on a surface that can start and stop without hauling much of itself along.
+The midrange is a quasi-ribbon: a very low-mass Mylar diaphragm suspended, by Magnepan's account, between rows of magnets on both sides. (*Hi-Fi News*, which could not get the maker to describe the insides, assumed magnets on one side only.) Here a film carries the conductor. With magnets facing it front and rear, the diaphragm works in a more even field whichever way it moves, and its lightness suits the region where voices, reeds and bowed strings declare their identity. The "t" at the end of a sung word and the grain of rosin at a change of bow are both small, abrupt events. They survive best on a surface that can start and stop without hauling much of itself along.
 
 The woofer is a larger quasi-ribbon Mylar panel, also driven by opposing magnets. It is the midrange idea given more territory.
 
@@ -68,7 +68,7 @@ The 20.7 also pursues the ideal of a massless line source. No physical diaphragm
 
 Every square inch of this design sends an invoice.
 
-The amplifier receives the first. Sensitivity is quoted at 86 dB at 500 Hz for 2.83 volts, into a 4 ohm load. Into 4 ohms, 2.83 volts is two watts, which puts the equivalent figure near 83 dB for one watt. The amplifier must be comfortable delivering current into that load and must hold voltage in reserve for peaks, since each further 3 dB of level doubles the power required. A professional assessment says that the speaker needs a lot of power and a good deal of room, and stresses suitable associated equipment. A small amplifier may sound pleasant enough through the quiet pages of a score, then turn hard or flat just where the composer wrote *fortissimo*.
+The amplifier receives the first. Sensitivity is quoted at 86 dB at 500 Hz for 2.83 volts, into a 4 ohm load. *Hi-Fi News* measured a mean of 80.4 dB for the same voltage and called the claim about 6 dB optimistic. It also found the impedance falling to 2.5 ohms near 450 Hz, a fairly tough load even though it is largely resistive. The amplifier must be comfortable delivering current into that load and must hold voltage in reserve for peaks, since each further 3 dB of level doubles the power required. A professional assessment says that the speaker needs a lot of power and a good deal of room, and stresses suitable associated equipment. A small amplifier may sound pleasant enough through the quiet pages of a score, then turn hard or flat just where the composer wrote *fortissimo*.
 
 The room pays next. Because the rear wave is as real as the front one, the wall behind the speakers becomes part of the system. Owners and reviewers put the panels 3 to 7 feet out from it, depending on the room, with at least 4 to 5 feet recommended and more counted as better. Distance delays the reflected energy relative to the direct sound, which gives the ear a better chance of placing a singer in front of the players and of keeping the outline of the voice distinct from its echo. Crowd the wall and the reflection arrives early, blurring that outline and disturbing the bass balance. Dipoles demand more care in placement than boxes do, and changes of angle and distance are best tried one at a time.
 
@@ -78,7 +78,11 @@ The largest charge is the old planar complaint. Panels have traditionally strugg
 
 Some listeners prefer the more direct, upfront manner of dynamic and horn-and-cone hybrid designs, especially for rock and jazz. The critic acknowledged as much, while still granting the big Maggies a superior soundstage and sense of surrounding air. A kick drum that hits from a point and a club recording that opens out behind the speakers are different pleasures. Buyers should know which they are chasing.
 
-Some costs are merely practical. One owner notes that the connectors are solid but not designed for spade lugs, so cables terminated that way need adapters. Another found that the dealer had not kept the original wooden crate, and had to have a custom one built to ship the pair. A seller cites Magnepan's shipping weight as 350 lb for both speakers including the crate. That is a freight figure, and should not be confused with product weight, which a dealer gives as 28 kg. The two sit far enough apart that anyone planning around stairs should confirm them before the truck arrives.
+Some costs are merely practical. One owner notes that the connectors are solid but not designed for spade lugs, so cables terminated that way need adapters. Another found that the dealer had not kept the original wooden crate, and had to have a custom one built to ship the pair. A seller cites Magnepan's shipping weight as 350 lb for both speakers including the crate. That is a freight figure. One dealer gives 28 kg as the product weight, which looks far too light for a panel this size, and Magnepan prints none. Anyone planning around stairs should ask before the truck arrives.
+
+![The MG 20.7 terminal plate: gold sockets for the amplifier, jumpers for the midrange and tweeter attenuators, and two fuses.](../../assets/photos/fade-magnepan-mg20-7-terminals.webp)
+
+*The back plate of an MG 20.7. One pair of sockets takes the amplifier; the bridged pairs accept resistors that tame the midrange or the ribbon, and the two fuses stand guard over both. Photo: Hi-Fi News.*
 
 ## Second Owners, First Hearings
 
