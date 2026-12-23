@@ -745,7 +745,7 @@
  {
   "id": "dayens",
   "name": "Dayens",
-  "origin": "Serbia",
+  "origin": "Šabac, Serbia",
   "dek": "Serbian maker of simple, affordable amplifiers.",
   "tier": "high",
   "creed": "First in Reveal: the Dayens Ampino.",
@@ -1215,9 +1215,9 @@
  {
   "id": "genesis-advanced-technologies",
   "name": "Genesis Advanced Technologies",
-  "origin": "United States",
-  "dek": "American loudspeaker maker.",
-  "tier": "high",
+  "origin": "Seattle, USA",
+  "dek": "American maker of line-source loudspeakers, in the line that began with Arnie Nudell’s Infinity IRS.",
+  "tier": "ultra",
   "creed": "First in Reveal: the Genesis Advanced Technologies Genesis 1.1.",
   "philosophy": "Reveal's first piece on this house looks at the Genesis Advanced Technologies Genesis 1.1.",
   "hallmarks": []
@@ -1225,8 +1225,8 @@
  {
   "id": "t-a",
   "name": "T+A",
-  "origin": "Germany",
-  "dek": "German maker of digital sources.",
+  "origin": "Herford, Germany",
+  "dek": "German maker of amplifiers, digital sources and loudspeakers.",
   "tier": "high",
   "creed": "First in Reveal: the T+A MP 3100 HV.",
   "philosophy": "Reveal's first piece on this house looks at the T+A MP 3100 HV.",

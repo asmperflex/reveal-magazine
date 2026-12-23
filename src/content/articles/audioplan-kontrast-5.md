@@ -9,23 +9,26 @@ next: "index"
 tier: "high"
 category: "loudspeakers"
 product: "Audioplan Kontrast 5"
-dek: "The speaker does not lean toward the listener; it leaves the listener to do the leaning, and it is meant to be heard for hours without fatigue."
-summary: "Start with the Diablo, because its two great virtues are the easiest to hear and the easiest to shop for: focus as fine as a needlepoint, and an impact speed that can blind. The Audioplan Kontrast V has neither in that measure."
+dek: "Two boxes, two drivers and one aim: to be heard for hours without being noticed."
+summary: "Audioplan’s Kontrast 5 is a German two-box floorstander from £5,595 a pair. Why its reviewer valued coherence over speed, what the design gives up in air, and how carefully it must be placed."
 date: "2026-11-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£5,595 / pair, UK"
-type: "Floorstanding Speaker"
-pros: ["Completely coherent, in its reviewer's account", "Made to be heard for hours without fatigue"]
-cons: ["Asks for exact toe-in and patience", "Not the choice for needlepoint detail"]
+price: "£5,595 / pair, UK, from, Hi-Fi+"
+specSource: "Figures from Hi-Fi+. For official information, consult Audioplan."
+specs: [["Drivers", "27 mm Scanspeak soft dome; modified Audax mid/bass"], ["Loading", "reflex, slot port at the foot"], ["Response", "36 Hz to 28 kHz"], ["Sensitivity", "86 dB, 1 W / 1 m"], ["Dimensions", "990 × 210 × 310 mm"], ["Weight", "33 kg"]]
+priceUsd: 7500
+type: "Floorstanding loudspeaker"
+pros: ["Completely coherent, in its reviewer’s account", "Bass quick and true to pitch", "Made to be heard for hours without fatigue"]
+cons: ["Less air and sparkle than a beryllium or diamond tweeter gives", "Asks for exact placement and patience", "86 dB on paper limits small valve amplifiers"]
 pull: "Yet a speaker that lets its owner stop assessing it has done something that an assessment is poorly equipped to capture."
-sources: [{"label": "Hi-Fi+: audioplan kontrast v floorstanding loudspeakers", "url": "https://hifiplus.com/articles/audioplan-kontrast-v-floorstanding-loudspeakers/"}, {"label": "theaudiobeat.com: audioplan kantata", "url": "https://www.theaudiobeat.com/equipment/audioplan_kantata.htm"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=2631&sid=4c8e016ec7454347cbc7a33de7906c63"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/129928-hocht%C3%B6ner-in-audioplan-kontrast/&postID=1634400#post1634400"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=15556f1eb3c2ef0a2224301fa5931019&t=47755&pp=10&page=1"}, {"label": "AudioKarma: what mcintosh gear are you using", "url": "https://audiokarma.org/forums/threads/what-mcintosh-gear-are-you-using.58004/page-46"}, {"label": "review33.com: forum message", "url": "https://www.review33.com/avforum/forum_message.php?topic=95100309221433&page=&item=&post=8&sortby="}, {"label": "tirnahifi.org", "url": "https://www.tirnahifi.org/forum/viewtopic.php?t=4956&sid=d2ba9a6e5f7c29e5beb01592e4fb5508&view=print"}]
-image: {"src": "../../assets/photos/fade-audioplan-kontrast-5-1.webp", "alt": "Audioplan Kontrast 5 pair in black gloss, with angular tops, dark fabric grilles and slot ports near the base", "fit": "cover", "tone": "graphite", "credit": "hifiplus.com"}
-thumb: {"src": "../../assets/photos/fade-audioplan-kontrast-5-1.webp", "alt": "Audioplan Kontrast 5 pair in black gloss, with angular tops, dark fabric grilles and slot ports near the base", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi+: Audioplan Kontrast V review", "url": "https://hifiplus.com/articles/audioplan-kontrast-v-floorstanding-loudspeakers/"}, {"label": "The Audio Beat: Audioplan Kantata", "url": "https://www.theaudiobeat.com/equipment/audioplan_kantata.htm"}, {"label": "Aktives Hören (Germany): forum discussion", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=2631&sid=4c8e016ec7454347cbc7a33de7906c63"}, {"label": "Analog Forum (Germany): the tweeter in the Kontrast", "url": "https://www.analog-forum.de/wbboard/index.php?thread/129928-hocht%C3%B6ner-in-audioplan-kontrast/&postID=1634400"}, {"label": "The Art of Sound: forum discussion", "url": "https://theartofsound.net/forum/printthread.php?s=15556f1eb3c2ef0a2224301fa5931019&t=47755&pp=10&page=1"}, {"label": "AudioKarma: a McIntosh system with Audioplan", "url": "https://audiokarma.org/forums/threads/what-mcintosh-gear-are-you-using.58004/page-46"}, {"label": "Review33 (Hong Kong): forum message", "url": "https://www.review33.com/avforum/forum_message.php?topic=95100309221433&page=&item=&post=8&sortby="}, {"label": "Tir na Hi-Fi (Ireland): forum discussion", "url": "https://www.tirnahifi.org/forum/viewtopic.php?t=4956&sid=d2ba9a6e5f7c29e5beb01592e4fb5508&view=print"}]
+image: {"src": "../../assets/photos/cut-audioplan-kontrast-5-walnut.webp", "alt": "A pair of Audioplan Kontrast 5 loudspeakers in walnut on black: one turned to show its terminals, the other its dome tweeter in a separate head above the mid/bass driver", "fit": "contain", "tone": "graphite", "credit": "hifiplus.com"}
+thumb: {"src": "../../assets/photos/cut-audioplan-kontrast-5-walnut.webp", "alt": "A pair of Audioplan Kontrast 5 loudspeakers in walnut on black: one turned to show its terminals, the other its dome tweeter in a separate head above the mid/bass driver", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
-Start with the Diablo, because its two great virtues are the easiest to hear and the easiest to shop for: focus as fine as a needlepoint, and an impact speed that can blind. The Audioplan Kontrast V has neither in that measure. Set the two side by side on those terms and the contest is brief. The German speaker loses.
+Start with Focal's Diablo, the small loudspeaker its reviewer lives with, because its two great virtues are the easiest to hear and the easiest to shop for: focus as fine as a needlepoint, and an impact speed that can blind. The Audioplan Kontrast V, a German floorstander from £5,595 a pair, has neither in that measure. Set the two side by side on those terms and the contest is brief. The German speaker loses.
 
 But what is a loudspeaker being measured for when it is measured against speed? Who decided that the first instant of a note should stand in for the whole of it, including the body that follows, its pitch, its slow decay, and the plain fact that all of these belonged to one instrument played by one person? There is a rival virtue, less eager to announce itself, which we might call coherence: the condition in which a cello passes from its lowest string to its highest without the listener being reminded that the work has been divided among parts. It is hard to demonstrate in half a minute, since it consists largely of things that fail to happen. One notices it late, perhaps an hour into an evening, on realising that one has been following the music and has not once thought about the tweeter.
 
@@ -65,9 +68,9 @@ Air, chiefly, or the particular thing audiophiles mean by it. This fabric dome w
 
 The balance can also be slightly warm at times. In a discussion of the Kontrast 3si, one forum user ventured that the Audax unit, in a Kontrast fitted with the 5-series driver, may carry a slight emphasis in the midrange. The remark is hedged, yet it sits comfortably beside the report of warmth. Anyone with a richly voiced amplifier and a heavily damped room would do well to keep both in mind, since voices and violas may sound a little fuller than strict neutrality would have them. Whether that is colouration or comfort depends partly on what one has been listening to before.
 
-![Kontrast 5 pair in walnut veneer with faceted cabinets, one showing its dome tweeter and woofer, the other its rear terminals](../../assets/photos/fade-audioplan-kontrast-5-2.webp)
+![A pair of Kontrast 5 loudspeakers in black gloss with dark grilles and a slot port at the foot](../../assets/photos/cut-audioplan-kontrast-5-black.webp)
 
-*Kontrast 5 pair in walnut veneer with faceted cabinets, one showing its dome tweeter and woofer, the other its rear terminals. Photo: hifiplus.com.*
+*In black gloss, with the grilles on. The slot at the foot of each cabinet is the port. Photo: hifiplus.com.*
 
 These do not look like oversights. The Kontrast line has its ancestry in models of the early 1980s, and the Mk 5 has more than twenty years of development behind it. According to one forum member, the first series used an Audax HD12X9D25 as its tweeter; if so, no single part has been held sacred. A maker who has had two decades to choose a brighter dome, and arrives at this one, has presumably heard the alternative argument.
 

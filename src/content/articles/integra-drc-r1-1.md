@@ -10,19 +10,21 @@ tier: "high"
 category: "amplification"
 product: "Integra DRC-R1.1"
 dek: "A processor for installers whose best converters serve two channels, while its owners praise the voices in the middle."
-summary: "Inside this processor, the channels are not equal. Front left and right are served by dual AKM AK4490 converters in differential configuration."
+summary: "Integra’s DRC-R1.1 is an 11.2-channel processor for installers, listed at $2,500 in 2018. How its converters are shared out, why its dialogue is praised, and what to test on a used one."
 date: "2026-11-18"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,500 / US list"
+price: "$2,500 / US list, 2018"
+specSource: "Figures from Integra’s announcement and Audioholics. For official information, consult Integra."
+specs: [["Channels", "11.2, all on balanced XLR"], ["Front converters", "AKM AK4490, differential"], ["Surround converters", "AKM AK4458"], ["Certification", "THX Ultra"], ["HDMI", "8 in, 2 out; HDBaseT to 100 m"], ["Weight", "13.5 kg"]]
 priceUsd: 2500
-type: "AV Preamplifier/Processor"
-pros: ["Dense and full-bodied, and recommended for larger rooms", "Works with common control systems"]
-cons: ["The best converters serve the front pair only", "One used unit had needed repair under warranty"]
+type: "AV processor"
+pros: ["Dialogue with body, in one installer’s account", "Balanced outputs on every channel", "Talks both ways with common control systems"]
+cons: ["The best converters serve the front pair only", "Phono noise is quoted at two very different figures", "One used unit had needed XLR repairs under warranty"]
 pull: "The two-way link matters because a control system can read the processor's status as well as send it commands."
-sources: [{"label": "Audiogon: integra drc r1 1 11 2 channel dolby atmos processors", "url": "https://www.audiogon.com/listings/lisa72gb-integra-drc-r1-1-11-2-channel-dolby-atmos-processors"}, {"label": "Audiogon: pre amp suggestions 3", "url": "https://forum.audiogon.com/discussions/pre-amp-suggestions-3/post?postid=1858261#1858261"}, {"label": "Audiogon", "url": "https://www.audiogon.com/listings?classifieds=false&q=Arc&us_only=true"}, {"label": "Audiogon: integra drc r1 1 new sealed full warranty processors", "url": "https://www.audiogon.com/listings/lis8j87d-integra-drc-r1-1-new-sealed-full-warranty-processors"}, {"label": "cepro.com: integra cedia receiver controller hdbaset", "url": "https://www.cepro.com/news/integra_cedia_receiver_controller_hdbaset/3179/"}, {"label": "iaggroup.cn", "url": "https://iaggroup.cn/Installation/case/29.html"}, {"label": "stereo.ru: integra drc r1 1 drx r 1 1", "url": "https://stereo.ru/news/integra-drc-r1-1-drx-r-1-1"}, {"label": "avmagazine.it: integra drx r11 e drc r11 12976", "url": "https://www.avmagazine.it/news/stampa/sorgenti/integra-drx-r11-e-drc-r11_12976.html"}, {"label": "iavlife.com", "url": "https://iavlife.com/42077.html"}, {"label": "gadgetguy.com.au: hundred metres ultrahd integra", "url": "https://www.gadgetguy.com.au/hundred-metres-ultrahd-integra/"}]
-image: {"src": "../../assets/photos/fade-integra-drc-r1-1-1.webp", "alt": "The front panel: a brushed-metal master volume knob, a dot-matrix display reading Dolby Atmos, and a row of input buttons.", "fit": "cover", "tone": "graphite", "credit": "stereo.ru"}
-thumb: {"src": "../../assets/photos/fade-integra-drc-r1-1-1.webp", "alt": "The front panel: a brushed-metal master volume knob, a dot-matrix display reading Dolby Atmos, and a row of input buttons.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: DRC-R1.1 listing", "url": "https://www.audiogon.com/listings/lisa72gb-integra-drc-r1-1-11-2-channel-dolby-atmos-processors"}, {"label": "Audiogon: preamp suggestions", "url": "https://forum.audiogon.com/discussions/pre-amp-suggestions-3/post?postid=1858261"}, {"label": "Audiogon: DRC-R1.1, sealed, listing", "url": "https://www.audiogon.com/listings/lis8j87d-integra-drc-r1-1-new-sealed-full-warranty-processors"}, {"label": "CE Pro: Integra’s HDBaseT receiver and controller", "url": "https://www.cepro.com/news/integra_cedia_receiver_controller_hdbaset/3179/"}, {"label": "IAG Group (China): installation report", "url": "https://iaggroup.cn/Installation/case/29.html"}, {"label": "Stereo.ru: DRC-R1.1 and DRX-R1.1", "url": "https://stereo.ru/news/integra-drc-r1-1-drx-r-1-1"}, {"label": "AV Magazine (Italy): DRX-R1.1 and DRC-R1.1", "url": "https://www.avmagazine.it/news/stampa/sorgenti/integra-drx-r11-e-drc-r11_12976.html"}, {"label": "iavlife (China): DRC-R1.1 in use", "url": "https://iavlife.com/42077.html"}, {"label": "GadgetGuy (Australia): Integra over a hundred metres", "url": "https://www.gadgetguy.com.au/hundred-metres-ultrahd-integra/"}, {"label": "Audioholics: DRX-R1.1 and DRC-R1.1", "url": "https://www.audioholics.com/av-receiver-reviews/integra-drx-r1.1-and-drc-r1.1"}, {"label": "Home Theater HiFi: Integra’s 2018 announcement", "url": "https://hometheaterhifi.com/press-releases/integra-announced-today-first-two-products-2018-drc-r1-1-11-2-channel-network-av-controller-drx-r1-1-11-2-channel-network-av-receiver/"}]
+image: {"src": "../../assets/photos/cut-integra-drc-r1-1-rear.webp", "alt": "The rear panel of the Integra DRC-R1.1: eight HDMI sockets, rows of RCA inputs, and a full row of XLR pre-outs along the bottom held by copper screws", "fit": "contain", "tone": "studio", "credit": "ecoustics.com"}
+thumb: {"src": "../../assets/photos/cut-integra-drc-r1-1-rear.webp", "alt": "The rear panel of the Integra DRC-R1.1: eight HDMI sockets, rows of RCA inputs, and a full row of XLR pre-outs along the bottom held by copper screws", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -30,7 +32,7 @@ Inside this processor, the channels are not equal. Front left and right are serv
 
 Protection from noise is handed out on more democratic terms, and that list takes longer to read. It covers a custom EI transformer inside its own magnetic shield; separate switching supply boards for the upscaling, LCD, preamp, DAC and digital circuits; a dual-skin insulated chassis with cross-bracing; digital processing boards that float in isolation; an inner enclosure that makes the preamp section a box within a box; and chassis screws of pure copper for grounding. No entry is reserved for the front speakers. The surround channel that puts rain behind the sofa has a humbler converter than the front left, yet it benefits from the same campaign against interference.
 
-This is the Integra DRC-R1.1, an 11.2-channel, THX Ultra-certified processor launched in March 2018 as part of the company's Dot 1 series. It contains no power amplifiers. Its job ends at the pre-out, which makes the quality of everything before that point the whole of the argument.
+This is the Integra DRC-R1.1, an 11.2-channel, THX Ultra-certified processor launched in March 2018 as part of the company's Dot 1 series, at $2,500 in the US. It is meant for the installer with a dedicated room and separate amplifiers in mind. It contains no power amplifiers. Its job ends at the pre-out, which makes the quality of everything before that point the whole of the argument.
 
 ## Rank Among Channels
 
@@ -70,9 +72,9 @@ The rest of the phono specification is unambiguous: 3.5 mV sensitivity, 47 kΩ l
 
 Consumption is listed at 70 W for the 120 V version and 65 W for the 220–240 V version, falling to between 0.15 and 0.2 W in standby. The unit weighs 13.1 or 13.5 kg, depending on the listing. That is substantial for a component with no output stages to feed, and a reminder to check the rack shelf.
 
-![The rear panel: HDMI inputs, RCA video and audio connections, XLR pre-outs, AC inlet and silver feet.](../../assets/photos/fade-integra-drc-r1-1-2.webp)
+![Integra's DRX-R1.1 receiver in a panelled home cinema, its display reading Dolby Atmos](../../assets/photos/fade-integra-drx-r1-1-front.webp)
 
-*The rear panel: HDMI inputs, RCA video and audio connections, XLR pre-outs, AC inlet and silver feet. Photo: ecoustics.com.*
+*The sister model: this is the DRX-R1.1 receiver, as the badge at lower right says. It was announced with the processor and adds amplifiers of its own. Photo: stereo.ru.*
 
 ## The Installer's Machine
 
@@ -92,7 +94,7 @@ The neighbouring Integra models are easy to confuse. The DRX-R1.1 is an 11.2-cha
 
 Its recorded partners show the range of uses. One 7.2.4 Dolby Atmos system places it ahead of a Starke Sound AD4 multichannel amplifier and Starke Sound Halo speakers, a combination recommended for rooms of 20 to 40 square metres. An Atmos demonstration room ran it with Wharfedale's IW custom-installation speakers. On one forum, a listener seeking a replacement preamp for a Proceed Amp 5 was pointed toward a used DRC-R1.1 on the grounds that it supports everything. Putting a modern front end before an established power amplifier is a sound use for it.
 
-Older screens call for some care. When one forum member asked how to disable Deep Color for an existing 1080p television, the advice was to turn it off at the source and leave the processor alone. Anyone keeping such a display should test the full chain before the rack is closed.
+Older screens call for some care. When one forum member asked how to disable deep colour for an existing 1080p television, the advice was to turn it off at the source and leave the processor alone. Anyone keeping such a display should test the full chain before the rack is closed.
 
 ## Voices, Rooms and Prices
 

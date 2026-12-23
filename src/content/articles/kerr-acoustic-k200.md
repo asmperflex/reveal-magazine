@@ -9,19 +9,22 @@ next: "feature"
 tier: "high"
 category: "loudspeakers"
 product: "Kerr Acoustic K200"
-dek: "Anyone who has spent an afternoon at a show will know the difficulty: a loudspeaker can only play what somebody else has queued."
-summary: "One man walked into a room at the 2024 North West Audio Show and came out having found his sound of the show. The system was detailed, clean, dynamic, rich and smooth, he told his fellow Naim forum members, with zero glare."
+dek: "One showgoer’s sound of the show left another unmoved. The K200 may simply be reporting what it was given."
+summary: "Kerr Acoustic’s K200 is a 43 kg three-way standmount with a ribbon tweeter and a transmission line. Why show visitors disagree about it, what two reviews found, and what it needs from room and amplifier."
 date: "2026-11-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£19,995 / pair, UK, by finish"
-type: "Standmount Speaker"
-pros: ["Heard as detailed, clean, dynamic and smooth by one show visitor", "Reveals the detail of a recording"]
-cons: ["Another visitor heard too little openness and detail", "Dedicated stands cost about £2,000 more"]
+price: "£19,995 / pair, UK, The Ear, 2026"
+specSource: "Figures from The Ear and StereoNET. For official information, consult Kerr Acoustic."
+specs: [["Drivers", "60 mm ribbon, 75 mm dome midrange, 250 mm Volt woofer"], ["Loading", "transmission line, front vent"], ["Crossover", "370 Hz and 3.6 kHz"], ["Sensitivity", "91 dB, 2.83 V / 1 m"], ["Impedance", "8 ohms nominal"], ["Weight", "43 kg each"]]
+priceUsd: 26800
+type: "Standmount loudspeaker"
+pros: ["Heard as detailed, clean, dynamic and smooth by one show visitor", "Accurate and well integrated, in The Ear’s review", "Easier to place near a wall than its size suggests"]
+cons: ["Harsh recordings stay harsh when played loud", "Another visitor heard too little openness and detail", "Dedicated stands add about £2,000"]
 pull: "That includes detail one might have preferred not to hear, such as the hard edge on a heavily compressed master."
-sources: [{"label": "kerracoustic.com", "url": "https://www.kerracoustic.com/news?offset=1707793163464"}, {"label": "kerracoustic.com: vrpuls 2023 at oslo hifi centre", "url": "https://www.kerracoustic.com/news/2023/3/16/vrpuls-2023-at-oslo-hifi-centre"}, {"label": "kerracoustic.com: Kerr Acoustics K 100 MK II review from AVMENTORGR by Mr Dimitris Stamatakos", "url": "https://www.kerracoustic.com/s/Kerr-Acoustics-K-100-MK-II-review-from-AVMENTORGR-by-Mr-Dimitris-Stamatakos.pdf"}, {"label": "the-ear.net: kerr acoustics k200 take no prisoners", "url": "https://the-ear.net/review-hardware/kerr-acoustics-k200-take-no-prisoners/"}, {"label": "the-ear.net: kerr k200 compromise free compact speaker en", "url": "https://the-ear.net/news/kerr-k200-compromise-free-compact-speaker-en/"}, {"label": "the-ear.net: review hardware cat", "url": "https://the-ear.net/review-hardware-cat/loudspeakers/passive/stand-mount/three-way-2/"}, {"label": "Hifisentralen (Norway): kerr acoustic k200", "url": "https://www.hifisentralen.no/forumet/classifieds/kerr-acoustic-k200.257788/"}, {"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/showthread.php?77862-Northwest-Audio-Show-2024&s=6013e377b72bb9615591eff8e21c4cb5&mode=hybrid"}, {"label": "Naim Audio Community: north west audio show 2024", "url": "https://community.naimaudio.com/t/north-west-audio-show-2024/35399/33"}, {"label": "Hifisentralen (Norway): kerr acoustics k200 high gloss walnut", "url": "https://www.hifisentralen.no/forumet/classifieds/kerr-acoustics-k200-high-gloss-walnut.258242/"}, {"label": "hifichoice.com: kerr acoustic launches k200 loudspeaker", "url": "https://www.hifichoice.com/content/kerr-acoustic-launches-k200-loudspeaker"}, {"label": "petertyson.co.uk: kerr acoustic k200", "url": "https://petertyson.co.uk/kerr-acoustic-k200"}]
-image: {"src": "../../assets/photos/fade-kerr-acoustic-k200-1.webp", "alt": "Light oak on black stands: the K200 pair shows its large bass units, and rather more cabinet than the word \"standmount\" tends to suggest.", "fit": "cover", "tone": "graphite", "credit": "the-ear.net"}
-thumb: {"src": "../../assets/photos/fade-kerr-acoustic-k200-1.webp", "alt": "Light oak on black stands: the K200 pair shows its large bass units, and rather more cabinet than the word \"standmount\" tends to suggest.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Kerr Acoustic: news", "url": "https://www.kerracoustic.com/news?offset=1707793163464"}, {"label": "Kerr Acoustic: VårPULS 2023 at Oslo HiFi Centre", "url": "https://www.kerracoustic.com/news/2023/3/16/vrpuls-2023-at-oslo-hifi-centre"}, {"label": "Kerr Acoustic: K100 Mk II review from AV Mentor (Greece)", "url": "https://www.kerracoustic.com/s/Kerr-Acoustics-K-100-MK-II-review-from-AVMENTORGR-by-Mr-Dimitris-Stamatakos.pdf"}, {"label": "The Ear: Kerr Acoustic K200 review (2026)", "url": "https://the-ear.net/review-hardware/kerr-acoustics-k200-take-no-prisoners/"}, {"label": "The Ear: K200 launch", "url": "https://the-ear.net/news/kerr-k200-compromise-free-compact-speaker-en/"}, {"label": "Hifisentralen (Norway): K200 listing", "url": "https://www.hifisentralen.no/forumet/classifieds/kerr-acoustic-k200.257788/"}, {"label": "The Art of Sound: North West Audio Show 2024", "url": "https://www.theartofsound.net/forum/showthread.php?77862-Northwest-Audio-Show-2024&s=6013e377b72bb9615591eff8e21c4cb5&mode=hybrid"}, {"label": "Naim Audio Community: North West Audio Show 2024", "url": "https://community.naimaudio.com/t/north-west-audio-show-2024/35399/33"}, {"label": "Hifisentralen (Norway): K200 in walnut", "url": "https://www.hifisentralen.no/forumet/classifieds/kerr-acoustics-k200-high-gloss-walnut.258242/"}, {"label": "Hi-Fi Choice: Kerr Acoustic launches the K200", "url": "https://www.hifichoice.com/content/kerr-acoustic-launches-k200-loudspeaker"}, {"label": "Peter Tyson: K200 specification", "url": "https://petertyson.co.uk/kerr-acoustic-k200"}, {"label": "StereoNET: Kerr Acoustic K200 review (2023)", "url": "https://www.stereonet.com/reviews/kerr-acoustic-k200-loudspeaker-review"}]
+image: {"src": "../../assets/photos/cut-kerr-k200-walnut.webp", "alt": "A pair of Kerr Acoustic K200 loudspeakers in walnut: ribbon tweeter, dome midrange, large black Volt woofer and a grille over the port of each", "fit": "contain", "tone": "studio", "credit": "the-ear.net"}
+thumb: {"src": "../../assets/photos/cut-kerr-k200-walnut.webp", "alt": "A pair of Kerr Acoustic K200 loudspeakers in walnut: ribbon tweeter, dome midrange, large black Volt woofer and a grille over the port of each", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -29,7 +32,7 @@ One man walked into a room at the 2024 North West Audio Show and came out having
 
 In Oslo, in 2026, a Norwegian showgoer was disappointed outright. He heard too little openness and too little detail, and he wanted to know why everything was being played so quietly.
 
-These do not read like descriptions of one product. The electronics changed from room to room, as did the records, the walls, the volume and the chairs. What the three accounts share is a large, heavy, three-way standmount called the Kerr Acoustic K200.
+These do not read like descriptions of one product. The electronics changed from room to room, as did the records, the walls, the volume and the chairs. What the three accounts share is a large, heavy, three-way standmount called the Kerr Acoustic K200. It costs from £19,995 a pair in the UK, and it is aimed at listeners who want studio candour in a room too small for the maker's larger models.
 
 ## Witnesses for Both Sides
 
@@ -51,15 +54,11 @@ A loudspeaker that attracts opposite verdicts might be erratic. It might also be
 
 Start at the top. The tweeter is a 60mm "True" ribbon, a modified Fountek, with a diaphragm weighing 0.027g. There is very little there to set in motion or bring to rest, which gives a sound engineering reason to expect it to follow fine treble detail closely. That includes detail one might have preferred not to hear, such as the hard edge on a heavily compressed master.
 
-Below it sits the midrange, a low-distortion doped-fabric dome. Kerr calls it a 3-inch unit, a dealer says 75mm and *Hi-Fi Choice* says 76mm, which we may safely regard as the same dome meeting three different rulers. It is no lightweight. The driver weighs 6kg, most of it in a magnet assembly the dealer puts at 5kg. Its doped, horn-loaded surround is there to aid dispersion, so that the listener at the end of the sofa should hear something closer to what reaches the person in the middle. If a singer's upper register turns thin or strained, this driver is unlikely to keep the news to itself.
+Below it sits the midrange, a low-distortion doped-fabric dome. Kerr calls it a 3-inch unit, a dealer says 75mm and *Hi-Fi Choice* says 76mm, which we may safely regard as the same dome meeting three different rulers. It is no lightweight. It is a Volt unit weighing 6kg, most of it in a magnet assembly the dealer puts at 5kg. Its doped, horn-loaded surround is there to aid dispersion, so that the listener at the end of the sofa should hear something closer to what reaches the person in the middle. If a singer's upper register turns thin or strained, this driver is unlikely to keep the news to itself.
 
 <!-- cut -->
 
 The bass unit is a Volt RV2501, a 250mm Radial design with intercooler technology, and the K200 was the first commercial loudspeaker to use it. At 5.2kg it weighs less than the midrange above it, which is not the usual order of things. Its die-cast aluminium spider is so rigid that one reviewer saw each loudspeaker lifted by a single one of the eight spokes. This is not a recommended domestic procedure, particularly as each cabinet weighs 43kg.
-
-![Walnut veneer, angled: ribbon tweeter, dome midrange and large black woofer, with a black grille panel below.](../../assets/photos/fade-kerr-acoustic-k200-3.webp)
-
-*Walnut veneer, angled: ribbon tweeter, dome midrange and large black woofer, with a black grille panel below. Photo: the-ear.net.*
 
 Behind the bass driver is Kerr's transmission-line loading, in a braced cabinet built exclusively from 24mm Baltic birch plywood. The line guides the woofer's rear output along an internal path to a port at the front, where it can support the lowest octaves. The manufacturer quotes 22Hz to 45kHz. No decibel tolerance accompanies those limits, so treat them as an indication of reach and not as a promise of level at either end.
 
@@ -77,13 +76,13 @@ Set this beside the Oslo visitor and his question. A demonstrator playing quietl
 
 Review conditions offer the other half of the picture. With a 125W Simaudio Moon 600i, Townshend Audio cables and digital cabling from Network Acoustics and Computer Audio Design, the K200 produced a large, accurately drawn soundstage and strong low frequencies. The North West enthusiast heard it with Trilogy monoblocks. Both results suit a speaker whose heavy drivers respond best to an amplifier able to deliver current.
 
-That need not mean a very large amplifier. Sensitivity is a healthy 91dB for 2.83V at 1m, the nominal impedance is 8 ohms, and Jes at Kerr Acoustic says he has had great success with a 30W Class A design. A Cyrus 80 has driven a pair at the Oslo HiFi Show, too. On paper, 30W into such a load is ample for ordinary listening. Paper, however, deals in nominal impedance. Watts alone are a poor shopping guide here: a modest rating with a capable power supply may serve well, while a larger figure without the current behind it may leave bass notes running into one another, their pitch harder to follow.
+That need not mean a very large amplifier. Sensitivity is a healthy 91dB for 2.83V at 1m, the nominal impedance is 8 ohms, and Jes at Kerr Acoustic says he has had great success with a 30W Class A design. A Cyrus 80 has driven a pair at the Oslo HiFi Show, too. On paper, 30W into such a load is ample for ordinary listening. Paper, however, deals in nominal impedance. Watts alone are a poor shopping guide here: a modest rating with a capable power supply may serve well, while a larger figure without the current behind it may leave bass notes running into one another, their pitch harder to follow. StereoNET, whose reviewer drove the K200 with an 18W Class A Sony among other amplifiers, lists a recommendation of around 150W or more and wanted a large room and a capable amplifier to hear it at its best. The same review found a slight emphasis low in the bass, which it put down partly to the loading and partly to the room.
 
 Now for the wall. The front port permits placement closer to the rear boundary than is usual for a speaker of this size. "Closer" is the operative word, and it is not the same as "against". The reviewer noticed a slight chestiness in male voices, probably caused by the proximity of the wall behind. That is the woofer's share of the voice, thickened by the room.
 
 Townshend's Seismic Podium bases removed it, and also improved openness, dynamics, focus and bass texture. Openness, the very quality missed in Oslo, is on that list. In this room, with this pair, the change was worth having. Another floor might give another answer, and moving the speakers forward costs nothing but a second pair of hands.
 
-![Three K200s on black stands, the centre one turned to show its rear plate and terminals: the side of the loudspeaker that has to negotiate with your wall.](../../assets/photos/fade-kerr-acoustic-k200-2.webp)
+![Three K200s on black stands, the centre one turned to show its rear plate and terminals: the side of the loudspeaker that has to negotiate with your wall.](../../assets/photos/cut-kerr-k200-stands.webp)
 
 *Three K200s on black stands, the centre one turned to show its rear plate and terminals: the side of the loudspeaker that has to negotiate with your wall. Photo: the-ear.net.*
 

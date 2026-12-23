@@ -9,19 +9,22 @@ next: "cards"
 tier: "high"
 category: "amplification"
 product: "Dayens Ampino"
-dek: "No active line stage adds gain, noise or a character of its own."
-summary: "You tighten the speaker cable, and the binding post turns with the nut. On a Dayens Ampino that has seen a few years of cable changes, this can happen."
+dek: "A shoebox from Serbia with a passive volume control, a stiff knob and a reputation for embarrassing dearer amplifiers."
+summary: "The Dayens Ampino is a small Class A/B integrated amplifier made in Serbia, reviewed at €220 and later listed at $800. Its circuit, its limits, and the company reviewers have kept it in."
 date: "2026-11-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€220 / 6moons; $800 later"
-type: "Integrated Amplifier"
-pros: ["Praised for the speed with which it answers the music", "Short, simple signal path"]
-cons: ["Lacks weight, say those with reservations", "Stiff volume knob and no remote control"]
+price: "€220 / 6moons; about €600 in Germany, 2014; $800 in the US, 2017"
+specSource: "Figures from 6moons and hifitest.de; published figures disagree, as the article explains. For official information, consult Dayens."
+specs: [["Power", "25 W into 8 ohms, 40 W into 4 (6moons)"], ["Output devices", "Toshiba bipolar pair, Class A/B"], ["Transformer", "100 VA toroidal"], ["Preamplifier", "passive, input relay and Alps volume control"], ["Dimensions", "150 × 90 × 310 mm"], ["Weight", "3.7 kg"]]
+priceUsd: 800
+type: "Integrated amplifier"
+pros: ["Praised for the speed with which it answers the music", "Short, simple signal path", "Close to a FirstWatt F5 on very sensitive speakers, 6moons found"]
+cons: ["Lacks weight, say those with reservations", "Stiff volume knob and no remote control", "Costs far more now than when its name was made"]
 pull: "Weight, refinement and a control that glides under the fingertips are real things, and they cost real money."
-sources: [{"label": "6moons: ampino 2", "url": "http://www.6moons.com/audioreviews/dayens/ampino_2.html"}, {"label": "Stereo Times: dayens ecstasy iv se power amplifier", "url": "https://stereotimes.com/post/dayens-ecstasy-iv-se-power-amplifier/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/subterranean6/posts"}, {"label": "Audiogon: solid state integrated amp lots of positive reviews 800 msrp 2017 09 24", "url": "https://www.audiogon.com/listings/solid-state-integrated-amp-lots-of-positive-reviews-800-msrp-2017-09-24-integrateds"}, {"label": "AudioKarma: integrated amp for sensitive speakers", "url": "https://audiokarma.org/forums/threads/integrated-amp-for-sensitive-speakers.661790/"}, {"label": "Hifisentralen (Norway): dayens ampino integrert forsterker 2x 25 watt", "url": "https://www.hifisentralen.no/forumet/threads/dayens-ampino-integrert-forsterker-2x-25-watt.84133/#post-2313543"}, {"label": "hifitest.de: verstaerker endstufen", "url": "https://www.hifitest.de/test/verstaerker-endstufen/dayens-ampino-9227"}, {"label": "dastereo.ru: concert ltd predstavlyaet integralnik dayens ampino new bourns version custom", "url": "https://dastereo.ru/t/concert-ltd-predstavlyaet-integralnik-dayens-ampino-new-bourns-version-custom-zavershen/162949/105"}]
-image: {"src": "../../assets/photos/fade-dayens-ampino-1.webp", "alt": "Rear panel: binding posts, RCA inputs, mains inlet and gold lettering on textured black. The posts are what the lock washers are for.", "fit": "cover", "tone": "graphite", "credit": "hifitest.de"}
-thumb: {"src": "../../assets/photos/fade-dayens-ampino-1.webp", "alt": "Rear panel: binding posts, RCA inputs, mains inlet and gold lettering on textured black. The posts are what the lock washers are for.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "6moons: Dayens Ampino, page 2", "url": "http://www.6moons.com/audioreviews/dayens/ampino_2.html"}, {"label": "Stereo Times: Dayens Ecstasy IV SE", "url": "https://stereotimes.com/post/dayens-ecstasy-iv-se-power-amplifier/"}, {"label": "Audiogon: Dayens integrated listing (2017)", "url": "https://www.audiogon.com/listings/solid-state-integrated-amp-lots-of-positive-reviews-800-msrp-2017-09-24-integrateds"}, {"label": "AudioKarma: an integrated for sensitive speakers", "url": "https://audiokarma.org/forums/threads/integrated-amp-for-sensitive-speakers.661790/"}, {"label": "Hifisentralen (Norway): Dayens Ampino thread", "url": "https://www.hifisentralen.no/forumet/threads/dayens-ampino-integrert-forsterker-2x-25-watt.84133/"}, {"label": "hifitest.de (Germany): Dayens Ampino test (2014)", "url": "https://www.hifitest.de/test/verstaerker-endstufen/dayens-ampino-9227"}, {"label": "dastereo.ru (Russia): Ampino, Bourns version", "url": "https://dastereo.ru/t/concert-ltd-predstavlyaet-integralnik-dayens-ampino-new-bourns-version-custom-zavershen/162949/105"}, {"label": "6moons: Dayens Ampino", "url": "https://6moons.com/audioreviews/dayens/ampino.html"}]
+image: {"src": "../../assets/photos/cut-dayens-ampino-inside.webp", "alt": "The Dayens Ampino with its lid off: a toroidal transformer behind the front panel, a silver heatsink across the middle, the green circuit board and gold speaker terminals", "fit": "contain", "tone": "studio", "credit": "hifitest.de"}
+thumb: {"src": "../../assets/photos/cut-dayens-ampino-inside.webp", "alt": "The Dayens Ampino with its lid off: a toroidal transformer behind the front panel, a silver heatsink across the middle, the green circuit board and gold speaker terminals", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -31,7 +34,7 @@ Owners have other complaints. The volume control does not rotate with the ease o
 
 ## Following the Shaft Inward
 
-The Ampino is a compact integrated amplifier, handmade in Serbia and on sale in one form or another for many years. Its faults are worth tracing to their sources, because the stiff knob leads directly to the layout.
+The Ampino is a compact integrated amplifier, handmade in Serbia and on sale in one form or another for many years. The first reviews gave its price as €220; an American listing of 2017 put it at $800. It suits a desk, a small room or a pair of sensitive loudspeakers. Its faults are worth tracing to their sources, because the stiff knob leads directly to the layout.
 
 The heatsink is mounted across the inside of the chassis, where it stands as a partition, and the volume control's long shaft has to pass through it. The 6moons reviewer named this as the reason the knob turns less smoothly than those on costlier gear. A long shaft has more opportunity to bind than a short one, and here the user's fingers pay for a decision made about the circuit.
 
@@ -39,7 +42,7 @@ What that decision buys is separation. The transformer is kept cleanly apart fro
 
 The control at the inner end of the shaft has a history of its own. Upgraded versions carry an Alps Blue Velvet potentiometer; earlier ones may have used something else. The Russian Custom unit with the exchanged channels had a Bourns part, later replaced by the Alps. Anyone buying used should therefore establish which version is on the table, and check left and right with a familiar recording before blaming the room.
 
-![Inside the small box: finned heatsink with power transistors bolted on, toroidal transformer to the right, green board with white ceramic resistors.](../../assets/photos/fade-dayens-ampino-2.webp)
+![Inside the small box: finned heatsink with power transistors bolted on, toroidal transformer to the right, green board with white ceramic resistors.](../../assets/photos/fade-dayens-ampino-heatsink.webp)
 
 *Inside the small box: finned heatsink with power transistors bolted on, toroidal transformer to the right, green board with white ceramic resistors. Photo: hifitest.de.*
 
@@ -57,34 +60,26 @@ The transistors are Toshiba devices of the same type Jean Hiraga used in "Le Mon
 
 <!-- cut -->
 
-Mundorf capacitors sit in the signal path of the upgraded versions. The supply is built around a toroidal transformer from Trafomatic, oversized for the job. At this rated output, a generous transformer means less supply sag when a drum stroke or a piano chord asks for current, and more margin into 4 ohms. It does not turn a small amplifier into a large one. It helps a small one behave consistently up to its limit.
+Mundorf capacitors sit in the signal path of the upgraded versions. The supply is built around a toroidal transformer from Trafomatic, a 100 VA part by 6moons' account. At this rated output, that is a generous transformer. It means less supply sag when a drum stroke or a piano chord asks for current, and more margin into 4 ohms. It does not turn a small amplifier into a large one. It helps a small one behave consistently up to its limit.
 
-![Lid off, seen from above: toroidal transformer, silver heatsinks, green circuit board, and gold-plated speaker terminals and IEC inlet at the rear.](../../assets/photos/fade-dayens-ampino-3.webp)
+![Rear panel of the Ampino: four binding posts, one pair of RCA inputs, a mains inlet and gold lettering on black](../../assets/photos/cut-dayens-ampino-rear.webp)
 
-*Lid off, seen from above: toroidal transformer, silver heatsinks, green circuit board, and gold-plated speaker terminals and IEC inlet at the rear. Photo: hifitest.de.*
+*The back of the unit tested in Germany, with a single pair of inputs. The posts are what the lock washers are for. Photo: hifitest.de.*
 
-The name behind the Ampino is Zoran Dobrin of Dayens. There is also an origin story, which Stereotimes passed along with its own warning that it could be fake news: the amplifier was designed for a family member to use while away at school, and was later handed around among friends. Treat it as rumour. It would explain the absence of a remote control, but so would arithmetic.
+The name behind the Ampino is Dobrin: 6moons introduces Dejan Dobrin, an engineer, as owner of Dayens in Šabac. There is also an origin story, which Stereotimes passed along with its own warning that it could be fake news: the amplifier was designed for a family member to use while away at school, and was later handed around among friends. Treat it as rumour. It would explain the absence of a remote control, but so would arithmetic.
 
 ## Figures That Disagree
 
 Published specifications for the Ampino vary with who is publishing them, and the gaps are wide enough to affect a purchase.
 
 | Item | One source | Another source |
-
 |---|---|---|
-
 | Power into 8 ohms | 25 W (distributors) | 36 W (German review table); about 30 W (same review, text) |
-
 | Power into 4 ohms | 40 W (distributors) | 52 W (German review table) |
-
 | Signal-to-noise ratio | >100 dB (distributors) | 91 dB(A) (German review table) |
-
 | Frequency response | 1 Hz–200 kHz (manufacturer/distributor) | 4 Hz–200 kHz (another distributor) |
-
 | Dimensions | 150 × 285 × 90 mm (distributors) | 150 × 90 × 310 mm, W × H × D (German review) |
-
 | Analogue inputs | One RCA (German review table) | Two (integrated amplifier sales listing) |
-
 | Price | €220 (6moons) | About €600 (German review); $800 MSRP (classified listing) |
 
 The German review also gives total harmonic distortion as 0.009 per cent. Weight is 3.7 kg. Input sensitivity is unspecified, so anyone with a low-output source should try the pairing before paying for it.
