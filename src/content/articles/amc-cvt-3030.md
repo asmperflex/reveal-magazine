@@ -10,19 +10,21 @@ tier: "high"
 category: "amplification"
 product: "AMC CVT 3030"
 dek: "A valve integrated whose output tubes are soldered in place."
-summary: "It begins as an ordinary re-tube. The lid is off and the light is good."
+summary: "AMC sold a valve integrated amplifier for the price of a mid-range transistor one, and soldered its output valves to the board. How it sounded to a magazine and to owners, what a repairer found inside, and what to check."
 date: "2026-09-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,000"
-priceUsd: 1000
-type: "Integrated Amplifier"
+price: "just under $900 / US, Stereophile, 1993"
+priceUsd: 900
+specs: [["Output", "30 W per channel"], ["Output valves", "four EL34"], ["Inputs", "seven, including phono"], ["Loudspeakers", "4 and 8 ohm terminals"], ["Idle consumption", "about 142 W, estimated"], ["Dimensions", "17 × 4.5 in front"]]
+specSource: "Figures from Stereophile, owners and a repair bench."
+type: "Hybrid integrated amplifier"
 pros: ["Full and dynamic for the money", "Drives a Harbeth with ease, one owner reports"]
 cons: ["Tubes are awkward to replace", "Printed values and board may differ"]
 pull: "The chassis is steel, plenty of it, and the whole thing is heavy in the arms."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/64221-amc-cvt-3030/&postID=813890#post813890"}, {"label": "diyAudio: amc cvt 3030 ground problem", "url": "https://www.diyaudio.com/community/threads/amc-cvt-3030-ground-problem.433121/#post-8133123"}, {"label": "AudioKarma: amc cvt3030as el34 30wpc ss pre tube amp", "url": "https://audiokarma.org/forums/threads/amc-cvt3030as-el34-30wpc-ss-pre-tube-amp.385642/#post-4870724"}, {"label": "Audiogon: integrated tube amp for 1000 00 clams", "url": "https://forum.audiogon.com/discussions/integrated-tube-amp-for-1000-00-clams/post?postid=498878#498878"}, {"label": "wassada.com: bbs detail", "url": "https://www.wassada.com/bbs_detail.php?bbs_num=14821&tb=board_pic_pds&id=&num=&pg=&start=22375"}, {"label": "sb-lab.eu", "url": "https://www.sb-lab.eu/tag/valvole/page/12/"}]
-image: {"src": "../../assets/photos/fade-amc-cvt-3030-1.webp", "alt": "The black angled front of the CVT 3030: three knobs, a phones jack, a green power button and its green lamp, with perforated vents above", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-amc-cvt-3030-1.webp", "alt": "The black angled front of the CVT 3030: three knobs, a phones jack, a green power button and its green lamp, with perforated vents above", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Analog Forum (Germany): AMC CVT 3030", "url": "https://www.analog-forum.de/wbboard/index.php?thread/64221-amc-cvt-3030/&postID=813890#post813890"}, {"label": "diyAudio: a ground fault in the CVT 3030", "url": "https://www.diyaudio.com/community/threads/amc-cvt-3030-ground-problem.433121/"}, {"label": "AudioKarma: AMC CVT3030as", "url": "https://audiokarma.org/forums/threads/amc-cvt3030as-el34-30wpc-ss-pre-tube-amp.385642/"}, {"label": "Audiogon: a valve amplifier for $1,000", "url": "https://forum.audiogon.com/discussions/integrated-tube-amp-for-1000-00-clams/post?postid=498878#498878"}, {"label": "Wassada (South Korea): CVT 3030 photos", "url": "https://www.wassada.com/bbs_detail.php?bbs_num=14821&tb=board_pic_pds&id=&num=&pg=&start=22375"}, {"label": "SB-Lab (Italy): a repair bench on the CVT 3030", "url": "https://www.sb-lab.eu/tag/valvole/page/12/"}, {"label": "Stereophile: AMC CVT-3030 review (1993)", "url": "https://www.stereophile.com/content/amc-cvt-3030-integrated-amplifier"}]
+image: {"src": "../../assets/photos/fade-amc-cvt-3030-front.webp", "alt": "The black front of the CVT 3030, with the name printed at top centre, a green power button, a headphone socket and a row of round knobs", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/fade-amc-cvt-3030-front.webp", "alt": "The black front of the CVT 3030, with the name printed at top centre, a green power button, a headphone socket and a row of round knobs", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -42,7 +44,7 @@ Bias, the standing current that sets how hard each valve works when no music is 
 
 ## A Modern Valve Amplifier, on a Budget
 
-The intention behind the CVT 3030 makes good sense when one remembers the moment. Valves were enjoying a revival in the early 1990s, and AMC offered a way in without the price of the grander names or the nursing demanded by a temperamental antique. One source dates manufacture to 1992; another lists a CVT3030A variant from 1996 onward. The American list price was $1,000.
+The intention behind the CVT 3030 makes good sense when one remembers the moment. Valves were enjoying a revival in the early 1990s, and AMC offered a way in without the price of the grander names or the nursing demanded by a temperamental antique. One source dates manufacture to 1992; another lists a CVT3030A variant from 1996 onward. *Stereophile* gave the American price as just under $900 in 1993; $1,000 is also quoted.
 
 AMC's answer was a hybrid. Transistors, of the MOSFET and FET family, handle the input, line and driver stages, taking a small signal and making it large enough to work the valves. Four EL34s, two to a channel, then deliver it to the loudspeakers in push-pull, one of each pair pulling as the other pushes.
 
@@ -54,11 +56,11 @@ That 30 watts RMS per channel is the figure on which owners, price guides and a 
 
 The power supply rectifies with silicon diodes, and one enthusiast has wondered whether purists passed the amplifier by for want of a valve rectifier. The phono stage is also solid state, built around the familiar NE5532 op-amp on rails of plus and minus 15 volts. There are seven inputs in all, counting phono, CD, DAT, tuner, video, auxiliary and a tape loop, and gold-plated posts serve loudspeakers of 4 and 8 ohms.
 
-![RCA inputs in gold, the tape in and out connections and red and black speaker posts on the black rear panel, beneath a ventilated top](../../assets/photos/fade-amc-cvt-3030-2.webp)
+![The rear panel of the CVT 3030, with a row of RCA sockets at the left and red and black loudspeaker terminals at the right](../../assets/photos/fade-amc-cvt-3030-rear.webp)
 
-*RCA inputs in gold, the tape in and out connections and red and black speaker posts on the black rear panel, beneath a ventilated top. Photo: springair.de.*
+*The rear panel, with separate terminals for 4 and 8 ohm loudspeakers. Photo: springair.de.*
 
-There are family resemblances too. One enthusiast notes that the factory also built NAD components, which would account for a certain look. Another identifies the CVT 3030 as the integrated version of the CVT 2030 power amplifier. It is also remembered as having earned a place among Stereophile's recommended components and a good review in The Absolute Sound. A later "as" version added tube sockets and claimed improved circuitry, which rather suggests that the soldered valves had not gone unremarked.
+There are family resemblances too. One enthusiast notes that the factory also built NAD components, which would account for a certain look. Another identifies the CVT 3030 as the integrated version of the CVT 2030 power amplifier. It is also remembered as having earned a place among *Stereophile*'s recommended components and a good review in *The Absolute Sound*. A later "as" version added tube sockets and claimed improved circuitry, which rather suggests that the soldered valves had not gone unremarked.
 
 ## What the Repair Bench Found
 
@@ -74,12 +76,13 @@ Owners have had their own episodes. One lost a screen grid resistor to burning a
 
 There is even talk, shared with Audio Innovations amplifiers and seconded by another voice, of a tendency to catch fire. How often it has happened, nobody says. With red-plating and scorched connectors already in the file, though, it is reason enough not to leave the amplifier running in an empty house.
 
-![The rear of a later version of the model, with RCA inputs and tape loops, four gold speaker posts and an IEC mains inlet with fuse holder](../../assets/photos/fade-amc-cvt-3030-3.webp)
+![The rear of a later version, with gold loudspeaker posts and a mains socket in place of a fixed lead](../../assets/photos/cut-amc-cvt-3030-rear-later.webp)
 
-*The rear of a later version of the model, with RCA inputs and tape loops, four gold speaker posts and an IEC mains inlet with fuse holder. Photo: theaudioexperts.com.au.*
+*A later version, with gold loudspeaker posts and a mains inlet. Photo: theaudioexperts.com.au.*
 
 ## What the Owners Heard
 
+*Stereophile*'s reviewer heard little added colour in 1993, a punchy mid-bass and a wide stage. Depth was foreshortened, small shifts in level went missing, and the midrange was neither rich nor lush.
 And yet people liked it, and some preferred it to more respectable machinery.
 
 One owner reports that it drives a Harbeth with ease and sounds full and dynamic. Another runs it into large Seeburg DDS-1 loudspeakers and is satisfied. A listener who heard it with Piccolinos and with a speaker derived from the Solo20 found it neutral, with a good presentation of space.

@@ -10,21 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Grimm Audio LS1"
 dek: "Seen from the side, the Grimm Audio LS1 is barely there: 160 mm of depth, less than many a hardback shelf."
-summary: "Seen from the side, the Grimm Audio LS1 is barely there: 160 mm of depth, less than many a hardback shelf. Walk round to the front and it spreads to 520 mm, a broad panel on legs with its tweeter slung beneath the woofer."
+summary: "Grimm's LS1 is wide on purpose and only 160 mm deep, with its amplifiers and processing built in. How the shape steers sound away from the walls, why some listeners want more bass, and which settings to check."
 date: "2026-08-31"
 updated: "2026-12-23"
 readMinutes: 10
-type: "Active Loudspeaker"
+price: "€10,000 / pair, Hi-Fi News, at launch; LS1c $26,500, US, Stereophile, 2025"
+priceUsd: 26500
+specs: [["Drivers", "220 mm magnesium woofer, 27 mm dome"], ["Crossover", "1,550 Hz, linear phase"], ["Response", "20 Hz to 27 kHz with subwoofers"], ["Maximum level", "about 105 dB"], ["Dimensions", "1150 × 520 × 160 mm"], ["Weight", "43 kg each, LS1c"]]
+specSource: "Figures from Grimm Audio and Stereophile, 2025. For official information, consult the maker."
+type: "Active loudspeaker"
 pros: ["Even tone across the seats", "Free software updates"]
 cons: ["Very wide front", "Commits the owner to built-in electronics"]
 pull: "The cabinet exists to control direction, and direction determines how much of the listening room is added to the recording."
-sources: [{"label": "grimmaudio.com: complete makeover of ls1 firmware and software", "url": "https://www.grimmaudio.com/news/complete-makeover-of-ls1-firmware-and-software/"}, {"label": "grimmaudio.com: LS1 manual 2025 V0", "url": "https://www.grimmaudio.com/wordpress/wp-content/uploads/LS1-manual-2025-V0.4.pdf"}, {"label": "Stereophile: grimm truth eelco grimm grimm audio", "url": "https://www.stereophile.com/content/grimm-truth-eelco-grimm-grimm-audio"}, {"label": "Hi-Fi News: grimm audio ls1 10000", "url": "https://hifinews.com/content/grimm-audio-ls1-%E2%82%AC10000?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "The Absolute Sound: grimm audio appoints distributor for the us and canada", "url": "https://www.theabsolutesound.com/articles/grimm-audio-appoints-distributor-for-the-us-and-canada/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/grimm-audio-ls1c-sb1-dsp-speaker-review.63015/page-18#post-2311980"}, {"label": "diyAudio: grimm audio ls1 design pdf", "url": "https://www.diyaudio.com/community/attachments/grimm-audio-ls1-design-pdf.516078"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=71416&sid=47c67d6398de16b6941e553fa4628180#p71416"}, {"label": "What's Best Forum: active and dsp correction in grimm ls1 reviewed by hifinews", "url": "https://www.whatsbestforum.com/threads/active-and-dsp-correction-in-grimm-ls1-reviewed-by-hifinews.2755/#post-38003"}, {"label": "grimmaudio.de: komplette ueberarbeitung der ls1 firmware und software", "url": "https://www.grimmaudio.de/neuigkeiten/komplette-ueberarbeitung-der-ls1-firmware-und-software/#content"}, {"label": "grimm-audio.ru: hifi products", "url": "https://grimm-audio.ru/hifi-products/loudspeakers/ls1/index.html"}]
-image: {"src": "../../assets/photos/fade-grimm-audio-ls1-1.webp", "alt": "A later version of the LS1, with bamboo front baffle, copper-capped woofer and the small tweeter set beneath it, on its black matte cabinet and stand", "fit": "cover", "tone": "graphite", "credit": "Grimm Audio"}
-thumb: {"src": "../../assets/photos/fade-grimm-audio-ls1-1.webp", "alt": "A later version of the LS1, with bamboo front baffle, copper-capped woofer and the small tweeter set beneath it, on its black matte cabinet and stand", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Grimm Audio: new firmware and software", "url": "https://www.grimmaudio.com/news/complete-makeover-of-ls1-firmware-and-software/"}, {"label": "Grimm Audio: LS1 manual, 2025 (PDF)", "url": "https://www.grimmaudio.com/wordpress/wp-content/uploads/LS1-manual-2025-V0.4.pdf"}, {"label": "Stereophile: an interview with Eelco Grimm", "url": "https://www.stereophile.com/content/grimm-truth-eelco-grimm-grimm-audio"}, {"label": "Hi-Fi News: Grimm Audio LS1", "url": "https://hifinews.com/content/grimm-audio-ls1-%E2%82%AC10000"}, {"label": "The Absolute Sound: Grimm in the US and Canada", "url": "https://www.theabsolutesound.com/articles/grimm-audio-appoints-distributor-for-the-us-and-canada/"}, {"label": "Audio Science Review: LS1c and SB1 measured", "url": "https://www.audiosciencereview.com/forum/index.php?threads/grimm-audio-ls1c-sb1-dsp-speaker-review.63015/page-18"}, {"label": "diyAudio: LS1 design paper", "url": "https://www.diyaudio.com/community/attachments/grimm-audio-ls1-design-pdf.516078"}, {"label": "Aktives Hören (Germany): Grimm LS1", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=71416&sid=47c67d6398de16b6941e553fa4628180#p71416"}, {"label": "What's Best Forum: the LS1 in Hi-Fi News", "url": "https://www.whatsbestforum.com/threads/active-and-dsp-correction-in-grimm-ls1-reviewed-by-hifinews.2755/"}, {"label": "Grimm Audio Russia: LS1", "url": "https://grimm-audio.ru/hifi-products/loudspeakers/ls1/index.html"}, {"label": "Stereophile: LS1c specifications and price (2025)", "url": "https://www.stereophile.com/content/grimm-audio-ls1c-active-loudspeaker-system-specifications"}]
+image: {"src": "../../assets/photos/melt-grimm-ls1-bamboo.webp", "alt": "An LS1 with a bamboo front between rounded dark brown sides, its pale woofer above a small tweeter", "fit": "cover", "tone": "graphite", "credit": "Grimm Audio"}
+thumb: {"src": "../../assets/photos/melt-grimm-ls1-bamboo.webp", "alt": "An LS1 with a bamboo front between rounded dark brown sides, its pale woofer above a small tweeter", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
-Seen from the side, the Grimm Audio LS1 is barely there: 160 mm of depth, less than many a hardback shelf. Walk round to the front and it spreads to 520 mm, a broad panel on legs with its tweeter slung beneath the woofer. Fashion has spent decades narrowing loudspeakers. Grimm went the other way, and the reason lies in what a cabinet does to a voice before the room has had its turn.
+Seen from the side, the Grimm Audio LS1 is barely there: 160 mm of depth, less than many a hardback shelf. Walk round to the front and it spreads to 520 mm, a broad panel on legs with its tweeter slung beneath the woofer. It cost €10,000 a pair when *Hi-Fi News* reviewed it, electronics included, and suits a buyer ready to give up separate amplifiers. The LS1c version was $26,500 in the United States in 2025. Fashion has spent decades narrowing loudspeakers. Grimm went the other way, and the reason lies in what a cabinet does to a voice before the room has had its turn.
 
 At low frequencies a loudspeaker radiates in every direction; higher up, its own front panel begins to steer the sound forward. The change between the two is the baffle step, and a narrow cabinet places it where the ear is busy with voices and instruments. Widen the front and the transition slides downward. On the LS1, introduced around 2010–2011 as a studio tool for mixing and mastering, it arrives at around 250 Hz, a region where room modes already govern what reaches the chair and one more irregularity has less left to spoil. Above that point, the speaker can keep its energy pointed at the listener.
 
@@ -62,9 +66,9 @@ HiFi News compared the speaker's measured flatness favourably with others it had
 
 Processing takes time. Latency is 7.3 ms in two-way operation and 40 ms in the three-way arrangement, where subwoofers join through a second-order Linkwitz-Riley crossover at 70 Hz, linearised in normal mode. A low-latency mode returns the figure to 7.3 ms and leaves that lower crossover uncorrected. For music at home the delay is of little consequence. For monitoring a live performer or working to picture, it is a setting to check.
 
-![A later version of the LS1 in black, its white woofer cone and copper dust cap above the small dome tweeter, framed by tall black side supports](../../assets/photos/fade-grimm-audio-ls1-2.webp)
+![An LS1 in black, with a pale woofer cone and copper-coloured centre above the small tweeter, between two rounded legs](../../assets/photos/melt-grimm-ls1-black.webp)
 
-*A later version of the LS1 in black, its white woofer cone and copper dust cap above the small dome tweeter, framed by tall black side supports. Photo: Grimm Audio.*
+*The same shape in black. The rounded sides form the legs and hold the electronics. Photo: Grimm Audio.*
 
 ## What the Width Charges
 
@@ -98,9 +102,9 @@ Control comes in several forms. Grimm's MU1 streamer connects over the proprieta
 
 Firmware and control-software updates are free to existing owners, a real benefit when so much of the loudspeaker is code. Installing them takes some planning. A system normally run from an MU1 must be connected temporarily to a computer through an LS1i or the control cable, and UC1 users must update the UC1 first. An optional warning flashes the power LEDs when the speaker is driven beyond its linear region; it is informative, but can become annoying at only slightly elevated levels. Each LS1 draws 16 W at idle.
 
-![A later version of the LS1 with bamboo-veneer baffle and dark brown side supports, its copper-capped woofer riding above the small dome tweeter](../../assets/photos/fade-grimm-audio-ls1-3.webp)
+![A complete LS1 on a tiled floor beside a wooden stool, showing the open space between its two legs](../../assets/photos/fade-grimm-ls1-room.webp)
 
-*A later version of the LS1 with bamboo-veneer baffle and dark brown side supports, its copper-capped woofer riding above the small dome tweeter. Photo: Grimm Audio.*
+*A complete LS1, about 115 cm high. The space between the legs can hold a subwoofer. Photo: Grimm Audio.*
 
 ## The Room's Share
 

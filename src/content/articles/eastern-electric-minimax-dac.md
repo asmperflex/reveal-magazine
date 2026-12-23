@@ -10,23 +10,27 @@ tier: "high"
 category: "digital"
 product: "Eastern Electric Minimax DAC"
 dek: "A well-regarded converter that invites its owner to finish the job."
-summary: "Run an Eastern Electric Minimax DAC straight into a power amplifier and nothing will appear to be wrong. There is a volume knob on the front, so the idea seems reasonable."
+summary: "Eastern Electric's Minimax put a flagship converter chip in a $750 box and left the valve and op-amps for the owner to change. Why it needs a preamplifier after it, and what each change is likely to do."
 date: "2026-08-30"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Reference DAC"
+price: "$750 / US, 6moons and Dagogo, 2010"
+priceUsd: 750
+specs: [["Chip", "ESS ES9018"], ["Inputs", "USB, optical, coaxial, BNC, AES"], ["Valve", "one 12AU7, can be bypassed"], ["Output", "3 V valve, 2.5 V solid state"], ["Output impedance", "22 kΩ valve, 10 kΩ solid state"], ["Weight", "3 kg"]]
+specSource: "Figures from Eastern Electric and 6moons. For official information, consult the maker."
+type: "Digital-to-analogue converter"
 pros: ["Excellent value, by forum accounts", "Valve or solid-state output"]
 cons: ["Chip upgrades can disappoint", "Loads matter with the valve stage"]
 pull: "The arrangement suits a listener who enjoys controlled experiment and keeps notes."
-sources: [{"label": "Enjoy the Music: eastern electric minimax dac plus", "url": "https://enjoythemusic.com/magazine/equipment/1212/eastern_electric_minimax_dac_plus.htm"}, {"label": "Dagogo: audio blast eastern electric minimax dac opamp rolling", "url": "https://www.dagogo.com/audio-blast-eastern-electric-minimax-dac-opamp-rolling/#respond"}, {"label": "Dagogo: audio blast eastern electric minimax dac", "url": "https://www.dagogo.com/audio-blast-eastern-electric-minimax-dac/"}, {"label": "Audiogon: eastern electric minimax dac da converters", "url": "https://www.audiogon.com/listings/lisa3e89-eastern-electric-minimax-dac-da-converters?refsource=hifishark"}, {"label": "Head-Fi: eastern electric minimax tube dac 32 bit dac", "url": "https://www.head-fi.org/threads/eastern-electric-minimax-tube-dac-32-bit-dac.495800/page-66"}, {"label": "diyAudio: eastern electric minimax dac jr optional sparkos opamps", "url": "https://www.diyaudio.com/community/threads/eastern-electric-minimax-dac-jr-optional-sparkos-opamps.411685/"}, {"label": "AudioKarma: any real tube dacs", "url": "https://audiokarma.org/forums/threads/any-real-tube-dacs.509093/#post-6616155"}, {"label": "eeaudio.com: eeaudio 20102", "url": "http://eeaudio.com/eeaudio_20102.htm"}, {"label": "bursonaudio.com: eastern electric minimax dac plus with burson v5 opamp upgrade", "url": "https://bursonaudio.com/our-blog/eastern-electric-minimax-dac-plus-with-burson-v5-opamp-upgrade/?currency=USD"}]
-image: {"src": "../../assets/photos/fade-eastern-electric-minimax-dac-1.webp", "alt": "Two silver knobs, four small buttons and a power switch: the Minimax's black brushed-aluminium face gives little hint of the choices waiting inside", "fit": "cover", "tone": "graphite", "credit": "glowinthedarkaudio.com"}
-thumb: {"src": "../../assets/photos/fade-eastern-electric-minimax-dac-1.webp", "alt": "Two silver knobs, four small buttons and a power switch: the Minimax's black brushed-aluminium face gives little hint of the choices waiting inside", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: Minimax DAC Plus", "url": "https://enjoythemusic.com/magazine/equipment/1212/eastern_electric_minimax_dac_plus.htm"}, {"label": "Dagogo: op-amps in the Minimax DAC", "url": "https://www.dagogo.com/audio-blast-eastern-electric-minimax-dac-opamp-rolling/"}, {"label": "Dagogo: Minimax DAC review (2010)", "url": "https://www.dagogo.com/audio-blast-eastern-electric-minimax-dac/"}, {"label": "Audiogon: Minimax DAC listing", "url": "https://www.audiogon.com/listings/lisa3e89-eastern-electric-minimax-dac-da-converters?refsource=hifishark"}, {"label": "Head-Fi: Minimax DAC", "url": "https://www.head-fi.org/threads/eastern-electric-minimax-tube-dac-32-bit-dac.495800/page-66"}, {"label": "diyAudio: Minimax DAC Junior", "url": "https://www.diyaudio.com/community/threads/eastern-electric-minimax-dac-jr-optional-sparkos-opamps.411685/"}, {"label": "AudioKarma: valve converters", "url": "https://audiokarma.org/forums/threads/any-real-tube-dacs.509093/"}, {"label": "Eastern Electric: Minimax DAC", "url": "http://eeaudio.com/eeaudio_20102.htm"}, {"label": "Burson Audio: op-amps in the Minimax DAC Plus", "url": "https://bursonaudio.com/our-blog/eastern-electric-minimax-dac-plus-with-burson-v5-opamp-upgrade/?currency=USD"}, {"label": "6moons: Eastern Electric Minimax DAC", "url": "https://6moons.com/audioreviews/easternelectric/dac.html"}]
+image: {"src": "../../assets/photos/fade-minimax-dac-front.webp", "alt": "The Minimax DAC on weathered boards: a black front with four small buttons, a volume knob and an input selector in silver", "fit": "cover", "tone": "graphite", "credit": "glowinthedarkaudio.com"}
+thumb: {"src": "../../assets/photos/fade-minimax-dac-front.webp", "alt": "The Minimax DAC on weathered boards: a black front with four small buttons, a volume knob and an input selector in silver", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 Run an Eastern Electric Minimax DAC straight into a power amplifier and nothing will appear to be wrong. There is a volume knob on the front, so the idea seems reasonable. The connections are correct. Music plays. Yet drum strokes may land softer than they should, and a bass line can lose its weight and lowest notes. The unit isn't faulty. The likely cause is printed in the specification: an output impedance of 22 kΩ in tube mode and 10 kΩ in solid-state mode, which describes a source poorly equipped to drive an amplifier of modest input impedance. The DAC needs help.
 
-To see why anyone would persevere, go back to 2010. ESS Technology's ES9018, the 32-bit converter sold under the Sabre Reference name, was a chip with flagship ambitions, and here it was in an affordable box weighing about 3 kg. It suited a particular kind of listener: one who read data sheets, kept a few spare valves in a drawer and regarded a manufacturer's final decision as an opening proposal. For that listener the Minimax supplied the silicon and then, rather unusually, declined to settle what should come after it.
+To see why anyone would persevere, go back to 2010. ESS Technology's ES9018, the 32-bit converter sold under the Sabre Reference name, was a chip with flagship ambitions, and here it was in a $750 box weighing about 3 kg. It suited a particular kind of listener: one who read data sheets, kept a few spare valves in a drawer and regarded a manufacturer's final decision as an opening proposal. For that listener the Minimax supplied the silicon and then, rather unusually, declined to settle what should come after it.
 
 ## The Year the Chip Came Down
 
@@ -56,9 +60,9 @@ One owner's arrangement shows what is at stake. With a Dodd tube buffer placed b
 
 This changes the arithmetic of ownership. A buyer attracted by an inexpensive converter must count the preamp among its requirements. Someone who already has a suitable one loses nothing. Someone planning a two-box system of DAC and power amplifier should budget for a third box, or look elsewhere.
 
-![Gold RCA analogue outputs, a full row of digital inputs and the 12AU7's window: the rear panel is where system planning begins](../../assets/photos/fade-eastern-electric-minimax-dac-3.webp)
+![The rear of the Minimax DAC, with one pair of RCA outputs, five digital inputs and a round opening for the valve](../../assets/photos/fade-minimax-dac-rear.webp)
 
-*Gold RCA analogue outputs, a full row of digital inputs and the 12AU7's window: the rear panel is where system planning begins. Photo: glowinthedarkaudio.com.*
+*The rear panel, with five digital inputs and one pair of outputs. Photo: glowinthedarkaudio.com.*
 
 ## A Tube That May Be Removed
 
@@ -76,9 +80,9 @@ Those who keep the valve soon start exchanging it. The stock Shuguang 12AU7 has 
 
 No ranking of these tubes would survive contact with a second system. The valve is heard through the preamp, amplifier and loudspeakers that follow, and through the taste of the person who paid for them. The sensible method is to establish the buffered connection first, compare the two output modes with the stock tube, and only then begin shopping. Otherwise a fine old Telefunken may be asked to repair a fault that belongs to an impedance mismatch.
 
-![A 12AU7 at the rear, with RCA and BNC sockets nearby: the valve is an option the owner can weigh, exchange or leave out](../../assets/photos/fade-eastern-electric-minimax-dac-2.webp)
+![The rear of the Minimax DAC seen from above, with the glass tip of its valve showing in a round opening beside the outputs](../../assets/photos/fade-minimax-dac-valve.webp)
 
-*A 12AU7 at the rear, with RCA and BNC sockets nearby: the valve is an option the owner can weigh, exchange or leave out. Photo: dagogo.com.*
+*The valve sits behind the round opening and can be changed from outside. Photo: dagogo.com.*
 
 ## Sockets and Consequences
 

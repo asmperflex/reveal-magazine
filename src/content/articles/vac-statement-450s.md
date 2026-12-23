@@ -10,23 +10,25 @@ tier: "high"
 category: "amplification"
 product: "VAC Statement 450S"
 dek: "A flagship valve amplifier whose claimed and measured watts need reading together."
-summary: "Somewhere between VAC's brochure and an Italian test bench, the Statement 450S mislaid about two-thirds of its power. The official rating is 225 watts per channel."
+summary: "VAC rates its Statement 450S at 225 watts a channel; an Italian magazine measured far less at one per cent distortion. What the two chassis contain, how the amplifier behaved at shows, and which questions to put to the maker."
 date: "2026-08-30"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$46,000 / 2018"
+price: "$46,000 / US, 2018"
 priceUsd: 46000
-type: "Tube Power Amplifier"
+specs: [["Rated output", "225 W per channel"], ["Measured output", "77 W and 69 W at 1% distortion"], ["Output valves", "eight KT88"], ["Response", "4 Hz to 75 kHz"], ["Loudspeakers", "2, 4 and 8 ohm terminals"], ["Weight", "212 lb in two chassis"]]
+specSource: "Figures from VAC and Mondo Audio (Italy). For official information, consult the maker."
+type: "Valve power amplifier"
 pros: ["Refined driver and supply design", "Separate supply on machined feet of its own"]
 cons: ["Measured power below the claim at low distortion", "Large, heavy and hot"]
 pull: "The paperwork is less tidy than the engineering intent."
-sources: [{"label": "vac-amps.com", "url": "http://www.vac-amps.com/pages/PowerAmps.html"}, {"label": "Dagogo: ces show report i", "url": "https://www.dagogo.com/2011-ces-show-report-i/2/"}, {"label": "Enjoy the Music: Gershman Acoustics exaSound VAC Nordost Cables", "url": "https://enjoythemusic.com/Florida_Audio_Expo_2020/Garofalo/Gershman_Acoustics_exaSound_VAC_Nordost_Cables.htm"}, {"label": "The Absolute Sound: valve amplification company statement 450i iq integrated amplifier", "url": "https://www.theabsolutesound.com/articles/valve-amplification-company-statement-450i-iq-integrated-amplifier/"}, {"label": "What's Best Forum: capitol audio fest show reports", "url": "https://www.whatsbestforum.com/threads/capitol-audio-fest-show-reports.26717/"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/5052?page=3"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/mbump/posts"}, {"label": "What's Best Forum: positive feedback visit to greg weavers part 1", "url": "https://www.whatsbestforum.com/threads/positive-feedback-visit-to-greg-weavers-part-1.28319/"}, {"label": "mondoaudio.it", "url": "http://www.mondoaudio.it/img/uploaded/files/VAC/STATE450s.pdf"}, {"label": "theaudioanalyst.com: TAS 305 GW VAC 450i iQ", "url": "https://theaudioanalyst.com/wp-content/uploads/2020/06/TAS-305-GW-VAC_450i_iQ.pdf"}]
-image: {"src": "../../assets/photos/fade-vac-statement-450s-1.webp", "alt": "The two-chassis stack from behind, in black: the audio section, with its binding posts, XLR and RCA inputs, sits above the separate power supply", "fit": "cover", "tone": "graphite", "credit": "scottwalkeraudio.com"}
-thumb: {"src": "../../assets/photos/fade-vac-statement-450s-1.webp", "alt": "The two-chassis stack from behind, in black: the audio section, with its binding posts, XLR and RCA inputs, sits above the separate power supply", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "VAC: power amplifiers", "url": "http://www.vac-amps.com/pages/PowerAmps.html"}, {"label": "Dagogo: CES 2011", "url": "https://www.dagogo.com/2011-ces-show-report-i/2/"}, {"label": "Enjoy the Music: Florida Audio Expo 2020", "url": "https://enjoythemusic.com/Florida_Audio_Expo_2020/Garofalo/Gershman_Acoustics_exaSound_VAC_Nordost_Cables.htm"}, {"label": "The Absolute Sound: VAC Statement 450i iQ", "url": "https://www.theabsolutesound.com/articles/valve-amplification-company-statement-450i-iq-integrated-amplifier/"}, {"label": "What's Best Forum: Capital Audiofest", "url": "https://www.whatsbestforum.com/threads/capitol-audio-fest-show-reports.26717/"}, {"label": "Audiogon: an owner's system", "url": "https://www.audiogon.com/systems/5052?page=3"}, {"label": "Audiogon: an owner's posts", "url": "https://forum.audiogon.com/users/mbump/posts"}, {"label": "What's Best Forum: a visit to a reviewer", "url": "https://www.whatsbestforum.com/threads/positive-feedback-visit-to-greg-weavers-part-1.28319/"}, {"label": "Mondo Audio (Italy): Statement 450S on the bench (PDF)", "url": "http://www.mondoaudio.it/img/uploaded/files/VAC/STATE450s.pdf"}, {"label": "The Audio Analyst: VAC 450i iQ (PDF)", "url": "https://theaudioanalyst.com/wp-content/uploads/2020/06/TAS-305-GW-VAC_450i_iQ.pdf"}]
+image: {"src": "../../assets/photos/fade-vac-statement-450s-rear.webp", "alt": "The Statement 450S from behind, in black: the amplifier with its row of loudspeaker terminals stands on a separate power supply", "fit": "cover", "tone": "graphite", "credit": "scottwalkeraudio.com"}
+thumb: {"src": "../../assets/photos/fade-vac-statement-450s-rear.webp", "alt": "The Statement 450S from behind, in black: the amplifier with its row of loudspeaker terminals stands on a separate power supply", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-Somewhere between VAC's brochure and an Italian test bench, the Statement 450S mislaid about two-thirds of its power. The official rating is 225 watts per channel. The bench recorded 77 watts from one channel and 69 from the other, into 8 ohms at 1% total harmonic distortion.
+Somewhere between VAC's brochure and an Italian test bench, the Statement 450S mislaid about two-thirds of its power. The amplifier cost $46,000 in 2018 and is aimed at large rooms, and its official rating is 225 watts per channel. The bench recorded 77 watts from one channel and 69 from the other, into 8 ohms at 1% total harmonic distortion.
 
 Valve power has always been a negotiated quantity. A watt is exact, but an amplifier's wattage depends on where one agrees to stop turning up the signal, into what load, with what waveform and from what wall voltage. The Williamson design of 1947 made its name with some 15 watts and very low distortion. The ultra-linear connection, anticipated by Alan Blumlein and popularised by David Hafler and Herbert Keroes in the early 1950s, offered designers a route between triode manners and pentode output. As the market grew, so did the liberties taken with ratings, until the United States Federal Trade Commission imposed rules on power claims in 1974.
 
