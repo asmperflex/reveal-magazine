@@ -10,33 +10,39 @@ tier: "high"
 category: "loudspeakers"
 product: "Cerwin-Vega DC-12"
 dek: "A big-coned American floorstander whose budget went, with admirable candour, on moving air."
-summary: "Roughly 5,800 to 6,000 Norwegian kroner, handed across a counter at HiFi Klubben, once bought a pair of floorstanding loudspeakers with a 12-inch woofer apiece. It did not buy a printed circuit board for the crossover, nor, in the opinion of one repairer, a crossover of any great strength."
+summary: "In Norway a pair cost about 6,000 kroner new. The money went on a 12-inch woofer, a filter to keep it in line and not much else; owners love it, repair it and warn each other about cheap amplifiers."
 date: "2026-11-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "NOK 6,000 / pair new, Norway, owners' figures"
+priceUsd: 850
 type: "Floorstanding Speaker"
-pros: ["Moves air as few of its age and price can", "Called the most musical of its series"]
-cons: ["Crossover coils can loosen or discolour with heat", "Midrange was not where the money went"]
+pros: ["Moves air as few speakers of its age and price can", "Better balanced than its larger and smaller siblings, owners say"]
+cons: ["Crossover coils can loosen or discolour with heat", "Impedance falls to 3.4 ohms: cheap amplifiers suffer", "JBL and Klipsch owners find it veiled"]
 pull: "The filter that distinguishes the DC-12 is also, rather awkwardly, part of the assembly most likely to let it down."
-sources: [{"label": "Hifisentralen (Norway): cerwin vega trden", "url": "https://www.hifisentralen.no/forumet/threads/cerwin-vega-tr%C3%A5den.78314/page-2#post-2130955"}, {"label": "AudioKarma: help with choice of speakers please", "url": "https://audiokarma.org/forums/threads/help-with-choice-of-speakers-please.579420/"}, {"label": "Hifisentralen (Norway): cerwin vega trden", "url": "https://www.hifisentralen.no/forumet/threads/cerwin-vega-tr%C3%A5den.78314/#post-1998183"}, {"label": "avforum.no: cerwin vega dc 12", "url": "https://avforum.no/forum/threads/cerwin-vega-dc-12.157130/#post-2316553"}, {"label": "diskusjon.no: reparasjon av cerwin vega dc 12 mulig delefilter", "url": "https://www.diskusjon.no/topic/1654220-reparasjon-av-cerwin-vega-dc-12-mulig-delefilter/"}]
-image: {"src": "../../assets/photos/fade-cerwin-vega-dc-12-12.webp", "alt": "The pair in black, with one grille removed to show the red-rimmed woofer, midrange and tweeter", "fit": "cover", "tone": "graphite", "credit": "rehifi.se"}
-thumb: {"src": "../../assets/photos/fade-cerwin-vega-dc-12-12.webp", "alt": "The pair in black, with one grille removed to show the red-rimmed woofer, midrange and tweeter", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hifisentralen (Norway): the Cerwin-Vega thread, page 2", "url": "https://www.hifisentralen.no/forumet/threads/cerwin-vega-tr%C3%A5den.78314/page-2#post-2130955"}, {"label": "AudioKarma: help with a choice of speakers", "url": "https://audiokarma.org/forums/threads/help-with-choice-of-speakers-please.579420/"}, {"label": "Hifisentralen (Norway): the Cerwin-Vega thread", "url": "https://www.hifisentralen.no/forumet/threads/cerwin-vega-tr%C3%A5den.78314/#post-1998183"}, {"label": "AVforum (Norway): Cerwin-Vega DC-12", "url": "https://avforum.no/forum/threads/cerwin-vega-dc-12.157130/#post-2316553"}, {"label": "Diskusjon.no (Norway): repairing a DC-12 crossover", "url": "https://www.diskusjon.no/topic/1654220-reparasjon-av-cerwin-vega-dc-12-mulig-delefilter/"}]
+image: {"src": "../../assets/photos/cut-cerwin-vega-dc-12-front.webp", "alt": "A single black Cerwin-Vega DC-12: small tweeter, square midrange and a 12-inch woofer with a red foam edge", "fit": "contain", "tone": "studio", "credit": "finn.no"}
+thumb: {"src": "../../assets/photos/cut-cerwin-vega-dc-12-front.webp", "alt": "A single black Cerwin-Vega DC-12: small tweeter, square midrange and a 12-inch woofer with a red foam edge", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-Roughly 5,800 to 6,000 Norwegian kroner, handed across a counter at HiFi Klubben, once bought a pair of floorstanding loudspeakers with a 12-inch woofer apiece. It did not buy a printed circuit board for the crossover, nor, in the opinion of one repairer, a crossover of any great strength. It did not buy much dignity for the midrange either; the same repairer would replace the box behind it with a wooden one. The money went, with admirable candour, on the ability to move air.
+About NOK 6,000, handed across a counter at HiFi Klubben in Norway, once bought a pair of floorstanding loudspeakers with a 12-inch woofer apiece. It did not buy a printed circuit board for the crossover, nor, in the opinion of one repairer, a crossover of any great strength. It did not buy much dignity for the midrange either; the same repairer would replace the box behind it with a wooden one. The money went, with admirable candour, on the ability to move air, for people who gave parties and meant it.
 
 There was one indulgence, and it is all the more conspicuous for the company it keeps. The woofer is filtered. In most corners of the loudspeaker trade that would be about as remarkable as a car having a roof, but Cerwin-Vega often let the big cone run without such restraint, and fitting a filter here was a departure from house habit. The speaker is the DC-12, which sat between the DC-10 and the DC-15 in the 1990s. One owner calls it the most musical speaker of the series, which is the sort of thing one says when a taste for Cerwin-Vega has been exercised with some care.
 
 ## The exception clause
 
-A woofer with no low-pass filter carries on into the midrange for as long as its own mechanics permit. A 12-inch cone is poorly equipped for that work. As frequency rises it begins to beam, and eventually it stops moving as a single rigid piston, at which point it adds opinions of its own to voices and guitars while the tweeter is trying to say the same thing. Filtering it spends a few components to keep the large driver to the job it was built for. In principle, that means less overlap between drivers and less coloration through the middle. The DC series is noted as an exception among Cerwin-Vega models for filtering its woofer, and the DC-12 is called the most musical speaker in the series.
+A woofer with no low-pass filter carries on into the midrange for as long as its own mechanics permit. A 12-inch cone is poorly equipped for that work. As frequency rises it begins to beam, and eventually it stops moving as a single rigid piston, at which point it adds opinions of its own to voices and guitars while the tweeter is trying to say the same thing. Filtering it spends a few components to keep the large driver to the job it was built for. In principle, that means less overlap between drivers and less coloration through the middle. The DC series is noted as an exception among Cerwin-Vega models for doing so.
 
 The woofer has dual voice coils; one owner reckons two 2-ohm coils, about 4 ohms total. Above it sits a front tweeter shared with the smaller DC-10 and the larger DC-15, a common part for a family with this much cone area beneath it.
 
-No official topology document has surfaced to settle the driver arrangement. Anyone setting the photographs beside the descriptions will notice a separate midrange unit, with a tweeter for company. Prospective owners may wish to remove a grille and count for themselves.
+![A living room with a pair of black Cerwin-Vega DC-12 on either side of a television bench](../../assets/photos/fade-cerwin-vega-dc-12-room.webp)
 
-The family arrangement is easier to follow. The DC-10 is smaller and lighter, uses a different tweeter crossover that owners find more fatiguing, and gives up sooner when the volume rises. The DC-15 goes deeper and supplies far more output for a crowded room. Between them stands the DC-12, called the most musical speaker in the series. That word usually needs an escort. Here it appears to mean that bass, midrange and treble arrive in better proportion, which matters most after the guests have left.
+*A pair in ordinary use, one each side of the television. The red edges are the part that perishes. Photo: finn.no.*
+
+We found no maker's data sheet, but the photographs settle the arrangement: this is a three-way, with the big red-rimmed woofer, a separate midrange unit above it and a small tweeter at the top.
+
+The family arrangement is easier to follow. The DC-10 is smaller and lighter, uses a different tweeter crossover that owners find more fatiguing, and gives up sooner when the volume rises. The DC-15 goes deeper and supplies far more output for a crowded room. Between them stands the DC-12, and here "musical" needs an escort. It appears to mean that bass, midrange and treble arrive in better proportion, which matters most after the guests have left.
 
 One should not let this go to anybody's head. The DC-12 was a 1990s DC-series model at a modest price, used at parties and praised for its strong bass; the brand is not high-end. The available material specifies neither sensitivity, frequency response nor power handling, so the usual arithmetic of decibels per watt and lower limits must be left undone. What can be said is that its virtues are relative ones. It is the well-behaved member of a family that did not set great store by behaviour.
 
@@ -62,7 +68,7 @@ The 3.4 ohm dip is the one to plan around. At that point on the impedance curve 
 
 The owners' casualty reports are instructive. Underpowered or cheap PA amplifiers have left behind burned voice coils, melted inductors and blown tweeters. In one case, a party powered by an AltoMac 2.4 destroyed the woofers, crossover and tweeters of a DC-12 pair, while a set of CLSC-12s lived to tell the tale. A likely suspect on such evenings is clipping. An amplifier driven past its limits flattens the peaks of the signal, raising the average power and adding high-frequency harmonics, all of it sent into parts that may be unable to shed the heat. The sensible course is a powerful amplifier that can handle the load, preferably down to 2 ohms.
 
-The cure, therefore, is an amplifier with current in hand and a firm grip on a large cone. The Midgard Oberon 6.1 is praised for its high damping factor and for giving various Cerwin-Vega models heavy use without damage. A high damping factor is among the properties credited, since a low output impedance helps check the cone's tendency to carry on after the signal has stopped. In audible terms, good control is the difference between a bass note with a defined leading edge and a proper end, and a general rumour of bass.
+The cure, therefore, is an amplifier with current in hand and a firm grip on a large cone. The Midgard Oberon 6.1 is praised for its high damping factor and for giving various Cerwin-Vega models heavy use without damage. A high damping factor is among the properties credited, since a low output impedance helps check the cone's tendency to carry on after the signal has stopped. In audible terms, good control is the difference between a bass note with a clear start and a proper end, and a general rumour of bass.
 
 A Denon POA-2800 has been used with great success on the DC-12 itself. A NAD 218, or a pair of NAD 216s, is said to wake the speaker up, though other owners maintain that Rotel, Carver, Parasound or Denon make better partners than NAD, and the matter has not been put to a vote. Another owner used a NAD 2700 and a NAD 106/3100 but preferred LC Audio's The End MK3.1. Two pairs driven by Crown XTI amplifiers were reported to deliver strong output, a finding the neighbours could presumably confirm.
 
@@ -70,7 +76,7 @@ Class A and class D/IcePower amplification both have their advocates in the wide
 
 ## The better-bred neighbours
 
-Among its own relations, the DC-12 has the virtues of a middle child. Against the DC-15, the DC-12 is described as having little depth while the DC-15 has deep bass; a forum comment says the DC series in general lacks a little deep bass. In exchange it is called the most musical speaker in the series, and many regard it as more musical than the DC-15. Against the VS12 it has much less raw punch but is judged superior in the midrange and treble, which is where singers tend to be found.
+Among its own relations, the DC-12 has the virtues of a middle child. Against the DC-15, the DC-12 is described as having little depth while the DC-15 has deep bass; a forum comment says the DC series in general lacks a little deep bass. In exchange, many regard it as the better balanced of the two. Against the VS12 it has much less raw punch but is judged superior in the midrange and treble, which is where singers tend to be found.
 
 One forum member ranks the DC-12 best among Cerwin-Vega models and the 1515 second, putting the latter at just under 75 kg. The Classic series is a closer argument. Some find the CLSC-12 smoother and closer to hi-fi, while others hold that the DC range is the best home line the firm produced. Given what the AltoMac left standing, the Classic camp may at least claim one practical demonstration, although a single bad night is a slender basis for a theory of durability.
 

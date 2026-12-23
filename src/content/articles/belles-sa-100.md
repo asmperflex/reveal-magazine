@@ -9,22 +9,24 @@ next: "index"
 tier: "high"
 category: "amplification"
 product: "Belles SA-100"
-dek: "Specifications are often printed to be admired."
-summary: "A brittle cymbal will stay brittle. So will the vocal that was mixed too hot, and the string section with glare baked into the transfer."
+dek: "A lean, exact American amplifier with one transformer per channel, and very few owners to ask about it."
+summary: "A dual-mono American amplifier, 100 watts a channel and about $5,500 new, that leans a little to the bright side of neutral. It makes the most of good recordings and does nothing to hide bad ones."
 date: "2026-11-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$5,500 / US retail, per a used listing"
+priceUsd: 5500
 type: "Power Amplifier"
-pros: ["Suits loudspeakers that need some warmth", "Modest depth fits most racks"]
-cons: ["Hot vocals and glare in a recording come through", "A high-gain preamplifier is not the best partner"]
+pros: ["One transformer per channel, in a true dual-mono layout", "Drives 86dB Vandersteens with a big sense of scale", "Easy to match: 1.35 volts gives full power"]
+cons: ["Hot vocals and glare in a recording come through", "Few owners' reports to go by", "A lean balance: valves before it may help"]
 pull: "It would be a sensible route for listeners whose loudspeakers already supply the warmth."
-sources: [{"label": "Audiogon: david belles power modules inc", "url": "https://forum.audiogon.com/discussions/david-belles-power-modules-inc/post?postid=1416297#1416297"}, {"label": "diyAudio: decoding the sa100 discrete operational amplifier", "url": "https://www.diyaudio.com/community/threads/decoding-the-sa100-discrete-operational-amplifier.439894/"}, {"label": "Audiogon: what about the belles sa 100", "url": "https://forum.audiogon.com/discussions/what-about-the-belles-sa-100/post?postid=1686880#1686880"}, {"label": "hifiengine.com: belles sa 100.shtml", "url": "https://www.hifiengine.com/manual_library/power-modules/belles-sa-100.shtml"}, {"label": "usaudiomart.com: power modules belles sa 100 dual mono", "url": "https://www.usaudiomart.com/details/650290555-power-modules-belles-sa-100-dual-mono/?ref=search&q=Plinius"}]
-image: {"src": "../../assets/photos/fade-belles-sa-100-1.webp", "alt": "The SA-100 with its cover removed: two toroidal transformers, large black capacitors, green circuit boards, and red and black wiring running among them, with gold binding posts at the rear.", "fit": "cover", "tone": "graphite", "credit": "theaudiostandard.net"}
-thumb: {"src": "../../assets/photos/fade-belles-sa-100-1.webp", "alt": "The SA-100 with its cover removed: two toroidal transformers, large black capacitors, green circuit boards, and red and black wiring running among them, with gold binding posts at the rear.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: David Belles and Power Modules", "url": "https://forum.audiogon.com/discussions/david-belles-power-modules-inc"}, {"label": "diyAudio: decoding the SA-100", "url": "https://www.diyaudio.com/community/threads/decoding-the-sa100-discrete-operational-amplifier.439894/"}, {"label": "Audiogon: what about the Belles SA-100? (2014)", "url": "https://forum.audiogon.com/discussions/what-about-the-belles-sa-100"}, {"label": "HiFi Engine: SA-100 specifications", "url": "https://www.hifiengine.com/manual_library/power-modules/belles-sa-100.shtml"}, {"label": "US Audio Mart: listing for a used SA-100", "url": "https://www.usaudiomart.com/details/650290555-power-modules-belles-sa-100-dual-mono/?ref=search&q=Plinius"}, {"label": "TMR Audio: listing for a used SA-100", "url": "https://tmraudio.com/products/belles-sa-100-stereo-power-amplifier"}, {"label": "SoundStage!: Belles SA-30, the class A sibling (2009)", "url": "https://soundstagehifi.com/equipment/belles_sa30.htm"}]
+image: {"src": "../../assets/photos/fade-belles-sa-100-inside.webp", "alt": "Inside an SA-100: two large ring-shaped transformers in the foreground, black capacitors and green circuit boards behind them", "fit": "cover", "tone": "graphite", "credit": "theaudiostandard.net"}
+thumb: {"src": "../../assets/photos/fade-belles-sa-100-inside.webp", "alt": "Inside an SA-100: two large ring-shaped transformers in the foreground, black capacitors and green circuit boards behind them", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
-A brittle cymbal will stay brittle. So will the vocal that was mixed too hot, and the string section with glare baked into the transfer. One seller describes the Belles SA-100 as leaning just right of neutral and as not forgiving of poor recordings—an awkward pair of traits to set beside a UK website, quoted on Audiogon, that calls it one of the most musical and involving amplifiers available at virtually any cost.
+A brittle cymbal will stay brittle. So will the vocal that was mixed too hot, and the string section with glare baked into the transfer. One seller describes the Belles SA-100 as leaning just right of neutral and as not forgiving of poor recordings. A UK website, quoted on Audiogon, calls it one of the most musical and involving amplifiers available at virtually any cost. The cost was about $5,500, and the likely buyer owns warm loudspeakers and well-made records.
 
 Both descriptions may be fair. An amplifier can carry a phrase convincingly and still decline to flatter the engineer who captured it. The interesting question is what kind of machine earns the two remarks at once, and what sort of system it needs around it.
 
@@ -40,7 +42,7 @@ The more revealing comparison sits within the family. The Belles SA-30 runs in c
 
 Class A keeps its output devices conducting throughout the waveform. The reward is freedom from the handover between positive and negative halves; the price is heat, drawn continuously, whether the music is a solo lute or nothing at all. Class AB, the SA-100's method, holds that condition for small signals and lets the devices share the work in turns as level rises. It runs more efficiently, and the designer must manage the handover well enough that the ear never finds the join.
 
-The place to listen for it is in quiet material: the tail of a piano note, a singer's breath between lines, the grain of a bow barely moving. If the SA-30's owner hears a difference, those passages are likelier to expose it than any orchestral climax. The climax belongs to the other half of the decision, which is how much power the loudspeakers need.
+The place to listen for it is in quiet material: the end of a piano note, a singer's breath between lines, the grain of a bow barely moving. If the SA-30's owner hears a difference, those passages are likelier to expose it than any orchestral climax. The climax belongs to the other half of the decision, which is how much power the loudspeakers need.
 
 <!-- cut -->
 
@@ -84,7 +86,7 @@ Load is the firmer constraint. The specified minimum is 4 ohms. A seller reports
 
 ## Buying One Now
 
-The SA-100 has always been a quiet presence. One forum poster noted that, unlike the SA-30 or the 350A, there were no user reviews of the SA-100 to be found, and asked whether any forum members owned one. That obscurity has a practical side: a buyer will find fewer opinions to lean on, and should insist on a listen.
+The SA-100 has always been a quiet presence. One forum poster noted that, unlike the SA-30 or the 350A, there were no user reviews of the SA-100 to be found, and asked whether any forum members owned one. By the end of that 2014 thread the same poster was reporting as an owner: a long run-in, steady improvement after it, and an amplifier in a different class from the ones before it. That obscurity has a practical side: a buyer will find fewer opinions to lean on, and should insist on a listen.
 
 Identity needs a little care as well. Talk of a "new" SA-100 once left some enthusiasts unsure whether a revised amplifier had arrived or whether the existing one, by then several years old, was simply being mentioned again. Ask for the serial number and date of purchase, and let Belles settle the matter.
 
