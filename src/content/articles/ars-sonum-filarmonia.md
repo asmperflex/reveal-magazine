@@ -14,13 +14,15 @@ summary: "The first thing the Filarmonia asks you to put away is the bias meter.
 date: "2026-07-09"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$4,000 / US, Filarmonía SE, Stereophile, October 2007"
+priceUsd: 4000
 type: "Integrated Amplifier"
 pros: ["A warmly regarded match with Merlin", "Little for the owner to adjust"]
-cons: ["Not enough for every speaker", "Low damping loosens the bass at times"]
+cons: ["Not enough for every speaker", "Low damping loosens the bass at times", "No remote control on the versions reviewed"]
 pull: "Among owners, the name that comes up with real warmth is Merlin."
-sources: [{"label": "ars-sonum.com", "url": "https://ars-sonum.com/en/shop/#section_1"}, {"label": "ars-sonum.com: Brochure Ars Sonum Filarmonia XP Universum rev", "url": "https://ars-sonum.com/wp-content/uploads/2025/10/Brochure-Ars-Sonum_Filarmonia_XP_Universum_rev.pdf"}, {"label": "ars-sonum.com: product category", "url": "https://ars-sonum.com/en/product-category/tube-amplifiers/#section_1"}, {"label": "Stereophile", "url": "https://www.stereophile.com/comment/328825#comment-328825"}, {"label": "Positive Feedback: ars sonum filarmonia sk integrated amplifier", "url": "https://pollux.positive-feedback.com/audio-discourse/ars-sonum-filarmonia-sk-integrated-amplifier/"}, {"label": "High Fidelity (Poland): odsluch kolumn legacy signature se", "url": "https://highfidelity.pl/news/odsluch-kolumn-legacy-signature-se/"}, {"label": "What's Best Forum: ars sonum", "url": "https://www.whatsbestforum.com/threads/ars-sonum.19534/"}, {"label": "Audiogon: new ars sonum filarmonia xx class a el34 tube integratred amplfier tube", "url": "https://www.audiogon.com/listings/lisb7ebf-new-ars-sonum-filarmonia-xx-class-a-el34-tube-integratred-amplfier-tube"}, {"label": "Hifisentralen (Norway): ars sonum filarmonia", "url": "https://www.hifisentralen.no/forumet/threads/ars-sonum-filarmonia.18220/"}, {"label": "Audiogon: ars sonum filarmonia question", "url": "https://forum.audiogon.com/discussions/ars-sonum-filarmonia-question/post?highlight=ars-sonum&postid=741854#741854"}, {"label": "q21.pl: ars sonum filarmonia xtc", "url": "https://www.q21.pl/manufacturer/ars-sonum/ars-sonum-filarmonia-xtc.html"}, {"label": "audio.com.pl: wzmacniacz ars sonum filarmonia sm w ofercie q21", "url": "https://audio.com.pl/aktualnosci/sprzet/26558-wzmacniacz-ars-sonum-filarmonia-sm-w-ofercie-q21"}]
-image: {"src": "../../assets/photos/fade-ars-sonum-filarmonia-1.webp", "alt": "A later version of the Filarmonia: black front panel edged in chrome, silver knobs, and four tall smoked-glass power tubes in plain view", "fit": "cover", "tone": "graphite", "credit": "Ars-Sonum"}
-thumb: {"src": "../../assets/photos/fade-ars-sonum-filarmonia-1.webp", "alt": "A later version of the Filarmonia: black front panel edged in chrome, silver knobs, and four tall smoked-glass power tubes in plain view", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: The Fifth Element #44, Filarmonía SE (October 2007)", "url": "https://stereophile.com/content/fifth-element-44"}, {"label": "Stereophile: The Fifth Element #44, page 2", "url": "https://stereophile.com/content/fifth-element-44-page-2"}, {"label": "Positive Feedback: Filarmonía SK (December 2017)", "url": "https://positive-feedback.com/audio-discourse/ars-sonum-filarmonia-sk-integrated-amplifier/"}, {"label": "Ars-Sonum: Filarmonía XP Universum brochure (PDF)", "url": "https://ars-sonum.com/wp-content/uploads/2025/10/Brochure-Ars-Sonum_Filarmonia_XP_Universum_rev.pdf"}, {"label": "Ars-Sonum: amplifier range", "url": "https://ars-sonum.com/en/product-category/tube-amplifiers/"}, {"label": "High Fidelity (Poland): Legacy Signature SE audition", "url": "https://highfidelity.pl/news/odsluch-kolumn-legacy-signature-se/"}, {"label": "What's Best Forum: Ars-Sonum", "url": "https://www.whatsbestforum.com/threads/ars-sonum.19534/"}, {"label": "Audiogon: Filarmonía XX listing", "url": "https://www.audiogon.com/listings/lisb7ebf-new-ars-sonum-filarmonia-xx-class-a-el34-tube-integratred-amplfier-tube"}, {"label": "Audiogon: a Filarmonía question", "url": "https://forum.audiogon.com/discussions/ars-sonum-filarmonia-question"}, {"label": "Hifisentralen (Norway): Ars-Sonum Filarmonía", "url": "https://www.hifisentralen.no/forumet/threads/ars-sonum-filarmonia.18220/"}, {"label": "Q21 (Poland): Filarmonía XTC", "url": "https://www.q21.pl/manufacturer/ars-sonum/ars-sonum-filarmonia-xtc.html"}, {"label": "Audio (Poland): Filarmonía SM", "url": "https://audio.com.pl/aktualnosci/sprzet/26558-wzmacniacz-ars-sonum-filarmonia-sm-w-ofercie-q21"}]
+image: {"src": "../../assets/photos/cut-ars-sonum-filarmonia-black.webp", "alt": "The Ars-Sonum Filarmonía with a black front edged in chrome, silver knobs, four tall output valves and chrome-capped transformers", "fit": "contain", "tone": "studio", "credit": "Ars-Sonum"}
+thumb: {"src": "../../assets/photos/cut-ars-sonum-filarmonia-black.webp", "alt": "The Ars-Sonum Filarmonía with a black front edged in chrome, silver knobs, four tall output valves and chrome-capped transformers", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -42,9 +44,9 @@ What these choices are meant to serve is the midrange, where the wood of a cello
 
 Three line inputs and one tape or record output make up the signal connections. The warranty is for life, valves excepted, which is reasonable, since valves wear as brake pads do. A maker who offers such a term on everything else is saying something practical about how long he expects the thing to stay in the house.
 
-![The Filarmonia from the front, valves visible at both sides and in the centre, with its silver volume knob, three-position input selector, power switch and red ON lamp](../../assets/photos/fade-ars-sonum-filarmonia-2.webp)
+![The silver Ars-Sonum Filarmonía SE with four EL34-type valves, three small valves and chrome transformer covers](../../assets/photos/cut-ars-sonum-filarmonia-se.webp)
 
-*The Filarmonia from the front, valves visible at both sides and in the centre, with its silver volume knob, three-position input selector, power switch and red ON lamp. Photo: Ars-Sonum.*
+*The Filarmonía SE in silver, with its volume knob and three-position input selector. Photo: Positive Feedback.*
 
 <!-- cut -->
 
@@ -62,9 +64,9 @@ The valves are individually selected and matched. In the XP Universum the output
 
 The family runs through SE, SJ, SK, SM, XX and XP Universum, which matters chiefly when buying second-hand, since ratings, capacitors and transformers did not all stand still. An SK, for instance, was rated at 30 watts into 8 ohms. Read the letters on the listing before you read the price.
 
-![A later version of the Filarmonia in chrome and black, with gold knobs, four large and three small valves in view, and chrome transformer covers](../../assets/photos/fade-ars-sonum-filarmonia-3.webp)
+![A Filarmonía with a silver front and gold knobs, four large and three small valves and chrome transformer covers](../../assets/photos/cut-ars-sonum-filarmonia-silver.webp)
 
-*A later version of the Filarmonia in chrome and black, with gold knobs, four large and three small valves in view, and chrome transformer covers. Photo: Ars-Sonum.*
+*A Filarmonía with a silver front and gold knobs, four large and three small valves in view. Photo: Ars-Sonum.*
 
 ## Where Thirty Watts End
 
@@ -78,11 +80,11 @@ Among owners, the name that comes up with real warmth is Merlin. The VSM, VSM-MX
 
 Cabling gets its share of attention. Rich Brkich, who imports the amplifier into the United States, advises replacing the stock power cord with a Cardas. A reviewer who was sent the company's Clear Beyond reported a lower noise floor, with small details easier to pick out and performers more firmly present. No measurement accompanies that impression, so treat the cord as something to borrow before paying for it. One owner has carried Cardas Clear through to his interconnects and speaker cables; another uses Nordost Tyr to his loudspeakers.
 
-The harder test is against separates, the very furniture the Filarmonia was meant to clear away. One owner weighed it against a Joule Electra LA 150 preamplifier with VZN 100 monoblocks and judged the little integrated "darn near on par," at much lower cost and with far less to manage. Another listener, comparing it with a Joule Electra preamplifier and Berning OTL monoblocks, could not settle on a preference. To leave someone undecided between one box and three is a respectable result, though these are individual verdicts, reached in individual rooms. Those with larger rooms, or larger appetites, are pointed toward the Gran Filarmonia, which offers twice the output at nearly twice the price.
+The harder test is against separates, the very furniture the Filarmonia was meant to clear away. One owner weighed it against a Joule Electra LA 150 preamplifier with VZN 100 monoblocks and judged the little integrated very nearly their equal, at much lower cost and with far less to manage. Another listener, comparing it with a Joule Electra preamplifier and Berning OTL monoblocks, could not settle on a preference. To leave someone undecided between one box and three is a respectable result, though these are individual verdicts, reached in individual rooms. Those with larger rooms, or larger appetites, are pointed toward the Gran Filarmonia, which offers twice the output at nearly twice the price.
 
-![A later version of the Filarmonia: black and silver chassis, chrome-capped valves, chrome transformers, gold volume and input knobs, and a power switch](../../assets/photos/fade-ars-sonum-filarmonia-4.webp)
+![The larger Gran Filarmonía in black with gold knobs and eight tall output valves](../../assets/photos/cut-ars-sonum-filarmonia-gran.webp)
 
-*A later version of the Filarmonia: black and silver chassis, chrome-capped valves, chrome transformers, gold volume and input knobs, and a power switch. Photo: Ars-Sonum.*
+*The bigger relation: a Gran Filarmonía, with eight output valves where the Filarmonía has four. Photo: Ars-Sonum.*
 
 ## What Remains to Be Lived With
 
@@ -90,7 +92,7 @@ The chassis is polished stainless steel, 360 mm wide, 183 mm high and 211 mm dee
 
 It runs hot, as valve amplifiers do, and one owner makes a point of keeping children away from the tubes. Give it open air above and a shelf out of reach of small hands and curious tails.
 
-Transformer hum, likened to that of old Dynaco amplifiers, has been raised by one forum member, the same one who grumbled that *Stereophile* had spent too long on Dynaco comparisons and too little on how the Filarmonia sounded. Anyone who sits close, or listens late in a very quiet room, would do well to hear a unit powered up before committing. One owner of an SE had a faulty solder joint that needed service. It is a single case, and the sort of thing for which a lifetime warranty is kept in a drawer.
+Transformer hum, likened to that of old Dynaco amplifiers, has been raised by one forum member, the same one who grumbled that *Stereophile* had spent too long on Dynaco comparisons and too little on how the Filarmonia sounded. Anyone who sits close, or listens late in a very quiet room, would do well to hear a unit powered up before committing. The reviewer's own SE, tested in 2007 when the price was $4,000, hummed slightly for more than its first hundred hours and then stopped of its own accord. One owner of an SE had a faulty solder joint that needed service. It is a single case, and the sort of thing for which a lifetime warranty is kept in a drawer.
 
 There is no remote control with the SK, nor was that version made ready for MQA or Roon. A buyer who likes to adjust the volume from the sofa should assume he will be getting up, unless the maker says otherwise for the version on offer. Those who play records will need their own phono preamplifier, which goes into any of the RCA line inputs. So one item of the old life returns in small form, a second box, for those with a turntable.
 

@@ -14,15 +14,15 @@ summary: "Every loudspeaker talks back. Its impedance rises and falls with frequ
 date: "2026-07-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$14,000 / pair"
-priceUsd: 14000
+price: "$14,400 / pair, US, Stereophile, December 1990"
+priceUsd: 14400
 type: "Power Amplifier"
 pros: ["High bias held steady by a servo", "Drives difficult loads"]
 cons: ["Runs hot", "Bias figure and age need checking"]
 pull: "Output devices carry substantial current at all times, and as they warm, their conduction characteristics change."
-sources: [{"label": "Stereophile: threshold stasis sa12e power amplifier measurements", "url": "https://www.stereophile.com/content/threshold-stasis-sa12e-power-amplifier-measurements"}, {"label": "SoundStage!: power of the past reliving the krell fpb 600 and threshold sa12e amplifiers", "url": "https://www.soundstageultra.com/index.php/features-menu/25-opinion/121-power-of-the-past-reliving-the-krell-fpb-600-and-threshold-sa12e-amplifiers?tmpl=component&print=1&layout=default&page="}, {"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/111?page=25"}, {"label": "Audiogon: seek a threashold power amplifier", "url": "https://forum.audiogon.com/discussions/seek-a-threashold-power-amplifier"}, {"label": "diyAudio: threshold sa 12e tune up questions", "url": "https://www.diyaudio.com/community/threads/threshold-sa-12e-tune-up-questions.331584/#post-7661394"}, {"label": "AudioKarma: the threshold owners thread", "url": "https://audiokarma.org/forums/threads/the-threshold-owners-thread.746249/page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/carver-m-1-5t-review-vintage-amp.30983/page-4#post-1092824"}, {"label": "audio-heritage.jp", "url": "https://audio-heritage.jp/THRESHOLD/amp/sa-12e.html"}, {"label": "dastereo.ru: threshold sa 12e topovye monobloki 250vt kl a", "url": "https://dastereo.ru/t/threshold-sa-12e-topovye-monobloki-250vt-kl-a/168466/8"}]
-image: {"src": "../../assets/photos/fade-threshold-sa-12e-1.webp", "alt": "Ventilated top cover, finned side heatsinks and rack-style handles on the black chassis: the exit route for the heat", "fit": "cover", "tone": "graphite", "credit": "diyaudio.com"}
-thumb: {"src": "../../assets/photos/fade-threshold-sa-12e-1.webp", "alt": "Ventilated top cover, finned side heatsinks and rack-style handles on the black chassis: the exit route for the heat", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Threshold SA/12e measurements (1990)", "url": "https://www.stereophile.com/content/threshold-stasis-sa12e-power-amplifier-measurements"}, {"label": "Stereophile: Threshold SA/12e review, page 2", "url": "https://www.stereophile.com/content/threshold-stasis-sa12e-power-amplifier-page-2"}, {"label": "SoundStage! Ultra: reliving the Krell FPB 600 and Threshold SA/12e", "url": "https://www.soundstageultra.com/index.php/features-menu/25-opinion/121-power-of-the-past-reliving-the-krell-fpb-600-and-threshold-sa12e-amplifiers"}, {"label": "Audio Heritage (Japan): Threshold SA/12e", "url": "https://audio-heritage.jp/THRESHOLD/amp/sa-12e.html"}, {"label": "Audiogon: seeking a Threshold power amplifier", "url": "https://forum.audiogon.com/discussions/seek-a-threashold-power-amplifier"}, {"label": "diyAudio: SA/12e tune-up questions", "url": "https://www.diyaudio.com/community/threads/threshold-sa-12e-tune-up-questions.331584/"}, {"label": "AudioKarma: the Threshold owners' thread", "url": "https://audiokarma.org/forums/threads/the-threshold-owners-thread.746249/page-2"}, {"label": "Audio Science Review: vintage amplifiers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/carver-m-1-5t-review-vintage-amp.30983/page-4"}, {"label": "DaStereo (Russia): Threshold SA/12e monoblocks", "url": "https://dastereo.ru/t/threshold-sa-12e-topovye-monobloki-250vt-kl-a/168466/8"}]
+image: {"src": "../../assets/photos/fade-threshold-sa-12e-room.webp", "alt": "The black Threshold SA/12e on a wooden floor, with a ventilated top, finned side heatsinks and front handles", "fit": "cover", "tone": "graphite", "credit": "diyaudio.com"}
+thumb: {"src": "../../assets/photos/fade-threshold-sa-12e-room.webp", "alt": "The black Threshold SA/12e on a wooden floor, with a ventilated top, finned side heatsinks and front handles", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -58,7 +58,7 @@ The SA/12e answers with light. In its optical bias system a photo-isolator carri
 
 The mechanical half of the answer is heavier. Output transistors mount directly to solid aluminium plates 18mm thick, which work with large finned heatsinks in a two-stage air-cooling arrangement. Plates of that thickness draw heat away quickly but change temperature slowly. Both properties suit a bias servo, which prefers a target that does not jump. If matters go too far regardless, internal temperature detection shuts the amplifier down.
 
-Feeding all this are two 1,200W toroidal transformers and 216,000µF of total capacitance, with instantaneous delivery of about twice the rated figure.
+Feeding all this are two 1,200W toroidal transformers and 216,000µF of total capacitance (*Stereophile* gave 250,000µF), with instantaneous delivery of about twice the rated figure.
 
 Power consumption is officially 480W, while forum reports put idle draw at about 1,000W for the pair. If the 480W applies to each chassis, two make 960W, and the accounts agree. A second sum agrees less well. A conventional fixed-bias, push-pull Class A stage cannot exceed 50% efficiency, so holding 275W entirely in Class A would call for at least 550W before any losses elsewhere. Threshold published both the Class A description and the 480W figure without saying where, or whether, the amplifier leaves Class A into 8 ohms. A buyer paying for the bias should know that the question is open.
 
@@ -76,11 +76,11 @@ The parallel arrangement has a clear logic. Many devices share the current, so e
 
 Owners tempted to have both should be careful. Turning an SA/12e into something with S/1600e figures takes more than a bias adjustment, and may call for different transformers and parts rated for higher voltage.
 
-![Brushed silver faceplate, gold-tone logo plate, central power switch with red LED and gold terminals on the side flanges](../../assets/photos/fade-threshold-sa-12e-2.webp)
+![The black brushed front of the Threshold SA/12e with a silver name plate and a silver strip holding the gold logo and the switch](../../assets/photos/fade-threshold-sa-12e-front.webp)
 
-*Brushed silver faceplate, gold-tone logo plate, central power switch with red LED and gold terminals on the side flanges. Photo: dastereo.ru.*
+*Black brushed aluminium, a silver name plate, and a silver strip that carries the gold logo and the switch. Photo: dastereo.ru.*
 
-The SA/12e topped the e series of Stasis amplifiers, at more than $14,000 a pair in the United States and ¥2,000,000 per unit in Japan. Many regard it as the classic Threshold to own. Some forum members call it the culmination of the SA line and probably the best of the Stasis designs.
+The SA/12e topped the e series of Stasis amplifiers, at $14,400 a pair in the United States in 1990 and ¥2,000,000 per unit in Japan. Many regard it as the classic Threshold to own. Some forum members call it the culmination of the SA line and probably the best of the Stasis designs.
 
 Not everyone agrees. One forum member recalls magazine tests that found the 12e not the most convincing-sounding of the SA series, and draws the lesson that scaling a design to higher output does not guarantee better sound.
 

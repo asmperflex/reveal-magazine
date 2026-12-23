@@ -14,14 +14,14 @@ summary: "Victor kept an XL-Z999EX in its own recording studio as the reference 
 date: "2026-07-16"
 updated: "2026-12-23"
 readMinutes: 8
-price: "¥650,000"
+price: "¥650,000 / Japan, 1998–2001"
 type: "CD Player"
 pros: ["More detail and air than its rival", "Heavily protected disc drive"]
 cons: ["Leaner and brighter in the same comparison", "Rare, so hard to repair"]
 pull: "Victor's ambition was to bring back natural waveform and harmonic detail from an ordinary CD."
-sources: [{"label": "Audiogon: stellavox st2 dac and use of worldclock generators", "url": "https://forum.audiogon.com/discussions/stellavox-st2-dac-and-use-of-worldclock-generators/by_member?username=onhwy61"}, {"label": "AudioKarma: jvc does not get much respect", "url": "https://audiokarma.org/forums/threads/jvc-does-not-get-much-respect.73137/page-26#post-8811077"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=4396&pp=10&page=777"}, {"label": "AudioKarma: lets see your great jvc gear", "url": "https://audiokarma.org/forums/threads/lets-see-your-great-jvc-gear.561107/page-15#post-12220717"}, {"label": "auctions.yahoo.co.jp", "url": "https://auctions.yahoo.co.jp/jp/auction/j1216946778"}, {"label": "hifido.co.jp", "url": "https://www.hifido.co.jp/25-47932-21655-00.html?LNG=J"}]
-image: {"src": "../../assets/photos/fade-victor-xl-z999ex-1.webp", "alt": "From the wider JVC (Victor) range, not the XL-Z999EX", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
-thumb: {"src": "../../assets/photos/fade-victor-xl-z999ex-1.webp", "alt": "From the wider JVC (Victor) range, not the XL-Z999EX", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio Database (Japan): Victor XL-Z999EX", "url": "https://audio-database.com/VICTOR/player/xl-z999ex.html"}, {"label": "HiFi-Wiki: JVC XL-Z 999 EX", "url": "https://hifi-wiki.com/index.php/JVC_XL-Z_999_EX_(Victor_Laboratory_Series)"}, {"label": "Hifido (Japan): Victor XL-Z999EX listing", "url": "https://www.hifido.co.jp/25-47932-21655-00.html?LNG=J"}, {"label": "Audiogon: Stellavox ST2 and other digital sources", "url": "https://forum.audiogon.com/discussions/stellavox-st2-dac-and-use-of-worldclock-generators"}, {"label": "AudioKarma: JVC does not get much respect", "url": "https://audiokarma.org/forums/threads/jvc-does-not-get-much-respect.73137/page-26"}, {"label": "AudioKarma: great JVC equipment", "url": "https://audiokarma.org/forums/threads/lets-see-your-great-jvc-gear.561107/page-15"}, {"label": "The Art of Sound: disc players", "url": "https://theartofsound.net/forum/printthread.php?t=4396&pp=10&page=777"}, {"label": "Yahoo Auctions Japan: XL-Z999EX", "url": "https://auctions.yahoo.co.jp/jp/auction/j1216946778"}]
+image: {"src": "../../assets/photos/cut-victor-xl-z999ex-front.webp", "alt": "The champagne-coloured Victor XL-Z999EX, its nameplate at the left, a black lid and display in the centre and a K2 badge at the right", "fit": "contain", "tone": "studio", "credit": "audio-database.com"}
+thumb: {"src": "../../assets/photos/cut-victor-xl-z999ex-front.webp", "alt": "The champagne-coloured Victor XL-Z999EX, its nameplate at the left, a black lid and display in the centre and a K2 badge at the right", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -41,7 +41,7 @@ Elsewhere the memory was thinner. One forum member wrote that Victor was almost 
 
 Another poster went further, identifying the XL-Z999EX as the Japan-only version of the Harmonix Reimyo 777 CD player. The claim is his alone. A prospective buyer would be unwise to treat the two names as interchangeable, or to pay for one on the reputation of the other.
 
-Age has begun to impose its own terms. A Japanese auction listing for an example sold as junk described a disc tray that closed by itself after opening and a mechanism that would not read discs. One broken player says little about the rest, but the lesson is cheap: see the tray open, stay open, close and read before any money changes hands.
+Age has begun to impose its own terms. A Japanese auction listing for an example sold as junk described a disc cover that closed by itself after opening and a mechanism that would not read discs. One broken player says little about the rest, but the lesson is cheap: see the lid open, stay open, close and read before any money changes hands.
 
 ## Waveform Restoration, So Called
 
@@ -55,9 +55,13 @@ For CD the player converts with a fourth-order delta-sigma design, using 64 fs n
 
 The rest of the construction follows from that dependence. Between its circuit boards Victor used a K2 interface, a high-speed balanced link intended to suppress jitter, the minute irregularity in clock timing that such a converter is poorly placed to forgive. Digital, analogue and mechanical sections have independent supplies, so that the demands of the disc mechanism are kept away from the circuits handling the music. Accounts differ on the number of transformers: one says four, another says five, with twenty-five independent supply systems. The principle of separation is not in dispute.
 
-The published figures are orderly. Frequency response is 0.5 Hz to 20 kHz within ±0.5 dB, signal-to-noise ratio 114 dB or more, dynamic range 100 dB or more, total harmonic distortion 0.0018 per cent or less, and channel separation 110 dB or more. The cabinet measures 435 by 132 by 404 millimetres and draws 35 watts. These are the maker's numbers. They describe a quiet machine with well-isolated channels, and they give no hint of the warmth for which its admirers prize it.
+The published figures are orderly. Frequency response is 0.5 Hz to 20 kHz within ±0.5 dB, signal-to-noise ratio 110 dB or more (one listing says 114), dynamic range 100 dB or more, total harmonic distortion 0.0018 per cent or less, and channel separation 110 dB or more. The cabinet measures 435 by 132 by 404 millimetres and draws 35 watts. These are the maker's numbers. They describe a quiet machine with well-isolated channels, and they give no hint of the warmth for which its admirers prize it.
 
-Around the disc mechanism Victor arranged a generous set of doors. Coaxial, optical and switchable DAT inputs let outside sources borrow the converter, accepting 16 to 24 bits at 32, 44.1 or 48 kHz with automatic detection. Digital signals leave by BNC, by XLR and by coaxial and optical recording connections, switchable between 16-bit and K2-processed 20-bit. Analogue signals leave by balanced XLR, at 5.2 volts from 100 ohms, or by RCA, at 2.6 volts from 50.
+![The bare disc mechanism of the Victor XL-Z999EX: a copper-coloured plate on rubber mounts above a circuit board](../../assets/photos/fade-victor-xl-z999ex-mechanism.webp)
+
+*The bare disc mechanism, on rubber mounts above its own circuit board. Photo: audio-database.com.*
+
+The disc goes in from above, under a glass lid with a metal coating, and is held by a clamp on a spindle 6 mm thick. Around this mechanism Victor arranged a generous set of doors. Coaxial, optical and switchable DAT inputs let outside sources borrow the converter, accepting 16 to 24 bits at 32, 44.1 or 48 kHz with automatic detection. Digital signals leave by BNC, by XLR and by coaxial and optical recording connections, switchable between 16-bit and K2-processed 20-bit. Analogue signals leave by balanced XLR, at 5.2 volts from 100 ohms, or by RCA, at 2.6 volts from 50.
 
 One owner thought the digital interface over-engineered and unnecessary. A listener who owns only discs may well agree. In a house with a DAT recorder and one or two other digital sources, the same sockets would have made the player a small control centre.
 
@@ -77,6 +81,10 @@ The practical advice is easier. A player of this tonal weight would seem to ask 
 
 Owners who have described their systems often kept the signal in the family. One gave as his preferred chain the XL-Z999EX feeding a Victor XP-DA999EX converter over digital XLR, then by RCA to a P-L10 preamplifier and M-L10 power amplifier driving Zero 10 loudspeakers. Another described running the player's balanced analogue outputs directly into an AX-900, an amplifier he called dual-mono. A third had assembled an all-Victor household, from QL-V1 turntable and TD-V731 cassette deck to Zero and SX-1000 Spirit loudspeakers, although the CD player he listed was the XL-Z711. For these men the obvious partner for a Victor was another Victor.
 
+![A black clamp holding a compact disc in the top-loading well of the Victor XL-Z999EX](../../assets/photos/fade-victor-xl-z999ex-clamp.webp)
+
+*The clamp on the disc, inside the top-loading well. A larger one, the XCL-3J, was a ¥38,000 extra. Photo: audio-database.com.*
+
 ## The Clock Question
 
 Which brings us back to the owner and his two players. He fed both the XL-Z999EX and the XL-Z900 into the XP-DA999EX, slaved them to the same external clock, and heard no difference, despite the senior machine's K2 Extended processing.
@@ -89,4 +97,4 @@ Timing supplies the third thread. One enthusiast singled out the world clock inp
 
 So where does the restoration live? If it lives in the K2 calculation, it should travel down the digital output in 20-bit form to any converter able to receive it. If it lives in the one-bit converter and the analogue stage, with their separated supplies, the player must be heard through its own XLR or RCA sockets to be judged at all. If it depends on clocking, an external reference takes part of the credit out of the player's hands.
 
-The warmth reported against the Accuphase belongs to a complete machine. The parity reported against the XL-Z900 belongs to a partial one. A buyer with a working example, a well-behaved tray and the correct voltage can settle the matter in an evening, first through the analogue sockets and then through the digital. He may find that what Victor's engineers valued in their studio was never in the data stream at all, and that the surest way to lose it is to try to improve on it with another box.
+The warmth reported against the Accuphase belongs to a complete machine. The parity reported against the XL-Z900 belongs to a partial one. A buyer with a working example, a well-behaved lid and the correct voltage can settle the matter in an evening, first through the analogue sockets and then through the digital. He may find that what Victor's engineers valued in their studio was never in the data stream at all, and that the surest way to lose it is to try to improve on it with another box.

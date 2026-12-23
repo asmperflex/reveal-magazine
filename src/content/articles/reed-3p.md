@@ -14,14 +14,14 @@ summary: "Underneath the armrest of the Reed 3P there is a small screw. Until so
 date: "2026-07-10"
 updated: "2026-12-23"
 readMinutes: 8
-price: "£4,298"
+price: "£4,298 / UK, 2024 review"
 type: "Tonearm"
 pros: ["Azimuth can be adjusted in play", "Wands of several woods suit many cartridges"]
 cons: ["Some prefer the simpler 3Q", "A small screw carries a lot of trust"]
 pull: "An owner who compared the 3P with Reed's own 3Q preferred the 3Q's arrangement for setting azimuth and anti-skating."
-sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-367&lang=en"}, {"label": "Hi-Fi+: reed audio muse 1c and 3p turntable and tonearm", "url": "https://test.hifiplus.com/articles/reed-audio-muse-1c-and-3p-turntable-and-tonearm/"}, {"label": "Hi-Fi News: reed muse 1c3p turntable lab report", "url": "https://www.hifinews.com/content/reed-muse-1c3p-turntable-lab-report?qt-related_posts=2#qt-related_posts"}, {"label": "What's Best Forum: reed 3p has anyone hear this arm yet", "url": "https://www.whatsbestforum.com/threads/reed-3p-has-anyone-hear-this-arm-yet.7384/page-2"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/nandric/posts?page=196"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/175193-rel-g%C3%BCnstiger-reed-3p-findet-auch-nach-monaten-keinen-k%C3%A4ufer-warum-wohl/&postID=2810003#post2810003"}, {"label": "Audiogon: tonearms reed 3p tonearm pernambuco armwand 2016 09 12 analog 33176 miami fl", "url": "https://www.audiogon.com/listings/tonearms-reed-3p-tonearm-pernambuco-armwand-2016-09-12-analog-33176-miami-fl"}, {"label": "reed.lt", "url": "https://www.reed.lt/product/reed-3p/"}, {"label": "red-dot.org", "url": "https://www.red-dot.org/project/reed-3p-29764"}]
-image: {"src": "../../assets/photos/fade-reed-3p-1.webp", "alt": "A black anodised mount, silver knurled adjusters and a dark wooden armtube: the Reed 3P with its affairs in order", "fit": "cover", "tone": "graphite", "credit": "reed.lt"}
-thumb: {"src": "../../assets/photos/fade-reed-3p-1.webp", "alt": "A black anodised mount, silver knurled adjusters and a dark wooden armtube: the Reed 3P with its affairs in order", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi+: Reed Muse 1C and 3P review", "url": "https://hifiplus.com/articles/reed-audio-muse-1c-and-3p-turntable-and-tonearm/"}, {"label": "Hi-Fi News: Muse 1C and 3P lab report", "url": "https://www.hifinews.com/content/reed-muse-1c3p-turntable-lab-report"}, {"label": "High Fidelity (Poland): Reed 3P review", "url": "https://highfidelity.pl/@main-367&lang=en"}, {"label": "Reed: 3P", "url": "https://www.reed.lt/product/reed-3p/"}, {"label": "Red Dot award: Reed 3P", "url": "https://www.red-dot.org/project/reed-3p-29764"}, {"label": "What's Best Forum: has anyone heard the Reed 3P?", "url": "https://www.whatsbestforum.com/threads/reed-3p-has-anyone-hear-this-arm-yet.7384/page-2"}, {"label": "Analog Forum (Germany): a used Reed 3P without a buyer", "url": "https://www.analog-forum.de/wbboard/index.php?thread/175193-rel-g%C3%BCnstiger-reed-3p-findet-auch-nach-monaten-keinen-k%C3%A4ufer-warum-wohl/&postID=2810003#post2810003"}, {"label": "Audiogon: Reed 3P listing", "url": "https://www.audiogon.com/listings/tonearms-reed-3p-tonearm-pernambuco-armwand-2016-09-12-analog-33176-miami-fl"}]
+image: {"src": "../../assets/photos/cut-reed-3p-black.webp", "alt": "The Reed 3P tonearm in black, with silver knurled adjusters, a dark wooden armtube and a wooden cueing lever", "fit": "contain", "tone": "studio", "credit": "reed.lt"}
+thumb: {"src": "../../assets/photos/cut-reed-3p-black.webp", "alt": "The Reed 3P tonearm in black, with silver knurled adjusters, a dark wooden armtube and a wooden cueing lever", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -47,7 +47,7 @@ On-the-fly VTA is a civilised thing to have. Records differ in thickness, and an
 
 The azimuth adjustment is the more unusual courtesy. It too operates during play, and it is arranged so that the cartridge swings around the stylus tip, leaving the other settings intact. If the tip were to wander while the cartridge was being levelled, one would be changing several things and crediting the result to one of them. With the tip as the centre of the movement, a shift in channel balance, or in the firmness of a central voice, can reasonably be laid at the door of azimuth alone.
 
-![Silver finish, brushed knobs and a cueing lever around the pivot assembly: several invitations to interfere](../../assets/photos/fade-reed-3p-3.webp)
+![Silver finish, brushed knobs and a cueing lever around the pivot assembly: several invitations to interfere](../../assets/photos/cut-reed-3p-silver.webp)
 
 *Silver finish, brushed knobs and a cueing lever around the pivot assembly: several invitations to interfere. Photo: reed.lt.*
 
@@ -67,7 +67,7 @@ Triukas, the man behind the arm, has a background in research into the transmiss
 
 The quoted effective masses, in grams, are as follows.
 
-| Armwand | 9.5" | 10.5" | 12" |
+| Armwand | 9.5 in | 10.5 in | 12 in |
 
 |---|---|---|---|
 
@@ -83,11 +83,11 @@ The spread runs from 8 g to 18 g, which is the difference between two quite diff
 
 The geometry changes with length too. From shortest to longest, pivot-to-spindle distances are 223, 251.6 and 295.6 mm; overhang is 17, 15.4 and 13.4 mm; offset angles are 22.9, 20.7 and 17.6 degrees. Official mounting distances are 205.5, 236.1 and 283.8 mm, although one review lists 266.1 mm for the 10.5-inch arm, so the prudent owner will confirm the figure before anyone drills anything.
 
-As to tone, the accumulated experience is consistent in direction. Cocobolo, Wenge and ebony, the heavier choices, are said to bring warmth and a degree of coloration, while Teak is considered the more neutral. One owner found that a 12-inch Cocobolo wand added warmth and bass next to a Schick arm in aluminium and a Glanz in steel. The same wood and length won praise with a Phasemation cartridge for exactly those qualities, until the listener tried it with an EMT and found it too much of a good thing. The wand had not changed its habits. The partner had, and what filled out one balance overfilled the other.
+As to tone, the accumulated experience is consistent in direction. Cocobolo, Wenge and ebony, the heavier choices, are said to bring warmth and a degree of colouration, while Teak is considered the more neutral. One owner found that a 12-inch Cocobolo wand added warmth and bass next to a Schick arm in aluminium and a Glanz in steel. The same wood and length won praise with a Phasemation cartridge for exactly those qualities, until the listener tried it with an EMT and found it too much of a good thing. The wand had not changed its habits. The partner had, and what filled out one balance overfilled the other.
 
 An owner in pursuit of absolute neutrality remarked that he would choose no wood at all. So far as another correspondent knew, Reed did not offer that.
 
-![Gold finish, a dark wooden armtube and an engraved metal cap: the timber is visible, its opinions less so](../../assets/photos/fade-reed-3p-2.webp)
+![Gold finish, a dark wooden armtube and an engraved metal cap: the timber is visible, its opinions less so](../../assets/photos/cut-reed-3p-gold.webp)
 
 *Gold finish, a dark wooden armtube and an engraved metal cap: the timber is visible, its opinions less so. Photo: reed.lt.*
 

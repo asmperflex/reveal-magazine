@@ -14,14 +14,15 @@ summary: "Most valve amplifiers want something from you. A meter, perhaps, or a 
 date: "2026-07-15"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£4,598"
+price: "£4,598 / UK, Hi-Fi+, 2022; $5,595 US, Stereophile, 2022"
+priceUsd: 5595
 type: "Integrated Amplifier"
 pros: ["Automatic bias", "Good grip on the bass"]
-cons: ["Not valve-like enough for some", "Heavy, with many valves to replace"]
+cons: ["Not valve-like enough for some", "Heavy, with many valves to replace", "A high output impedance shifts the balance a little"]
 pull: "PrimaLuna's EVO 400 integrated would prefer to be left to get on with it."
-sources: [{"label": "The Absolute Sound: tube power amplifier of the year primaluna evo 400 power amplifier", "url": "https://www.theabsolutesound.com/articles/2025-tube-power-amplifier-of-the-year-primaluna-evo-400-power-amplifier/"}, {"label": "Stereophile: primaluna evo 400 preamplifier measurements", "url": "https://stereophile.com/content/primaluna-evo-400-preamplifier-measurements"}, {"label": "Hi-Fi News: primaluna evo 400 series prepower amplifier lab report", "url": "https://www.hifinews.com/content/primaluna-evo-400-series-prepower-amplifier-lab-report"}, {"label": "Audiogon: primaluna evo 400 v cary sli 100", "url": "https://forum.audiogon.com/discussions/primaluna-evo-400-v-cary-sli-100/by_member?username=yakbob"}, {"label": "What's Best Forum: primaluna evo400 preamplifier", "url": "https://www.whatsbestforum.com/threads/primaluna-evo400-preamplifier.40652/#post-1102573"}, {"label": "Audiogon: primaluna evo 400 tube", "url": "https://www.audiogon.com/listings/lisbb6hh-primaluna-evo-400-tube?refsource=hifishark"}, {"label": "Steve Hoffman Music Forums: matching a tube preamp to ss amp", "url": "https://forums.stevehoffman.tv/threads/matching-a-tube-preamp-to-ss-amp.899350/"}, {"label": "primaluna.nl: our primaluna evo 400 tube poweramplifier has been honored with the absolute", "url": "https://www.primaluna.nl/resources/news/our-primaluna-evo-400-tube-poweramplifier-has-been-honored-with-the-absolute-sound-2026-editors-choice-award"}, {"label": "primalunablog.com: primaluna evo 400 tube preamplifier", "url": "https://primalunablog.com/tag/primaluna-evo-400-tube-preamplifier/#content"}]
-image: {"src": "../../assets/photos/fade-primaluna-evo-400-1.webp", "alt": "The EVO 400 in black, its valves visible at the top cover, with the volume knob and selector on the front panel.", "fit": "cover", "tone": "graphite", "credit": "primaluna-usa.com"}
-thumb: {"src": "../../assets/photos/fade-primaluna-evo-400-1.webp", "alt": "The EVO 400 in black, its valves visible at the top cover, with the volume knob and selector on the front panel.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: EVO 400 integrated review (2022)", "url": "https://www.stereophile.com/node/277895"}, {"label": "Stereophile: EVO 400 integrated measurements", "url": "https://stereophile.com/content/primaluna-evo400-integrated-amplifier-measurements"}, {"label": "Hi-Fi+: EVO 400 integrated review (May 2022)", "url": "https://hifiplus.com/articles/primaluna-evo-400-integrated-amplifier/"}, {"label": "Hi-Fi News: EVO 400 pre and power lab report", "url": "https://www.hifinews.com/content/primaluna-evo-400-series-prepower-amplifier-lab-report"}, {"label": "The Absolute Sound: EVO 400 power amplifier (2025)", "url": "https://www.theabsolutesound.com/articles/2025-tube-power-amplifier-of-the-year-primaluna-evo-400-power-amplifier/"}, {"label": "Audiogon: EVO 400 against the Cary SLI-100", "url": "https://forum.audiogon.com/discussions/primaluna-evo-400-v-cary-sli-100"}, {"label": "Audiogon: EVO 400 listing", "url": "https://www.audiogon.com/listings/lisbb6hh-primaluna-evo-400-tube?refsource=hifishark"}, {"label": "Steve Hoffman Music Forums: valve preamplifiers with solid-state power", "url": "https://forums.stevehoffman.tv/threads/matching-a-tube-preamp-to-ss-amp.899350/"}, {"label": "What's Best Forum: EVO 400 preamplifier", "url": "https://www.whatsbestforum.com/threads/primaluna-evo400-preamplifier.40652/"}]
+image: {"src": "../../assets/photos/cut-primaluna-evo-400-black.webp", "alt": "The PrimaLuna EVO 400 integrated in dark blue-black with its cage off: eight large EL34 valves and six small ones behind two knobs", "fit": "contain", "tone": "studio", "credit": "primaluna-usa.com"}
+thumb: {"src": "../../assets/photos/cut-primaluna-evo-400-black.webp", "alt": "The PrimaLuna EVO 400 integrated in dark blue-black with its cage off: eight large EL34 valves and six small ones behind two knobs", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -55,11 +56,11 @@ The engineering offers some reasons to expect it, though no single part can be c
 
 The small parts are of a similarly sober persuasion: DuRoch tinfoil capacitors, and Takman resistors from Japan. It would be a brave writer who claimed to pick out either by ear. What can be said is that PrimaLuna has spent attention on the signal parts and the iron, and that neither choice suggests a wish to manufacture nostalgia.
 
-![Seen from above, the grey-blue chassis lays out its valves, capacitors, transformer and wiring, with gold binding posts along one edge.](../../assets/photos/fade-primaluna-evo-400-3.webp)
+![The underside of the EVO 400 with its cover off: hand-wired valve sockets, green boards and a transformer](../../assets/photos/cut-primaluna-evo-400-inside.webp)
 
-*Seen from above, the grey-blue chassis lays out its valves, capacitors, transformer and wiring, with gold binding posts along one edge. Photo: primaluna-usa.com.*
+*The underside with the cover off: point-to-point wiring around the valve sockets, and a small transformer among the boards. Photo: primaluna-usa.com.*
 
-The loudspeaker posts are five-way, with taps for 4 and 8 ohm loads. It is a modest provision that matters. Loudspeaker impedance wanders with frequency, whatever the label on the back says, and trying the tap that seems less obvious on paper costs nothing but a minute with the power off.
+The loudspeaker posts are five-way, with taps for 4 and 8 ohm loads. It is a modest provision that matters. *Stereophile* measured an output impedance of 2.5 ohms from the 8-ohm tap in ultralinear mode and 1.45 ohms from the 4-ohm tap, enough to move the frequency response by more than a decibel either way with a typical loudspeaker, and less from the lower tap. Loudspeaker impedance wanders with frequency, whatever the label on the back says, and trying the tap that seems less obvious on paper costs nothing but a minute with the power off.
 
 So is sobriety a defect? It depends on what one bought valves to do. If the hope was for an amplifier that would pour warmth over thin recordings, a restrained one will feel like a waiter who declines to recommend the pudding. If the hope was for a cello with some wood in it and a double bass that still keeps time, restraint is the whole attraction.
 
@@ -83,11 +84,11 @@ The cheaper experiment is at the small-signal end. One owner found that the two 
 
 The most interesting dissent comes from within the family. One owner said the EVO 400 did not impress them as much as the EVO 300, and that they did not think it sounded as good, partly because they had no need of its balanced aspect. That last reason need not detain a buyer of the integrated, whose listed inputs are all single-ended RCA. The preference itself is plain enough.
 
-Another owner considered the 400 overkill for Klipsch Heresys and pointed to the 300, which they felt had more than enough power and which has half as many power valves to replace. That second point deserves a moment. A set of eight costs about twice what a set of four does, every time, and the warranty on valves is 90 days, against two years for the amplifier. The adventurous roller pays the multiple again with each new flavour.
+Another owner considered the 400 overkill for Klipsch Heresys and pointed to the 300, which they felt had more than enough power and which has half as many power valves to replace. That second point deserves a moment. A set of eight costs about twice what a set of four does, every time, and the British warranty on valves is 90 days, against two years for the amplifier (six months and three years in the United States, once registered). The adventurous roller pays the multiple again with each new flavour.
 
 The previous generation offers a further temptation to economise. One owner who compared the EVO 400 with the older Dialogue HP reckoned that the latter delivers about 90% of the newer amplifier's performance before upgrades. Anyone who has a Dialogue HP and is content may draw their own conclusion about the remaining tenth. Against a rival from elsewhere, the Cary SLI-100, a longtime PrimaLuna user gave the build, features and value to PrimaLuna. Longtime users are not disinterested, but they have at least had time to change their minds.
 
-![Silver front panel, black perforated cover and a glow behind it: two large knobs share the fascia with a small headphone jack.](../../assets/photos/fade-primaluna-evo-400-2.webp)
+![Silver front panel, black perforated cover and a glow behind it: two large knobs share the fascia with a small headphone jack.](../../assets/photos/cut-primaluna-evo-400-silver.webp)
 
 *Silver front panel, black perforated cover and a glow behind it: two large knobs share the fascia with a small headphone jack. Photo: upscaleaudio.com.*
 

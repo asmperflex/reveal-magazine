@@ -14,15 +14,15 @@ summary: "Look first at the shelf. Is there open air above it?"
 date: "2026-07-20"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,299"
+price: "$1,299 / US, 2025; since listed at $1,095"
 priceUsd: 1299
 type: "Integrated Amplifier"
-pros: ["Better texture in midrange and bass, an owner says", "Striking looks"]
-cons: ["Less neutral than a Marantz for one owner", "Bluetooth module costs extra"]
+pros: ["More detail, attack and bass control than a Marantz, says one owner", "A rear switch gives a warmer, fuller sound", "A phono stage and seven line inputs"]
+cons: ["Not the most neutral of its kind", "Bluetooth module costs extra", "The black glass scratches and shows fingerprints"]
 pull: "Flip it, and the amplifier is said to sound warmer and fuller."
-sources: [{"label": "AudioKarma: got the itch again need alittle advice please", "url": "https://audiokarma.org/forums/threads/got-the-itch-again-need-alittle-advice-please.1070387/#post-17441018"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/177569-amp-in-eingang-stereo-verst%C3%A4rker-advance-paris-x-i75/&postID=2897133#post2897133"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/wiim-ultra-amp-not-playing-well-together.71287/#post-2590481"}, {"label": "hifivision.com: need guidance on next upgrade  wiim amp ultra vs speaker upgrade budget 78k", "url": "https://www.hifivision.com/threads/need-guidance-on-next-upgrade-%e2%80%93-wiim-amp-ultra-vs-speaker-upgrade-budget-78k.102058/page-3"}, {"label": "futureaudiophile.com: advance paris x 175 integrated amplifier reviewed", "url": "https://futureaudiophile.com/advance-paris-x-175-integrated-amplifier-reviewed/"}, {"label": "crutchfield.com: Advance Paris X i75", "url": "https://www.crutchfield.com/S-dTHSat7n5FE/p_538XI75/Advance-Paris-X-i75.html?p=568659"}]
-image: {"src": "../../assets/photos/fade-advance-paris-x-i75-1.webp", "alt": "Black glass, a silver control at its center, and vents along the top: the X-i75 on a light wooden console.", "fit": "cover", "tone": "graphite", "credit": "futureaudiophile.com"}
-thumb: {"src": "../../assets/photos/fade-advance-paris-x-i75-1.webp", "alt": "Black glass, a silver control at its center, and vents along the top: the X-i75 on a light wooden console.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Future Audiophile: X-i75 review (June 2025)", "url": "https://futureaudiophile.com/advance-paris-x-175-integrated-amplifier-reviewed/"}, {"label": "Crutchfield: X-i75", "url": "https://www.crutchfield.com/S-dTHSat7n5FE/p_538XI75/Advance-Paris-X-i75.html?p=568659"}, {"label": "AudioKarma: an amplifier upgrade", "url": "https://audiokarma.org/forums/threads/got-the-itch-again-need-alittle-advice-please.1070387/#post-17441018"}, {"label": "Analog Forum (Germany): X-i75 amp-in question", "url": "https://www.analog-forum.de/wbboard/index.php?thread/177569-amp-in-eingang-stereo-verst%C3%A4rker-advance-paris-x-i75/&postID=2897133#post2897133"}, {"label": "Audio Science Review: crackling with a Wiim Ultra", "url": "https://www.audiosciencereview.com/forum/index.php?threads/wiim-ultra-amp-not-playing-well-together.71287/#post-2590481"}, {"label": "HiFi Vision (India): Wiim and speaker upgrades", "url": "https://www.hifivision.com/threads/need-guidance-on-next-upgrade-%e2%80%93-wiim-amp-ultra-vs-speaker-upgrade-budget-78k.102058/page-3"}]
+image: {"src": "../../assets/photos/fade-advance-paris-x-i75-shelf.webp", "alt": "Black glass, a silver control at its centre and vents along the top: the X-i75 on a light wooden console", "fit": "cover", "tone": "graphite", "credit": "futureaudiophile.com"}
+thumb: {"src": "../../assets/photos/fade-advance-paris-x-i75-shelf.webp", "alt": "Black glass, a silver control at its centre and vents along the top: the X-i75 on a light wooden console", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -36,7 +36,7 @@ This is a full-sized component. It measures 16.93 inches wide, 4.72 high and 12.
 
 The power stage works in Class AB. With High Bias engaged, it behaves in a Class-A-like manner for the first few watts. The output devices are held at a higher standing current, so they draw more power even when the music is asking for very little, and the surplus leaves as heat. Vents in the top of the case give that heat somewhere to go, provided nothing is stacked over them. An open shelf suits this amplifier. A cabinet with a closed door does not.
 
-The faceplate asks for a different sort of care. It is deep black glass, with a large silver knob at its center and an illuminated power button, and it is handsome in the manner of a polished tabletop. It also behaves like one. One published review found that the gloss collects fingerprints and scratches, and judged it delicate. A soft cloth kept nearby is a small concession. So is the habit of turning the knob by the knob and leaving the glass alone.
+The faceplate asks for a different sort of care. It is deep black glass, with a large silver knob at its centre and an illuminated power button, and it is handsome in the manner of a polished tabletop. It also behaves like one. One published review found that the gloss collects fingerprints and scratches, and judged it delicate. A soft cloth kept nearby is a small concession. So is the habit of turning the knob by the knob and leaving the glass alone.
 
 ## The First Few Watts
 
@@ -44,7 +44,7 @@ There is something unusual in being offered warmth as a decision. Most amplifier
 
 The first few watts matter because so much domestic listening happens there: at supper, or late at night with someone asleep down the hall. The rated output is 75 watts per channel into 8 ohms and 110 into 4. The Class-A-like region is only the ground floor of that building, and when a passage swells past it, the amplifier climbs the rest of the way in Class AB. Advance Paris does not say exactly where the stairs begin, so a buyer with inefficient loudspeakers, or a taste for high levels, should expect to spend less time on the ground floor than a quiet listener would.
 
-![The display reads AUX1. The warmth setting is chosen elsewhere, around the back.](../../assets/photos/fade-advance-paris-x-i75-2.webp)
+![The black glass front of the X-i75 with its large silver knob and a display reading AUX1](../../assets/photos/cut-advance-paris-x-i75-front.webp)
 
 *The display reads AUX1. The warmth setting is chosen elsewhere, around the back. Photo: advanceparisusa.com.*
 
@@ -64,15 +64,15 @@ There are seven line-level RCA inputs, and a phono stage for moving-magnet and h
 
 The optical, coaxial and USB-A inputs are assigned to an AKM AK4113. The arrangement is described as a dual-DAC design, though AKM's part is generally catalogued as a digital-audio receiver, a distinction a curious buyer might raise with a dealer.
 
-![Around the back: red-tipped speaker posts, rows of RCA and digital inputs, a slot for the Bluetooth module, and silver metal feet below.](../../assets/photos/fade-advance-paris-x-i75-3.webp)
+![Around the back: red-tipped speaker posts, rows of RCA and digital inputs, a slot for the Bluetooth module, and silver metal feet below.](../../assets/photos/cut-advance-paris-x-i75-rear.webp)
 
 *Around the back: red-tipped speaker posts, rows of RCA and digital inputs, a slot for the Bluetooth module, and silver metal feet below. Photo: advanceparisusa.com.*
 
 Other sockets anticipate a system that has not finished growing. The subwoofer output passes the full frequency range, and so leaves the filtering to the subwoofer. There is a fixed record output. There is also a preamplifier output and a power-amplifier input, a loop that can hold a filter or let another device take charge of volume. One owner had the second use in mind, hoping to send the pre-outs of a Denon X4800H receiver to the X-i75's amp input so that the receiver would set the level for films. A quarter-inch headphone jack waits on the front.
 
-The same reviewer who worried over the glass called the X-i75 a hybrid, part integrated amplifier and part high-end stereo receiver. The description suits its breadth of connections, though nobody should take the second half as the promise of an FM tuner. There is no built-in Bluetooth, and no Wi-Fi. Bluetooth arrives through an optional module, the A-BTC, which supports SBC, AAC, aptX and aptX HD and adds $150 to the bill. Nor are there balanced inputs, which one forum commenter missed at this price. Another owner observed that there are only two speaker outputs.
+The same reviewer who worried over the glass called the X-i75 a hybrid, part integrated amplifier and part high-end stereo receiver. The description suits its breadth of connections, though nobody should take the second half as the promise of an FM tuner. There is no built-in Bluetooth, and no Wi-Fi. Bluetooth arrives through an optional plug-in receiver of Advance's own, which supports aptX HD in its better version and added $150 to the bill in that review. Nor are there balanced inputs, which one forum commenter missed at this price. Another owner observed that there are only two speaker outputs.
 
-The price was $1,299 at the time of that review, and Crutchfield has since listed the amplifier at $999. Neighbors at these sums make other choices:
+The price was $1,299 at the time of that review, in June 2025. The same page has since shown $1,095, and Crutchfield has listed the amplifier at $999. Neighbours at these sums make other choices:
 
 - **Emotiva BasX TA2, $1,099.** It offers 135 watts into 8 ohms, built-in Bluetooth and an FM tuner. The reviewer preferred the Advance Paris for its looks.
 

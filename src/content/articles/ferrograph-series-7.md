@@ -14,13 +14,15 @@ summary: "The motors are strong, the solenoids are large, and the advertising sp
 date: "2026-07-18"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$699 cased / US, Audio, June 1970"
+priceUsd: 699
 type: "Tape Recorder"
 pros: ["Solid as a rock once restored", "Practical controls"]
-cons: ["Full service can cost more than it is worth", "Tone of the new electronics divided users"]
+cons: ["Full service can cost more than it is worth", "The mono version was called noisy", "Tone of the new electronics divided users"]
 pull: "Another owner, after restoration, put on an old Jimmy Smith reel and found the machine solid as a rock, and a great machine."
-sources: [{"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=c6bc84aa00c0753638cfa9db152310a2&t=55380&pp=10&page=1"}, {"label": "AudioKarma: reel to reel pinch roller suppliers in europe", "url": "https://audiokarma.org/forums/threads/reel-to-reel-pinch-roller-suppliers-in-europe.605124/"}, {"label": "Naim Audio Community: show us your reel to reel", "url": "https://community.naimaudio.com/t/show-us-your-reel-to-reel/17551/69?page=4#post_69"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/ferrograph-series-seven.978698/#post-15216626"}, {"label": "collection.sciencemuseumgroup.org.uk: ferrograph series 7 mono audio tape recorder", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8355680/ferrograph-series-7-mono-audio-tape-recorder"}, {"label": "archive.org", "url": "https://archive.org/stream/ea196909/EA-1969-06_djvu.txt"}]
-image: {"src": "../../assets/photos/fade-ferrograph-series-7-1.webp", "alt": "Two white reel plates, a dark centre panel, a tape counter, twin VU meters and black knobs: the Series 7 presents its working face.", "fit": "cover", "tone": "graphite", "credit": "reel-reel.com"}
-thumb: {"src": "../../assets/photos/fade-ferrograph-series-7-1.webp", "alt": "Two white reel plates, a dark centre panel, a tape counter, twin VU meters and black knobs: the Series 7 presents its working face.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio: Ferrograph Series Seven profile (June 1970)", "url": "https://gammaelectronics.xyz/audio_06-1970_ferrograph.html"}, {"label": "Science Museum Group: Series 7 mono recorder", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8355680/ferrograph-series-7-mono-audio-tape-recorder"}, {"label": "Electronics Australia, June 1969", "url": "https://archive.org/stream/ea196909/EA-1969-06_djvu.txt"}, {"label": "The Art of Sound: Ferrograph recorders", "url": "https://theartofsound.net/forum/printthread.php?t=55380"}, {"label": "AudioKarma: pinch roller suppliers in Europe", "url": "https://audiokarma.org/forums/threads/reel-to-reel-pinch-roller-suppliers-in-europe.605124/"}, {"label": "Naim Audio Community: show us your reel-to-reel", "url": "https://community.naimaudio.com/t/show-us-your-reel-to-reel/17551/69?page=4#post_69"}, {"label": "AudioKarma: Ferrograph Series Seven", "url": "https://audiokarma.org/forums/index.php?threads/ferrograph-series-seven.978698/"}]
+image: {"src": "../../assets/photos/cut-ferrograph-series-7-front.webp", "alt": "The Ferrograph Series 7 from the front with two white reels, tape counter, black head cover, twin VU meters and a row of black knobs", "fit": "contain", "tone": "studio", "credit": "reel-reel.com"}
+thumb: {"src": "../../assets/photos/cut-ferrograph-series-7-front.webp", "alt": "The Ferrograph Series 7 from the front with two white reels, tape counter, black head cover, twin VU meters and a row of black knobs", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -56,13 +58,15 @@ The heads tell a harder story. They are aligned with shims, where many technicia
 
 Pressure pads also bear on those heads. A pad keeps the tape in close contact with the gap, which is what you want for a steady signal, but it does so by adding friction at the very place where metal is already being worn by moving oxide. The Series 7 acquired a reputation for premature head wear, attributed to those pads, and one veteran is blunt about the scale of it: heads that used to last thirty years were wearing out in under one. This, by the same account, is what cost Ferrograph its reputation.
 
-![Cover raised on the transport: three metal tape guides, pressure pads and a capstan wheel, the small territory where contact, friction and wear are decided.](../../assets/photos/fade-ferrograph-series-7-3.webp)
+![Cover raised on the transport: three metal tape guides, pressure pads and a capstan wheel, the small territory where contact, friction and wear are decided.](../../assets/photos/fade-ferrograph-series-7-heads.webp)
 
 *Cover raised on the transport: three metal tape guides, pressure pads and a capstan wheel, the small territory where contact, friction and wear are decided. Photo: reel-reel.com.*
 
 A worn head loses treble and can become fussy about contact, and no amount of new rubber will restore it. Anyone inspecting a Series 7 today would be wise to look at the head faces before looking at the price.
 
 ## Two Verdicts
+
+The American magazine *Audio* had a stereo Series Seven on the bench in June 1970, when the cased machine cost $699. It measured wow and flutter of 0.07 per cent at 7½ inches a second and noise 59 dB below the 3 per cent distortion point, and recommended the recorder to serious users. Its one complaint was the choice of jack sockets for the connections, which it admitted was a personal prejudice.
 
 The Science Museum lists the mono version, and its description is not kind. It characterises that machine as ill-conceived, noisy and mechanically troublesome, cites excessive hiss and electronic noise, and says that it was never good enough for broadcast use.
 
@@ -74,7 +78,7 @@ As to the view, one observer calls the Series Seven's styling "laboratory techni
 
 Some versions were offered with an amplifier and speakers built in. Those who preferred separate boxes could keep it in the family, and one owner reports a four-track Series 7 working with a Ferrograph F307 amplifier and a pair of Ferrograph S1 loudspeakers.
 
-![In wood veneer, with grey deck, silver control panel, VU meters and its series seven name, the Ferrograph takes on a more domestic air.](../../assets/photos/fade-ferrograph-series-7-2.webp)
+![The Ferrograph Series 7 in a wooden case with a carrying handle, grey deck above and silver control panel below](../../assets/photos/cut-ferrograph-series-7-wood.webp)
 
 *In wood veneer, with grey deck, silver control panel, VU meters and its series seven name, the Ferrograph takes on a more domestic air. Photo: flintsauctions.com.*
 

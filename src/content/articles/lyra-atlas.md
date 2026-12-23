@@ -14,13 +14,15 @@ summary: "The two sides of a Lyra Atlas do not match, and they were never meant 
 date: "2026-07-14"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$13,195 / US, Atlas λ Lambda, Stereophile, July 2024"
+priceUsd: 13195
 type: "Phono Cartridge"
 pros: ["Fine detail in clear layers", "Stiff, light moving parts"]
 cons: ["Costly rebuilds", "Needs accurate setup and loading"]
 pull: "Fine detail, previously crowded by the glare, separated into clearer layers."
-sources: [{"label": "lyraanalog.com: atlas mono", "url": "http://lyraanalog.com/atlas-mono.php"}, {"label": "lyraanalog.com", "url": "https://lyraanalog.com/atlas.php"}, {"label": "lyraanalog.com: news reviews", "url": "http://www.lyraanalog.com/news-reviews.php"}, {"label": "Stereophile", "url": "https://stereophile.com/node?jwsource=cl&page=205"}, {"label": "Naim Audio Community: stylus life", "url": "https://community.naimaudio.com/t/stylus-life/45388/59?page=3"}, {"label": "What's Best Forum: lyra atlas lambda vs etna lambda questions", "url": "https://www.whatsbestforum.com/threads/lyra-atlas-lambda-vs-etna-lambda-questions.42143/#post-1121057"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/625?by_user=albertporter#76211"}, {"label": "Steve Hoffman Music Forums: the new lyra atlas cartridge is here", "url": "https://forums.stevehoffman.tv/threads/the-new-lyra-atlas-cartridge-is-here.277141/page-3"}, {"label": "atlasengine.org", "url": "https://www.atlasengine.org/releases/lyra2"}, {"label": "oxfordaudio.co.uk: lyra atlus", "url": "https://www.oxfordaudio.co.uk/products/lyra-atlus?pr_prod_strat=e5_desc&pr_rec_id=90533c673&pr_rec_pid=9037151797515&pr_ref_pid=9037151568139&pr_seq=uniform"}]
-image: {"src": "../../assets/photos/fade-lyra-atlas-1.webp", "alt": "Silver-grey body, ATLAS lettering and lyre emblem, photographed on an orange record with the coloured leads exposed and the green stylus cover in place.", "fit": "cover", "tone": "graphite", "credit": "vinylphilemag.com"}
-thumb: {"src": "../../assets/photos/fade-lyra-atlas-1.webp", "alt": "Silver-grey body, ATLAS lettering and lyre emblem, photographed on an orange record with the coloured leads exposed and the green stylus cover in place.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Spin Doctor #14, the Atlas λ Lambda (July 2024)", "url": "https://stereophile.com/content/spin-doctor-14-lyra-atlas-%CE%BB-lambda-phono-cartridge-and-fixing-footfall-problems"}, {"label": "Stereophile: Atlas SL specifications and price", "url": "https://stereophile.com/content/lyra-atlas-sl-and-etna-sl-phono-cartridges-specifications"}, {"label": "Lyra: Atlas", "url": "https://lyraanalog.com/atlas.php"}, {"label": "Lyra: Atlas Mono", "url": "http://lyraanalog.com/atlas-mono.php"}, {"label": "Lyra: news and reviews", "url": "http://www.lyraanalog.com/news-reviews.php"}, {"label": "Naim Audio Community: stylus life", "url": "https://community.naimaudio.com/t/stylus-life/45388/59?page=3"}, {"label": "What's Best Forum: Atlas Lambda or Etna Lambda", "url": "https://www.whatsbestforum.com/threads/lyra-atlas-lambda-vs-etna-lambda-questions.42143/"}, {"label": "Steve Hoffman Music Forums: the new Lyra Atlas", "url": "https://forums.stevehoffman.tv/threads/the-new-lyra-atlas-cartridge-is-here.277141/page-3"}, {"label": "Oxford Audio: Lyra Atlas", "url": "https://www.oxfordaudio.co.uk/products/lyra-atlus"}]
+image: {"src": "../../assets/photos/fade-lyra-atlas-original.webp", "alt": "The original Lyra Atlas over an orange record: a grey titanium body lettered ATLAS, coloured leads and a green stylus cover", "fit": "cover", "tone": "graphite", "credit": "vinylphilemag.com"}
+thumb: {"src": "../../assets/photos/fade-lyra-atlas-original.webp", "alt": "The original Lyra Atlas over an orange record: a grey titanium body lettered ATLAS, coloured leads and a green stylus cover", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -46,9 +48,9 @@ At the tip sits a slot-mounted nude diamond of Lyra's own design, with a variabl
 
 The magnetic circuit uses two magnets and dispenses with yokes. A yoke is the conventional means of steering flux to the coil gap, but it is also additional metal near the generator, with its own mass and its own capacity to ring. The coils are 6N copper, meaning 99.9999 percent pure, wound on a cross-shaped former of chemically purified iron. That cross gives each channel's winding a defined axis, which bears on how well left is kept from right. For the standard Atlas, separation is specified as better than 30dB at 1kHz.
 
-![The working end at rest: purple body, silver top, and the stylus sitting on black vinyl at the end of a black tonearm.](../../assets/photos/fade-lyra-atlas-3.webp)
+![An Atlas Lambda, silver body above purple lower parts, resting on black vinyl at the end of a black tonearm](../../assets/photos/fade-lyra-atlas-lambda-arm.webp)
 
-*The working end at rest: purple body, silver top, and the stylus sitting on black vinyl at the end of a black tonearm. Photo: trackingangle.com.*
+*The Lambda version at work. The purple parts mark it out; on the first Atlas they were green. Photo: trackingangle.com.*
 
 Frequency response is given as 10Hz to 50kHz. No decibel tolerance accompanies it, so a buyer sensitive to treble balance should read the figure as reach, and settle the question of level by listening. For reasons that will become clear, that is advice to act on.
 
@@ -66,9 +68,9 @@ The arm needs equal care. Lyra recommends medium to medium-high mass for a cartr
 
 Owners have found very different homes for it. One spoke in the strongest terms of the Atlas in a Graham Phantom 3 Elite arm. Another ran it through a Naim Superline/SCDR phono stage into Naim 252 and 300 amplification, was thrilled, and later moved to a Boulder 1108 with a significant further improvement. The second account is the more instructive. A result that had already delighted its owner still had room above it, and the room was found downstream of the cartridge.
 
-![A later version of the Atlas, blue-purple beneath a silver headshell lettered ATLAS, on a black arm above platter and record.](../../assets/photos/fade-lyra-atlas-2.webp)
+![An Atlas Lambda with purple lower parts seen across the edge of a record, on a black arm](../../assets/photos/fade-lyra-atlas-lambda.webp)
 
-*A later version of the Atlas, blue-purple beneath a silver headshell lettered ATLAS, on a black arm above platter and record. Photo: theaudiobeat.com.*
+*Another Atlas Lambda, seen across the edge of the record. Photo: theaudiobeat.com.*
 
 The Lambda revision of 2020 addresses the suspension. The earlier tapered damper gives way to flat elastomer discs that do the damping, while a separate support "pillow" takes care of pre-loading the cantilever. One part had been asked to govern two behaviours; now each behaviour has its own part, which can be shaped for that job alone.
 
@@ -80,7 +82,7 @@ Tracking force therefore does more than keep the stylus secure in the groove. It
 
 One Atlas owner, with about sixty hours on the cartridge, found its high frequencies forward and slightly splashy, and reported that the last of the break-in period had not removed the trait. The complaint is specific and should be kept so: one sample, one system, one pair of ears.
 
-It sits beside a very different observation from Michael Trei of *Stereophile*, for whom the Atlas's high-frequency detail recalled a master tape. An early owner comparing it with Lyra's Olympos heard the Atlas as more extended on top and slightly forward, the Olympos as more laid-back and a shade romantic. These accounts are less contradictory than they appear. The same extension can register as fidelity in one installation and as glare in another, and a long, narrow stylus profile on a stiff boron rod gives the partnering equipment a good deal of high-frequency information to handle well or badly.
+It sits beside a very different observation from Michael Trei of *Stereophile*, for whom the Lambda's high-frequency detail recalled a master tape. He found the first Atlas unbeatable for dynamics and bass slam but at times relentless, and the revision clearer and a little more beautiful. An early owner comparing it with Lyra's Olympos heard the Atlas as more extended on top and slightly forward, the Olympos as more laid-back and a shade romantic. These accounts are less contradictory than they appear. The same extension can register as fidelity in one installation and as glare in another, and a long, narrow stylus profile on a stiff boron rod gives the partnering equipment a good deal of high-frequency information to handle well or badly.
 
 Lyra's own characterisation leans away from aggression. It describes the Atlas as very refined, elegant and voluptuous, and the Etna Lambda as the more outgoing of the two. Within the family, one owner heard a much bigger sound from the Atlas than from the Kleos and Skala.
 
@@ -92,6 +94,6 @@ This is what the body's design would lead one to expect. If vibration is sent in
 
 ## What Commitment Costs
 
-Ownership carries terms that should be read in advance. A diamond is a consumable, and at this level careful cueing and clean records are obligations. When the time comes, Lyra now exchanges cartridges and no longer rebuilds them, and the cost is high; one owner cited NZD $6,500 for what was described as a rebuild. The purchase price has also climbed over the years. The Atlas asks for money at the start, patience during setup, and money again later.
+Ownership carries terms that should be read in advance. A diamond is a consumable, and at this level careful cueing and clean records are obligations. When the time comes the cartridge goes back to Lyra, and accounts differ on whether it is rebuilt or exchanged; one owner cited NZD $6,500. *Stereophile* reported in 2024 that a returned Atlas gets the Lambda changes at no additional charge. The standard Lambda was $13,195 in that review, and the earlier SL had been $12,995. The Atlas asks for money at the start, patience during setup, and money again later.
 
 Its engineering makes one further demand, less obvious than the bills. Most of the effort inside this titanium goes into getting rid of something, and a cartridge that disposes of its vibration so purposefully must trust whatever stands next in line. Sixty hours of playing did not calm that one owner's treble. A different piece of metal, with new leads, did. Anyone who would rather mount a cartridge and forget it should take the hint and buy another. Those who stay will be choosing a headshell, a load and an arm with unusual care, and discovering how much of what they once called the sound of a cartridge belonged to the thing holding it.

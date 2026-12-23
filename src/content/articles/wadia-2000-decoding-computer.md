@@ -14,15 +14,15 @@ summary: "Wadia Digital's first product had 44,100 chances a second to be wrong.
 date: "2026-07-20"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$7,770 / 1990"
+price: "$7,770 / US, Stereophile, January 1990"
 priceUsd: 7770
 type: "Reference DAC"
-pros: ["Pioneering time-domain filter", "Upgradable software"]
-cons: ["Overtaken by cheaper processors", "Old, with revisions to identify"]
+pros: ["Pioneering time-domain filter", "Upgradable software", "Very low output impedance, balanced and unbalanced"]
+cons: ["Gently rolled off above 10 kHz", "Overtaken by cheaper processors, Stereophile found", "Accepts only glass fibre without its interface"]
 pull: "Which smooth line would best pass through the neighbourhood of these points?"
-sources: [{"label": "Stereophile: wadia 2000 decoding computer page 3", "url": "https://www.stereophile.com/content/wadia-2000-decoding-computer-page-3?qt-related_posts=0#qt-related_posts"}, {"label": "Hi-Fi Advice: wadia digital history", "url": "https://www.hifi-advice.com/blog/wadia-digital-history/"}, {"label": "Stereophile: wadia 2000 decoding computer specifications", "url": "https://stereophile.com/content/wadia-2000-decoding-computer-specifications"}, {"label": "Audiogon", "url": "https://www.audiogon.com/bluebook/brands/wadia/products/wadia-2000"}, {"label": "What's Best Forum: the early wadia products", "url": "https://www.whatsbestforum.com/threads/the-early-wadia-products.38469/#post-954521"}, {"label": "Head-Fi: metrum acoustics octave", "url": "https://www.head-fi.org/threads/metrum-acoustics-octave.561674/page-3"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/looking-for-wadia-850-cd%E2%80%99s-circuit-diagram.57732/#post-2111190"}, {"label": "wadia.com", "url": "https://www.wadia.com/en-us/corporate/history"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/make52734.html?sec=145"}]
-image: {"src": "../../assets/photos/fade-wadia-2000-decoding-computer-1.webp", "alt": "From the wider Wadia Digital range, not the 2000 Decoding Computer.", "fit": "cover", "tone": "graphite", "credit": "tonepublications.com"}
-thumb: {"src": "../../assets/photos/fade-wadia-2000-decoding-computer-1.webp", "alt": "From the wider Wadia Digital range, not the 2000 Decoding Computer.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Wadia 2000 review (January 1990)", "url": "https://www.stereophile.com/content/wadia-2000-decoding-computer"}, {"label": "Stereophile: Wadia 2000 specifications", "url": "https://stereophile.com/content/wadia-2000-decoding-computer-specifications"}, {"label": "Hi-Fi Advice: a history of Wadia Digital", "url": "https://www.hifi-advice.com/blog/wadia-digital-history/"}, {"label": "Audiogon Bluebook: Wadia 2000", "url": "https://www.audiogon.com/bluebook/brands/wadia/products/wadia-2000"}, {"label": "What's Best Forum: the early Wadia products", "url": "https://www.whatsbestforum.com/threads/the-early-wadia-products.38469/#post-954521"}, {"label": "Head-Fi: an owner compares converters", "url": "https://www.head-fi.org/threads/metrum-acoustics-octave.561674/page-3"}, {"label": "Audio Science Review: Wadia circuit discussion", "url": "https://www.audiosciencereview.com/forum/index.php?threads/looking-for-wadia-850-cd%E2%80%99s-circuit-diagram.57732/#post-2111190"}, {"label": "Wadia: company history", "url": "https://www.wadia.com/en-us/corporate/history"}]
+image: {"src": "../../assets/photos/cut-wadia-2000-decoding-computer-front.webp", "alt": "The Wadia 2000: a broad, low black box with a brushed lid, red status lights at the left and the name at the lower right", "fit": "contain", "tone": "studio", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-wadia-2000-decoding-computer-front.webp", "alt": "The Wadia 2000: a broad, low black box with a brushed lid, red status lights at the left and the name at the lower right", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -70,7 +70,7 @@ What joined the computer to the outside world was glass. The decoder accepts AT&
 
 For anyone buying today, the lesson is practical. Confirm that the interface and its supply are in the carton, or that the transport has the matching glass output. One seller has put the warning in as many words: only the AT&T input is there.
 
-That same seller offers the decoder with a WT2000s transport, a DigiLink 40 and a slimline PSM201C supply, which shows how a chain could be assembled within the family. Another owner reports that his or her unit has been brought up to the final version of its operating software. It is a detail worth asking after, since in a machine defined by its program, the revision is part of the circuit.
+That same seller offers the decoder with a WT2000s transport, a DigiLink 40 and a slimline PSM201C supply, which shows how a chain could be assembled within the family. Another owner reports that his or her unit has been brought up to the final version of its operating software. It is a detail worth asking after, since in a machine defined by its software, the revision is part of the circuit.
 
 The choice of source has one firm boundary. The 2000 accepts sampling rates of 32, 44.1 and 48 kHz, which suits it to classic CD systems and shuts out high-resolution files at higher rates. A streamer might serve if it can be set to deliver a permitted rate through a suitable interface, but that should be established before money changes hands.
 

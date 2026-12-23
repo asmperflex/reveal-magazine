@@ -14,15 +14,15 @@ summary: "The cartridge speaks first, in a very small voice. In an Allnic H-1500
 date: "2026-07-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$5,600 / 2009"
+price: "$5,600 / US, 2009; about $5,000 in Dagogo's review"
 priceUsd: 5600
 type: "Phono Preamplifier"
 pros: ["Said to strip away layers of noise", "Clarity and drive with rock, owners say"]
 cons: ["Loading matters with transistor preamps", "Input options cannot all be set separately"]
 pull: "Other owners flatly disagree and report rock played with clarity and drive."
-sources: [{"label": "allnicaudio.com", "url": "https://allnicaudio.com/products-2/?product_count=60&product_orderby=name&product_view=list&ckattempt=3"}, {"label": "allnicaudio.com", "url": "https://allnicaudio.com/products-2/page/2?ckattempt=3&product_order=desc&product_orderby=name&product_view=list"}, {"label": "allnicaudio.com", "url": "https://allnicaudio.com/products-2/page/2?product_count=24&product_orderby=popularity&product_view=list&ckattempt=2"}, {"label": "Enjoy the Music: allnic h 1201", "url": "https://www.enjoythemusic.com//magazine/equipment/0114/allnic_h_1201.htm"}, {"label": "Audiogon: top line phono stages with at least 2 inputs", "url": "https://forum.audiogon.com/discussions/top-line-phono-stages-with-at-least-2-inputs/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/105344-allnic-lcr-phonostufen-wie-sind-eure-erfahrungen/&postID=1351718#post1351718"}, {"label": "Audiogon: allnic audio h1500 ii plus lcr phono eq amplifier h300 power supply customer", "url": "https://www.audiogon.com/listings/lisbi365-allnic-audio-h1500-ii-plus-lcr-phono-eq-amplifier-h300-power-supply-customer-trad-tube"}, {"label": "What's Best Forum: rmaf must see hear products and your fab five", "url": "https://www.whatsbestforum.com/threads/2013-rmaf-must-see-hear-products-and-your-fab-five.12210/page-4"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/web2022/board/list.asp?table=brd_10137&page=171"}, {"label": "kevalinaudio.com", "url": "https://www.kevalinaudio.com/_files/ugd/7622ab_0446dfc81b08441aa5053a01f8f0732c.pdf"}]
-image: {"src": "../../assets/photos/fade-allnic-audio-h-1500-1.webp", "alt": "A later version of the H-1500: brushed silver, six vertical vents, and toggles for operate or mute and for MC or MM", "fit": "cover", "tone": "graphite", "credit": "audio-connexion.com"}
-thumb: {"src": "../../assets/photos/fade-allnic-audio-h-1500-1.webp", "alt": "A later version of the H-1500: brushed silver, six vertical vents, and toggles for operate or mute and for MC or MM", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: H-1500 II SE Plus review (September 2009)", "url": "https://www.dagogo.com/allnic-h-1500-ii-se-plus-phono-preamplifier-review/"}, {"label": "Enjoy the Music: Allnic H-1201 review (January 2014)", "url": "https://www.enjoythemusic.com//magazine/equipment/0114/allnic_h_1201.htm"}, {"label": "Kevalin Audio: H-1500 II Plus manual (PDF)", "url": "https://www.kevalinaudio.com/_files/ugd/7622ab_0446dfc81b08441aa5053a01f8f0732c.pdf"}, {"label": "Allnic Audio: product range", "url": "https://allnicaudio.com/products-2/"}, {"label": "Audiogon: phono stages with two or more inputs", "url": "https://forum.audiogon.com/discussions/top-line-phono-stages-with-at-least-2-inputs"}, {"label": "Audiogon: H-1500 II Plus listing", "url": "https://www.audiogon.com/listings/lisbi365-allnic-audio-h1500-ii-plus-lcr-phono-eq-amplifier-h300-power-supply-customer-trad-tube"}, {"label": "Analog Forum (Germany): Allnic LCR phono stages", "url": "https://www.analog-forum.de/wbboard/index.php?thread/105344-allnic-lcr-phonostufen-wie-sind-eure-erfahrungen/"}, {"label": "What's Best Forum: products to hear at the Rocky Mountain show", "url": "https://www.whatsbestforum.com/threads/2013-rmaf-must-see-hear-products-and-your-fab-five.12210/page-4"}, {"label": "HiFi Club (Korea): Allnic", "url": "https://www.hificlub.co.kr/web2022/board/list.asp?table=brd_10137&page=171"}]
+image: {"src": "../../assets/photos/cut-allnic-audio-h-1500-front.webp", "alt": "A later Allnic H-1500 in brushed silver with six vertical vents and small toggles for mute and for MC or MM", "fit": "contain", "tone": "studio", "credit": "audio-connexion.com"}
+thumb: {"src": "../../assets/photos/cut-allnic-audio-h-1500-front.webp", "alt": "A later Allnic H-1500 in brushed silver with six vertical vents and small toggles for mute and for MC or MM", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -54,7 +54,7 @@ A 5AR4 valve does the rectifying in that outboard box. Regulation is by valves t
 
 Vibration is the other intruder. Allnic's gel tube sockets are there to damp it and so to restrain microphony, the tendency of a valve to turn a knock or a nearby bass note into an electrical signal of its own. The signal valves they protect in the II Plus are six 5842s, close relatives of the Western Electric 417A, and two E282Fs serving as driver and impedance match.
 
-![Cover off a later version: silver-topped valves, grey transformers and large cylindrical capacitors on and around a green circuit board](../../assets/photos/fade-allnic-audio-h-1500-3.webp)
+![Cover off a later version: silver-topped valves, grey transformers and large cylindrical capacitors on and around a green circuit board](../../assets/photos/fade-allnic-audio-h-1500-inside.webp)
 
 *Cover off a later version: silver-topped valves, grey transformers and large cylindrical capacitors on and around a green circuit board. Photo: audiogallery.es.*
 
@@ -78,9 +78,9 @@ Some listeners object to transformer coupling on principle. The case runs that w
 
 The argument over electric guitars may be a version of the same thing. One listener, hearing the H-1500 in two systems, thought it wonderful on acoustic music and muddy with distorted guitars. Other owners flatly disagree and report rock played with clarity and drive. Distorted guitar is dense material, already thick with harmonics, and a stage that adds even a little warmth of its own might be heard as congestion in one room and as body in another. A buyer who lives on amplified rock should take his own records along.
 
-![The later version's face again, with vertical slot vents, a yellow indicator lamp and two round jacks above dark feet](../../assets/photos/fade-allnic-audio-h-1500-2.webp)
+![The champagne front of an H-1500 II Plus with slot vents, a yellow lamp and round selector sockets](../../assets/photos/fade-allnic-audio-h-1500-plus.webp)
 
-*The later version's face again, with vertical slot vents, a yellow indicator lamp and two round jacks above dark feet. Photo: audiogallery.es.*
+*The H-1500 II Plus, with its slot vents and yellow indicator lamp. Photo: audiogallery.es.*
 
 The loudspeaker has a say as well. Through Roger Sanders' 10b electrostatic system, a reviewer noticed a slight emphasis in the midrange on some records, which pushed images towards him. He did not call it glare or harshness, and on Magnepan speakers he could not hear it at all. Through the same Sanders system he also found that he could play louder, and for longer, without tiring than with any combination he had used before. The absence of coupling capacitors and feedback may have helped, but the credit has to be shared between circuit and loudspeakers.
 
