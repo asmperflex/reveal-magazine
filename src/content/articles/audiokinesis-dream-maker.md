@@ -21,8 +21,8 @@ pros: ["93 dB sensitivity and an easy load", "Space from controlled rear output"
 cons: ["Needs as much room as a dipole", "Toe-in takes experiment"]
 pull: "Choosing the loudspeaker to please the amplifier sounds backwards only to those who have never owned an amplifier with preferences."
 sources: [{"label": "audiokinesis.com: home audio speakers", "url": "https://www.audiokinesis.com/home-audio-speakers"}, {"label": "Audiogon: requesting info on audio kinesis zephrin speakers", "url": "https://forum.audiogon.com/discussions/requesting-info-on-audio-kinesis-zephrin-speakers"}, {"label": "diyAudio: why no bipole speakers", "url": "https://www.diyaudio.com/community/threads/why-no-bipole-speakers.298236/#post-4862057"}, {"label": "Audiogon: audiokinesis planetarium sigma satellite with space generators monitors", "url": "https://www.audiogon.com/listings/lis8fc19-audiokinesis-planetarium-sigma-satellite-with-space-generators-monitors"}, {"label": "AudioKarma: zilchs ak design collaborative econowave speaker", "url": "https://audiokarma.org/forums/threads/zilchs-ak-design-collaborative-econowave-speaker.150939/page-768#post-6809298"}, {"label": "ag-forum.herokuapp.com: my experience adding subwoofers to 2 channel", "url": "https://ag-forum.herokuapp.com/discussions/my-experience-adding-subwoofers-to-2-channel?page=3&sort_order=asc"}, {"label": "d2dve11u4nyc18.cloudfront.net: replaced la scala with", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/replaced-la-scala-with/post?postid=1226011#1226011"}]
-image: {"src": "../../assets/photos/fade-audiokinesis-dream-maker-1.webp", "alt": "A cousin sitting in: from the wider Audio Kinesis range, not the Dream Maker.", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-audiokinesis-dream-maker-1.webp", "alt": "A cousin sitting in: from the wider Audio Kinesis range, not the Dream Maker.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-audiokinesis-dream-maker-2.webp", "alt": "A pair of Dream Makers in wood veneer at a Colorado show, each with a rectangular waveguide above a large woofer, the electronics on two small tables between them", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/fade-audiokinesis-dream-maker-2.webp", "alt": "A pair of Dream Makers in wood veneer at a Colorado show, each with a rectangular waveguide above a large woofer, the electronics on two small tables between them", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -47,6 +47,10 @@ Those who follow home construction may see a likeness to the Econowave, a well-t
 ## The late arrival
 
 The idea behind the Dream Maker is that our sense of live music owes a great deal to the sound that does not come straight from the instrument. In a hall, the direct sound is followed by a dense and scattered field of reflections. AudioKinesis set out to generate such a field at home: powerful, diffuse, spectrally correct and fairly late.
+
+![A Dream Maker 2 in pale veneer with chamfered edges, a round waveguide above a woofer of the same diameter](../../assets/photos/cut-audiokinesis-dream-maker-3.webp)
+
+*The later Dream Maker 2, with a round waveguide in place of the rectangular one. Photo: Audiogon.*
 
 Each adjective has a job. Powerful, because a faint reverberant field tells the ear little. Diffuse, so that it arrives as surroundings and is not mistaken for a second performance. Spectrally correct, so that a clarinet is still recognisably a clarinet on its return. Late, because a reflection that follows too closely on the direct sound tends to be folded into it, smearing the edges of images and thickening the tone. Given a longer gap, the ear can treat the two as separate pieces of information, one about the instrument and one about the space.
 

@@ -14,13 +14,15 @@ summary: "A Forte Model 1A that feels cool after an hour's work has something wr
 date: "2026-06-18"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,250 / 1990"
+priceUsd: 1250
 type: "Power Amplifier"
 pros: ["Praised for value", "Drives Magnepan panels for one owner"]
 cons: ["Cannot live in a closed rack", "Age brings faults such as channel buzz"]
 pull: "Whatever part of that power fails to reach the loudspeaker is dissipated in the chassis, and at idle that is all of it."
 sources: [{"label": "diyAudio: forte 1a left channel buzz", "url": "https://www.diyaudio.com/community/threads/forte-1a-left-channel-buzz.231724/#_xfUid-1-1780319323"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/forte-model-1a-class-a-power-amp.38333/"}, {"label": "What's Best Forum: vitus gryphon", "url": "https://www.whatsbestforum.com/threads/vitus-gryphon.10905/page-3"}, {"label": "Audiogon: how to convert class a b amp to pure class a", "url": "https://forum.audiogon.com/discussions/how-to-convert-class-a-b-amp-to-pure-class-a"}, {"label": "worthpoint.com: forte audio model 1a power amplifier 134694642", "url": "https://www.worthpoint.com/worthopedia/forte-audio-model-1a-power-amplifier-134694642"}, {"label": "audio-forums.com: forte audio", "url": "https://www.audio-forums.com/threads/forte-audio.103013/#post-723736"}]
-image: {"src": "../../assets/photos/fade-forte-audio-model-1a-1.webp", "alt": "Forte Audio Model 1A from the front: black brushed-aluminium panel, two black handles, a central rocker power switch, and heatsink fins visible along the top edge", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
-thumb: {"src": "../../assets/photos/fade-forte-audio-model-1a-1.webp", "alt": "Forte Audio Model 1A from the front: black brushed-aluminium panel, two black handles, a central rocker power switch, and heatsink fins visible along the top edge", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-forte-audio-model-1a-1.webp", "alt": "Forte Audio Model 1A from the front: black brushed-aluminium panel, two black handles, a central rocker power switch, and heatsink fins visible along the top edge", "fit": "contain", "tone": "studio", "credit": "skyfiaudio.com"}
+thumb: {"src": "../../assets/photos/cut-forte-audio-model-1a-1.webp", "alt": "Forte Audio Model 1A from the front: black brushed-aluminium panel, two black handles, a central rocker power switch, and heatsink fins visible along the top edge", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -88,7 +90,7 @@ Loudspeaker matching follows the same rule, and a few pairings give a useful out
 
 - **Martin Logan:** approach with care. These loudspeakers can be highly capacitive, with impedance below 1 ohm at higher frequencies. Such a load asks for considerable current in the treble and may trouble the Forte, so check the specific model before pairing.
 
-One practical gap remains. No gain or sensitivity figure is available for the 1A, so anyone planning to use a low-output source or a passive preamplifier should have the gain established before buying.
+One practical figure is easy to miss. *Audio* magazine's 1990 directory lists a sensitivity of 1 volt for full output and an input impedance of 75 kilohms. For 50 watts into 8 ohms that works out at about 26 dB of gain, so anyone planning to use a low-output source or a passive preamplifier should do the sum before buying.
 
 ## Thirty-Five Years of Electrolytics
 

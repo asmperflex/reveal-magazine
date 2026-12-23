@@ -14,14 +14,14 @@ summary: "A DC motor stands on its own, touching neither chassis nor platter, an
 date: "2026-06-11"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£5,000 / upper limit, basic package"
+price: "£2,750–4,500 / without arm, UK dealers"
 type: "Turntable"
 pros: ["Outclassed exotic decks for one owner", "A sound base that can grow"]
 cons: ["Suspension must be adjusted properly", "One replacement lid took about a year"]
 pull: "It is a clear idea, and the deck makes it unusually easy to see."
 sources: [{"label": "SoundStage!: michell apollo phono preamplifier and muse power supply", "url": "https://mail.soundstageultra.com/index.php/equipment-menu/1294-michell-apollo-phono-preamplifier-and-muse-power-supply"}, {"label": "the-ear.net: michell keeps on keeping on", "url": "https://the-ear.net/gear/michell-keeps-on-keeping-on/?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "SoundStage!", "url": "https://www.soundstageultra.com/index.php?ampview=article&ampid=221:cat-stevens-qtea-for-the-tillermanq&ampcatid=52:recording-of-the-month&ampItemid=27&start=20"}, {"label": "Audiogon: j a michell gyrodec w linn basic lv x tonearm turntables", "url": "https://www.audiogon.com/listings/lis9a64a-j-a-michell-gyrodec-w-linn-basic-lv-x-tonearm-turntables"}, {"label": "AudioKarma: thorens turntable stabilizer and j a michell gyrodec", "url": "https://audiokarma.org/forums/threads/thorens-turntable-stabilizer-and-j-a-michell-gyrodec.156686/#post-1749848"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/j-a-michell.32629/page-5#post-2453796"}, {"label": "Naim Audio Community: michel gyro deck", "url": "https://community.naimaudio.com/t/michel-gyro-deck/39879/7"}, {"label": "whatgroupmag.com: michell engineering", "url": "https://www.whatgroupmag.com/michell-engineering-%e0%b8%ab%e0%b8%99%e0%b8%b6%e0%b9%88%e0%b8%87%e0%b9%83%e0%b8%99%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b9%80%e0%b8%84%e0%b8%a3%e0%b8%b7%e0%b9%88%e0%b8%ad/"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/make93.html?sec=141"}]
-image: {"src": "../../assets/photos/fade-michell-gyrodec-1.webp", "alt": "The same idea in two finishes: a black gloss plinth on brass feet with a silver platter, and a silver aluminium plinth beneath clear acrylic with a black platter.", "fit": "cover", "tone": "graphite", "credit": "the-ear.net"}
-thumb: {"src": "../../assets/photos/fade-michell-gyrodec-1.webp", "alt": "The same idea in two finishes: a black gloss plinth on brass feet with a silver platter, and a silver aluminium plinth beneath clear acrylic with a black platter.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/melt-michell-gyrodec-2.webp", "alt": "Gold-coloured suspension posts stand in plain view against a black gloss plinth and black platter, the tonearm mounted to the right.", "fit": "contain", "tone": "studio", "credit": "dreamediaav.com"}
+thumb: {"src": "../../assets/photos/melt-michell-gyrodec-2.webp", "alt": "Gold-coloured suspension posts stand in plain view against a black gloss plinth and black platter, the tonearm mounted to the right.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -55,9 +55,9 @@ The same bearing sets the owner a small examination. One found the oil-fill tole
 
 The lubrication instructions have been described as complicated and easy to botch, and the distributor recommends a service every five to six years. Neither point condemns the design. A pumped, inverted bearing is a working mechanism with a fluid in it, and fluids have habits. But the buyer should understand the terms: a measured hand, clean threads and the patience to read the instructions twice before opening anything.
 
-![Gold-coloured suspension posts stand in plain view against a black gloss plinth and black platter, the tonearm mounted to the right.](../../assets/photos/fade-michell-gyrodec-2.webp)
+![The same idea in two finishes: a black gloss plinth on brass feet with a silver platter, and a silver aluminium plinth beneath clear acrylic with a black platter.](../../assets/photos/fade-michell-gyrodec-1.webp)
 
-*Gold-coloured suspension posts stand in plain view against a black gloss plinth and black platter, the tonearm mounted to the right. Photo: dreamediaav.com.*
+*The same idea in two finishes: a black gloss plinth on brass feet with a silver platter, and a silver aluminium plinth beneath clear acrylic with a black platter. Photo: the-ear.net.*
 
 ## The Kilogram Budget
 

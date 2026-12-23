@@ -64,9 +64,9 @@ What has been reported from listening is nonetheless consistent with the directi
 
 A reviewer also judged the M3 clearly superior to Børresen's own 05 Silver Supreme Edition, again citing a calmer background and more intense transients. Those are the two qualities on which the motor and the frame would be expected to show their hand, and it is some comfort that the praise lands there and not somewhere the design cannot account for.
 
-![The M3 in black and silver on its black base, four round drivers and a slot set into the black front beside a curved silver flank](../../assets/photos/fade-borresen-acoustics-m3-2.webp)
+![Upper part of a Børresen M3 in white, with round drivers and a slot tweeter set into a black front](../../assets/photos/melt-borresen-acoustics-m3-2.webp)
 
-*The M3 in black and silver on its black base, four round drivers and a slot set into the black front beside a curved silver flank. Photo: hifi-bamberg.de.*
+*The black front from closer in: round drivers above and below the slot of the ribbon tweeter, with the ridged white flank behind. Photo: hifi-bamberg.de.*
 
 ## Whose Sound Was It?
 

@@ -14,13 +14,14 @@ summary: "The power problem of the single-ended triode has been solved. Control 
 date: "2026-06-16"
 updated: "2026-12-23"
 readMinutes: 8
+price: "£16,190 / SXI, Hi-Fi News"
 type: "Integrated Amplifier"
 pros: ["High resolution and clean treble for one owner", "Real power from single-ended triodes"]
 cons: ["Costly proprietary valves", "Bass control divides listeners"]
 pull: "Beneath the glass, the design is less traditional than its appearance implies."
-sources: [{"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/0503/kraudiokronzilla.htm"}, {"label": "Stereophile", "url": "https://stereophile.com/?page=1029&version=meter%2520at%2520null"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/old/!ev/artykuly/24_09_2008/kr.html"}, {"label": "Audiogon: kr audio kronzilla dm tube", "url": "https://www.audiogon.com/listings/lisbgb3g-kr-audio-kronzilla-dm-tube"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/hchilcoat/posts?page=10"}, {"label": "diyAudio", "url": "https://www.diyaudio.com/community/threads/kronzilla.6393/"}, {"label": "Steve Hoffman Music Forums: kronzilla sx arrives", "url": "https://forums.stevehoffman.tv/threads/kronzilla-sx-arrives.300174/"}, {"label": "soundofstrings.com.hk", "url": "https://www.soundofstrings.com.hk/brands/kr_audio?product_id=340"}, {"label": "archive.org: Hi Fi News 2013 Yearbook djvu.txt", "url": "http://archive.org/stream/Hi-Fi_News_2013_Yearbook/Hi-Fi_News_2013_Yearbook_djvu.txt"}]
-image: {"src": "../../assets/photos/fade-kr-audio-kronzilla-1.webp", "alt": "Two tall valves on gold-coloured bases, one large silver knob: the Kronzilla states its priorities from the front", "fit": "cover", "tone": "graphite", "credit": "tweak.co.za"}
-thumb: {"src": "../../assets/photos/fade-kr-audio-kronzilla-1.webp", "alt": "Two tall valves on gold-coloured bases, one large silver knob: the Kronzilla states its priorities from the front", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/0503/kraudiokronzilla.htm"}, {"label": "Stereophile", "url": "https://stereophile.com/?page=1029&version=meter%2520at%2520null"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/old/!ev/artykuly/24_09_2008/kr.html"}, {"label": "Audiogon: kr audio kronzilla dm tube", "url": "https://www.audiogon.com/listings/lisbgb3g-kr-audio-kronzilla-dm-tube"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/"}, {"label": "diyAudio", "url": "https://www.diyaudio.com/community/threads/kronzilla.6393/"}, {"label": "Steve Hoffman Music Forums: kronzilla sx arrives", "url": "https://forums.stevehoffman.tv/threads/kronzilla-sx-arrives.300174/"}, {"label": "soundofstrings.com.hk", "url": "https://www.soundofstrings.com.hk/brands/kr_audio?product_id=340"}, {"label": "archive.org: Hi Fi News 2013 Yearbook djvu.txt", "url": "http://archive.org/stream/Hi-Fi_News_2013_Yearbook/Hi-Fi_News_2013_Yearbook_djvu.txt"}]
+image: {"src": "../../assets/photos/melt-kr-audio-kronzilla-1.webp", "alt": "Two tall valves on gold-coloured bases, one large silver knob: the Kronzilla states its priorities from the front", "fit": "contain", "tone": "studio", "credit": "tweak.co.za"}
+thumb: {"src": "../../assets/photos/melt-kr-audio-kronzilla-1.webp", "alt": "Two tall valves on gold-coloured bases, one large silver knob: the Kronzilla states its priorities from the front", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 

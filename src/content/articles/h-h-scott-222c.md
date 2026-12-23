@@ -14,13 +14,15 @@ summary: "Two output tubes come out of identical cartons, carry the same number,
 date: "2026-06-12"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$149.95 / without case, 1961"
+priceUsd: 150
 type: "Integrated Amplifier"
 pros: ["Natural voices and warm bass on Klipschorns", "Preferred to two newer amplifiers by one owner"]
 cons: ["Needs new capacitors", "Hard on some modern EL84s"]
 pull: "A singer and a small group at modest volume, heard from close by, may never ask the Scott for much."
-sources: [{"label": "Audiogon: h h scott 222c tube", "url": "https://www.audiogon.com/listings/lisbgjg2-h-h-scott-222c-tube"}, {"label": "Steve Hoffman Music Forums: considering vintage tube amp sansui 1000a or scott 222c", "url": "https://forums.stevehoffman.tv/threads/considering-vintage-tube-amp-sansui-1000a-or-scott-222c.259290/#navigation"}, {"label": "AudioKarma: battle of pioneer sm 83 vs hh scott 222 c which one better", "url": "https://audiokarma.org/forums/threads/battle-of-pioneer-sm-83-vs-hh-scott-222-c-which-one-better.922141/#post-14001658"}, {"label": "Audiogon: scott 222c hum after stereo balance pot", "url": "https://forum.audiogon.com/discussions/scott-222c-hum-after-stereo-balance-pot/by_member?username=faustuss"}, {"label": "worthpoint.com: h scott 222c tube stereo integrated 111579189", "url": "https://www.worthpoint.com/worthopedia/h-scott-222c-tube-stereo-integrated-111579189"}, {"label": "community.klipsch.com: hh scott 222c amplifier", "url": "https://community.klipsch.com/topic/13400-hh-scott-222c-amplifier/"}]
-image: {"src": "../../assets/photos/fade-h-h-scott-222c-1.webp", "alt": "The 222C's brushed silver faceplate and wooden case, with a Scott 330-D tuner resting on top", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-h-h-scott-222c-1.webp", "alt": "The 222C's brushed silver faceplate and wooden case, with a Scott 330-D tuner resting on top", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: h h scott 222c tube", "url": "https://www.audiogon.com/listings/lisbgjg2-h-h-scott-222c-tube"}, {"label": "Steve Hoffman Music Forums: considering vintage tube amp sansui 1000a or scott 222c", "url": "https://forums.stevehoffman.tv/threads/considering-vintage-tube-amp-sansui-1000a-or-scott-222c.259290/#navigation"}, {"label": "AudioKarma: battle of pioneer sm 83 vs hh scott 222 c which one better", "url": "https://audiokarma.org/forums/threads/battle-of-pioneer-sm-83-vs-hh-scott-222-c-which-one-better.922141/#post-14001658"}, {"label": "Audiogon: scott 222c hum after stereo balance pot", "url": "https://forum.audiogon.com/discussions/scott-222c-hum-after-stereo-balance-pot"}, {"label": "worthpoint.com: h scott 222c tube stereo integrated 111579189", "url": "https://www.worthpoint.com/worthopedia/h-scott-222c-tube-stereo-integrated-111579189"}, {"label": "community.klipsch.com: hh scott 222c amplifier", "url": "https://community.klipsch.com/topic/13400-hh-scott-222c-amplifier/"}]
+image: {"src": "../../assets/photos/melt-h-h-scott-222c-1.webp", "alt": "The 222C's brushed silver faceplate and wooden case, with a Scott 330-D tuner resting on top", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/melt-h-h-scott-222c-1.webp", "alt": "The 222C's brushed silver faceplate and wooden case, with a Scott 330-D tuner resting on top", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -50,7 +52,7 @@ The benefit is ordinary magnetics. For a given signal voltage, the lower the fre
 
 It is also tough. In one mishap, a disconnected speaker led to a failure that burned the power transformer and other components, yet the output transformers came through unharmed. An open output remains a dangerous condition for a tube amplifier, and one lucky survival is no license to repeat the experiment.
 
-![Two wooden-cased units stacked, their walnut and champagne-gold fronts carrying rows of knobs and meters](../../assets/photos/fade-h-h-scott-222c-2.webp)
+![Two wooden-cased units stacked, their walnut and champagne-gold fronts carrying rows of knobs and meters](../../assets/photos/melt-h-h-scott-222c-2.webp)
 
 *Two wooden-cased units stacked, their walnut and champagne-gold fronts carrying rows of knobs and meters. Photo: auralhifi.com.*
 
@@ -72,7 +74,7 @@ One hum case resists a neat ending. Its owner heard a low hum in both speakers a
 
 Heat worries people too. One owner considered installing a small, quiet fan to prolong the amplifier's life, and another enthusiast runs whisper fans on all his tube equipment. How many years a fan might add is anyone's guess.
 
-![Rear view of two wooden-cased units, with tubes and a cover visible above and the amplifier's silver input and output panel below](../../assets/photos/fade-h-h-scott-222c-3.webp)
+![Rear view of two wooden-cased units, with tubes and a cover visible above and the amplifier's silver input and output panel below](../../assets/photos/melt-h-h-scott-222c-3.webp)
 
 *Rear view of two wooden-cased units, with tubes and a cover visible above and the amplifier's silver input and output panel below. Photo: auralhifi.com.*
 

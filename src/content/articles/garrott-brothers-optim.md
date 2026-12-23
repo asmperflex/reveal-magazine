@@ -102,7 +102,7 @@ For the S2, a setup guide from Phono Culture recommends a medium-mass tonearm of
 
 ## Where It Stops
 
-![Gold-coloured body, black upper section and gold lettering on a black plaque, with the stylus visible at the front.](../../assets/photos/fade-garrott-brothers-optim-3.webp)
+![Gold-coloured body, black upper section and gold lettering on a black plaque, with the stylus visible at the front.](../../assets/photos/melt-garrott-brothers-optim-3.webp)
 
 *Gold-coloured body, black upper section and gold lettering on a black plaque, with the stylus visible at the front. Photo: garrottbrothers.com.*
 

@@ -21,8 +21,8 @@ pros: ["Tone and dynamics keep bringing listeners back", "Firm bass on Focal Nov
 cons: ["Costly to run in Class A", "Used units may hide repairs"]
 pull: "A listener who had tried Krell, Mark Levinson, BAT and Hegel reported always coming back to Plinius for its tone and dynamics."
 sources: [{"label": "Stereophile: plinius sa reference power amplifier", "url": "https://www.stereophile.com/content/plinius-sa-reference-power-amplifier"}, {"label": "tonepublications.com", "url": "https://www.tonepublications.com/tag/amplifier/"}, {"label": "Stereophile: plinius sa reference power amplifier page 2", "url": "https://stereophile.com/content/plinius-sa-reference-power-amplifier-page-2"}, {"label": "What's Best Forum: plinius audio the heart of music", "url": "https://www.whatsbestforum.com/threads/plinius-audio-the-heart-of-music.26614/#post-537345"}, {"label": "Audiogon: plinus vs burmester amps", "url": "https://forum.audiogon.com/discussions/plinus-vs-burmester-amps/"}, {"label": "Audiogon: solid state plinius sa reference the most tuneful and accurate bass 2016 10 23", "url": "https://www.audiogon.com/listings/solid-state-plinius-sa-reference-the-most-tuneful-and-accurate-bass-2016-10-23-amplifiers-59000-sahuayo-de-morelos-mich"}, {"label": "Audiogon: plinus vs burmester amps", "url": "https://forum.audiogon.com/discussions/plinus-vs-burmester-amps/post?highlight=plinius%2Bsa%2Breference&postid=33714#33714"}, {"label": "Audio Asylum: Amplifier SS", "url": "https://audioasylum.com/reviews/Amplifier-SS/Plinius/SA-REFERENCE/amp/73659.html"}, {"label": "audioreview.com", "url": "http://www.audioreview.com/product/amplification/amplifiers/plinius/sa-reference.html"}]
-image: {"src": "../../assets/photos/fade-plinius-reference-sa-ref-1.webp", "alt": "Front view of an amplifier from the wider Plinius range, not the Reference SA-REF.", "fit": "cover", "tone": "graphite", "credit": "pliniusaudio.com"}
-thumb: {"src": "../../assets/photos/fade-plinius-reference-sa-ref-1.webp", "alt": "Front view of an amplifier from the wider Plinius range, not the Reference SA-REF.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-plinius-reference-sa-ref-2.webp", "alt": "The Plinius SA-Reference in silver, with two broad handles, a plain front with two small buttons, and deep heatsinks down both sides", "fit": "contain", "tone": "studio", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-plinius-reference-sa-ref-2.webp", "alt": "The Plinius SA-Reference in silver, with two broad handles, a plain front with two small buttons, and deep heatsinks down both sides", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -49,6 +49,10 @@ The brief behind all this is easily stated: the current and control of a big tra
 ## The Toggle and the Meter
 
 A toggle on the front panel selects Class-A or Class-AB. It may be the most candid thing about the amplifier, because it concedes that one of its two ways of working is expensive.
+
+![A silver Plinius power amplifier with rounded front corners and a row of heatsink fins, against black](../../assets/photos/fade-plinius-reference-sa-ref-1.webp)
+
+*A later Plinius power amplifier shows the house's newer rounded styling. Photo: pliniusaudio.com.*
 
 In Class-A the output devices conduct continuously, so neither half of the push-pull pair switches off as the signal passes from one side to the other. That handover is where a Class-AB stage is most open to distortion, and the error matters most when the music is quiet: the tail of a piano note, the bow leaving the string. If the all-NPN stage has virtues of timbre and decay, Class-A is where one would expect to hear them. Owners report that it holds to more than 100 watts per channel, with the remainder of the output delivered in Class-AB. On most domestic loudspeakers at sane levels, that would keep nearly everything inside the Class-A window.
 
@@ -78,7 +82,7 @@ A listener who had tried Krell, Mark Levinson, BAT and Hegel reported always com
 
 The bass has its own advocate. A long-term owner credits the amplifier with easy power and firm low-frequency control on Focal Nova Utopia loudspeakers. TONEAudio ran it successfully with Dynaudio Evidence Platinum, KEF Blade, GamuT S9 and Focal Maestro Utopia models. Add the Magnepans and you have dynamic and planar designs of quite different habits, none of which appears to have embarrassed it. With 450 watts on tap into 4 ohms, one would be surprised if they had.
 
-The preamplifier matters more than loyalists sometimes allow. A Cary SLP-05, a tube design, is described by one forum member as a fantastic match. An owner named Aurel lists a Nagra PL-L alongside Plinius's own M8. TONEAudio found the amplifier compatible with units from Audio Research, Burmester, Robert Koda, Conrad-Johnson, Nagra and Simaudio. Against that, a French owner of a pair of SA-REFs, who reported trying an Esoteric C-02X, had found that an Ayre did not gel with them. Where the Plinius Tautoro was discussed, one contributor suspected that the preamplifier, and not the power amplifier, set the ceiling.
+The preamplifier matters more than loyalists sometimes allow. A Cary SLP-05, a tube design, is described by one forum member as a fantastic match. One owner lists a Nagra PL-L alongside Plinius's own M8. TONEAudio found the amplifier compatible with units from Audio Research, Burmester, Robert Koda, Conrad-Johnson, Nagra and Simaudio. Against that, a French owner of a pair of SA-REFs, who reported trying an Esoteric C-02X, had found that an Ayre did not gel with them. Where the Plinius Tautoro was discussed, one contributor suspected that the preamplifier, and not the power amplifier, set the ceiling.
 
 The sensible reading is that the SA-REF lets a poor pairing show. Audition it with your own front end, and ask the dealer for its gain and input sensitivity, which I have not seen specified. A shared badge guarantees nothing.
 

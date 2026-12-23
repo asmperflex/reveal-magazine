@@ -19,9 +19,9 @@ type: "Tonearm"
 pros: ["Arm height adjusts in fine steps", "Handles very heavy cartridges"]
 cons: ["Original B-60 bases are nearly unobtainable", "One owner finds it a little sluggish"]
 pull: "The generous upper limit speaks to the cartridges in view."
-sources: [{"label": "What's Best Forum: what tonearm s are people using with their koetsu cartridges", "url": "https://www.whatsbestforum.com/threads/what-tonearm-s-are-people-using-with-their-koetsu-cartridges.38523/page-3#post-1001713"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/elliottbnewcombjr/posts?page=179"}, {"label": "Audiogon: tonearms fidelity research fr 66s 2017 11 29 analog", "url": "https://www.audiogon.com/listings/tonearms-fidelity-research-fr-66s-2017-11-29-analog"}, {"label": "AudioKarma: learning but found a luxman pd444 with good parts could use advice", "url": "https://audiokarma.org/forums/threads/learning-but-found-a-luxman-pd444-with-good-parts-could-use-advice.1010630/"}, {"label": "audio-heritage.jp", "url": "https://audio-heritage.jp/FIDELITYRESEARCH/etc/fr-66s.html"}, {"label": "ag-forum.herokuapp.com: question on fr 66s", "url": "https://ag-forum.herokuapp.com/discussions/question-on-fr-66s/by_member?username=halcro"}]
-image: {"src": "../../assets/photos/fade-fidelity-research-fr-66s-2.webp", "alt": "The threaded collar at the base, with a small red indicator on the pillar: the part of the arm to inspect first.", "fit": "cover", "tone": "graphite", "credit": "artisanfidelity.com"}
-thumb: {"src": "../../assets/photos/fade-fidelity-research-fr-66s-2.webp", "alt": "The threaded collar at the base, with a small red indicator on the pillar: the part of the arm to inspect first.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What's Best Forum: what tonearm s are people using with their koetsu cartridges", "url": "https://www.whatsbestforum.com/threads/what-tonearm-s-are-people-using-with-their-koetsu-cartridges.38523/page-3#post-1001713"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/"}, {"label": "Audiogon: tonearms fidelity research fr 66s 2017 11 29 analog", "url": "https://www.audiogon.com/listings/tonearms-fidelity-research-fr-66s-2017-11-29-analog"}, {"label": "AudioKarma: learning but found a luxman pd444 with good parts could use advice", "url": "https://audiokarma.org/forums/threads/learning-but-found-a-luxman-pd444-with-good-parts-could-use-advice.1010630/"}, {"label": "audio-heritage.jp", "url": "https://audio-heritage.jp/FIDELITYRESEARCH/etc/fr-66s.html"}, {"label": "ag-forum.herokuapp.com: question on fr 66s", "url": "https://ag-forum.herokuapp.com/discussions/question-on-fr-66s"}]
+image: {"src": "../../assets/photos/melt-fidelity-research-fr-66s-2.webp", "alt": "The threaded collar at the base, with a small red indicator on the pillar: the part of the arm to inspect first.", "fit": "contain", "tone": "studio", "credit": "artisanfidelity.com"}
+thumb: {"src": "../../assets/photos/melt-fidelity-research-fr-66s-2.webp", "alt": "The threaded collar at the base, with a small red indicator on the pillar: the part of the arm to inspect first.", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -47,7 +47,7 @@ The reasoning is sound for the intended load. A low-compliance cartridge has a s
 
 <!-- cut -->
 
-![Polished tube, black headshell, round counterweight at the rear: the proportions of a long, heavy arm.](../../assets/photos/fade-fidelity-research-fr-66s-1.webp)
+![Polished tube, black headshell, round counterweight at the rear: the proportions of a long, heavy arm.](../../assets/photos/melt-fidelity-research-fr-66s-1.webp)
 
 *Polished tube, black headshell, round counterweight at the rear: the proportions of a long, heavy arm. Photo: artisanfidelity.com.*
 
@@ -65,7 +65,7 @@ The obvious guests arrive without difficulty. The Ortofon SPU and the Denon 103,
 
 The surprise guest is the moving magnet. A high-mass arm and a high-compliance cartridge are, on paper, a poor match, since the pairing pushes their shared resonance downward, toward the territory of record warps and footfalls. Yet one owner reports that the FR-66s mates well with every high-compliance MM in the collection. The report stands. So does the physics. A sensible reader treats the first as evidence that the result can be better than the prediction, and checks each new pairing with a test record before trusting it.
 
-![A graduated scale on the brushed counterweight, a black knob at the pivot and a slender anti-skate rod.](../../assets/photos/fade-fidelity-research-fr-66s-3.webp)
+![A graduated scale on the brushed counterweight, a black knob at the pivot and a slender anti-skate rod.](../../assets/photos/melt-fidelity-research-fr-66s-3.webp)
 
 *A graduated scale on the brushed counterweight, a black knob at the pivot and a slender anti-skate rod. Photo: artisanfidelity.com.*
 

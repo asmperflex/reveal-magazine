@@ -14,13 +14,15 @@ summary: "The rating is 80 watts. The tube is the 300B."
 date: "2026-06-10"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$27,995 / pair, without 300B valves"
+priceUsd: 27995
 type: "Mono Block Power Amplifier"
 pros: ["Excellent supplies and transformers, by reputation", "Low distortion for the valve"]
-cons: ["Two chassis weigh about 280 pounds", "Not offered to the public, one poster says"]
+cons: ["Two chassis weigh about 280 pounds", "Too deep for most equipment shelves"]
 pull: "Canary has taken sixteen examples of a device loved partly for its imperfections and arranged them so that some of those imperfections cancel."
 sources: [{"label": "canaryaudio.com: Reference One", "url": "http://canaryaudio.com/Manuals/Reference-One.pdf"}, {"label": "canaryaudio.com: bias refone", "url": "https://www.canaryaudio.com/bias-refone.html"}, {"label": "Audiogon: recabling recommendations", "url": "https://forum.audiogon.com/discussions/recabling-recommendations?sort_order=desc"}, {"label": "Audiogon: canary audio c800mk ii c 800 mk ii with nos tubes tube", "url": "https://www.audiogon.com/listings/lis8jc5j-canary-audio-c800mk-ii-c-800-mk-ii-with-nos-tubes-tube"}, {"label": "What's Best Forum: pre for the canary audio grand reference", "url": "https://www.whatsbestforum.com/threads/pre-for-the-canary-audio-grand-reference.33080/#post-724933"}, {"label": "Audiogon: anyone have heard canary ref one", "url": "https://forum.audiogon.com/discussions/anyone-have-heard-canary-ref-one"}, {"label": "manualslib.com: Canary Audio 300b", "url": "https://www.manualslib.com/manual/745681/Canary-Audio-300b.html"}, {"label": "manualzz.com: canary audio 300b owner s manual 10e", "url": "https://manualzz.com/doc/o/jrd7p/canary-audio-300b-owner-s-manual-10e"}]
-image: {"src": "../../assets/photos/fade-canary-audio-reference-one-1.webp", "alt": "A product from the wider Canary Audio range, not the Reference One.", "fit": "cover", "tone": "graphite", "credit": "Canary Audio"}
-thumb: {"src": "../../assets/photos/fade-canary-audio-reference-one-1.webp", "alt": "A product from the wider Canary Audio range, not the Reference One.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-canary-audio-reference-one-2.webp", "alt": "The successor, not the Reference One itself: the Canary Reference Two, a black chassis with two tall handles and a large blue-lit output meter", "fit": "contain", "tone": "studio", "credit": "Canary Audio, via Audiogon"}
+thumb: {"src": "../../assets/photos/cut-canary-audio-reference-one-2.webp", "alt": "The successor, not the Reference One itself: the Canary Reference Two, a black chassis with two tall handles and a large blue-lit output meter", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 

@@ -14,13 +14,14 @@ summary: "Tim de Paravicini wanted his valve amplifier to have \"no sound\". He 
 date: "2026-06-21"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£12,499 / pair, UK"
 type: "Monoblock Power Amplifier"
 pros: ["Wide bandwidth for a valve design", "Output valves controlled by their grids alone"]
 cons: ["Heavy demands on a complex transformer", "One good figure cannot prove the claim"]
 pull: "In its place he aimed for a clear, transparent, dynamic and detailed presentation, with firm, realistic bass and an effortless top end."
 sources: [{"label": "Hifisentralen (Norway): hva gjr at rrforsterkere er kraftigere", "url": "https://www.hifisentralen.no/forumet/threads/hva-gj%C3%B8r-at-r%C3%B8rforsterkere-er-kraftigere.111803/page-3#post-4281183"}, {"label": "Hifisentralen (Norway): audioaktren presenterer ear yoshino", "url": "https://www.hifisentralen.no/forumet/threads/audioakt%C3%B8ren-presenterer-ear-yoshino.102398/"}, {"label": "avmk.kz: usilitel moshchnosti e a r yoshino ear 509", "url": "https://www.avmk.kz/amplifiers/usilitel-moshchnosti-e-a-r-yoshino-ear-509"}, {"label": "earyoshino.com", "url": "http://earyoshino.com/inside/"}]
-image: {"src": "../../assets/photos/fade-ear-yoshino-509-2.webp", "alt": "The working face of the EAR 509: a silver front panel with two gold knobs and a power lamp, with black valve cages and chrome transformer covers above", "fit": "cover", "tone": "graphite", "credit": "avmk.kz"}
-thumb: {"src": "../../assets/photos/fade-ear-yoshino-509-2.webp", "alt": "The working face of the EAR 509: a silver front panel with two gold knobs and a power lamp, with black valve cages and chrome transformer covers above", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-ear-yoshino-509-1.webp", "alt": "The EAR 509 Mk II from the front: perforated black cover over the valves, silver front panel and two chrome carrying handles", "fit": "contain", "tone": "studio", "credit": "earyoshino.com"}
+thumb: {"src": "../../assets/photos/cut-ear-yoshino-509-1.webp", "alt": "The EAR 509 Mk II from the front: perforated black cover over the valves, silver front panel and two chrome carrying handles", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -78,13 +79,9 @@ The production run is a sturdier witness. The amplifier is credited with roughly
 
 ## One engineer, Cambridgeshire
 
-![A later version of the EAR 509, seen from the front: black perforated cover over the valves, silver front panel and two chrome carry handles](../../assets/photos/fade-ear-yoshino-509-1.webp)
-
-*A later version of the EAR 509, seen from the front: black perforated cover over the valves, silver front panel and two chrome carry handles. Photo: earyoshino.com.*
-
 According to the company, EAR products are assembled in Cambridgeshire, each unit built from start to finish by a single engineer, with parts sourced locally where possible. The practical virtue of this is accountability: one person has seen the whole of one amplifier. It guarantees nothing about the ten-thousandth hour, but it is a sensible way to build a circuit with so many separate transformer windings to connect correctly.
 
-A prospective owner has some homework to do before parting with money. Input sensitivity, output impedance, weight and dimensions are not published here because they could not be confirmed, so put those questions to the dealer. Check the sensitivity against the output of your preamplifier. Use the impedance to judge how the amplifier will suit your loudspeakers, and ask which loads it provides for. Settle the size and weight before you choose a shelf, remembering that there will be two of everything. Ask, too, what servicing and replacement valves involve, and how the current version differs from earlier ones, particularly if you are offered a used pair.
+A prospective owner has some homework to do before parting with money. The maker gives an input sensitivity of 1.2 volts into 25 kilohms, a damping factor of 20, output taps for 4 and 8 ohms and a signal-to-noise ratio of 96 dB. Check the first pair of figures against the output of your preamplifier, since 25 kilohms is a low load for some valve designs. A damping factor of 20 implies roughly 0.4 ohms at the 8-ohm tap, which is modest beside a transistor amplifier and good for a valve one without overall feedback. Each chassis weighs 15.3 kg, measures 300 by 254 by 150 mm and draws 180 watts, and there will be two of everything. Ask, too, what servicing and replacement valves involve, and how the current version differs from earlier ones, particularly if you are offered a used pair.
 
 So, can a valve amplifier have no sound? In the absolute sense I remain unconvinced, as I would of any amplifier of any technology. In the sense de Paravicini appears to have meant, the case is a serious one. The separate windings offer the output stage a plausible means of controlling itself without a global loop, and the power bandwidth shows a transformer capable well beyond the audible range at both ends. The professional brief supplies the motive.
 
