@@ -585,20 +585,6 @@
   ]
  },
  {
-  "id": "final",
-  "name": "Final",
-  "origin": "Japan",
-  "dek": "Japanese maker of headphones and earphones, designed and built in Kawasaki.",
-  "tier": "high",
-  "creed": "Made to be taken apart.",
-  "philosophy": "Final designs its own drivers and assembles its top headphones with screws, so that they can be repaired and updated. The D8000 brought its air film damping to planar magnetic headphones.",
-  "hallmarks": [
-   "Air Film Damping System",
-   "Machined metal housings",
-   "Repairable construction"
-  ]
- },
- {
   "id": "cerious",
   "name": "Cerious Technologies",
   "origin": "United States",
@@ -1529,16 +1515,6 @@
   "hallmarks": []
  },
  {
-  "id": "audio-technica",
-  "name": "Audio-Technica",
-  "origin": "Japan",
-  "dek": "Japanese headphone maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Audio-Technica ATH-ADX5000.",
-  "philosophy": "Reveal's first piece on this house looks at the Audio-Technica ATH-ADX5000.",
-  "hallmarks": []
- },
- {
   "id": "magnepan",
   "name": "Magnepan",
   "origin": "United States",
@@ -2016,16 +1992,6 @@
   "tier": "high",
   "creed": "First in Reveal: the GEC KT88.",
   "philosophy": "Reveal's first piece on this house looks at the GEC KT88.",
-  "hallmarks": []
- },
- {
-  "id": "etymotic",
-  "name": "Etymotic",
-  "origin": "United States",
-  "dek": "American headphone maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Etymotic ER-4S.",
-  "philosophy": "Reveal's first piece on this house looks at the Etymotic ER-4S.",
   "hallmarks": []
  },
  {
@@ -2606,16 +2572,6 @@
   "tier": "high",
   "creed": "First in Reveal: the Ayre Acoustics MX-R Twenty.",
   "philosophy": "Reveal's first piece on this house looks at the Ayre Acoustics MX-R Twenty.",
-  "hallmarks": []
- },
- {
-  "id": "grado-labs",
-  "name": "Grado Labs",
-  "origin": "United States",
-  "dek": "American headphone maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Grado Labs RS1.",
-  "philosophy": "Reveal's first piece on this house looks at the Grado Labs RS1.",
   "hallmarks": []
  },
  {
@@ -4269,16 +4225,6 @@
   "hallmarks": []
  },
  {
-  "id": "stax",
-  "name": "Stax",
-  "origin": "Japan",
-  "dek": "Japanese headphone maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Stax SR-009.",
-  "philosophy": "Reveal's first piece on this house looks at the Stax SR-009.",
-  "hallmarks": []
- },
- {
   "id": "furman",
   "name": "Furman",
   "origin": "United States",
@@ -4646,16 +4592,6 @@
   "tier": "high",
   "creed": "First in Reveal: the Epicure EPI 100.",
   "philosophy": "Reveal's first piece on this house looks at the Epicure EPI 100.",
-  "hallmarks": []
- },
- {
-  "id": "fostex",
-  "name": "Fostex",
-  "origin": "Japan",
-  "dek": "Japanese headphone maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Fostex TH900mk2.",
-  "philosophy": "Reveal's first piece on this house looks at the Fostex TH900mk2.",
   "hallmarks": []
  },
  {
@@ -5046,16 +4982,6 @@
   "tier": "high",
   "creed": "First in Reveal: the Artemis Labs SP-1.",
   "philosophy": "Reveal's first piece on this house looks at the Artemis Labs SP-1.",
-  "hallmarks": []
- },
- {
-  "id": "ergo",
-  "name": "Ergo",
-  "origin": "Switzerland",
-  "dek": "Swiss headphone maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the ERGO AMT.",
-  "philosophy": "Reveal's first piece on this house looks at the ERGO AMT.",
   "hallmarks": []
  },
  {

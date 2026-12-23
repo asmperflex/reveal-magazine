@@ -8,7 +8,6 @@
   "6": "loricraft-prc-6",
   "7": "isotek-evo3-aquarius",
   "8": "pilium-poseidon",
-  "9": "final-d8000-pro",
   "10": "cerious-graphene-extreme",
   "11": "horning-perikles",
   "12": "eben-x3",
@@ -98,7 +97,6 @@
   "99": "bg-radia-520",
   "100": "perreaux-eloquence-250i",
   "101": "russell-k-red-100",
-  "102": "audio-technica-ath-adx5000",
   "103": "magnepan-magneplanar-mg20-7",
   "104": "celestion-sl600",
   "105": "alchemist-kraken",
@@ -151,7 +149,6 @@
   "152": "rockport-arrakis",
   "153": "gec-kt88",
   "154": "avantgarde-trio",
-  "155": "etymotic-er-4s",
   "156": "thiel-audio-cs3-7",
   "157": "krell-ksa-100",
   "158": "audiopax-model-88",
@@ -214,7 +211,6 @@
   "216": "hales-design-group-transcendence-five",
   "217": "divatech-mach-3",
   "218": "ayre-acoustics-mx-r-twenty",
-  "219": "grado-labs-rs1",
   "220": "graham-engineering-phantom-elite",
   "221": "audio-prism-quiet-line",
   "222": "gotham-gac-2",
@@ -390,7 +386,6 @@
   "394": "cabasse-la-sphere",
   "395": "rowen-absolute-one",
   "396": "nakamichi-1000zxl",
-  "397": "stax-sr-009",
   "398": "furman-reference-it-20",
   "399": "basis-audio-ovation",
   "400": "audio-by-van-alstine-fet-valve-cfr-preamplifier",
@@ -430,7 +425,6 @@
   "434": "threshold-sa-12e",
   "435": "finkteam-borg",
   "436": "epicure-epi-100",
-  "437": "fostex-th900mk2",
   "438": "victor-xl-z999ex",
   "439": "klangfilm-eurodyn",
   "440": "backes-muller-bm-50",
@@ -471,7 +465,6 @@
   "475": "morel-fat-lady",
   "476": "kudos-audio-titan-808",
   "477": "artemis-labs-sp-1",
-  "478": "ergo-amt",
   "479": "creek-audio-evo-100a",
   "480": "harman-kardon-citation-xx",
   "481": "fane-studio-12l",
@@ -496,6 +489,13 @@
   "500": "bang-olufsen-beolab-90"
  },
  "skipped": {
-  "34": "withdrawn 2026-12-23: a one-off amplifier with no photo and no price (draft kept in src/content/drafts/beard-audio-p1000.md)"
+  "9": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/final-d8000-pro.md)",
+  "34": "withdrawn 2026-12-23: a one-off amplifier with no photo and no price (draft kept in src/content/drafts/beard-audio-p1000.md)",
+  "102": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/audio-technica-ath-adx5000.md)",
+  "155": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/etymotic-er-4s.md)",
+  "219": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/grado-labs-rs1.md)",
+  "397": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/stax-sr-009.md)",
+  "437": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/fostex-th900mk2.md)",
+  "478": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/ergo-amt.md)"
  }
 }

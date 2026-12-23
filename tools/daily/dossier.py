@@ -30,7 +30,7 @@ Every URL you list must be one you opened or saw in search results.
 
 Answer with ONE JSON object only (no prose around it):
 {{"devices": [  // 8-12, ranked by how much owners are discussing them
-   {{"product": "full name with brand", "brand": "brand id from the list or empty", "category": "loudspeakers|amplification|digital|analogue|cables|rooms|headphones",
+   {{"product": "full name with brand", "brand": "brand id from the list or empty", "category": "loudspeakers|amplification|digital|analogue|cables|rooms",  // never headphones or earphones
      "tier": "ultra|high", "buzz": "why it is being discussed now, one sentence", "threads_seen": <int>, "regions": ["us","de","jp",...],
      "owner_reports": [{{"forum": "...", "url": "...", "title": "...", "rooms_and_systems": "...", "praise": "...", "complaints": "...", "quote": "<= 25 words or empty"}}],
      "press": [{{"outlet": "...", "url": "...", "finding": "..."}}],
