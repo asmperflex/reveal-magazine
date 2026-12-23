@@ -21,8 +21,8 @@ pros: ["Large scale and low bass from a 232 mm high cabinet", "Made to stand clo
 cons: ["Bass detail and midrange body questioned by Alpha Audio", "Early versions can be overdriven, and the warning light is gone", "A buyer who shops for treble detail should compare first"]
 pull: "A small cone cannot move much air by being large, so it must do so by travelling further."
 sources: [{"label": "Alpha Audio (Netherlands): Guru Q10 review by Jaap Veenstra, October 2020", "url": "https://alpha-audio.net/review/review-guru-q10-monitor-loudspeaker/"}, {"label": "Stereophile: Guru at High End Munich 2025, with prices", "url": "https://www.stereophile.com/content/guru-speakers-promise-swede-sound"}, {"label": "Stone Audio (UK): Q10 specifications and price", "url": "https://www.stoneaudio.co.uk/products/guru-q10"}, {"label": "Freakuence (Netherlands): Guru Q10", "url": "https://freakuence.nl/en/product/guru-q10-3/"}, {"label": "Audio Nation (Canada): Guru Q10", "url": "https://audionation.ca/products/guru-q10-monitor-speaker"}, {"label": "Naim Audio Community: Q10 or QM10", "url": "https://community.naimaudio.com/t/guru-q10-or-qm10/45187"}, {"label": "Naim Audio Community: Guru 8 and the Pro-Ject tie-up", "url": "https://community.naimaudio.com/t/guru-tie-up-with-project-confirmed-and-positive-review-of-guru-8-on-the-ear/42323/22"}, {"label": "Audio Science Review: a thread on speaker design", "url": "https://www.audiosciencereview.com/forum/index.php?threads/most-beautiful-speakers-in-the-world.17178/page-256"}]
-image: {"src": "../../assets/photos/fade-guru-q10-stand.webp", "alt": "A white Guru Q10 on a wooden stand, wider than tall, with a slot port below the four-inch driver", "fit": "cover", "tone": "graphite", "credit": "alpha-audio.net"}
-thumb: {"src": "../../assets/photos/fade-guru-q10-stand.webp", "alt": "A white Guru Q10 on a wooden stand, wider than tall, with a slot port below the four-inch driver", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-guru-q10-grey.webp", "alt": "The Q10 in blue-grey with a white driver surround, dome tweeter above woofer and slot port below", "fit": "contain", "tone": "studio", "credit": "Guru Audio"}
+thumb: {"src": "../../assets/photos/cut-guru-q10-grey.webp", "alt": "The Q10 in blue-grey with a white driver surround, dome tweeter above woofer and slot port below", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -56,9 +56,9 @@ This goes some way to explaining what Alpha Audio heard when it described voices
 
 Others heard the bottom end more warmly. Image hifi rated its depth and definition among the best it had recently encountered for an enclosure of this size. Stereo.de admired the thoughtful design, the timing, the balance and the surprisingly deep bass for a compact. Vumetre wrote of scale, composure, impact and a natural harmony that suited long sessions. These, too, come to us by way of dealers' pages, which are not in the habit of displaying the unkind ones. Still, Alpha Audio's grumbles got through, and there is a pattern in the praise. Scale and low reach recur, and they are the two things a four-inch driver is least expected to provide.
 
-![The Q10 in blue-grey with a white driver surround, dome tweeter above woofer and slot port below](../../assets/photos/melt-guru-q10-grey.webp)
+![A white Guru Q10 on a wooden stand, wider than tall, with a slot port below the four-inch driver](../../assets/photos/fade-guru-q10-stand.webp)
 
-*The Q10 in Ocean Grey: broader than it is tall. Photo: Guru Audio.*
+*In white, on a wooden stand: broader than it is tall. Photo: alpha-audio.net.*
 
 ## The light that went out
 

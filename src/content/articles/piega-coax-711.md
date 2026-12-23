@@ -21,8 +21,8 @@ pros: ["Voices from a single coaxial ribbon source", "Weight and dynamic force",
 cons: ["Demanding of room and placement", "Low-power triodes need not apply", "Untamed in 20 m² after a month's loan"]
 pull: "Another heard more weight and greater dynamic force from the 711."
 sources: [{"label": "Piega: Coax series", "url": "https://piega.ch/en/series/coax-series"}, {"label": "Piega: interview with Roger Kessler on the second-generation Coax", "url": "https://piega.ch/de/insights/the-coax-gen2-series-optimization-process-an-interview-with-roger-kessler"}, {"label": "Piega Japan: Coax 711 data and price", "url": "https://piega.jp/products/coax/coax-711/"}, {"label": "Stereophile: Coax 711 at CES 2017, with US price", "url": "https://www.stereophile.com/content/piegas-new-loudspeaker"}, {"label": "Stereo (Germany): Coax 711 test, October 2017 (PDF)", "url": "https://piega.ch/wp-content/uploads/2018/09/Testbericht-Stereo-Magazin-10.2017-DE.pdf"}, {"label": "Audio HT (Korea): Coax 711 review, January 2018", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=6244"}, {"label": "What's Best Forum: ribbon drivers", "url": "https://www.whatsbestforum.com/threads/intro-ribbon-drivers.492/page-3"}, {"label": "Audiogon: an owner's system with the Coax 711 LTD", "url": "https://www.audiogon.com/systems/12759"}, {"label": "Hifisentralen (Norway): friends of Piega", "url": "https://www.hifisentralen.no/forumet/threads/piegas-venner.31547/page-9"}]
-image: {"src": "../../assets/photos/fade-piega-coax-711-ces.webp", "alt": "A silver Piega Coax 711 at a show: a ribbon panel above four black cones, with a valve amplifier on a stand to the right", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
-thumb: {"src": "../../assets/photos/fade-piega-coax-711-ces.webp", "alt": "A silver Piega Coax 711 at a show: a ribbon panel above four black cones, with a valve amplifier on a stand to the right", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-piega-coax-711-show.webp", "alt": "Two silver Piega towers lit in blue and purple at a hotel show, with a rack of electronics between them", "fit": "cover", "tone": "graphite", "credit": "hometheaterhifi.com"}
+thumb: {"src": "../../assets/photos/fade-piega-coax-711-show.webp", "alt": "Two silver Piega towers lit in blue and purple at a hotel show, with a rack of electronics between them", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -80,9 +80,9 @@ Distance from the walls comes first. One owner kept moving the pair further out 
 
 An owner of the 711 in LTD form, the preceding generation that remained on sale as its own series, found a more accommodating arrangement. The room measured 22 by 17 feet, or roughly 35 m². Edge NL Signature 1.1 monoblocks drove the speakers, fed by an Audio Analogue AADac and an Eversolo T8 streamer, with Furutech Reference III cables throughout the account and home-made diffuser panels on the wall behind. Of all those panels, the four directly behind the speakers made the greatest difference. After a good deal had been spent on electronics, something built by hand and set against the wall still had plenty to contribute.
 
-![Two silver Piega towers lit in blue and purple at a hotel show, with a rack of electronics between them](../../assets/photos/fade-piega-coax-711-show.webp)
+![A silver Piega Coax 711 at a show: a ribbon panel above four black cones, with a valve amplifier on a stand to the right](../../assets/photos/fade-piega-coax-711-ces.webp)
 
-*At a hotel show, well clear of the walls. Photo: hometheaterhifi.com.*
+*The Coax 711 at CES in January 2017, with Air Tight valve amplification. Photo: Stereophile.*
 
 Within the Piega family the answers divide again. One Norwegian listener comparing the 711 with the MLS 3 found the MLS 3 easier to tame in the bass, and faster and more responsive. Another heard more weight and greater dynamic force from the 711. A third found the MLS 3 the more dynamic of the two in their own room, and that closing qualification may be the part to keep.
 
