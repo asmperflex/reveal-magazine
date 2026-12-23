@@ -12,15 +12,16 @@ product: "Australian Monitor AMB600"
 dek: "A plain professional amplifier that means what it says about three hundred watts."
 summary: "On the rear panel of the Australian Monitor AMB600 there is a circuit breaker that can be reset. It shares the space with a switch for stereo, parallel mono and bridge operation, female XLR inputs, male XLR thru outputs wired in parallel with them, touch-proof binding posts, a 4-pole Neutrik speakON connector, a mains inlet and two cooling fans."
 date: "2026-04-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "A$1,015 / Australia, 2026"
 type: "Power Amplifier"
 pros: ["Specifications that agree with each other", "Protected, simple to service"]
 cons: ["Made for installers, not listeners", "A fan and rack case in the living room"]
 pull: "Read slowly, this one becomes a fairly detailed account of the life its author imagined for the product."
-sources: [{"label": "australianmonitor.com.au", "url": "https://www.australianmonitor.com.au/products/amb600"}, {"label": "radioparts.com.au: amb600 2ru 2 x 300w power amp australian monitor australian monitor", "url": "https://radioparts.com.au/product/01450480/amb600-2ru-2-x-300w-power-amp-australian-monitor-australian-monitor"}, {"label": "mannys.com.au: australian monitor 2x300w rugged low impedance power amplifier", "url": "https://www.mannys.com.au/products/australian-monitor-2x300w-rugged-low-impedance-power-amplifier"}, {"label": "savetimevisuals.com.au: Australian Monitor Catalogue July 2021", "url": "http://www.savetimevisuals.com.au/wp-content/uploads/2011/08/Australian-Monitor-Catalogue-July-2021.pdf"}, {"label": "manualslib.com: Australian Monitor Amb600", "url": "https://www.manualslib.com/manual/961036/Australian-Monitor-Amb600.html#product-AMB1600"}, {"label": "soundgearaustralia.com.au: australian monitor amb600", "url": "https://soundgearaustralia.com.au/products/australian-monitor-amb600?pr_prod_strat=pinned&pr_rec_id=1ed9ef77e&pr_rec_pid=8484345151619&pr_ref_pid=8484345380995&pr_seq=uniform"}, {"label": "av-iq.eu", "url": "https://www.av-iq.eu/avcat/ctl16492/index.cfm?manufacturer=australian-monitor&product=amb600"}]
-image: {"src": "../../assets/photos/fade-australian-monitor-amb600-2.webp", "alt": "Rear view of the AMB600: two cooling fans, XLR inputs, speakON and binding post outputs, and the IEC mains inlet on a black 2U panel", "fit": "cover", "tone": "graphite", "credit": "Australian Monitor"}
-thumb: {"src": "../../assets/photos/fade-australian-monitor-amb600-2.webp", "alt": "Rear view of the AMB600: two cooling fans, XLR inputs, speakON and binding post outputs, and the IEC mains inlet on a black 2U panel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "australianmonitor.com.au", "url": "https://www.australianmonitor.com.au/products/amb600"}, {"label": "radioparts.com.au: amb600 2ru 2 x 300w power amp australian monitor australian monitor", "url": "https://radioparts.com.au/product/01450480/amb600-2ru-2-x-300w-power-amp-australian-monitor-australian-monitor"}, {"label": "mannys.com.au: australian monitor 2x300w rugged low impedance power amplifier", "url": "https://www.mannys.com.au/products/australian-monitor-2x300w-rugged-low-impedance-power-amplifier"}, {"label": "savetimevisuals.com.au: Australian Monitor Catalogue July 2021", "url": "http://www.savetimevisuals.com.au/wp-content/uploads/2011/08/Australian-Monitor-Catalogue-July-2021.pdf"}, {"label": "manualslib.com: Australian Monitor Amb600", "url": "https://www.manualslib.com/manual/961036/Australian-Monitor-Amb600.html#product-AMB1600"}, {"label": "soundgearaustralia.com.au: australian monitor amb600", "url": "https://soundgearaustralia.com.au/products/australian-monitor-amb600?pr_prod_strat=pinned&pr_rec_id=1ed9ef77e&pr_rec_pid=8484345151619&pr_ref_pid=8484345380995&pr_seq=uniform"}, {"label": "av-iq.eu", "url": "https://www.av-iq.eu/avcat/ctl16492/index.cfm?manufacturer=australian-monitor&product=amb600"}, {"label": "Derringers Music: Australian Monitor AMB600", "url": "https://www.derringers.com.au/products/australian-monitor-2x300w-rugged-low-impedance-power-amplifier"}]
+image: {"src": "../../assets/photos/cut-australian-monitor-amb600-rear.webp", "alt": "Rear view of the AMB600: two cooling fans, XLR inputs, speakON and binding post outputs, and the IEC mains inlet on a black 2U panel", "fit": "contain", "tone": "studio", "credit": "Australian Monitor"}
+thumb: {"src": "../../assets/photos/cut-australian-monitor-amb600-rear.webp", "alt": "Rear view of the AMB600: two cooling fans, XLR inputs, speakON and binding post outputs, and the IEC mains inlet on a black 2U panel", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -62,7 +63,7 @@ The weight, as it happens, is moderate: 10.85kg net in a 2RU case of heavy-duty 
 
 By this point my doubts had changed shape. I arrived wondering whether the power figure was inflated, and found myself looking at a list of precautions that cost money to implement and do nothing whatever for the brochure's headline.
 
-![The AMB600's dark grey front panel, with two mesh grille areas, central rotary level controls and LED meters, and the power switch and PROTECT LED to the right](../../assets/photos/fade-australian-monitor-amb600-1.webp)
+![The AMB600's dark grey front panel, with two mesh grille areas, central rotary level controls and LED meters, and the power switch and PROTECT LED to the right](../../assets/photos/cut-australian-monitor-amb600.webp)
 
 *The AMB600's dark grey front panel, with two mesh grille areas, central rotary level controls and LED meters, and the power switch and PROTECT LED to the right. Photo: Australian Monitor.*
 
@@ -90,7 +91,7 @@ The power claim survives. It corresponds to the both-channels figure into 4 ohms
 
 Then the warranty, which runs for five years. It is a commercial promise and no substitute for failure-rate data, but it carries a cost if the maker is wrong, and I give it more weight than any adjective in the marketing.
 
-A few decisions remain with the buyer. The cooling is fan-assisted, and Australian Monitor publishes no noise figure that I can point to, so anyone contemplating a quiet domestic room should hear one running, in that sort of quiet, before committing, or put the rack somewhere else. The sensitivity, input impedance, damping factor, separation and idle-draw figures come from a distributor's sheet; if any one of them is decisive for your project, ask for it to be confirmed. The specified mains supply is 230V AC at 50 to 60Hz, which rules out simply plugging it into a 110 to 120V outlet.
+A few decisions remain with the buyer. An Australian dealer, Derringers, lists the AMB600 at A$1,015 in 2026. The cooling is fan-assisted, and Australian Monitor publishes no noise figure that I can point to, so anyone contemplating a quiet domestic room should hear one running, in that sort of quiet, before committing, or put the rack somewhere else. The sensitivity, input impedance, damping factor, separation and idle-draw figures come from a distributor's sheet; if any one of them is decisive for your project, ask for it to be confirmed. The specified mains supply is 230V AC at 50 to 60Hz, which rules out simply plugging it into a 110 to 120V outlet.
 
 For the installer filling a rack for a band room, a hire stock or a chapel, the case is a good one, provided the loudspeakers are happy with 200W at 8 ohms or 300W at 4. The reward is a plainly described amplifier with a sensible set of defences, built for places where nobody will be thinking about amplifiers at all.
 

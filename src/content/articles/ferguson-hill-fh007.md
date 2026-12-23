@@ -12,7 +12,7 @@ product: "Ferguson Hill FH007"
 dek: "A clear acrylic horn system for a desk, best at arm's length."
 summary: "There is no remote. There is no optical input, no HDMI, no dock."
 date: "2026-03-22"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 price: "£495–695"
 type: "Speaker System"
@@ -20,8 +20,8 @@ pros: ["Open sound without a box", "Better sounding than an Apple rival"]
 cons: ["Bass is weak without the extra units", "Fragile, and spares are scarce"]
 pull: "The argument weakens as the music grows dense, loud, deep or bright, and each of those weaknesses can be traced to a part already named."
 sources: [{"label": "fergusonhill.co.uk", "url": "https://fergusonhill.co.uk/category/reviews/"}, {"label": "fergusonhill.co.uk: herald sun review australia fh007", "url": "https://fergusonhill.co.uk/2007/08/31/herald-sun-review-australia-fh007/"}, {"label": "fergusonhill.co.uk: Globe Mail 007 review1", "url": "https://fergusonhill.co.uk/wp-content/uploads/2015/11/Globe-Mail-007-review1.pdf"}, {"label": "Stereophile: time new mini hills ferguson hill", "url": "https://stereophile.com/content/time-new-mini-hills-ferguson-hill"}, {"label": "High Fidelity (Poland): ferguson hill fh007 v0 2", "url": "https://highfidelity.pl/news/ferguson-hill-fh007-v0-2/"}, {"label": "Positive Feedback: ferguson hill fh007 loudspeaker system", "url": "https://positive-feedback.com/reviews/hardware-reviews/ferguson-hill-fh007-loudspeaker-system/"}, {"label": "Audiogon: speakers ferguson hill fh007 desktop speakers 2017 06 24 computer audio", "url": "https://www.audiogon.com/listings/speakers-ferguson-hill-fh007-desktop-speakers-2017-06-24-computer-audio"}, {"label": "blog.son-video.com: test ferguson hill fh007", "url": "https://blog.son-video.com/en/2016/08/test-ferguson-hill-fh007/"}, {"label": "cnet.com: ferguson hill fh007 and fh008 review", "url": "https://www.cnet.com/reviews/ferguson-hill-fh007-and-fh008-review/"}]
-image: {"src": "../../assets/photos/fade-ferguson-hill-fh007-1.webp", "alt": "A clear case to answer: forward-facing drivers in clear acrylic disc and dome forms, raised on metal stands along a wooden shelf, with a white box at the centre.", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-ferguson-hill-fh007-1.webp", "alt": "A clear case to answer: forward-facing drivers in clear acrylic disc and dome forms, raised on metal stands along a wooden shelf, with a white box at the centre.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-ferguson-hill-fh007.webp", "alt": "A clear case to answer: forward-facing drivers in clear acrylic disc and dome forms, raised on metal stands along a wooden shelf, with a white box at the centre.", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
+thumb: {"src": "../../assets/photos/fade-ferguson-hill-fh007.webp", "alt": "A clear case to answer: forward-facing drivers in clear acrylic disc and dome forms, raised on metal stands along a wooden shelf, with a white box at the centre.", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -61,9 +61,9 @@ It was engineered around a subtraction, and the bill arrives at once.
 
 An open-backed driver cannot make useful bass at this size. As wavelengths lengthen, the output from the rear, opposite in polarity to the front, finds its way round the edges and cancels it. A horn only 43 cm tall, 27 cm wide and 18 cm deep also gives up its own loading well above the bass region. So the low frequencies must be exiled to another enclosure. Hence the spheres, which are sealed boxes of a rounder kind. The cabinet has been taken away from the voice and reinstated, in miniature, beside it.
 
-![The bass in its own quarters: transparent spheres with silver-rimmed woofers, fin-shaped clear panels and spiked silver feet, shown here in a later version of the model.](../../assets/photos/fade-ferguson-hill-fh007-2.webp)
+![The bass in its own quarters: transparent spheres with silver-rimmed woofers, fin-shaped clear panels and spiked silver feet.](../../assets/photos/fade-ferguson-hill-fh007-bass.webp)
 
-*The bass in its own quarters: transparent spheres with silver-rimmed woofers, fin-shaped clear panels and spiked silver feet, shown here in a later version of the model. Photo: highfidelity.pl.*
+*The bass in its own quarters: transparent spheres with silver-rimmed woofers, fin-shaped clear panels and spiked silver feet. Photo: highfidelity.pl.*
 
 The spheres have limits. Without a subwoofer the system is rated from 75 Hz to 20 kHz within ±5 dB. That is a wide tolerance, and 75 Hz is a high floor. The lowest string of a double bass or a four-string bass guitar sounds at about 41 Hz; its upper harmonics will come through, and much of its weight will not. Listeners have found the bass of the basic system discreet at best and lacking at worst.
 

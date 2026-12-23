@@ -12,17 +12,17 @@ product: "Melos SHA-Gold"
 dek: "A valve preamplifier in which a small light bulb decides the volume."
 summary: "Somewhere behind the gold knobs of the Melos SHA-Gold, a small incandescent bulb is deciding how loud the music will be. It shines on photocells, the photocells vary a resistance, and the resistance sets the level."
 date: "2026-03-24"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$2,000"
-priceUsd: 2000
+price: "$1,995 / US, 1996"
+priceUsd: 1995
 type: "Tube Preamplifier"
 pros: ["Detailed and clear beside an integrated", "No contact in the signal path"]
 cons: ["The light control is prone to fail", "Useless without its remote"]
 pull: "The bargain includes a remote control, which is a working part of the machine and in no sense a courtesy."
-sources: [{"label": "Stereophile: melos sha gold headphone amplifier system", "url": "https://stereophile.com/content/melos-sha-gold-headphone-amplifier-system"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?page=3200&slideshowtimer=4"}, {"label": "Stereophile", "url": "https://stereophile.com/node?page=3184"}, {"label": "Head-Fi: comparison of the ps audio gcha and melos sha gold", "url": "https://www.head-fi.org/threads/comparison-of-the-ps-audio-gcha-and-melos-sha-gold.156119/#post-1842575"}, {"label": "Audiogon: melos sha gold pre amplifier headphone amp for grado", "url": "https://www.audiogon.com/listings/melos-sha-gold-pre-amplifier-headphone-amp-for-grado"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/keilschmeil/posts"}, {"label": "AudioKarma: headphone amp suggestions needed", "url": "https://audiokarma.org/forums/threads/headphone-amp-suggestions-needed.641879/#post-8570106"}, {"label": "polkaudio.com", "url": "https://forum.polkaudio.com/discussion/183837/"}, {"label": "hardforum.com: fs melos sha gold reference headphone amplifier with auricaps and blackgates", "url": "https://hardforum.com/threads/fs-melos-sha-gold-reference-headphone-amplifier-with-auricaps-and-blackgates.1383003/#post-1033566594"}]
-image: {"src": "../../assets/photos/fade-melos-sha-gold-1.webp", "alt": "Black fascia, gold knobs, central meter: the meter reports channel balance, and the front panel offers no knob to change it.", "fit": "cover", "tone": "graphite", "credit": "head-fi.org"}
-thumb: {"src": "../../assets/photos/fade-melos-sha-gold-1.webp", "alt": "Black fascia, gold knobs, central meter: the meter reports channel balance, and the front panel offers no knob to change it.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: melos sha gold headphone amplifier system", "url": "https://stereophile.com/content/melos-sha-gold-headphone-amplifier-system"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?page=3200&slideshowtimer=4"}, {"label": "Stereophile", "url": "https://stereophile.com/node?page=3184"}, {"label": "Head-Fi: comparison of the ps audio gcha and melos sha gold", "url": "https://www.head-fi.org/threads/comparison-of-the-ps-audio-gcha-and-melos-sha-gold.156119/#post-1842575"}, {"label": "Audiogon: melos sha gold pre amplifier headphone amp for grado", "url": "https://www.audiogon.com/listings/melos-sha-gold-pre-amplifier-headphone-amp-for-grado"}, {"label": "AudioKarma: headphone amp suggestions needed", "url": "https://audiokarma.org/forums/threads/headphone-amp-suggestions-needed.641879/#post-8570106"}, {"label": "polkaudio.com", "url": "https://forum.polkaudio.com/discussion/183837/"}, {"label": "hardforum.com: fs melos sha gold reference headphone amplifier with auricaps and blackgates", "url": "https://hardforum.com/threads/fs-melos-sha-gold-reference-headphone-amplifier-with-auricaps-and-blackgates.1383003/#post-1033566594"}, {"label": "Stereophile: Melos SHA-Gold specifications", "url": "https://stereophile.com/content/melos-sha-gold-headphone-amplifier-specifications"}, {"label": "Stereophile: Melos SHA-Gold measurements", "url": "https://stereophile.com/content/melos-sha-gold-headphone-amplifier-measurements"}]
+image: {"src": "../../assets/photos/fade-melos-sha-gold.webp", "alt": "Black fascia, gold knobs, central meter: the meter reports channel balance, and the front panel offers no knob to change it.", "fit": "cover", "tone": "graphite", "credit": "head-fi.org"}
+thumb: {"src": "../../assets/photos/fade-melos-sha-gold.webp", "alt": "Black fascia, gold knobs, central meter: the meter reports channel balance, and the front panel offers no knob to change it.", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -40,7 +40,7 @@ The mute can cause trouble of its own. With no switch on the front panel to rele
 
 Balance follows the same logic: the meter indicates, the remote adjusts. The arrangement is coherent so long as both ends of it work.
 
-The bleed-through at minimum suggests an optical attenuator that never quite reaches cut-off. With loudspeakers or conventional headphones this may be a curiosity. With in-ear monitors it joins a larger difficulty. One owner found the SHA-Gold unsuitable for them, because the attenuator lacked enough range and hiss was audible into so sensitive a load. The complaint makes mechanical sense. A very sensitive transducer leaves little room between silence and too loud, and it exposes noise that a less sensitive one would leave unheard. Published figures for gain, output impedance and noise are not available to settle the matter in advance, so anyone who listens through IEMs should bring them to the inspection.
+The bleed-through at minimum suggests an optical attenuator that never quite reaches cut-off. With loudspeakers or conventional headphones this may be a curiosity. With in-ear monitors it joins a larger difficulty. One owner found the SHA-Gold unsuitable for them, because the attenuator lacked enough range and hiss was audible into so sensitive a load. The complaint makes mechanical sense. A very sensitive transducer leaves little room between silence and too loud, and it exposes noise that a less sensitive one would leave unheard. *Stereophile* measured 18.6 dB of gain at the headphone jack, an output impedance of about half an ohm and a signal-to-noise ratio of 81 dB there. The gain is generous for so sensitive a load, so anyone who listens through IEMs should bring them to the inspection.
 
 ## Two Boards, One Faceplate
 
@@ -64,13 +64,13 @@ The heater supply is more elaborate than the tube complement suggests. A do-it-y
 
 As for the board itself, one owner calls the layout a "rats nest of traces" and finds the parts selection inconsistent. That is a criticism of execution from someone who looked, and it deserves a place beside the praise for the sound. It does not tell us which traces or parts, if any, can be heard. It does suggest that a repair technician may not enjoy the afternoon.
 
-![Seen from above: two glass valves, large capacitors, the toroidal transformer and gold-plated RCA sockets along the rear.](../../assets/photos/fade-melos-sha-gold-3.webp)
+![Seen from above: two glass valves, large capacitors, the toroidal transformer and gold-plated RCA sockets along the rear.](../../assets/photos/fade-melos-sha-gold-above.webp)
 
 *Seen from above: two glass valves, large capacitors, the toroidal transformer and gold-plated RCA sockets along the rear. Photo: head-fi.org.*
 
 ## What It Was Bought For
 
-A repair discussion dates one SHA-Gold to 1996. The price when new was about $2,000. Stereophile suggested that it might be the target for future headphone amplifiers to aim at, and took it seriously as a line stage as well. The magazine's reviewer used an Audio Research CD1 as source, with Kimber KCAG cables, DH Cones and an API Power Wedge 112. The verdict belongs to that system and that date.
+A repair discussion dates one SHA-Gold to 1996. The price when new was $1,995. Stereophile suggested that it might be the target for future headphone amplifiers to aim at, and took it seriously as a line stage as well. The magazine's reviewer used an Audio Research CD1 as source, with Kimber KCAG cables, DH Cones and an API Power Wedge 112. The verdict belongs to that system and that date.
 
 The headphones named most often are Grado's HP-2 and HP-1000. One owner calls the result grain-free and liquid, which is to say that notes run into one another without a rough edge between them. A seller goes further and says the SHA-Gold is considered one of the best amplifiers ever made for Grados, a claim to be read with the seller's interest in mind. The repetition from owners is the more useful evidence. It indicates that the match is not one person's happy accident.
 

@@ -12,15 +12,16 @@ product: "Braun PS 500"
 dek: "A handsome German turntable that must be stopped before it can be adjusted."
 summary: "To correct the speed of a Braun PS 500, you must first stop its motor. That one condition governs an otherwise fluent chain of parts."
 date: "2026-03-30"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 8
+price: "DM 750 / Germany, 1968"
 type: "Turntable"
 pros: ["Low measured rumble", "A clear, orderly design"]
 cons: ["Speed cannot be set while it runs", "Key plastic parts break"]
 pull: "It is rather like tuning a piano string that may be touched only when silent."
-sources: [{"label": "Hi-Fi News: braun ps 500 turntable", "url": "https://hifinews.com/content/braun-ps-500-turntable"}, {"label": "Hi-Fi News: braun ps 500 turntable lab report", "url": "https://www.hifinews.com/content/braun-ps-500-turntable-lab-report"}, {"label": "Hi-Fi News", "url": "https://www.hifinews.com/taxonomy/term-a/788?page=1"}, {"label": "AudioKarma: braun ps 500 turntable designed by dieter rams", "url": "https://audiokarma.org/forums/threads/braun-ps-500-turntable-designed-by-dieter-rams.883058/#post-13042519"}, {"label": "Steve Hoffman Music Forums: braun ps 500 turntable designed by dieter rams", "url": "https://forums.stevehoffman.tv/threads/braun-ps-500-turntable-designed-by-dieter-rams.876775/#navigation"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=16210&sid=f0a4fa23745cb2f87a39cf2ef07d2367#p16210"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?postID=2753996&thread/173763-braun-ps-500-erfahrungen/"}, {"label": "archive.org: braun ps 500 service", "url": "https://archive.org/details/braun-ps-500-service/mode/2up?ui=embed&wrapper=false"}, {"label": "1stdibs.com: dieter rams braun ps 500 record player 1968 super working turntable hifi audio", "url": "https://www.1stdibs.com/furniture/more-furniture-collectibles/collectibles-curiosities/musical-instruments/dieter-rams-braun-ps-500-record-player-1968-super-working-turntable-hifi-audio/id-f_42420172/"}]
-image: {"src": "../../assets/photos/fade-braun-ps-500-1.webp", "alt": "With the lid away: the arm at the right, the speed selector at lower left, and between them the broad platter that carries its strobe markings underneath.", "fit": "cover", "tone": "graphite", "credit": "forums.stevehoffman.tv"}
-thumb: {"src": "../../assets/photos/fade-braun-ps-500-1.webp", "alt": "With the lid away: the arm at the right, the speed selector at lower left, and between them the broad platter that carries its strobe markings underneath.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi News: braun ps 500 turntable", "url": "https://hifinews.com/content/braun-ps-500-turntable"}, {"label": "Hi-Fi News: braun ps 500 turntable lab report", "url": "https://www.hifinews.com/content/braun-ps-500-turntable-lab-report"}, {"label": "Hi-Fi News", "url": "https://www.hifinews.com/taxonomy/term-a/788?page=1"}, {"label": "AudioKarma: braun ps 500 turntable designed by dieter rams", "url": "https://audiokarma.org/forums/threads/braun-ps-500-turntable-designed-by-dieter-rams.883058/#post-13042519"}, {"label": "Steve Hoffman Music Forums: braun ps 500 turntable designed by dieter rams", "url": "https://forums.stevehoffman.tv/threads/braun-ps-500-turntable-designed-by-dieter-rams.876775/#navigation"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=16210#p16210"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?postID=2753996&thread/173763-braun-ps-500-erfahrungen/"}, {"label": "archive.org: braun ps 500 service", "url": "https://archive.org/details/braun-ps-500-service/mode/2up?ui=embed&wrapper=false"}, {"label": "1stdibs.com: dieter rams braun ps 500 record player 1968 super working turntable hifi audio", "url": "https://www.1stdibs.com/furniture/more-furniture-collectibles/collectibles-curiosities/musical-instruments/dieter-rams-braun-ps-500-record-player-1968-super-working-turntable-hifi-audio/id-f_42420172/"}, {"label": "Radiomuseum: Braun PS500", "url": "https://www.radiomuseum.org/r/braun_ps500ps_50.html"}]
+image: {"src": "../../assets/photos/fade-braun-ps-500.webp", "alt": "Under its clear lid: brushed aluminium above, textured black plinth below, and the Braun name at the front corner.", "fit": "cover", "tone": "graphite", "credit": "kulthifi.de"}
+thumb: {"src": "../../assets/photos/fade-braun-ps-500.webp", "alt": "Under its clear lid: brushed aluminium above, textured black plinth below, and the Braun name at the front corner.", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -54,9 +55,9 @@ All of it depends on parts that are now decades old. The oil sits in silicone bo
 
 Setup calls for equal care. Balancing the arm in all three axes requires tipping the deck onto its back and its side, no small request of a 12.6 kg machine with oil inside it. The transit screws must be in place first, or the seals may suffer. The suspension that shrugs off a knuckle can be ruined by an impatient afternoon.
 
-![Under its clear lid: brushed aluminium above, textured black plinth below, and the Braun name at the front corner.](../../assets/photos/fade-braun-ps-500-2.webp)
+![With the outer platter lifted off: the inner platter it rests on, the idler wheel beside it, the arm at the right and the speed selector at lower left.](../../assets/photos/fade-braun-ps-500-idler.webp)
 
-*Under its clear lid: brushed aluminium above, textured black plinth below, and the Braun name at the front corner. Photo: kulthifi.de.*
+*With the outer platter lifted off: the inner platter it rests on, the idler wheel beside it, the arm at the right and the speed selector at lower left. Photo: forums.stevehoffman.tv.*
 
 Overall dimensions are 430 by 170 by 320 mm, and a third of that height belongs to the lid, a heavyweight piece of clear Plexiglass. The steel below it is less forgiving than it looks. In damp storage it can rust, spoiling the paint in a way that is hard to put right.
 
@@ -90,7 +91,7 @@ At the end of a side the arm lifts automatically, a function that can be disable
 
 ## Who Should Leave It Alone
 
-Braun introduced the PS 500 in 1968 as its flagship, developed and produced entirely in house, styled by Dieter Rams, and advertised as "Hi-Fi at the edge of absolute perfection." Rams' idea of minimum design shows in the attention given to the shape, colour, texture and feel of each visible part. The first finish, grey with a silver top plate, matched Braun's amplifiers and tuners; from 1972 a darker grey with a black top answered the Regie 510 receiver.
+Braun introduced the PS 500 in 1968, at 750 marks, as its flagship, developed and produced entirely in house, styled by Dieter Rams, and advertised as "Hi-Fi at the edge of absolute perfection." Rams' idea of minimum design shows in the attention given to the shape, colour, texture and feel of each visible part. The first finish, grey with a silver top plate, matched Braun's amplifiers and tuners; from 1972 a darker grey with a black top answered the Regie 510 receiver.
 
 A quadraphonic version, the PSQ 500, appeared briefly with a JVC 4MD-20X cartridge and low-capacitance RCA cables. The standard model has a captive lead ending in a 5-pin DIN plug, convenient beside Braun's own CSV 300 and CSV 510 amplifiers and something to plan around in a system built on RCA sockets. It draws 9 W. In 1975 the lighter, direct-drive PDS 550 took its place, and Braun made no heavyweight turntable after it.
 

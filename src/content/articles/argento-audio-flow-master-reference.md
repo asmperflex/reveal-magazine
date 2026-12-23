@@ -12,17 +12,17 @@ product: "Argento Audio Flow Master Reference"
 dek: "A Danish silver interconnect frozen and polished three times over."
 summary: "A good kitchen knife has been through a great deal before it meets its first onion. The blade is heated until it glows and then quenched, plunged into oil or water or a rush of gas so that the structure inside the steel is caught before it can relax into something softer."
 date: "2026-03-20"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$8,900 / 1 metre, 2010"
+price: "$8,900 / 1 m pair, US, 2010"
 priceUsd: 8900
 type: "Interconnect Cable"
 pros: ["Smooth without losing the words", "Preferred to a Groneberg cable"]
 cons: ["Loud passages may seem held back", "Voices sit a little further away"]
 pull: "When the loud passages seem to press less upon the room, some listeners will call that composure and others will miss the push."
-sources: [{"label": "argento.dk: flow master reference speaker cable", "url": "https://www.argento.dk/product/flow-master-reference-speaker-cable/#brx-content"}, {"label": "argento.dk: company timeline", "url": "https://www.argento.dk/company-timeline/"}, {"label": "High Fidelity (Poland)", "url": "https://www.highfidelity.pl/@main-236&lang=en"}, {"label": "Stereophile: price no object sound tidal dcs and argento", "url": "http://stereophile.com/content/price-no-object-sound-tidal-dcs-and-argento"}, {"label": "High Fidelity (Poland): foto testy", "url": "https://www.highfidelity.pl/foto_testy/1112/argento.pdf"}, {"label": "Audiogon: upgrading power cord proven upgrade or crap", "url": "https://forum.audiogon.com/discussions/upgrading-power-cord-proven-upgrade-or-crap/by_member?username=limniscate"}, {"label": "Audiogon: argento audio flow master reference power cord 230v schuko plug ac cables", "url": "https://www.audiogon.com/listings/lis8ge86-argento-audio-flow-master-reference-power-cord-230v-schuko-plug-ac-cables"}, {"label": "What's Best Forum: argento cables", "url": "https://www.whatsbestforum.com/threads/argento-cables.32885/#post-725022"}, {"label": "Naim Audio Community: unlocking the 300 series my nac332 pre power xlr shootout", "url": "https://community.naimaudio.com/t/unlocking-the-300-series-my-nac332-pre-power-xlr-shootout/43275/174"}, {"label": "soundofstrings.com.hk: argento audioflow master reference xlr balanced interconnect cable", "url": "https://soundofstrings.com.hk/en/product/argento-audioflow-master-reference-xlr-balanced-interconnect-cable/"}, {"label": "TMR Audio: argento audio flow master reference xlr cables 1 5m pair balanced interconnects", "url": "https://tmraudio.com/collections/interconnects/products/argento-audio-flow-master-reference-xlr-cables-1-5m-pair-balanced-interconnects"}]
-image: {"src": "../../assets/photos/fade-argento-audio-flow-master-reference-1.webp", "alt": "Silver metal housings on white braided leads, one left plain and one closed with a wooden cap, with \"Left\" engraved for whoever does the plugging in.", "fit": "cover", "tone": "graphite", "credit": "sonicpurity.com.au"}
-thumb: {"src": "../../assets/photos/fade-argento-audio-flow-master-reference-1.webp", "alt": "Silver metal housings on white braided leads, one left plain and one closed with a wooden cap, with \"Left\" engraved for whoever does the plugging in.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "argento.dk: flow master reference speaker cable", "url": "https://www.argento.dk/product/flow-master-reference-speaker-cable/#brx-content"}, {"label": "argento.dk: company timeline", "url": "https://www.argento.dk/company-timeline/"}, {"label": "High Fidelity (Poland)", "url": "https://www.highfidelity.pl/@main-236&lang=en"}, {"label": "Stereophile: price no object sound tidal dcs and argento", "url": "http://stereophile.com/content/price-no-object-sound-tidal-dcs-and-argento"}, {"label": "High Fidelity (Poland): foto testy", "url": "https://www.highfidelity.pl/foto_testy/1112/argento.pdf"}, {"label": "Audiogon: upgrading power cord proven upgrade or crap", "url": "https://forum.audiogon.com/discussions/upgrading-power-cord-proven-upgrade-or-crap"}, {"label": "Audiogon: argento audio flow master reference power cord 230v schuko plug ac cables", "url": "https://www.audiogon.com/listings/lis8ge86-argento-audio-flow-master-reference-power-cord-230v-schuko-plug-ac-cables"}, {"label": "What's Best Forum: argento cables", "url": "https://www.whatsbestforum.com/threads/argento-cables.32885/#post-725022"}, {"label": "Naim Audio Community: unlocking the 300 series my nac332 pre power xlr shootout", "url": "https://community.naimaudio.com/t/unlocking-the-300-series-my-nac332-pre-power-xlr-shootout/43275/174"}, {"label": "soundofstrings.com.hk: argento audioflow master reference xlr balanced interconnect cable", "url": "https://soundofstrings.com.hk/en/product/argento-audioflow-master-reference-xlr-balanced-interconnect-cable/"}, {"label": "TMR Audio: argento audio flow master reference xlr cables 1 5m pair balanced interconnects", "url": "https://tmraudio.com/collections/interconnects/products/argento-audio-flow-master-reference-xlr-cables-1-5m-pair-balanced-interconnects"}]
+image: {"src": "../../assets/photos/fade-argento-audio-flow-master-reference.webp", "alt": "White braid coiled on a dark surface, its white metal connectors showing a three-pin male XLR and a wooden end cap holding three female sockets.", "fit": "cover", "tone": "graphite", "credit": "soundofstrings.com.hk"}
+thumb: {"src": "../../assets/photos/fade-argento-audio-flow-master-reference.webp", "alt": "White braid coiled on a dark surface, its white metal connectors showing a three-pin male XLR and a wooden end cap holding three female sockets.", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -52,7 +52,7 @@ The interconnect is offered with RCA or XLR terminations, so it can serve a sing
 
 Whether the machining justifies it is a judgement each household makes with its own accounts open. The money visibly buys an unusual quantity of parts and process. It does not buy published figures for capacitance, inductance or resistance per metre, and anyone matching the cable to a long run or a fussy output stage should ask the dealer for them before ordering.
 
-![Black braid and black metal plug bodies on a patterned brown cloth, marked Left and Right, with a bare ground lead ending in a spade lug.](../../assets/photos/fade-argento-audio-flow-master-reference-2.webp)
+![Black braid and black metal plug bodies on a patterned brown cloth, marked Left and Right, with a bare ground lead ending in a spade lug.](../../assets/photos/fade-argento-audio-flow-master-reference-rca.webp)
 
 *Black braid and black metal plug bodies on a patterned brown cloth, marked Left and Right, with a bare ground lead ending in a spade lug. Photo: positive-feedback.com.*
 
@@ -72,9 +72,9 @@ The interconnect has a relative, the Flow Master Reference power cord, and what 
 
 The cord has drawn other compliments. One listener described it as being like a component upgrade over the standard Flow, which agrees pleasantly with the idea of the same design taken further. Another found it clearly better than a Groneberg cable on a Sanders Magtech amplifier. Neither remark can tell us how the interconnect behaves between a source and a preamplifier.
 
-![White braid coiled on a dark surface, its white metal connectors showing a three-pin male XLR and a wooden end cap holding three female sockets.](../../assets/photos/fade-argento-audio-flow-master-reference-3.webp)
+![Silver metal housings on white braided leads, one left plain and one closed with a wooden cap, with "Left" engraved for whoever does the plugging in.](../../assets/photos/fade-argento-audio-flow-master-reference-plugs.webp)
 
-*White braid coiled on a dark surface, its white metal connectors showing a three-pin male XLR and a wooden end cap holding three female sockets. Photo: soundofstrings.com.hk.*
+*Silver metal housings on white braided leads, one left plain and one closed with a wooden cap, with "Left" engraved for whoever does the plugging in. Photo: sonicpurity.com.au.*
 
 On the question of fit, the most sympathetic witness is an owner who has declined to be certain. He uses Flow Master Reference XLR pairs in his valve system and preferred them to all the others. He also has a Naim set-up of SN3, HCDR and NDX 2, and he does not know whether the cables stack up with Naim equipment. One could fill the gap with theory. It is better left open. A cable that pleases in one system has earned a hearing in the next and nothing beyond that, and the man who owns both is entitled to take his time.
 

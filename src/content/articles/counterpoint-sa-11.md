@@ -12,21 +12,23 @@ product: "Counterpoint SA-11"
 dek: "A valve preamplifier that one owner calls close to live music and another saw catch fire."
 summary: "One owner of the Counterpoint SA-11, measuring it against his evenings at Carnegie Hall and the Metropolitan Opera, says it brought him \"VERY VERY VERY close to live performances.\" Another enthusiast reports that an SA-11 literally burst into flames. I begin with a bias toward the second witness, because a fire is an event and closeness to live music is an impression."
 date: "2026-03-20"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$5,495 / US, 1988"
+priceUsd: 5495
 type: "Tube Preamplifier"
 pros: ["Astonishingly lifelike for its admirers", "Direct output available"]
 cons: ["Very hard to service", "Seventeen valves and much heat"]
 pull: "It cannot close, because the other side keeps producing witnesses who know what the faults are and speak well of the thing anyway."
-sources: [{"label": "diyAudio: counterpoint sa11", "url": "https://www.diyaudio.com/community/threads/counterpoint-sa11.117518/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/yu11375/posts?page=4"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/3793?by_user=doug99#54951"}, {"label": "What's Best Forum: the sa 3 1 an overlooked gem", "url": "https://www.whatsbestforum.com/threads/the-sa-3-1-an-overlooked-gem.168/#post-2189"}, {"label": "ag-forum.herokuapp.com: counterpoint sa 11 worthy looking for", "url": "https://ag-forum.herokuapp.com/discussions/counterpoint-sa-11-worthy-looking-for/post?postid=1166537#1166537"}, {"label": "d2dve11u4nyc18.cloudfront.net: counterpoint sa 11 worthy looking for", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/counterpoint-sa-11-worthy-looking-for/by_member?username=albertporter"}]
-image: {"src": "../../assets/photos/fade-counterpoint-sa-11-1.webp", "alt": "Exhibit A: the Counterpoint SA-11 in black, a stacked arrangement with silver knobs and system gain and balance controls, resting on a wooden base", "fit": "cover", "tone": "graphite", "credit": "gzhifi.com"}
-thumb: {"src": "../../assets/photos/fade-counterpoint-sa-11-1.webp", "alt": "Exhibit A: the Counterpoint SA-11 in black, a stacked arrangement with silver knobs and system gain and balance controls, resting on a wooden base", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: counterpoint sa11", "url": "https://www.diyaudio.com/community/threads/counterpoint-sa11.117518/"}, {"label": "What's Best Forum: the sa 3 1 an overlooked gem", "url": "https://www.whatsbestforum.com/threads/the-sa-3-1-an-overlooked-gem.168/#post-2189"}, {"label": "Audiogon: counterpoint sa 11 worthy looking for", "url": "https://forum.audiogon.com/discussions/counterpoint-sa-11-worthy-looking-for/post?postid=1166537#1166537"}, {"label": "Audiogon: counterpoint sa 11 worthy looking for", "url": "https://forum.audiogon.com/discussions/counterpoint-sa-11-worthy-looking-for"}, {"label": "Audio, October 1988 equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/80s/Audio-1988-10.pdf"}, {"label": "Audio, October 1992 equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/90s/Audio-1992-10.pdf"}]
+image: {"src": "../../assets/photos/fade-counterpoint-sa-11.webp", "alt": "Exhibit A: the Counterpoint SA-11 in black, a stacked arrangement with silver knobs and system gain and balance controls, resting on a wooden base", "fit": "cover", "tone": "graphite", "credit": "gzhifi.com"}
+thumb: {"src": "../../assets/photos/fade-counterpoint-sa-11.webp", "alt": "Exhibit A: the Counterpoint SA-11 in black, a stacked arrangement with silver knobs and system gain and balance controls, resting on a wooden base", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 One owner of the Counterpoint SA-11, measuring it against his evenings at Carnegie Hall and the Metropolitan Opera, says it brought him "VERY VERY VERY close to live performances." Another enthusiast reports that an SA-11 literally burst into flames.
 
-I begin with a bias toward the second witness, because a fire is an event and closeness to live music is an impression. A third voice calls this preamplifier a "big and bizarre elephant" and says that only 50 were made. If so, nearly everyone with an opinion about the SA-11 has paid for it in money, patience or both. What follows weighs their testimony against what the circuit can plausibly do.
+I begin with a bias toward the second witness, because a fire is an event and closeness to live music is an impression. A third voice calls this preamplifier a "big and bizarre elephant" and says that only 50 were made. If so, nearly everyone with an opinion about the SA-11 has paid for it in money, patience or both. The money alone was considerable: *Audio* listed it at $5,495 in 1988 and $7,595 in 1992. What follows weighs their testimony against what the circuit can plausibly do.
 
 ## Thirteen for Four
 

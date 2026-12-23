@@ -12,7 +12,7 @@ product: "Advance Acoustic X-i50BT"
 dek: "A budget integrated with a taste for Class A, though nobody agrees how much."
 summary: "Eight watts, says one account. Fifteen, says another."
 date: "2026-03-31"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 price: "€400–450 / 2016"
 type: "Integrated Amplifier"
@@ -20,8 +20,8 @@ pros: ["Lively and clear beside a Marantz", "Good value"]
 cons: ["Awkward remote control", "Not for demanding loudspeakers"]
 pull: "Somebody spent part of a very tight budget on the quietest few watts, where a brochure gains almost nothing and a listener, late at night, might."
 sources: [{"label": "High Fidelity (Poland): advance acoustic x i50bt", "url": "https://highfidelity.pl/news/advance-acoustic-x-i50bt/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/small-integrated-amp-with-phono-inputs.42204/#post-1492283"}, {"label": "son-video.com: questions reponses", "url": "https://www.son-video.com/article/amplis-dac/advance-acoustic/x-i50bt/questions-reponses"}, {"label": "galaxus.de: quadral acoustic x i50bt blackintegrated amplifier 2x65w usb coax bt aux hi fi", "url": "https://www.galaxus.de/en/s1/product/quadral-acoustic-x-i50bt-blackintegrated-amplifier-2x65w-usb-coax-bt-aux-hi-fi-components-30700969"}, {"label": "ldlc.com", "url": "https://www.ldlc.com/fiche/PB00270402.html"}, {"label": "shoepping.at: advance paris classicline x i50bt stue m0000UPITU", "url": "https://www.shoepping.at/p/heimkino-receiver/advance-paris-classicline-x-i50bt--stue-m0000UPITU"}, {"label": "materiel.net", "url": "https://www.materiel.net/produit/201706220188.html"}, {"label": "audio.com.pl: wzmacniacz zintegrowany advance acoustic x i50bt", "url": "https://audio.com.pl/aktualnosci/sprzet/21992-wzmacniacz-zintegrowany-advance-acoustic-x-i50bt"}]
-image: {"src": "../../assets/photos/fade-advance-acoustic-x-i50bt-1.webp", "alt": "The X-i50BT from the front: black panel, silver rotary volume control, blue readout showing 27, headphone socket and whip antenna.", "fit": "cover", "tone": "graphite", "credit": "highfidelity.pl"}
-thumb: {"src": "../../assets/photos/fade-advance-acoustic-x-i50bt-1.webp", "alt": "The X-i50BT from the front: black panel, silver rotary volume control, blue readout showing 27, headphone socket and whip antenna.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-advance-acoustic-x-i50bt.webp", "alt": "The X-i50BT from the front: black panel, silver rotary volume control, blue readout showing 27, headphone socket and whip antenna.", "fit": "contain", "tone": "studio", "credit": "highfidelity.pl"}
+thumb: {"src": "../../assets/photos/cut-advance-acoustic-x-i50bt.webp", "alt": "The X-i50BT from the front: black panel, silver rotary volume control, blue readout showing 27, headphone socket and whip antenna.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -43,7 +43,7 @@ Hifitest.de also objects to the remote control's button layout, which places the
 
 Even the power cord holds a small surprise. It is described as fixed, yet the rear photograph appears to show a detachable one. Anyone planning around a particular mains lead should look at the actual unit before buying. This will not be the last time the amplifier and its paperwork seem to need introducing to one another.
 
-![Eight source names across the fascia, from Aux 1 and Phono to PC 2, USB and BT, turn the front panel into an index of the household's music.](../../assets/photos/fade-advance-acoustic-x-i50bt-2.webp)
+![Eight source names across the fascia, from Aux 1 and Phono to PC 2, USB and BT, turn the front panel into an index of the household's music.](../../assets/photos/fade-advance-acoustic-x-i50bt-front.webp)
 
 *Eight source names across the fascia, from Aux 1 and Phono to PC 2, USB and BT, turn the front panel into an index of the household's music. Photo: highfidelity.pl.*
 
@@ -63,7 +63,7 @@ Other omissions are plain. There are no XLR inputs, which few will miss at this 
 
 Against the Marantz PM-5005, one retailer characterises the Advance as the more dynamic, lively and transparent of the two. Treat that as a seller's hint about temperament. It points towards a brisker, more forward presentation, which could wake up a reticent loudspeaker or grate through one that is already bright.
 
-![Around the back: RCA inputs, phono earth terminal, speaker binding posts and the USB port that would have been handier up front.](../../assets/photos/fade-advance-acoustic-x-i50bt-3.webp)
+![Around the back: RCA inputs, phono earth terminal, speaker binding posts and the USB port that would have been handier up front.](../../assets/photos/cut-advance-acoustic-x-i50bt-rear.webp)
 
 *Around the back: RCA inputs, phono earth terminal, speaker binding posts and the USB port that would have been handier up front. Photo: highfidelity.pl.*
 

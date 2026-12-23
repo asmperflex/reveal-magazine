@@ -752,7 +752,6 @@
   "767": "anthem-str-preamplifier",
   "768": "fischer-fischer-sn-470",
   "769": "rogers-ls3-5a",
-  "770": "harmonix-reimyo-dap-999ex",
   "771": "b-m-c-audio-bd1",
   "772": "metrum-acoustics-adagio",
   "773": "energy-veritas-2-8",
@@ -776,6 +775,7 @@
  },
  "skipped": {
   "9": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/final-d8000-pro.md)",
+  "770": "withdrawn 2026-12-24: a third piece on the Reimyo DAP-999EX, with no photo of the machine; reimyo-dap-999ex is kept (draft kept in src/content/drafts/harmonix-reimyo-dap-999ex.md)",
   "34": "withdrawn 2026-12-23: a one-off amplifier with no photo and no price (draft kept in src/content/drafts/beard-audio-p1000.md)",
   "102": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/audio-technica-ath-adx5000.md)",
   "155": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/etymotic-er-4s.md)",

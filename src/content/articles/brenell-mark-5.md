@@ -9,19 +9,19 @@ next: "cards"
 tier: "high"
 category: "analogue"
 product: "Brenell Mark 5"
-dek: "A British tape recorder of the 1950s with three motors and a puzzling number on each."
+dek: "A British tape recorder of 1958 with three motors and a puzzling number on each."
 summary: "The most awkward thing about a Brenell Mark 5 is a number: 1275. One owner found it marked on the motors and reported what he saw."
 date: "2026-03-31"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 price: "£67.20 / 64 guineas"
 type: "Tape Recorder"
 pros: ["Steady motors", "Controls that suit editing"]
 cons: ["Slow speeds are for speech only", "Old machines are a gamble"]
 pull: "Measure the clearance on the machine in front of you."
-sources: [{"label": "diyAudio: accoutning for ac synchronous motor frequency", "url": "https://www.diyaudio.com/community/threads/accoutning-for-ac-synchronous-motor-frequency.282848/"}, {"label": "collection.sciencemuseumgroup.org.uk: tape recorder", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co117546/tape-recorder"}, {"label": "auctions.gardinerhoulgate.co.uk: the guitar auction four day sale lot 2138", "url": "https://auctions.gardinerhoulgate.co.uk/catalogue/lot/1b302b778527e386863ff1ed738ce123/3dfe96b3d8514009372b34ed949e473e/the-guitar-auction-four-day-sale-lot-2138/"}]
-image: {"src": "../../assets/photos/fade-brenell-mark-5-1.webp", "alt": "The case for the defence, lid open: grey case, grey top panel, black head cover, two knobs and a red-and-white reel", "fit": "cover", "tone": "graphite", "credit": "musicalinstrument-auctions.co.uk"}
-thumb: {"src": "../../assets/photos/fade-brenell-mark-5-1.webp", "alt": "The case for the defence, lid open: grey case, grey top panel, black head cover, two knobs and a red-and-white reel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: accoutning for ac synchronous motor frequency", "url": "https://www.diyaudio.com/community/threads/accoutning-for-ac-synchronous-motor-frequency.282848/"}, {"label": "collection.sciencemuseumgroup.org.uk: tape recorder", "url": "https://collection.sciencemuseumgroup.org.uk/objects/co117546/tape-recorder"}, {"label": "auctions.gardinerhoulgate.co.uk: the guitar auction four day sale lot 2138", "url": "https://auctions.gardinerhoulgate.co.uk/catalogue/lot/1b302b778527e386863ff1ed738ce123/3dfe96b3d8514009372b34ed949e473e/the-guitar-auction-four-day-sale-lot-2138/"}, {"label": "brenelltape.co.uk: the legendary Mk 5", "url": "https://www.brenelltape.co.uk/legendary-mk-5"}]
+image: {"src": "../../assets/photos/fade-brenell-mark-5.webp", "alt": "The case for the defence, lid open: grey case, grey top panel, black head cover, two knobs and a red-and-white reel", "fit": "cover", "tone": "graphite", "credit": "musicalinstrument-auctions.co.uk"}
+thumb: {"src": "../../assets/photos/fade-brenell-mark-5.webp", "alt": "The case for the defence, lid open: grey case, grey top panel, black head cover, two knobs and a red-and-white reel", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -31,7 +31,7 @@ Nothing on the outside gives the quarrel away. A museum example of the Series 3 
 
 ## What the Advertisement Promised
 
-The Mark 5 belongs to the early 1960s, roughly 1961 to 1965, when a British enthusiast could buy a deck and build around it or carry home a complete recorder. Brenell catered for both, at 28 guineas for the deck and 64 for the finished article. There were mono and stereo versions and several series, among them Series 2, Series 3 and Type M. The pitch was to the tape connoisseur, and the talk was of professional standards.
+The Mark 5 was launched in April 1958 and stayed in production into the mid-1960s, through a Series 2 in 1962 and a Series 3 in 1963. In those years a British enthusiast could buy a deck and build around it or carry home a complete recorder. Brenell catered for both, at 28 guineas for the deck and 64 for the finished article. There were mono and stereo versions, and a Mark 5 Type M from 1961. The pitch was to the tape connoisseur, and the talk was of professional standards.
 
 At the centre of that pitch sat the motor. Against other British recorders of the day, hysteresis synchronous drive was offered as a premium feature at a competitive price, and the reasoning behind it is sound. A synchronous motor locks its speed to the frequency of the mains, so moderate changes of load or voltage do not drag it off pace. A hysteresis rotor, having no discrete poles of its own, tends to run smoothly once locked. Brenell specified a balanced outer rotor, which places rotating mass at a generous radius, and a heavy flywheel balanced both statically and dynamically to resist short-term variation. On paper, the tape should barely notice the machinery.
 
@@ -51,7 +51,7 @@ Another member doubted that the reel motors were synchronous and suspected torqu
 
 So the reel motors could be induction types without embarrassing anyone. The difficulty is the one described as serving take-up and capstan, a curious pairing on a machine credited with three independent motors, because the capstan governs the tape. Its motor turns a rubber idler wheel, the idler drives the flywheel, and the flywheel carries the capstan. A speed error at the motor passes down that whole chain. The rubber contributes troubles of its own: a flattened, hardened or glazed tyre can spoil the motion delivered by the best of motors, while the flywheel downstream smooths what it can.
 
-Several explanations are possible. Specifications may have differed between series. A motor may have been replaced at some point in sixty years. The owner may have run two labels together in his description. Or the copywriter may have claimed more than the factory fitted. Choosing among them from an armchair would be poor practice. Anyone with a Mark 5 on the bench could do better by photographing the markings and noting the series alongside them.
+Several explanations are possible, and the first is the likeliest. A history of the make published by Brenell enthusiasts records that the motors changed over the years: BTH units at the start, then an AEI synchronous motor on the capstan, and only later the Papst hysteresis synchronous motor of the advertisements, with AEI motors on the spools. An early Mark 5 may therefore carry motors the later brochure never described. A motor may have been replaced at some point in sixty years. The owner may have run two labels together in his description. Or the copywriter may have claimed more than the factory fitted. Choosing among them from an armchair would be poor practice. Anyone with a Mark 5 on the bench could do better by photographing the markings and noting the series alongside them.
 
 Nor does the answer decide how the machine sounds. An induction motor with a good flywheel behind it can still pull tape steadily. Its speed depends somewhat on load and supply voltage, so its long-term accuracy deserves checking, but steadiness from moment to moment owes as much to the idler, the bearings and that heavy flywheel as to the principle on which the motor turns.
 

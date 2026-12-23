@@ -12,15 +12,15 @@ product: "Fischer & Fischer SN 470"
 dek: "A loudspeaker in natural slate with half of its drivers out of sight."
 summary: "Four drivers, says the specification. Now look at the front of the Fischer & Fischer SN 470 and count them."
 date: "2026-03-27"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 type: "Floorstanding Speaker"
 pros: ["Dry, powerful bass", "Calm at high levels"]
 cons: ["Adds no warmth to thin systems", "Heavy, and less efficient than it looks"]
 pull: "If the box really does contribute very little, then it cannot flatter anything either."
-sources: [{"label": "fischer-fischer.de: comment page 7", "url": "https://fischer-fischer.de/feedback/comment-page-7/#comments"}, {"label": "fischer-fischer.de: comment page 6", "url": "https://fischer-fischer.de/en/feedback/comment-page-6/#respond"}, {"label": "sthifi.com", "url": "https://sthifi.com/article.php?act=view&id=14316"}]
-image: {"src": "../../assets/photos/fade-fischer-fischer-sn-470-1.webp", "alt": "Seen from the front, the SN 470 shows a cone near the top, the upright slot of its tweeter and a round grille below, while the bass pair keeps to the sides.", "fit": "cover", "tone": "graphite", "credit": "heynowhifi.com.au"}
-thumb: {"src": "../../assets/photos/fade-fischer-fischer-sn-470-1.webp", "alt": "Seen from the front, the SN 470 shows a cone near the top, the upright slot of its tweeter and a round grille below, while the bass pair keeps to the sides.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "fischer-fischer.de: comment page 7", "url": "https://fischer-fischer.de/feedback/comment-page-7/#comments"}, {"label": "fischer-fischer.de: comment page 6", "url": "https://fischer-fischer.de/en/feedback/comment-page-6/#respond"}, {"label": "sthifi.com", "url": "https://sthifi.com/article.php?act=view&id=14316"}, {"label": "hifiverse.io: Fischer & Fischer SN/SL 470", "url": "https://www.hifiverse.io/components/loudspeakers/floorstanding/sn-sl-470"}]
+image: {"src": "../../assets/photos/cut-fischer-fischer-sn-470-pair.webp", "alt": "Seen from the front, the SN 470 shows a cone near the top, the upright slot of its tweeter and a round grille below, while the bass pair keeps to the sides.", "fit": "contain", "tone": "studio", "credit": "heynowhifi.com.au"}
+thumb: {"src": "../../assets/photos/cut-fischer-fischer-sn-470-pair.webp", "alt": "Seen from the front, the SN 470 shows a cone near the top, the upright slot of its tweeter and a round grille below, while the bass pair keeps to the sides.", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -50,7 +50,7 @@ The whole is a three-way design, meaning the music is divided into bass, midrang
 
 All of this is mounted in natural slate.
 
-![Black, textured and upright: the product view shows the large upper cone, the slot tweeter, the round port and the black feet beneath.](../../assets/photos/fade-fischer-fischer-sn-470-3.webp)
+![Black, textured and upright: the product view shows the large upper cone, the slot tweeter, the round port and the black feet beneath.](../../assets/photos/cut-fischer-fischer-sn-470.webp)
 
 *Black, textured and upright: the product view shows the large upper cone, the slot tweeter, the round port and the black feet beneath. Photo: nirvanasound.com.*
 
@@ -64,7 +64,7 @@ There is a consequence worth dwelling on. If the box really does contribute very
 
 The other price is paid in kilograms, as we shall see.
 
-![From behind: the rear of the slate cabinet and its feet.](../../assets/photos/fade-fischer-fischer-sn-470-2.webp)
+![From behind: the rear of the slate cabinet and its feet.](../../assets/photos/cut-fischer-fischer-sn-470-rear.webp)
 
 *From behind: the rear of the slate cabinet and its feet. Photo: heynowhifi.com.au.*
 
@@ -74,9 +74,9 @@ Walk round to the back and there is little to distract you from the slate itself
 
 On paper the SN 470 does not look especially demanding. Its efficiency is given as 89 dB, a measure of how loud a speaker plays for a given input, and a reader in a hurry might conclude that a modest amplifier would do. The second number deserves to be read alongside it. The nominal impedance is 4 ohms, and at the same voltage a 4 ohm load draws twice the current of an 8 ohm one.
 
-That bears on the 89 dB as well. Many makers quote such figures for an input of 2.83 volts, which is one watt into 8 ohms but two watts into 4. Read that way, the SN 470 would give 86 dB for a single watt, and the modest amplifier begins to look less comfortable. Fischer & Fischer's published figures do not say which method was used, nor do they give a minimum impedance or a recommended amplifier power, so put those three questions to a dealer before you settle on a partner.
+That bears on the 89 dB as well. Many makers quote such figures for an input of 2.83 volts, which is one watt into 8 ohms but two watts into 4. Read that way, the SN 470 would give 86 dB for a single watt, and the modest amplifier begins to look less comfortable. One equipment database lists the 89 dB as measured at one watt and one metre, which would be the kinder reading. No minimum impedance or recommended amplifier power is published, so put both questions, and the method, to a dealer before you settle on a partner.
 
-Here an owner named Erhard Hofmann is useful company. He began by running his SN 470s with a T+A 1260, and by his account they played well. Fischer & Fischer then advised him to use more amplification, and he moved to a T+A PA 2000 R. He reports that this opened a new world to him, with outstanding dry bass power and composure at high levels.
+Here one owner, writing on the maker's own feedback page, is useful company. The SN 470s were first run with a T+A 1260, and by that account they played well. Fischer & Fischer then advised more amplification, and a T+A PA 2000 R took over. The owner reports that this opened a new world, with outstanding dry bass power and composure at high levels.
 
 Those two qualities are worth unpicking, because they are what you would hope a stronger amplifier might bring to this design. "Dry" bass is bass that stops when the note stops. A plucked string has a front, a body and an end, and in dry bass you can hear all three. This depends partly on how firmly the amplifier controls the cones, here two 180 mm drivers in a reflex cabinet.
 

@@ -12,21 +12,23 @@ product: "Acoustat Model 2+2"
 dek: "A 94-inch electrostatic that leaves just enough air below an ordinary ceiling."
 summary: "Stand an Acoustat Model 2+2 in a room with an eight-foot ceiling and two inches of air remain above it. The speaker is 94 inches tall."
 date: "2026-03-24"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$2,100 / pair, US, 1984"
+priceUsd: 2100
 type: "Floorstanding Speaker"
 pros: ["Low distortion and an even treble as you stand or sit", "Superb with the maker's own amplifier"]
 cons: ["Too tall for many rooms", "Less clear than an ESS for one owner"]
 pull: "An owner can shift the balance with an amplifier, a few degrees of toe-in or a small knob at the back, but cannot have one without the other."
-sources: [{"label": "diyAudio: acoustat 1 1 1 1 2 2 with one pair 121b interfaces", "url": "https://www.diyaudio.com/community/threads/acoustat-1-1-1-1-2-2-with-one-pair-121b-interfaces.269681/"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-15#post-3156190"}, {"label": "diyAudio: capacity of acoustat monitor 4 single cell", "url": "https://www.diyaudio.com/community/threads/capacity-of-acoustat-monitor-4-single-cell.376269/"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-46"}, {"label": "d2dve11u4nyc18.cloudfront.net: the question quot the acoustat delema quot", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/the-question-quot-the-acoustat-delema-quot/post?postid=1073093#1073093"}, {"label": "audioshark.org: acoustat owners", "url": "https://www.audioshark.org/threads/acoustat-owners.4379/?s=5076f821da25a41194772256cc4c6114"}]
-image: {"src": "../../assets/photos/fade-acoustat-model-2-2-1.webp", "alt": "The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths.", "fit": "cover", "tone": "graphite", "credit": "wenwaudio.nl"}
-thumb: {"src": "../../assets/photos/fade-acoustat-model-2-2-1.webp", "alt": "The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: acoustat 1 1 1 1 2 2 with one pair 121b interfaces", "url": "https://www.diyaudio.com/community/threads/acoustat-1-1-1-1-2-2-with-one-pair-121b-interfaces.269681/"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-15#post-3156190"}, {"label": "diyAudio: capacity of acoustat monitor 4 single cell", "url": "https://www.diyaudio.com/community/threads/capacity-of-acoustat-monitor-4-single-cell.376269/"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-46"}, {"label": "Audiogon: the question quot the acoustat delema quot", "url": "https://forum.audiogon.com/discussions/the-question-quot-the-acoustat-delema-quot/post?postid=1073093#1073093"}, {"label": "audioshark.org: acoustat owners", "url": "https://www.audioshark.org/threads/acoustat-owners.4379/"}, {"label": "Stereophile: Acoustat 2+2 loudspeaker specifications", "url": "https://www.stereophile.com/content/acoustat-22-loudspeaker-specifications"}, {"label": "Audio, October 1985 equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/80s/Audio-1985-10.pdf"}]
+image: {"src": "../../assets/photos/fade-acoustat-model-2-2-room.webp", "alt": "Four tall, dark-framed panels on red carpet, the wide 2+2s to the outside and a narrower pair within, with electronics on wooden shelves and records below.", "fit": "cover", "tone": "graphite", "credit": "diyaudio.com"}
+thumb: {"src": "../../assets/photos/fade-acoustat-model-2-2-room.webp", "alt": "Four tall, dark-framed panels on red carpet, the wide 2+2s to the outside and a narrower pair within, with electronics on wooden shelves and records below.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
 Stand an Acoustat Model 2+2 in a room with an eight-foot ceiling and two inches of air remain above it. The speaker is 94 inches tall. Nobody at Acoustat miscalculated; the company drew the loudspeaker to fit the standard American room about as closely as a wardrobe fits an alcove.
 
-It arrived in 1982 as one of the firm's "tall models," in company with the Six and the Eight. The brief was to keep the efficiency, dynamic range and maximum sound pressure of the wider Model Four, but to stand that capability upright as a vertical line source. Floor space was saved and headroom was spent. In Europe, where ceilings were often less obliging, the speaker sold poorly for exactly that reason. Elsewhere it became the most popular model Acoustat made, and probably the one for which the company is best known.
+It arrived in 1982 as one of the firm's "tall models," in company with the Six and the Eight. The brief was to keep the efficiency, dynamic range and maximum sound pressure of the wider Model Four, but to stand that capability upright as a vertical line source. Floor space was saved and headroom was spent. In Europe, where ceilings were often less obliging, the speaker sold poorly for exactly that reason. Elsewhere it became, at $2,100 a pair in 1984, the most popular model Acoustat made, and probably the one for which the company is best known.
 
 ## Up, Not Out
 
@@ -68,7 +70,7 @@ Acoustat itself later went after the problem. The Spectra series used variable-a
 
 Static is the second cost. Occasional pops or crackle can accompany bass transients, even at low volume, and converting a 1+1 to a 2+2 reduces the tendency without curing it. Anyone inspecting a used pair should play something with a hard-struck bass line, quietly, and listen between the notes.
 
-The third is appetite, and here the numbers fall out with each other. The manual quotes 115 dB SPL at 22 feet in a 16 by 26 foot room, on music peaks. It sounds formidable, but without an input power it says nothing about sensitivity. The Hong Kong listing offers 95 dB for one watt at one metre. An enthusiast known online as MrAcoustat rates the smaller 1+1 at 81 dB, and says only that the 2+2 is easier to drive.
+The third is appetite, and here the numbers fall out with each other. The manual quotes 115 dB SPL at 22 feet in a 16 by 26 foot room, on music peaks. It sounds formidable, but without an input power it says nothing about sensitivity. The Hong Kong listing offers 95 dB for one watt at one metre. One long-standing enthusiast rates the smaller 1+1 at 81 dB, and says only that the 2+2 is easier to drive.
 
 Those last two figures describe different models, and perhaps different methods. Even so, the 14 dB between them represents a factor of about 25 in amplifier power, which no change of microphone position will comfortably explain. The manual asks for at least 60 watts per channel, the listing for 50. One owner, with no brochure to write, called the speakers "most inefficient, low impedance, power hungry." Plan for his version. If the others prove right, the penalty is merely an amplifier with something in hand.
 
@@ -84,9 +86,9 @@ Other pairings fill in the picture. One owner uses a Jeff Rowland Model 5 with t
 
 There is also a dissenter. Driving his 2+2s from an Adcom 5800 and a mixer, he found they lacked the clarity of his ESS AMT speaker. It is one system and one opinion, but it is useful ballast. A speaker described by another long-term owner as very revealing of its source, CD or analog, will be equally frank about whatever else stands in the chain.
 
-![Four tall, dark-framed panels on red carpet, with electronics on wooden shelves and records below.](../../assets/photos/fade-acoustat-model-2-2-2.webp)
+![The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths.](../../assets/photos/fade-acoustat-model-2-2.webp)
 
-*Four tall, dark-framed panels on red carpet, with electronics on wooden shelves and records below. Photo: diyaudio.com.*
+*The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths. Photo: wenwaudio.nl.*
 
 ## Living With Ninety-Four Inches
 

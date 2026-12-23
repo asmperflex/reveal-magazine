@@ -12,15 +12,17 @@ product: "Rogers LS3/5a"
 dek: "A BBC classic compared with its own ancestors, and with everyone else's."
 summary: "Somebody appears to have bought the same loudspeaker three times. On the bench sit a Rogers LS3/5a Classic SE, a rosewood Rogers from 1982 with its 15-ohm crossover, and a Falcon Gold Badge."
 date: "2026-03-27"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$6,295 / pair, Classic SE, US"
+priceUsd: 6295
 type: "Bookshelf Speaker"
 pros: ["More precise than a 1982 pair in one comparison", "Transparent with a small valve amplifier"]
 cons: ["Little volume from little boxes", "Thick bass near a wall"]
 pull: "A small sealed box with an inefficient driver cannot be made to play large music loudly by insisting."
-sources: [{"label": "Stereophile: rogers ls35a classic se loudspeaker", "url": "http://stereophile.com/content/rogers-ls35a-classic-se-loudspeaker"}, {"label": "The Absolute Sound: golden ear rogers ls3 5a classic 15 ohm special edition loudspeaker", "url": "https://www.theabsolutesound.com/articles/2022-golden-ear-rogers-ls3-5a-classic-15-ohm-special-edition-loudspeaker/"}, {"label": "Hi-Fi News: rogers ls35a classic loudspeaker lab report", "url": "https://www.hifinews.com/content/rogers-ls35a-classic-loudspeaker-lab-report?qt-related_posts=1#qt-related_posts"}, {"label": "AudioKarma: help authenticating rogers ls3 5a video", "url": "https://audiokarma.org/forums/threads/help-authenticating-rogers-ls3-5a-video.930989/#post-14367028"}, {"label": "Naim Audio Community: show us your ls3 5a s", "url": "https://community.naimaudio.com/t/show-us-your-ls3-5a-s/35720/41?page=3"}, {"label": "diyAudio: rogers ls3 5a", "url": "https://www.diyaudio.com/community/threads/rogers-ls3-5a.394939/page-6"}, {"label": "Audiogon: are rodgers ls3 5a as good as advertise why", "url": "https://forum.audiogon.com/discussions/are-rodgers-ls3-5a-as-good-as-advertise-why/post?postid=676250"}, {"label": "rogers-hifi.uk: limited edition of ls3", "url": "https://www.rogers-hifi.uk/limited-edition-of-ls3/5a-and-ab3a-75th-1"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/rogers/ls3a/"}]
-image: {"src": "../../assets/photos/fade-rogers-ls3-5a-1.webp", "alt": "A walnut-veneered pair of Rogers LS3/5as: black grille cloth to the fore, and on the unit behind, the silver label that begins most family arguments.", "fit": "cover", "tone": "graphite", "credit": "rogersmusicsystems.com"}
-thumb: {"src": "../../assets/photos/fade-rogers-ls3-5a-1.webp", "alt": "A walnut-veneered pair of Rogers LS3/5as: black grille cloth to the fore, and on the unit behind, the silver label that begins most family arguments.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: rogers ls35a classic se loudspeaker", "url": "http://stereophile.com/content/rogers-ls35a-classic-se-loudspeaker"}, {"label": "The Absolute Sound: golden ear rogers ls3 5a classic 15 ohm special edition loudspeaker", "url": "https://www.theabsolutesound.com/articles/2022-golden-ear-rogers-ls3-5a-classic-15-ohm-special-edition-loudspeaker/"}, {"label": "Hi-Fi News: rogers ls35a classic loudspeaker lab report", "url": "https://www.hifinews.com/content/rogers-ls35a-classic-loudspeaker-lab-report#qt-related_posts"}, {"label": "AudioKarma: help authenticating rogers ls3 5a video", "url": "https://audiokarma.org/forums/threads/help-authenticating-rogers-ls3-5a-video.930989/#post-14367028"}, {"label": "Naim Audio Community: show us your ls3 5a s", "url": "https://community.naimaudio.com/t/show-us-your-ls3-5a-s/35720/41?page=3"}, {"label": "diyAudio: rogers ls3 5a", "url": "https://www.diyaudio.com/community/threads/rogers-ls3-5a.394939/page-6"}, {"label": "Audiogon: are rodgers ls3 5a as good as advertise why", "url": "https://forum.audiogon.com/discussions/are-rodgers-ls3-5a-as-good-as-advertise-why/post?postid=676250"}, {"label": "rogers-hifi.uk: limited edition of ls3", "url": "https://www.rogers-hifi.uk/limited-edition-of-ls3/5a-and-ab3a-75th-1"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/rogers/ls3a/"}]
+image: {"src": "../../assets/photos/fade-rogers-ls3-5a.webp", "alt": "A walnut-veneered pair of Rogers LS3/5as: black grille cloth to the fore, and on the unit behind, the silver label that begins most family arguments.", "fit": "cover", "tone": "graphite", "credit": "rogersmusicsystems.com"}
+thumb: {"src": "../../assets/photos/fade-rogers-ls3-5a.webp", "alt": "A walnut-veneered pair of Rogers LS3/5as: black grille cloth to the fore, and on the unit behind, the silver label that begins most family arguments.", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -54,9 +56,9 @@ Consistency, the founding virtue, can at least be checked in a modern sample. *H
 
 The Classic SE replaces the birch front baffle with 9mm of high-density Panzerholz, and brings upgraded drivers and crossover resistors with it. The 75th Anniversary SE likewise takes a Panzerholz baffle and an upgraded crossover, and the 75th models are fitted with WBT 0705 CU binding posts joined by solid copper links. To the sort of purist who regards the pre-1987 drawing as scripture, a change of baffle material is a doctrinal matter.
 
-![A later version of the LS3/5a, seen with its driver panel exposed and, at the rear, four binding posts: more places to connect than to agree.](../../assets/photos/fade-rogers-ls3-5a-2.webp)
+![The 75th Anniversary edition of the LS3/5a, seen with its driver panel exposed and, at the rear, four binding posts: more places to connect than to agree.](../../assets/photos/cut-rogers-ls3-5a-anniversary.webp)
 
-*A later version of the LS3/5a, seen with its driver panel exposed and, at the rear, four binding posts: more places to connect than to agree. Photo: rogers-hifi.uk.*
+*The 75th Anniversary edition of the LS3/5a, seen with its driver panel exposed and, at the rear, four binding posts: more places to connect than to agree. Photo: rogers-hifi.uk.*
 
 What the changes do to the sound is best judged by comparison, and *Stereophile* supplies one. Against the Falcon Gold Badge, its reviewer found the Classic SE more transparent and livelier at the instant a note begins, while the Falcon sounded denser and more physical on some material. It is tempting to credit the baffle, but since drivers and resistors changed as well, no listener can honestly apportion the honours. Nor is the verdict one-sided. Anyone who likes a cello to have some timber in it may well side with the Falcon; anyone who wants to hear exactly when the finger leaves the string has a reason to prefer the Rogers.
 
@@ -66,7 +68,7 @@ The Harbeth is the more awkward cousin, because the claim made for it is that it
 
 One point of family discipline is worth observing: leave the grilles on. Dick Olsher found that removing them exposes a peak of 3dB at about 1.2kHz, heard as nasality, which is an unfortunate thing to add to a speaker commissioned to get voices right. The cloth and its frame are part of the acoustic design, however much one may enjoy looking at the drivers.
 
-![A later version of the LS3/5a with one grille on and one off; for listening, the left-hand example has the right idea.](../../assets/photos/fade-rogers-ls3-5a-3.webp)
+![A later version of the LS3/5a with one grille on and one off; for listening, the left-hand example has the right idea.](../../assets/photos/cut-rogers-ls3-5a-grille.webp)
 
 *A later version of the LS3/5a with one grille on and one off; for listening, the left-hand example has the right idea. Photo: theaudio.co.*
 
@@ -90,4 +92,4 @@ Others have voted with their shelves. One owner exchanged his pair for Mission 7
 
 Our visitor, if he has stayed this long, will still see three of the same loudspeaker. He has some excuse. The BBC wanted exactly that: boxes so alike that an engineer could move from one to the next and think only about the voice.
 
-It got them, for a while. Then the cones sagged, the woofers were swapped, the baffles changed their timber, and each maker began to decide for itself which part of the original mattered most. The new Rogers has chosen quickness, and a buyer with a small room, a sensible amplifier and no appetite for restoration has good reason to begin there. But he should not suppose that he is buying *the* LS3/5a. A specification written so that one box would agree with another has produced a household in which nobody quite does, and the arguments have turned out to be better company than the agreement. Ask for the version number.
+It got them, for a while. Then the cones sagged, the woofers were swapped, the baffles changed their timber, and each maker began to decide for itself which part of the original mattered most. The new Rogers has chosen quickness, at $6,295 a pair for the Classic SE by *Stereophile*'s account, and a buyer with a small room, a sensible amplifier and no appetite for restoration has good reason to begin there. But he should not suppose that he is buying *the* LS3/5a. A specification written so that one box would agree with another has produced a household in which nobody quite does, and the arguments have turned out to be better company than the agreement. Ask for the version number.

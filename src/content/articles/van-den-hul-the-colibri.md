@@ -12,17 +12,17 @@ product: "Van den Hul The Colibri"
 dek: "A moving coil with its fine wires in the open, and no forgiveness for a duster."
 summary: "He was only removing the dust. An owner had set about cleaning the cantilever of his cartridge, a chore anyone who plays records has performed many times."
 date: "2026-04-01"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$11,995"
+price: "$11,995 / Stradivarius Signature, US, 2018"
 priceUsd: 11995
 type: "Phono Cartridge"
 pros: ["Quick, easily followed bass", "Works into several phono stages"]
 cons: ["Very fragile", "Tiny changes in force alter the sound"]
 pull: "Both describe a low end whose notes are easier to follow than to feel, and each listener has decided which of those he values."
-sources: [{"label": "vandenhul.com: the colibri", "url": "https://www.vandenhul.com/product/the-colibri/"}, {"label": "vandenhul.com: in the lecture halls with a j van den hul march 2026", "url": "https://www.vandenhul.com/in-the-lecture-halls-with-a-j-van-den-hul-march-2026/"}, {"label": "vandenhul.com: The COLIBRI Special X Image HiFi Jun 2000", "url": "http://www.vandenhul.com/userfiles/docs/The_COLIBRI_Special_X_-_Image_HiFi_Jun_2000.pdf"}, {"label": "Stereophile: analog corner 276 van den hul grail phono preamplifier colibri signature", "url": "https://stereophile.com/content/analog-corner-276-van-den-hul-grail-phono-preamplifier-colibri-signature-stradivarius-0"}, {"label": "Audiogon: should i buy a vdh colibri or black beauty", "url": "https://forum.audiogon.com/discussions/should-i-buy-a-vdh-colibri-or-black-beauty/post?postid=370287"}, {"label": "Audiogon: van den hul colibri xpp cartridges", "url": "https://www.audiogon.com/listings/lisbhg72-van-den-hul-colibri-xpp-cartridges"}, {"label": "What's Best Forum: sra van den hul colibri", "url": "https://www.whatsbestforum.com/threads/sra-van-den-hul-colibri.40754/#post-1049468"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=109296&sid=0843623b8094f09af3cfa4f634f8f36f#p109296"}, {"label": "royalbw.com: phono cartridges", "url": "http://royalbw.com/VDH/phono_cartridges/colibri.html"}, {"label": "sarte-audio.com: van den hul colibri", "url": "https://www.sarte-audio.com/producto/van-den-hul-colibri"}]
-image: {"src": "../../assets/photos/fade-van-den-hul-the-colibri-1.webp", "alt": "The working end laid open: stylus and cantilever project from a brown body and silver metal housing, with four gold pins at the rear and a yellow mounting plate alongside.", "fit": "cover", "tone": "graphite", "credit": "cloneyaudio.com"}
-thumb: {"src": "../../assets/photos/fade-van-den-hul-the-colibri-1.webp", "alt": "The working end laid open: stylus and cantilever project from a brown body and silver metal housing, with four gold pins at the rear and a yellow mounting plate alongside.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "vandenhul.com: the colibri", "url": "https://www.vandenhul.com/product/the-colibri/"}, {"label": "vandenhul.com: in the lecture halls with a j van den hul march 2026", "url": "https://www.vandenhul.com/in-the-lecture-halls-with-a-j-van-den-hul-march-2026/"}, {"label": "vandenhul.com: The COLIBRI Special X Image HiFi Jun 2000", "url": "http://www.vandenhul.com/userfiles/docs/The_COLIBRI_Special_X_-_Image_HiFi_Jun_2000.pdf"}, {"label": "Stereophile: analog corner 276 van den hul grail phono preamplifier colibri signature", "url": "https://stereophile.com/content/analog-corner-276-van-den-hul-grail-phono-preamplifier-colibri-signature-stradivarius-0"}, {"label": "Audiogon: should i buy a vdh colibri or black beauty", "url": "https://forum.audiogon.com/discussions/should-i-buy-a-vdh-colibri-or-black-beauty/post?postid=370287"}, {"label": "Audiogon: van den hul colibri xpp cartridges", "url": "https://www.audiogon.com/listings/lisbhg72-van-den-hul-colibri-xpp-cartridges"}, {"label": "What's Best Forum: sra van den hul colibri", "url": "https://www.whatsbestforum.com/threads/sra-van-den-hul-colibri.40754/#post-1049468"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=109296#p109296"}, {"label": "royalbw.com: phono cartridges", "url": "http://royalbw.com/VDH/phono_cartridges/colibri.html"}, {"label": "sarte-audio.com: van den hul colibri", "url": "https://www.sarte-audio.com/producto/van-den-hul-colibri"}]
+image: {"src": "../../assets/photos/cut-van-den-hul-the-colibri.webp", "alt": "The working end laid open: stylus and cantilever project from a brown body and silver metal housing, with four gold pins at the rear and a yellow mounting plate alongside.", "fit": "contain", "tone": "studio", "credit": "cloneyaudio.com"}
+thumb: {"src": "../../assets/photos/cut-van-den-hul-the-colibri.webp", "alt": "The working end laid open: stylus and cantilever project from a brown body and silver metal housing, with four gold pins at the rear and a yellow mounting plate alongside.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -56,7 +56,7 @@ Arms have been a subject of some experiment. One dealer compared several version
 
 Time is a variable as well. One owner put break-in at more than 100 hours. Settings fixed during the first few evenings should be treated as provisional, and the gauge kept within reach.
 
-![Red-and-black body on a black record, its stylus and cantilever in plain view and an orange label to the left.](../../assets/photos/fade-van-den-hul-the-colibri-3.webp)
+![Red-and-black body on a black record, its stylus and cantilever in plain view and an orange label to the left.](../../assets/photos/fade-van-den-hul-the-colibri-playing.webp)
 
 *Red-and-black body on a black record, its stylus and cantilever in plain view and an orange label to the left. Photo: Van den Hul.*
 
@@ -64,7 +64,7 @@ Time is a variable as well. One owner put break-in at more than 100 hours. Setti
 
 To commission a Colibri is to take part in an old workshop practice, in which the name denotes a pattern and the finished object answers to an order. Coils may be of matched crystal copper, designated XC, or matched crystal gold, XG, each also available in higher-output HO form. The body may be wood (W), carbon plastic (P), metal (M) or amber (A). Output and compliance can be varied. Two owners speaking of "the Colibri" may well be describing different cartridges, and this should temper any verdict drawn from one of them.
 
-![Seen from the side on a light wooden box with gold lettering: an angled metal body, amber potting and gold-coloured pins.](../../assets/photos/fade-van-den-hul-the-colibri-2.webp)
+![Seen from the side on a light wooden box with gold lettering: an angled metal body, amber potting and gold-coloured pins.](../../assets/photos/fade-van-den-hul-the-colibri-amber.webp)
 
 *Seen from the side on a light wooden box with gold lettering: an angled metal body, amber potting and gold-coloured pins. Photo: akkelisaudio.com.*
 
@@ -76,7 +76,7 @@ Loading is comparatively forgiving on paper. The permissible range is 20 to 47,0
 
 Variation by order is a virtue of the workshop. Variation between samples that ought to agree is another matter, and here the complaints are uncomfortable. Several owners have reported crooked cantilevers, differing cantilever lengths, sagging suspensions and faults of stylus alignment. One owner of long standing called the build quality the most inconsistent of any cartridge. Another reported a dragging suspension on a Master Signature, and another remarked that newer examples have very soft suspensions. Inspection on arrival, under magnification and with the dealer present, is a sensible condition of purchase.
 
-Price has drawn its own question. One reviewer asked why a cartridge that had cost $7,995 in a lower-output version should have risen to $11,995. Hand assembly and individual specification may account for part of any such sum. They also raise the standard of consistency a buyer is entitled to expect.
+Price has drawn its own question. One reviewer asked why a cartridge that had cost $7,995 in a lower-output version should have risen to $11,995, the figure *Stereophile* gave in 2018 for the Colibri XGW Stradivarius Signature. Hand assembly and individual specification may account for part of any such sum. They also raise the standard of consistency a buyer is entitled to expect.
 
 ## Where It Is Chosen
 

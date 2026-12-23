@@ -12,17 +12,17 @@ product: "Anthem STR Preamplifier"
 dek: "A Canadian stereo preamplifier with room correction and most of the answers."
 summary: "Aluminium gets the benefit of the doubt. We trust it in bicycle frames, in ladders and in the skin of airliners, because it is light, it can be stiff when properly shaped, and it does not rust."
 date: "2026-03-28"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$3,999 / 2017"
+price: "$3,999 / US, 2017"
 priceUsd: 3999
 type: "Preamplifier"
 pros: ["Warm balance with good detail", "Manages two subwoofers well"]
 cons: ["No HDMI input", "The integrated version costs little more"]
 pull: "Some listeners question the value of correction for two-channel work altogether, running music without it and saving it for films."
 sources: [{"label": "anthemav.com: anthem str pre amplifier faq", "url": "http://anthemav.com/blogs/anthem-str-pre-amplifier-faq"}, {"label": "anthemav.com: str preamplifier", "url": "http://www.anthemav.com/str-preamplifier"}, {"label": "anthemav.com: model=str pre amplifier", "url": "https://www.anthemav.com/products-current/series=str-series/collection=performance/type=pre-amp/model=str-pre-amplifier/page=reviews"}, {"label": "Stereophile", "url": "https://www.stereophile.com/?one=two&page=412"}, {"label": "The Absolute Sound: anthem str preamplifier and str power amplifier", "url": "https://www.theabsolutesound.com/articles/anthem-str-preamplifier-and-str-power-amplifier/"}, {"label": "Secrets of Home Theater and High Fidelity: anthem str preamplifier power amplifier review", "url": "https://hometheaterhifi.com/reviews/amplifier/preamplifier/anthem-str-preamplifier-power-amplifier-review/"}, {"label": "Audiogon: solid state preamp with a mono switch and remote", "url": "https://forum.audiogon.com/discussions/solid-state-preamp-with-a-mono-switch-and-remote/post?postid=2828968"}, {"label": "Audiogon: anthem str preamplifier solid state", "url": "https://www.audiogon.com/listings/lisb2045-anthem-str-preamplifier-solid-state"}, {"label": "Audiogon: anyone own one of these preamps", "url": "https://forum.audiogon.com/discussions/anyone-own-one-of-these-preamps?sort_order=asc"}, {"label": "Audiogon: anthem str preamplifier solid state", "url": "https://www.audiogon.com/listings/lisbj06c-anthem-str-preamplifier-solid-state"}, {"label": "crutchfield.com: Anthem STR Preamplifier Black", "url": "https://www.crutchfield.com/S-uKwFK0jivZ1/p_973STRPREB/Reviews/Anthem-STR-Preamplifier-Black.html"}, {"label": "TMR Audio: anthem str preamplifier dac mm mc phono", "url": "https://tmraudio.com/products/anthem-str-preamplifier-dac-mm-mc-phono"}]
-image: {"src": "../../assets/photos/fade-anthem-str-preamplifier-1.webp", "alt": "The Anthem STR Preamplifier: a black fascia, a large display reading -35.0 and a round volume knob, with the rear of a unit partly visible behind", "fit": "cover", "tone": "graphite", "credit": "Anthem"}
-thumb: {"src": "../../assets/photos/fade-anthem-str-preamplifier-1.webp", "alt": "The Anthem STR Preamplifier: a black fascia, a large display reading -35.0 and a round volume knob, with the rear of a unit partly visible behind", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-anthem-str-preamplifier.webp", "alt": "The Anthem STR Preamplifier: a black fascia, a large display reading -35.0 and a round volume knob, with the rear of a unit partly visible behind", "fit": "cover", "tone": "graphite", "credit": "Anthem"}
+thumb: {"src": "../../assets/photos/fade-anthem-str-preamplifier.webp", "alt": "The Anthem STR Preamplifier: a black fascia, a large display reading -35.0 and a round volume knob, with the rear of a unit partly visible behind", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -56,7 +56,7 @@ My suspicion on reading this was that Direct mode would prove a courtesy, a side
 
 So the first concession: the pure analogue route is properly engineered. It is 12 dB quieter, and its specified bandwidth reaches an octave higher. Whether anyone will hear response above 40 kHz is another matter, and I would not stake much on it. Distortion barely separates the two, with published figures of 0.0016 or 0.0017 per cent at 1 kHz. Nothing in those numbers predicts a dramatic change of timbre when a listener switches between modes at matched levels with correction disengaged.
 
-![The Anthem STR Preamplifier's black metal chassis, with the display window at left and the volume knob and control buttons at right](../../assets/photos/fade-anthem-str-preamplifier-2.webp)
+![The Anthem STR Preamplifier's black metal chassis, with the display window at left and the volume knob and control buttons at right](../../assets/photos/cut-anthem-str-preamplifier-front.webp)
 
 *The Anthem STR Preamplifier's black metal chassis, with the display window at left and the volume knob and control buttons at right. Photo: Anthem.*
 
@@ -76,7 +76,7 @@ Home Theater Bypass is the second earner. Relays route a surround processor, Ant
 
 For vinyl, digitising brings six pre-RIAA equalisation curves and a user-adjustable one with control over bass shelf, bass turnover and de-emphasis at 10 kHz. Play an older disc through the wrong curve and its bass weight and treble balance are both skewed before the music has begun. A collector of such records has a practical reason to leave Direct mode.
 
-![The Anthem STR Preamplifier with its central volume knob, display window and buttons for Menu/Select, Prev, Next, Mute and Power](../../assets/photos/fade-anthem-str-preamplifier-3.webp)
+![The Anthem STR Preamplifier with its central volume knob, display window and buttons for Menu/Select, Prev, Next, Mute and Power](../../assets/photos/cut-anthem-str-preamplifier-angle.webp)
 
 *The Anthem STR Preamplifier with its central volume knob, display window and buttons for Menu/Select, Prev, Next, Mute and Power. Photo: Anthem.*
 
@@ -94,7 +94,7 @@ Warmth is where the witnesses part company. One user who has tried the STR with 
 
 Vinyl is less settled than the feature list implies. The moving-magnet and moving-coil inputs are separate and shielded, gain is 41 dB and 61 dB respectively, and RIAA accuracy is quoted at ±0.1 dB from 20 Hz to 20 kHz. Direct mode gives signal-to-noise figures of 110 dB for MM and 92 dB for MC, against 102 dB and 84 dB with DSP. Yet one owner found the stage unimpressive with a moving-coil cartridge. Loading is fixed at 100 Ω for MC, and at 47 kΩ with 270 pF for MM, to which the tonearm cable will add its own capacitance. A cartridge that wants something different will not get it here, and the result may be a treble that is brighter or duller than its maker intended. Six equalisation curves and no loading choice is a curious allocation of generosity.
 
-![The rear of the Anthem STR Preamplifier: AC inlet, RCA and XLR analogue connections, digital inputs, phono input and ground terminal](../../assets/photos/fade-anthem-str-preamplifier-4.webp)
+![The rear of the Anthem STR Preamplifier: AC inlet, RCA and XLR analogue connections, digital inputs, phono input and ground terminal](../../assets/photos/cut-anthem-str-preamplifier-rear.webp)
 
 *The rear of the Anthem STR Preamplifier: AC inlet, RCA and XLR analogue connections, digital inputs, phono input and ground terminal. Photo: Anthem.*
 

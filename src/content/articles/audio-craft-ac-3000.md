@@ -12,15 +12,15 @@ product: "Audio Craft AC-3000"
 dek: "An adaptable Japanese tonearm whose counterweight may have settled for good."
 summary: "The counterweight will not move. The arm has been looked after, its wands and weights are all present, and nothing has been dropped or forced."
 date: "2026-03-30"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 8
 type: "Tonearm"
 pros: ["Accepts light and heavy cartridges", "Open and refined beside an FR-64S"]
 cons: ["Counterweights seize with age", "Damping takes fine tuning"]
 pull: "A counterweight that cannot be moved turns an adjustable arm into one with a strong opinion about which cartridge you ought to own."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/31629-der-audiocraft-ultracraft-tonarmthread/&postID=2459184#post2459184"}, {"label": "AudioKarma: can anyone identify this tonearm", "url": "https://audiokarma.org/forums/threads/can-anyone-identify-this-tonearm.844503/"}, {"label": "Audiogon: who needs a mm cartridge type when we have mc", "url": "https://forum.audiogon.com/discussions/who-needs-a-mm-cartridge-type-when-we-have-mc/by_member?username=t_bone"}, {"label": "Steve Hoffman Music Forums: sota sapphire with audiocrfaft 3000 unipivot and cartridge", "url": "https://forums.stevehoffman.tv/threads/sota-sapphire-with-audiocrfaft-3000-unipivot-and-cartridge.728086/"}, {"label": "topclassaudio.com: used product details.jsp", "url": "https://topclassaudio.com/web/chi/used_product_details.jsp?gid=8776"}, {"label": "ag-forum.herokuapp.com: audio craft ac 4400 and related ac tonearms", "url": "https://ag-forum.herokuapp.com/discussions/audio-craft-ac-4400-and-related-ac-tonearms/post?postid=1525568#1525568"}]
-image: {"src": "../../assets/photos/fade-audio-craft-ac-3000-1.webp", "alt": "Brushed silver S-shaped arm, knurled end cap, cylindrical base and adjustment dials with red scale markings", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
-thumb: {"src": "../../assets/photos/fade-audio-craft-ac-3000-1.webp", "alt": "Brushed silver S-shaped arm, knurled end cap, cylindrical base and adjustment dials with red scale markings", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/31629-der-audiocraft-ultracraft-tonarmthread/&postID=2459184#post2459184"}, {"label": "AudioKarma: can anyone identify this tonearm", "url": "https://audiokarma.org/forums/threads/can-anyone-identify-this-tonearm.844503/"}, {"label": "Audiogon: who needs a mm cartridge type when we have mc", "url": "https://forum.audiogon.com/discussions/who-needs-a-mm-cartridge-type-when-we-have-mc"}, {"label": "Steve Hoffman Music Forums: sota sapphire with audiocrfaft 3000 unipivot and cartridge", "url": "https://forums.stevehoffman.tv/threads/sota-sapphire-with-audiocrfaft-3000-unipivot-and-cartridge.728086/"}, {"label": "topclassaudio.com: used product details.jsp", "url": "https://topclassaudio.com/web/chi/used_product_details.jsp?gid=8776"}, {"label": "Audiogon: audio craft ac 4400 and related ac tonearms", "url": "https://forum.audiogon.com/discussions/audio-craft-ac-4400-and-related-ac-tonearms/post?postid=1525568#1525568"}]
+image: {"src": "../../assets/photos/cut-audio-craft-ac-3000.webp", "alt": "Brushed silver S-shaped arm, knurled end cap, cylindrical base and adjustment dials with red scale markings", "fit": "contain", "tone": "studio", "credit": "hifido.co.jp"}
+thumb: {"src": "../../assets/photos/cut-audio-craft-ac-3000.webp", "alt": "Brushed silver S-shaped arm, knurled end cap, cylindrical base and adjustment dials with red scale markings", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 

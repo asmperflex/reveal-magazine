@@ -12,16 +12,16 @@ product: "Densen B-350"
 dek: "A Danish monoblock that refuses to correct its own mistakes by the usual means."
 summary: "Every power amplifier makes mistakes, and nearly all of them are built to notice. A portion of the output is returned to the input, the two are compared, and the circuit corrects much of its own error."
 date: "2026-03-19"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "¥1,100,000"
+price: "¥1,100,000 / Japan"
 type: "Monoblock Power Amplifier"
 pros: ["Transparent, dynamic aims", "Compact for its power"]
 cons: ["High distortion figures on the bench", "Runs hot into four ohms, one poster says"]
 pull: "Crossover errors do their worst when the music is quiet, because they stay much the same size while the signal shrinks around them."
-sources: [{"label": "Audiogon", "url": "https://forum.audiogon.com/users/ricred1/posts?page=123"}, {"label": "diyAudio: densen amp", "url": "https://www.diyaudio.com/community/threads/densen-amp.114865/"}, {"label": "Hifisentralen (Norway): svadasprk finnes det en grense for hvor dry en produktbeskrivelse kan bli", "url": "https://www.hifisentralen.no/forumet/threads/svadaspr%c3%85k-finnes-det-en-grense-for-hvor-dr%c3%b8y-en-produktbeskrivelse-kan-bli.99504/page-3"}, {"label": "What's Best Forum: hey bruce brown a man of taste great densen review", "url": "https://www.whatsbestforum.com/threads/hey-bruce-brown-a-man-of-taste-great-densen-review.6081/"}, {"label": "kakaku.com", "url": "https://kakaku.com/item/K0000749313/spec/"}, {"label": "densenaudio.ru", "url": "http://densenaudio.ru/products/b350.php"}]
-image: {"src": "../../assets/photos/fade-densen-b-350-1.webp", "alt": "Three brushed-silver Densen chassis on gloss black: two with vented lids flank a third carrying a large black control knob.", "fit": "cover", "tone": "graphite", "credit": "cuong.audio"}
-thumb: {"src": "../../assets/photos/fade-densen-b-350-1.webp", "alt": "Three brushed-silver Densen chassis on gloss black: two with vented lids flank a third carrying a large black control knob.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: densen amp", "url": "https://www.diyaudio.com/community/threads/densen-amp.114865/"}, {"label": "Hifisentralen (Norway): svadasprk finnes det en grense for hvor dry en produktbeskrivelse kan bli", "url": "https://www.hifisentralen.no/forumet/threads/svadaspr%c3%85k-finnes-det-en-grense-for-hvor-dr%c3%b8y-en-produktbeskrivelse-kan-bli.99504/page-3"}, {"label": "What's Best Forum: hey bruce brown a man of taste great densen review", "url": "https://www.whatsbestforum.com/threads/hey-bruce-brown-a-man-of-taste-great-densen-review.6081/"}, {"label": "kakaku.com", "url": "https://kakaku.com/item/K0000749313/spec/"}, {"label": "densenaudio.ru", "url": "http://densenaudio.ru/products/b350.php"}]
+image: {"src": "../../assets/photos/fade-densen-b-350.webp", "alt": "Three brushed-silver Densen chassis on gloss black: two with vented lids flank a third carrying a large black control knob.", "fit": "cover", "tone": "graphite", "credit": "cuong.audio"}
+thumb: {"src": "../../assets/photos/fade-densen-b-350.webp", "alt": "Three brushed-silver Densen chassis on gloss black: two with vented lids flank a third carrying a large black control knob.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -39,7 +39,7 @@ The fullest published particulars belong to the B-350+, and an owner of the orig
 
 Much of this answers a problem the doctrine creates. Without a global loop, a circuit has less means of rejecting disturbances on its supply rails, so a generous and stable supply matters. Nor can it lean on correction to tidy the behaviour of its parts, which puts more of the burden on the choice of each resistor and capacitor. Densen says the aim is sound that is transparent, dynamic and synchronised. The last word is the unusual one, and it suggests notes that start and stop together across the band, a bass string and its overtones arriving as one event. Whether the amplifier achieves this is a matter for ears and instruments, and here the two have not always agreed.
 
-![The vented top panels and brushed aluminium of the B-350, marked by a small central logo and a single indicator dot on the front.](../../assets/photos/fade-densen-b-350-2.webp)
+![The vented top panels and brushed aluminium of the B-350, marked by a small central logo and a single indicator dot on the front.](../../assets/photos/fade-densen-b-350-rack.webp)
 
 *The vented top panels and brushed aluminium of the B-350, marked by a small central logo and a single indicator dot on the front. Photo: hifiguru.com.au.*
 
@@ -73,17 +73,17 @@ The same thread supplies the most interesting evidence on the other side. A Dens
 
 Around the circuit there gathered a set of observances. Densen asks for 100 hours of use before any of its products performs fully. It recommends applying DeMagic at least once a week to diminish magnetic distortion. A Norwegian forum thread on marketing language quotes the weekly instruction together with another: to find the correct orientation of the mains plug, one should feel for a shiver in the fingertips. A diyaudio poster reports separately that Densen has its own name for distortion, the "Airguitar factor." A company that asks its customers to consult their fingertips has made clear which court it expects to be judged in.
 
-![A later version of the model, the vent slots set along both sides of its brushed aluminium lid, with a small logo at the centre.](../../assets/photos/fade-densen-b-350-3.webp)
+![The B-350 from above, the vent slots set along both sides of its brushed aluminium lid, with a small logo at the centre.](../../assets/photos/fade-densen-b-350-top.webp)
 
-*A later version of the model, the vent slots set along both sides of its brushed aluminium lid, with a small logo at the centre. Photo: 2ndhandhifi.co.uk.*
+*The B-350 from above, the vent slots set along both sides of its brushed aluminium lid, with a small logo at the centre. Photo: 2ndhandhifi.co.uk.*
 
 ## Where Three Boxes Do More
 
-The owners' evidence usually concerns a preamplifier and two monoblocks, and it is more concrete than the quarrel over principle. An owner writing as ricred1 used the B-350s with a Densen B-250, a Rega Apollo serving as transport and an Audio Research DAC7. He reported very good results with Wilson Sophia II loudspeakers and called the amplifiers fantastic with the Sophia 3. He also found the sound more natural after upgrading the AC cords, an observation that belongs to his system and his ears.
+The owners' evidence usually concerns a preamplifier and two monoblocks, and it is more concrete than the quarrel over principle. One American owner used the B-350s with a Densen B-250, a Rega Apollo serving as transport and an Audio Research DAC7. He reported very good results with Wilson Sophia II loudspeakers and called the amplifiers fantastic with the Sophia 3. He also found the sound more natural after upgrading the AC cords, an observation that belongs to his system and his ears.
 
 In Norway, a forum member running the B-350 with the B-250 and Densen's B400XS CD player reported very good sound and thought some reviewers had undervalued the amplifier. Another enthusiast placed a leading Densen system, with the B400XS, the B-250 and either the B-330 or the B-350 monoblocks, in the company of Naim equipment up to the CDS 555, Nac 552 and Nap 500, at around what he called the 10k mark. Those are the names Naim owners save up for. It is a bold ranking, and it rests on one listener's judgement.
 
-The more instructive report is the one with a limit in it. With Wilson Sashas in a room measuring 20 by 26 feet, ricred1 found that the B-350s drove them fairly well. The bass was tight and quick, a description that implies notes stopping when the player stops them, without a trailing bloom to blur the next. One may reasonably connect that with parallel output devices and a supply able to meet sudden demands for current. Yet the amplifiers struggled a little with the Sashas in a way they had not with the Sophia 3s. That is the practical edge of the promise to master difficult loads. It comes from an owner who liked these amplifiers, which gives it more weight than a hostile remark would carry.
+The more instructive report is the one with a limit in it. With Wilson Sashas in a room measuring 20 by 26 feet, the same owner found that the B-350s drove them fairly well. The bass was tight and quick, a description that implies notes stopping when the player stops them, without a trailing bloom to blur the next. One may reasonably connect that with parallel output devices and a supply able to meet sudden demands for current. Yet the amplifiers struggled a little with the Sashas in a way they had not with the Sophia 3s. That is the practical edge of the promise to master difficult loads. It comes from an owner who liked these amplifiers, which gives it more weight than a hostile remark would carry.
 
 It also suggests how to approach a used pair. The loudspeaker matters more here than the doctrine. With a speaker and room of moderate demand, where the amplifier can spend its evenings in the region the C4 measurements describe, the Densen case is at its strongest. With a larger speaker in a large space, listen at realistic levels before deciding, and stay long enough to learn how warm the cases become. If the speaker is a 4-ohm design, the forum complaint about heat makes that second test more than a formality. Establish, too, whether the pair on offer is the original or the Plus, since the published distortion figure and the 750 VA supply rating belong to the later model.
 

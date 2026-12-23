@@ -12,15 +12,17 @@ product: "PSI Audio AVAA C20"
 dek: "A Swiss box that swallows bass by pretending to be an open window."
 summary: "The damper in a piano is a small pad of felt resting against a string. When a key goes down, the pad lifts and the string is free to speak."
 date: "2026-04-03"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$1,999 / each, US, 2016"
+priceUsd: 1999
 type: "Active Bass Trap"
 pros: ["Small for what it does", "Calms resonances without touching the speakers"]
 cons: ["Several units may be needed", "Bass sounded thinned to two listeners"]
 pull: "Picture a small open hatch in a corner, operating at frequencies where a few centimetres of foam would barely register."
-sources: [{"label": "Naim Audio Community: the listening room reality", "url": "https://community.naimaudio.com/t/the-listening-room-reality/5761/2323?page=113"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=193042&sid=143366bd3d58808b80985d5bc474ccc1#p193042"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/psi-audio-avaa-c20-experience.45126/page-4"}, {"label": "What's Best Forum: psi audio avaa c20 active bass absorber", "url": "https://www.whatsbestforum.com/threads/psi-audio-avaa-c20-active-bass-absorber.26122/page-2#post-539393"}, {"label": "vintageking.com: psi avaa c20 graphite black", "url": "https://vintageking.com/products/psi-avaa-c20-graphite-black"}, {"label": "kmraudio.com: psi audio avaa c20 active bass trap graphite black", "url": "https://kmraudio.com/products/psi-audio-avaa-c20-active-bass-trap-graphite-black?_pos=82&_sid=4c32fc3b4&_ss=r"}]
-image: {"src": "../../assets/photos/fade-psi-audio-avaa-c20-1.webp", "alt": "A plain black face: rounded top and bottom edges, a perforated grille, a raised vertical centre panel and a small badge at upper left.", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
-thumb: {"src": "../../assets/photos/fade-psi-audio-avaa-c20-1.webp", "alt": "A plain black face: rounded top and bottom edges, a perforated grille, a raised vertical centre panel and a small badge at upper left.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Naim Audio Community: the listening room reality", "url": "https://community.naimaudio.com/t/the-listening-room-reality/5761/2323?page=113"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=193042#p193042"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/psi-audio-avaa-c20-experience.45126/page-4"}, {"label": "What's Best Forum: psi audio avaa c20 active bass absorber", "url": "https://www.whatsbestforum.com/threads/psi-audio-avaa-c20-active-bass-absorber.26122/page-2#post-539393"}, {"label": "vintageking.com: psi avaa c20 graphite black", "url": "https://vintageking.com/products/psi-avaa-c20-graphite-black"}, {"label": "kmraudio.com: psi audio avaa c20 active bass trap graphite black", "url": "https://kmraudio.com/products/psi-audio-avaa-c20-active-bass-trap-graphite-black"}, {"label": "Stereophile: PSI Audio AVAA C20 electronic bass trap", "url": "https://www.stereophile.com/content/psi-audio-avaa-c20-electronic-bass-trap"}, {"label": "Sound on Sound: PSI Audio AVAA C20", "url": "https://www.soundonsound.com/reviews/psi-audio-avaa-c20"}]
+image: {"src": "../../assets/photos/cut-psi-audio-avaa-c20.webp", "alt": "A plain black face: rounded top and bottom edges, a perforated grille, a raised vertical centre panel and a small badge at upper left.", "fit": "contain", "tone": "studio", "credit": "vintageking.com"}
+thumb: {"src": "../../assets/photos/cut-psi-audio-avaa-c20.webp", "alt": "A plain black face: rounded top and bottom edges, a perforated grille, a raised vertical centre panel and a small badge at upper left.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -54,7 +56,7 @@ The larger claim is that the unit's absorption can be comparable to that of a pa
 
 The space argument is the C20's strongest. Passive treatment that works deep in the bass tends to be large and conspicuous. A cabinet of this size can be moved, tried elsewhere and taken along to the next house. One owner went further and made four of them vanish from view, setting them into corner alcoves behind fabric-covered frames held by magnets. The frames come off for access, and a switch beside the light switch turns the units on and off. The room's correction is operated like a lamp.
 
-![The working side: power switch, mains voltage selector, fuse label, warning stickers and a label for the remote control cover.](../../assets/photos/fade-psi-audio-avaa-c20-2.webp)
+![The working side: power switch, mains voltage selector, fuse label, warning stickers and a label for the remote control cover.](../../assets/photos/cut-psi-audio-avaa-c20-rear.webp)
 
 *The working side: power switch, mains voltage selector, fuse label, warning stickers and a label for the remote control cover. Photo: vintageking.com.*
 
@@ -92,7 +94,7 @@ That division of labour recurs. Owners pair the C20 with Acourate or ARC and des
 
 Two units can help and still leave an owner wanting more absorption at the problem frequencies. Four appear in several domestic installations. Confronted with a large horn and subwoofer system exciting a small room, one sceptic questioned whether even twenty would be enough. The number was pointed, but the principle holds: absorption has a capacity, and a system can overwhelm it.
 
-Cost is the plainest objection, and the most frequent. The figure to weigh is the total for two or four units, plus whatever treatment the room will still require. In principle the C20 has something in common with a double bass array, another way of stopping low frequencies from coming back. It asks for much less construction, though it may not finish the job.
+Cost is the plainest objection, and the most frequent. *Stereophile* gave the price as $1,999 each in 2016, and *Sound on Sound* £1,987.20 in the same year. The figure to weigh is the total for two or four units, plus whatever treatment the room will still require. In principle the C20 has something in common with a double bass array, another way of stopping low frequencies from coming back. It asks for much less construction, though it may not finish the job.
 
 Bulk, in the literal sense, still does a great deal. One owner reached an almost flat response across the whole spectrum without DSP, using four C20s alongside extensive Caruso ISO-Bond absorption 50 to 52 cm thick. The result belongs to the combination, and half a metre of porous material is no accessory. Another owner was direct on the matter: most of the low-frequency control in his room came from passive absorbers. Broad porous treatment also goes on working above 150 Hz, where the C20's remit ends.
 

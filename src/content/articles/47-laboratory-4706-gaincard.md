@@ -12,17 +12,17 @@ product: "47 Laboratory 4706 Gaincard"
 dek: "A tiny Japanese amplifier with nine parts, too light to hold its own cables."
 summary: "The amplifier weighs 1.8 pounds, and a stiff cable can pull it off the rack. When 47 Laboratory's 4706 Gaincard came up for review in September 1999, the high end was inclined to judge an amplifier's seriousness by its mass and by how much had been packed inside."
 date: "2026-03-28"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 10
-price: "$3,300"
+price: "$3,300 / with one Humpty, US, 1999"
 priceUsd: 3300
 type: "Stereo Power Amplifier"
 pros: ["Judged on sound, it beats its weight", "Very short signal path"]
 cons: ["Two volume controls to set", "A power supply failed in review"]
 pull: "The critic was pricing the contents of the box, and this reviewer was pricing what came out of it."
 sources: [{"label": "Stereophile: 47 laboratory 4706 gaincard power amplifier measurements", "url": "https://www.stereophile.com/content/47-laboratory-4706-gaincard-power-amplifier-measurements"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com//magazine/equipment/0600/47labs.htm"}, {"label": "Stereo Times: the 47 laboratory 4706 gaincard s dual mono integrated amplifier", "url": "https://stereotimes.com/post/the-47-laboratory-4706-gaincard-s-dual-mono-integrated-amplifier/"}, {"label": "Audiogon: solid state 47 laboratory 4706 gaincard 2017 03 13 amplifiers 71000", "url": "https://www.audiogon.com/listings/solid-state-47-laboratory-4706-gaincard-2017-03-13-amplifiers-71000"}, {"label": "diyAudio: fs 47 laboratory 4706 gaincard 25w 220v", "url": "https://www.diyaudio.com/community/threads/fs-47-laboratory-4706-gaincard-25w-220v.363245/#post-6417178"}, {"label": "Hifisentralen (Norway): gaincard forsterkere ala clones audio 47labs hva er greia", "url": "https://www.hifisentralen.no/forumet/threads/gaincard-forsterkere-ala-clones-audio-47labs-hva-er-greia.71234/?mode=threaded"}, {"label": "AudioKarma: does the absolute sound do bad reviews", "url": "https://audiokarma.org/forums/threads/does-the-absolute-sound-do-bad-reviews.343921/page-6#post-4314663"}, {"label": "World Radio History: magazine archive: Stereophile 2001 12 IDX 111", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Stereophile-IDX/IDX/00s/Stereophile-2001-12-IDX-111.pdf"}, {"label": "usaudiomart.com: 47 labs gaincard 4706 25w integrated amplifier with power humpty 4700 100v with", "url": "https://www.usaudiomart.com/details/650362342-47-labs-gaincard-4706-25w-integrated-amplifier-with-power-humpty-4700-100v-with-new-step-down-transf/?utm_source=featured_ad&utm_medium=web&utm_content=browse&utm_campaign=browse-featured-ad-click&utm_term=650362342"}]
-image: {"src": "../../assets/photos/fade-47-laboratory-4706-gaincard-2.webp", "alt": "The front panel: two knurled gain knobs, two small toggle switches and the maker's name in white on black brushed aluminium.", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-47-laboratory-4706-gaincard-2.webp", "alt": "The front panel: two knurled gain knobs, two small toggle switches and the maker's name in white on black brushed aluminium.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-47-laboratory-4706-gaincard.webp", "alt": "The front panel: two knurled gain knobs, two small toggle switches and the maker's name in white on black brushed aluminium.", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/fade-47-laboratory-4706-gaincard.webp", "alt": "The front panel: two knurled gain knobs, two small toggle switches and the maker's name in white on black brushed aluminium.", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -67,13 +67,9 @@ For an amplifier laid out as two monaural modules, -36dB is a modest figure. The
 The power figures, for the standard supply, tell a related story.
 
 | Condition | 8 ohms | 4 ohms |
-
 |---|---|---|
-
 | Rated | 25Wpc (14dBW) | 34Wpc (12.3dBW) |
-
 | Continuous, both channels, 1% THD | 22Wpc | 27.5Wpc |
-
 | Low-duty-cycle 1kHz toneburst | 26.5W | 38.7W |
 
 Compare the second and third rows. Short bursts get more than continuous tone does, most visibly into 4 ohms, which is how a supply behaves when it sags under sustained demand. A drum stroke may find power that a held organ chord cannot.
@@ -96,7 +92,7 @@ Input impedance is specified at 22k ohms. Measured, it moves with the control, f
 
 A source of average output voltage suits these steps better than a hot one. 47 Lab's own Progression DAC was an easier match than the Audio Note DAC One 1x Signature, whose high output left less usable travel on the dial. The intended system is a single source, wired straight in. Used to compare players, the Linn Ikemi among them, the Gaincard made differences in spatial presentation and tonal character easy to hear, and earned a reputation as a reviewer's tool. With so short a path and so few parts, it has little opportunity to impose a flavour of its own.
 
-![The rear panel: red and blue binding posts, silver knurled knobs, round jacks and a black cable, with little room between them.](../../assets/photos/fade-47-laboratory-4706-gaincard-1.webp)
+![The rear panel: red and blue binding posts, silver knurled knobs, round jacks and a black cable, with little room between them.](../../assets/photos/fade-47-laboratory-4706-gaincard-rear.webp)
 
 *The rear panel: red and blue binding posts, silver knurled knobs, round jacks and a black cable, with little room between them. Photo: springair.de.*
 

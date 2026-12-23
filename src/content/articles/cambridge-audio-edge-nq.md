@@ -12,17 +12,17 @@ product: "Cambridge Audio Edge NQ"
 dek: "A British network preamplifier that does everything well except networking."
 summary: "Offer the Cambridge Audio Edge NQ a 5GHz wireless network and it will not join. This is a network preamplifier that accepts Wi-Fi at 2.4GHz only, using 802.11 b, g or n."
 date: "2026-03-23"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$5,450"
+price: "$5,450 / US"
 priceUsd: 5450
 type: "Network Streamer"
 pros: ["Transparent, with very low noise", "A natural partner for the Edge W"]
 cons: ["Wi-Fi at 2.4 GHz only", "Streaming is its weak side"]
 pull: "It is an odd weakness to find ahead of a converter with so little jitter and a line stage with so little noise."
-sources: [{"label": "cambridgeaudio.com", "url": "https://www.cambridgeaudio.com/row/zh-hans/node/19466/printable/pdf/download"}, {"label": "techsupport.cambridgeaudio.com: Edge NQ Users Manual Italian", "url": "https://techsupport.cambridgeaudio.com/hc/en-us/article_attachments/360000744998/Edge_NQ_Users_Manual_-_Italian.pdf"}, {"label": "cambridgeaudio.com", "url": "https://www.cambridgeaudio.com/row/en/node/19466/printable/print"}, {"label": "Hi-Fi News: cambridge audio edge nqm streamermonoblocks lab report", "url": "https://www.hifinews.com/content/cambridge-audio-edge-nqm-streamermonoblocks-lab-report?qt-related_posts=2#qt-related_posts"}, {"label": "The Absolute Sound: cambridge audio edge nq preamplifier with network player and w power amplifier", "url": "https://www.theabsolutesound.com/articles/cambridge-audio-edge-nq-preamplifier-with-network-player-and-w-power-amplifier/"}, {"label": "diyAudio: music streamer is way too loud", "url": "https://www.diyaudio.com/community/threads/music-streamer-is-way-too-loud.434058/#post-8153690"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=15307&hilit=streamer+dac&sid=87f623bfc58791b68c23d561dfc7b207"}, {"label": "Audiogon: cambridge audio edge nq stereo network preamplifier w bt airplay 2 gray solid", "url": "https://www.audiogon.com/listings/lisbb3ja-cambridge-audio-edge-nq-stereo-network-preamplifier-w-bt-airplay-2-gray-solid-state"}, {"label": "Audiogon: cambridge audio edge electronics", "url": "https://forum.audiogon.com/discussions/cambridge-audio-edge-electronics?highlight=edge%2Belectronics"}, {"label": "cambridge-audio.ru:443: CambridgeAudio Catalog 2022 RUS A4", "url": "https://cambridge-audio.ru:443/sites/default/files/pdf/CambridgeAudio_Catalog_2022_%28RUS%29_A4.pdf"}, {"label": "richersounds.com: cambridge audio edge nq", "url": "https://www.richersounds.com/cambridge-audio-edge-nq/"}]
-image: {"src": "../../assets/photos/fade-cambridge-audio-edge-nq-1.webp", "alt": "The Edge NQ in grey metal: standby light and headphone socket at left, colour display at centre, silver rotary control at right", "fit": "cover", "tone": "graphite", "credit": "Cambridge Audio"}
-thumb: {"src": "../../assets/photos/fade-cambridge-audio-edge-nq-1.webp", "alt": "The Edge NQ in grey metal: standby light and headphone socket at left, colour display at centre, silver rotary control at right", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "cambridgeaudio.com", "url": "https://www.cambridgeaudio.com/row/zh-hans/node/19466/printable/pdf/download"}, {"label": "techsupport.cambridgeaudio.com: Edge NQ Users Manual Italian", "url": "https://techsupport.cambridgeaudio.com/hc/en-us/article_attachments/360000744998/Edge_NQ_Users_Manual_-_Italian.pdf"}, {"label": "cambridgeaudio.com", "url": "https://www.cambridgeaudio.com/row/en/node/19466/printable/print"}, {"label": "Hi-Fi News: cambridge audio edge nqm streamermonoblocks lab report", "url": "https://www.hifinews.com/content/cambridge-audio-edge-nqm-streamermonoblocks-lab-report#qt-related_posts"}, {"label": "The Absolute Sound: cambridge audio edge nq preamplifier with network player and w power amplifier", "url": "https://www.theabsolutesound.com/articles/cambridge-audio-edge-nq-preamplifier-with-network-player-and-w-power-amplifier/"}, {"label": "diyAudio: music streamer is way too loud", "url": "https://www.diyaudio.com/community/threads/music-streamer-is-way-too-loud.434058/#post-8153690"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=15307"}, {"label": "Audiogon: cambridge audio edge nq stereo network preamplifier w bt airplay 2 gray solid", "url": "https://www.audiogon.com/listings/lisbb3ja-cambridge-audio-edge-nq-stereo-network-preamplifier-w-bt-airplay-2-gray-solid-state"}, {"label": "Audiogon: cambridge audio edge electronics", "url": "https://forum.audiogon.com/discussions/cambridge-audio-edge-electronics"}, {"label": "cambridge-audio.ru:443: CambridgeAudio Catalog 2022 RUS A4", "url": "https://cambridge-audio.ru:443/sites/default/files/pdf/CambridgeAudio_Catalog_2022_%28RUS%29_A4.pdf"}, {"label": "richersounds.com: cambridge audio edge nq", "url": "https://www.richersounds.com/cambridge-audio-edge-nq/"}, {"label": "Hi-Fi News: Cambridge Audio Edge NQ/M", "url": "https://www.hifinews.com/content/cambridge-audio-edge-nqm-streamermonoblocks"}]
+image: {"src": "../../assets/photos/cut-cambridge-audio-edge-nq.webp", "alt": "The Edge NQ in grey metal: standby light and headphone socket at left, colour display at centre, silver rotary control at right", "fit": "contain", "tone": "studio", "credit": "Cambridge Audio"}
+thumb: {"src": "../../assets/photos/cut-cambridge-audio-edge-nq.webp", "alt": "The Edge NQ in grey metal: standby light and headphone socket at left, colour display at centre, silver rotary control at right", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -40,7 +40,7 @@ That big one is where the design effort shows most. A dual-concentric knob handl
 
 The size is given as 120 x 460 x 405mm and the weight as 10.2kg, figures that appear on Cambridge's official pages and are repeated in review. One official PDF disagrees, listing a height of 150mm and a weight of 24.4kg. The first set is the better corroborated, but anyone building a shelf to a tight tolerance should measure the box. A company that mills a knob in 31 pieces might tidy its paperwork.
 
-![Silver brushed metal, a flat top panel and the model name on the central display](../../assets/photos/fade-cambridge-audio-edge-nq-2.webp)
+![Silver brushed metal, a flat top panel and the model name on the central display](../../assets/photos/cut-cambridge-audio-edge-nq-angle.webp)
 
 *Silver brushed metal, a flat top panel and the model name on the central display. Photo: Cambridge Audio.*
 
@@ -60,10 +60,6 @@ The Absolute Sound's reviewer fed the NQ from a Baetis server running JRiver, by
 
 His praise carried a condition. Partnered with the Edge W, he wrote, the NQ is transparent enough that lesser sources have nowhere to hide. A highly revealing loudspeaker such as the Magico V2 will expose their limits, and he suggested something like the Dynaudio Contour 30 as a more forgiving match. The measurements make this easy to believe: a preamplifier that contributes so little noise and distortion cannot mask what arrives at its input. Listeners who would rather avoid the loudspeaker question have a headphone output, recommended for loads from 8 to 600 ohms.
 
-![Silver brushed fascia above a black base, with the small screen at centre and the large control to its right](../../assets/photos/fade-cambridge-audio-edge-nq-3.webp)
-
-*Silver brushed fascia above a black base, with the small screen at centre and the large control to its right. Photo: hawthornestereo.com.*
-
 ## The Part Owners Go Around
 
 StreamMagic, Cambridge's in-house streaming hardware and software, has a broad brief. The company describes a faster chipset that handles 24-bit/192kHz and DSD128 over Wi-Fi. Chromecast, AirPlay and Qobuz casting are supported, along with Bluetooth 4.1 with aptX HD and playback from a USB drive. Coaxial S/PDIF runs to 192kHz, TOSLINK to 96kHz, and HDMI ARC takes care of a television. As a list of ways to get music in, it is generous.
@@ -82,7 +78,7 @@ The NQ makes most sense with its intended amplifiers alongside it. Edge Link soc
 
 Outside that arrangement, gain needs some thought. One user placed a World Audio Pre III, a cathode-follower preamplifier, after the NQ and found the result too loud. Other forum members put this down to gain structure, and one observed that the NQ is meant to connect directly to the Edge W, making a second preamplifier a user error. With 9.2dB of gain already in hand and a large maximum output, the point is hard to dispute. Those determined to add another volume stage should start with the fixed line-out.
 
-On price, The Absolute Sound's reviewer compared the NQ and W pairing, at $9,000, favourably with the Edge A integrated and called it sonically unique near its cost. The $4,000 Edge W he described as an "unqualified gift". Among combination units, one Audiogon dealer's pick was the NQ, quoted at $5,450, with the Aurender A15 at $8,400 as the next suggestion. These sums come from different sources and do not quite add up, so treat them as indications and ask for a current quotation.
+On price, The Absolute Sound's reviewer compared the NQ and W pairing, at $9,000, favourably with the Edge A integrated and called it sonically unique near its cost. The $4,000 Edge W he described as an "unqualified gift". Among combination units, one Audiogon dealer's pick was the NQ, quoted at $5,450, with the Aurender A15 at $8,400 as the next suggestion. These sums come from different sources and do not quite add up, so treat them as indications and ask for a current quotation. *Hi-Fi News* gave the British price as £4,499.
 
 One question the reviewer left open. Is the streaming card a weaker piece of design than the circuitry around it, or is noise arriving from the network and being passed along? The answer decides where the money goes. If the card is at fault, the cure is an external source into USB or S/PDIF, and a buyer should budget for it from the start. If the network is to blame, attention shifts to the router, the cabling and the route between them, and a different house might give a different result. Cambridge's cautions about extenders and powerline adapters show that it regards the network as something that can go wrong. They do not show that it explains what he heard.
 

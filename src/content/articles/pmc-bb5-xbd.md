@@ -12,15 +12,17 @@ product: "PMC BB5 XBD"
 dek: "A two-metre studio monitor that still needs a small one beside it."
 summary: "Two black monitors, each more than two metres tall and weighing 136 kg, stand at the far side of a mixing console. Within reach of the engineer is another pair, small enough to overlook."
 date: "2026-03-23"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$199,999 / pair, active SE, US"
+priceUsd: 199999
 type: "Floorstanding Speaker"
 pros: ["Deep, fast, uncompressed bass", "Tells the truth about a mix"]
 cons: ["Very unforgiving", "Enormous"]
 pull: "An unforgiving witness still benefits from a second witness."
-sources: [{"label": "pmc-speakers.com: a history of pmc", "url": "https://pmc-speakers.com/a-history-of-pmc/"}, {"label": "pmc-speakers.com: pmc marks closure legendary bbc maida vale studios", "url": "https://pmc-speakers.com/news/pmc-marks-closure-legendary-bbc-maida-vale-studios/"}, {"label": "pmc-speakers.com: 20 years pmc loudspeaker inspiration", "url": "https://pmc-speakers.com/news/20-years-pmc-loudspeaker-inspiration/"}, {"label": "pro-light-news.pro-music-news.com", "url": "http://www.pro-light-news.pro-music-news.com/html/10/e80922pm.htm"}, {"label": "soundstore.pro: polochnaya akustika pmc bb5 se walnut", "url": "https://soundstore.pro/product/polochnaya-akustika-pmc-bb5-se-walnut/?add-to-cart=14324"}]
-image: {"src": "../../assets/photos/fade-pmc-bb5-xbd-1.webp", "alt": "Two tall black monitors flanking a mixing console, the working position for which the design was conceived.", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
-thumb: {"src": "../../assets/photos/fade-pmc-bb5-xbd-1.webp", "alt": "Two tall black monitors flanking a mixing console, the working position for which the design was conceived.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "pmc-speakers.com: a history of pmc", "url": "https://pmc-speakers.com/a-history-of-pmc/"}, {"label": "pmc-speakers.com: pmc marks closure legendary bbc maida vale studios", "url": "https://pmc-speakers.com/news/pmc-marks-closure-legendary-bbc-maida-vale-studios/"}, {"label": "pmc-speakers.com: 20 years pmc loudspeaker inspiration", "url": "https://pmc-speakers.com/news/20-years-pmc-loudspeaker-inspiration/"}, {"label": "pro-light-news.pro-music-news.com", "url": "http://www.pro-light-news.pro-music-news.com/html/10/e80922pm.htm"}, {"label": "soundstore.pro: polochnaya akustika pmc bb5 se walnut", "url": "https://soundstore.pro/product/polochnaya-akustika-pmc-bb5-se-walnut/"}, {"label": "World Wide Stereo: PMC BB5XBD-A SE active", "url": "https://www.worldwidestereo.com/products/pmc-bb5xbd-a-se-active-3-way-twin-floorstanding-speakers-pair"}]
+image: {"src": "../../assets/photos/fade-pmc-bb5-xbd.webp", "alt": "Two tall black monitors flanking a mixing console, the working position for which the design was conceived.", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
+thumb: {"src": "../../assets/photos/fade-pmc-bb5-xbd.webp", "alt": "Two tall black monitors flanking a mixing console, the working position for which the design was conceived.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -56,7 +58,7 @@ One critic of the brand argues that only PMC's large professional monitors posse
 
 The bass drivers are a pair of 15-inch (380 mm) units, described in the SE literature as PMC Radials. With them work the PMC75, a 75 mm soft-dome midrange, and the PMC34, a 34 mm soft-dome high-frequency unit named in the literature for the SE and active versions.
 
-![The drive-unit array in black wood-grain: two woofers, a dome midrange and a tweeter, with PMC badges, and a console and further speakers behind.](../../assets/photos/fade-pmc-bb5-xbd-2.webp)
+![The drive-unit array in black wood-grain: two woofers, a dome midrange and a tweeter, with PMC badges, and a console and further speakers behind.](../../assets/photos/fade-pmc-bb5-xbd-side.webp)
 
 *The drive-unit array in black wood-grain: two woofers, a dome midrange and a tweeter, with PMC badges, and a console and further speakers behind. Photo: vintageking.com.*
 
@@ -82,13 +84,13 @@ The passive cabinet is listed at 1040 mm high, 432 mm wide and 790 mm deep, at 8
 
 ## Not for the Drawing Room
 
-The active SE is listed at 17 inches wide, 81.9 inches high and 31 inches deep, at 299.2 pounds, which agrees with the open-day report of BB5 XBDs over 2 metres tall and 136 kg apiece. PMC has itself remarked that not many houses can accommodate loudspeakers over 2 metres tall and over 70 kg each. It is unusual for a maker to state the obstacle so directly, and the prospective private buyer should take the company at its word.
+The active SE is listed at 17 inches wide, 81.9 inches high and 31 inches deep, at 299.2 pounds, which agrees with the open-day report of BB5 XBDs over 2 metres tall and 136 kg apiece. PMC has itself remarked that not many houses can accommodate loudspeakers over 2 metres tall and over 70 kg each. The other obstacle is money: an American dealer lists the active SE at $199,999 a pair. It is unusual for a maker to state the obstacle of size so directly, and the prospective private buyer should take the company at its word.
 
-![A later version of the model, in walnut veneer on a black reflective surface, with two black woofers and a small dome tweeter on the front.](../../assets/photos/fade-pmc-bb5-xbd-3.webp)
+![The walnut veneer finish on a black reflective surface, with two black woofers and a small dome tweeter on the front.](../../assets/photos/fade-pmc-bb5-xbd-walnut.webp)
 
-*A later version of the model, in walnut veneer on a black reflective surface, with two black woofers and a small dome tweeter on the front. Photo: playbackdistribution.com.*
+*The walnut veneer finish on a black reflective surface, with two black woofers and a small dome tweeter on the front. Photo: playbackdistribution.com.*
 
-The walnut veneer of the later version pictured here may sit more easily among furniture, but it does nothing to shorten the wavelengths or raise the ceiling. This is the wrong loudspeaker for anyone whose listening room is a shared domestic space of ordinary proportions, with no position for a cabinet 31 inches deep and no wall into which it could properly be built. It is wrong, too, for anyone who has not yet considered the floor, the doorways and the staircase against the weight.
+The walnut veneer pictured here may sit more easily among furniture, but it does nothing to shorten the wavelengths or raise the ceiling. This is the wrong loudspeaker for anyone whose listening room is a shared domestic space of ordinary proportions, with no position for a cabinet 31 inches deep and no wall into which it could properly be built. It is wrong, too, for anyone who has not yet considered the floor, the doorways and the staircase against the weight.
 
 There is also the matter of temperament. The unforgiving character that serves a mastering engineer is a condition of work. At home, where one may want a thin early pressing or a hard-edged remaster to remain enjoyable, it can be a poor bargain. An engineer who hears a harsh vocal can do something about it. The rest of us can only turn it down.
 

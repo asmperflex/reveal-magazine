@@ -12,17 +12,17 @@ product: "Stromtank S 5000"
 dek: "A 125-kilogram battery that takes the hi-fi off the mains, most of the time."
 summary: "There are cheaper ways to fall out with the electricity company than buying 125 kilograms of battery. Few are as thorough."
 date: "2026-03-24"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$31,000"
+price: "$31,000 / US"
 priceUsd: 31000
 type: "Power Conditioner"
 pros: ["Hours of clean power", "Loved by one Taiko owner"]
 cons: ["Less useful where the mains are good", "Charging cable still matters"]
 pull: "Move the same tank to a quiet road with a good supply and it might have much less to put right, while weighing exactly as much."
-sources: [{"label": "stromtank.com", "url": "https://stromtank.com/s5000-HighPower"}, {"label": "stromtank.com", "url": "https://stromtank.com/"}, {"label": "Enjoy the Music: Stromtank S5000 HP", "url": "https://enjoythemusic.com/CES_2017/Press_Center/Stromtank_S5000_HP.htm"}, {"label": "Stereophile: stromtank s 1000 computer controlled battery power source", "url": "https://stereophile.com/content/stromtank-s-1000-computer-controlled-battery-power-source?qt-related_posts=0"}, {"label": "Stereophile: arts friday munich part one", "url": "https://www.stereophile.com/content/arts-friday-munich-part-one?qt-related_posts=0"}, {"label": "Naim Audio Community: power cables and supplies", "url": "https://community.naimaudio.com/t/power-cables-and-supplies/13800/97"}, {"label": "Audiogon: my long list of amplifiers and my personal review of each", "url": "https://forum.audiogon.com/discussions/my-long-list-of-amplifiers-and-my-personal-review-of-each?lastpage=true&page=402"}, {"label": "Naim Audio Community: power cables and supplies", "url": "https://community.naimaudio.com/t/power-cables-and-supplies/13800/95"}, {"label": "What's Best Forum: stromtank battery supply sine wave converter", "url": "https://www.whatsbestforum.com/threads/stromtank-battery-supply-sine-wave-converter.21795/page-9#post-830316"}, {"label": "stromtank.us: s 5000 highpower mk ii", "url": "https://stromtank.us/products/s-5000-highpower-mk-ii"}, {"label": "stella-inc.com", "url": "https://stella-inc.com/stromtank/page/s5000HP.html"}]
-image: {"src": "../../assets/photos/fade-stromtank-s-5000-1.webp", "alt": "A later version of the S 5000 in dark grey facets, with HIGH POWER running vertically, a green-backlit analogue meter and one small red lamp keeping its own counsel.", "fit": "cover", "tone": "graphite", "credit": "stromtank.us"}
-thumb: {"src": "../../assets/photos/fade-stromtank-s-5000-1.webp", "alt": "A later version of the S 5000 in dark grey facets, with HIGH POWER running vertically, a green-backlit analogue meter and one small red lamp keeping its own counsel.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "stromtank.com", "url": "https://stromtank.com/s5000-HighPower"}, {"label": "stromtank.com", "url": "https://stromtank.com/"}, {"label": "Enjoy the Music: Stromtank S5000 HP", "url": "https://enjoythemusic.com/CES_2017/Press_Center/Stromtank_S5000_HP.htm"}, {"label": "Stereophile: stromtank s 1000 computer controlled battery power source", "url": "https://stereophile.com/content/stromtank-s-1000-computer-controlled-battery-power-source"}, {"label": "Stereophile: arts friday munich part one", "url": "https://www.stereophile.com/content/arts-friday-munich-part-one"}, {"label": "Naim Audio Community: power cables and supplies", "url": "https://community.naimaudio.com/t/power-cables-and-supplies/13800/97"}, {"label": "Audiogon: my long list of amplifiers and my personal review of each", "url": "https://forum.audiogon.com/discussions/my-long-list-of-amplifiers-and-my-personal-review-of-each?lastpage=true&page=402"}, {"label": "Naim Audio Community: power cables and supplies", "url": "https://community.naimaudio.com/t/power-cables-and-supplies/13800/95"}, {"label": "What's Best Forum: stromtank battery supply sine wave converter", "url": "https://www.whatsbestforum.com/threads/stromtank-battery-supply-sine-wave-converter.21795/page-9#post-830316"}, {"label": "stromtank.us: s 5000 highpower mk ii", "url": "https://stromtank.us/products/s-5000-highpower-mk-ii"}, {"label": "stella-inc.com", "url": "https://stella-inc.com/stromtank/page/s5000HP.html"}]
+image: {"src": "../../assets/photos/fade-stromtank-s-5000.webp", "alt": "The S 5000 in dark grey facets, with HIGH POWER running vertically, a green-backlit analogue meter and one small red lamp keeping its own counsel.", "fit": "cover", "tone": "graphite", "credit": "stromtank.us"}
+thumb: {"src": "../../assets/photos/fade-stromtank-s-5000.webp", "alt": "The S 5000 in dark grey facets, with HIGH POWER running vertically, a green-backlit analogue meter and one small red lamp keeping its own counsel.", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -62,15 +62,11 @@ First, the earth. One owner insists that grounding the tank through its rear gro
 
 Second, the charging cord. One listener reports that the batteries sound different depending on which power cord is used to charge them. On paper this is awkward, since the array is meant to stand between the grid and everything else. It may point to imperfect isolation during charging, or to something in the way the comparison was made. The prudent response is to try it at home with cords you already own before spending anything on the answer.
 
-![Another later version, this one in gloss black and lettered PRO POWER: a round green gauge above four dark feet, looking thoroughly unbothered by questions about its charging cord.](../../assets/photos/fade-stromtank-s-5000-2.webp)
-
-*Another later version, this one in gloss black and lettered PRO POWER: a round green gauge above four dark feet, looking thoroughly unbothered by questions about its charging cord. Photo: stromtank.us.*
-
 Third, the sockets. The newer version is said by one observer to have lower-quality AC connection points than the first. Since the receptacle is the last thing the regenerated sine wave meets before your own cables, it is a reasonable item to inspect on any particular sample.
 
 The dissenters deserve a proper hearing. A user of the original S 5000 reported that it never delivered full off-grid sound in his system, and that it sounded better connected to the grid, which is rather like buying a lifeboat and preferring it moored. His was the earlier, lower-rated model, and the distinction matters, though it does not dispose of the complaint. Another listener found the Stromtank "a little bit plastic and lacking lucidity and dynamic presentation of a good AC line." That is a specific charge: a surface sheen laid over instrumental tone, and loud passages that swell less freely than they should. His last three words matter most. The benchmark was a good AC line, and against one of those the case for storing and remaking electricity has to be won on merit.
 
-A listener known online as romaz reportedly tested a Stromtank and did not care for it. Emile of Taiko Audio is said to have preferred a different solution. On the other side of the ledger, a Taiko and Orpheus user is reported to love his S 5000. People with serious systems and attentive ears have arrived at opposite conclusions, and it would be surprising if their walls, amplifiers and earthing arrangements had all been the same.
+One well-regarded listener reportedly tested a Stromtank and did not care for it. Emile of Taiko Audio is said to have preferred a different solution. On the other side of the ledger, a Taiko and Orpheus user is reported to love his S 5000. People with serious systems and attentive ears have arrived at opposite conclusions, and it would be surprising if their walls, amplifiers and earthing arrangements had all been the same.
 
 ## Family and neighbours
 
@@ -84,9 +80,9 @@ At the other end of the budget, there is lively argument about whether a do-it-y
 
 Price is its own small adventure. Figures of around $28,000, $31,000 and $50,250 have all been cited, varying with source and date, and European pricing sits at around €40,000. Ask what the quoted sum includes. Ask, too, what a replacement set of batteries will cost and how long the first is expected to last, because an amplifier may grow old gracefully but a battery keeps count.
 
-![A later PRO POWER version in gloss black, its round analogue meter lit blue: a calm face for a machine that owners still argue about.](../../assets/photos/fade-stromtank-s-5000-3.webp)
+![Not the S 5000 but its smaller relative, the S 4000 ProPower, in gloss black with its round meter lit blue: a calm face for a family that owners still argue about.](../../assets/photos/fade-stromtank-s-4000.webp)
 
-*A later PRO POWER version in gloss black, its round analogue meter lit blue: a calm face for a machine that owners still argue about. Photo: stromtank.us.*
+*Not the S 5000 but its smaller relative, the S 4000 ProPower, in gloss black with its round meter lit blue: a calm face for a family that owners still argue about. Photo: stromtank.us.*
 
 Delivery merits a thought as well. The official weight is 125 kg; the Japanese distributor says 130 kg and gives dimensions of 480 × 580 × 590 mm. The crate comes to around 350 lb. One owner hired three movers. Stairs should be discussed with them beforehand.
 

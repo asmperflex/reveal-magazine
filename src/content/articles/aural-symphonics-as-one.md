@@ -12,17 +12,17 @@ product: "Aural Symphonics AS-One"
 dek: "An American interconnect that did away with its shield in 1986."
 summary: "Most cable makers add things. At the Summer CES in Chicago in 1986, Aural Symphonics introduced itself with an interconnect that had left something out: the shield, the one layer most engineers would have kept."
 date: "2026-03-21"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$1,315 / 3 metre pair"
+price: "$1,315 / 3 m pair"
 priceUsd: 1315
 type: "Interconnect Cable"
 pros: ["Relaxed, warm and expansive", "Kind to bright systems"]
 cons: ["A cable with a character", "The maker's answers did not satisfy one owner"]
 pull: "Warmth is a character, and a cable with a character is, in some sense, doing something."
-sources: [{"label": "Positive Feedback: aural symphonics", "url": "https://www.positive-feedback.com/Issue67/aural_symphonics.htm"}, {"label": "Audiogon: aural symphonics as one interconnect cables rca 3 meters interconnects", "url": "https://www.audiogon.com/listings/lisb0f09-aural-symphonics-as-one-interconnect-cables-rca-3-meters-interconnects"}, {"label": "What's Best Forum: emm labs da2 v2 upgrade", "url": "https://www.whatsbestforum.com/threads/emm-labs-da2-v2-upgrade.24486/page-31#post-803693"}, {"label": "Audiogon: best magneplanars ever", "url": "https://forum.audiogon.com/discussions/best-magneplanars-ever?sort_order=desc"}, {"label": "Audiogon: aural symphonics as one v6i analog interconnect cable 3 feet 1 meter pair", "url": "https://www.audiogon.com/listings/lisa4g7j-aural-symphonics-as-one-v6i-analog-interconnect-cable-3-feet-1-meter-pair-interconnects"}, {"label": "skyfiaudio.com: aural symphonic as one generation 5 rca cable pair 1m", "url": "https://skyfiaudio.com/products/aural-symphonic-as-one-generation-5-rca-cable-pair-1m"}, {"label": "Audio Asylum", "url": "https://db.audioasylum.com/mhtml/m.html?forum=cables&n=167349&highlight=St-70+power+transformer&search_url=%2Fcgi%2Fsearch.mpl%3Fforum%3DALL%26searchtext%3DSt-70%2Bpower%2Btransformer"}]
-image: {"src": "../../assets/photos/fade-aural-symphonics-as-one-1.webp", "alt": "Two AS-One RCA interconnects in black braided sleeves, their gold plugs ringed in yellow and blue, with grounding wires visible against grey carpet", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
-thumb: {"src": "../../assets/photos/fade-aural-symphonics-as-one-1.webp", "alt": "Two AS-One RCA interconnects in black braided sleeves, their gold plugs ringed in yellow and blue, with grounding wires visible against grey carpet", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: aural symphonics", "url": "https://www.positive-feedback.com/Issue67/aural_symphonics.htm"}, {"label": "Audiogon: aural symphonics as one interconnect cables rca 3 meters interconnects", "url": "https://www.audiogon.com/listings/lisb0f09-aural-symphonics-as-one-interconnect-cables-rca-3-meters-interconnects"}, {"label": "What's Best Forum: emm labs da2 v2 upgrade", "url": "https://www.whatsbestforum.com/threads/emm-labs-da2-v2-upgrade.24486/page-31#post-803693"}, {"label": "Audiogon: best magneplanars ever", "url": "https://forum.audiogon.com/discussions/best-magneplanars-ever?sort_order=desc"}, {"label": "Audiogon: aural symphonics as one v6i analog interconnect cable 3 feet 1 meter pair", "url": "https://www.audiogon.com/listings/lisa4g7j-aural-symphonics-as-one-v6i-analog-interconnect-cable-3-feet-1-meter-pair-interconnects"}, {"label": "skyfiaudio.com: aural symphonic as one generation 5 rca cable pair 1m", "url": "https://skyfiaudio.com/products/aural-symphonic-as-one-generation-5-rca-cable-pair-1m"}, {"label": "Audio Asylum", "url": "https://db.audioasylum.com/mhtml/m.html?forum=cables&n=167349&search_url=%2Fcgi%2Fsearch.mpl%3Fforum%3DALL%26searchtext%3DSt-70%2Bpower%2Btransformer"}]
+image: {"src": "../../assets/photos/fade-aural-symphonics-as-one.webp", "alt": "Two AS-One RCA interconnects in black braided sleeves, their gold plugs ringed in yellow and blue, with grounding wires visible against grey carpet", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
+thumb: {"src": "../../assets/photos/fade-aural-symphonics-as-one.webp", "alt": "Two AS-One RCA interconnects in black braided sleeves, their gold plugs ringed in yellow and blue, with grounding wires visible against grey carpet", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -72,7 +72,7 @@ The original was largely machine-made. The Super AS-One is entirely hand-assembl
 
 The garage belongs to this lineage alongside the machine. One listener remembers hearing Tympani loudspeakers at the home of the company's owner in those early days, when AS-One cables were being assembled in the garage, and he praised how realistically the performers were placed in space. It is a single memory of a whole system in a particular house, and the large Tympani panels surely deserve much of the credit. It cannot tell us what the cable contributed. It does tell us that the thing was being listened to a few steps from where it was being made.
 
-![A later version of the AS-One: a pair in black braided sleeves with metal collars, terminated with RCA plugs at both ends](../../assets/photos/fade-aural-symphonics-as-one-2.webp)
+![A later version of the AS-One: a pair in black braided sleeves with metal collars, terminated with RCA plugs at both ends](../../assets/photos/fade-aural-symphonics-as-one-pair.webp)
 
 *A later version of the AS-One: a pair in black braided sleeves with metal collars, terminated with RCA plugs at both ends. Photo: springair.de.*
 

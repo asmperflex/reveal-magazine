@@ -12,16 +12,17 @@ product: "Jeff Rowland Model 501"
 dek: "A small, powerful Class D monoblock that can be fussy about noise."
 summary: "On paper, the Jeff Rowland Design Group Model 501 ought to be the last amplifier anyone accuses of being fussy about noise. Its input is transformer-coupled, for compatibility and to reject ground loops and electromagnetic interference."
 date: "2026-03-22"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 8
-price: "€4,698 / Germany, 2007"
+price: "$3,500 / each, US"
+priceUsd: 3500
 type: "Monoblock Power Amplifier"
 pros: ["500 watts from 17 pounds", "Beautifully rigid case"]
 cons: ["Sensitive to mains noise", "Gain is set inside, behind the warranty"]
 pull: "The 501 was built to prove that power need not cost refinement, and its owners have mostly argued about the refinement."
-sources: [{"label": "jeffrowland.com", "url": "https://jeffrowland.com/JRDG/M501.htm"}, {"label": "Hi-Fi Advice: jrdg company special model 501", "url": "https://www.hifi-advice.com/blog/jeff-rowland-power-amplifiers/jrdg-company-special-model-501/"}, {"label": "Audiogon: jeff rowland model 501 solid state", "url": "https://www.audiogon.com/listings/lis8f1dc-jeff-rowland-model-501-solid-state"}, {"label": "Audiogon: jeff rowland amp owners please help", "url": "https://forum.audiogon.com/discussions/jeff-rowland-amp-owners-please-help?sort_order=asc"}, {"label": "What's Best Forum: introduction to current rowland product lineup", "url": "https://www.whatsbestforum.com/threads/introduction-to-current-rowland-product-lineup.308/#post-84649"}, {"label": "Hifisentralen (Norway): jeff rowland", "url": "https://www.hifisentralen.no/forumet/threads/jeff-rowland.12087/page-3"}, {"label": "manualsdir.com: jeff rowland design group 501", "url": "https://www.manualsdir.com/manuals/133086/jeff-rowland-design-group-501.html?page=16"}, {"label": "manualzz.com", "url": "https://manualzz.com/manual/Jeff%2520Rowland%2520Design%2520Group/Model%2520501%2520501"}]
-image: {"src": "../../assets/photos/fade-jeff-rowland-model-501-1.webp", "alt": "Twin monoblocks on a black plinth, their brushed silver faces carrying the Jeff Rowland badge beneath black tops.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-jeff-rowland-model-501-1.webp", "alt": "Twin monoblocks on a black plinth, their brushed silver faces carrying the Jeff Rowland badge beneath black tops.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "jeffrowland.com", "url": "https://jeffrowland.com/JRDG/M501.htm"}, {"label": "Hi-Fi Advice: jrdg company special model 501", "url": "https://www.hifi-advice.com/blog/jeff-rowland-power-amplifiers/jrdg-company-special-model-501/"}, {"label": "Audiogon: jeff rowland model 501 solid state", "url": "https://www.audiogon.com/listings/lis8f1dc-jeff-rowland-model-501-solid-state"}, {"label": "Audiogon: jeff rowland amp owners please help", "url": "https://forum.audiogon.com/discussions/jeff-rowland-amp-owners-please-help?sort_order=asc"}, {"label": "What's Best Forum: introduction to current rowland product lineup", "url": "https://www.whatsbestforum.com/threads/introduction-to-current-rowland-product-lineup.308/#post-84649"}, {"label": "Hifisentralen (Norway): jeff rowland", "url": "https://www.hifisentralen.no/forumet/threads/jeff-rowland.12087/page-3"}, {"label": "manualsdir.com: jeff rowland design group 501", "url": "https://www.manualsdir.com/manuals/133086/jeff-rowland-design-group-501.html?page=16"}, {"label": "manualzz.com", "url": "https://manualzz.com/manual/Jeff%2520Rowland%2520Design%2520Group/Model%2520501%2520501"}, {"label": "Dagogo: Jeff Rowland Design Group 501 monoblock", "url": "https://www.dagogo.com/jeff-rowland-design-group-501-monoblock-amplifier-reveiw/"}]
+image: {"src": "../../assets/photos/cut-jeff-rowland-model-501.webp", "alt": "Twin monoblocks, their brushed silver faces carrying the Jeff Rowland badge beneath black tops.", "fit": "contain", "tone": "studio", "credit": "audiog.com"}
+thumb: {"src": "../../assets/photos/cut-jeff-rowland-model-501.webp", "alt": "Twin monoblocks, their brushed silver faces carrying the Jeff Rowland badge beneath black tops.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -31,7 +32,7 @@ One owner described his 501s as very sensitive to noise. The remedy he proposed 
 
 ## The Cold Block
 
-The 501 belongs to the decade in which Class D stopped being a curiosity in expensive audio and became an argument. Produced from about 2002 to 2012, and gone from the catalogue by early 2013, it was the more powerful sibling of the Model 201, with ICEpower's 500ASP conversion module in a similarly compact chassis. In Germany in 2007 it cost 4,698 euros. That bought one channel.
+The 501 belongs to the decade in which Class D stopped being a curiosity in expensive audio and became an argument. Produced from about 2002 to 2012, and gone from the catalogue by early 2013, it was the more powerful sibling of the Model 201, with ICEpower's 500ASP conversion module in a similarly compact chassis. In Germany in 2007 it cost 4,698 euros, and *Dagogo* gave the American price as $3,500. Either sum bought one channel.
 
 The rating is blunt: 500 watts continuous RMS into 8 ohms and 1,000 watts into 4, from an amplifier weighing 17 pounds, or 7.8 kilograms. There are no heatsinks and no fans. At idle each unit draws 15 watts, so a waiting stereo pair consumes about 30; the stated maximum is 1,300 watts apiece. The low resting figure explains the missing metal. An output stage that switches wastes far less of its supply as standing heat than a heavily biased linear one, and what is never generated need not be carried away.
 
@@ -49,7 +50,7 @@ A switch-mode supply is efficient, and it is busy. It takes in the mains, conver
 
 The PC-1 is the formal version. It converts incoming AC to 385 volts DC ahead of the amplifier, so the 501's supply no longer works directly from the alternating mains. One 501 owner called the change dramatic and regards the unit as a must-have. He also notes that a single PC-1 can serve two monoblocks by way of a special split cable, which matters to the arithmetic: a stereo installation need not buy the correction twice. It is still another box, another purchase and another cable, in a design whose attraction began with how little room it asked for.
 
-![Rear panels side by side against grass, showing where signal, mains and loudspeaker connections meet each chassis.](../../assets/photos/fade-jeff-rowland-model-501-2.webp)
+![Rear panels side by side against grass, showing where signal, mains and loudspeaker connections meet each chassis.](../../assets/photos/fade-jeff-rowland-model-501-pair-rear.webp)
 
 *Rear panels side by side against grass, showing where signal, mains and loudspeaker connections meet each chassis. Photo: audiog.com.*
 
@@ -65,7 +66,7 @@ For an amplifier designed to be placed almost anywhere, the 501 is particular ab
 
 The output is similarly exact. The CE-approved binding posts accept spade lugs; a cable finished in banana plugs, or left as bare wire, requires an optional clamp. Those who have collected loudspeaker leads over many years will want to look at the ends before they look at the price.
 
-![One balanced XLR, one speaker terminal, mains inlet, power switch and 12-volt remote jack: the rear panel states its terms.](../../assets/photos/fade-jeff-rowland-model-501-3.webp)
+![One balanced XLR, one speaker terminal, mains inlet, power switch and 12-volt remote jack: the rear panel states its terms.](../../assets/photos/fade-jeff-rowland-model-501-rear.webp)
 
 *One balanced XLR, one speaker terminal, mains inlet, power switch and 12-volt remote jack: the rear panel states its terms. Photo: springair.de.*
 

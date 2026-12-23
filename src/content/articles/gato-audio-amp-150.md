@@ -12,16 +12,16 @@ product: "Gato Audio AMP-150"
 dek: "A curved Danish integrated with a warm-up button, and a small fan to undo it."
 summary: "The carton has been flattened and hidden. This is an owner's first evening, imagined but not implausible, and the amplifier, 325 millimetres wide, 105 high and 430 deep, has been lowered onto its shelf with the care that 13.8 kilograms of Danish metalwork invites."
 date: "2026-03-19"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 price: "€5,590 / 2011"
 type: "Integrated Amplifier"
 pros: ["Neutral and transparent", "Can act as a power amplifier"]
 cons: ["The fan annoys some owners", "Choosy about loudspeakers"]
 pull: "The AMP-150 therefore offers the unusual opportunity to warm it up on purpose and have it cooled down automatically."
-sources: [{"label": "gato-audio.com: GAAMP 150MAN1,1 XXX", "url": "https://www.gato-audio.com/pub/media/content/downloads/GAAMP-150MAN1,1_XXX.pdf"}, {"label": "High Fidelity (Poland): foto testy", "url": "https://www.highfidelity.pl/foto_testy/1101/gato.pdf"}, {"label": "6moons", "url": "https://6moons.com/audioreviews/gato/1.html?sa=X"}, {"label": "6moons", "url": "https://www.6moons.com/audioreviews/gato/2.html"}, {"label": "Audiogon: solid state integrated amp 2017 12 09 integrateds", "url": "https://www.audiogon.com/listings/solid-state-integrated-amp-2017-12-09-integrateds"}, {"label": "Hifisentralen (Norway): gato audio s venner", "url": "https://www.hifisentralen.no/forumet/threads/gato-audio-s-venner.76109/page-4#post-2918736"}, {"label": "AudioKarma: tube bias circuit question", "url": "https://audiokarma.org/forums/threads/tube-bias-circuit-question.131553/#post-1419400"}, {"label": "Audiogon: solid state gato audio amp 150 high end integrated amplifer super clean 2017 12", "url": "https://www.audiogon.com/listings/solid-state-gato-audio-amp-150-high-end-integrated-amplifer-super-clean-2017-12-20-integrateds"}, {"label": "TMR Audio: gato audio amp 150 ae stereo integrated amplifier walnut", "url": "https://tmraudio.com/products/gato-audio-amp-150-ae-stereo-integrated-amplifier-walnut"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=3241"}]
-image: {"src": "../../assets/photos/fade-gato-audio-amp-150-1.webp", "alt": "The accused, seen from the front: brushed silver fascia, glossy black top, two knobs and a round display, flanked by ribbed heatsinks that are evidently not working alone.", "fit": "cover", "tone": "graphite", "credit": "Gato Audio"}
-thumb: {"src": "../../assets/photos/fade-gato-audio-amp-150-1.webp", "alt": "The accused, seen from the front: brushed silver fascia, glossy black top, two knobs and a round display, flanked by ribbed heatsinks that are evidently not working alone.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "gato-audio.com: GAAMP 150MAN1,1 XXX", "url": "https://www.gato-audio.com/pub/media/content/downloads/GAAMP-150MAN1,1_XXX.pdf"}, {"label": "High Fidelity (Poland): foto testy", "url": "https://www.highfidelity.pl/foto_testy/1101/gato.pdf"}, {"label": "6moons", "url": "https://6moons.com/audioreviews/gato/1.html"}, {"label": "6moons", "url": "https://www.6moons.com/audioreviews/gato/2.html"}, {"label": "Audiogon: solid state integrated amp 2017 12 09 integrateds", "url": "https://www.audiogon.com/listings/solid-state-integrated-amp-2017-12-09-integrateds"}, {"label": "Hifisentralen (Norway): gato audio s venner", "url": "https://www.hifisentralen.no/forumet/threads/gato-audio-s-venner.76109/page-4#post-2918736"}, {"label": "AudioKarma: tube bias circuit question", "url": "https://audiokarma.org/forums/threads/tube-bias-circuit-question.131553/#post-1419400"}, {"label": "Audiogon: solid state gato audio amp 150 high end integrated amplifer super clean 2017 12", "url": "https://www.audiogon.com/listings/solid-state-gato-audio-amp-150-high-end-integrated-amplifer-super-clean-2017-12-20-integrateds"}, {"label": "TMR Audio: gato audio amp 150 ae stereo integrated amplifier walnut", "url": "https://tmraudio.com/products/gato-audio-amp-150-ae-stereo-integrated-amplifier-walnut"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=3241"}]
+image: {"src": "../../assets/photos/cut-gato-audio-amp-150.webp", "alt": "The accused, seen from the front: brushed silver fascia, glossy black top, two knobs and a round display, flanked by ribbed heatsinks that are evidently not working alone.", "fit": "contain", "tone": "studio", "credit": "Gato Audio"}
+thumb: {"src": "../../assets/photos/cut-gato-audio-amp-150.webp", "alt": "The accused, seen from the front: brushed silver fascia, glossy black top, two knobs and a round display, flanked by ribbed heatsinks that are evidently not working alone.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -43,7 +43,7 @@ The price was in proportion to the ambition, if not to the volume. When it was r
 
 The back panel repays a visit. Besides the five line inputs there are preamplifier outputs on both XLR and RCA, and two pairs of speaker terminals. A Direct mode bypasses the volume control, allowing the AMP-150 to serve as a power amplifier in a home cinema system. Digital sources need outside help. No DAC module is offered, unlike in the company's DIA series, so the converter must bring its own box and find its own shelf.
 
-![Four RCA inputs, one XLR pair, binding posts and a strip of dark wood: the rear panel, dressed as though someone might actually look at it.](../../assets/photos/fade-gato-audio-amp-150-2.webp)
+![Four RCA inputs, one XLR pair, binding posts and a strip of dark wood: the rear panel, dressed as though someone might actually look at it.](../../assets/photos/fade-gato-audio-amp-150-rear.webp)
 
 *Four RCA inputs, one XLR pair, binding posts and a strip of dark wood: the rear panel, dressed as though someone might actually look at it. Photo: Gato Audio.*
 
@@ -80,10 +80,6 @@ Against the Krell pairing of EVO222 and EVO402, the reviewer heard a similarly o
 Now, the XLR sockets. The amplifier has balanced inputs and outputs, with an input impedance of 40 kilohms against 20 for RCA. One forum member nevertheless maintains that the design itself is not balanced, and the op-amps noted earlier, there to convert one kind of signal into the other, give that remark some substance. The professional verdict was that the unbalanced connection sounded noticeably better. This is excellent news for anyone with RCA sources, and mildly deflating for anyone who has just bought a handsome pair of XLR cables.
 
 A smaller complaint concerns the display, which one owner found flickering at low brightness. Gato repaired it under warranty.
-
-![Another look astern: brushed aluminium, a wooden top strip, and both XLR and RCA sockets, of which the latter come better recommended.](../../assets/photos/fade-gato-audio-amp-150-3.webp)
-
-*Another look astern: brushed aluminium, a wooden top strip, and both XLR and RCA sockets, of which the latter come better recommended. Photo: Gato Audio.*
 
 ## The Owner Who Preferred It
 

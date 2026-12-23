@@ -12,15 +12,17 @@ product: "B.M.C. Audio BD1"
 dek: "A belt-driven disc transport with four digital cables where others have one."
 summary: "Direct-drive turntables measured better. Belt-drive turntables were the ones preferred when sound quality was pursued to its higher grades."
 date: "2026-03-26"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$4,990 / BD1.1 transport, US"
+priceUsd: 4990
 type: "CD Transport"
 pros: ["Strong, steady disc drive", "A direct link to the maker's own converter"]
 cons: ["Slow controls because of the inertia", "Needs clear space above"]
 pull: "Any benefit would have to take the form of less disturbance in what was already there."
-sources: [{"label": "Audiogon: cd sacd players b m c audio bmc bd1 1 belt drive cd transport 2014 09 19", "url": "https://www.audiogon.com/listings/cd-sacd-players-b-m-c-audio-bmc-bd1-1-belt-drive-cd-transport-2014-09-19-digital-92679-coto-de-caza-ca"}, {"label": "What's Best Forum: field coils for audio systems", "url": "https://www.whatsbestforum.com/threads/field-coils-for-audio-systems.33166/page-5#post-729214"}, {"label": "Naim Audio Community: best looking vintage hifi gear", "url": "https://community.naimaudio.com/t/best-looking-vintage-hifi-gear/24796/119"}, {"label": "Audiogon: oversampling dac vs non oversampling", "url": "https://forum.audiogon.com/discussions/oversampling-dac-vs-non-oversampling/post?postid=263699#263699"}, {"label": "kakaku.com: audio others", "url": "https://kakaku.com/kaden/audio-others/itemlist.aspx?pdf_ma=4965&pdf_so=p1&pdf_ob=0"}, {"label": "hifi.pl", "url": "https://www.hifi.pl/ogloszenie/audio/42/553317.php"}]
-image: {"src": "../../assets/photos/fade-b-m-c-audio-bd1-1.webp", "alt": "From the wider B.M.C. Audio range, not the BD1.", "fit": "cover", "tone": "graphite", "credit": "B.M.C. Audio"}
-thumb: {"src": "../../assets/photos/fade-b-m-c-audio-bd1-1.webp", "alt": "From the wider B.M.C. Audio range, not the BD1.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: cd sacd players b m c audio bmc bd1 1 belt drive cd transport 2014 09 19", "url": "https://www.audiogon.com/listings/cd-sacd-players-b-m-c-audio-bmc-bd1-1-belt-drive-cd-transport-2014-09-19-digital-92679-coto-de-caza-ca"}, {"label": "What's Best Forum: field coils for audio systems", "url": "https://www.whatsbestforum.com/threads/field-coils-for-audio-systems.33166/page-5#post-729214"}, {"label": "Naim Audio Community: best looking vintage hifi gear", "url": "https://community.naimaudio.com/t/best-looking-vintage-hifi-gear/24796/119"}, {"label": "Audiogon: oversampling dac vs non oversampling", "url": "https://forum.audiogon.com/discussions/oversampling-dac-vs-non-oversampling/post?postid=263699#263699"}, {"label": "kakaku.com: audio others", "url": "https://kakaku.com/kaden/audio-others/itemlist.aspx?pdf_ma=4965&pdf_so=p1&pdf_ob=0"}, {"label": "hifi.pl", "url": "https://www.hifi.pl/ogloszenie/audio/42/553317.php"}, {"label": "The Audio Beat: B.M.C. system", "url": "https://www.theaudiobeat.com/equipment/bmc_system.htm"}, {"label": "Hi-Fi+: B.M.C. BDCD1.1 and DAC1PreHR", "url": "https://hifiplus.com/articles/b-m-c-audio-bdcd1-1-cd-player-and-dac1prehr-dac-preamp/"}]
+image: {"src": "../../assets/photos/fade-b-m-c-audio-bd1.webp", "alt": "The same machine as a complete player: the BDCD1.1, a later BD1 with the converter module fitted, under its round top lid.", "fit": "cover", "tone": "graphite", "credit": "theaudiobeat.com"}
+thumb: {"src": "../../assets/photos/fade-b-m-c-audio-bd1.webp", "alt": "The same machine as a complete player: the BDCD1.1, a later BD1 with the converter module fitted, under its round top lid.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -88,7 +90,7 @@ For system matching, the output figures are more useful. Balanced XLR and unbala
 
 The chassis measures 17.1 by 3.9 by 13.8 inches (width, height, depth) and weighs 19.8 lbs, a full-width component of modest height. That slimness is deceptive when choosing a shelf. A top loader needs room above it for a hand and a disc, so the uppermost position on the rack is the natural one.
 
-As for money, the company presented the BD1 as high value without an inflated retail price. That is the maker speaking about itself, and with no confirmed BD1 price to set beside it, a buyer should treat the claim with the usual allowance. One classified listing puts the later BD2 at 5,598 Euro, with a cheaper remote, which says nothing exact about the first model. Modularity offers a more concrete form of value: one may begin with the transport and an existing converter, then add the module or move to a B.M.C. DAC, without discarding the mechanism.
+As for money, the company presented the BD1 as high value without an inflated retail price. That is the maker speaking about itself, and a buyer should treat the claim with the usual allowance. *The Audio Beat* gave the following version, complete with converter as the BDCD1.1, as $5,990, and $1,000 less as a bare transport. One classified listing puts the later BD2 at 5,598 Euro, with a cheaper remote, which says nothing exact about the first model. Modularity offers a more concrete form of value: one may begin with the transport and an existing converter, then add the module or move to a B.M.C. DAC, without discarding the mechanism.
 
 Someone has followed that second path to its end, though with a qualification I promised earlier. This owner had a BD1.1, the later version. It was partnered with the B.M.C. DAC1 Pre (HR), a separate converter and preamplifier, together with Superlink cables and the optional metal remote that controls an entire B.M.C. system. It is the family's idea carried out in full, by a person who paid for it.
 
