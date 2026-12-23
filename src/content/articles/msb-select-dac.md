@@ -10,19 +10,21 @@ tier: "ultra"
 category: "digital"
 product: "MSB Technology Select DAC"
 dek: "The volume control is built in, the preamplifier is optional, and the power amplifier has to be equal to both facts."
-summary: "Even the display is under supervision. On the MSB Select DAC the front-panel LEDs, that most innocent of conveniences, are clocked in step with the audio and shut inside their own machined pocket, as though a row of lights could not be trusted to keep time without disturbing the neighbours."
+summary: "MSB’s Select DAC has no output buffer and no need of a preamplifier, which leaves the hard work to your power amplifier. The design, the $90,000 question and what owners say after living with it."
 date: "2026-11-19"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$84,500 / Select II, one source"
-priceUsd: 84500
+price: "$89,995 / US, Stereophile, January 2016"
+specSource: "Figures from MSB’s Select DAC user guide. For official information, consult MSB Technology."
+specs: [["Converter", "eight MSB hybrid ladder modules"], ["Volume control", "passive, 0 to 106 in 1 dB steps"], ["Maximum output", "3.57 V rms"], ["Output impedance", "75 ohms, balanced"], ["Analogue input", "100 kilohms, up to 12 V rms"], ["Power draw", "100 W"]]
+priceUsd: 89995
 type: "Reference DAC"
 pros: ["Volume control built in, so a preamplifier can be left out", "Solid shell with separate cavities keeps circuits apart"]
 cons: ["Needs an amplifier and speakers that suit direct drive", "One forum member charges that its value lies chiefly in exclusivity"]
 pull: "And do not buy it at all if you expect today's outlay to secure tomorrow's upgrades at little further cost."
-sources: [{"label": "msbtechnology.com: The Select DAC User Guide REV 4 5", "url": "https://msbtechnology.com/wp-content/uploads/2024/08/The-Select-DAC-User-Guide-REV-4_5.pdf"}, {"label": "msbtechnology.com: msb select dac input and output issues", "url": "https://forum.msbtechnology.com/t/msb-select-dac-input-and-output-issues/1180/4"}, {"label": "Stereophile: msb select dac be premiered michigan store saturday", "url": "https://stereophile.com/content/msb-select-dac-be-premiered-michigan-store-saturday"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=523"}, {"label": "Stereophile", "url": "https://stereophile.com/search?key=MSB%20Technology&page=0"}, {"label": "What's Best Forum: software update", "url": "https://www.whatsbestforum.com/threads/software-update.42483/#post-1158427"}, {"label": "Audiogon: msb technology the select dac select digital director da converters", "url": "https://www.audiogon.com/listings/lisb8aha-msb-technology-the-select-dac-select-digital-director-da-converters?refsource=hifishark"}, {"label": "Audiogon: msb select dac vs vinyl", "url": "https://forum.audiogon.com/discussions/msb-select-dac-vs-vinyl"}, {"label": "Audiogon: msb the select dac network module power supply pre owned da converters", "url": "https://www.audiogon.com/listings/lisb9hec-msb-the-select-dac-network-module-power-supply-pre-owned-da-converters?refsource=hifishark"}, {"label": "axiss.co.jp: MSB Manual Select DigitalDirector Rev2", "url": "http://www.axiss.co.jp/cms/wp-content/uploads/2023/02/MSB_Manual_Select-DigitalDirector_Rev2.pdf"}, {"label": "hifishow.ru: msb technology select dac 2", "url": "https://hifishow.ru/visitors/press/news/msb-technology-select-dac-2/"}]
-image: {"src": "../../assets/photos/fade-msb-select-dac-1.webp", "alt": "Three brushed-silver tiers, ventilated at the sides and crowned by a single knob and a white dot-matrix display: the case for isolation, stacked", "fit": "cover", "tone": "graphite", "credit": "MSB Technology"}
-thumb: {"src": "../../assets/photos/fade-msb-select-dac-1.webp", "alt": "Three brushed-silver tiers, ventilated at the sides and crowned by a single knob and a white dot-matrix display: the case for isolation, stacked", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "MSB Technology: The Select DAC user guide", "url": "https://msbtechnology.com/wp-content/uploads/2024/08/The-Select-DAC-User-Guide-REV-4_5.pdf"}, {"label": "MSB owners’ forum: Select DAC input and output issues", "url": "https://forum.msbtechnology.com/t/msb-select-dac-input-and-output-issues/1180/4"}, {"label": "Stereophile: Select DAC premiere in Michigan", "url": "https://stereophile.com/content/msb-select-dac-be-premiered-michigan-store-saturday"}, {"label": "Mono & Stereo: MSB Digital Director review", "url": "https://www.monoandstereo.com/?p=523"}, {"label": "What’s Best Forum: MSB software update", "url": "https://www.whatsbestforum.com/threads/software-update.42483/"}, {"label": "Audiogon: Select DAC and Digital Director listing", "url": "https://www.audiogon.com/listings/lisb8aha-msb-technology-the-select-dac-select-digital-director-da-converters?refsource=hifishark"}, {"label": "Audiogon: MSB Select DAC vs vinyl", "url": "https://forum.audiogon.com/discussions/msb-select-dac-vs-vinyl"}, {"label": "Audiogon: Select DAC listing", "url": "https://www.audiogon.com/listings/lisb9hec-msb-the-select-dac-network-module-power-supply-pre-owned-da-converters?refsource=hifishark"}, {"label": "MSB Technology: Select Digital Director manual", "url": "http://www.axiss.co.jp/cms/wp-content/uploads/2023/02/MSB_Manual_Select-DigitalDirector_Rev2.pdf"}, {"label": "Hi-Fi Show (Russia): MSB Select DAC 2", "url": "https://hifishow.ru/visitors/press/news/msb-technology-select-dac-2/"}, {"label": "Stereophile: MSB Select DAC at CES (January 2016)", "url": "https://stereophile.com/content/msb-select-dac"}, {"label": "The Audio Beat: MSB at High End 2015", "url": "https://theaudiobeat.com/highend2015/highend2015_msb.htm"}]
+image: {"src": "../../assets/photos/cut-msb-select-dac-stack.webp", "alt": "The MSB Select DAC on its two Powerbases: three brushed-silver tiers, vented at the corners, with a volume knob on top and a white dot-matrix display", "fit": "contain", "tone": "studio", "credit": "MSB Technology"}
+thumb: {"src": "../../assets/photos/cut-msb-select-dac-stack.webp", "alt": "The MSB Select DAC on its two Powerbases: three brushed-silver tiers, vented at the corners, with a volume knob on top and a white dot-matrix display", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -32,7 +34,7 @@ Now consider what has been left out. Between the conversion ladder and the outsi
 
 ## The Audit of Quiet
 
-The Select DAC dates from around 2014, was later succeeded by the Select II, and belongs to a price bracket that obliges a reviewer to be difficult. One source quotes $84,500 for a Select II, reduced from $89,500; another gives $110,000 for a Select DAC 2 before options. Sums of that order buy no presumption of innocence. What follows is an examination of the design and of what owners and reviewers have said about it, not a listening report.
+The Select DAC dates from around 2014, was later succeeded by the Select II, and belongs to a price bracket that obliges a reviewer to be difficult. The first version was quoted at $60,000 and went to about fifty buyers. The Select II followed in 2015 at about $90,000; Stereophile gave $89,995 in January 2016, before options. A later Russian notice puts it at $110,000. Sums of that order buy no presumption of innocence. What follows is an examination of the design and of what owners and reviewers have said about it, not a listening report.
 
 Begin with the fibre. It belongs to the Select Digital Director, a separate unit that takes over input processing and digital filtering from the DAC, accepts the input modules into four slots of its own, and talks to the converter over a Pro ISL single-mode laser link accompanied by a control connection. MSB's contention is that this shuts the electrical noise of digital sources out of the conversion chassis. The mechanism is real: glass does not conduct, and a second enclosure puts distance between busy processing and sensitive analogue circuitry. How much it achieves is another question. We have found no measured figure for the benefit, which anyone pricing a Director ought to know.
 
@@ -44,7 +46,7 @@ The display is the smallest exhibit and, oddly, among the more persuasive. Becau
 
 The chassis around it is machined in-house from aluminium billet. MSB's figures have it starting at 65 pounds and finishing at about 18 after roughly 60 per cent has been removed, which is arithmetic of a generous kind: 60 per cent off would leave 26. Whatever the true tally of swarf, a solid shell with dedicated cavities is a sensible way to keep circuits apart. It is no proof that they needed keeping apart by so much.
 
-![Rounded corners, a vented flank and a lone central control, set on dark wood: the enclosure presents far less to the eye than it does to the accountant](../../assets/photos/fade-msb-select-dac-2.webp)
+![Rounded corners, a vented flank and a lone central control, set on dark wood: the enclosure presents far less to the eye than it does to the accountant](../../assets/photos/fade-msb-select-dac-corner.webp)
 
 *Rounded corners, a vented flank and a lone central control, set on dark wood: the enclosure presents far less to the eye than it does to the accountant. Photo: MSB Technology.*
 
@@ -52,9 +54,9 @@ The chassis around it is machined in-house from aluminium billet. MSB's figures 
 
 ## Nothing After the Ladder
 
-At the centre of the machine is a fully balanced discrete ladder converter of hybrid multibit design, employing eight hybrid DAC modules; a Russian account of the Select DAC 2 describes eight in parallel per channel. PCM and DSD are each handled in their own form, with neither converted into the other. DSP runs at 80-bit precision, and effective conversion resolution is cited as 28-bit at 384kHz. The inputs, depending on which is used, accept PCM up to 32-bit and 3,072kHz, and DSD to 8x by DoP. The gap between what goes in and what is effectively resolved is worth a moment's thought before anyone pays extra for enormous files.
+At the centre of the machine is a fully balanced discrete ladder converter of hybrid multibit design, employing eight hybrid DAC modules, which reports that count by channel describe as eight in parallel on each side. PCM and DSD are each handled in their own form, with neither converted into the other. DSP runs at 80-bit precision, and effective conversion resolution is cited as 28-bit at 384kHz. The inputs, depending on which is used, accept PCM up to 32-bit and 3,072kHz, and DSD to 8x by DoP. The gap between what goes in and what is effectively resolved is worth a moment's thought before anyone pays extra for enormous files.
 
-![The hybrid DAC module in close-up, gold-finished and ribbed, among electrolytic capacitors: the part on which the whole argument rests](../../assets/photos/fade-msb-select-dac-3.webp)
+![The hybrid DAC module in close-up, gold-finished and ribbed, among electrolytic capacitors: the part on which the whole argument rests](../../assets/photos/fade-msb-select-dac-module.webp)
 
 *The hybrid DAC module in close-up, gold-finished and ribbed, among electrolytic capacitors: the part on which the whole argument rests. Photo: MSB Technology.*
 

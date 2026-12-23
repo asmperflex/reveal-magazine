@@ -10,19 +10,21 @@ tier: "high"
 category: "amplification"
 product: "Pass Labs XA200.5"
 dek: "Two hundred watts of Class A, two Pass bloodlines joined in one chassis, and owners who still prefer one parent or the other."
-summary: "Pass Labs once took the hardware of a 1,000-watt amplifier and rated it at 200. The donor was the X1000, the result was the XA200, and the missing eight hundred watts were given up on purpose."
+summary: "The Pass Labs XA200.5 gives 200 watts of Class A from a 159 lb mono amplifier, at $34,100 a pair. The circuit, the heat, and why some listeners still prefer the faster X.5 line."
 date: "2026-11-18"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$34,100 / pair, US"
+price: "$34,100 / pair, US, Dagogo, 2013"
+specSource: "Figures from Pass Labs’ XA.5 data sheet. For official information, consult Pass Labs."
+specs: [["Power", "200 W into 8 ohms, 400 W into 4 ohms"], ["Class A to", "400 W peak"], ["Gain", "26 dB"], ["Consumption", "700 W, music or none"], ["Dimensions", "19 × 11.2 × 27.5 in"], ["Weight", "159 lb each"]]
 priceUsd: 34100
-type: "Monoblock Power Amplifier"
-pros: ["Very natural presentation, close to live music for one listener", "One owner kept it as the more musical of two"]
-cons: ["Runs hot; owners discuss air conditioning", "A heavy draw on the mains even with no music"]
+type: "Mono power amplifier"
+pros: ["Stays in Class A across its full rating into 8 ohms", "Holds a low-impedance load with 48 amperes in reserve", "One owner kept it over the X1000.5 as the more musical"]
+cons: ["Heats the room; owners discuss air conditioning", "700 watts from the wall for each amplifier, even with no music", "A trace of grain in the treble, one reviewer found"]
 pull: "Joining two bloodlines has not stopped listeners from preferring one parent."
-sources: [{"label": "Dagogo: pass labs xa200 5 monoblock amplifiers review", "url": "https://www.dagogo.com/pass-labs-xa200-5-monoblock-amplifiers-review/"}, {"label": "Audiogon: classe 350 vs pass labs x600 5", "url": "https://forum.audiogon.com/discussions/classe-350-vs-pass-labs-x600-5/"}, {"label": "Audiogon: amps in the same class as pass xa 5 series", "url": "https://forum.audiogon.com/discussions/amps-in-the-same-class-as-pass-xa-5-series/#masthead"}, {"label": "Audiogon: amps in the same class as pass xa 5 series", "url": "https://forum.audiogon.com/discussions/amps-in-the-same-class-as-pass-xa-5-series?sort_order=desc"}, {"label": "wilbert.nl: brochureX5 XA5 series", "url": "https://www.wilbert.nl/images/stories/virtuemart/product/pass/passreview/brochure%20X5_XA5-series.pdf"}, {"label": "manualslib.com: Pass Laboratories Xa200 5", "url": "https://www.manualslib.com/manual/709477/Pass-Laboratories-Xa200-5.html?page=3#manual"}]
-image: {"src": "../../assets/photos/fade-pass-labs-xa200-5-1.webp", "alt": "A rear view from the wider Pass Labs range, not the XA200.5", "fit": "cover", "tone": "graphite", "credit": "Pass Labs"}
-thumb: {"src": "../../assets/photos/fade-pass-labs-xa200-5-1.webp", "alt": "A rear view from the wider Pass Labs range, not the XA200.5", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: Pass Labs XA200.5 review (2013)", "url": "https://www.dagogo.com/pass-labs-xa200-5-monoblock-amplifiers-review/"}, {"label": "Audiogon: Classé 350 vs Pass Labs X600.5", "url": "https://forum.audiogon.com/discussions/classe-350-vs-pass-labs-x600-5/"}, {"label": "Audiogon: amplifiers in the class of the Pass XA.5 series", "url": "https://forum.audiogon.com/discussions/amps-in-the-same-class-as-pass-xa-5-series/"}, {"label": "Pass Labs: X.5 and XA.5 series brochure", "url": "https://www.wilbert.nl/images/stories/virtuemart/product/pass/passreview/brochure%20X5_XA5-series.pdf"}, {"label": "Pass Labs: XA200.5 owner’s manual", "url": "https://www.manualslib.com/manual/709477/Pass-Laboratories-Xa200-5.html?page=3#manual"}, {"label": "Pass Labs: XA.5 specifications", "url": "https://www.passlabs.com/wp-content/uploads/2020/01/xa.5_specs_0.pdf"}]
+image: {"src": "../../assets/photos/cut-pass-labs-rear.webp", "alt": "Rear panel of a smaller Pass Labs mono amplifier with two pairs of speaker terminals, two handles and black heatsinks at the sides", "fit": "contain", "tone": "studio", "credit": "Pass Labs"}
+thumb: {"src": "../../assets/photos/cut-pass-labs-rear.webp", "alt": "Rear panel of a smaller Pass Labs mono amplifier with two pairs of speaker terminals, two handles and black heatsinks at the sides", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -34,7 +36,7 @@ The XA200.5 inherits that decision. It is a monoblock, priced at $34,100 per pai
 
 In Class A, the output devices draw heavy current whether an orchestra is playing or the disc has ended. What does not reach the loudspeaker leaves through the heat sinks. The XA200.5 idles at more than twice its rated output, with a listed power consumption of 700 watts and an operating temperature of 53°C. Its casework and heat sinks are over-built because they are at work every minute the amplifier is on.
 
-The dimensions are 19 x 11 x 28 inches. Shipping weight is 180 pounds, while one reviewer puts the amplifier itself at a massive 150, a gap that packing would plausibly explain. A pair needs two substantial footprints, open air around the fins, and a floor or stand that can take the load. It also needs more than one person to move it.
+Each amplifier measures 19 x 11.2 x 27.5 inches and weighs 159 pounds, or 177 in its carton. A pair needs two substantial footprints, open air around the fins, and a floor or stand that can take the load. It also needs more than one person to move it.
 
 The room pays too. Two amplifiers, each consuming on the order of 700 watts, will warm an enclosed space steadily. One owner finds the XA200.5s uncomfortable in summer even for short listening sessions. The reply from a fellow enthusiast was to ask whether those with heat problems had adequate air conditioning. It is a fair question, best answered before the crates arrive.
 
@@ -50,7 +52,9 @@ At the input, the X.5 generation replaced differential MOSFETs with low-noise JF
 
 <!-- cut -->
 
-The output stage uses large quantities of matched complementary power MOSFETs as followers, which supply current without adding voltage gain. Two bias schemes operate here. A single-ended Class A source looks after low-wattage listening, while heavy push-pull Class A bias covers a large portion of the rated power. The first is the Aleph's clearest bequest, and it applies where a reverb tail fades or a singer drops to a murmur.
+## What was left out
+
+The output stage uses large quantities of matched complementary power MOSFETs as followers, which supply current without adding voltage gain. The photograph above shows the family back panel on a smaller chassis; the XA200.5 is taller. Two bias schemes operate here. A single-ended Class A source looks after low-wattage listening, while heavy push-pull Class A bias covers a large portion of the rated power. The first is the Aleph's clearest bequest, and it applies where a reverb tail fades or a singer drops to a murmur.
 
 Equally telling is what has been left out. There is no high-frequency compensation, no output coil and no Zobel network. Stability rests on simple gain stages and minimal feedback. Frequency response is listed from 1.5 Hz to 100 kHz, though without a stated tolerance, and the slew rate is 50 volts per microsecond.
 

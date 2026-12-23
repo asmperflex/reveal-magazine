@@ -9,20 +9,22 @@ next: "feature"
 tier: "high"
 category: "digital"
 product: "EMM Labs XDS1 V2"
-dek: "One reviewer described the player as transparent and uncoloured, with increased resolution and no sound of its own."
-summary: "Some examples of the EMM Labs XDS1 V2 have left the factory twice. The original XDS1 made its debut in 2009, and an owner who wanted to turn one into a V2 had to box it up, all 17 kilograms (37.5 pounds) of it, and send it back to the people who had built it."
+dek: "Two owners listened to the same upper octaves. One was never satisfied; the other chose the player over an expensive dCS stack."
+summary: "The EMM Labs XDS1 V2 is a one-box SACD player and converter from Ed Meitner, listed at $25,000. What the factory upgrade changed, where owners disagree, and what a sealed design means for service."
 date: "2026-11-18"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$25,000 / US list"
+price: "$25,000 / US, Enjoy the Music, 2015"
+specSource: "Figures from Enjoy the Music and EMM Labs. For official information, consult EMM Labs."
+specs: [["Discs", "CD and SACD"], ["Conversion", "all inputs to 2×DSD, MDAC modules"], ["Outputs", "5 V balanced, 2.5 V single-ended (peak)"], ["Inputs", "AES/EBU, coaxial, Toslink, USB"], ["Dimensions", "435 × 400 × 145 mm"], ["Weight", "17 kg"]]
 priceUsd: 25000
-type: "SACD Player"
-pros: ["Transparent and uncoloured, says one reviewer", "Open and generous in decay for one listener"]
-cons: ["Another was left unsatisfied by the same upper octaves", "Upgrade had to be done at the factory, at about $2,500"]
+type: "SACD player and DAC"
+pros: ["Transparent and uncoloured, says one reviewer", "Discs sound better than files on it, for the owners who compared", "The maker kept upgrading a 2009 design"]
+cons: ["The top octaves never satisfied one long-term owner", "Upgrades and most repairs mean a trip to the factory", "The drive was covered for a single year"]
 pull: "Here a sealed box opens to the outside world, and the outside world brings computers."
-sources: [{"label": "emmlabs.com: DA2 Manual v1", "url": "https://www.emmlabs.com/images/legacy/Manuals/DA2_Manual_v1.1.pdf"}, {"label": "Enjoy the Music: EMM Labs XDS1v2 MDAT2 Reference Review", "url": "https://enjoythemusic.com/superioraudio/equipment/0115/EMM_Labs_XDS1v2_MDAT2_Reference_Review.htm"}, {"label": "SoundStage!: emm labs xds1 update", "url": "https://www.soundstagehifi.com/index.php/reader-feedback/1265-emm-labs-xds1-update?tmpl=component&print=1&layout=default"}, {"label": "What's Best Forum: emm labs xds 1 versus the xds1v2", "url": "https://www.whatsbestforum.com/threads/emm-labs-xds-1-versus-the-xds1v2.13970/#post-307642"}, {"label": "Audiogon: using an emmlabs xds1 v2 or v3 as a transport for an emmlabs da2 dac", "url": "https://forum.audiogon.com/discussions/using-an-emmlabs-xds1-v2-or-v3-as-a-transport-for-an-emmlabs-da2-dac"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/6558?page=2"}, {"label": "What's Best Forum: emm labs xds1 v2 220 230 volt", "url": "https://www.whatsbestforum.com/threads/emm-labs-xds1-v2-220-230-volt.26458/#post-551253"}, {"label": "emmlabs-meitner.com: xds1 v2 with v3 upgrade the absolute sound golden ear award 2017", "url": "https://emmlabs-meitner.com/blogs/news/xds1-v2-with-v3-upgrade-the-absolute-sound-golden-ear-award-2017"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=2812"}]
-image: {"src": "../../assets/photos/fade-emm-labs-xds1-v2-3.webp", "alt": "Under the lid: a yellow circuit board set with red capacitors, two DAC-1 modules and an OLK-1 module, black shielded side panels, and the silver-topped transport mechanism below.", "fit": "cover", "tone": "graphite", "credit": "enjoythemusic.com"}
-thumb: {"src": "../../assets/photos/fade-emm-labs-xds1-v2-3.webp", "alt": "Under the lid: a yellow circuit board set with red capacitors, two DAC-1 modules and an OLK-1 module, black shielded side panels, and the silver-topped transport mechanism below.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "EMM Labs: DA2 manual", "url": "https://www.emmlabs.com/images/legacy/Manuals/DA2_Manual_v1.1.pdf"}, {"label": "Enjoy the Music: XDS1 V2 with MDAT2 review (2015)", "url": "https://enjoythemusic.com/superioraudio/equipment/0115/EMM_Labs_XDS1v2_MDAT2_Reference_Review.htm"}, {"label": "SoundStage! Hi-Fi: a reader on the XDS1 update (2019)", "url": "https://www.soundstagehifi.com/index.php/reader-feedback/1265-emm-labs-xds1-update?tmpl=component&print=1&layout=default"}, {"label": "What’s Best Forum: XDS1 versus XDS1 V2", "url": "https://www.whatsbestforum.com/threads/emm-labs-xds-1-versus-the-xds1v2.13970/"}, {"label": "Audiogon: the XDS1 V2 as transport for a DA2", "url": "https://forum.audiogon.com/discussions/using-an-emmlabs-xds1-v2-or-v3-as-a-transport-for-an-emmlabs-da2-dac"}, {"label": "Audiogon: an owner’s system", "url": "https://www.audiogon.com/systems/6558?page=2"}, {"label": "What’s Best Forum: XDS1 V2, 220 or 230 volts", "url": "https://www.whatsbestforum.com/threads/emm-labs-xds1-v2-220-230-volt.26458/"}, {"label": "EMM Labs: XDS1 V2 with V3 upgrade", "url": "https://emmlabs-meitner.com/blogs/news/xds1-v2-with-v3-upgrade-the-absolute-sound-golden-ear-award-2017"}, {"label": "U-Audio (Taiwan): XDS1 V2", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=2812"}]
+image: {"src": "../../assets/photos/cut-emm-xds1-front.webp", "alt": "The EMM Labs XDS1 in silver: a broad aluminium front with a violet track display, a slim disc drawer and a small group of round buttons", "fit": "contain", "tone": "studio", "credit": "enjoythemusic.com"}
+thumb: {"src": "../../assets/photos/cut-emm-xds1-front.webp", "alt": "The EMM Labs XDS1 in silver: a broad aluminium front with a violet track display, a slim disc drawer and a small group of round buttons", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -68,9 +70,9 @@ The V2 revision itself drew a narrower range of opinion. Owners reported better 
 
 The most visible change in the V2 is at the back. To the original's work as a disc player it added a fuller life as a converter, with AES/EBU, coaxial, Toslink and USB inputs accepting PCM up to 24-bit/192 kHz, and USB carrying DSD streams besides. Digital outputs are provided on AES/EBU and on EMM's own Optilink. RS-232 attends to system control and USB to firmware upgrades. Polarity can be inverted in the digital domain, which spares the analogue path an extra stage for the purpose.
 
-![The rear panel in black, its sections labelled: balanced and single-ended analogue outputs, digital outputs, digital inputs, and system ports including RS-232 and USB.](../../assets/photos/fade-emm-labs-xds1-v2-2.webp)
+![The rear panel in black, its sections labelled: balanced and single-ended analogue outputs, digital outputs, digital inputs, and system ports including RS-232 and USB.](../../assets/photos/fade-emm-xds1-rear.webp)
 
-*The rear panel in black, its sections labelled: balanced and single-ended analogue outputs, digital outputs, digital inputs, and system ports including RS-232 and USB. Photo: enjoythemusic.com.*
+*The rear panel, with the inputs that came with V2: AES/EBU, coaxial, Toslink and USB. Photo: enjoythemusic.com.*
 
 Here a sealed box opens to the outside world, and the outside world brings computers. One owner who connected a Mac Mini found it close to the internal transport but not its equal. A Transparent Premium USB cable between the same kind of computer and the player did not change the order of preference: its user still chose to play the disc.
 
@@ -80,15 +82,15 @@ There is a contrary report. Another DAC2X owner found that his Mac Mini far exce
 
 With this player, though, the owners who have made the comparison favour the disc. It is a reasonable result for a machine whose mechanism, clock and converter were brought together in one enclosure, although a comparison by ear cannot tell us which of those three earns the preference.
 
-![Silver brushed aluminium at the front: the disc drawer, the black button panel and a blue display reading track 22 at 1:13:09.](../../assets/photos/fade-emm-labs-xds1-v2-1.webp)
+![Inside the player: a yellow analogue board with two converter modules and a clock module, a sealed power supply on the left and the disc mechanism below](../../assets/photos/fade-emm-xds1-inside.webp)
 
-*Silver brushed aluminium at the front: the disc drawer, the black button panel and a blue display reading track 22 at 1:13:09. Photo: enjoythemusic.com.*
+*Under the lid: two MDAC converter modules flank the MCLK clock on the analogue board, with the sealed supply at left and the disc mechanism below. Photo: enjoythemusic.com.*
 
 The front, offered in silver as pictured or in black, is correspondingly plain. The LCD can be set to any of four brightness levels or switched off, and an infrared remote control is provided. The newer inputs are useful, especially for anyone with a streamer or a television to accommodate. The disc drawer remains the favoured entrance.
 
 ## The Return Journey
 
-A closed design moves its service counter to the factory. The V2 conversion could not be done at home; the player went back, and one owner put the fee at US$2,500. A V3 upgrade followed later, extending the platform by another turn. There is something to be said for this. A manufacturer that revises a 2009 design instead of abandoning it gives an expensive machine a longer working life, and the work is done by people who know what is under the encapsulation.
+A closed design moves its service counter to the factory. The V2 conversion could not be done at home; the player went back, and one owner put the fee at US$2,500. The MDAT2 processing that followed in August 2014 was kinder: a free firmware update. A V3 upgrade followed later, extending the platform by another turn. There is something to be said for this. A manufacturer that revises a 2009 design instead of abandoning it gives an expensive machine a longer working life, and the work is done by people who know what is under the encapsulation.
 
 There is also something to be said against it. The XDS1 V2 did not receive the same firmware updates as newer EMM products such as the DA2, and that caused some frustration about long-term support. A USB port for updates is only as useful as what arrives to pass through it.
 
