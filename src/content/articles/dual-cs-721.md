@@ -52,9 +52,9 @@ The name that comes up again and again is the Shure V15 Type III, including the 
 
 The most instructive pairing may be the V15 III fitted with a Jico SAS stylus, which one owner says gives good results after he adjusted the arm height. The condition is the interesting part. A replacement stylus need not leave the cartridge body sitting at quite the attitude its original did, and an arm that can be raised or lowered lets you put the geometry right with the adjuster instead of with a stack of spacers. Here the adjustable VTA earns its keep in an ordinary domestic way.
 
-![Lid up, cartridge fitted, controls gathered to the right: the arm in question stands ready under its smoked transparent cover](../../assets/photos/fade-dual-cs-721-black.webp)
+![A black Dual CS 721 with its lid removed from view: ribbed mat, strobe dots around the platter, and the tonearm with its cartridge at right](../../assets/photos/cut-dual-cs-721-black.webp)
 
-*Lid up, cartridge fitted, controls gathered to the right: the arm in question stands ready under its smoked transparent cover. Photo: springair.de.*
+*The same deck in black, cartridge fitted and controls gathered to the right. Photo: springair.de.*
 
 Further down the chain the reports are fewer. One owner uses his 721 with a Marantz PM 15 S1, and another plans to partner his with a vintage Marantz 2275 receiver, which would make a handsome period pairing, though he will have to tell us how it goes. A third has laid a cork-and-Dynamat mat on the platter. None of this amounts to a recipe. The breadth of the list suggests an arm that leaves the choice of voice largely to the cartridge, so that the sensible money goes into picking one you like, and the sensible effort into setting its height with some patience.
 
