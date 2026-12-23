@@ -10,22 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Neat Acoustics Ultimatum XL10"
 dek: "A British tower with nine drivers a side, most of them out of sight."
-summary: "Five electrical elements stand between the amplifier and the nine drivers of the Neat Ultimatum XL10. The rest of the bill is paid in woodwork."
+summary: "The Neat Ultimatum XL10 is a British floorstander with nine drivers and only five crossover parts, £15,245 a pair at launch. It suits a large room and an owner who does not mind a 1.5-metre slab. Its load is kind; one show report heard thin upper bass."
 date: "2026-07-25"
 updated: "2026-12-23"
 readMinutes: 9
 price: "£15,245 / pair, launch"
+priceUsd: 25000
 type: "Floorstanding Speaker"
 pros: ["Full-range bass from a compact footprint", "Hand-built in England"]
 cons: ["Tall, heavy slab of a cabinet", "Tuned largely by ear, which cannot be audited"]
 pull: "Very little of this could be trimmed without reopening the bargain."
-sources: [{"label": "neatacoustics.com: show neat gathers momentum at ces show", "url": "https://www.neatacoustics.com/blogs/news/show-neat-gathers-momentum-at-ces-show"}, {"label": "The Absolute Sound: neat ultimatum xl10", "url": "https://www.theabsolutesound.com/articles/neat-ultimatum-xl10/"}, {"label": "Hi-Fi+: meet your maker neat acoustics", "url": "https://test.hifiplus.com/articles/meet-your-maker-neat-acoustics/"}, {"label": "The Absolute Sound: rocky mountain audio fest 2013 speakers 20000 and above", "url": "https://www.theabsolutesound.com/articles/rocky-mountain-audio-fest-2013-speakers-20000-and-above/"}, {"label": "Audiogon: neat acoustics ultimatum xl10 store demo full range", "url": "https://www.audiogon.com/listings/lisaj2a0-neat-acoustics-ultimatum-xl10-store-demo-full-range"}, {"label": "Naim Audio Community: is neat acoustics still on naim lovers radar", "url": "https://community.naimaudio.com/t/is-neat-acoustics-still-on-naim-lovers-radar/1510/32"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?13791-I-always-wondered-why-I-liked-NEAT-loudspeakers-now-I-know-EXACTLY-why!/page4&p=260075#post260075"}, {"label": "Audiogon: full range speakers for a living space", "url": "https://forum.audiogon.com/discussions/full-range-speakers-for-a-living-space/by_member?username=academic"}, {"label": "ihodomi.com: neat acoustics ultimatum xl10", "url": "https://ihodomi.com/en/categories/neat-acoustics-ultimatum-xl10.html"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good89454.html"}]
-image: {"src": "../../assets/photos/fade-neat-acoustics-ultimatum-xl10-1.webp", "alt": "The narrow face of the matter: in gloss black, a silver-ringed dome tweeter sits above two of the XL10's cone drivers.", "fit": "cover", "tone": "graphite", "credit": "yorkshireav.co.uk"}
-thumb: {"src": "../../assets/photos/fade-neat-acoustics-ultimatum-xl10-1.webp", "alt": "The narrow face of the matter: in gloss black, a silver-ringed dome tweeter sits above two of the XL10's cone drivers.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Neat Acoustics: at the CES show", "url": "https://www.neatacoustics.com/blogs/news/show-neat-gathers-momentum-at-ces-show"}, {"label": "The Absolute Sound: Ultimatum XL10", "url": "https://www.theabsolutesound.com/articles/neat-ultimatum-xl10/"}, {"label": "Hi-Fi+: meet your maker, Neat Acoustics", "url": "https://test.hifiplus.com/articles/meet-your-maker-neat-acoustics/"}, {"label": "The Absolute Sound: Rocky Mountain Audio Fest 2013", "url": "https://www.theabsolutesound.com/articles/rocky-mountain-audio-fest-2013-speakers-20000-and-above/"}, {"label": "Audiogon: Ultimatum XL10, listing", "url": "https://www.audiogon.com/listings/lisaj2a0-neat-acoustics-ultimatum-xl10-store-demo-full-range"}, {"label": "Naim Audio Community: Neat Acoustics", "url": "https://community.naimaudio.com/t/is-neat-acoustics-still-on-naim-lovers-radar/1510/32"}, {"label": "The Art of Sound: Neat loudspeakers", "url": "https://theartofsound.net/forum/showthread.php?13791-I-always-wondered-why-I-liked-NEAT-loudspeakers-now-I-know-EXACTLY-why!/page4&p=260075"}, {"label": "Audiogon: full-range speakers for a living space", "url": "https://forum.audiogon.com/discussions/full-range-speakers-for-a-living-space"}, {"label": "ihodomi (Hong Kong): Ultimatum XL10", "url": "https://ihodomi.com/en/categories/neat-acoustics-ultimatum-xl10.html"}, {"label": "AV Comfort (Russia): Ultimatum XL10", "url": "https://avcomfort.ru/good89454.html"}]
+image: {"src": "../../assets/photos/fade-neat-acoustics-ultimatum-xl10-walnut.webp", "alt": "A pair of XL10s in walnut: a central dome tweeter between four cone drivers on a black baffle, with a rack and screen behind for scale.", "fit": "cover", "tone": "graphite", "credit": "hifisystem.pl"}
+thumb: {"src": "../../assets/photos/fade-neat-acoustics-ultimatum-xl10-walnut.webp", "alt": "A pair of XL10s in walnut: a central dome tweeter between four cone drivers on a black baffle, with a rack and screen behind for scale.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-Five electrical elements stand between the amplifier and the nine drivers of the Neat Ultimatum XL10. The rest of the bill is paid in woodwork. To keep the crossover that short, the cabinet divides itself into eight discrete internal cavities, stacks four bass units into two independently tuned isobaric sections, and keeps its high-frequency chamber small enough to stay rigid. The front is a 45mm sandwich of birch plywood, polyethylene and MDF; the structure behind it is damped 18mm birch ply.
+Five electrical elements stand between the amplifier and the nine drivers of the Neat Ultimatum XL10. The rest of the bill is paid in woodwork, and at launch it came to £15,245 a pair, from someone with a large room and strong helpers. To keep the crossover that short, the cabinet divides itself into eight discrete internal cavities, stacks four bass units into two independently tuned isobaric sections, and keeps its high-frequency chamber small enough to stay rigid. The front is a 45mm sandwich of birch plywood, polyethylene and MDF; the structure behind it is damped 18mm birch ply.
 
 The cost is size, mass and shape. Each cabinet stands 1,500mm tall, measures 220mm across and 370mm deep, and weighs 65kg. Its footprint is listed at 35 by 51cm. The silhouette is a tall rectangle, and it makes no apology for that.
 
@@ -53,10 +54,6 @@ An architect might call it a slab or, on a generous day, a tower. The XL10 is ne
 
 The proportions follow from the contents. A column of 168mm drivers permits a narrow face, but eight cavities and two isobaric sections still need air, and once width had been refused, the volume had to go upwards and back. Very little of this could be trimmed without reopening the bargain.
 
-![Walnut side panels against black baffles: a pair of XL10s shows how much of the form is flank, with rack and screen behind for scale.](../../assets/photos/fade-neat-acoustics-ultimatum-xl10-2.webp)
-
-*Walnut side panels against black baffles: a pair of XL10s shows how much of the form is flank, with rack and screen behind for scale. Photo: hifisystem.pl.*
-
 The materials are equally direct. Birch plywood is a layered board, stiff for its thickness, and here it is 18mm deep and damped. The baffle is another matter. Its sandwich of birch ply, polyethylene and MDF combines layers of differing stiffness and internal loss, so that vibration crossing from one to the next does not find a uniform path. This is where the visible drivers push against the structure, and it is where Neat has put two and a half times the thickness.
 
 Finish can soften a form without changing it. Wood veneer on the sides gives the eye a grain to follow and separates the black front from the body, so that the baffle reads almost as a panel applied to a timber volume. Gloss black unifies the box and reflects whatever stands near it. Either way the outline remains severe. One forum poster has questioned whether such a tall rectangular cabinet could meet a living room's aesthetic requirement. It is a fair question, and engineering does not answer it. A household can accept the reasons for a shape and still not want to look at it.
@@ -76,10 +73,6 @@ Independent tuning also has a domestic purpose. A large loudspeaker with deep ba
 The supertweeters are the oddest expression of the designer's preference, and from a chair they may barely be visible at all. They cross in at 13kHz, far above the fundamentals of any orchestral instrument, and they point at the ceiling. Much of their output therefore reaches the listener by reflection. The intention is to add air to the stereo image without tilting the balance towards brightness. What is at stake is small and specific: the last thin wash of a cymbal after the stick has left it, or the faint upper edge of a hall's reverberation. Ceiling height and surface will have some say in the result.
 
 Behind the XL10 stands the earlier MF9. The newer model is a complete revision of it, and at least one enthusiast has asked how far apart the two really are. The wording offers a clue, if not an answer. A revision is what a designer makes when he returns to his own drawings and finds the idea worth keeping but the execution open to argument.
-
-![Two finishes, one outline: gloss black at left and wood veneer at right, each front carrying its dome tweeter high above the woofer below.](../../assets/photos/fade-neat-acoustics-ultimatum-xl10-3.webp)
-
-*Two finishes, one outline: gloss black at left and wood veneer at right, each front carrying its dome tweeter high above the woofer below. Photo: extremehifi.com.*
 
 ## What the Bargain Returns
 

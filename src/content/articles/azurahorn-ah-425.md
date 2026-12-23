@@ -10,23 +10,24 @@ tier: "high"
 category: "loudspeakers"
 product: "Azurahorn AH-425"
 dek: "A large round horn from Perth that continues the angle of the driver behind it."
-summary: "The first stretch of the Azurahorn AH-425's curve is missing from the horn. It lies inside somebody else's compression driver, and the part you can buy from Perth, Australia, only makes sense once the two are bolted together."
+summary: "The Azurahorn AH-425 is a round Australian midrange and treble horn drawn to continue the exit angle of the Altec 288 driver, about AU$600 a pair in 2008. It suits experienced builders with a measuring microphone. Check that it is still made before buying drivers."
 date: "2026-07-26"
 updated: "2026-12-23"
 readMinutes: 9
+price: "about AU$600 / pair, 2008"
 type: "Horn Loudspeaker"
 pros: ["Smooth slope is easy to equalise", "Continues the driver's own exit angle"]
 cons: ["Large, with an exacting partner list", "A rival controls coverage differently"]
 pull: "A horn designer can treat the driver's exit as a clean starting line and bolt on whatever curve he prefers."
-sources: [{"label": "diyAudio: status of azura horns", "url": "https://www.diyaudio.com/community/threads/status-of-azura-horns.445515/"}, {"label": "What's Best Forum: two channel horn speakers with exceptional phantom center performance", "url": "https://www.whatsbestforum.com/threads/two-channel-horn-speakers-with-exceptional-phantom-center-performance.39679/#post-1041002"}, {"label": "hifivision.com: lynn olsons new speaker project", "url": "https://www.hifivision.com/threads/lynn-olsons-new-speaker-project.26610/#post-374380"}, {"label": "Audiogon: what power amplifier should i buy", "url": "https://forum.audiogon.com/discussions/what-power-amplifier-should-i-buy?sort_order=desc"}, {"label": "StereoNET: fs azurahorn ah 425 horns", "url": "https://www.stereonet.com/forums/topic/88831-fs-azurahorn-ah-425-horns/"}, {"label": "audio-talk.co.uk", "url": "https://audio-talk.co.uk/phpBB3/viewtopic.php?t=1116&start=375&sid=732dc14f303775248ba052e3f7a181a0&view=print"}]
-image: {"src": "../../assets/photos/fade-azurahorn-ah-425-1.webp", "alt": "Family resemblance only: a horn from the wider Azurahorn range, not the AH-425", "fit": "cover", "tone": "graphite", "credit": "itishifi.com"}
-thumb: {"src": "../../assets/photos/fade-azurahorn-ah-425-1.webp", "alt": "Family resemblance only: a horn from the wider Azurahorn range, not the AH-425", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: status of Azura horns", "url": "https://www.diyaudio.com/community/threads/status-of-azura-horns.445515/"}, {"label": "What's Best Forum: horn speakers and phantom centre", "url": "https://www.whatsbestforum.com/threads/two-channel-horn-speakers-with-exceptional-phantom-center-performance.39679/"}, {"label": "HiFiVision: Lynn Olson's speaker project", "url": "https://www.hifivision.com/threads/lynn-olsons-new-speaker-project.26610/"}, {"label": "Audiogon: choosing a power amplifier", "url": "https://forum.audiogon.com/discussions/what-power-amplifier-should-i-buy?sort_order=desc"}, {"label": "StereoNET: AH-425 horns, listing", "url": "https://www.stereonet.com/forums/topic/88831-fs-azurahorn-ah-425-horns/"}, {"label": "Audio-Talk: horn systems", "url": "https://audio-talk.co.uk/phpBB3/viewtopic.php?t=1116&start=375&view=print"}, {"label": "diyAudio: Beyond the Ariel, the AH-425 announced", "url": "https://www.diyaudio.com/community/threads/beyond-the-ariel.100392/page-225"}]
+image: {"src": "../../assets/photos/fade-azurahorn-ah-425-relative.webp", "alt": "Family resemblance only: a system with larger horns from the wider Azurahorn range, not the AH-425", "fit": "cover", "tone": "graphite", "credit": "itishifi.com"}
+thumb: {"src": "../../assets/photos/fade-azurahorn-ah-425-relative.webp", "alt": "Family resemblance only: a system with larger horns from the wider Azurahorn range, not the AH-425", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
-The first stretch of the Azurahorn AH-425's curve is missing from the horn. It lies inside somebody else's compression driver, and the part you can buy from Perth, Australia, only makes sense once the two are bolted together.
+The first stretch of the Azurahorn AH-425's curve is missing from the horn. It lies inside somebody else's compression driver, and the part you can buy from Perth, Australia, only makes sense once the two are bolted together. It cost about AU$600 a pair in 2008 and is meant for people who build their own loudspeakers.
 
-That arrangement was deliberate. Lynn Olson commissioned the horn for his "Beyond the Ariel" project, as a spin-off from an effort to design a modern successor to the Altec Model 19. Bjorn Kolbrek calculated it by boundary element method (BEM) simulation as part of his doctoral thesis, and Martin Seddon built it. It takes a large-format compression driver with a 1.4-inch exit, and those who use it call it unhornlike and very low in coloration.
+That arrangement was deliberate. Lynn Olson commissioned the horn for his "Beyond the Ariel" project, as a spin-off from an effort to design a modern successor to the Altec Model 19. Bjorn Kolbrek calculated it by boundary element method (BEM) simulation as part of his doctoral thesis, and Martin Seddon built it. It takes a large-format compression driver with a 1.4-inch exit, and those who use it call it unhornlike and very low in colouration.
 
 I distrust both phrases. Every horn designer since the theatre era has wished to be told that his horn does not sound like one, and a computer model, however capable, describes an idealised object. Can calculation remove the character we associate with horns? A thesis does not settle that by existing.
 
@@ -36,11 +37,11 @@ This is an inquiry on paper and not a listening report. Its evidence is the desi
 
 Provenance is weak evidence of sound quality, but it does tell us what problem a designer was trying to solve. Here the problem was a large two-part loudspeaker in which the horn does most of the talking. It must reach low enough to meet a big bass driver, hold its coverage through the handover and carry nearly everything above. Olson's commission was narrower still: the AH-425 was drawn up especially for the Altec 288 and its GPA continuation.
 
-The first concession is easily made. One named person wanted this horn, another calculated it, a third made it. The method is stated and so are the parameters. Claims of low coloration usually arrive with much less.
+The first concession is easily made. One named person wanted this horn, another calculated it, a third made it. The method is stated and so are the parameters. Claims of low colouration usually arrive with much less.
 
 It is also, by horn standards, a modest object. Azurahorn's own figures give a mouth diameter of 420 mm and an axial length of 260 mm to the 1.4-inch throat. Figures attributed to Olson give an overall diameter of 418 mm, a length of 262 mm from the front of the horn to the back of the mounting plate, and a footprint diameter of 364 mm. The lengths are taken to differently described reference points and the diameters differ by 2 mm, which should trouble only a cabinetmaker working to fine limits. Call it 16¼ inches across and 10¼ inches long. Nobody will put it on a bookshelf.
 
-The more telling dimension is postal. Unlike the larger Azurahorns, the AH-425 fits in an Australian Post box, which makes shipping much less expensive than UPS or FedEx International. For a buyer on another continent, that may decide whether the experiment happens at all.
+The more telling dimension is postal. Unlike the larger Azurahorns, the AH-425 fits in an Australian Post box, which makes shipping much less expensive than UPS or FedEx International. In 2008 Olson put the price at about AU$600 a pair, very modest beside horns turned in wood, and postage at some AU$90 within Australia. An unused pair was later offered second-hand in Victoria for $400. For a buyer on another continent, the postage may decide whether the experiment happens at all.
 
 Whether it can happen today is less certain. Buyers report that the horn is not listed on the Azurahorn website and that enquiries must go direct to the maker, who may no longer be producing it. Anyone planning a system around the AH-425 should establish that a pair can be had before buying drivers for it.
 
@@ -54,7 +55,7 @@ So far, so orthodox. What sets this design apart is where the horn is taken to b
 
 This is my second concession, and a larger one than the first. A mismatch of angle or diameter where driver meets horn is a discontinuity, and a discontinuity sends part of the wave back the way it came. The returning energy arrives late and puts ripples in the response. On a voice, that is one physical route to the cupped, nasal vowel that listeners call horn sound: certain notes swell, others recede, and the singer seems to have raised a hand to the mouth. Designing through the joint attacks a known cause. "Unhornlike" begins to look like a claim with a mechanism behind it.
 
-The mechanism comes with a bill. The AH-425 is sensitive to the centering of the driver on its mount, and tiny differences in flare rate and alignment can produce significant variations in both frequency response and time behaviour. If the first segment of your horn lives in one part and the remainder in another, the two must share an axis. A little play in the bolt holes could be enough to leave a step on one side of the throat. An owner should expect to centre each driver with care, check the left channel against the right, and suspect the mounting before blaming the diaphragm.
+The mechanism comes with a bill. The AH-425 is sensitive to the centring of the driver on its mount, and tiny differences in flare rate and alignment can produce significant variations in both frequency response and time behaviour. If the first segment of your horn lives in one part and the remainder in another, the two must share an axis. A little play in the bolt holes could be enough to leave a step on one side of the throat. An owner should expect to centre each driver with care, check the left channel against the right, and suspect the mounting before blaming the diaphragm.
 
 There is a second consequence. Builders use Radian and Yamaha drivers on this horn too, but the profile was computed around the 288's exit. Anyone departing from that pairing should compare the exit angle and diameter of the alternative before ordering, because the argument for the joint is only as good as the fit.
 
@@ -62,7 +63,7 @@ There is a second consequence. Builders use Radian and Yamaha drivers on this ho
 
 One user reports usable response from about 750 Hz to 12 kHz with a GPA 288-H and no low-pass filter. A single installation is an indication and no more, but it agrees with the way systems are built: crossovers are reported at around 640 to 800 Hz, or 700 to 900 Hz, comfortably above the 425 Hz flare rate. Directivity is lost at around 500 Hz, which is said to be correct for the horn's specification. I accept that. A 420 mm mouth cannot hold a pattern indefinitely downward, and the practical lesson is to hand over to the woofer before it tries.
 
-With the Altec/GPA 416B below, one described system reaches around 99 to 100 dB at one metre for 2.83 volts, into a load of 12 to 20 ohms. Because 2.83 volts delivers less than a watt into impedances that high, the figure per watt would be higher still. The horn sits above the bass cabinet, its lip about half an inch forward of the front face, with about two inches of vertical spacing, and the drivers are time-aligned and in phase. Such efficiency explains why triode amplifiers of 20 watts a channel are proposed. It also explains the accompanying warning, that a sensitive loudspeaker can lay bare an amplifier's own colorations. Olson's prototypes were said to be even less suited to 200-watt Class AB transistor amplifiers than the Ariel.
+With the Altec/GPA 416B below, one described system reaches around 99 to 100 dB at one metre for 2.83 volts, into a load of 12 to 20 ohms. Because 2.83 volts delivers less than a watt into impedances that high, the figure per watt would be higher still. The horn sits above the bass cabinet, its lip about half an inch forward of the front face, with about two inches of vertical spacing, and the drivers are time-aligned and in phase. Such efficiency explains why triode amplifiers of 20 watts a channel are proposed. It also explains the accompanying warning, that a sensitive loudspeaker can lay bare an amplifier's own colourations. Olson's prototypes were said to be even less suited to 200-watt Class AB transistor amplifiers than the Ariel.
 
 Over the choice of driver, the witnesses part company. The alnico 288-H and 288-16H are the natural candidates, and builders credit them with a midrange that does not strain, joined to a treble without the glare they expect of a horn. Since this is the pairing the AH-425 was computed for, I have no quarrel with the choice.
 
@@ -76,7 +77,7 @@ Comparisons with finished loudspeakers are bolder. The prototypes were said to s
 
 Two narrower comparisons persuade me more, because they name what is traded. Beside the 18 Sound XT1464, the AH-425 can be used lower or with a less steep filter, though it may then want a supertweeter. Beside Crowe's horn number 1689, the larger AH-425 controls its coverage to a lower frequency. Both are the sort of thing its size and profile ought to deliver.
 
-So the third concession: the case for low coloration is credible. It rests on a stated method and a joint designed for its intended driver, and most of those who have built with the horn support it. What a buyer will not find is a published response curve with decibel limits, so a measuring microphone belongs in the budget. The case also lapses if the driver is off centre.
+So the third concession: the case for low colouration is credible. It rests on a stated method and a joint designed for its intended driver, and most of those who have built with the horn support it. What a buyer will not find is a published response curve with decibel limits, so a measuring microphone belongs in the budget. The case also lapses if the driver is off centre.
 
 ## Above Twelve Kilohertz
 

@@ -1,6 +1,6 @@
 ---
 title: "Twice the Iron, Nothing Else"
-seoTitle: "Equi=Tech Model Q review: owners' reports"
+seoTitle: "Equi=Tech Model Q review: owners' reports and price"
 brand: "equi-tech"
 kind: "review"
 layout: "noir"
@@ -14,19 +14,21 @@ summary: "The old mill builders made their walls about twice as thick as the roo
 date: "2026-07-22"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$4,590 / 1.5RQ, US dealer"
+priceUsd: 4590
 type: "Power Conditioner"
 pros: ["Cancels noise shared by both legs", "Generously built transformer"]
 cons: ["Less warm and full in one system", "A costly answer if the mains is clean"]
 pull: "Most of the harmful noise, it argues, comes from the connected equipment itself once that equipment is switched on."
-sources: [{"label": "equitech.com: rack mount", "url": "https://equitech.com/products/rack-mount/1-5rq/"}, {"label": "equitech.com: about equitech", "url": "https://equitech.com/about-equitech/testimonials/#tm-main"}, {"label": "6moons", "url": "https://6moons.com/audioreviews/equitech/4.html"}, {"label": "Audiogon: equi tech et 2rq fm balanced power conditioner isolation transformer 8 10 cond", "url": "https://www.audiogon.com/listings/lisbi11i-equi-tech-et-2rq-fm-balanced-power-conditioner-isolation-transformer-8-10-cond-ac-distribution"}, {"label": "What's Best Forum: equi tech wall cabinet system whole system power solution", "url": "https://www.whatsbestforum.com/threads/equi-tech-wall-cabinet-system-whole-system-power-solution.1137/page-2#post-14932"}, {"label": "Audiogon: how do you know if you need a power conditioner", "url": "https://forum.audiogon.com/discussions/how-do-you-know-if-you-need-a-power-conditioner/post?postid=732208#732208"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/120v-equi-tech-not-working-with-step-down-transformer-from-230v-50hz.63054/"}, {"label": "proaudiodesign.com: equitech 15rq", "url": "https://www.proaudiodesign.com/products/equitech-15rq?pr_prod_strat=similar&pr_rec_id=fdf873e61&pr_rec_pid=8215175954682&pr_ref_pid=6050675781&pr_seq=uniform"}, {"label": "kmraudio.com: equitech model q", "url": "https://kmraudio.com/products/equitech-model-q"}]
-image: {"src": "../../assets/photos/fade-equi-tech-model-q-1.webp", "alt": "The Model Q's brushed silver front panel, its red display reading 119 volts between the company emblem and a pair of rocker switches' worth of controls.", "fit": "cover", "tone": "graphite", "credit": "digitalaudioservice.de"}
-thumb: {"src": "../../assets/photos/fade-equi-tech-model-q-1.webp", "alt": "The Model Q's brushed silver front panel, its red display reading 119 volts between the company emblem and a pair of rocker switches' worth of controls.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Equi=Tech: 1.5RQ", "url": "https://equitech.com/products/rack-mount/1-5rq/"}, {"label": "Equi=Tech: testimonials", "url": "https://equitech.com/about-equitech/testimonials/"}, {"label": "6moons: Equi=Tech review", "url": "https://6moons.com/audioreviews/equitech/4.html"}, {"label": "Audiogon: ET-2RQ-FM listing", "url": "https://www.audiogon.com/listings/lisbi11i-equi-tech-et-2rq-fm-balanced-power-conditioner-isolation-transformer-8-10-cond-ac-distribution"}, {"label": "What's Best Forum: Equi=Tech wall cabinet system", "url": "https://www.whatsbestforum.com/threads/equi-tech-wall-cabinet-system-whole-system-power-solution.1137/page-2"}, {"label": "Audiogon: do you need a power conditioner?", "url": "https://forum.audiogon.com/discussions/how-do-you-know-if-you-need-a-power-conditioner/post?postid=732208"}, {"label": "Audio Science Review: Equi=Tech with a step-down transformer", "url": "https://www.audiosciencereview.com/forum/index.php?threads/120v-equi-tech-not-working-with-step-down-transformer-from-230v-50hz.63054/"}, {"label": "Pro Audio Design: Equitech 1.5RQ", "url": "https://www.proaudiodesign.com/products/equitech-15rq"}, {"label": "KMR Audio: Equitech Model Q", "url": "https://kmraudio.com/products/equitech-model-q"}]
+image: {"src": "../../assets/photos/cut-equi-tech-model-q-front.webp", "alt": "The Model Q's brushed silver front panel, with a red display reading 119 volts and rocker switches at either side", "fit": "contain", "tone": "studio", "credit": "digitalaudioservice.de"}
+thumb: {"src": "../../assets/photos/cut-equi-tech-model-q-front.webp", "alt": "The Model Q's brushed silver front panel, with a red display reading 119 volts and rocker switches at either side", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 The old mill builders made their walls about twice as thick as the roof required. The walls held themselves up, held everything else up, kept the heat in and most of the weather out, and asked for no steel frame, no humming plant in the basement and no man with a clipboard to come round each spring and confirm that the services propping up the whole affair were still switched on. Nothing else had to be installed.
 
-Equi=Tech's Model Q applies the same reasoning to the mains. Its transformer core, of grain-oriented silicon steel, carries roughly twice the mass its power rating calls for, and that surplus does the work which other power products hand to circuitry. There is no soft-start relay to tame the gulp of current at switch-on, no active semiconductor in attendance, no capacitor quietly ageing in a corner. The design is passive throughout: a very large piece of wound metal, with sockets.
+Equi=Tech's Model Q applies the same reasoning to the mains. Its transformer core, of grain-oriented silicon steel, carries roughly twice the mass its power rating calls for, and that surplus does the work which other power products hand to circuitry. There is no soft-start relay to tame the gulp of current at switch-on, no active semiconductor in attendance, no capacitor quietly ageing in a corner. The design is passive throughout: a very large piece of wound metal, with sockets. An American dealer lists the smallest rackmount version, the 1.5RQ, at $4,590, and a British one asks £8,215 for its Model Q, so the wall is meant for people whose systems already cost a good deal more.
 
 ## Walls Instead of Services
 
@@ -76,11 +78,11 @@ Masonry has to stand on something. The 1.5RQ measures a tidy 3.5 by 16 by 16 inc
 
 The wall-mounted 10WQ goes further still. It weighs 327 pounds, needs several strong people and is emphatically no weekend project; one example was fed from a 50-amp, 240-volt line. Another buyer brought in a contractor and an electrician, and added oxygen-free copper and three filtered circuits for his digital sources and digital bass amplifiers.
 
-![At the rear of the black chassis, the outlets and circuit breaker, with a white-labelled power cable in place.](../../assets/photos/fade-equi-tech-model-q-2.webp)
+![The rear of the black chassis: a duplex outlet with ground-fault protection beside the mains inlet, then the breaker and five more duplex pairs](../../assets/photos/fade-equi-tech-model-q-rear.webp)
 
-*At the rear of the black chassis, the outlets and circuit breaker, with a white-labelled power cable in place. Photo: pt.audio.*
+*The rear of the black chassis: a duplex outlet with ground-fault protection beside the mains inlet, then the breaker and five more duplex pairs. Photo: pt.audio.*
 
-The rack units are described as having twelve outlets: one ground-fault receptacle that stays live regardless of the front standby switch, for components that should never sleep, six white analogue sockets and four grey filtered digital ones. Those who count will arrive at eleven, and should ask the dealer about the twelfth before planning the rack. An owner of a prototype, meanwhile, regretted that it had only one filtered bank where the older 1.5R had two, and proposed giving up a pair of sockets to pay for the second. Anyone with a server, a transport and a separate converter will see his point.
+The rack units are described as having twelve outlets: one ground-fault receptacle that stays live regardless of the front standby switch, for components that should never sleep, six white analogue sockets and four grey filtered digital ones. Those who count will arrive at eleven; the photograph supplies the twelfth, since the ground-fault outlet is a duplex with two sockets. An owner of a prototype, meanwhile, regretted that it had only one filtered bank where the older 1.5R had two, and proposed giving up a pair of sockets to pay for the second. Anyone with a server, a transport and a separate converter will see his point.
 
 Domestic safety deserves a sober paragraph. One objection holds that balanced power, with neither leg at neutral potential, belongs in professional studios with complex wiring and qualified people to mind it. On the other side of the ledger, a 30mA ground-fault device on a Model Q's output has been found to hold without nuisance tripping. Neither remark disposes of the other, and your electrician should hear both.
 

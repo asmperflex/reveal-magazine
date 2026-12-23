@@ -10,7 +10,7 @@ tier: "high"
 category: "analogue"
 product: "Kuzma Stabi XL"
 dek: "Two slabs of brass and a heavy platter, with the levelling left to whatever stands beneath."
-summary: "The knob is what people remembered. When the Stabi XL was first shown, at the London Hi-Fi Show in 1999, a report of the year called it Kuzma's \"ultimate\" statement and recorded that only 25 would be made for the whole world."
+summary: "The Kuzma Stabi XL is a 77-kilogram Slovenian turntable of brass, aluminium and acrylic, $18,000 without an arm in 2007. It is quick, detailed and steady, and tells the truth about the rest of the system. It suits an owner with a solid, level floor or the will to build one."
 date: "2026-08-01"
 updated: "2026-12-23"
 readMinutes: 10
@@ -20,13 +20,13 @@ type: "Turntable"
 pros: ["Quiet, steady two-motor drive", "Very rigid high-mass design"]
 cons: ["No suspension, so the support matters", "Hard to find properly set up in a showroom"]
 pull: "One reviewer found the two-motor drive quiet and rock-solid, which is about what one asks of a motor."
-sources: [{"label": "kuzma.si: about us", "url": "https://www.kuzma.si/about-us"}, {"label": "kuzma.si", "url": "https://www.kuzma.si/history.html"}, {"label": "Stereophile: kuzma stabi xl turntable air line tonearm", "url": "http://stereophile.com/content/kuzma-stabi-xl-turntable-air-line-tonearm"}, {"label": "The Absolute Sound: kuzma stabi xl turntable air line arm walker proscenium black diamond record", "url": "https://www.theabsolutesound.com/articles/kuzma-stabi-xl-turntable-air-line-arm-walker-proscenium-black-diamond-record-player/"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/hifishow99/sept23b.htm"}, {"label": "What's Best Forum: how heavy is your turntable", "url": "https://www.whatsbestforum.com/threads/how-heavy-is-your-turntable.13247/page-2"}, {"label": "Audiogon: kuzma stabi xl", "url": "https://forum.audiogon.com/discussions/kuzma-stabi-xl/post?postid=532587"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/736?by_user=albertporter#19422"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/98471-interessanter-bericht-%C3%BCber-einen-kuzma-stabi-xl-mit-4point/"}, {"label": "analogplanet.com: kuzma stabi xl turntable air line tonearm specifications", "url": "https://www.analogplanet.com/content/kuzma-stabi-xl-turntable-air-line-tonearm-specifications"}, {"label": "samara.pult.ru: proigryvatel vinila kuzma stabi xl", "url": "https://samara.pult.ru/product/proigryvatel-vinila-kuzma-stabi-xl"}]
-image: {"src": "../../assets/photos/fade-kuzma-stabi-xl-1.webp", "alt": "Black finish, grey-striped platter: a Stabi XL with 4Point tonearm, Mitutoyo digital gauge and, standing apart, a pump unit with its blue air tube.", "fit": "cover", "tone": "graphite", "credit": "Kuzma"}
-thumb: {"src": "../../assets/photos/fade-kuzma-stabi-xl-1.webp", "alt": "Black finish, grey-striped platter: a Stabi XL with 4Point tonearm, Mitutoyo digital gauge and, standing apart, a pump unit with its blue air tube.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Kuzma: about us", "url": "https://www.kuzma.si/about-us"}, {"label": "Kuzma: history", "url": "https://www.kuzma.si/history.html"}, {"label": "Stereophile: Stabi XL and Air Line review (2007)", "url": "http://stereophile.com/content/kuzma-stabi-xl-turntable-air-line-tonearm"}, {"label": "The Absolute Sound: Stabi XL and Walker Black Diamond compared", "url": "https://www.theabsolutesound.com/articles/kuzma-stabi-xl-turntable-air-line-arm-walker-proscenium-black-diamond-record-player/"}, {"label": "Enjoy the Music: London Hi-Fi Show 1999", "url": "https://enjoythemusic.com/hifishow99/sept23b.htm"}, {"label": "What's Best Forum: how heavy is your turntable", "url": "https://www.whatsbestforum.com/threads/how-heavy-is-your-turntable.13247/page-2"}, {"label": "Audiogon: Kuzma Stabi XL", "url": "https://forum.audiogon.com/discussions/kuzma-stabi-xl/post?postid=532587"}, {"label": "Audiogon: a system with a Stabi XL", "url": "https://www.audiogon.com/systems/736?by_user=albertporter"}, {"label": "Analog Forum (Germany): a Stabi XL with 4Point", "url": "https://www.analog-forum.de/wbboard/index.php?thread/98471-interessanter-bericht-%C3%BCber-einen-kuzma-stabi-xl-mit-4point/"}, {"label": "Analog Planet: specifications", "url": "https://www.analogplanet.com/content/kuzma-stabi-xl-turntable-air-line-tonearm-specifications"}, {"label": "Pult.ru: Stabi XL", "url": "https://samara.pult.ru/product/proigryvatel-vinila-kuzma-stabi-xl"}]
+image: {"src": "../../assets/photos/cut-kuzma-stabi-xl-black.webp", "alt": "A later single-motor Stabi XL in black, with its blue drive belt, a 4Point tonearm on the height-adjustable tower and a Mitutoyo digital gauge.", "fit": "contain", "tone": "studio", "credit": "Kuzma"}
+thumb: {"src": "../../assets/photos/cut-kuzma-stabi-xl-black.webp", "alt": "A later single-motor Stabi XL in black, with its blue drive belt, a 4Point tonearm on the height-adjustable tower and a Mitutoyo digital gauge.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
-The knob is what people remembered. When the Stabi XL was first shown, at the London Hi-Fi Show in 1999, a report of the year called it Kuzma's "ultimate" statement and recorded that only 25 would be made for the whole world. Scarcity and ambition will draw a crowd at any show. Yet much of the interest settled on something more practical: the ease with which vertical tracking angle could be adjusted. Owners of many record players had learned to approach that chore with a hex key, a steady hand and some reluctance. Here it had been given a knurled knob and a brass column of its own, standing beside the platter like a fixture from a toolroom, so that the height of the arm became a setting to be chosen, noted and returned to.
+The knob is what people remembered. When the Stabi XL was first shown, at the London Hi-Fi Show in 1999, a report of the year called it Kuzma's "ultimate" statement and recorded that only 25 would be made for the whole world. Scarcity and ambition will draw a crowd at any show. Yet much of the interest settled on something more practical: the ease with which vertical tracking angle could be adjusted. Owners of many record players had learned to approach that chore with a hex key, a steady hand and some reluctance. Here it had been given a knurled knob and a brass column of its own, standing beside the platter like a fixture from a toolroom, so that the height of the arm became a setting to be chosen, noted and returned to. By 2007 the turntable cost $18,000 before any arm was fitted, a sum for the listener whose floor, as much as his purse, could bear it.
 
 The rest of the design was less accommodating. It had no rectangular plinth. It had no suspension. It offered no means of levelling itself, or its arm tower.
 
@@ -54,9 +54,9 @@ The tower is where the visitors of 1999 had their reward. It consists of two hol
 
 The price of a separate pillar is paid on the first day. The whole tower, with its arm, has to be moved, rotated and levelled relative to the platter. No common chassis guarantees that two parts sharing a shelf also share a plane. The job is closer to aligning a machine tool on a bench than to unpacking an appliance, and it asks for patience and a good spirit level.
 
-![A later version of the model, with brass-finished base and motor housings, a black platter marked by two clear rings, a black arm and a digital speed display at the right.](../../assets/photos/fade-kuzma-stabi-xl-2.webp)
+![Brass base and motor housings, a layered black platter and the arm tower, whose digital gauge reads the height of the arm](../../assets/photos/cut-kuzma-stabi-xl-brass.webp)
 
-*A later version of the model, with brass-finished base and motor housings, a black platter marked by two clear rings, a black arm and a digital speed display at the right. Photo: Kuzma.*
+*Brass base and motor housings, a layered black platter and the arm tower, whose digital gauge reads the height of the arm. Photo: Kuzma.*
 
 ## What the Decade Added
 
@@ -68,11 +68,11 @@ The arm that shared the deck's best-known reviews was Kuzma's own Air Line, a ta
 
 Air arrives at 65 psi from a regulated, oil-lubricated compressor that now and then spits loudly in the course of its duty cycle. The sensible home for it is another room, with the supply brought through 4 mm PVC pipe. The arm is also very sensitive to level, which returns us, inevitably, to the floor.
 
-When *Stereophile* reviewed the combination in 2007, the turntable cost $18,000 and the Air Line a further $8,000. It is not the only partner. The 4Point, including its 14-inch form, has been used on the XL DC, in one owner's case with a Koetsu Rosewood Signature Platinum feeding a Naim 500 Series system. The adjustable tower has carried a Graham Phantom B44, with the Air Line on a fixed tower so that both arms stayed mounted. With a Titan i cartridge the Graham was described as nearly ideal, its bass immovable and its treble free of grain.
+When *Stereophile* reviewed the combination in 2007, the Air Line added a further $8,000 to the turntable's price. It is not the only partner. The 4Point, including its 14-inch form, has been used on the XL DC, in one owner's case with a Koetsu Rosewood Signature Platinum feeding a Naim 500 Series system. The adjustable tower has carried a Graham Phantom B44, with the Air Line on a fixed tower so that both arms stayed mounted. With a Titan i cartridge the Graham was described as nearly ideal, its bass immovable and its treble free of grain.
 
-![Two black arms, a platter with three silver bands, a gold-coloured spindle and gold-coloured weights and bases: the Stabi XL's separate parts, plainly legible.](../../assets/photos/fade-kuzma-stabi-xl-3.webp)
+![Two arms on two brass towers around one platter: the Stabi XL's separate parts, plainly legible](../../assets/photos/cut-kuzma-stabi-xl-two-arms.webp)
 
-*Two black arms, a platter with three silver bands, a gold-coloured spindle and gold-coloured weights and bases: the Stabi XL's separate parts, plainly legible. Photo: goldenacoustics.gr.*
+*Two arms on two brass towers around one platter: the Stabi XL's separate parts, plainly legible. Photo: goldenacoustics.gr.*
 
 ## Attack and Sustain
 

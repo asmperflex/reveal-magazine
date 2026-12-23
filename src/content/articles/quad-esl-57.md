@@ -10,21 +10,22 @@ tier: "high"
 category: "loudspeakers"
 product: "Quad ESL-57"
 dek: "The first full-range electrostatic on sale, still inviting one listener at a time."
-summary: "Keep it two feet, at the very least, from any parallel wall, and three from the corners. Choose a room of small or middling size."
+summary: "The Quad ESL-57 was the first full-range electrostatic loudspeaker on general sale, £52 each in 1957. Its midrange still sets a standard, for one listener at a time in a small or middling room. It cannot play loud or very deep, and old panels need inspection."
 date: "2026-08-02"
 updated: "2026-12-23"
 readMinutes: 8
+price: "£52 each / 1957"
 type: "Floorstanding Speaker"
 pros: ["Celebrated delicacy", "Draws only 6 watts from the mains"]
 cons: ["Narrow treble seat", "Limited loudness and tolerance of amplifiers"]
 pull: "One may admire the contrast between the delicacy of the material and the firmness of its handling."
-sources: [{"label": "quad-hifi.co.uk: electrostatic speakers", "url": "https://quad-hifi.co.uk/collections/electrostatic-speakers"}, {"label": "Hi-Fi News: quad esl esl 57 vintage", "url": "https://www.hifinews.com/content/quad-esl-esl-57-vintage?qt-related_posts=0#qt-related_posts"}, {"label": "The Absolute Sound: tas legacy quad esl 57 loudspeaker", "url": "https://www.theabsolutesound.com/articles/tas-legacy-quad-esl-57-loudspeaker/"}, {"label": "Enjoy the Music: Robyatt Audio Quad ES57 RA Ultimate", "url": "https://enjoythemusic.com/Capital_Audiofest_2026/Clark/Robyatt_Audio_Quad_ES57_RA_Ultimate.htm"}, {"label": "diyAudio: quad esl 57 question", "url": "https://www.diyaudio.com/community/threads/quad-esl-57-question.112142/#post-2092875"}, {"label": "Audiogon: quad esl 57 planars", "url": "https://www.audiogon.com/listings/lisaj0gi-quad-esl-57-planars?refsource=hifishark"}, {"label": "AudioKarma: quad esl 57 speakers something i dont understand and vfets", "url": "https://audiokarma.org/forums/threads/quad-esl-57-speakers-something-i-dont-understand-and-vfets.117200/#post-1242512"}, {"label": "Audiogon: the hub quad esl 57 some good things last a lifetime", "url": "https://forum.audiogon.com/discussions/the-hub-quad-esl-57-some-good-things-last-a-lifetime/by_member?username=stanwal"}, {"label": "soundandvision.com: quad esl 57 electrostatic speaker", "url": "https://www.soundandvision.com/content/quad-esl-57-electrostatic-speaker"}, {"label": "psaudio.com: the original quad esl", "url": "https://www.psaudio.com/blogs/copper/the-original-quad-esl"}]
-image: {"src": "../../assets/photos/fade-quad-esl-57-57.webp", "alt": "Dark, vertically striped and edged in light wood, the ESL-57 stands on tapered legs in a warmly lit room.", "fit": "cover", "tone": "graphite", "credit": "audio-head.com"}
-thumb: {"src": "../../assets/photos/fade-quad-esl-57-57.webp", "alt": "Dark, vertically striped and edged in light wood, the ESL-57 stands on tapered legs in a warmly lit room.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Quad: electrostatic speakers", "url": "https://quad-hifi.co.uk/collections/electrostatic-speakers"}, {"label": "Hi-Fi News: Quad ESL (ESL-57), vintage review", "url": "https://www.hifinews.com/content/quad-esl-esl-57-vintage?qt-related_posts=0"}, {"label": "The Absolute Sound: TAS Legacy, Quad ESL-57", "url": "https://www.theabsolutesound.com/articles/tas-legacy-quad-esl-57-loudspeaker/"}, {"label": "Enjoy the Music: Robyatt Audio Quad", "url": "https://enjoythemusic.com/Capital_Audiofest_2026/Clark/Robyatt_Audio_Quad_ES57_RA_Ultimate.htm"}, {"label": "diyAudio: ESL-57 question", "url": "https://www.diyaudio.com/community/threads/quad-esl-57-question.112142/"}, {"label": "Audiogon: Quad ESL-57, listing", "url": "https://www.audiogon.com/listings/lisaj0gi-quad-esl-57-planars?refsource=hifishark"}, {"label": "AudioKarma: ESL-57 and amplifiers", "url": "https://audiokarma.org/forums/threads/quad-esl-57-speakers-something-i-dont-understand-and-vfets.117200/"}, {"label": "Audiogon: the Quad ESL-57 discussed", "url": "https://forum.audiogon.com/discussions/the-hub-quad-esl-57-some-good-things-last-a-lifetime"}, {"label": "Sound & Vision: Quad ESL-57", "url": "https://www.soundandvision.com/content/quad-esl-57-electrostatic-speaker"}, {"label": "PS Audio: the original Quad ESL", "url": "https://www.psaudio.com/blogs/copper/the-original-quad-esl"}]
+image: {"src": "../../assets/photos/fade-quad-esl-57-pair.webp", "alt": "A pair of ESL-57s with black grilles and wood edges, standing on their short tapered legs on a tiled floor.", "fit": "cover", "tone": "graphite", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/fade-quad-esl-57-pair.webp", "alt": "A pair of ESL-57s with black grilles and wood edges, standing on their short tapered legs on a tiled floor.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
-Keep it two feet, at the very least, from any parallel wall, and three from the corners. Choose a room of small or middling size. Arrange yourself and the pair in something close to an equilateral triangle. Set out one chair. These are the house rules of the Quad ESL-57.
+Keep it two feet, at the very least, from any parallel wall, and three from the corners. Choose a room of small or middling size. Arrange yourself and the pair in something close to an equilateral triangle. Set out one chair. These are the house rules of the Quad ESL-57, which cost £52 apiece when it appeared in 1957 and is now a second-hand purchase for the solitary, patient listener.
 
 The single chair is no affectation. The loudspeaker spreads its output through roughly 70 degrees horizontally, which is civil enough, but through only about 15 degrees vertically, so that a listener who slouches, stands or perches on the arm of the sofa has, as far as the treble is concerned, begun to leave the room. Worse, only the central few inches of the tweeter panel produce anything above 7 kHz. The upper reaches of a cymbal, the breath around a flute and much of what tells the ear where a violin ends and the hall begins are therefore dispatched along a narrow path, towards one head, at one height. A companion seated politely alongside will receive a perfectly pleasant but duller account of the evening.
 
@@ -36,9 +37,13 @@ This is why the room matters so much. Push the speaker back like a sideboard and
 
 The layout of the panel explains the rest. A central tweeter section is flanked by a bass panel on either side. The whole is wide, but the part that handles the highest frequencies is small and sits in the middle, so angle and seat position deserve more patience than they usually get. Toe-in decides whether that central strip is addressing you or the bookcase.
 
-Obedience is rewarded chiefly in the middle of the band. Voices, strings and woodwind come from a light, open-backed panel, with no cabinet around it to add its own hum of agreement. The ESL-57's long-standing name for midrange naturalness rests largely here: a singer is given a chest and throat of her own, and none borrowed from a wooden enclosure. The price is that it is very nearly a one-person speaker. Those who entertain will find this awkward.
+Obedience is rewarded chiefly in the middle of the band. Voices, strings and woodwind come from a light, open-backed panel, with no cabinet around it to add its own hum of agreement. The ESL-57's long-standing name for midrange naturalness rests largely here: a singer is given a chest and throat of their own, and none borrowed from a wooden enclosure. The price is that it is very nearly a one-person speaker. Those who entertain will find this awkward.
 
 They may also have to explain the furniture. Each speaker stands 800 mm high, 875 mm wide and 267 mm deep, weighs about 16 kg, and presents its metal grille in a shape sometimes likened to a sailboat. Opinion divides sharply. Some regard it as a handsome piece of its period. Others would prefer it moored elsewhere. The grilles and dust covers have their own critics, who consider them an acoustic intrusion, though most owners accept them as one accepts a fireguard: not beautiful, but preferable to the alternative.
+
+![The bronze-grilled version in use: two panels angled toward one chair, with the turntable and amplifier between them](../../assets/photos/fade-quad-esl-57-room.webp)
+
+*The bronze-grilled version in use: two panels angled toward one chair, with the turntable and amplifier between them. Photo: audio-head.com.*
 
 <!-- cut -->
 

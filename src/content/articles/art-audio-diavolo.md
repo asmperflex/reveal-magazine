@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Art Audio Diavolo"
 dek: "A single-ended 300B amplifier asked for more watts than the valve usually gives."
-summary: "A violin has to reach the last row of the hall from a box small enough to fit under a chin. The maker cannot enlarge the body without turning it into something else, so the work happens at the margins: a little less wood in the plate, which frees it to move and weakens it against the pull of the strings; a soundpost shifted by a fingernail's width toward brilliance and then, when brilliance turns to glare, shifted part of the way back."
+summary: "The Art Audio Diavolo is a British single-ended amplifier built around the 300B valve, with ten watts a channel, or thirteen with stronger KR valves, at roughly $6,600 to $7,000 when new. It suits owners of sensitive loudspeakers who want body and drive with their valve colour."
 date: "2026-08-03"
 updated: "2026-12-23"
 readMinutes: 9
@@ -20,19 +20,19 @@ type: "Power Amplifier"
 pros: ["Touch of warmth with believable colour", "Optional volume control"]
 cons: ["A Wavac rival is quicker and more alive", "Bass can linger with careless placement"]
 pull: "Listeners also describe a slight softening of attack in the upper midrange and a touch of warmth, even romance."
-sources: [{"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/0104/artaudiodiavolo.htm"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/%21ev/artykuly/23_12_2008/art.html"}, {"label": "6moons: tuberolling 2", "url": "http://www.6moons.com/audioreviews/tuberolling/tuberolling_2.html"}, {"label": "Audiogon: art audio diavolo 13 watts of tube magic tube", "url": "https://www.audiogon.com/listings/lis9b21a-art-audio-diavolo-13-watts-of-tube-magic-tube"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=8662&s=6484b53d780613da50901c801b45b563&pp=10&page=1"}, {"label": "Audiogon: higher output set or se tube amp for daedalus spea", "url": "https://forum.audiogon.com/discussions/higher-output-set-or-se-tube-amp-for-daedalus-spea"}, {"label": "What's Best Forum: what are some of the top 845 amplifiers you have heard", "url": "https://www.whatsbestforum.com/threads/what-are-some-of-the-top-845-amplifiers-you-have-heard.31294/page-4#post-681900"}, {"label": "artaudio.co.uk: the diavolo mk2 t single ended triode", "url": "https://artaudio.co.uk/the-diavolo-mk2-t-single-ended-triode/"}, {"label": "AudioAsylum.com", "url": "https://www.AudioAsylum.com/cgi/vt.mpl?f=tubes&m=758"}]
-image: {"src": "../../assets/photos/fade-art-audio-diavolo-1.webp", "alt": "Three chrome covers for the transformers, two large glass envelopes for the output: the problem and the means, in plain view", "fit": "cover", "tone": "graphite", "credit": "artaudio.co.uk"}
-thumb: {"src": "../../assets/photos/fade-art-audio-diavolo-1.webp", "alt": "Three chrome covers for the transformers, two large glass envelopes for the output: the problem and the means, in plain view", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: Diavolo review (2004)", "url": "https://enjoythemusic.com/magazine/equipment/0104/artaudiodiavolo.htm"}, {"label": "High Fidelity (Poland): Diavolo review (2008)", "url": "https://highfidelity.pl/%21ev/artykuly/23_12_2008/art.html"}, {"label": "6moons: tube rolling, with a Diavolo in the system", "url": "http://www.6moons.com/audioreviews/tuberolling/tuberolling_2.html"}, {"label": "Audiogon: Diavolo, listing", "url": "https://www.audiogon.com/listings/lis9b21a-art-audio-diavolo-13-watts-of-tube-magic-tube"}, {"label": "The Art of Sound: Art Audio amplifiers", "url": "https://theartofsound.net/forum/printthread.php?t=8662&s=6484b53d780613da50901c801b45b563&pp=10&page=1"}, {"label": "Audiogon: SET amplifiers for Daedalus speakers", "url": "https://forum.audiogon.com/discussions/higher-output-set-or-se-tube-amp-for-daedalus-spea"}, {"label": "What's Best Forum: 845 amplifiers", "url": "https://www.whatsbestforum.com/threads/what-are-some-of-the-top-845-amplifiers-you-have-heard.31294/page-4"}, {"label": "Art Audio: Diavolo MK2-T", "url": "https://artaudio.co.uk/the-diavolo-mk2-t-single-ended-triode/"}, {"label": "Audio Asylum: Diavolo and Cardinal compared (1999)", "url": "https://www.AudioAsylum.com/cgi/vt.mpl?f=tubes&m=758"}]
+image: {"src": "../../assets/photos/melt-art-audio-diavolo-front.webp", "alt": "Three chrome covers for the transformers, two large glass envelopes for the output, and the Diavolo nameplate between the small valves", "fit": "contain", "tone": "studio", "credit": "artaudio.co.uk"}
+thumb: {"src": "../../assets/photos/melt-art-audio-diavolo-front.webp", "alt": "Three chrome covers for the transformers, two large glass envelopes for the output, and the Diavolo nameplate between the small valves", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
 A violin has to reach the last row of the hall from a box small enough to fit under a chin. The maker cannot enlarge the body without turning it into something else, so the work happens at the margins: a little less wood in the plate, which frees it to move and weakens it against the pull of the strings; a soundpost shifted by a fingernail's width toward brilliance and then, when brilliance turns to glare, shifted part of the way back. Each gain is entered against a loss until the instrument carries. Or shouts.
 
-Tom Willis of Art Audio took up the same problem with the 300B, a directly heated triode prized for its handling of small signals and rationed in how large a signal it can deliver. To make it move real loudspeakers and keep hold of a bass line, he had to work on everything around the glass, then decide how hard the glass itself could be driven. He called the result Diavolo. It offers thirteen watts, on certain conditions.
+Tom Willis of Art Audio took up the same problem with the 300B, a directly heated triode prized for its handling of small signals and rationed in how large a signal it can deliver. To make it move real loudspeakers and keep hold of a bass line, he had to work on everything around the glass, then decide how hard the glass itself could be driven. He called the result Diavolo. It offers thirteen watts, on certain conditions, and cost roughly $6,600 to $7,000 when new. It was meant for the listener who loves the valve and owns loudspeakers that most such amplifiers cannot quite move.
 
 ## The Scaling Problem
 
-The Diavolo is a stereo single-ended triode power amplifier introduced around 2000, though listeners were already arguing about it in 1999. It originally sold for roughly $6,600 to $7,000. A later TW Ref version was listed in Britain at £7,570 in 2012.
+The Diavolo is a stereo single-ended triode power amplifier introduced around 2000, though listeners were already arguing about it in 1999. A later TW Ref version was listed in Britain at £7,570 in 2012.
 
 Willis states his aim as "more music, more melody, more information," pursued through careful composition of established valve technology. The enemy is the thin, underfed character of the typical low-power SET.
 
@@ -72,9 +72,9 @@ Set against the Audio Note Meishu, a 300B integrated, the Diavolo was found by o
 
 A 1999 comparison with the Wavelength Cardinal XS gave the Diavolo the advantage in power, dynamics and bass, and gave the Cardinal the finesse. The writer placed both toward the analytical side of the SET family.
 
-![Behind the perforated black cover and four black knobs, the glass stands to the rear](../../assets/photos/fade-art-audio-diavolo-2.webp)
+![Not the Diavolo: a black control unit with a perforated cover and a row of knobs, photographed with a power amplifier's valves behind it](../../assets/photos/fade-art-audio-diavolo-2.webp)
 
-*Behind the perforated black cover and four black knobs, the glass stands to the rear. Photo: 6moons.com.*
+*Not the Diavolo: a black control unit with a perforated cover and a row of knobs, photographed with a power amplifier's valves behind it. Photo: 6moons.com.*
 
 Within Art Audio's own range, the Symphony II is described as sweeter, more intimate and more concerned with the treble. The Diavolo is more neutral, more powerful and reaches lower, although one reviewer heard it as "slightly dry" beside its stablemate.
 
@@ -98,9 +98,9 @@ The preamplifier can shift the balance further. Art Audio's Conductor was design
 
 Begin at the back. The binding posts are tapered and knurled, tightened by hand, and capable of shearing bare wire. Two worked loose on one review sample. Terminate the cables, and check the posts on any used unit.
 
-![Gold-finished covers above, four red and black posts behind: inspect the latter before trusting them with bare wire](../../assets/photos/fade-art-audio-diavolo-3.webp)
+![Gold-finished covers above, red and black posts behind: inspect the latter before trusting them with bare wire](../../assets/photos/fade-art-audio-diavolo-rear.webp)
 
-*Gold-finished covers above, four red and black posts behind: inspect the latter before trusting them with bare wire. Photo: audiog.com.*
+*Gold-finished covers above, red and black posts behind: inspect the latter before trusting them with bare wire. Photo: audiog.com.*
 
 The power transformer runs quite hot. This is normal for single-ended designs, which draw heavily whether or not anything is playing, but it means leaving air above and around the chassis. The amplifier weighs 27.2 kg in the 2004 description and 28 kg as the MK2-T, on a footprint of about 18 by 14 inches. Choose the shelf first.
 

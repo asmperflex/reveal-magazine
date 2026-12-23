@@ -10,23 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Acoustique Quality AQ Passion"
 dek: "A Czech floorstander that sounded thin with one amplifier and right with another."
-summary: "The first witness fed the AQ Passion from a solid-state preamplifier and Class D amplification, and did not much care for what came back. The sound leaned thin and bright, with a hardness to it."
+summary: "The AQ Passion is a Czech three-way floorstander, $20,000 a pair at CES in 2017, with a heavily damped cabinet and Scan-Speak drivers. It sounded thin with one amplifier and fuller with valves ahead of it. It suits a patient owner who will build a system around it."
 date: "2026-08-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$20,000–22,000 / pair"
+price: "$20,000 / pair, Stereophile 2017"
 priceUsd: 20000
 type: "Floorstanding Speaker"
 pros: ["Capable bass and dynamics, one reviewer judged", "Air-core coils of heavy gauge"]
 cons: ["Thin and bright with the wrong partner", "Priced among strong rivals"]
 pull: "A cabinet with a warm resonance of its own can flatter a lean amplifier."
-sources: [{"label": "aq.cz", "url": "https://www.aq.cz/aq-passion-25-p31426/"}, {"label": "Stereophile: acoustique quality", "url": "https://stereophile.com/content/acoustique-quality"}, {"label": "Enjoy the Music: Acoustique Quality", "url": "https://enjoythemusic.com/CES_2017/Press_Center/Acoustique_Quality.htm"}, {"label": "Stereo Times: acoustique quality passion loudspeaker page 2", "url": "https://stereotimes.com/post/acoustique-quality-passion-loudspeaker-page-2/"}, {"label": "impressivia.hu: acoustique quality", "url": "https://impressivia.hu/markaink/acoustique-quality/?filtering=1&filter_product_brand=673"}, {"label": "aqaudio.cz: about us", "url": "https://www.aqaudio.cz/en/about-us/"}]
-image: {"src": "../../assets/photos/fade-acoustique-quality-aq-passion-1.webp", "alt": "The Passion in matte black, seen head-on, with its port set low in the baffle and a silver strip along the side", "fit": "cover", "tone": "graphite", "credit": "theaudiolegacy.com"}
-thumb: {"src": "../../assets/photos/fade-acoustique-quality-aq-passion-1.webp", "alt": "The Passion in matte black, seen head-on, with its port set low in the baffle and a silver strip along the side", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Acoustique Quality: Passion 25", "url": "https://www.aq.cz/aq-passion-25-p31426/"}, {"label": "Stereophile: Acoustique Quality at CES 2017", "url": "https://stereophile.com/content/acoustique-quality"}, {"label": "Enjoy the Music: Acoustique Quality at CES 2017", "url": "https://enjoythemusic.com/CES_2017/Press_Center/Acoustique_Quality.htm"}, {"label": "Stereo Times: AQ Passion review", "url": "https://stereotimes.com/post/acoustique-quality-passion-loudspeaker-page-2/"}, {"label": "Impressivia (Hungary): Acoustique Quality", "url": "https://impressivia.hu/markaink/acoustique-quality/?filtering=1&filter_product_brand=673"}, {"label": "Acoustique Quality: about us", "url": "https://www.aqaudio.cz/en/about-us/"}]
+image: {"src": "../../assets/photos/cut-acoustique-quality-aq-passion-white.webp", "alt": "A white pair of Passions seen from above: three drivers strung along a dark seam, and cabinet sides that curve away from the baffle", "fit": "contain", "tone": "studio", "credit": "jbd-usa.com"}
+thumb: {"src": "../../assets/photos/cut-acoustique-quality-aq-passion-white.webp", "alt": "A white pair of Passions seen from above: three drivers strung along a dark seam, and cabinet sides that curve away from the baffle", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-The first witness fed the AQ Passion from a solid-state preamplifier and Class D amplification, and did not much care for what came back. The sound leaned thin and bright, with a hardness to it. There was plenty of apparent detail, but apparent detail is a slippery thing, and the question arose whether it was tonally correct or merely conspicuous. A convincing, dimensional soundstage also proved difficult to establish at first. These are specific complaints from a professional reviewer, and they deserve to be heard before anyone speaks for the defence.
+The first witness fed the AQ Passion from a solid-state preamplifier and Class D amplification, and did not much care for what came back. The sound leaned thin and bright, with a hardness to it. There was plenty of apparent detail, but apparent detail is a slippery thing, and the question arose whether it was tonally correct or merely conspicuous. A convincing, dimensional soundstage also proved difficult to establish at first. These are specific complaints from a professional reviewer, and they deserve to be heard before anyone speaks for the defence. At $20,000 a pair, *Stereophile*'s figure from CES 2017, the Passion is aimed at listeners with the patience to match a system to it.
 
 The second witness, a Slovak reviewer, drove the Passion with an Arcam A49 integrated amplifier and reported something rather different. The treble had sufficient reserve, which suggests a top end working inside its limits. Detail was well separated. There were reservations, chiefly a suspicion that the bass and dynamics had more to give with higher-tier electronics, but thinness and hardness were not the burden of the account.
 
@@ -88,13 +88,9 @@ The practical counsel is plain. Audition the Passion with the electronics you me
 
 ## The Smaller Siblings' Advantage
 
-The price of admission varies with source and edition. In the United States it is given as $20,000 to $22,000 a pair, in Europe as €17,980, and a special festival edition was listed at CZK 499,000. For the standard model, the owner must also accommodate two cabinets of 55 kg, each well over a metre tall, and then supply electronics that will not reopen the matter of thinness.
+The price of admission varies with source and edition. *Stereophile* gave $20,000 a pair in January 2017 and another American source has $22,000; in Europe it appears at €17,980, and a special festival edition was listed at CZK 499,000. For the standard model, the owner must also accommodate two cabinets of 55 kg, each well over a metre tall, and then supply electronics that will not reopen the matter of thinness.
 
-![A white pair angled across the frame, showing how the cabinet sides curve away from the baffle](../../assets/photos/fade-acoustique-quality-aq-passion-2.webp)
-
-*A white pair angled across the frame, showing how the cabinet sides curve away from the baffle. Photo: jbd-usa.com.*
-
-Within AQ's own catalogue there are other answers. The Passion Teen is a stand-mounted model, described as the more audiophile-oriented of the two relations considered here. A listener whose space or habits favour a stand-mount may reasonably begin there. The Passion Orca is the lifestyle-oriented member, with a sound described as more aggressive. Someone who wants a forward presentation, and has no wish to spend months coaxing it from a chain of electronics, may find that it states its intentions more readily.
+Within AQ's own catalogue there are other answers. *Stereophile* gave the Teen and the Orca $6,000 a pair each, less than a third of the flagship's price. The Passion Teen is a stand-mounted model, described as the more audiophile-oriented of the two relations considered here. A listener whose space or habits favour a stand-mount may reasonably begin there. The Passion Orca is the lifestyle-oriented member, with a sound described as more aggressive. Someone who wants a forward presentation, and has no wish to spend months coaxing it from a chain of electronics, may find that it states its intentions more readily.
 
 Neither is the flagship, and neither is offered as such. Their advantage is that they ask a narrower question of their owners. The Teen may suit the person drawn to the family who would rather not live with a floorstander; the Orca, the person who already knows that liveliness is the point.
 
