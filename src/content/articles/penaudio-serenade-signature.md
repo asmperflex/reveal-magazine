@@ -10,25 +10,27 @@ tier: "high"
 category: "loudspeakers"
 product: "Penaudio Serenade Signature"
 dek: "A narrow Finnish tower with edges of layered birch and no wish to impress by size."
-summary: "Brightness sells loudspeakers. A lifted treble makes cymbals glitter across a showroom, a forward midrange pulls the singer a step nearer than the engineer placed her, and a loosened bass sounds larger than it is deep."
+summary: "A slim Finnish three-way tuned by ear to be warm and unforced, at $10,999 a pair. What its magnesium cones and rear ports ask of an amplifier and a room, and which published figures do not agree."
 date: "2026-08-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$10,999 / pair"
+price: "$10,999 / pair, US"
 priceUsd: 10999
 type: "Floorstanding Speaker"
-pros: ["Less grain on voices and strings is the aim", "Slim and handsomely finished"]
-cons: ["Modest sensitivity", "Published details do not all agree"]
+pros: ["Less grain on voices and strings is the aim", "Slim and handsomely finished", "Ready for Devialet's bass processing"]
+cons: ["Modest sensitivity into 4 ohms", "Rear ports need space behind", "Published weights and sizes do not all agree"]
 pull: "The visible result is a column of three copper centres with the warm colour of an old kettle."
-sources: [{"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/572?page=11"}, {"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/573?page=11"}, {"label": "Audiogon: full range penaudio serenade signature floor standing speakers 2016 06 17", "url": "https://www.audiogon.com/listings/full-range-penaudio-serenade-signature-floor-standing-speakers-2016-06-17-speakers-03063-nashua-nh"}, {"label": "Hifisentralen (Norway): penaudio i norge", "url": "https://www.hifisentralen.no/forumet/threads/penaudio-i-norge.88444/?mode=threaded"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/holman/posts"}, {"label": "Hifisentralen (Norway): slank gulvhyttaler med noe dypbass", "url": "https://www.hifisentralen.no/forumet/threads/slank-gulvh%C3%B8yttaler-med-noe-dypbass.61669/?mode=threaded#post1321106"}, {"label": "devialet.com: expert pro sam ready speakers", "url": "https://www.devialet.com/en-au/expert-pro-sam-ready-speakers/penaudio/penaudio_serenade_signature/"}, {"label": "audioht.co.kr", "url": "https://audioht.co.kr/news/articleView.html?idxno=5417"}]
-image: {"src": "../../assets/photos/fade-penaudio-serenade-signature-1.webp", "alt": "Penaudio Serenade Signature pair in light natural wood veneer, with layered cabinet edges and black base plates on metal spikes", "fit": "cover", "tone": "graphite", "credit": "hifiverse.io"}
-thumb: {"src": "../../assets/photos/fade-penaudio-serenade-signature-1.webp", "alt": "Penaudio Serenade Signature pair in light natural wood veneer, with layered cabinet edges and black base plates on metal spikes", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three-way, two rear ports"], ["Drivers", "Three 145 mm magnesium cones, 29 mm fabric dome"], ["Crossover", "180 Hz and 4 kHz"], ["Response", "32 Hz–30 kHz, ±3 dB"], ["Sensitivity", "87 dB, 2.83 V, 1 m"], ["Impedance", "4 ohms nominal"], ["Dimensions", "180 × 1100 × 317 mm, without plinth"], ["Weight", "25.8–27 kg each"]]
+specSource: "Penaudio, via Devialet and retailers"
+sources: [{"label": "Stereophile: show reports, loudspeakers", "url": "https://stereophile.com/taxonomy/term-a/572?page=11"}, {"label": "Audiogon: Serenade Signature listing (2016)", "url": "https://www.audiogon.com/listings/full-range-penaudio-serenade-signature-floor-standing-speakers-2016-06-17-speakers-03063-nashua-nh"}, {"label": "Hifisentralen (Norway): Penaudio in Norway", "url": "https://www.hifisentralen.no/forumet/threads/penaudio-i-norge.88444/"}, {"label": "Hifisentralen (Norway): slim floorstanders with bass", "url": "https://www.hifisentralen.no/forumet/threads/slank-gulvh%C3%B8yttaler-med-noe-dypbass.61669/"}, {"label": "Devialet: Serenade Signature, SAM Ready", "url": "https://www.devialet.com/en-au/expert-pro-sam-ready-speakers/penaudio/penaudio_serenade_signature/"}, {"label": "AudioHT (Korea): Serenade Signature review", "url": "https://audioht.co.kr/news/articleView.html?idxno=5417"}]
+image: {"src": "../../assets/photos/cut-penaudio-serenade-signature-front.webp", "alt": "The Serenade Signature in birch: a fabric dome above three metal cones with copper-coloured centres, on a black base with spikes", "fit": "contain", "tone": "studio", "credit": "listening-sessions.com"}
+thumb: {"src": "../../assets/photos/cut-penaudio-serenade-signature-front.webp", "alt": "The Serenade Signature in birch: a fabric dome above three metal cones with copper-coloured centres, on a black base with spikes", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Brightness sells loudspeakers. A lifted treble makes cymbals glitter across a showroom, a forward midrange pulls the singer a step nearer than the engineer placed her, and a loosened bass sounds larger than it is deep. Each trick can win five minutes. Each tends to cost something by the third side of an opera.
 
-The Penaudio Serenade Signature is tuned to refuse all three. Its stated aims are controlled low frequencies, a spacious and unforced middle, and a tonal warmth that ties the registers together. Beside a showier neighbour it may seem reticent, a grey wool coat on a rack of sequins.
+The Penaudio Serenade Signature is tuned to refuse all three. At $10,999 a pair it is a speaker for long evenings with voices and strings. Its stated aims are controlled low frequencies, a spacious and unforced middle, and a tonal warmth that ties the registers together. Beside a showier neighbour it may seem reticent, a grey wool coat on a rack of sequins.
 
 The form keeps a similar list of abstentions. The frontage is narrow and makes no attempt to impress by area. Sensitivity is modest, so a very small amplifier will find no easy loudness here. A single set of WBT binding posts rules out bi-wiring and passive bi-amplification, along with the weekends that both can consume. Behind these choices stands Sami Penttilä, Penaudio's founder, who gives priority to tuning by ear and to a natural, analogue-like sound. What the speaker leaves out, in voice and in shape, is consistent with that habit of listening before deciding.
 
@@ -54,9 +56,9 @@ The magnesium cones share a diameter of 145mm and divide their labour unevenly. 
 
 That separation is the practical case for the fourth driver. Ask one cone to reproduce an organ pedal and a soprano together, and the pedal's slow travel modulates the voice riding on it. Give the pedal to other cones and the soprano can hold her line.
 
-![One small fabric-dome tweeter above three magnesium cones with copper-coloured centres, in a light wood-veneer cabinet on a black spiked base](../../assets/photos/fade-penaudio-serenade-signature-2.webp)
+![Two Serenade Signatures from behind, each with two round ports and layered plywood edges](../../assets/photos/cut-penaudio-serenade-signature-backs.webp)
 
-*One small fabric-dome tweeter above three magnesium cones with copper-coloured centres, in a light wood-veneer cabinet on a black spiked base. Photo: listening-sessions.com.*
+*From behind: two ports on each cabinet, and the layers of birch plywood on show. Photo: hifiverse.io.*
 
 The midrange band is wide, close to four and a half octaves. It contains the fundamentals of most singing, much of the body of the guitar and viola, the upper reaches of the cello and a large share of the harmonics by which one instrument is told from another. Keeping all of this within a single cone means that no crossover divides a voice in its most exposed region. A baritone climbing out of his chest register should not seem to change his throat on the way.
 

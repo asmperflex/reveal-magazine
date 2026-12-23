@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "AudioSolutions Vantage 5th Anniversary"
 dek: "A Lithuanian floorstander whose cabinet is built from tension, birch and more than one adhesive."
-summary: "Three, each curing to a different hardness. Take Siberian birch plywood, eighteen layers of it."
+summary: "A Lithuanian floorstander with a cabinet of eighteen-layer birch, three glues and a midrange driver that covers five octaves alone. What the S, M and L versions need from a room, and why you must ask the maker for a price."
 date: "2026-08-17"
 updated: "2026-12-23"
 readMinutes: 9
 type: "Floorstanding Speaker"
-pros: ["Elaborate, stiff and well-damped cabinet", "A clear, consistent design argument"]
-cons: ["Large, and needs a tolerant room", "Buying direct brings import paperwork"]
+pros: ["Elaborate, stiff and well-damped cabinet", "Voices stay within one driver", "Sensitivity of 91 to 92 dB"]
+cons: ["Listening window is narrower off centre", "Large, and needs a tolerant room", "No published price, and slow delivery"]
 pull: "AudioSolutions retains it deliberately, in controlled measure, and uses the tension to damp resonances."
-sources: [{"label": "audiosolutions.lt: vantage 5th anniversary", "url": "https://www.audiosolutions.lt/collections/overture/products/speakers/products/vantage-5th-anniversary/products/vantage-5th-anniversary/vantage-b"}, {"label": "audiosolutions.lt", "url": "https://www.audiosolutions.lt/products/virtuoso/products/virtuoso/products/virtuoso/products/virtuoso/virtuoso-b"}, {"label": "likehifi.de: aufregende technik von audiosolutions bei den westdeutschen hifi tagen vantage", "url": "https://www.likehifi.de/news/aufregende-technik-von-audiosolutions-bei-den-westdeutschen-hifi-tagen-vantage/"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=8453"}]
-image: {"src": "../../assets/photos/fade-audiosolutions-vantage-5th-anniversary-1.webp", "alt": "From the wider AudioSolutions range, not the Vantage 5th Anniversary", "fit": "cover", "tone": "graphite", "credit": "ttvjaudio.com"}
-thumb: {"src": "../../assets/photos/fade-audiosolutions-vantage-5th-anniversary-1.webp", "alt": "From the wider AudioSolutions range, not the Vantage 5th Anniversary", "fit": "cover", "tone": "graphite"}
+specs: [["Versions", "S, M and L floorstanders, B stand-mount, C centre"], ["Drivers (S)", "22 cm down-firing, two 15 cm bass, midrange, tweeter"], ["Crossover (S)", "50 Hz, 200 Hz and 8 kHz"], ["Response (S)", "26 Hz–30 kHz, in room"], ["Sensitivity", "91 dB (S), 92 dB (M, L)"], ["Impedance", "4 ohms"], ["Dimensions (S)", "1210 × 392 × 553 mm"], ["Weight", "55 kg (S), 75 kg (M), 140 kg (L)"]]
+specSource: "AudioSolutions"
+sources: [{"label": "AudioSolutions: Vantage 5th Anniversary B", "url": "https://www.audiosolutions.lt/products/vantage-5th-anniversary/vantage-b"}, {"label": "AudioSolutions: Virtuoso B", "url": "https://www.audiosolutions.lt/products/virtuoso/virtuoso-b"}, {"label": "LikeHifi (Germany): Vantage at the Westdeutsche Hifi-Tage", "url": "https://www.likehifi.de/news/aufregende-technik-von-audiosolutions-bei-den-westdeutschen-hifi-tagen-vantage/"}, {"label": "U-Audio (Taiwan): AudioSolutions news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=8453"}, {"label": "AudioSolutions: Vantage 5th Anniversary S", "url": "https://www.audiosolutions.lt/products/vantage-5th-anniversary/vantage-s"}]
+image: {"src": "../../assets/photos/cut-audiosolutions-vantage-5th-anniversary-tower.webp", "alt": "The Vantage 5th Anniversary S in black: a curved tower with thin copper lines round the drivers and along the side", "fit": "contain", "tone": "studio", "credit": "AudioSolutions via likehifi.de"}
+thumb: {"src": "../../assets/photos/cut-audiosolutions-vantage-5th-anniversary-tower.webp", "alt": "The Vantage 5th Anniversary S in black: a curved tower with thin copper lines round the drivers and along the side", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Three, each curing to a different hardness. Take Siberian birch plywood, eighteen layers of it. Add HDF where it matters. Bend the panels and let them keep some of the stress. Brace the inside like a maze, put a cabinet within the cabinet, and do not hurry.
 
-AudioSolutions, of Vilnius, is evidently in no hurry. A pair of its Vantage 5th Anniversary loudspeakers takes roughly two months to build, with more than 250 parts going into each cabinet, a figure that suggests somebody there regards an ordinary box with its six obedient sides as a job left largely undone. All this labour pursues one kind of quiet, in which the enclosure keeps its opinions to itself. The company is after a second kind as well, less obvious and in some ways more interesting. Between 1,000 and 2,000 Hz, where the ear is at its most watchful and where a designer might be tempted to hand the music from one driver to another, it has arranged for no handover to take place at all.
+AudioSolutions, of Vilnius, is evidently in no hurry. A pair of its Vantage 5th Anniversary loudspeakers takes roughly two months to build, with more than 250 parts going into each cabinet, a figure that suggests somebody there regards an ordinary box with its six obedient sides as a job left largely undone. All this labour pursues one kind of quiet, in which the enclosure keeps its opinions to itself. The company is after a second kind as well, less obvious and in some ways more interesting. Between 1,000 and 2,000 Hz, where the ear is at its most watchful and where a designer might be tempted to hand the music from one driver to another, it has arranged for no handover to take place at all. The maker publishes no price, so ask for a quotation early; this is a speaker for a large room and an owner who enjoys good joinery.
 
 ## Three Glues
 
@@ -37,6 +39,10 @@ The Vantage answer begins with the birch plywood, stiff and dense, into which HD
 The bending is the stranger part. Joiners are usually taught to regard stress locked into a curved panel as a nuisance, something that will one day express itself as a crack or a warp. AudioSolutions retains it deliberately, in controlled measure, and uses the tension to damp resonances. A curve is in any case stiffer than a flat sheet of the same thickness, and it spares the interior some of the tidy parallel surfaces between which standing waves like to set up shop.
 
 Labyrinth bracing and the cabinet-in-a-cabinet approach complete the structure. The company says the result has properties better than those of aluminium, which is a bold claim to make on behalf of a tree. Metal enclosures can be very stiff, but stiffness is only part of the matter, and a laminate of wood, fibreboard and variously tempered adhesive has internal losses that the builder can tune by choosing what goes where. Whether it beats aluminium depends on which property one measures, and at what frequency.
+
+![A drawing of the Vantage S with its side made transparent, showing the braces inside the curved cabinet](../../assets/photos/fade-audiosolutions-vantage-5th-anniversary-ghost.webp)
+
+*The maker's see-through view of the Vantage S, with the bracing inside the curved shell. Photo: AudioSolutions via likehifi.de.*
 
 The intention, at any rate, is plain enough. If the cabinet stores little energy and releases less, note endings should be left to the recording, bass lines should keep their individual pitches, and the decay of a struck cymbal should owe nothing to the furniture.
 

@@ -10,21 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Immedia RPM-2"
 dek: "A belt-drive deck that carries its own arm, and gives vibration a planned way out."
-summary: "Two pounds is a great deal of tonearm. The RPM-2 spreads that weight along an assembly with an effective length of ten inches, or 254 millimetres: cartridge fittings at one end, a stainless-steel counterweight at the other, and between them a bearing housing machined from solid stainless steel above a threaded brass post that expects to be screwed hard into something."
+summary: "Immedia's top turntable of the 1990s, designed by Allen Perkins, with its heavy unipivot arm: $4,995 for the deck and $2,495 for the arm when new. What owners value in it, and why the belt and spares deserve questions before you buy a used one."
 date: "2026-08-29"
+price: "$4,995 / turntable, Stereophile, 1997"
+priceUsd: 4995
 updated: "2026-12-23"
 readMinutes: 9
 type: "Turntable"
-pros: ["Realistic piano and great spaciousness", "Neither warm nor analytical, one owner wrote"]
-cons: ["Setup was called a serious inconvenience", "Belts age, and the platter is hard to open"]
+pros: ["Realistic piano and wide spaciousness, in one owner's system", "Neither warm nor analytical, another owner wrote", "Arm height moves without disturbing the pivot"]
+cons: ["Arm height cannot be changed while a record plays", "Changing the belt is a job for two people", "Spares are uncertain"]
 pull: "The reported virtues were realistic piano and great spaciousness."
-sources: [{"label": "Stereophile: immedia rpm 2 tonearm", "url": "https://www.stereophile.com/content/immedia-rpm-2-tonearm#comments"}, {"label": "Audiogon: immedia sound rpm 2 turntables", "url": "https://www.audiogon.com/listings/lisa584h-immedia-sound-rpm-2-turntables"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/110387-immedia-rpm-2-vs-emt-938-turntable/&postID=1385467#post1385467"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/garyb/posts"}, {"label": "Steve Hoffman Music Forums: light tracking force the most important benefit to me", "url": "https://forums.stevehoffman.tv/threads/light-tracking-force-the-most-important-benefit-to-me.1171793/page-3#navigation"}, {"label": "analogplanet.com: immedia rpm 2 tonearm page 2", "url": "https://www.analogplanet.com/content/immedia-rpm-2-tonearm-page-2"}, {"label": "StereoNET: immedia rpm 2 turntable tt without tonearm", "url": "https://www.stereonet.com/forums/topic/237250-immedia-rpm-2-turntable-tt-without-tonearm"}]
-image: {"src": "../../assets/photos/fade-immedia-rpm-2-2.webp", "alt": "The working end: gold-toned tonearm fittings and cartridge at right, a black mat on the platter and a conical silver clamp on the spindle.", "fit": "cover", "tone": "graphite", "credit": "audio-land.com"}
-thumb: {"src": "../../assets/photos/fade-immedia-rpm-2-2.webp", "alt": "The working end: gold-toned tonearm fittings and cartridge at right, a black mat on the platter and a conical silver clamp on the spindle.", "fit": "cover", "tone": "graphite"}
+specs: [["Drive", "Belt, separate motor controller"], ["Plinth", "Laminated aluminium and damping layer"], ["Arm", "Oil-damped unipivot, 254 mm effective length"], ["Dimensions", "19 × 6 × 15 in"], ["Weight", "65 lb, turntable"], ["Arm price", "$2,495 (1994)"]]
+specSource: "Stereophile, turntable and tonearm specifications"
+sources: [{"label": "Stereophile: Immedia RPM-2 tonearm review", "url": "https://www.stereophile.com/content/immedia-rpm-2-tonearm"}, {"label": "Audiogon: Immedia RPM-2 turntable listing", "url": "https://www.audiogon.com/listings/lisa584h-immedia-sound-rpm-2-turntables"}, {"label": "Analog Forum (Germany): RPM-2 or EMT 938?", "url": "https://www.analog-forum.de/wbboard/index.php?thread/110387-immedia-rpm-2-vs-emt-938-turntable/"}, {"label": "Steve Hoffman Music Forums: light tracking force thread", "url": "https://forums.stevehoffman.tv/threads/light-tracking-force-the-most-important-benefit-to-me.1171793/page-3"}, {"label": "Analog Planet: Immedia RPM-2 tonearm, page 2", "url": "https://www.analogplanet.com/content/immedia-rpm-2-tonearm-page-2"}, {"label": "StereoNET: Immedia RPM-2 turntable without arm", "url": "https://www.stereonet.com/forums/topic/237250-immedia-rpm-2-turntable-tt-without-tonearm"}, {"label": "Stereophile: Immedia RPM-2 turntable review (1997)", "url": "https://www.stereophile.com/content/immedia-rpm2-turntable"}, {"label": "Stereophile: RPM-2 turntable specifications", "url": "https://stereophile.com/content/immedia-rpm2-turntable-specifications"}]
+image: {"src": "../../assets/photos/cut-immedia-rpm-2-deck.webp", "alt": "The Immedia RPM-2 from above: rounded black plinth, black platter with a conical silver clamp, and the unipivot arm at right", "fit": "contain", "tone": "studio", "credit": "audio-land.com"}
+thumb: {"src": "../../assets/photos/cut-immedia-rpm-2-deck.webp", "alt": "The Immedia RPM-2 from above: rounded black plinth, black platter with a conical silver clamp, and the unipivot arm at right", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-Two pounds is a great deal of tonearm. The RPM-2 spreads that weight along an assembly with an effective length of ten inches, or 254 millimetres: cartridge fittings at one end, a stainless-steel counterweight at the other, and between them a bearing housing machined from solid stainless steel above a threaded brass post that expects to be screwed hard into something. Trailing from all of this is a Discovery wiring harness, unbroken from cartridge pins to RCA plugs and stiff enough to demand a second thought whenever the arm is turned over or set down.
+Two pounds is a great deal of tonearm. The RPM-2 spreads that weight along an assembly with an effective length of ten inches, or 254 millimetres: cartridge fittings at one end, a stainless-steel counterweight at the other, and between them a bearing housing machined from solid stainless steel above a threaded brass post that expects to be screwed hard into something. This is the arm that Immedia made for its own RPM-2 turntable, a deck Stereophile listed at $4,995 in 1997, and it suits a listener who sets a system up once and leaves it alone. Trailing from all of this is a Discovery wiring harness, unbroken from cartridge pins to RCA plugs and stiff enough to demand a second thought whenever the arm is turned over or set down.
 
 The weight has a purpose, and so does the post. Energy arrives at the stylus. Some of it is music, and the rest needs somewhere to go.
 
@@ -64,7 +68,7 @@ That economy asks for a steady hand. A weight being rotated can also creep along
 
 The harness wants patience too. Being continuous, it spares a fragile signal any extra break on its way from the cartridge to the phono stage. It is also stiff and lacks immediate strain relief, which makes installation delicate. A careless pull can do damage, and when the wiring is a single run from one end to the other, there is no small, separate piece of it to replace.
 
-The forum contributor jcarr has offered the comparison that matters here. He found the arm somewhat more demanding to set up than rivals such as the Triplanar and the Graham 2.2, and he also recalled that it outperformed both as they stood in that day. The two statements sit together comfortably. An arm can reward a correct setting and still be slow to reach it.
+A cartridge designer who posts on the forums has offered the comparison that matters here. He found the arm somewhat more demanding to set up than rivals such as the Triplanar and the Graham 2.2, and he also recalled that it outperformed both as they stood in that day. The two statements sit together comfortably. An arm can reward a correct setting and still be slow to reach it.
 
 ## Just the Facts
 
@@ -90,11 +94,11 @@ Rivals of the period prompted arguments about method as much as sound. One enthu
 
 ## A Job for Two People
 
-The turntable was Immedia's top model in its period, a hand-milled, belt-driven design with a split plinth. Two hefty aluminium plates are held apart by wood spacers, and the drive motor lives inside.
+The turntable was Immedia's top model in its period, a hand-milled, belt-driven design with a layered plinth. Stereophile, which reviewed it in 1997, described a laminate of aluminium and an undisclosed damping material, with the bottom layer standing on three metal cones and four compliant discs holding the motor mount apart from the rest. One owner's account speaks of wood spacers between the plates. The speed controller is a separate box, and the price depended on the motor mount: $4,995 in acrylic, $5,995 in aluminium.
 
-There is good sense in the arrangement. The plates supply mass and stiffness, while the wood between them answers vibration differently from the metal on either side. The motor is tucked away, and an arm post screwed into this structure has something substantial to hold on to.
+There is good sense in the arrangement. The plates supply mass and stiffness, while the damping between them answers vibration differently from the metal on either side. The bearing is deliberately resistive, so that the platter turns only a few times when spun by hand; the motor then always has a steady load to pull against. An arm post screwed into this structure has something substantial to hold on to.
 
-![Black top plate, striped silver-and-white flanks, black platter, silver spindle clamp and an external black speed box.](../../assets/photos/fade-immedia-rpm-2-1.webp)
+![Black top plate, striped silver-and-white flanks, black platter, silver spindle clamp and an external black speed box.](../../assets/photos/cut-immedia-rpm-2-deck-and-supply.webp)
 
 *Black top plate, striped silver-and-white flanks, black platter, silver spindle clamp and an external black speed box. Photo: audio-land.com.*
 

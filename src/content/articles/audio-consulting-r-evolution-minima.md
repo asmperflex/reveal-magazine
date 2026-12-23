@@ -10,21 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Audio Consulting R-evolution Minima"
 dek: "A battery-powered turntable built to have as little as possible to do with the mains."
-summary: "Pull every plug in the house and the Audio Consulting R-evolution Minima will go on turning a record. You would hear very little of it, since the amplifiers would have gone dark with the lamps, but the platter would keep its appointment with the stylus."
+summary: "A Swiss direct-drive turntable that runs on a battery, drawing two watts, in a wooden body round an eight-kilogram bearing. CHF 24,500 in 2011. Why it avoids the mains, and what to ask before ordering one."
 date: "2026-08-26"
+price: "$28,400 / CHF 24,500, Gizmodo, 2011"
+priceUsd: 28400
 updated: "2026-12-23"
 readMinutes: 9
 type: "Turntable"
-pros: ["Battery supply removes mains noise at its source", "Quiet enough to partner sensitive horns"]
-cons: ["Batteries do not remove every source of noise", "Bearing and floor still matter"]
+pros: ["Battery supply removes mains noise at its source", "Same bearing and motor as the dearer Stealth", "Quiet enough to partner sensitive horns, a dealer reports"]
+cons: ["No published figures for speed stability or rumble", "Later US listing far above the launch price", "Bearing and floor still matter"]
 pull: "A disturbance that a less sensitive speaker might leave beneath notice can be heard from a horn across a quiet room."
-sources: [{"label": "audio-consulting.ch", "url": "https://www.audio-consulting.ch/products/HHKhP8CvJVZtnQ3DTlhT"}, {"label": "audio-consulting.ch", "url": "https://www.audio-consulting.ch/aboutUs/shows"}, {"label": "audio-consulting.ch", "url": "https://www.audio-consulting.ch/"}, {"label": "What's Best Forum: swiss audio consulting r evolution minima turntable installation silver rock", "url": "https://www.whatsbestforum.com/threads/swiss-audio-consulting-r-evolution-minima-turntable-installation-silver-rock-phono-jadis-and-avantgarde-trio-speakers-off-the-grid-analog-bliss%E2%80%A6.38901/#post-977410"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/165363-wenig-bekannte-plattenspieler-marken/&postID=2523520#post2523520"}, {"label": "gizmodo.com: can you believe this entry level turntable costs 28 5798493", "url": "https://gizmodo.com/can-you-believe-this-entry-level-turntable-costs-28-5798493"}, {"label": "tech.wp.pl: drewniany gramofon za 75 tysiecy zlotych,6034865780618369a", "url": "https://tech.wp.pl/drewniany-gramofon-za-75-tysiecy-zlotych,6034865780618369a"}]
-image: {"src": "../../assets/photos/fade-audio-consulting-r-evolution-minima-1.webp", "alt": "Gold-coloured nameplate on the Minima's grey round base, with a small round fitting at lower centre and a striped wooden edge below.", "fit": "cover", "tone": "graphite", "credit": "on-mag.fr"}
-thumb: {"src": "../../assets/photos/fade-audio-consulting-r-evolution-minima-1.webp", "alt": "Gold-coloured nameplate on the Minima's grey round base, with a small round fitting at lower centre and a striped wooden edge below.", "fit": "cover", "tone": "graphite"}
+specs: [["Drive", "Direct, battery-powered, 2 W"], ["Bearing", "8 kg assembly in steel, bronze and ceramic"], ["Platter", "Wood, with a leather mat"], ["Chassis", "Wood, natural oil finish"], ["Swiss price", "CHF 24,500 (ON-mag, 2011)"]]
+specSource: "Audio Consulting and ON-mag"
+sources: [{"label": "Audio Consulting: R-evolution Minima", "url": "https://www.audio-consulting.ch/products/HHKhP8CvJVZtnQ3DTlhT"}, {"label": "Audio Consulting: shows", "url": "https://www.audio-consulting.ch/aboutUs/shows"}, {"label": "Audio Consulting: company site", "url": "https://www.audio-consulting.ch/"}, {"label": "What's Best Forum: a Minima installed with Avantgarde Trios", "url": "https://www.whatsbestforum.com/threads/swiss-audio-consulting-r-evolution-minima-turntable-installation-silver-rock-phono-jadis-and-avantgarde-trio-speakers-off-the-grid-analog-bliss%E2%80%A6.38901/"}, {"label": "Analog Forum (Germany): little-known turntable makers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/165363-wenig-bekannte-plattenspieler-marken/"}, {"label": "Gizmodo: the entry-level Minima (2011)", "url": "https://gizmodo.com/can-you-believe-this-entry-level-turntable-costs-28-5798493"}, {"label": "WP Tech (Poland): the wooden turntable", "url": "https://tech.wp.pl/drewniany-gramofon-za-75-tysiecy-zlotych,6034865780618369a"}, {"label": "ON-mag (France): R-evolution Minima (2011)", "url": "https://www.on-mag.fr/index.php/topaudio/actualites-news/10386-flash-info-audio-consulting-r-evolution-minima-une-platine-de-luxe-taillee-dans-un-billot-de-bois"}]
+image: {"src": "../../assets/photos/cut-audio-consulting-r-evolution-minima-deck.webp", "alt": "The R-evolution Minima: a drum of striped wood on three metal feet, with a pale wooden platter and a leather mat", "fit": "contain", "tone": "studio", "credit": "Audio Consulting via ON-mag"}
+thumb: {"src": "../../assets/photos/cut-audio-consulting-r-evolution-minima-deck.webp", "alt": "The R-evolution Minima: a drum of striped wood on three metal feet, with a pale wooden platter and a leather mat", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-Pull every plug in the house and the Audio Consulting R-evolution Minima will go on turning a record. You would hear very little of it, since the amplifiers would have gone dark with the lamps, but the platter would keep its appointment with the stylus.
+Pull every plug in the house and the Audio Consulting R-evolution Minima will go on turning a record. You would hear very little of it, since the amplifiers would have gone dark with the lamps, but the platter would keep its appointment with the stylus. At 24,500 Swiss francs in 2011, about $28,400, it was made for someone who has already spent heavily on the rest of the system and wants the quietest possible start to the signal.
 
 The Minima is a direct-drive turntable that runs from a battery and has no mains connection. Audio Consulting states that it uses two watts in operation. The household supply, which most electrical things in a listening room share with the refrigerator, the router and whatever the neighbours have switched on, plays no part in moving the record. The motor draws on a store of energy that belongs to the turntable alone. That is the simple part. What such independence asked of the design, and what it asks of a buyer, takes rather longer to describe.
 
@@ -56,11 +60,19 @@ Wood is an uneven substance. It has a grain, its stiffness differs from one dire
 
 On the platter lies a leather mat by Jean Hiraga, a name that long-standing readers of the French audio press will know. The mat is the surface on which the record actually rests, and it sits between vinyl and wood as a third material with its own way of absorbing and returning energy. For the tonearm there is a pre-drilled custom board in cocobolo, a dense tropical hardwood, supplied on request.
 
+![The Minima on a dark ground, its leather mat ringed in orange and its striped sides catching the light](../../assets/photos/fade-audio-consulting-r-evolution-minima-dark.webp)
+
+*The Minima complete but for its arm: wooden body, wooden platter, leather mat. Photo: Audio Consulting via ON-mag.*
+
 Set these things side by side and the character of the object becomes clearer. On the electrical side there is as little as possible: a battery, a motor, two watts. On the mechanical side there is a heavy axle of three materials, a wooden platter, a leather mat, an oiled wooden body and a second timber for the arm. The restraint was never meant to run through the whole machine. It governs what the turntable takes from the world, and has hardly any say in what went into holding a record still and turning it.
 
 ## Minima of What?
 
 The name invites the question, and the answer is a larger turntable. The Minima is the entry model in Audio Consulting's range, placed below the R-evolution Stealth and Meteor-Stealth. It is smaller and simpler than the Stealth but shares that machine's optimised direct-drive setup and axle assembly. The eight kilograms, in other words, were not where the economies fell. What has shrunk is everything around them, and the intention is to carry the larger turntable's approach to vibration control into a more compact and less elaborate form.
+
+![The Minima's brass nameplate, engraved Audio Consulting, Emotion in Sound, on a grey top with a striped wooden edge](../../assets/photos/fade-audio-consulting-r-evolution-minima-nameplate.webp)
+
+*The brass plate on the top deck, with the edge of the platter above it. Photo: Audio Consulting via ON-mag.*
 
 That is an unusual way to build a junior model. Entry versions often keep the look of the flagship and quietly change what lies underneath. Here the hidden part is the part that survived, and it falls to the visible turntable to admit that it is the smaller one.
 

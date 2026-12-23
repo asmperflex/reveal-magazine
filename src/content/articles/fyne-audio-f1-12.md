@@ -10,18 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Fyne Audio F1-12"
 dek: "A Scottish floorstander with a twelve-inch coaxial driver and a crossover set at 750 hertz."
-summary: "Close to the F sharp on the top line of the treble stave, the Fyne Audio F1-12 changes from paper to titanium. A baritone's fundamentals never climb that far."
+summary: "Fyne's tall flagship puts a titanium horn tweeter in the middle of a 12-inch paper cone. £23,999 a pair in 2019. Why it is easy to drive, fussy about where it stands, and loved most by owners of big amplifiers."
 date: "2026-08-22"
 updated: "2026-12-23"
 readMinutes: 10
-price: "£23,999 / pair, 2019"
+price: "£23,999 / pair, UK, 2019"
+priceUsd: 30600
 type: "Floorstanding Speaker"
-pros: ["Clarity and scale, one owner says", "A warm match with Gryphon"]
-cons: ["Treble heard as hot by one critic", "Less refined at the extremes than a sealed box, says another"]
+pros: ["Clarity and scale, one owner says", "96 dB sensitivity makes few demands", "Treble and presence can be adjusted"]
+cons: ["Treble heard as hot by one critic", "Moves of an inch change the bass", "A sealed box is cleaner at the extremes, says another"]
 pull: "One praised the F1-12's clarity and scale, and its sense of transporting the listener to the event."
-sources: [{"label": "fyneaudio.com", "url": "https://www.fyneaudio.com/product/f1-12/?media_link=1"}, {"label": "fyneaudio.com", "url": "https://www.fyneaudio.com/product/f1-12/#sections-container"}, {"label": "What's Best Forum: fyne f1 12 vs f1 12s", "url": "https://www.whatsbestforum.com/threads/fyne-f1-12-vs-f1-12s.40687/#post-1061552"}, {"label": "Audiogon: fyne f1 10 12 vs harbeth 40 3 xd and graham ls5 5", "url": "https://forum.audiogon.com/discussions/fyne-f1-10-12-vs-harbeth-40-3-xd-and-graham-ls5-5"}, {"label": "Audiogon: fyne audio f1 12 loudspeakers piano gloss walnut full range", "url": "https://www.audiogon.com/listings/lisah2gb-fyne-audio-f1-12-loudspeakers-piano-gloss-walnut-full-range"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=c325525262cd2fd7ac6f50be570bacb2&t=62196&pp=10&page=1"}, {"label": "fyneaudio.net", "url": "http://www.fyneaudio.net/f1-12.htm"}, {"label": "fyne-audio.com.pl", "url": "https://fyne-audio.com.pl/product/f1-12"}]
-image: {"src": "../../assets/photos/fade-fyne-audio-f1-12-12.webp", "alt": "The F1-12 pair on spiked bases before a lake backdrop, with a gold-topped valve amplifier and a source unit in the rack", "fit": "cover", "tone": "graphite", "credit": "whathifi.com"}
-thumb: {"src": "../../assets/photos/fade-fyne-audio-f1-12-12.webp", "alt": "The F1-12 pair on spiked bases before a lake backdrop, with a gold-topped valve amplifier and a source unit in the rack", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Two-way coaxial, downward port"], ["Drivers", "300 mm paper cone, 75 mm titanium compression tweeter"], ["Crossover", "750 Hz"], ["Response", "26 Hz–26 kHz, −6 dB in room"], ["Sensitivity", "96 dB, 2.83 V, 1 m"], ["Impedance", "8 ohms nominal"], ["Dimensions", "1350 × 450 × 680 mm"], ["Weight", "72 kg each"]]
+specSource: "Fyne Audio"
+sources: [{"label": "Fyne Audio: F1-12 product page", "url": "https://www.fyneaudio.com/product/f1-12/?media_link=1"}, {"label": "What's Best Forum: F1-12 or F1-12S", "url": "https://www.whatsbestforum.com/threads/fyne-f1-12-vs-f1-12s.40687/"}, {"label": "Audiogon: Fyne F1 against Harbeth and Graham", "url": "https://forum.audiogon.com/discussions/fyne-f1-10-12-vs-harbeth-40-3-xd-and-graham-ls5-5"}, {"label": "Audiogon: F1-12 listing", "url": "https://www.audiogon.com/listings/lisah2gb-fyne-audio-f1-12-loudspeakers-piano-gloss-walnut-full-range"}, {"label": "The Art of Sound: Fyne owners' thread", "url": "https://theartofsound.net/forum/printthread.php?t=62196&pp=10&page=1"}, {"label": "Fyne Audio: F1-12 technical page", "url": "http://www.fyneaudio.net/f1-12.htm"}, {"label": "Fyne Audio Poland: F1-12", "url": "https://fyne-audio.com.pl/product/f1-12"}]
+image: {"src": "../../assets/photos/fade-fyne-audio-f1-12-show.webp", "alt": "A dark walnut F1-12 on the right, taller than the white F1-10 beside it", "fit": "cover", "tone": "graphite", "credit": "whathifi.com (F1-12 at right)"}
+thumb: {"src": "../../assets/photos/fade-fyne-audio-f1-12-show.webp", "alt": "A dark walnut F1-12 on the right, taller than the white F1-10 beside it", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -48,6 +51,10 @@ More useful, on a wet Tuesday with a bright recording, are the two adjustments. 
 The twin-cavity cabinet stands 1350mm tall, 450mm wide and 680mm deep. Each loudspeaker weighs 72kg net, and the machined aluminium plinth alone accounts for 20kg of metal. It is a substantial object to live with, and Piano Gloss Walnut does little to hide the fact. A French distributor also lists gloss black and gloss white.
 
 Inside the plinth is the other half of the bass system. A port fires downward on to a diffuser that Fyne calls BassTrax, whose Tractrix profile turns the escaping energy outward through 360 degrees. A rear port aims at one wall and obliges the owner to think about that wall. This one favours no direction, and the plinth holds the diffuser at a set distance from the port mouth whatever the carpet is doing. Fyne quotes 26Hz to 26kHz at -6dB, typical in room. (Buyers may also meet a figure of 24Hz, which belongs to the later F1-12S.)
+
+![A pair of F1-12s in dark gloss at a show, either side of a rack with a valve amplifier, before a large photograph of a lake](../../assets/photos/fade-fyne-audio-f1-12-pair.webp)
+
+*A pair of F1-12s at a show, on either side of a valve amplifier. Photo: whathifi.com.*
 
 All of this is intended to make the loudspeaker less fussy about position. One experienced listener found the opposite. He pointed out that bass leaves the F1-12 from two places, the cone high on the cabinet and the port at floor level, and that the balance shifted when he moved the speakers by as little as 1 to 1.5 inches relative to nearby corners or walls.
 

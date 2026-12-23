@@ -10,21 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Roksan Xerxes"
 dek: "A British turntable of the 1980s with a plinth cut to move, and a habit of moving too far with age."
-summary: "Lay a spirit level across a tired original Roksan Xerxes and the bubble may refuse to settle. The MDF top plate has dropped."
+summary: "Roksan's first turntable, from 1985, set out to beat the Linn LP12 by doing without springs. Used ones cost about €350 to €800. What it does better, why the top plate sags, and what to check before you buy."
 date: "2026-08-19"
+price: "€350 / used, up to €800 by condition and arm"
+priceUsd: 410
 updated: "2026-12-23"
 readMinutes: 9
 type: "Turntable"
-pros: ["Steady speed and clear bass as aims", "Adds little warmth of its own"]
-cons: ["Top plate can sag with the years", "A crept panel cannot be made stiff again"]
+pros: ["Tighter bass than an LP12, owners say", "Adds little warmth of its own", "Works well with inexpensive Rega arms"]
+cons: ["Top plate can sag with the years", "First power supply was unreliable", "Spares are hard to find"]
 pull: "The aims were steady speed, clear bass and natural musical timing."
-sources: [{"label": "roksan.com: xerxes.x turntable 1995", "url": "https://www.roksan.com/en/product-ranges/roksan-heritage/xerxes.x-turntable-1995/#Europe"}, {"label": "roksan.com: about us", "url": "https://www.roksan.com/en/about-us/"}, {"label": "roksan.com: xerxes 20 plus turntable 2008", "url": "https://www.roksan.com/en/product-ranges/roksan-heritage/xerxes-20-plus-turntable-2008/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/73595-roksan-xerxes-kaufberatung/&postID=932976#post932976"}, {"label": "AudioKarma: just picked up my first tt roksan xerxes and need some advice please", "url": "https://audiokarma.org/forums/threads/just-picked-up-my-first-tt-roksan-xerxes-and-need-some-advice-please.574672/"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?23878-Roksan-Xerxes-amp-Tabriz-Zi&s=1279899411651ff54d5a8deaae60060b"}, {"label": "Naim Audio Community: what was the last bit of gear you bought in 2026", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought-in-2026/43078/1285"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/roksan/xerxes/"}, {"label": "audioht.co.kr", "url": "https://audioht.co.kr/news/articleView.html?idxno=2743"}]
-image: {"src": "../../assets/photos/fade-roksan-xerxes-1.webp", "alt": "A later version of the Xerxes, not the original: a glossy white plinth sits over a black base, with a black mat on the silver platter and the tonearm to the right.", "fit": "cover", "tone": "graphite", "credit": "Roksan"}
-thumb: {"src": "../../assets/photos/fade-roksan-xerxes-1.webp", "alt": "A later version of the Xerxes, not the original: a glossy white plinth sits over a black base, with a black mat on the silver platter and the tonearm to the right.", "fit": "cover", "tone": "graphite"}
+specs: [["Drive", "Belt, external supply, 33⅓ and 45 rpm"], ["Plinth", "Rigid, elastomer isolators, no springs"], ["Platter", "Two-piece"], ["Dimensions", "450 × 140 × 360 mm"], ["Weight", "12.5 kg"], ["Made", "1985 to about 1990"]]
+specSource: "Vintage Technology Archive and Roksan"
+sources: [{"label": "Roksan: Xerxes.X (1995)", "url": "https://www.roksan.com/en/product-ranges/roksan-heritage/xerxes.x-turntable-1995/"}, {"label": "Roksan: company history", "url": "https://www.roksan.com/en/about-us/"}, {"label": "Roksan: Xerxes 20 Plus (2008)", "url": "https://www.roksan.com/en/product-ranges/roksan-heritage/xerxes-20-plus-turntable-2008/"}, {"label": "Analog Forum (Germany): buying a Xerxes", "url": "https://www.analog-forum.de/wbboard/index.php?thread/73595-roksan-xerxes-kaufberatung/"}, {"label": "AudioKarma: a first Xerxes", "url": "https://audiokarma.org/forums/threads/just-picked-up-my-first-tt-roksan-xerxes-and-need-some-advice-please.574672/"}, {"label": "The Art of Sound: Xerxes and Tabriz Zi", "url": "https://theartofsound.net/forum/showthread.php?23878-Roksan-Xerxes-amp-Tabriz-Zi"}, {"label": "Naim Audio Community: recent purchases", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought-in-2026/43078/1285"}, {"label": "Vintage Technology Archive: Xerxes", "url": "https://vintagetechnologyarchive.com/audio/roksan/xerxes/"}, {"label": "AudioHT (Korea): Roksan history", "url": "https://audioht.co.kr/news/articleView.html?idxno=2743"}, {"label": "Roksan: the story of the Xerxes", "url": "https://www.roksan.com/en/stories/xerxes-turntable/"}]
+image: {"src": "../../assets/photos/cut-roksan-xerxes-original.webp", "alt": "The original Xerxes in rosewood, seen from above: a black platter let into the wooden top, with the arm at the right", "fit": "contain", "tone": "studio", "credit": "Roksan"}
+thumb: {"src": "../../assets/photos/cut-roksan-xerxes-original.webp", "alt": "The original Xerxes in rosewood, seen from above: a black platter let into the wooden top, with the arm at the right", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-Lay a spirit level across a tired original Roksan Xerxes and the bubble may refuse to settle. The MDF top plate has dropped. Once it goes, the arm will not come true, and any adjustment made at the cartridge is made against a tilted datum. The remedies are practical and a little improvised: Roksan supplied a bearing shim kit, some owners have had to jack up the rear, and others have given up on the old board and replaced it. None of this is exotic work, but it asks for patience and may need checking again later. A flat panel has taken on a curve, and every part that depends on it has followed.
+Lay a spirit level across a tired original Roksan Xerxes and the bubble may refuse to settle. The MDF top plate has dropped. That is the risk that comes with a used Xerxes, which costs about €350 to €800 and suits an owner who enjoys setting things up. Once it goes, the arm will not come true, and any adjustment made at the cartridge is made against a tilted datum. The remedies are practical and a little improvised: Roksan supplied a bearing shim kit, some owners have had to jack up the rear, and others have given up on the old board and replaced it. None of this is exotic work, but it asks for patience and may need checking again later. A flat panel has taken on a curve, and every part that depends on it has followed.
 
 That plate was given an exacting job. It carries the tonearm and the main bearing together, so that the groove and the stylus reading it share one structural reference. Beneath it sit adjustable dampers, there to filter vibration without setting the whole assembly afloat on springs. The Xerxes is a rigid, non-suspended belt drive with a modular sub-chassis, and its argument depends on the distance between record and pickup staying fixed. When the motor pulls, a footfall lands or a bass line loads the room, nothing should bob, rock or lag. The aims were steady speed, clear bass and natural musical timing. They were entrusted, in part, to a material that can slowly yield under its load.
 
@@ -62,11 +66,11 @@ The room has a say as well. Several owners and a dealer describe the original as
 
 In owners' comparisons, the Xerxes is described as more neutral and revealing than an LP12, with tighter bass. The Linn puts its emphasis on rhythm and pace, and carries some bass bloat with it. The mechanical reading is plausible. With no sprung sub-chassis to oscillate at low frequencies, there is one fewer source of lingering movement beneath a bass note, so a plucked string should stop when the player stops it, and a quick descending run should remain a series of separate pitches. Neutrality, in this context, means that the deck adds less warmth of its own to the lower registers. An upright bass and an electric one are then easier to tell apart by the way each note begins and fades.
 
-Preference is another matter. Forum users say that as many people like the Roksan as the Linn, and a listener who values the LP12's forward momentum may find the Xerxes drier. At launch, one review notes, the two cost nearly the same with a basic arm. The choice was one of temperament more than budget.
+Preference is another matter. Forum users say that as many people like the Roksan as the Linn, and a listener who values the LP12's forward momentum may find the Xerxes drier. Accounts of the price in 1985 differ: one review says the two cost nearly the same with a basic arm, while another puts the Xerxes at about £300, some £100 below the Linn. The choice was one of temperament more than budget.
 
-![Another view of a later version of the Xerxes: white top plate, black plinth and chrome platter, with the tonearm at left and a DIN input socket on the rear panel.](../../assets/photos/fade-roksan-xerxes-2.webp)
+![The rear of a white Xerxes 20 Plus, with the chrome platter above and the power socket in the back panel](../../assets/photos/cut-roksan-xerxes-back.webp)
 
-*Another view of a later version of the Xerxes: white top plate, black plinth and chrome platter, with the tonearm at left and a DIN input socket on the rear panel. Photo: Roksan.*
+*The rear of the later Xerxes 20 Plus, with the socket for its external supply. Photo: Roksan.*
 
 Other rivals draw closer verdicts. One owner who compared it with the Michell Gyrodec found both delightful and would not refuse either back. Another enthusiast judged the Xerxes and the Mantra/Magician both first-class, preferred the Mantra on price, and still rated the Roksan clearly above the Linn. Within its own family it sits between the Radius below and the TMS above, and is seen as capturing the essence of a Roksan turntable.
 
@@ -80,17 +84,13 @@ Among more ambitious cartridges, an MK1 has been offered for sale wearing a Dyna
 
 Roksan kept returning to the design. The Xerxes.10 was one evolution; the Xerxes.X of 1995, a tenth-anniversary redesign, was a more visible rethink. It uses three plinths, Roksan's "Blobs" isolators and compliant feet, dividing between several layers the work once asked of a single top plate and its dampers. The Xerxes.20 followed in 2005 and the 20 Plus in 2008.
 
-![A later version of the Xerxes on a white background, showing a black plinth, a brushed aluminium platter ring, a black mat and the tonearm at right.](../../assets/photos/fade-roksan-xerxes-3.webp)
+![A later Xerxes in black, with a brushed aluminium platter, black mat and the tonearm at right](../../assets/photos/cut-roksan-xerxes-black.webp)
 
-*A later version of the Xerxes on a white background, showing a black plinth, a brushed aluminium platter ring, a black mat and the tonearm at right. Photo: Roksan.*
+*A later Xerxes in black. The outline has hardly changed since 1985. Photo: Roksan.*
 
 The 20 Plus reads like a set of replies to earlier questions about materials. Its specification names a hardened tool-steel spindle, a tungsten-carbide ball, a phosphor-bronze bearing housing and two-piece platters of solid aluminium alloy. These are choices about wear, hardness and dimensional stability. Roksan's figures give 450 x 370 x 115 mm and 12 kg, and quote a main bearing spindle of approximately 2 mm. That number should not be set casually against the 5 mm reported for the original, since the two may not describe the same feature.
 
 Owners have made their own revisions. One fitted a Xerxes.X upgrade plinth to an original deck, placed old Blobs between the two, and pressed bolts and a bearing ball into temporary service while waiting for spikes. It is the sort of bench solution the Xerxes seems to invite: modular enough to be altered, sensitive enough that each alteration counts.
-
-![A Xerxes with a black record on its brushed aluminium platter, showing the gloss white top plinth, black lower base, tonearm at right and four visible feet.](../../assets/photos/fade-roksan-xerxes-4.webp)
-
-*A Xerxes with a black record on its brushed aluminium platter, showing the gloss white top plinth, black lower base, tonearm at right and four visible feet. Photo: Roksan.*
 
 Support is the harder question. Some owners criticise Roksan's customer care and the availability of parts, and one has noted that spares were removed from the website and turntable production discontinued. Anyone buying now should confirm what can still be obtained. Those who want to follow the line of thought further may look to Vertere, whose later turntables by Touraj Moghaddam are described as the spiritual successors to the Xerxes generation, at a much higher price.
 

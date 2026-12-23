@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Brodmann F1"
 dek: "A slim loudspeaker from a piano family, small in the woofer and particular about the wall behind it."
-summary: "A small box holds little air, little air makes a stiff spring, and a stiff spring costs bass. So cut a port and tune it."
+summary: "A slim Austrian floorstander with no port, no damping and its woofer on the side, from the designer once linked with Bösendorfer. What a reviewer found when he touched the soundboard, and which rooms it suits."
 date: "2026-08-20"
 updated: "2026-12-23"
 readMinutes: 9
 type: "Floorstanding Speaker"
-pros: ["Respectable sensitivity for its size", "Cabinet panels thought of as an instrument"]
-cons: ["Small enclosure costs bass", "Sensitivity reads lower at one watt"]
+pros: ["Clear imaging and scale beyond its size, a reviewer found", "Refined with acoustic instruments, says one owner", "Light and slim enough for most rooms"]
+cons: ["Small enclosure costs bass", "The maker's explanations do not agree", "Built to order, four to six weeks"]
 pull: "Converted, that is roughly 88 dB for 1 watt, which is respectable and a little less generous than 91 appears at a glance."
-sources: [{"label": "Audiogon: full range brodmann festival f1 floor standing speakers 2017 01 05 speakers", "url": "https://www.audiogon.com/listings/full-range-brodmann-festival-f1-floor-standing-speakers-2017-01-05-speakers-93619-clovis-ca"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/3172"}, {"label": "Audiogon: brodmann acoustics festival f1 full range", "url": "https://www.audiogon.com/listings/lisaefgh-brodmann-acoustics-festival-f1-full-range?refsource=hifishark"}, {"label": "review.u-audio.com.tw", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1653"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=6430"}, {"label": "frontiersin.org", "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2021.554231/pdf?isPublishedV2=false"}, {"label": "delta-audio.pl: brodmann f1", "url": "https://delta-audio.pl/podlogowe/3277-brodmann-f1.html"}, {"label": "hifiverse.io", "url": "https://www.hifiverse.io/en/components/loudspeakers/floorstanding/f1"}, {"label": "m.asiasound.com.my", "url": "http://m.asiasound.com.my/?ws=showproducts&products_id=3170099&cat=Brodmann&subcat=Loudspeaker-Made-in-Vienna"}]
-image: {"src": "../../assets/photos/fade-brodmann-f1-1.webp", "alt": "A narrow face in gloss black, a single dome near the top, grey flank and reflective plinth: from the front, the F1 gives little away.", "fit": "cover", "tone": "graphite", "credit": "Brodmann (Standard Series)"}
-thumb: {"src": "../../assets/photos/fade-brodmann-f1-1.webp", "alt": "A narrow face in gloss black, a single dome near the top, grey flank and reflective plinth: from the front, the F1 gives little away.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Two-way, sealed, side-firing woofer"], ["Drivers", "130 mm mid-bass, silk dome tweeter"], ["Crossover", "1.45 kHz, first order"], ["Response", "40 Hz–25 kHz, ±3 dB"], ["Sensitivity", "91 dB for 2.1 W, 1 m"], ["Impedance", "8 ohms"], ["Dimensions", "929 × 170 × 228 mm"], ["Weight", "13 kg each"]]
+specSource: "Brodmann, via dealers"
+sources: [{"label": "Audiogon: Festival F1 listing (2017)", "url": "https://www.audiogon.com/listings/full-range-brodmann-festival-f1-floor-standing-speakers-2017-01-05-speakers-93619-clovis-ca"}, {"label": "Audiogon: owner's system with Brodmann F1", "url": "https://www.audiogon.com/systems/3172"}, {"label": "Audiogon: Festival F1 listing", "url": "https://www.audiogon.com/listings/lisaefgh-brodmann-acoustics-festival-f1-full-range"}, {"label": "U-Audio (Taiwan): Brodmann F1 review", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1653"}, {"label": "U-Audio (Taiwan): Brodmann news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=6430"}, {"label": "Delta Audio (Poland): Brodmann F1", "url": "https://delta-audio.pl/podlogowe/3277-brodmann-f1.html"}, {"label": "Hifiverse: Brodmann F1", "url": "https://www.hifiverse.io/en/components/loudspeakers/floorstanding/f1"}, {"label": "Asia Sound (Malaysia): Brodmann loudspeakers", "url": "http://m.asiasound.com.my/?ws=showproducts&products_id=3170099&cat=Brodmann&subcat=Loudspeaker-Made-in-Vienna"}]
+image: {"src": "../../assets/photos/cut-brodmann-f1-pair.webp", "alt": "A mirrored pair of Brodmann F1s: narrow gloss black fronts with a single dome near the top, and polished silver sides", "fit": "contain", "tone": "studio", "credit": "Brodmann (Standard Series)"}
+thumb: {"src": "../../assets/photos/cut-brodmann-f1-pair.webp", "alt": "A mirrored pair of Brodmann F1s: narrow gloss black fronts with a single dome near the top, and polished silver sides", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
 A small box holds little air, little air makes a stiff spring, and a stiff spring costs bass. So cut a port and tune it. Line the walls, fill the space, soak up whatever bounces about inside. Put the drivers on the front, facing the listener. The matter is settled. Build the box.
 
-Hans Deutsch, whose name had already been attached to the loudspeakers Bösendorfer once sold, looked at this settlement and declined to sign it. The damping material meant to tidy up the inside of a cabinet and the reflex port meant to make up its missing low notes both distort the signal, he held, and drain the life out of what we hear. One may think him right, wrong, or right about some of it, but he was consistent. In a slim floorstander introduced around 2010 under the Brodmann name, you can see what consistency costs and what it might buy. It is called the F1.
+Hans Deutsch, whose name had already been attached to the loudspeakers Bösendorfer once sold, looked at this settlement and declined to sign it. The damping material meant to tidy up the inside of a cabinet and the reflex port meant to make up its missing low notes both distort the signal, he held, and drain the life out of what we hear. One may think him right, wrong, or right about some of it, but he was consistent. In a slim floorstander introduced around 2010 under the Brodmann name, you can see what consistency costs and what it might buy. It is called the F1. We could not confirm what it cost; the larger F2 was £4,795 a pair in Britain in 2015, according to Hi-Fi+, so think of a modest price and a small room.
 
 ## Nothing Inside
 
@@ -56,9 +58,9 @@ The two meet through a first-order electrical crossover at 1.45 kHz, falling at 
 
 Brodmann also specifies an acoustic crossover at 130 Hz, with a slope of 4.5 dB per octave. That is an unusual entry for a two-way loudspeaker with one bass cone. An electrical network divides a signal between drivers; an acoustic crossover suggests a change in how the sound gets out of the structure. The obvious place to look for such a change is the board.
 
-![The mirrored flank is where the mid-bass lives: a pair of F1s in piano black, with polished silver side panel and gold Brodmann lettering.](../../assets/photos/fade-brodmann-f1-2.webp)
+![One F1 on a dark ground: black front, silver flank and gold Brodmann lettering above a mirrored plinth](../../assets/photos/fade-brodmann-f1-tower.webp)
 
-*The mirrored flank is where the mid-bass lives: a pair of F1s in piano black, with polished silver side panel and gold Brodmann lettering. Photo: cm-audio.net.*
+*A single F1. The mid-bass driver is out of sight, on the side of the cabinet. Photo: cm-audio.net.*
 
 ## The Board That Did Not Move
 

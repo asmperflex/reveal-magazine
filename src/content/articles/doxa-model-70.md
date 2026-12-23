@@ -10,21 +10,23 @@ tier: "high"
 category: "amplification"
 product: "Doxa Model 70"
 dek: "A Norwegian power amplifier revised so often that a buyer must ask which one is on the table."
-summary: "Ask for a Doxa 70 and you may be offered an amplifier with one transformer or two. It may hold two reservoir capacitors, four or eight."
+summary: "A Norwegian amplifier of the 1980s and 1990s sold under one number in several forms, many since altered. The 70B gave 70 watts a side. How to tell a 70SE from a Signature, what owners hear, and what to check inside."
 date: "2026-08-18"
 updated: "2026-12-23"
 readMinutes: 9
 type: "Power Amplifier"
-pros: ["Open and dynamic in Signature form", "Good grip on a B&W 604 S3"]
-cons: ["Transformer hum reported by one owner", "Stability questioned in some systems"]
+pros: ["Open and dynamic in Signature form", "70SE is gentle but keeps its grip", "Good control of a B&W 604 S3"]
+cons: ["Many used units have been modified", "Transformer hum reported by one owner", "Stability questioned in some systems"]
 pull: "One listener recalled it as the best he had heard from the 1990s and preferred it to Electrocompaniet."
-sources: [{"label": "Hifisentralen (Norway): doxa boxenes venner", "url": "https://www.hifisentralen.no/forumet/threads/doxa-boxenes-venner.12759/page-33#post-2203407"}, {"label": "Hifisentralen (Norway): doxa boxenes venner", "url": "https://www.hifisentralen.no/forumet/threads/doxa-boxenes-venner.12759/page-30#post-2090500"}, {"label": "Hifisentralen (Norway): doxa 70 signature mkii vs doxa 70 se mkii", "url": "https://www.hifisentralen.no/forumet/threads/doxa-70-signature-mkii-vs-doxa-70-se-mkii.88366/#post-3930707"}, {"label": "Hifisentralen (Norway): doxa boxenes venner", "url": "https://www.hifisentralen.no/forumet/threads/doxa-boxenes-venner.12759/page-17#post-1460461"}, {"label": "avforum.no: doxa klubben", "url": "https://avforum.no/forum/threads/doxa-klubben.240555/page-22#post-3700037"}]
-image: {"src": "../../assets/photos/fade-doxa-model-70-70.webp", "alt": "A later version of the Model 70: brushed silver front panel, small red indicator and script logo beneath a black, perforated top cover.", "fit": "cover", "tone": "graphite", "credit": "dba.dk"}
-thumb: {"src": "../../assets/photos/fade-doxa-model-70-70.webp", "alt": "A later version of the Model 70: brushed silver front panel, small red indicator and script logo beneath a black, perforated top cover.", "fit": "cover", "tone": "graphite"}
+specs: [["Power (70B)", "2 × 70 W into 8 ohms"], ["Input impedance (70B)", "20 kΩ"], ["Dimensions (70B)", "300 × 160 × 440 mm"], ["Weight (70B)", "18 kg"], ["70SE supply", "One transformer, two capacitors"], ["Signature supply", "Two transformers, two or four capacitors"]]
+specSource: "Rehifi (Sweden) and owners' reports"
+sources: [{"label": "Hifisentralen (Norway): friends of Doxa, page 33", "url": "https://www.hifisentralen.no/forumet/threads/doxa-boxenes-venner.12759/page-33"}, {"label": "Hifisentralen (Norway): friends of Doxa, page 30", "url": "https://www.hifisentralen.no/forumet/threads/doxa-boxenes-venner.12759/page-30"}, {"label": "Hifisentralen (Norway): 70 Signature mk2 or 70SE mk2", "url": "https://www.hifisentralen.no/forumet/threads/doxa-70-signature-mkii-vs-doxa-70-se-mkii.88366/"}, {"label": "Hifisentralen (Norway): friends of Doxa, page 17", "url": "https://www.hifisentralen.no/forumet/threads/doxa-boxenes-venner.12759/page-17"}, {"label": "AV Forum (Norway): the Doxa club", "url": "https://avforum.no/forum/threads/doxa-klubben.240555/page-22"}, {"label": "Rehifi (Sweden): Doxa 70B data", "url": "https://www.rehifi.se/product/doxa-70b"}, {"label": "Oslo Audio Society: Doxa 74 and 61 tested", "url": "http://www.oslo-audio-society.com/html/tester/DOXA/Doxa_Roy_01.html"}]
+image: {"src": "../../assets/photos/cut-doxa-model-70-front.webp", "alt": "A Doxa 70 Signature: a long black case with rows of slots in the top and a plain silver front with a script signature", "fit": "contain", "tone": "studio", "credit": "dba.dk"}
+thumb: {"src": "../../assets/photos/cut-doxa-model-70-front.webp", "alt": "A Doxa 70 Signature: a long black case with rows of slots in the top and a plain silver front with a script signature", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-Ask for a Doxa 70 and you may be offered an amplifier with one transformer or two. It may hold two reservoir capacitors, four or eight. It may have been converted by its maker, altered by a third party, or both, and the person selling it may not know.
+Ask for a Doxa 70 and you may be offered an amplifier with one transformer or two. It may hold two reservoir capacitors, four or eight. It may have been converted by its maker, altered by a third party, or both, and the person selling it may not know. It is an amplifier for the patient second-hand buyer; we found no record of what it cost new, so compare current offers.
 
 The sound is no more settled than the parts. One owner who compared the old models found the 70SE the gentlest of them, the most forgiving and the closest to valves. The 70 Signature, by the same account, is more open, controlled, dynamic and detailed. Anyone who has read praise for "the 70" and gone looking for one should ask which of those two amplifiers was being praised.
 
@@ -32,13 +34,17 @@ The sound is no more settled than the parts. One owner who compared the old mode
 
 The line begins in the late 1980s, when Doxa introduced the Model 70 in its elongated chassis. The 70B followed, then the 70B SE, then the 70SE and 70 Signature, which sold in high volume through the 1990s. The Signature also has a mk2.
 
+![The back of a Doxa 70 Signature, with four speaker terminals, two input sockets and a maker's label](../../assets/photos/fade-doxa-model-70-rear.webp)
+
+*The label on the back is the first thing to read. This one says 70 Signature Power Amp. Photo: dba.dk.*
+
 Owners who have looked inside describe different power supplies. The 70SE reportedly runs from one transformer and two RIFA capacitors of 10,000µF. The 70B reportedly has two transformers and eight capacitors. The 70 Signature is said to have two transformers with either four capacitors or two, depending on the version. That makes at least three arrangements behind one number.
 
 It is tempting to turn the parts count into a ranking, and unwise. A supply built around two transformers gives a designer the option of assigning one to each channel, so that a heavy bass demand on the left need not disturb the right. Two transformers in the case do not prove that this was done. Capacitors are just as easily misread: eight small ones need not store more energy than two large ones.
 
 The neat story, in which the Signature sounds more dynamic because it contains more of everything, therefore fails. It may well have the stouter supply. One listener does report that the Signature mk2 delivers somewhat more current than the SE, and "somewhat" is his word. The hardware differs enough to make a difference in sound plausible. It does not explain that difference.
 
-A buyer should also know that we found no dependable figures for rated power, gain or minimum load, and no confirmed account of the output stage. Anyone with an awkward loudspeaker must rely on a trial, or on a technician's measurements, before paying.
+Published figures are few. A Swedish dealer lists the 70B at 70 watts a channel into 8 ohms, with an input impedance of 20 kΩ and a weight of 18 kg. The Oslo Audio Society tested a later relative, the Doxa 74, also a 70-watt amplifier, at 30,000 Norwegian kroner. For the other versions, and for the minimum load, we found nothing dependable. Anyone with an awkward loudspeaker must rely on a trial, or on a technician's measurements, before paying.
 
 Even the contrast between SE and Signature deserves a second look. It is one person's comparison, evidence that the two can sound different to the same pair of ears. It does not make either of them the authentic 70. Doxa put the number on both.
 
@@ -58,7 +64,11 @@ This changes how owners' reports should be read. A man who calls his 70 warm may
 
 The practical response is dull and necessary. Ask which variant it is. Ask who has had the lid off, and for invoices. Then have a competent technician look inside and count. Memories drift over thirty years; transformers stay where they were bolted.
 
-The interior shown here makes the point. Its two toroids do not match the single transformer reported for the 70SE, so a buyer who expected an SE and found this would have some questions to put to the seller. The photograph shows a later version. It is no guide to what sits inside an early 70, or inside the one advertised across town.
+![A Doxa 70 with its cover off: two large toroidal transformers, rows of capacitors and wiring to the rear sockets](../../assets/photos/fade-doxa-model-70-inside.webp)
+
+*Two toroidal transformers, as owners describe in the Signature. This is another owner's amplifier, not the one above. Photo: diyaudio.com.*
+
+The interior shown here makes the point. Its two toroids match what owners describe in the Signature and not the single transformer reported for the 70SE, so a buyer who expected an SE and found this would have some questions to put to the seller. It is no guide to what sits inside an early 70, or inside the one advertised across town.
 
 ## Where the Sceptic Gives Ground
 

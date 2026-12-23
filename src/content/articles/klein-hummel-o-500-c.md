@@ -10,24 +10,27 @@ tier: "high"
 category: "loudspeakers"
 product: "Klein + Hummel O 500 C"
 dek: "A digital active monitor from around 2000 whose spare parts matter as much as its sound."
-summary: "Suppose a loudspeaker's crossover, the circuit that decides which frequencies go to which driver, gave up its coils and capacitors and existed only as calculation: a long run of multiplications and additions performed afresh on every sample of the music. The slope handing the bass to the midrange, and the midrange to the treble, would be written instead of wound or soldered."
+summary: "Klein + Hummel's last great studio monitor did its crossover in software. It was £7,042 each before tax in 2009. What the arithmetic buys, why the midrange dome is the part to worry about, and what a used pair asks of a room."
 date: "2026-08-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£7,042 / 2009, before VAT"
+price: "£7,042 / each before VAT, UK, 2009"
+priceUsd: 10200
 type: "Active Studio Monitor"
-pros: ["A large main monitor for control rooms", "Digital correction inside an active design"]
-cons: ["Service and spares are uncertain", "Wide dispersion brings the room in"]
+pros: ["Response within ±1.5 dB from 30 Hz to 20 kHz", "Choice of linear or minimal phase", "Accepts analogue or digital sources directly"]
+cons: ["Replacement drivers are no longer available", "Wide dispersion brings the room in", "65 kg each"]
 pull: "The O 500 C arrived around the year 2000 as a large main monitor for control rooms, a flagship among active digital designs."
-sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/atc-speakers-monitors.17448/page-21#post-965045"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=92807&sid=540eb4f2c87b06c009a73d35263ec7bd#p92807"}, {"label": "Hifisentralen (Norway): licenced to ill licenced to please", "url": "https://www.hifisentralen.no/forumet/threads/licenced-to-ill-licenced-to-please.23192/page-2"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/94847-aktive-lautsprecher/&postID=1192034#post1192034"}, {"label": "heise.de: Re Was bringt 24Bit 96kHz Audio dem normalen User", "url": "https://www.heise.de/forum/heise-online/News-Kommentare/Video-DVD-als-Langspielplatte/Re-Was-bringt-24Bit-96kHz-Audio-dem-normalen-User/posting-20120089/show/"}, {"label": "sennheiser.co.uk: KH Price List 2009 01", "url": "http://www.sennheiser.co.uk/uk/icm.nsf/resources/KH_Price_List_2009_01.pdf/$File/KH_Price_List_2009_01.pdf"}]
-image: {"src": "../../assets/photos/fade-klein-hummel-o-500-c-1.webp", "alt": "The Klein + Hummel O 500 C in dark grey, seen three-quarters on, with its display strip, tweeter, large woofer and two side ports", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
-thumb: {"src": "../../assets/photos/fade-klein-hummel-o-500-c-1.webp", "alt": "The Klein + Hummel O 500 C in dark grey, seen three-quarters on, with its display strip, tweeter, large woofer and two side ports", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Active three-way studio monitor"], ["Drivers", "300 mm woofer, 76 mm midrange, 25 mm tweeter"], ["Amplifiers", "400 W, 230 W and 290 W"], ["Crossover", "520 Hz and 2.8 kHz, digital"], ["Response", "30 Hz–20 kHz, ±1.5 dB"], ["Dimensions", "750 × 400 × 447 mm"], ["Weight", "65 kg"]]
+specSource: "Klein + Hummel, via the Hifi-Wiki"
+sources: [{"label": "Audio Science Review: active monitors thread", "url": "https://www.audiosciencereview.com/forum/index.php?threads/atc-speakers-monitors.17448/page-21"}, {"label": "Aktives Hören (Germany): owners' thread", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=92807"}, {"label": "Hifisentralen (Norway): studio monitors at home", "url": "https://www.hifisentralen.no/forumet/threads/licenced-to-ill-licenced-to-please.23192/page-2"}, {"label": "Analog Forum (Germany): active loudspeakers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/94847-aktive-lautsprecher/"}, {"label": "Heise forum: linear phase in practice", "url": "https://www.heise.de/forum/heise-online/News-Kommentare/Video-DVD-als-Langspielplatte/Re-Was-bringt-24Bit-96kHz-Audio-dem-normalen-User/posting-20120089/show/"}, {"label": "Sennheiser UK: Klein + Hummel price list (2009)", "url": "http://www.sennheiser.co.uk/uk/icm.nsf/resources/KH_Price_List_2009_01.pdf/$File/KH_Price_List_2009_01.pdf"}, {"label": "Hifi-Wiki: Klein + Hummel O 500 C", "url": "https://hifi-wiki.com/index.php/Klein_%26_Hummel_O_500_C"}]
+image: {"src": "../../assets/photos/cut-klein-hummel-o-500-c-front.webp", "alt": "The Klein + Hummel O 500 C in dark grey, seen three-quarters on, with its display strip, tweeter, midrange dome and large woofer", "fit": "contain", "tone": "studio", "credit": "vintageking.com"}
+thumb: {"src": "../../assets/photos/cut-klein-hummel-o-500-c-front.webp", "alt": "The Klein + Hummel O 500 C in dark grey, seen three-quarters on, with its display strip, tweeter, midrange dome and large woofer", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Suppose a loudspeaker's crossover, the circuit that decides which frequencies go to which driver, gave up its coils and capacitors and existed only as calculation: a long run of multiplications and additions performed afresh on every sample of the music. The slope handing the bass to the midrange, and the midrange to the treble, would be written instead of wound or soldered. Its owner could ask for linear phase, where the filter delays all frequencies by the same amount, or minimal phase, where the delay varies with frequency much as it would in an analogue network, and could move between the two without warming an iron. The sums would come out tomorrow exactly as they came out today. Numbers do not dry out.
 
-The midrange dome is another matter. It is a physical object with a surround, a coil and a magnet, made on some particular line in a finite quantity, and when one fails no amount of processing will conjure another. Followers of the Klein + Hummel O 500 C do not even agree on who made it. One holds that the dome was an ATC part; another reports that it was custom-made by Peerless India. We cannot settle the question, and it may matter less than the fact that the argument concerns a part of the machine that can never be computed again.
+The midrange dome is another matter. It is a physical object with a surround, a coil and a magnet, made on some particular line in a finite quantity, and when one fails no amount of processing will conjure another. The Klein + Hummel O 500 C was listed in Britain at a little over £7,000 each before tax in 2009, and it was built for studios; today it tempts the home listener who likes active speakers and does not fear a repair. Its followers do not even agree on who made it. One holds that the dome was an ATC part; another reports that it was custom-made by Peerless India. We cannot settle the question, and it may matter less than the fact that the argument concerns a part of the machine that can never be computed again.
 
 ## What Is Made of Numbers
 

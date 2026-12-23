@@ -10,22 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Usher Audio BE-10"
 dek: "A Taiwanese floorstander with an eleven-inch woofer, a five-inch midrange and a taste for power."
-summary: "At 385 Hz, roughly the G above middle C, Usher's BE-10 asks an 11-inch cone of Kevlar to hand the music to a 5-inch dome of beryllium. Nothing stands between them."
+summary: "Usher's three-way flagship of 2007 pairs an 11-inch woofer with a 5-inch beryllium midrange dome. $14,400 a pair in America, £10,500 in Britain. How it measured, what it asks of amplifier and room, and where owners disagree."
 date: "2026-08-19"
 updated: "2026-12-23"
 readMinutes: 8
-price: "£10,500 / pair, at review"
+price: "$14,400 / pair, US, at launch"
+priceUsd: 14400
 type: "Floorstanding Speaker"
-pros: ["Natural with vocals", "More adaptable in small rooms than its larger sibling"]
-cons: ["Placement demands care", "Can tire with lesser electronics"]
+pros: ["Natural with vocals", "Sensitivity of 89 dB confirmed on test", "More adaptable in small rooms than a B&W 801D, one reviewer found"]
+cons: ["Wants a powerful, high-current amplifier", "Placement demands care", "Slam wanting for one owner"]
 pull: "Against it he found the BE-10 more adaptable in small rooms and more natural with vocals."
-sources: [{"label": "usheraudio.com.tw: Usher Be 10 JUN09 ch", "url": "https://usheraudio.com.tw/wp-content/uploads/2018/02/Usher-Be-10-JUN09-ch.pdf"}, {"label": "usheraudio.com.tw: portfolio item", "url": "https://usheraudio.com.tw/portfolio-item/td-10/#tab-69c65e018a12c-1"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/ces2007/preshow/page5.htm"}, {"label": "Enjoy the Music: taiwan hi end 2009", "url": "https://enjoythemusic.com/taiwan_hi_end_2009/page2.htm"}, {"label": "Audiogon: full range usher audio be 10 floor standing speakers 2016 06 14 speakers 94583", "url": "https://www.audiogon.com/listings/full-range-usher-audio-be-10-floor-standing-speakers-2016-06-14-speakers-94583-san-ramon-ca"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/usher.18624/page-6#post-1706135"}, {"label": "Audiogon: amplifier for usher be 10", "url": "https://forum.audiogon.com/discussions/amplifier-for-usher-be-10/post?postid=1238797#1238797"}, {"label": "What's Best Forum: large speaker improvements", "url": "https://www.whatsbestforum.com/threads/large-speaker-improvements.30640/#post-648789"}, {"label": "ecoustics.com: usher audio compromise real world price", "url": "https://www.ecoustics.com/products/usher-audio-compromise-real-world-price/"}, {"label": "homecinema-fr.com", "url": "https://www.homecinema-fr.com/forum/viewtopic.php?forum_uri=enceintes-haute-fidelite&t=29971911-enceintes-usher-audio-crs-1ere-page&start=660"}]
-image: {"src": "../../assets/photos/fade-usher-audio-be-10-10.webp", "alt": "Usher's Dancer BE-10 as a pair: gloss black baffles between wooden flanks, the large lower drivers behind their covers.", "fit": "cover", "tone": "graphite", "credit": "cmy.com.my"}
-thumb: {"src": "../../assets/photos/fade-usher-audio-be-10-10.webp", "alt": "Usher's Dancer BE-10 as a pair: gloss black baffles between wooden flanks, the large lower drivers behind their covers.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three-way, rear-ported floorstander"], ["Drivers", "11 in woofer, 5 in and 1.25 in beryllium domes"], ["Crossover", "385 Hz and 3.5 kHz"], ["Response", "24 Hz–40 kHz, −3 dB"], ["Sensitivity", "89 dB, 1 W, 1 m"], ["Impedance", "8 ohms nominal, 6.3 ohms measured"], ["Dimensions", "365 × 1215 × 715 mm"], ["UK price", "£10,500 / pair, at review"]]
+specSource: "Usher Audio and the original magazine test"
+sources: [{"label": "Usher Audio: BE-10 test (2009, PDF)", "url": "https://usheraudio.com.tw/wp-content/uploads/2018/02/Usher-Be-10-JUN09-ch.pdf"}, {"label": "Enjoy the Music: CES 2007 preview", "url": "https://www.enjoythemusic.com/ces2007/preshow/page5.htm"}, {"label": "Enjoy the Music: Taiwan Hi-End 2009", "url": "https://enjoythemusic.com/taiwan_hi_end_2009/page2.htm"}, {"label": "Audiogon: BE-10 listing (2016)", "url": "https://www.audiogon.com/listings/full-range-usher-audio-be-10-floor-standing-speakers-2016-06-14-speakers-94583-san-ramon-ca"}, {"label": "Hifisentralen (Norway): Usher owners", "url": "https://www.hifisentralen.no/forumet/threads/usher.18624/page-6"}, {"label": "Audiogon: amplifiers for the BE-10", "url": "https://forum.audiogon.com/discussions/amplifier-for-usher-be-10/post?postid=1238797"}, {"label": "What's Best Forum: improving large speakers", "url": "https://www.whatsbestforum.com/threads/large-speaker-improvements.30640/"}, {"label": "Ecoustics: Usher prices discussed", "url": "https://www.ecoustics.com/products/usher-audio-compromise-real-world-price/"}, {"label": "Homecinema-fr (France): Usher owners", "url": "https://www.homecinema-fr.com/forum/viewtopic.php?forum_uri=enceintes-haute-fidelite&t=29971911-enceintes-usher-audio-crs-1ere-page&start=660"}]
+image: {"src": "../../assets/photos/cut-usher-audio-be-10-pair.webp", "alt": "A pair of BE-10s: gloss black fronts, pale wooden sides that taper to the rear, and a round cover over each large woofer", "fit": "contain", "tone": "studio", "credit": "cmy.com.my"}
+thumb: {"src": "../../assets/photos/cut-usher-audio-be-10-pair.webp", "alt": "A pair of BE-10s: gloss black fronts, pale wooden sides that taper to the rear, and a round cover over each large woofer", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-At 385 Hz, roughly the G above middle C, Usher's BE-10 asks an 11-inch cone of Kevlar to hand the music to a 5-inch dome of beryllium. Nothing stands between them. A baritone crosses that line several times in a single phrase, and a cello lives on both sides of it. Most of what owners have loved in this loudspeaker, and much of what they have argued about, can be traced to how well the two drivers agree there.
+At 385 Hz, roughly the G above middle C, Usher's BE-10 asks an 11-inch cone of Kevlar to hand the music to a 5-inch dome of beryllium. Nothing stands between them. The pair cost $14,400 when it was new, and it suits the owner of a large room and a strong amplifier. A baritone crosses that line several times in a single phrase, and a cello lives on both sides of it. Most of what owners have loved in this loudspeaker, and much of what they have argued about, can be traced to how well the two drivers agree there.
 
 The larger is made by Eton, and it moves the long, slow air of bass drum, organ pedal and the lower strings. The smaller takes over with a diaphragm chosen for low mass and high stiffness, which in a midrange means a surface that can start and stop while adding little of its own flexing to the voice or bowed string it carries. It is less than half the diameter of the cone that has just let go. It keeps the music as far as 3.5 kHz, where a 1.25-inch beryllium dome tweeter takes the rest.
 
@@ -65,7 +68,15 @@ That rise is worth pausing over. A hump at 75 Hz can lend a double bass or a flo
 
 The cabinet is a substantial object: 36.5 cm wide, 71.5 cm deep and 121.5 cm high, with a base that accounts for 7.75 kg by itself. Published weights conflict badly, from 25 kg to 92 kg per speaker with the base included, and anyone arranging delivery should plan for the larger figure and a second pair of hands.
 
+![A single BE-10 with dark sides in the corner of a living room, its black front leaning back slightly](../../assets/photos/fade-usher-audio-be-10-room.webp)
+
+*The slight backward lean of the front brings the three drivers closer in time. Photo: exclusiveaudio.gr.*
+
 Its construction explains some of the bulk. The interior is heavily braced and the rear edges are rounded, both measures intended to reduce resonance. A panel that sings along does its damage in the lower midrange, where it thickens male voices and smears the decay of a piano's left hand, which makes the bracing especially useful to a loudspeaker with a crossover in that very neighbourhood. The front baffle tilts slightly upward so that the outputs of the three drivers arrive in better time with one another. Such an alignment presumes a listener in roughly the right place, so seat height and distance deserve some experiment.
+
+![Close view of the BE-10's black front and its ribbed side of pale wood](../../assets/photos/fade-usher-audio-be-10-detail.webp)
+
+*The curved side is built up from strips of solid wood. Photo: cnet.com.*
 
 ## What the Room Was Told
 

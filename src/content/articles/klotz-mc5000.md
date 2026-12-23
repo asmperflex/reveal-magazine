@@ -10,23 +10,27 @@ tier: "high"
 category: "cables"
 product: "Klotz MC5000"
 dek: "A German microphone cable that found its way behind domestic systems, one soldered plug at a time."
-summary: "A violin without a soundpost is a handsome box. The plates may be graduated, the neck set and the varnish hard, yet the instrument stays unfinished until somebody carves a bridge to fit the arch of that particular belly and stands a little dowel of spruce, held only by the pressure of the plates, in the one place inside the body where the thing will agree to speak."
+summary: "A German microphone cable that home builders have adopted as a cheap hi-fi interconnect. Ready-made pairs start at about £21. What the shield and plugs change, how it did in comparisons, and who will find it too warm."
 date: "2026-08-27"
+price: "£21.30 / 0.3 m XLR lead, Studiocare UK"
+priceUsd: 28
 updated: "2026-12-23"
 readMinutes: 9
 type: "Interconnect Cable"
-pros: ["Smooth, and less etched at the top than rivals", "Very low cost when made at home"]
-cons: ["Less focused than one rival cable", "Warmth may be too much in a thick system"]
+pros: ["Smooth, and less etched at the top than rivals", "Very low cost when made at home", "Double spiral shield and low capacitance"]
+cons: ["Last of four in one owner's XLR comparison", "Warmth may be too much in a thick system", "Thick conductors are awkward to solder"]
 pull: "Another owner preferred the Klotz precisely because it sounded less \"hi-fi\" and less etched at the top."
-sources: [{"label": "hifivision.com: mega ic shootout", "url": "https://www.hifivision.com/threads/mega-ic-shootout.54582/page-9"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=9313944c3e046cfcd0d81de5d60b2057&t=41595&pp=10&page=1"}, {"label": "Naim Audio Community: what was the last bit of gear you bought", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought/4115/216"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=60484&s=bf715e1b22f69d621db84401fb5943f2&pp=10&page=1"}, {"label": "studiocare.com: klotz neutrik top pro microphone xlr cable copy", "url": "https://studiocare.com/products/klotz-neutrik-top-pro-microphone-xlr-cable-copy?pr_prod_strat=e5_desc&pr_rec_id=cd9303a7c&pr_rec_pid=15106059403638&pr_ref_pid=4421059969070&pr_seq=uniform"}, {"label": "shop.app: klotz neutrik 50cm dual phono cable made with klotz mc5000 cable and neutirk", "url": "https://shop.app/products/4390460063790/klotz-neutrik-50cm-dual-phono-cable-made-with-klotz-mc5000-cable-and-neutirk"}]
-image: {"src": "../../assets/photos/fade-klotz-mc5000-2.webp", "alt": "Stripped back at one end: copper shielding, white insulation, red and blue cores and the bare strands a builder has to work with", "fit": "cover", "tone": "graphite", "credit": "tascam.jp"}
-thumb: {"src": "../../assets/photos/fade-klotz-mc5000-2.webp", "alt": "Stripped back at one end: copper shielding, white insulation, red and blue cores and the bare strands a builder has to work with", "fit": "cover", "tone": "graphite"}
+specs: [["Conductors", "Two, 28 × 0.15 mm bare copper, 0.50 mm²"], ["Shield", "Two opposed copper spirals"], ["Capacitance", "55 pF/m core to core, 95 pF/m core to shield"], ["Resistance", "below 40 Ω/km"], ["Diameter", "7.0 mm"]]
+specSource: "Klotz, published data"
+sources: [{"label": "HiFiVision: interconnect comparison", "url": "https://www.hifivision.com/threads/mega-ic-shootout.54582/page-9"}, {"label": "The Art of Sound: MC5000 builders' thread", "url": "https://theartofsound.net/forum/printthread.php?t=41595&pp=10&page=1"}, {"label": "Naim Audio Community: owner's report", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought/4115/216"}, {"label": "The Art of Sound: second MC5000 thread", "url": "https://theartofsound.net/forum/printthread.php?t=60484&pp=10&page=1"}, {"label": "Studiocare: made-up Klotz MC5000 leads", "url": "https://studiocare.com/products/klotz-neutrik-top-pro-microphone-xlr-cable-copy"}, {"label": "Klotz MC5000 phono lead, shop listing", "url": "https://shop.app/products/4390460063790/klotz-neutrik-50cm-dual-phono-cable-made-with-klotz-mc5000-cable-and-neutirk"}]
+image: {"src": "../../assets/photos/fade-klotz-mc5000-interconnect.webp", "alt": "A coil of black Klotz MC5000 with white lettering and red-ringed phono plugs", "fit": "cover", "tone": "graphite", "credit": "tascam.jp"}
+thumb: {"src": "../../assets/photos/fade-klotz-mc5000-interconnect.webp", "alt": "A coil of black Klotz MC5000 with white lettering and red-ringed phono plugs", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
 A violin without a soundpost is a handsome box. The plates may be graduated, the neck set and the varnish hard, yet the instrument stays unfinished until somebody carves a bridge to fit the arch of that particular belly and stands a little dowel of spruce, held only by the pressure of the plates, in the one place inside the body where the thing will agree to speak. That somebody shapes the voice. A post shifted by a hair, or a bridge left a shade too thick, gives the same wood a different temper, so that two players arguing about its character may really be arguing about an afternoon's work by a person neither of them has met. Neither thinks to ask.
 
-The Klotz MC5000 comes to hi-fi in much this condition: a microphone cable, waiting for somebody to choose its plugs and decide what to do with its shield. I confess to doubting at the outset that either decision could matter enough to be worth a feature. Cable talk is cheap, even when cable is not. A conductor carries the signal, a shield guards it, a connector joins it to a socket, and the burden of proof rests on anyone who says that a competent example of each will change what a piano sounds like. So let the evidence come in order, beginning with what was manufactured, which at least can be cut open and looked at.
+The Klotz MC5000 comes to hi-fi in much this condition: a microphone cable, waiting for somebody to choose its plugs and decide what to do with its shield. It is cheap, from £21.30 for a short made-up lead at one British dealer, and it appeals to people who own a soldering iron. I confess to doubting at the outset that either decision could matter enough to be worth a feature. Cable talk is cheap, even when cable is not. A conductor carries the signal, a shield guards it, a connector joins it to a socket, and the burden of proof rests on anyone who says that a competent example of each will change what a piano sounds like. So let the evidence come in order, beginning with what was manufactured, which at least can be cut open and looked at.
 
 ## What Klotz Actually Made
 
@@ -56,9 +60,9 @@ So two pairs cut from one length can differ in a measurable property, and in the
 
 On plugs, a good many of this cable's builders speak with unusual consistency. MS Audio RCA plugs, silver or rhodium plated, are praised again and again as the best match, with several owners describing an affinity that other plugs did not give them. MS Audio's Star Line phonos have been used with success too, as have Neutrik gold-plated quarter-inch jacks.
 
-![Black jacket, white lettering and red-ringed phono plugs: the point at which studio cable becomes somebody's interconnect](../../assets/photos/fade-klotz-mc5000-1.webp)
+![The MC5000 stripped back at one end: copper shield, white inner jacket, red and blue cores and bare strands](../../assets/photos/melt-klotz-mc5000-layers.webp)
 
-*Black jacket, white lettering and red-ringed phono plugs: the point at which studio cable becomes somebody's interconnect. Photo: theartofsound.net.*
+*Stripped back at one end: copper shield, white inner jacket, red and blue cores and the bare strands a builder has to work with. Photo: tascam.jp.*
 
 Agreement is evidence of a sort. It is not a controlled trial, and a recommendation that travels from one builder to the next can arrive at the bench with the expected result already attached. Still, when owners who disagree about so much else keep reaching for the same plug, it is a reasonable place to start.
 
@@ -68,7 +72,7 @@ The workshop supplies blunter facts. The 0.50 mm² conductors are too large for 
 
 For balanced pairs, one builder used Neutrik NC3MXX-B and NC3FXX-B XLRs in a chain running from a PS Audio Stellar GCD preamplifier through a DIY active crossover to a Nord NC500 Class D power amplifier. Other owners have used the cable with Croft amplification and with a Crown D60 power amplifier. Good results are reported between CD or Blu-ray players and a buffer, between DAC and preamp, and between preamp and power amp. The spread suggests a cable that is unfussy electrically, whatever it may be tonally.
 
-![Terminated for balanced duty, with a female XLR at one end of the loop and a male at the other](../../assets/photos/fade-klotz-mc5000-3.webp)
+![Terminated for balanced duty, with a female XLR at one end of the loop and a male at the other](../../assets/photos/melt-klotz-mc5000-xlr.webp)
 
 *Terminated for balanced duty, with a female XLR at one end of the loop and a male at the other. Photo: amazon.co.jp.*
 
@@ -90,6 +94,6 @@ Other comparisons are calmer. One owner, after months of use, found the MC5000 a
 
 Not that the copper has a fixed voice. The electrical figures point to no audible limit at short lengths, and the witnesses conflict. I concede that the builder's choices are real ones: the shield connection alters capacitance and noise defence, the plug is where owners' approval most consistently gathers, and a poorly clamped or poorly soldered termination is a fault in any school of thought. Warmth is the commonest report, and anyone whose system already leans thick in the mid-bass should take it as a warning. Those who want firmer pitch and quicker-sounding piano have owners' reasons to look at the Atratus III or the Van Damme first.
 
-For everyone else the advice is plain. Build one pair. Fit MS Audio plugs, silver or rhodium, connect the shield at the source end, pad the jacket with heat-shrink so the grub screw holds, and give it 20 hours before deciding. As a guide to the outlay, one owner put a DIY 1.5 m balanced pair at roughly £26; a phono pair with MS Audio plugs needs its own costing.
+For everyone else the advice is plain. Build one pair. Fit MS Audio plugs, silver or rhodium, connect the shield at the source end, pad the jacket with heat-shrink so the grub screw holds, and give it 20 hours before deciding. As a guide to the outlay, one owner put a DIY 1.5 m balanced pair at roughly £26; a phono pair with MS Audio plugs needs its own costing. Anyone who would sooner not solder can buy it ready made. Studiocare, a British supplier, lists XLR leads in MC5000 from £21.30 for 0.3 m to £95.40 for 25 m.
 
 Then, if the result pleases or disappoints, be careful whom you credit. The next person to praise this cable, or to call it muddy, will be describing a length of Klotz copper and also somebody's plugs, somebody's shield and somebody's soldering, very possibly their own. It would be only fair to ask who set the post.
