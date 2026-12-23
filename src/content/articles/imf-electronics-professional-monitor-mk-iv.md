@@ -21,8 +21,8 @@ pros: ["Deep bass reach without a corner", "Modest, precise tonal controls"]
 cons: ["Hard to source and dear when found", "Placement and listening position matter"]
 pull: "A slightly bright control room, or a cartridge with a forward upper register, can be answered without redrawing the programme."
 sources: [{"label": "AudioKarma: imf speaker technical details crossover schematics rebuild assistance", "url": "https://audiokarma.org/forums/threads/imf-speaker-technical-details-crossover-schematics-rebuild-assistance.704345/#post-9447068"}, {"label": "Hifisentralen (Norway): imf electronics reference standard professional monitor mk iv", "url": "https://www.hifisentralen.no/forumet/threads/imf-electronics-reference-standard-professional-monitor-mk-iv.96743/?mode=threaded"}, {"label": "AudioKarma: my mancave vintage new", "url": "https://audiokarma.org/forums/threads/my-mancave-vintage-new.1086087/#post-17787510"}, {"label": "Hifisentralen (Norway): ett lytterom i potetkeren", "url": "https://www.hifisentralen.no/forumet/threads/ett-lytterom-i-potet%C3%A5keren.103397/#post-3429214"}, {"label": "lydogbillede.dk: satte ny standard for dybbas", "url": "https://www.lydogbillede.dk/guide/satte-ny-standard-for-dybbas/"}, {"label": "StereoNET: imf electronics reference standard professional monitor mk iv", "url": "https://radar.stereonet.com/listing/206137-imf-electronics-reference-standard-professional-monitor-mk-iv"}]
-image: {"src": "../../assets/photos/fade-imf-electronics-professional-monitor-mk-iv-1.webp", "alt": "A relative from the wider I.M.F. range, not the Professional Monitor Mk IV itself", "fit": "cover", "tone": "graphite", "credit": "tasteforaudio.com"}
-thumb: {"src": "../../assets/photos/fade-imf-electronics-professional-monitor-mk-iv-1.webp", "alt": "A relative from the wider I.M.F. range, not the Professional Monitor Mk IV itself", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-imf-electronics-professional-monitor-mk-iv-2.webp", "alt": "A mirrored pair of I.M.F. Reference Standard Professional Monitor Mk IV with grilles off: oval bass unit, midrange and two tweeters at the top, two line openings below, on black stands", "fit": "contain", "tone": "studio", "credit": "rehifi.se"}
+thumb: {"src": "../../assets/photos/cut-imf-electronics-professional-monitor-mk-iv-2.webp", "alt": "A mirrored pair of I.M.F. Reference Standard Professional Monitor Mk IV with grilles off: oval bass unit, midrange and two tweeters at the top, two line openings below, on black stands", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -51,6 +51,10 @@ Around all of this lies the lining. The cabinet carries a dense anti-drumming ma
 ## One Decibel Either Way
 
 The controls are modest in range and exact in purpose. TILT offers plus or minus 1 dB across 300 Hz to 15 kHz. SLOPE offers the same small allowance from 2 kHz to 15 kHz. A switchable low-frequency filter completes the set. The four-way crossover they adjust sits behind a removable panel at the bottom of the grille, within an engineer's reach and otherwise out of sight.
+
+![The same pair with black grilles in place, walnut sides and the Mk IV nameplates below](../../assets/photos/fade-imf-electronics-professional-monitor-mk-iv-3.webp)
+
+*Grilles on, the pair gives nothing away but its nameplates. Photo: rehifi.se.*
 
 One decibel is a small quantity, but spread across several octaves it is audible as a change of balance. A slightly bright control room, or a cartridge with a forward upper register, can be answered without redrawing the programme. The stated aim was a loudspeaker of low colouration and coherent phase, so that a professional could judge a recording, or a piece of ancillary equipment, without first subtracting the habits of the monitor. The dials reconcile the instrument with its surroundings. They are too gentle to disguise a bad room.
 
