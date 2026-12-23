@@ -59,11 +59,14 @@ jobs:
         run: npm run build:all
       - name: QA - internal links
         run: python3 tools/linkcheck.py dist
-      - uses: actions/upload-artifact@v4
+      # The deploy job takes the site from the cache, not from an artifact: at 1.7 GB a build, artifacts used up the account's storage.
+      # Only runs that deploy keep a copy. Old versions stay in Cloudflare and in the release tags.
+      - name: Hand the site to the deploy job
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        uses: actions/cache/save@v4
         with:
-          name: site
           path: dist
-          retention-days: 30
+          key: site-${{ github.run_id }}
 
   deploy:
     needs: build
@@ -78,11 +81,11 @@ jobs:
       url: https://reveal-magazine.pages.dev
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/cache/restore@v4
         with:
-          name: site
-          # one uploaded path is stored without its folder name, so put it back under dist/
           path: dist
+          key: site-${{ github.run_id }}
+          fail-on-cache-miss: true
       - name: Check token secret
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
