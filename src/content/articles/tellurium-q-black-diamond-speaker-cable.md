@@ -64,9 +64,9 @@ Naim owners form a small chorus of their own around this cable, and they do not 
 
 Naim's own NACA5 is the obvious alternative in such systems, though it brings routing troubles of its own. One user feared it might sound too raw and prove awkward to bend along the intended path; another found it too stiff for the installation altogether. The Black Diamond owner arranging hairpins on the carpet is in sympathetic company.
 
-![Two Black Diamond speaker cables with black braided sleeves, gold-tone plugs, silver clamps and red and black labels](../../assets/photos/fade-tellurium-q-black-diamond-speaker-cable-2.webp)
+![The four plugs of a Black Diamond pair, with black and red sleeves carrying the cable’s name and gold-toned banana ends](../../assets/photos/fade-tellurium-q-black-diamond-speaker-cable-2.webp)
 
-*Two Black Diamond speaker cables with black braided sleeves, gold-tone plugs, silver clamps and red and black labels. Photo: instalaudio.pl.*
+*The four plugs of a Black Diamond pair, with black and red sleeves carrying the cable’s name and gold-toned banana ends. Photo: instalaudio.pl.*
 
 The comparisons beyond the Naim circle are just as instructive. One professional reviewer found the Black Diamond less quicksilver in manner and more settled than Nordost's Heimdall 2. Picture a plucked guitar string: a quicksilver cable draws the ear to the flick of the nail, while a settled one lets it rest on the note that follows. Neither is wrong, but a listener who prizes the first may find the second a little unhurried.
 
