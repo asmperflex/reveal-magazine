@@ -541,5 +541,75 @@
    "Magnetic bearings and air suspension",
    "In-house tonearms and cartridges"
   ]
+ },
+ {
+  "id": "loricraft",
+  "name": "Loricraft",
+  "origin": "United Kingdom",
+  "dek": "British maker of thread-type record cleaning machines, now part of SME.",
+  "tier": "high",
+  "creed": "A clean groove, without the noise.",
+  "philosophy": "Begun by Garrard restorer Terry O'Sullivan, Loricraft took the point nozzle of Percy Wilson and Keith Monks and built it into machines for long sessions. SME bought the company in 2018 and makes the current PRC4i and PRC6i.",
+  "hallmarks": [
+   "Point nozzle on a brass arm",
+   "Fresh nylon thread for every side",
+   "Medical-grade vacuum pumps"
+  ]
+ },
+ {
+  "id": "isotek",
+  "name": "IsoTek",
+  "origin": "United Kingdom",
+  "dek": "British specialist in mains filtering and power distribution.",
+  "tier": "high",
+  "creed": "Every outlet its own filter.",
+  "philosophy": "IsoTek treats the mains as a shared street: noise arrives from outside and passes between components. Its conditioners give each outlet a separate network and, by the maker's account, an equal-resistance path.",
+  "hallmarks": [
+   "Independent filters per outlet",
+   "Low-resistance paths for amplifiers",
+   "DC blocking in the Syncro models"
+  ]
+ },
+ {
+  "id": "pilium",
+  "name": "Pilium Audio",
+  "origin": "Greece",
+  "dek": "Greek maker of large solid-state amplifiers and preamplifiers.",
+  "tier": "ultra",
+  "creed": "Current first.",
+  "philosophy": "Pilium builds heavy, dual-mono electronics named after figures of Greek myth. The Divine series, with the Hercules and Poseidon monoblocks, pairs large supplies with milled aluminium cases.",
+  "hallmarks": [
+   "Large isolated transformers",
+   "High current into low impedances",
+   "Milled aluminium chassis"
+  ]
+ },
+ {
+  "id": "final",
+  "name": "Final",
+  "origin": "Japan",
+  "dek": "Japanese maker of headphones and earphones, designed and built in Kawasaki.",
+  "tier": "high",
+  "creed": "Made to be taken apart.",
+  "philosophy": "Final designs its own drivers and assembles its top headphones with screws, so that they can be repaired and updated. The D8000 brought its air film damping to planar magnetic headphones.",
+  "hallmarks": [
+   "Air Film Damping System",
+   "Machined metal housings",
+   "Repairable construction"
+  ]
+ },
+ {
+  "id": "cerious",
+  "name": "Cerious Technologies",
+  "origin": "United States",
+  "dek": "Small American cable maker led by designer Robert Grost.",
+  "tier": "high",
+  "creed": "Copper is only the start.",
+  "philosophy": "Cerious mixes metal conductors with carbon fibre, liquid ceramics and graphene, and sells directly to its customers.",
+  "hallmarks": [
+   "Carbon fibre and ceramic composites",
+   "Graphene-treated conductors",
+   "Direct sale"
+  ]
  }
 ]

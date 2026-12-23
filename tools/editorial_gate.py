@@ -27,7 +27,7 @@ PRESS = ["stereophile.com", "theabsolutesound.com", "hifinews.com", "soundstage"
          "audiostream.com", "enjoythemusic.com", "monoandstereo.com", "dagogo.com", "audioholics.com", "whathifi.com",
          "hifistatement.net", "ultraaudio", "theaudiophileman.com", "twittering-machines.com", "mono-and-stereo", "hifitrends",
          "audiophilia.com", "hifi-knights.com", "headfonia.com", "audiotechnique", "fidelity-online.de", "image-hifi.com",
-         "audioreview", "nextlevelhifi"]
+         "audioreview", "nextlevelhifi", "hifipig.com", "headfonics.com"]
 H_EN = ["The rooms and systems", "Where owners agree", "The caveats", "System synergy"]
 H_VI = ["Phòng nghe và hệ thống", "Điều chủ sở hữu đồng thuận", "Mặt trái", "Phối ghép"]
 MIN = {'review': (900, 4), 'compare': (700, 3), 'essay': (700, 2), 'philosophy': (700, 2), 'segment': (600, 2), 'profile': (280, 1)}
