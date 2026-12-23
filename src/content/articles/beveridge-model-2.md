@@ -52,7 +52,7 @@ Part of the electrical work one might expect to find in a box of separate compon
 
 ## One Transducer, No Filter
 
-A cello's lowest string and the rasp of rosin riding above it come, in most loudspeakers, from different drivers. Somewhere between the two the sound changes hands, passing to a cone or dome of another mass, another material and another pattern of dispersion. In the Model 2 both come from the same diaphragm. A singer who climbs out of her chest voice crosses no electrical border on the way up, and the color of the voice should alter only because she alters it. That consistency matters most with acoustic music, where the ear knows what the instrument is supposed to sound like, and acoustic music is what Beveridge had in mind.
+A cello's lowest string and the rasp of rosin riding above it come, in most loudspeakers, from different drivers. Somewhere between the two the sound changes hands, passing to a cone or dome of another mass, another material and another pattern of dispersion. In the Model 2 both come from the same diaphragm. A singer who climbs out of her chest voice crosses no electrical border on the way up, and the colour of the voice should alter only because she alters it. That consistency matters most with acoustic music, where the ear knows what the instrument is supposed to sound like, and acoustic music is what Beveridge had in mind.
 
 A broad, flat electrostatic panel has a well-known habit of beaming. It throws its treble forward in a narrow path, so that cymbals dull and voices darken when you lean to one side. Beveridge's answer was a curved acoustic lens, a waveguide built into the cabinet, which takes the output of the panel and releases it through a narrow throat. From there the sound spreads over a wide angle in a broadly cylindrical wavefront. The throat is narrower than the one on the later 2SW, and the output is the more uniform for it.
 
@@ -76,7 +76,7 @@ Each step answered a fair complaint. Each also gave up some part of the first id
 
 Some admirers would like to have it both ways. One ranks the Model 2 as the best loudspeaker ever made, above the Apogee Full Range and Scintilla, the Infinity IRS, the Genesis 1 and the Quad ESL, on the condition that bass columns are added. You may weigh the ranking as you please. The condition is the interesting part, coming from so firm a believer.
 
-Another proposes a pair of Model 2s with a pair of REL subwoofers as the front of a home-theater system, reckoning that no center channel would be needed. The idea leans on the same wide, stable dispersion Beveridge was after. A subwoofer brought in underneath can add weight at the bottom, but unless the signal to the panels is also filtered it will not relieve them of any work, and it should not be expected to make them play much louder. Add the filter, of course, and you have begun to build a 2SW.
+Another proposes a pair of Model 2s with a pair of REL subwoofers as the front of a home-theatre system, reckoning that no centre channel would be needed. The idea leans on the same wide, stable dispersion Beveridge was after. A subwoofer brought in underneath can add weight at the bottom, but unless the signal to the panels is also filtered it will not relieve them of any work, and it should not be expected to make them play much louder. Add the filter, of course, and you have begun to build a 2SW.
 
 ## Who Should Leave It Alone
 

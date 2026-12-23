@@ -21,8 +21,8 @@ pros: ["Automatic calibration for each tape", "Placed above the Dragon by one ow
 cons: ["Large and costly to repair", "Transport not perfectly silent in review"]
 pull: "The ambition ran as far as the open-reel recorder."
 sources: [{"label": "AudioKarma: Nakamichi decks and playback", "url": "https://audiokarma.org/forums/threads/a-problem-with-nakamichi-cassette-decks-playback.1111407/"}, {"label": "diyAudio: 1000ZXL schematics, CR-7A and Dragon compared", "url": "https://www.diyaudio.com/community/threads/nakamichi-1000zxl-playback-and-recording-chains-isolated-schematics-cr7a-dragon-playback-diff.416877/"}, {"label": "Audiogon: 1000ZXL, listing", "url": "https://www.audiogon.com/listings/lisb61d2-nakamichi-1000zxl-cassette-deck-tom-mageras-dan-barham-professionally-serviced-tape-decks"}, {"label": "Audiogon: are tape decks still of any value?", "url": "https://forum.audiogon.com/discussions/tape-decks-still-of-any-value?sort_order=asc"}, {"label": "Vintage Technology Archive: Nakamichi", "url": "https://vintagetechnologyarchive.com/audio/nakamichi/"}, {"label": "Electronics Today International, February 1981 (PDF)", "url": "https://dn790001.ca.archive.org/0/items/ETIA1981/ETI%201981-02%20Feburary_text.pdf"}, {"label": "Audio, June 1981: Nakamichi 1000ZXL test", "url": "https://gammaelectronics.xyz/audio_06-1981_nak.html"}, {"label": "Naks.com: 1000ZXL", "url": "https://www.naks.com/nakamichi/1000zxl"}]
-image: {"src": "../../assets/photos/fade-nakamichi-700zxl.webp", "alt": "Not the 1000ZXL but its smaller companion, the Nakamichi 700ZXL: tape window and transport keys at left, brushed covers over the calibration controls at right.", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
-thumb: {"src": "../../assets/photos/fade-nakamichi-700zxl.webp", "alt": "Not the 1000ZXL but its smaller companion, the Nakamichi 700ZXL: tape window and transport keys at left, brushed covers over the calibration controls at right.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-nakamichi-1000zxl-wood.webp", "alt": "The Nakamichi 1000ZXL in its rosewood-finish case, with a black front, carrying handles, red counter and green level display", "fit": "cover", "tone": "graphite", "credit": "Reverb listing"}
+thumb: {"src": "../../assets/photos/fade-nakamichi-1000zxl-wood.webp", "alt": "The Nakamichi 1000ZXL in its rosewood-finish case, with a black front, carrying handles, red counter and green level display", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -39,6 +39,10 @@ The question is fairer than it sounds, because the people who built the 1000ZXL 
 The building did not go up without trouble. The 680ZX reached the shops first, technical problems having held back the larger machine, which must have been an awkward interval for a company with a cathedral to consecrate. When the 1000ZXL did appear, it was considered markedly the better performer of the two. It also served a second purpose that is easy to overlook: this was research and development conducted in public. Ideas worked out here at great expense later found their way, in cheaper form, into subsequent models, much as a mason's answer to one difficult arch may turn up years afterwards over a perfectly ordinary doorway.
 
 There was a grander sibling too, the gold-plated 1000ZXL Limited, which is described as the first microprocessor-controlled cassette deck. The gilding attracts the photographers. The processor is what matters to a listener, and it is where the interest of either version lies.
+
+![The front of the Nakamichi 1000ZXL lit up: cassette well at the left, a bank of sliders at the right and a row of small switches below](../../assets/photos/fade-nakamichi-1000zxl-front.webp)
+
+*The full front, lit: cassette well on the left, a bank of level sliders on the right. Photo: audio-database.com.*
 
 ## A Machine That Tunes Itself
 
@@ -67,6 +71,10 @@ Some promises were kept less perfectly than others. The dual-capstan mechanism w
 The oddest fitting is RAMM, the Random Access Music Memory, which finds tracks by means of an inaudible 5Hz digital tone written on the tape. You must encode it yourself on a blank cassette, so it is no help with the commercially recorded ones on your shelf. Some think it redundant, and one reviewer called it an unnecessary gimmick while allowing that it does the performance no harm. It is a side chapel that nobody much visits, harmless until the roof leaks: calibrating it calls for a head height alignment gauge and a test tape, and both are now rare.
 
 What is absent deserves equal candour. Dolby B is here, but Dolby C is not, and neither are S, SR, HX Pro or dbx. A buyer with a box of cassettes recorded in Dolby C should understand that this deck cannot decode them properly, however much else it can do.
+
+![The transport keys of the 1000ZXL below a cassette lid lettered Auto Azimuth Alignment](../../assets/photos/fade-nakamichi-1000zxl-keys.webp)
+
+*The transport keys, under a lid that advertises automatic azimuth alignment. Photo: Reverb listing.*
 
 ## Upkeep of a Monument
 

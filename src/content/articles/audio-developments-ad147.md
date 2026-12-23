@@ -19,8 +19,8 @@ pros: ["Useful width and balance controls", "Gentler limiter to lower distortion
 cons: ["Not the choice for the last degree of purity", "Its features suit fieldwork more than the home"]
 pull: "The width control then helps you judge how much side signal the picture can comfortably carry."
 sources: [{"label": "Audio Services Canada: AD147", "url": "http://www.audioservicescanada.com/prod_mixers_console_ad147.html"}, {"label": "dghivi.cn: AD147", "url": "http://www.dghivi.cn/products_content-249243.html"}, {"label": "Gearspace: recording with location mixers", "url": "https://gearspace.com/board/showpost.php?p=573921&postcount=2"}, {"label": "Manualzilla: AD147 manual", "url": "https://manualzilla.com/doc/5670813/ad147?page=29"}, {"label": "JW Sound: PICO mixer and direct outs", "url": "https://jwsoundgroup.net/index.php?/topic/4044-pico-mixer-direct-outs/"}, {"label": "Local 695: mixers past and present", "url": "https://www.local695.com/magazine/the-way-we-were-mixers-past-present-part-3/"}, {"label": "Adorama: AD147 specification", "url": "https://www.adorama.com/aud94147101.html"}]
-image: {"src": "../../assets/photos/cut-audio-developments-ad147-relative.webp", "alt": "Not the AD147 but a later relation, the Audio Developments AD256: eight channels, a carrying handle that serves as a stand, and the connectors along the top edge.", "fit": "contain", "tone": "studio", "credit": "soniccircus.com"}
-thumb: {"src": "../../assets/photos/cut-audio-developments-ad147-relative.webp", "alt": "Not the AD147 but a later relation, the Audio Developments AD256: eight channels, a carrying handle that serves as a stand, and the connectors along the top edge.", "fit": "contain", "tone": "studio"}
+image: {"src": "../../assets/photos/fade-audio-developments-ad147-top.webp", "alt": "The Audio Developments AD147 from above on black cloth: eight channels of blue and black knobs, two white meters and two red main faders", "fit": "cover", "tone": "graphite", "credit": "Reverb listing"}
+thumb: {"src": "../../assets/photos/fade-audio-developments-ad147-top.webp", "alt": "The Audio Developments AD147 from above on black cloth: eight channels of blue and black knobs, two white meters and two red main faders", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -37,6 +37,10 @@ Replacing a small, simple mixer is delicate work. Add too little and there is no
 That last item was a matter of timing. Four-track digital recording was emerging, and a recordist with four tracks has an obvious use for four busses. A stereo mix can go to one pair while something more provisional, or more specialised, goes to the other. The AD147 keeps two main outputs as its organising idea but gives the operator more places to send things.
 
 From the 140 series it takes ultra-low-noise circuitry and a custom extruded aluminium chassis. The inputs and the main and auxiliary outputs are electronically balanced, with transformer balancing available as an option on the outputs. That option will matter to anyone who has met a long cable run, or an unfamiliar piece of someone else's equipment, and wished for galvanic separation between the two.
+
+![The connector side of the AD147, with rows of XLR sockets and the name Mercury on the panel](../../assets/photos/fade-audio-developments-ad147-mercury.webp)
+
+*The connector side of the AD147, with its other name, Mercury, on the panel. Photo: Reverb listing.*
 
 ## Two Stereo Pictures at Once
 
@@ -73,6 +77,10 @@ Distortion is quoted below 0.03 per cent at 1 kHz with 0 dBm output, and below 0
 The faders are Penny & Giles conductive-plastic types with 100 mm of travel. That length gives the hand room to ride dialogue in small steps, and a smooth manual correction made early is often preferable to anything the limiter does late.
 
 One owner calls the preamps a bit "soft", with a typically British sound that has not been hyped. The remark deserves a place beside the specification, though it should not be confused with the limiter. The softened slope is a design choice; the preamp character is one listener's impression, and the measurements do not explain it. Both, however, point away from exaggeration. A recordist who expects to shape the sound later may be glad to receive a voice without added emphasis. One who wants sparkle supplied at the microphone socket has been warned, politely.
+
+![The AD147 with six input channels and blue main faders, seen from directly above](../../assets/photos/fade-audio-developments-ad147-six.webp)
+
+*The same mixer in a frame of six channels, with blue main faders. Photo: Reverb listing.*
 
 ## Ten C Cells and a Tiled Corridor
 
