@@ -40,6 +40,15 @@ CUT = '<!-- cut -->'
 # VI files that exist are still checked.
 REQUIRE_VI = os.environ.get('REVEAL_REQUIRE_VI') == '1'
 
+def imported():
+    """Pieces from Cheetah's own folder, number 11 onward, go up word for word (owner's order, 2026-12-23): the rules on
+    length, sources, wording, the cut and sections do not apply to them. A photo, the page frame and the calendar still do."""
+    try: done = json.load(open(os.path.join(ROOT, 'pipeline', 'imported.json'), encoding='utf-8'))['published']
+    except (OSError, KeyError): return set()
+    return {slug for n, slug in done.items() if int(n) >= 11}
+
+IMPORTED = imported()
+
 def split(t):
     m = re.match(r'---\n(.*?)\n---\n?(.*)', t, re.S)
     return (m.group(1), m.group(2)) if m else ('', t)
@@ -69,6 +78,7 @@ def check(slug):
     has_img = re.search(r'^image:', fm, re.M) or (kind == 'compare' and re.search(r'^thumb:', fm, re.M))
     if not has_img: errs.append('no photo')
     w = len(words(body))
+    if slug in IMPORTED: return kind, w, errs
     if w < minw: errs.append(f'thin: {w} words < {minw}')
     src = fmval(fm, 'sources') or []
     urls = [s.get('url', '') for s in src if isinstance(s, dict)]
