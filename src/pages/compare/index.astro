@@ -1,33 +1,47 @@
 ---
 import { getCollection } from 'astro:content';
-import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import { CATS, url, pic, brandName, tierFirst, tr, type Cat } from '../../lib';
-// Every reviewed component, with its photograph, price and key specifications, for side-by-side comparison.
-const reviews = (await getCollection('articles', (e) => e.data.kind === 'review' || e.data.kind === 'profile')).sort(tierFirst);
-const rows = await Promise.all(reviews.map(async (e) => {
-  const d = e.data; const p = d.image ?? d.thumb;
-  const img = p ? await getImage({ src: p.src, width: 520, format: 'webp', quality: 78 }) : undefined;
-  return { id: e.id, c: d.category, n: d.product ?? d.title, b: brandName(d.brand) ?? '', u: url(e), pr: d.price ?? tr('Not stated'), usd: d.priceUsd ?? 0, s: d.score ?? 0, t: d.type ?? '', tier: d.tier, i: img?.src ?? '', f: p?.fit ?? 'contain', w: p?.tone === 'white' ? 1 : 0, sp: d.specs ?? [] };
-}));
-const cats = (Object.keys(CATS) as Cat[]).filter((k) => rows.filter((r) => r.c === k).length >= 2);
+import { tierFirst, tr } from '../../lib';
+import { rows, classes, type Row } from '../../lib-compare';
+// The comparator sets like beside like: the first choice fixes the class, the other places then offer only its equals.
+// The list itself (/compare/data.json) loads after the page, so the page opens light.
+const list = await rows();
+const kinds = classes(list);
+// Ready-made comparisons: the costliest ultra high-end pieces of a class, from three different houses, with published figures; cut-out photographs first.
+const trios = ['loudspeakers', 'poweramps', 'dacs', 'turntables'].map((c) => {
+  const pick: Row[] = [];
+  for (const r of list.filter((r) => r.c === c && r.x && r.i && (r.sp?.length ?? 0) > 2).sort((a, b) => +b.f.includes('fx-cut') - +a.f.includes('fx-cut') || (b.usd ?? 0) - (a.usd ?? 0))) if (pick.length < 3 && !pick.some((o) => o.b === r.b)) pick.push(r);
+  return { kind: kinds.find((k) => k.id === c), pick };
+}).filter((t) => t.kind && t.pick.length > 1);
 const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare' || e.data.kind === 'segment')).sort(tierFirst);
+const places = [tr('First component'), tr('Second component'), tr('Third component')];
 ---
-<Base title={tr('Compare components')} description="Compare high-end and ultra high-end audio components side by side: photographs, key specifications, consensus and price." cat="compare">
+<Base title={tr('Compare components')} description="Compare high-end and ultra high-end audio components of the same kind side by side: photographs, key specifications, what owners praise and reference prices." cat="compare">
   <section class="wrap">
     <div class="crumbs"><a href="/">{tr('Home')}</a> / {tr('Compare')}</div>
     <div class="lhead" style="grid-template-columns:minmax(0,1fr)">
-      <div class="rise"><span class="kick">{tr('The comparator')}</span><h1>{tr('Compare, side by side')}</h1><p class="dek" style="max-width:44ch;margin:16px 0 0">{tr('Choose up to three components and see them together: the form, the engineering, the consensus and the reference price.')}</p></div>
+      <div class="rise"><span class="kick">{tr('The comparator')}</span><h1>{tr('Compare, like with like')}</h1><p class="dek" style="max-width:46ch;text-wrap:balance;margin:16px 0 0">{tr('Loudspeaker beside loudspeaker, amplifier beside amplifier. Your first choice sets the kind; the other places then offer only its equals.')}</p></div>
     </div>
   </section>
   <section class="band" style="padding-top:8px">
     <div class="wrap">
-      <div class="ctrl">
-        <div class="chips" id="kCat" role="group" aria-label={tr('Section')}>{cats.map((k, i) => <button type="button" data-c={k} aria-pressed={i === 0 ? 'true' : 'false'}>{CATS[k].name}</button>)}</div>
+      <div class="kx" id="kx" data-n="0">
+        <div class="kbar">
+          <div role="status"><span class="kick" id="kKick">{tr('Three places')}</span><b id="kKind">{tr('Any kind')}</b><p id="kNote">{tr('Choose the first component.')}</p></div>
+          <button type="button" class="kclear" id="kClear" hidden>{tr('Clear comparison')}</button>
+        </div>
+        <ol class="kslots" id="kSlots">{places.map((p, i) => <li class="kslot"><button type="button" class="kadd" data-i={i}><i aria-hidden="true"></i><span>{p}</span></button></li>)}</ol>
       </div>
-      <div class="pickers" id="kPick">{[0, 1, 2].map((i) => <label class="sel"><span class="sr">{tr('Component')} {i + 1}</span><select data-i={i}></select></label>)}</div>
-      <div class="ktbl" id="kOut" aria-live="polite"></div>
+      <div id="kOut"></div>
+      <div class="ktrios" id="kTrios">
+        <h2>{tr('Or begin with a trio')}</h2>
+        <div>{trios.map((t) => <a href={`/compare/?with=${t.pick.map((r) => r.id).join(',')}`} data-ids={t.pick.map((r) => r.id).join(',')}>
+          <span class="kpix">{t.pick.map((r) => <span class={`stage ph ${r.f}`}><img src={r.i} alt="" loading="lazy" decoding="async" /></span>)}</span>
+          <small>{t.kind!.name}</small><b>{t.pick.map((r) => r.b || r.n).join(' · ')}</b>
+        </a>)}</div>
+      </div>
+      <noscript><p class="cite">The comparator needs JavaScript. Every component also has its own page in the sections above.</p></noscript>
       <p class="cite">{tr('Specifications as published by the manufacturers, for reference only: consult the manufacturer’s official documentation. All prices are reference prices and vary by market. Consensus ratings are the editors’ synthesis of owner reports and published reviews.')}</p>
     </div>
   </section>
@@ -37,43 +51,14 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare'
       <div class="grid">{pieces.map((e) => <Card e={e} />)}</div>
     </div>
   </section>
+  <dialog class="kdlg night" id="kDlg" aria-labelledby="kTitle">
+    <div class="khead">
+      <div><h2 id="kTitle" tabindex="-1"></h2><button type="button" class="kx-close" id="kClose" aria-label={tr('Close')}>×</button></div>
+      <p id="kLock"><span></span> <button type="button" id="kOther">{tr('Clear and choose another kind')}</button></p>
+      <input type="search" id="kFind" placeholder={tr('Search by house or model')} aria-label={tr('Search by house or model')} autocomplete="off" spellcheck="false">
+      <div class="kkinds scroll" id="kKinds" role="group" aria-label={tr('Kind of component')}></div>
+    </div>
+    <div class="klist" id="kList"></div>
+  </dialog>
 </Base>
-<script is:inline type="application/json" id="kData" set:html={JSON.stringify(rows)}></script>
-<script>
-  const T = new Proxy((window as any).__T || {}, { get: (o, k: string) => o[k] ?? k });
-  type R = { id: string; c: string; n: string; b: string; u: string; pr: string; usd: number; s: number; t: string; tier: string; i: string; f: string; w: number; sp: [string, string][] };
-  const data: R[] = JSON.parse(document.getElementById('kData')!.textContent || '[]');
-  const sels = Array.from(document.querySelectorAll<HTMLSelectElement>('#kPick select'));
-  const out = document.getElementById('kOut')!;
-  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-  let cat = (document.querySelector('#kCat [aria-pressed="true"]') as HTMLElement)?.dataset.c ?? '';
-  const fill = () => {
-    const list = data.filter((r) => r.c === cat);
-    sels.forEach((s, i) => {
-      s.innerHTML = (i === 2 ? `<option value="">${T['None']}</option>` : '') + list.map((r) => `<option value="${r.id}">${esc(r.b ? r.n.replace(r.b, r.b + ' ·') : r.n)}</option>`).join('');
-      s.value = list[i]?.id ?? '';
-      s.closest('label')!.hidden = list.length < 2 || (i === 2 && list.length < 3);
-    });
-    draw();
-  };
-  const draw = () => {
-    const chosen = sels.map((s) => data.find((r) => r.id === s.value)).filter(Boolean) as R[];
-    const keys: string[] = [];
-    chosen.forEach((r) => r.sp.forEach(([k]) => { if (!keys.includes(k)) keys.push(k); }));
-    const cells = (f: (r: R) => string) => chosen.map((r) => `<td>${f(r)}</td>`).join('');
-    const top = Math.max(...chosen.map((r) => r.s)); const uniq = chosen.filter((r) => r.s === top).length === 1;
-    out.innerHTML = `<table class="kt n${chosen.length}"><thead><tr><th><span class="sr">${T['Component']}</span></th>${chosen.map((r) => `<th scope="col"><a href="${r.u}"><span class="stage ph fit-${r.f}${r.w ? ' white' : ' graphite'}">${r.i ? `<img src="${r.i}" alt="${esc(r.n)}" loading="lazy" decoding="async">` : ''}</span><small>${esc(r.b)}</small><b>${esc(r.n.replace(r.b, '').trim() || r.n)}</b></a></th>`).join('')}</tr></thead><tbody>`
-      + `<tr class="pr"><th scope="row">${T['Ref. price']}</th>${cells((r) => esc(r.pr))}</tr>`
-      + `<tr><th scope="row">${T['Tier']}</th>${cells((r) => (r.tier === 'ultra' ? T['Ultra high-end'] : T['High-end']))}</tr>`
-      + `<tr><th scope="row">${T['Consensus rating']}</th>${cells((r) => (r.s ? `<span class="${r.s === top && uniq && chosen.length > 1 ? 'best' : ''}">${r.s} / 5</span>` : '—'))}</tr>`
-      + (chosen.some((r) => r.t) ? `<tr><th scope="row">${T['Type']}</th>${cells((r) => esc(r.t || '—'))}</tr>` : '')
-      + keys.map((k) => `<tr><th scope="row">${esc(k)}</th>${cells((r) => esc(r.sp.find(([x]) => x === k)?.[1] ?? '—'))}</tr>`).join('')
-      + `<tr><th scope="row"><span class="sr">${T['Review']}</span></th>${cells((r) => `<a class="more" href="${r.u}">${T['Read the review']}</a>`)}</tr></tbody></table>`;
-  };
-  document.querySelectorAll<HTMLButtonElement>('#kCat button').forEach((b) => b.addEventListener('click', () => {
-    document.querySelectorAll('#kCat button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    cat = b.dataset.c!; fill();
-  }));
-  sels.forEach((s) => s.addEventListener('change', draw));
-  fill();
-</script>
+<script>import '../../scripts/compare';</script>
