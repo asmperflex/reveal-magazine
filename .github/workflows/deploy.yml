@@ -21,18 +21,21 @@ concurrency:
 env:
   CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
   PAGES_PROJECT: reveal-magazine
-  # The reading gate and the PDF mail switch themselves on once the mail key and the sender exist (docs/PDF-MAIL.md).
+  # The reading gate and the PDF mail switch themselves on once the secret SMTP_PASSWORD exists (docs/PDF-MAIL.md).
+  SMTP_USER: ${{ vars.SMTP_USER || 'amsperflex@gmail.com' }}
+  SMTP_HOST: ${{ vars.SMTP_HOST }}
+  SMTP_PORT: ${{ vars.SMTP_PORT }}
   MAIL_FROM: ${{ vars.MAIL_FROM }}
-  MAIL_REPLY_TO: ${{ vars.MAIL_REPLY_TO }}
+  MAIL_REPLY_TO: ${{ vars.MAIL_REPLY_TO || vars.SMTP_USER || 'amsperflex@gmail.com' }}
   MAIL_POSTAL: ${{ vars.MAIL_POSTAL }}
   MAIL_DAILY_CAP: ${{ vars.MAIL_DAILY_CAP }}
-  REVEAL_CONTACT: ${{ vars.MAIL_REPLY_TO }}
+  REVEAL_CONTACT: ${{ vars.MAIL_REPLY_TO || vars.SMTP_USER || 'amsperflex@gmail.com' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      MAIL_ON: ${{ secrets.RESEND_API_KEY != '' && vars.MAIL_FROM != '' }}
+      MAIL_ON: ${{ secrets.SMTP_PASSWORD != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -67,7 +70,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     env:
-      MAIL_ON: ${{ secrets.RESEND_API_KEY != '' && vars.MAIL_FROM != '' }}
+      MAIL_ON: ${{ secrets.SMTP_PASSWORD != '' }}
     permissions:
       contents: write
     environment:
@@ -95,7 +98,7 @@ jobs:
         if: env.MAIL_ON == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
         run: node tools/mail/setup.mjs
       - name: Deploy English (production)
         env:

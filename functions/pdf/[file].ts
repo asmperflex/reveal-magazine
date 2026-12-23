@@ -1,4 +1,4 @@
-// GET /pdf/<slug>.pdf?k=…  only opens with the key from a letter, for 30 days. Covers (.jpg) are public.
+// GET /pdf/<slug>.pdf?k=…  only opens with the key from a letter, for 30 days. Covers (.jpg) are public; the .b64 twins are for the mail only.
 import { DAY, type Context } from '../../server/env';
 
 export const onRequestGet = async ({ request, env, params }: Context) => {

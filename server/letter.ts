@@ -34,11 +34,11 @@ ${m.middle}
 <tr><td class="pad" style="padding:4px 44px 40px">
 ${p(m.closing)}
 <p style="margin:0;font:400 16px/26px ${SANS};color:#2b2926">With kind regards,</p>
-<p style="margin:6px 0 0;font:italic 400 24px/30px ${SERIF};color:#121214">The editors of Reveal</p>
+<p style="margin:6px 0 0;font:italic 400 24px/30px ${SERIF};color:#121214">Reveal Magazine Team</p>
 </td></tr>
 <tr><td class="pad" style="padding:22px 44px 30px;border-top:1px solid #cfc9bf"><p style="margin:0 0 10px;font:400 12px/19px ${SANS};color:#5a564f">You are receiving this letter because this address was entered on ${host} ${why}</p>
 <p style="margin:0 0 10px;font:400 12px/19px ${SANS};color:#5a564f"><a href="${esc(manage)}" style="color:#5a564f">Unsubscribe or erase my address</a> &nbsp;|&nbsp; <a href="${origin}/privacy/" style="color:#5a564f">Privacy</a> &nbsp;|&nbsp; <a href="${origin}/legal/" style="color:#5a564f">Legal notice</a></p>
-<p style="margin:0;font:400 12px/19px ${SANS};color:#5a564f">For reference only. All prices are reference prices. Reveal${postal ? `, ${esc(postal)}` : ''}</p></td></tr>
+<p style="margin:0;font:400 12px/19px ${SANS};color:#5a564f">For reference only. All prices are reference prices. Reveal Magazine Team${postal ? `, ${esc(postal)}` : ''}</p></td></tr>
 </table></td></tr></table></body></html>`;
   const text = `REVEAL
 Hi-End & Ultra Hi-End Magazine
@@ -50,13 +50,13 @@ ${m.text}
 ${m.closing}
 
 With kind regards,
-The editors of Reveal
+Reveal Magazine Team
 
 --
 You are receiving this letter because this address was entered on ${host} ${why}
 Unsubscribe or erase my address: ${manage}
 Privacy: ${origin}/privacy/
-For reference only. All prices are reference prices. Reveal${postal ? `, ${postal}` : ''}
+For reference only. All prices are reference prices. Reveal Magazine Team${postal ? `, ${postal}` : ''}
 `;
   return { subject, html, text };
 }

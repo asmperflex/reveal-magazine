@@ -22,9 +22,8 @@ export const onRequestPost = async (ctx: Context) => {
   if (seat instanceof Response) return seat;
   const { reader, ip, now } = seat, id = await book(env, reader, piece.slug, ip, now), pdf = `${origin}/pdf/${piece.slug}.pdf?k=${id}`;
   const mail = pdfLetter({ piece, origin, pdf, token: reader.mail_token, confirm: reader.letters === 'pending', replies: !!env.MAIL_REPLY_TO, postal: env.MAIL_POSTAL });
-  const filename = `Reveal - ${piece.title.replace(/[^\p{L}\p{N} .,&()-]+/gu, '').slice(0, 90).trim()}.pdf`;
-  // The mail service fetches the attachment from the same keyed link the reader gets.
-  if (!(await post(env, id, reader, origin, mail, [{ filename, path: pdf }]))) return json({ error: 'The letter could not be sent just now. Please try again in a few minutes.' }, 502);
+  const filename = `Reveal - ${piece.title.normalize('NFD').replace(/[^A-Za-z0-9 .,&()-]+/g, '').slice(0, 90).trim()}.pdf`;
+  if (!(await post(env, id, reader, origin, mail, { filename, asset: `/pdf/${piece.slug}.b64` }))) return json({ error: 'The letter could not be sent just now. Please try again in a few minutes.' }, 502);
   ctx.waitUntil(tidy(env, reader, now));
   return remember(reader, { letters: body.letters === true ? reader.letters : undefined });
 };

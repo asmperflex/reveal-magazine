@@ -1,5 +1,5 @@
 // The PDF engine: prints every /print/<slug>/ page of a finished build to dist/pdf/<slug>.pdf,
-// its cover to <slug>.jpg, the list to dist/pdf/index.json (read by functions/api/pdf.ts), and removes dist/print/ so it is never published.
+// a base64 twin for the mail (.b64), its cover (.jpg), the list to dist/pdf/index.json (read by functions/api/pdf.ts), and removes dist/print/ so it is never published.
 //   npm run pdf    (or: REVEAL_PDF=1 astro build && node tools/pdf/make.mjs [dist] [slug ...])
 // Uses the installed Google Chrome; set PDF_CHROME to the path of another Chromium.
 import { chromium } from 'playwright-core';
@@ -83,6 +83,7 @@ const worker = async () => {
       .replace(/\/(CreationDate|ModDate) \(D:\d{14}/g, '/$1 (D:20260101000000'), 'latin1');
     if (pdf.length > MAX_MB * 1048576) problems.push(`${slug}: ${(pdf.length / 1048576).toFixed(1)} MB, over ${MAX_MB} MB`);
     await writeFile(join(out, `${slug}.pdf`), pdf);
+    await writeFile(join(out, `${slug}.b64`), pdf.toString('base64').replace(/.{76}(?=.)/g, '$&\r\n')); // ready to attach (server/smtp.ts)
     await writeFile(join(out, `${slug}.jpg`), await sharp(await page.locator('.cover').screenshot()).resize(480).jpeg({ quality: 82, mozjpeg: true }).toBuffer());
     index.push({ ...piece, kb: Math.round(pdf.length / 1024) });
   }

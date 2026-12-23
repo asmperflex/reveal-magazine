@@ -3,12 +3,15 @@ interface Statement { bind(...v: unknown[]): Statement; first<T = any>(): Promis
 export interface Env {
   DB?: { prepare(sql: string): Statement; batch(s: Statement[]): Promise<{ results: any[] }[]> };
   ASSETS: { fetch(r: Request | URL | string): Promise<Response> };
-  RESEND_API_KEY?: string;
-  MAIL_FROM?: string;     // Reveal <editors@…>
+  SMTP_USER?: string;     // the mailbox that sends, and its password (for Gmail an app password)
+  SMTP_PASSWORD?: string;
+  SMTP_HOST?: string;     // smtp.gmail.com unless set
+  SMTP_PORT?: string;     // 465
+  SMTP_PLAIN?: string;    // tests only: no TLS
+  MAIL_FROM?: string;     // when the sending address differs from SMTP_USER
   MAIL_REPLY_TO?: string;
-  MAIL_POSTAL?: string;   // postal address, required by law on promotional mail in several countries
+  MAIL_POSTAL?: string;
   MAIL_DAILY_CAP?: string;
-  RESEND_URL?: string;    // tests only
 }
 export interface Context { request: Request; env: Env; params: Record<string, string>; waitUntil(p: Promise<unknown>): void }
 
