@@ -45,7 +45,7 @@ const long = d.title.length > 62;
     <p class="kick">{KIND[d.kind]} · {cat}{brand && ` · ${brand.data.name}`}</p>
     <h1 class:list={{ long }}>{d.title}</h1>
     <p class="dek">{d.dek}</p>
-    <p class="by">{d.pen ? `${d.pen} · ` : ''}{fmtDate(d.date)} · {d.readMinutes} min read{d.image?.credit && !group ? ` · Photo: ${d.image.credit}` : ''}</p>
+    <p class="by">{d.pen ? `${d.pen} · ` : ''}{fmtDate(d.date)} · {d.readMinutes} min read{d.image?.credit && !group ? ` · ${d.image.credit.startsWith("Illustration") ? "" : "Photo: "}${d.image.credit}` : ''}</p>
   </div>
 </section>
 

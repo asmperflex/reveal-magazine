@@ -21,7 +21,7 @@ pros: ["Planar speed that owners find hard to give up", "Open frame stores no en
 cons: ["Needs a subwoofer, by owners' accounts", "Men's voices can lack body"]
 pull: "A listener who lives on string quartets or solo guitar may find the bargain easy to strike."
 sources: [{"label": "AudioKarma", "url": "http://audiokarma.org/forums/index.php?tags/speaker-advice/page-3"}, {"label": "AudioKarma: speaker advice", "url": "https://audiokarma.org/forums/tags/speaker-advice/page-3"}, {"label": "the-saleroom.com: cottees auctions limited", "url": "https://www.the-saleroom.com/en-gb/auction-catalogues/cottees-auctions-limited/catalogue-id-srcott10275?CategoryCode=STM"}, {"label": "forums.audioholics.com: bohlender graebers ribbon tweeter planar speakers", "url": "https://forums.audioholics.com/forums/threads/bohlender-graeber%E2%80%99s-ribbon-tweeter-planar-speakers.31487/#post-265795"}]
-image: {"src": "../../assets/photos/fade-bg-radia-520-1.webp", "alt": "Decorative illustration, not a photograph of the Radia 520, whose planar ribbon takes charge from about 350 Hz upward.", "fit": "cover", "tone": "graphite", "credit": "maker"}
+image: {"src": "../../assets/photos/fade-bg-radia-520-1.webp", "alt": "Decorative illustration, not a photograph of the Radia 520, whose planar ribbon takes charge from about 350 Hz upward.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
 thumb: {"src": "../../assets/photos/fade-bg-radia-520-1.webp", "alt": "Decorative illustration, not a photograph of the Radia 520, whose planar ribbon takes charge from about 350 Hz upward.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
