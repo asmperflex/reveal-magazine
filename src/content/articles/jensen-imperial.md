@@ -10,25 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Jensen Imperial"
 dek: "A horn the size of a wardrobe, silent until the right driver is found."
-summary: "A soundbox built faithfully from a published pattern, with every panel cut, every joint closed and every brace glued, has no voice until someone strings it. The choice of string will decide whether its maker is congratulated or pitied."
+summary: "The Jensen Imperial is a folded-horn cabinet the size of a wardrobe that sold for $570 each in 1957, or could be built from plans. With the right driver it is huge and effortless. It is for a large room, and for someone handy with plywood."
 date: "2026-09-26"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$570 / 1957"
+price: "$570 / each, US, 1957"
 priceUsd: 570
 type: "Floorstanding Speaker"
-pros: ["Huge output and scale", "Can be built from published plans"]
-cons: ["Needs a very large room", "The right old driver is hard to find"]
-pull: "Still, one owner with a basement of no great size reported impressive output, so the rule is a strong caution and not a law."
-sources: [{"label": "AudioKarma: old jensen imperial w pics anybody have any info", "url": "https://audiokarma.org/forums/threads/old-jensen-imperial-w-pics-anybody-have-any-info.91954/#post-924214"}, {"label": "diyAudio: trying to model imperial blh with hornresp is this right", "url": "https://www.diyaudio.com/community/threads/trying-to-model-imperial-blh-with-hornresp-is-this-right.120005/#post-1469435"}, {"label": "Audiogon: jensen imperial folded horn speakers full range", "url": "https://www.audiogon.com/listings/lis93ijf-jensen-imperial-folded-horn-speakers-full-range"}, {"label": "What's Best Forum: audio note uk vs audio japan sonic differences", "url": "https://www.whatsbestforum.com/threads/audio-note-uk-vs-audio-japan-sonic-differences.37561/page-10#post-922728"}, {"label": "decware.com", "url": "https://www.decware.com/imperial.htm"}, {"label": "psaudio.com: jensen the man the company conclusion", "url": "https://www.psaudio.com/blogs/copper/jensen-the-man-the-company-conclusion?_pos=1&_ss=r"}]
-image: {"src": "../../assets/photos/fade-jensen-imperial-1.webp", "alt": "A matched pair in light oak veneer, round driver openings ringed in blue and gold, with gold-coloured plates and open plinths", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
-thumb: {"src": "../../assets/photos/fade-jensen-imperial-1.webp", "alt": "A matched pair in light oak veneer, round driver openings ringed in blue and gold, with gold-coloured plates and open plinths", "fit": "cover", "tone": "graphite"}
+pros: ["Enormous scale and output from few watts", "Published plans mean it can still be built", "Strong bass even in one modest basement"]
+cons: ["Needs a very large room", "The right old driver is hard to find", "Errors in the published plans must be checked"]
+pull: "The choice of string will decide whether its maker is congratulated or pitied."
+sources: [{"label": "AudioKarma: old Jensen Imperial with pictures", "url": "https://audiokarma.org/forums/threads/old-jensen-imperial-w-pics-anybody-have-any-info.91954/#post-924214"}, {"label": "diyAudio: modelling the Imperial in Hornresp", "url": "https://www.diyaudio.com/community/threads/trying-to-model-imperial-blh-with-hornresp-is-this-right.120005/#post-1469435"}, {"label": "Audiogon: Jensen Imperial, listing", "url": "https://www.audiogon.com/listings/lis93ijf-jensen-imperial-folded-horn-speakers-full-range"}, {"label": "What's Best Forum: Audio Note UK and Japan", "url": "https://www.whatsbestforum.com/threads/audio-note-uk-vs-audio-japan-sonic-differences.37561/page-10#post-922728"}, {"label": "Decware: Imperial", "url": "https://www.decware.com/imperial.htm"}, {"label": "Copper magazine: Jensen, the man and the company", "url": "https://www.psaudio.com/blogs/copper/jensen-the-man-the-company-conclusion"}]
+image: {"src": "../../assets/photos/fade-jensen-imperial-oak.webp", "alt": "A matched pair in light oak veneer, round driver openings ringed in blue and gold, with gold-coloured plates and open plinths", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
+thumb: {"src": "../../assets/photos/fade-jensen-imperial-oak.webp", "alt": "A matched pair in light oak veneer, round driver openings ringed in blue and gold, with gold-coloured plates and open plinths", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
 A soundbox built faithfully from a published pattern, with every panel cut, every joint closed and every brace glued, has no voice until someone strings it. The choice of string will decide whether its maker is congratulated or pitied.
 
-Jensen understood that it was in the pattern business as well as the loudspeaker business. Alongside its finished systems it offered the Imperial as drivers to be bought and an enclosure to be sawn and assembled by whoever had the floor space and the patience. Three-quarter-inch plywood is the usual stock, mahogany the recommended face. It asks the amateur luthier to supply what a factory would otherwise have supplied: straight cuts, tight seams and a suspicion of any drawing he has not checked for himself.
+Jensen understood that it was in the pattern business as well as the loudspeaker business. Alongside its finished systems it offered the Imperial as drivers to be bought and an enclosure to be sawn and assembled by whoever had the floor space and the patience. Three-quarter-inch plywood is the usual stock, mahogany the recommended face. It asks the amateur luthier to supply what a factory would otherwise have supplied: straight cuts, tight seams and a suspicion of any drawing he has not checked for himself. The buyer it wants has floor space, a saw, and time.
 
 ## The Pattern and Its Errors
 
@@ -54,7 +54,7 @@ The early answer was a single full-range unit such as the PM15A, with no tweeter
 
 Later Imperials divided the labour. Some placed a 15-inch woofer on the back-loaded horn and gave the middle range to a compression driver on its own horn, with a horn tweeter above; others used a coaxial or triaxial unit such as the G-610. Networks included the A-640, A-402 and A-61. An original pamphlet shows level controls for the middle and high units, and an old advertisement gives the treble control as a dual 16-ohm potentiometer. Those knobs mattered. They let an owner set the brightness of the horns against the weight of the woofer in his own room, and so finish the voicing that the factory could only begin.
 
-![Cream paint on a tall cabinet, a black cone with a blue and gold centre ring, and below it the angled lower opening over a black plinth](../../assets/photos/fade-jensen-imperial-2.webp)
+![Cream paint on a tall cabinet, a black cone with a blue and gold centre ring, and below it the angled lower opening over a black plinth](../../assets/photos/fade-jensen-imperial-cream.webp)
 
 *Cream paint on a tall cabinet, a black cone with a blue and gold centre ring, and below it the angled lower opening over a black plinth. Photo: aafradio.org.*
 
@@ -68,7 +68,7 @@ A violin's back is supposed to move. A loudspeaker's side panel is not, and an e
 
 Decware, which redesigned the enclosure, found it necessary to stiffen the cabinet on every build, and some constructors have gone to wood two inches thick. One Model D has been described as "super resonant", with little output below about 60 Hz against a rating of 50 to 15,000 Hz. A box can make plenty of noise of its own and still fall short of its lowest promised notes.
 
-![Dark wood grain and rounded corners, with upper and lower openings dressed in woven cloth and diamond-pattern metal trim](../../assets/photos/fade-jensen-imperial-3.webp)
+![Dark wood grain and rounded corners, with upper and lower openings dressed in woven cloth and diamond-pattern metal trim](../../assets/photos/fade-jensen-imperial-grille.webp)
 
 *Dark wood grain and rounded corners, with upper and lower openings dressed in woven cloth and diamond-pattern metal trim. Photo: the-antiqueology.myshopify.com.*
 

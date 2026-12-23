@@ -10,25 +10,25 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Kyron Audio Kronos"
 dek: "An open baffle exchanges one set of problems for another that its designer preferred to solve."
-summary: "The body of a violin is prejudiced. It takes the small motion of a string, gives it air to work on, and favours some notes over others; a luthier may spend a lifetime deciding which."
+summary: "The Kyron Kronos is an open-baffle loudspeaker from Australia with its own amplifiers and room correction, at $112,000 a pair around 2015. It sounds free of its box. It is for someone who wants a complete system chosen by one designer."
 date: "2026-09-25"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$112,000 / pair"
+price: "$112,000 / pair, US, about 2015"
 priceUsd: 112000
 type: "Floorstanding Speaker"
-pros: ["Open midrange without a box", "Complete system with correction built in"]
-cons: ["Amplifiers and converter cannot be swapped", "Reach in the bass is debated at the price"]
+pros: ["Open midrange with no box behind it", "Amplifiers and correction are included", "Less sound sent at the side walls"]
+cons: ["Its amplifiers and converter cannot be swapped", "Deep bass is questioned at the price", "Few chances to hear one"]
 pull: "With less energy sent sideways, the side walls have less to say in the first moments of a note."
-sources: [{"label": "kyronaudio.com.au", "url": "https://kyronaudio.com.au/technology.html"}, {"label": "The Absolute Sound: the show newport", "url": "https://www.theabsolutesound.com/articles/the-show-newport/"}, {"label": "Enjoy the Music: THE Show Newport 2016", "url": "https://enjoythemusic.com/THE_Show_Newport_2016/Kyron_Audio/"}, {"label": "Stereophile: more show sasha matsons day three part one", "url": "https://stereophile.com/content/more-show-sasha-matsons-day-three-part-one"}, {"label": "Audiogon: kyron kronos full range", "url": "https://www.audiogon.com/listings/lis9jifd-kyron-kronos-full-range"}, {"label": "What's Best Forum: kyron audio kronos gaia speakers", "url": "https://www.whatsbestforum.com/threads/kyron-audio-kronos-gaia-speakers.16107/#post-291627"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/kdude66/posts?page=6"}, {"label": "diyAudio: ultimate open baffle gallery", "url": "https://www.diyaudio.com/community/threads/ultimate-open-baffle-gallery.123512/page-134"}, {"label": "analogplanet.com", "url": "https://www.analogplanet.com/node?page=286"}, {"label": "betterfutureawards.com: showcase details.asp", "url": "https://betterfutureawards.com/d100/showcase_details.asp?ID=12923"}]
-image: {"src": "../../assets/photos/fade-kyron-audio-kronos-2.webp", "alt": "Two faces of the Kronos: gloss black baffle, tweeter and badge at left, wood veneer crowning the tweeter at right", "fit": "cover", "tone": "graphite", "credit": "6moons.com"}
-thumb: {"src": "../../assets/photos/fade-kyron-audio-kronos-2.webp", "alt": "Two faces of the Kronos: gloss black baffle, tweeter and badge at left, wood veneer crowning the tweeter at right", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Kyron Audio: technology", "url": "https://kyronaudio.com.au/technology.html"}, {"label": "The Absolute Sound: THE Show Newport", "url": "https://www.theabsolutesound.com/articles/the-show-newport/"}, {"label": "Enjoy the Music: Kyron at THE Show Newport 2016", "url": "https://enjoythemusic.com/THE_Show_Newport_2016/Kyron_Audio/"}, {"label": "Stereophile: THE Show, day three", "url": "https://stereophile.com/content/more-show-sasha-matsons-day-three-part-one"}, {"label": "Audiogon: Kyron Kronos, listing", "url": "https://www.audiogon.com/listings/lis9jifd-kyron-kronos-full-range"}, {"label": "What's Best Forum: Kyron Kronos and Gaia", "url": "https://www.whatsbestforum.com/threads/kyron-audio-kronos-gaia-speakers.16107/#post-291627"}, {"label": "diyAudio: open-baffle gallery", "url": "https://www.diyaudio.com/community/threads/ultimate-open-baffle-gallery.123512/page-134"}, {"label": "Better Future Awards: Kyron Kronos", "url": "https://betterfutureawards.com/d100/showcase_details.asp?ID=12923"}]
+image: {"src": "../../assets/photos/fade-kyron-audio-kronos-faces.webp", "alt": "Two faces of the Kronos: gloss black baffle, tweeter and badge at left, wood veneer crowning the tweeter at right", "fit": "cover", "tone": "graphite", "credit": "6moons.com"}
+thumb: {"src": "../../assets/photos/fade-kyron-audio-kronos-faces.webp", "alt": "Two faces of the Kronos: gloss black baffle, tweeter and badge at left, wood veneer crowning the tweeter at right", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 The body of a violin is prejudiced. It takes the small motion of a string, gives it air to work on, and favours some notes over others; a luthier may spend a lifetime deciding which. Now imagine an instrument maker who concluded that for reproducing music, as opposed to making it, every such preference was an intrusion. He keeps the vibrating parts, removes the body around them, and lets the sound escape from front and back alike. That is roughly the wager Leon Suter placed with the open-baffle Kyron Audio Kronos.
 
-His stated goals were transients, complete neutrality and an absence of resonances. Each sounds modest on its own. Together they ask a great deal of a machine that has given up its most familiar tool.
+His stated goals were transients, complete neutrality and an absence of resonances. Each sounds modest on its own. Together they ask a great deal of a machine that has given up its most familiar tool. It also asked $112,000 a pair, from a buyer content to let one designer choose the amplifiers as well.
 
 ## The body withheld
 
@@ -48,7 +48,7 @@ Kyron's answer is a massive steel arm that reaches to the rear plates of the bas
 
 The upper and lower baffles are kept apart as well. A gap of two to three millimetres separates the section carrying the tweeters and midrange from the section carrying the woofers, with rubber pads to decouple them. The reasoning is easy to follow. Two 12-inch drivers working hard make a restless neighbour, and a midrange cone trying to render the breath before a sung phrase should not be riding on their motion. Below it all sits a substantial outrigger with adjustable spikes and protective pucks, which gives a tall, open structure a wide footing.
 
-![In a sunlit room with a rug, a dark grey gloss Kronos stands at centre among other floorstanders with wood-coloured tops](../../assets/photos/fade-kyron-audio-kronos-1.webp)
+![In a sunlit room with a rug, a dark grey gloss Kronos stands at centre among other floorstanders with wood-coloured tops](../../assets/photos/fade-kyron-audio-kronos-room.webp)
 
 *In a sunlit room with a rug, a dark grey gloss Kronos stands at centre among other floorstanders with wood-coloured tops. Photo: 6moons.com.*
 
@@ -86,7 +86,7 @@ What integration gives, it also fixes in place. An owner cannot audition a new p
 
 Recognition did come. The Kronos took a 2015 award for Loudspeaker of the Year over $20,000, along with design awards in Sydney and Melbourne. One enthusiast went so far as to place it among the most significant loudspeaker designs of all time, for its joining of conventional drivers, dipole radiation and processing. Another, having heard both this model and the flagship Gaia above it, preferred the Kronos and suspected that the larger speaker wanted a much bigger room. For anyone whose listening room is also where the family sits, that is useful intelligence.
 
-![A gloss black Kronos with its timber cap and twin woofers; the black subwoofer beside it is not part of the standard system](../../assets/photos/fade-kyron-audio-kronos-3.webp)
+![A gloss black Kronos with its timber cap and twin woofers; the black subwoofer beside it is not part of the standard system](../../assets/photos/fade-kyron-audio-kronos-sub.webp)
 
 *A gloss black Kronos with its timber cap and twin woofers; the black subwoofer beside it is not part of the standard system. Photo: monoandstereo.com.*
 

@@ -10,24 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Divatech MACH 3"
 dek: "A whole wall of loudspeaker, meant to be lived with and not looked at."
-summary: "The Divatech MACH 3 is a partition that stands 2.20 metres high, asks for at least 2.50 metres of width, measures 35 centimetres from front to back in its current specification, and arrives with someone to fit it. The fitting is part of the purchase."
+summary: "The Divatech MACH 3 is a wall of loudspeakers, 2.2 metres high, that its French maker designs, fits and tunes in your home. One estimate puts it near €22,500. It is for music and film at real scale, in a room you do not plan to redecorate."
 date: "2026-09-24"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €22,500 / installed"
+price: "about €22,500 / installed, France, owner estimate"
+priceUsd: 26000
 type: "Loudspeaker System"
-pros: ["Large scale at very low strain", "Installed and tuned by the maker"]
-cons: ["Takes over a wall", "Few independent owner reports"]
+pros: ["Twelve 10-inch bass drivers, each barely working", "Installed and tuned by the maker", "Can be built around a screen"]
+cons: ["Takes over a wall, and cannot be covered", "Few independent owner reports", "No official price"]
 pull: "A depth of 35 centimetres is roughly that of a generous bookcase."
-sources: [{"label": "divatech.fr: MACH Notice Technique", "url": "http://www.divatech.fr/divatech1pg/wp-content/uploads/2018/06/MACH-Notice-Technique.pdf"}, {"label": "divatech.fr: Systeme MACH 2018 6p 20x20 Fr", "url": "http://www.divatech.fr/divatech1pg/wp-content/uploads/2018/06/Syste%CC%80me-MACH-2018-6p-20x20-Fr-.pdf"}, {"label": "divatech.fr: blog category", "url": "http://www.divatech.fr/blog-category/testimonials/"}, {"label": "benoitrebus.wordpress.com: divatech documentation 09 fr mid", "url": "https://benoitrebus.wordpress.com/wp-content/uploads/2010/03/divatech-documentation-09-fr-mid.pdf"}, {"label": "nextvision74.com: divatech mach 3", "url": "https://nextvision74.com/produit/divatech-mach-3/#%20"}]
-image: {"src": "../../assets/photos/fade-divatech-mach-3-1.webp", "alt": "Three vertical sections of dark grey cabinetry, with woofers, midrange drivers and horn tweeters in plain view: the MACH 3 as its own elevation drawing.", "fit": "cover", "tone": "graphite", "credit": "nextvision74.com"}
-thumb: {"src": "../../assets/photos/fade-divatech-mach-3-1.webp", "alt": "Three vertical sections of dark grey cabinetry, with woofers, midrange drivers and horn tweeters in plain view: the MACH 3 as its own elevation drawing.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Divatech: MACH technical guide (PDF)", "url": "http://www.divatech.fr/divatech1pg/wp-content/uploads/2018/06/MACH-Notice-Technique.pdf"}, {"label": "Divatech: MACH 2018 system sheet (PDF)", "url": "http://www.divatech.fr/divatech1pg/wp-content/uploads/2018/06/Syste%CC%80me-MACH-2018-6p-20x20-Fr-.pdf"}, {"label": "Divatech: customer reports", "url": "http://www.divatech.fr/blog-category/testimonials/"}, {"label": "Divatech: 2009 brochure (PDF)", "url": "https://benoitrebus.wordpress.com/wp-content/uploads/2010/03/divatech-documentation-09-fr-mid.pdf"}, {"label": "Next Vision (France): MACH 3", "url": "https://nextvision74.com/produit/divatech-mach-3/"}]
+image: {"src": "../../assets/photos/fade-divatech-mach-3-wall.webp", "alt": "Three vertical sections of dark grey cabinetry, with woofers, midrange drivers and horn tweeters in plain view: the MACH 3 as its own elevation drawing.", "fit": "cover", "tone": "graphite", "credit": "nextvision74.com"}
+thumb: {"src": "../../assets/photos/fade-divatech-mach-3-wall.webp", "alt": "Three vertical sections of dark grey cabinetry, with woofers, midrange drivers and horn tweeters in plain view: the MACH 3 as its own elevation drawing.", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
 The Divatech MACH 3 is a partition that stands 2.20 metres high, asks for at least 2.50 metres of width, measures 35 centimetres from front to back in its current specification, and arrives with someone to fit it.
 
-The fitting is part of the purchase. Divatech sells the MACH 3 as a turnkey project: a study of the room, installation, calibration and, for clients with views on such things, bespoke finishes. The result can be built to measure around a flat screen and absorbed into the architecture of a living room. It does impose one condition that ordinary walls do not. You may not cover it up. Divatech warns that the speakers must not be masked or hidden behind decorative elements, so the gallery hang, the linen drape and the tasteful run of oak slats will all have to go somewhere else.
+The fitting is part of the purchase. Divatech sells the MACH 3 as a turnkey project: a study of the room, installation, calibration and, for clients with views on such things, bespoke finishes. The result can be built to measure around a flat screen and absorbed into the architecture of a living room. It does impose one condition that ordinary walls do not. You may not cover it up. Divatech warns that the speakers must not be masked or hidden behind decorative elements, so the gallery hang, the linen drape and the tasteful run of oak slats will all have to go somewhere else. One enthusiast puts the cost at around €22,500, installed, for someone fitting out a room and staying in it.
 
 What you are asked to leave uncovered is chiefly a means of making bass. The standard wall comprises three satellite cabinets and six bass cabinets, nine boxes in all, containing twenty-one drive units. Twelve of those are 10-inch bass drivers. It is a generous allocation for a room that Divatech puts at between 25 and 45 square metres.
 
@@ -75,7 +76,7 @@ That afternoon matters more here than usual, because owners of Divatech's recent
 
 Visits have certainly been possible: one dealer demonstrated the MACH 3 in a dedicated room in the shop's basement. One owner went further and had Divatech soundproof and fit out the room that received his MACH wall. This takes the turnkey idea to its logical end, with the loudspeaker maker supplying the loudspeaker and then a good deal of what surrounds it.
 
-![Black and red panels of drivers stand either side of a wall-mounted flat screen, with a DIVATECH sign on the wall to leave little doubt about the contractor.](../../assets/photos/fade-divatech-mach-3-2.webp)
+![Black and red panels of drivers stand either side of a wall-mounted flat screen, with a DIVATECH sign on the wall to leave little doubt about the contractor](../../assets/photos/fade-divatech-mach-3-show.webp)
 
 *Black and red panels of drivers stand either side of a wall-mounted flat screen, with a DIVATECH sign on the wall to leave little doubt about the contractor. Photo: Divatech.*
 

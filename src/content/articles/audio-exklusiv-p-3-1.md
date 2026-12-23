@@ -10,22 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Audio Exklusiv P 3.1"
 dek: "One sheet of foil for the whole range above the bass, with limits as instructive as its strengths."
-summary: "Swap the left and right speakers and an Audio Exklusiv P 3.1 is wrong before a note is played. Few loudspeakers are so particular."
+summary: "The Audio Exklusiv P 3.1 is a full-range electrostatic that uses one sheet of foil per side, for about €8,000 a pair. It sounds smooth and very open, and it will not play loud bass. It is for small and mid-sized rooms, and for chamber music before rock."
 date: "2026-09-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€7,800–8,000 / pair"
+price: "€7,800–8,000 / pair, Germany, press reviews"
+priceUsd: 9200
 type: "Electrostatic Loudspeaker"
-pros: ["Smooth and refined in tests", "Deeper bass than a dearer American rival"]
-cons: ["Large panels to live with", "Amplifiers have to be chosen with care"]
+pros: ["One membrane covers the whole range, with no crossover", "Reaches 37Hz, lower than a dearer American panel", "Praised in tests as smooth and refined"]
+cons: ["Limited bass quantity in a large room", "Amplifiers must be chosen with care", "Left and right panels must not be swapped"]
 pull: "It would have been easy to make this loudspeaker less vulnerable to criticism."
-sources: [{"label": "audio-exklusiv.de: classic line", "url": "https://audio-exklusiv.de/en/classic-line/95/electrostatic-p31"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/audioexklusiv/"}, {"label": "diyAudio: audio exklusiv p 6p1 translate pdf", "url": "https://www.diyaudio.com/community/attachments/audio-exklusiv-p-6p1-translate-pdf.645119/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125746-fl%C3%A4chenstrahler-keine-hybride-vor-und-nachteile/&postID=1576230#post1576230"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125746-fl%C3%A4chenstrahler-keine-hybride-vor-und-nachteile/&postID=1575967#post1575967"}, {"label": "charismaaudio.com", "url": "http://www.charismaaudio.com/?page_id=350"}, {"label": "connect.de: dipolstrahler audio exklusiv p 3 1 1078714", "url": "https://www.connect.de/testbericht/dipolstrahler-audio-exklusiv-p-3-1-1078714.html"}]
-image: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-1.webp", "alt": "Rear connection panel in dark grey metal: binding posts marked R, red and black terminals under a clear cover, and the IEC mains inlet with its power switch.", "fit": "cover", "tone": "graphite", "credit": "connect.de"}
-thumb: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-1.webp", "alt": "Rear connection panel in dark grey metal: binding posts marked R, red and black terminals under a clear cover, and the IEC mains inlet with its power switch.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio Exklusiv: P 3.1", "url": "https://audio-exklusiv.de/en/classic-line/95/electrostatic-p31"}, {"label": "6moons: Audio Exklusiv review", "url": "https://6moons.com/audioreview_articles/audioexklusiv/"}, {"label": "diyAudio: P 6.1 review, translated (PDF)", "url": "https://www.diyaudio.com/community/attachments/audio-exklusiv-p-6p1-translate-pdf.645119/"}, {"label": "Analog Forum (Germany): panel loudspeakers, for and against", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125746-fl%C3%A4chenstrahler-keine-hybride-vor-und-nachteile/&postID=1576230#post1576230"}, {"label": "Analog Forum (Germany): panel loudspeakers, for and against", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125746-fl%C3%A4chenstrahler-keine-hybride-vor-und-nachteile/&postID=1575967#post1575967"}, {"label": "Charisma Audio: Audio Exklusiv", "url": "http://www.charismaaudio.com/?page_id=350"}, {"label": "Connect (Germany): P 3.1 review", "url": "https://www.connect.de/testbericht/dipolstrahler-audio-exklusiv-p-3-1-1078714.html"}]
+image: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-plate.webp", "alt": "Rear connection panel in dark grey metal: binding posts marked R, red and black terminals under a clear cover, and the IEC mains inlet with its power switch.", "fit": "cover", "tone": "graphite", "credit": "connect.de"}
+thumb: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-plate.webp", "alt": "Rear connection panel in dark grey metal: binding posts marked R, red and black terminals under a clear cover, and the IEC mains inlet with its power switch.", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
-Swap the left and right speakers and an Audio Exklusiv P 3.1 is wrong before a note is played. Few loudspeakers are so particular. This one is, because everything it does, from the lowest bass it can manage to the last overtone of a cymbal, comes from a single sheet of foil in each panel. The shape of the sound leaving that sheet has been worked out for one side of the room or the other.
+Swap the left and right speakers and an Audio Exklusiv P 3.1 is wrong before a note is played. Few loudspeakers are so particular. This one is, because everything it does, from the lowest bass it can manage to the last overtone of a cymbal, comes from a single sheet of foil in each panel. The shape of the sound leaving that sheet has been worked out for one side of the room or the other. A pair costs about €8,000, and it is meant for a listener who has a moderate room and does not need to fill it with bass.
 
 The idea is older than the speaker. In 1982 Gerd Pütz designed the P 3, an electrostatic in which a thin charged membrane, suspended between stators, did all the work. No woofer sat beneath it, no tweeter beside it, and no crossover marked the point where one kind of driver handed the music to another. The price of that unity was paid elsewhere. The P 3 became known for difficult impedance and phase behaviour, which made it choosy about amplifiers. Its bass stopped well short of what its successor would attempt, and dust was a worry. Owners who loved it learned to work around it.
 

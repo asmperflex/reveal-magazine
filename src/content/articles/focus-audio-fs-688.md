@@ -10,23 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Focus Audio FS-688"
 dek: "A small speaker aimed past the listener, with its best work in the midrange."
-summary: "The signal arrives at one of two pairs of Cardas binding posts, all copper, with copper jumper strips supplied for anyone running a single cable. It meets a crossover built with MultiCaps, which Focus Audio says cost more than the entire crossover of its previous Signature models."
+summary: "The Focus Audio FS-688 is a small two-way from Canada that cost $2,600 a pair in 2003. Its midrange draws the praise, and it asks to be aimed well past the listener. It suits a modest room and a listener who can live without the last octave."
 date: "2026-10-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,600 / pair"
+price: "$2,600 / pair, US, SoundStage!, 2003"
 priceUsd: 2600
 type: "Bookshelf Loudspeaker"
-pros: ["Praised midrange", "Not fussy about setup in a small room"]
-cons: ["Grille drew a complaint", "Gives way slightly to dearer rivals in the treble"]
+pros: ["A midrange that reviewers and owners single out", "Low colouration, clear enough to show amplifier changes", "Not fussy about placement in a small room"]
+cons: ["Bass stops well short of a floorstander's", "Treble yields slightly to dearer rivals", "The snap-on grille disappoints on such a fine cabinet"]
 pull: "The midrange is where the praise gathers."
-sources: [{"label": "focusaudio.com", "url": "http://focusaudio.com/reviews/fs688_yk_eng.pdf"}, {"label": "focusaudio.com", "url": "http://www.focusaudio.com/reviews/Soundstage.pdf"}, {"label": "SoundStage!", "url": "https://soundstagehifi.com/feedback/resp116.htm"}, {"label": "SoundStage!", "url": "https://www.soundstagehifi.com/feedback/resp100.htm"}, {"label": "Audiogon: best monitor under 1000", "url": "https://forum.audiogon.com/discussions/best-monitor-under-1000"}, {"label": "Audiogon: focus audio fs 688 signature monitors", "url": "https://www.audiogon.com/listings/lisa5ba9-focus-audio-fs-688-signature-monitors"}, {"label": "Audiogon: focus audio 688 s", "url": "https://forum.audiogon.com/discussions/focus-audio-688-s?highlight=focus%2Baudio"}, {"label": "Audiogon: focus audio 688 s", "url": "https://forum.audiogon.com/discussions/focus-audio-688-s/post?postid=1168972"}, {"label": "myav.com.tw", "url": "https://www.myav.com.tw/bbs/showthread.php?s=0f8018aec903014449659d02866d2cc1&threadid=133405&perpage=12&pagenumber=38"}, {"label": "ag-forum.herokuapp.com: best sounding small speakers", "url": "https://ag-forum.herokuapp.com/discussions/best-sounding-small-speakers/post?postid=1182442#1182442"}]
-image: {"src": "../../assets/photos/fade-focus-audio-fs-688-1.webp", "alt": "The FS-688 in glossy burl veneer, shown here in a later version of the model, whose silver dome differs from the silk unit specified for the original", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-focus-audio-fs-688-1.webp", "alt": "The FS-688 in glossy burl veneer, shown here in a later version of the model, whose silver dome differs from the silk unit specified for the original", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Focus Audio: FS-688 review reprint (PDF)", "url": "http://focusaudio.com/reviews/fs688_yk_eng.pdf"}, {"label": "Focus Audio: SoundStage! review reprint (2003, PDF)", "url": "http://www.focusaudio.com/reviews/Soundstage.pdf"}, {"label": "SoundStage!: readers' questions on the FS-688", "url": "https://soundstagehifi.com/feedback/resp116.htm"}, {"label": "SoundStage!: more reader feedback", "url": "https://www.soundstagehifi.com/feedback/resp100.htm"}, {"label": "Audiogon: best monitor under $1,000", "url": "https://forum.audiogon.com/discussions/best-monitor-under-1000"}, {"label": "Audiogon: FS-688 Signature, listing", "url": "https://www.audiogon.com/listings/lisa5ba9-focus-audio-fs-688-signature-monitors"}, {"label": "Audiogon: Focus Audio 688 S owners", "url": "https://forum.audiogon.com/discussions/focus-audio-688-s"}, {"label": "Audiogon: Focus Audio 688 S owners", "url": "https://forum.audiogon.com/discussions/focus-audio-688-s/post?postid=1168972"}, {"label": "MyAV (Taiwan): forum thread", "url": "https://www.myav.com.tw/bbs/showthread.php?threadid=133405&perpage=12&pagenumber=38"}, {"label": "Audiogon: best-sounding small speakers", "url": "https://forum.audiogon.com/discussions/best-sounding-small-speakers/post?postid=1182442#1182442"}]
+image: {"src": "../../assets/photos/fade-focus-audio-fs-688-pair.webp", "alt": "The FS-688 in glossy burl veneer, shown here in a later version of the model, whose silver dome differs from the silk unit specified for the original", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/fade-focus-audio-fs-688-pair.webp", "alt": "The FS-688 in glossy burl veneer, shown here in a later version of the model, whose silver dome differs from the silk unit specified for the original", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
-The signal arrives at one of two pairs of Cardas binding posts, all copper, with copper jumper strips supplied for anyone running a single cable. It meets a crossover built with MultiCaps, which Focus Audio says cost more than the entire crossover of its previous Signature models. At 2.5 kHz it is divided. Everything above goes to a one-inch silk dome from Scan-Speak's 9900 Revelator series; everything below goes to a 5.5-inch Eton Hexacone of Nomex and Kevlar, fitted with a phase plug said to be made for Focus Audio alone. Nothing is left for it to do but turn into air.
+The signal arrives at one of two pairs of Cardas binding posts, all copper, with copper jumper strips supplied for anyone running a single cable. It meets a crossover built with MultiCaps, which Focus Audio says cost more than the entire crossover of its previous Signature models. At 2.5 kHz it is divided. Everything above goes to a one-inch silk dome from Scan-Speak's 9900 Revelator series; everything below goes to a 5.5-inch Eton Hexacone of Nomex and Kevlar, fitted with a phase plug said to be made for Focus Audio alone. Nothing is left for it to do but turn into air. The price was $2,600 a pair in 2003, and the intended listener has a small room and a fondness for voices.
 
 It then leaves the cabinet and, on the designer's own advice, goes past you. Kam Leung of Focus Audio has said that he tuned the speaker with a toe-in of 15 to 20 degrees, so that the listener sits a little to one side of where the tweeter is looking. A good deal of trouble has been taken to get the signal this far, and it is politely aimed at your shoulder.
 
@@ -60,7 +60,7 @@ Truth, in this instance, is something arrived at by listening and then heard at 
 
 The midrange is where the praise gathers. The reviewer found the Revel M20 a touch clinical at the top and somewhat lean through the middle, and the Focus sweeter without giving up detail or extension. Even the Tamino was judged to give way slightly in treble sweetness and in the solidity of its midrange. A silk dome heard off axis, with its uppermost output eased back, is a reasonable source for the first quality. For the second, look to the Hexacone. By handing over at 2.5 kHz it keeps the fundamentals of voices and most instruments, and a good many of their overtones, on a single cone. Leanness is usually a shortage of energy lower down that same range, and there the voicing must take its share of the credit.
 
-One owner, using a Goldmund SRI, reported that the speaker's transparency and low coloration let the amplifier's purity through. Owners are seldom heard to say that their purchases are obscuring one another, but the observation fits.
+One owner, using a Goldmund SRI, reported that the speaker's transparency and low colouration let the amplifier's purity through. Owners are seldom heard to say that their purchases are obscuring one another, but the observation fits.
 
 ## Two Decibels and a Week
 
@@ -70,11 +70,11 @@ What this demands in practice depends on whom you ask. The reviewer ran the spea
 
 Both can be right. Twelve watts into an 83 dB box may do nicely for a small room, a near seat and civil levels. It will not do for an orchestra at full stretch. When the reviewer moved to the 200-watt Antique Sound Lab Hurricane, the bass gained in dynamics. A Hong Kong writer, also with 200 watts of valves to hand, went so far as to liken the result to a Wilson Watt/Puppy. One may raise an eyebrow at this, a 5.5-inch woofer being what it is, and still accept the direction of travel.
 
-Less heroic partners have been reported content. A Simaudio i-3, at 100 watts a channel, gave the reviewer no trouble, and a Naim integrated was proposed as an affordable match. A Focus dealer called the Blue Circle NSCS integrated a top-selling companion and showed the two together at a Stereophile show, which is testimony with an interest attached. Owners have used a VAC Avatar Super with an Electrocompaniet EMC1UP player, and, in a small room, a system of PS Audio HCA2, Musical Fidelity 3.2cr and Jolida CD player.
+Less heroic partners have been reported content. A Simaudio i-3, at 100 watts a channel, gave the reviewer no trouble, and a Naim integrated was proposed as an affordable match. A Focus dealer called the Blue Circle NSCS integrated a top-selling companion and showed the two together at a *Stereophile* show, which is testimony with an interest attached. Owners have used a VAC Avatar Super with an Electrocompaniet EMC1UP player, and, in a small room, a system of PS Audio HCA2, Musical Fidelity 3.2cr and Jolida CD player.
 
-![Round the back: a glossy black port near the top of the burl cabinet and four gold-coloured binding posts in a black recessed cup, ready for biwiring or a pair of jumpers](../../assets/photos/fade-focus-audio-fs-688-2.webp)
+![Round the back: a glossy black port, four copper-coloured binding posts and a plate that reads FS688 Signature Series](../../assets/photos/fade-focus-audio-fs-688-plate.webp)
 
-*Round the back: a glossy black port near the top of the burl cabinet and four gold-coloured binding posts in a black recessed cup, ready for biwiring or a pair of jumpers. Photo: hifi-guide.com.*
+*Round the back: a glossy black port, four copper-coloured binding posts and a plate that reads FS688 Signature Series. Photo: hifi-guide.com.*
 
 The four posts invite experiment. One owner, trying a tweak with the negative jumper in a biwire arrangement, found the sound slightly leaner. A loudspeaker whose bass is already a topic of conversation may not be the ideal subject.
 

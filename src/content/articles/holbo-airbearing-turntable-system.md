@@ -10,22 +10,23 @@ tier: "high"
 category: "analogue"
 product: "Holbo Airbearing Turntable System"
 dek: "A light deck, plastic feet and a cushion of air: an unglamorous list with a persuasive result."
-summary: "The owner of a Holbo Airbearing Turntable System is advised against lifting its 5 kg platter off the bearing beneath, and is forbidden to touch the air-bearing shaft with so much as a fingertip. That is a lot of etiquette for a modest quantity of hardware."
+summary: "The Holbo floats both platter and arm on air for $8,000, a price at which most rivals offer one or neither. Listeners praise its silence and long, unbroken phrases. It is for a patient owner who will level it with care and choose a light cartridge."
 date: "2026-10-02"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€4,990 / direct"
+price: "$8,000 / US, What Hi-Fi?, 2022"
+priceUsd: 8000
 type: "Turntable"
-pros: ["Air-bearing platter and arm for the money", "Low noise and deep bass beside idler decks"]
-cons: ["Must be exactly level", "Light cartridges only: 6 to 12 g"]
+pros: ["Air bearings for both platter and arm at a moderate price", "Very low noise, and deeper bass than idler decks", "Rewards better cartridges without demanding them"]
+cons: ["Must be exactly level, or the stylus may repeat a groove", "Only takes cartridges of 6 to 12g", "The undamped cueing lever works backwards"]
 pull: "In a reviewer's comparison of several cartridges, the humble Ortofon 2M Red gave the most convincing start to a note."
-sources: [{"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=4085"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/holbo/6/"}, {"label": "Hi-Fi News: holbo airbearing turntable page 2", "url": "https://hifinews.com/content/holbo-airbearing-turntable-page-2"}, {"label": "Audiogon: does any audiogon member have a holbo air bearing turntable", "url": "https://forum.audiogon.com/discussions/does-any-audiogon-member-have-a-holbo-air-bearing-turntable/by_member?username=richardbrand"}, {"label": "What's Best Forum: holbo mk2 airbearing turntable system", "url": "https://www.whatsbestforum.com/threads/holbo-mk2-airbearing-turntable-system.41048/page-2#post-1064756"}, {"label": "Audiogon: holbo airbearing turntable system with airbearing tangetial tonearm turntables", "url": "https://www.audiogon.com/listings/lis9h65c-holbo-airbearing-turntable-system-with-airbearing-tangetial-tonearm-turntables"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?63042-Holbo-Airbearing-turntable&p=1066463#post1066463"}, {"label": "theaudiotailor.com.au: holbo airbearing turntable system", "url": "https://www.theaudiotailor.com.au/products/holbo-airbearing-turntable-system?_fid=f7372327f&_pos=16&_ss=c"}, {"label": "bright-tone.com: holbo manual", "url": "http://www.bright-tone.com/uploads/holbo_manual.pdf"}]
-image: {"src": "../../assets/photos/fade-holbo-airbearing-turntable-system-1.webp", "alt": "The black matte deck with its silver-tube arm, black platter and white spindle; the rear panel carries ground, phono, air, speed and PBU connections.", "fit": "cover", "tone": "graphite", "credit": "theaudiophileman.com"}
-thumb: {"src": "../../assets/photos/fade-holbo-airbearing-turntable-system-1.webp", "alt": "The black matte deck with its silver-tube arm, black platter and white spindle; the rear panel carries ground, phono, air, speed and PBU connections.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Mono and Stereo: Holbo review", "url": "https://www.monoandstereo.com/?p=4085"}, {"label": "6moons: Holbo review", "url": "https://6moons.com/audioreview_articles/holbo/6/"}, {"label": "Hi-Fi News: Holbo review (2020)", "url": "https://hifinews.com/content/holbo-airbearing-turntable-page-2"}, {"label": "Audiogon: Holbo owners' thread", "url": "https://forum.audiogon.com/discussions/does-any-audiogon-member-have-a-holbo-air-bearing-turntable"}, {"label": "What's Best Forum: Holbo Mk2", "url": "https://www.whatsbestforum.com/threads/holbo-mk2-airbearing-turntable-system.41048/page-2#post-1064756"}, {"label": "Audiogon: Holbo, listing", "url": "https://www.audiogon.com/listings/lis9h65c-holbo-airbearing-turntable-system-with-airbearing-tangetial-tonearm-turntables"}, {"label": "The Art of Sound: Holbo thread", "url": "https://theartofsound.net/forum/showthread.php?63042-Holbo-Airbearing-turntable&p=1066463#post1066463"}, {"label": "The Audio Tailor (Australia): Holbo", "url": "https://www.theaudiotailor.com.au/products/holbo-airbearing-turntable-system"}, {"label": "Holbo: owner's manual (PDF)", "url": "http://www.bright-tone.com/uploads/holbo_manual.pdf"}]
+image: {"src": "../../assets/photos/cut-holbo-airbearing-turntable-system-rear.webp", "alt": "The black deck with its silver arm tube, black platter and white spindle; the rear panel carries ground, phono, air, speed and PSU connections", "fit": "contain", "tone": "studio", "credit": "theaudiophileman.com"}
+thumb: {"src": "../../assets/photos/cut-holbo-airbearing-turntable-system-rear.webp", "alt": "The black deck with its silver arm tube, black platter and white spindle; the rear panel carries ground, phono, air, speed and PSU connections", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-The owner of a Holbo Airbearing Turntable System is advised against lifting its 5 kg platter off the bearing beneath, and is forbidden to touch the air-bearing shaft with so much as a fingertip.
+The owner of a Holbo Airbearing Turntable System is advised against lifting its 5 kg platter off the bearing beneath, and is forbidden to touch the air-bearing shaft with so much as a fingertip. The whole machine costs $8,000 in the United States, pump included, and it is meant for someone who would rather fuss over a spirit level than over a set of upgrades.
 
 That is a lot of etiquette for a modest quantity of hardware. The turntable weighs 12 kg in total, its plinth is 30 mm of MDF, its air comes from a 1.8 kg external pump, and its central claim rests on a film less than 10 microns thick. On that film floats the platter. An integral linear-tracking tonearm rides on air as well, a pairing that usually arrives with far more metal and a far larger invoice. The doubt may as well be stated at the outset: can so little apparatus, at this price, carry so much?
 
@@ -63,7 +64,7 @@ Owners report that the pump is quiet enough to sit on the same rack or in the sa
 
 The deck is also described as relatively insensitive to vibration from its shelf, and one owner found the effect minimal. The air film under the platter offers a plausible reason. "Relatively" is doing honest work in that sentence, and nothing here licenses a wobbly sideboard.
 
-![Speed LEDs for 33 and 45 sit on the black deck, shown with its brushed metal platter weight and tonearm; ground, air and PSU connectors line the rear panel.](../../assets/photos/fade-holbo-airbearing-turntable-system-2.webp)
+![Speed LEDs for 33 and 45 sit on the black deck, shown with its brushed metal platter weight and tonearm; ground, air and PSU connectors line the rear panel](../../assets/photos/cut-holbo-airbearing-turntable-system-weight.webp)
 
 *Speed LEDs for 33 and 45 sit on the black deck, shown with its brushed metal platter weight and tonearm; ground, air and PSU connectors line the rear panel. Photo: holbo.si.*
 
@@ -87,9 +88,9 @@ One finding cuts the other way. In a reviewer's comparison of several cartridges
 
 Two complaints deserve separating. One owner reported a slightly noisy motor and a stylus that would sometimes repeat a groove for a couple of rounds. A reviewer met something similar to the second problem and traced it to insufficient levelling. That explanation is persuasive. On a near-frictionless lateral bearing, a tilt is a force: the arm wants to run downhill, and the stylus must overrule it. The motor noise is another matter, and no spirit level answers it. It is a single report, but worth listening for in a quiet room.
 
-The cueing lever is compulsory. A free-floating parallel tracker cannot be picked up and parked like a pivoted arm, and anyone who has spent decades lowering a stylus by finger will need to retire the habit.
+The cueing lever is compulsory. A free-floating parallel tracker cannot be picked up and parked like a pivoted arm, and anyone who has spent decades lowering a stylus by finger will need to retire the habit. *What Hi-Fi?* found the lever undamped and working the opposite way to most. Its sample also ran about 3 per cent fast until adjusted, which is easily done and worth checking on the first day.
 
-![A stainless steel centre weight marked "holbo" sits on the black platter, with the chrome arm tube, gold RCA sockets and power input in view.](../../assets/photos/fade-holbo-airbearing-turntable-system-3.webp)
+![A stainless steel centre weight marked "holbo" sits on the black platter, with the chrome arm tube, gold RCA sockets and power input in view](../../assets/photos/cut-holbo-airbearing-turntable-system-above.webp)
 
 *A stainless steel centre weight marked "holbo" sits on the black platter, with the chrome arm tube, gold RCA sockets and power input in view. Photo: holbo.si.*
 
@@ -101,7 +102,7 @@ One reviewer set its silences against those of the TechDAS Air Force III Premium
 
 Other comparisons point the same way. Against an EAT B-Sharp, the Holbo was judged smoother. Against idler-drive decks, it was credited with less noise beneath the music and a deeper reach in the bass. An owner who knew an upper-end VPI carrying a Tri-Planar arm praised the Holbo's continuity, the sense of a phrase carried whole from one note to the next, and a midrange with a convincing third dimension. Another, coming from a Well Tempered Royal 400 with a Dynavector moving coil, was not disappointed once the difference in price was weighed. Owners have partnered the deck with SoulNote and Croft phono stages, and those who live with it tend to spend well above its price class on what follows.
 
-That price has moved about. An early review listed €6,800 with VAT. Later direct sales were €4,990 including worldwide shipping, customs and taxes. A US dealer has listed $7,900 and an Australian retailer AUD 12,200, so check what applies where you live. For scale, one owner noted that the Kuzma Airline arm alone cost almost three times as much in Australia as the whole Holbo system. An arm and a complete turntable are different purchases, and the Kuzma is its own engineering proposition. The arithmetic is nonetheless hard to dismiss.
+That price has moved about. An early review listed €6,800 with VAT, *Hi-Fi News* gave £6,500 in 2020 and *What Hi-Fi?* $8,000 in 2022. Later direct sales were €4,990 including worldwide shipping, customs and taxes. A US dealer has listed $7,900 and an Australian retailer AUD 12,200, so check what applies where you live. For scale, one owner noted that the Kuzma Airline arm alone cost almost three times as much in Australia as the whole Holbo system. An arm and a complete turntable are different purchases, and the Kuzma is its own engineering proposition. The arithmetic is nonetheless hard to dismiss.
 
 The opening doubt can therefore be withdrawn, in part. The apparatus is small. The claim survives it, provided the claim is kept to low mechanical noise, continuity and an honest response to good cartridges.
 
