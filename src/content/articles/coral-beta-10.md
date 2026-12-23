@@ -14,11 +14,13 @@ summary: "Ask one paper cone to play everything from contrabass to cymbal and yo
 date: "2026-04-10"
 updated: "2026-12-23"
 readMinutes: 9
+price: "¥18,500 / each, early 1970s"
+priceUsd: 60
 type: "Full-Range Driver"
 pros: ["High sensitivity suits small amplifiers", "A light coil for good treble"]
 cons: ["Bass thin with some valve amplifiers", "Needs a large, stiff cabinet"]
 pull: "Half a century later, owners are still working out how much timber the rest requires."
-sources: [{"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=5e97b7a60e64c0a22ea5aace5b735f45&t=65215&pp=50"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/96597-project-la-sato/&postID=1215366#post1215366"}, {"label": "diyAudio: full range speaker photo gallery", "url": "https://www.diyaudio.com/community/threads/full-range-speaker-photo-gallery.65061/page-100#post-2909896"}, {"label": "AudioKarma: coral beta 10s who has them", "url": "https://audiokarma.org/forums/threads/coral-beta-10s-who-has-them.818881/"}, {"label": "diybuy.net", "url": "http://diybuy.net/viewthread.php?tid=950906&page=2&authorid=116371"}, {"label": "vnav.vn: loa fullrange coral beta 10", "url": "https://vnav.vn/threads/loa-fullrange-coral-beta-10.14173/page-3"}]
+sources: [{"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=5e97b7a60e64c0a22ea5aace5b735f45&t=65215&pp=50"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/96597-project-la-sato/&postID=1215366#post1215366"}, {"label": "diyAudio: full range speaker photo gallery", "url": "https://www.diyaudio.com/community/threads/full-range-speaker-photo-gallery.65061/page-100#post-2909896"}, {"label": "AudioKarma: coral beta 10s who has them", "url": "https://audiokarma.org/forums/threads/coral-beta-10s-who-has-them.818881/"}, {"label": "diybuy.net", "url": "http://diybuy.net/viewthread.php?tid=950906&page=2&authorid=116371"}, {"label": "vnav.vn: loa fullrange coral beta 10", "url": "https://vnav.vn/threads/loa-fullrange-coral-beta-10.14173/page-3"}, {"label": "Audio Heritage Database: Coral BETA-10", "url": "https://audio-database.com/CORAL/unit/beta-10.html"}]
 image: {"src": "../../assets/photos/fade-coral-beta-10-1.webp", "alt": "Two Coral Beta 10 drivers seen head-on: cream paper cones, tan surrounds, red-brown frames and small central dust caps.", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
 thumb: {"src": "../../assets/photos/fade-coral-beta-10-1.webp", "alt": "Two Coral Beta 10 drivers seen head-on: cream paper cones, tan surrounds, red-brown frames and small central dust caps.", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
@@ -82,7 +84,7 @@ Another user ranks the driver above Fostex and Lowther full-range units, and say
 
 ## Before Money Changes Hands
 
-Buying a pair takes patience. The driver is rare, particularly in Britain and the United States, and prices are high. Damaged voice coils are a known hazard in used units, so check for continuity and for cone travel free of rubbing. Ask the seller for a measured impedance too: no official value can be quoted here, and an amplifier with output-transformer taps needs to be matched to one.
+Buying a pair takes patience. The driver is rare, particularly in Britain and the United States, and prices are high. Damaged voice coils are a known hazard in used units, so check for continuity and for cone travel free of rubbing. Ask the seller for a measured impedance too: the nominal value is 8 ohms, and an amplifier with output-transformer taps should be set to match.
 
 The cloth surround is another point of inspection. One owner believed it had been treated with a thin wash of PVA, and his advice on renewing it carries a firm condition: the old dope must come off first.
 

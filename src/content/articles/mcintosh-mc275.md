@@ -14,13 +14,15 @@ summary: "You could reconstruct the room from the amplifier alone. It contains a
 date: "2026-04-14"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$6,500 / Mk VI, US list"
+priceUsd: 6500
 type: "Tube Power Amplifier"
 pros: ["Wide soundstage", "Protects itself against tube faults"]
 cons: ["Soft bass into large loudspeakers", "Some owners prefer solid state"]
 pull: "The complaint that it is too neutral may be the most useful compliment it has received."
 sources: [{"label": "mcintoshlabs.com: MC275B brochure 35015800", "url": "https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/MC275B-brochure-35015800.pdf?rev=8a51a1b6b92643c583c907a73adeb6f4&revision=8a51a1b6-b926-43c5-83c9-07a73adeb6f4"}, {"label": "mcintoshlabs.com", "url": "https://www.mcintoshlabs.com/products/amplifiers/MC275B"}, {"label": "mcintoshlabs.com: legacy products", "url": "https://www.mcintoshlabs.com/legacy-products/amplifiers"}, {"label": "Stereophile: mcintosh laboratories mc275 power amplifier page 3", "url": "https://stereophile.com/content/mcintosh-laboratories-mc275-power-amplifier-page-3"}, {"label": "The Absolute Sound: tas legacy mcintosh c22 preamplifier and mc275 power amplifier", "url": "https://test.theabsolutesound.com/articles/tas-legacy-mcintosh-c22-preamplifier-and-mc275-power-amplifier/"}, {"label": "Hi-Fi News: big mac back", "url": "https://www.hifinews.com/content/big-mac-back"}, {"label": "AudioKarma: mc275 with 120 ohm load", "url": "https://audiokarma.org/forums/threads/mc275-with-120-ohm-load.1057022/#post-17055412"}, {"label": "Audiogon: sound of mcintosh mc275 vs mc7205 thx", "url": "https://forum.audiogon.com/discussions/sound-of-mcintosh-mc275-vs-mc7205-thx/"}, {"label": "diyAudio: mc275 opt manual rewinding", "url": "https://www.diyaudio.com/community/threads/mc275-opt-manual-rewinding.32017/page-4"}, {"label": "Steve Hoffman Music Forums: what is the difference in the old mcintosh 275 and the new ones", "url": "https://forums.stevehoffman.tv/threads/what-is-the-difference-in-the-old-mcintosh-275-and-the-new-ones.130971/#navigation"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/mcintosh/mc-275/"}, {"label": "soundandvision.com", "url": "https://www.soundandvision.com/node/99483"}]
-image: {"src": "../../assets/photos/fade-mcintosh-mc275-1.webp", "alt": "The accused, seen head-on: a later version of the MC275, with three black transformer covers and chrome-topped output tubes on a black chassis.", "fit": "cover", "tone": "graphite", "credit": "McIntosh"}
-thumb: {"src": "../../assets/photos/fade-mcintosh-mc275-1.webp", "alt": "The accused, seen head-on: a later version of the MC275, with three black transformer covers and chrome-topped output tubes on a black chassis.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-mcintosh-mc275-1.webp", "alt": "The accused, seen head-on: the Gordon J. Gow commemorative edition of the MC275, three black transformer covers and chrome-topped output tubes on a black chassis.", "fit": "contain", "tone": "studio", "credit": "McIntosh"}
+thumb: {"src": "../../assets/photos/cut-mcintosh-mc275-1.webp", "alt": "The accused, seen head-on: the Gordon J. Gow commemorative edition of the MC275, three black transformer covers and chrome-topped output tubes on a black chassis.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -50,7 +52,7 @@ Distortion is similarly unromantic. The official limit is 0.5% from 250 milliwat
 
 <!-- cut -->
 
-![The working parts in view: large glass output tubes, black transformer covers at upper left, a line of gold binding posts and one red indicator light.](../../assets/photos/fade-mcintosh-mc275-2.webp)
+![The working parts in view: large glass output tubes, black transformer covers at upper left, a line of gold binding posts and one red indicator light.](../../assets/photos/cut-mcintosh-mc275-2.webp)
 
 *The working parts in view: large glass output tubes, black transformer covers at upper left, a line of gold binding posts and one red indicator light. Photo: McIntosh.*
 
@@ -72,7 +74,7 @@ The remedy most often proposed is at the small-signal end. Three 12AX7A and four
 
 "Horrendous" is a verdict of taste, and should be weighed as one. Treat new tubes as seasoning: change one position at a time, and keep the originals.
 
-![Behind the glass: the rear panel, with power inlet, switch and printed specifications beneath the exposed tubes.](../../assets/photos/fade-mcintosh-mc275-3.webp)
+![Behind the glass: the rear panel, with power inlet, switch and printed specifications beneath the exposed tubes.](../../assets/photos/cut-mcintosh-mc275-3.webp)
 
 *Behind the glass: the rear panel, with power inlet, switch and printed specifications beneath the exposed tubes. Photo: McIntosh.*
 
@@ -94,7 +96,7 @@ Then consider those who have compared it with solid state and preferred the latt
 
 Strike out, too, the seeker after euphony who will not change a tube. And anyone considering a used Commemorative Edition should know that the early ones have no power switch, being turned on from the preamplifier, and that their speaker terminal strip takes only small spades or bare wire. Larger spade lugs may need filing.
 
-![A later version with a silver-tone front panel, its gold binding posts, black covers and chrome-capped tubes arranged for all to see.](../../assets/photos/fade-mcintosh-mc275-4.webp)
+![A later version with a silver-tone front panel, its gold binding posts, black covers and chrome-capped tubes arranged for all to see.](../../assets/photos/cut-mcintosh-mc275-4.webp)
 
 *A later version with a silver-tone front panel, its gold binding posts, black covers and chrome-capped tubes arranged for all to see. Photo: McIntosh.*
 

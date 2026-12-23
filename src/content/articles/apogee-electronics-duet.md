@@ -19,8 +19,8 @@ pros: ["Clearly better than a rival converter for one user", "Good for recording
 cons: ["About twice the price of competitors", "Early control software was unstable"]
 pull: "One observation has followed it about with the persistence of a small dog: it costs roughly twice what competing interfaces cost."
 sources: [{"label": "apogeedigital.com: 0063 0160 duet quickstart guide january 2013 final web", "url": "http://apogeedigital.com/pdf/7010-0063-0160_duet_quickstart_guide-january_2013_final_web.pdf"}, {"label": "apogeedigital.com: Windows Duet User Guide Nov 2017", "url": "http://apogeedigital.com/pdf/Windows-Duet-User-Guide-Nov-2017.pdf"}, {"label": "apogeedigital.com: Duet2 UsersGuide print", "url": "http://www.apogeedigital.com/pdf/Duet2-UsersGuide-print.pdf"}, {"label": "Head-Fi: apogee duet dac rocks", "url": "https://www.head-fi.org/threads/apogee-duet-dac-rocks.282021/page-10"}, {"label": "Head-Fi: apogee duet dac rocks", "url": "https://www.head-fi.org/threads/apogee-duet-dac-rocks.282021/#top"}, {"label": "Head-Fi: apogee duet 2", "url": "https://www.head-fi.org/tags/apogee-duet-2/"}, {"label": "Head-Fi: new audio gear for new macbook", "url": "https://www.head-fi.org/threads/new-audio-gear-for-new-macbook.432244/"}, {"label": "larryjordan.com: product review apogee duet", "url": "https://larryjordan.com/articles/product-review-apogee-duet/?utm_source=Larry%27s+Newsletter+151109&utm_campaign=11%2F9%2F15+Newsletter&utm_medium=email"}, {"label": "synthtopia.com: apogee intros duet usb audio interface", "url": "https://www.synthtopia.com/content/2013/02/06/apogee-intros-duet-usb-audio-interface/"}]
-image: {"src": "../../assets/photos/fade-apogee-electronics-duet-1.webp", "alt": "A later Duet than the 2007 original: one large dial with a white ring, two green LED meters and very little else to argue with", "fit": "cover", "tone": "graphite", "credit": "Apogee Electronics"}
-thumb: {"src": "../../assets/photos/fade-apogee-electronics-duet-1.webp", "alt": "A later Duet than the 2007 original: one large dial with a white ring, two green LED meters and very little else to argue with", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-apogee-electronics-duet-1.webp", "alt": "A later Duet than the 2007 original: one large dial with a white ring, two green LED meters and very little else to argue with", "fit": "contain", "tone": "studio", "credit": "Apogee Electronics"}
+thumb: {"src": "../../assets/photos/cut-apogee-electronics-duet-1.webp", "alt": "A later Duet than the 2007 original: one large dial with a white ring, two green LED meters and very little else to argue with", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -62,7 +62,7 @@ Something must account for the difference in price, and the first candidate can 
 
 The knob is the point. On the USB design it sets input, speaker and headphone levels, assisted by a colour OLED display and two assignable touch pads. Apogee wanted good conversion and good preamps in something a musician could work without a seminar, and one control doing three jobs is that aim made solid. Maestro handles low-latency mixing and the finer assignments. Apogee's figure for round-trip latency is 4.2 ms with a 64-sample buffer at 44.1 kHz, or 3.5 ms with 32 samples at 96 kHz. Either is short enough that a singer monitoring through the computer should not feel she is duetting with her own recent past.
 
-![A later version of the Duet with its silver-rimmed knob and its breakout cable, the latter trailing XLR and jack connectors and a certain amount of controversy](../../assets/photos/fade-apogee-electronics-duet-2.webp)
+![A later version of the Duet with its silver-rimmed knob and its breakout cable, the latter trailing XLR and jack connectors and a certain amount of controversy](../../assets/photos/cut-apogee-electronics-duet-2.webp)
 
 *A later version of the Duet with its silver-rimmed knob and its breakout cable, the latter trailing XLR and jack connectors and a certain amount of controversy. Photo: Apogee Electronics.*
 
@@ -80,9 +80,9 @@ Many arranged their lives accordingly. Audioengine A5 speakers, fed from the bre
 
 Headphones are where the concessions mount. The output has been called pleasant but not outstanding. One user thought a Sennheiser HD580 driven directly from it phenomenal, and a Denon AH-D5000 owner reported that everything sounded great. Yet another listener heard the same stage as flat and compressed beside dedicated amplifiers, and the HD600 was said to want more power than the Duet can give. Both camps can be honest. Headphones differ in the voltage and current they ask for, listeners differ in how loud they go, and Apogee does not specify an output impedance to help referee. On the USB models, the mains adapter is recommended for low-sensitivity headphones, and is worth trying before you buy another box.
 
-![A later version of the Duet at its desk, cables out and headphones waiting at the left](../../assets/photos/fade-apogee-electronics-duet-3.webp)
+![A later version of the Duet at its desk, cables out and ready for work](../../assets/photos/fade-apogee-electronics-duet-3.webp)
 
-*A later version of the Duet at its desk, cables out and headphones waiting at the left. Photo: Apogee Electronics.*
+*A later version of the Duet at its desk, cables out and ready for work. Photo: Apogee Electronics.*
 
 The quieter verdict is in what people plugged in next. Used purely as a converter into a HeadRoom Balanced Desktop or a Fisher 500, the Duet was reported to do better than it did through its own headphone stage. Others asked about adding a Schiit Asgard for the HD600 or a Yulong A100 for AKG K702s, or considered the Duet as the source for a Bottlehead Crack OTL amplifier and an HD650. Questions are not results. They do show where owners suspected the ceiling was, and it was not usually in the converter.
 

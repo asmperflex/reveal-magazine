@@ -21,8 +21,8 @@ pros: ["Three quarters of a much dearer model for a third of the price", "Blends
 cons: ["Heavy and large for what it is", "Hard to phase in an open room"]
 pull: "Start with the receiver you own if the room is modest, and spend on power only when distance or level demands it."
 sources: [{"label": "triadspeakers.com", "url": "https://www.triadspeakers.com/wp-content/uploads/subsmanualweb.pdf"}, {"label": "Secrets of Home Theater and High Fidelity: triad gold speakers 6 2007 part 1", "url": "https://hometheaterhifi.com/volume_14_2/triad-gold-speakers-6-2007-part-1.html"}, {"label": "Audiogon: need some advice", "url": "https://forum.audiogon.com/discussions/need-some-advice/by_member?username=steuspeed"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?members/datec.39994/recent-content"}, {"label": "Audiogon: full range triad gold inroom lcr s with stands mini platinum speakers near san", "url": "https://www.audiogon.com/listings/full-range-triad-gold-inroom-lcr-s-with-stands-mini-platinum-speakers-near-san-francisco-2017-05-15-speakers-94403-san-mateo-ca"}, {"label": "diyAudio: fh9hvx budget conscious 100w class ab for lean times", "url": "https://www.diyaudio.com/community/threads/fh9hvx-budget-conscious-100w-class-ab-for-lean-times.353512/page-54"}, {"label": "soundandvision.com: triad inroom gold home theater speaker system page 2", "url": "https://www.soundandvision.com/content/triad-inroom-gold-home-theater-speaker-system-page-2?qt-related_posts=3"}, {"label": "tommycarstensen.com", "url": "https://tommycarstensen.com/epstein/data/documents/set9/01140/EFTA01140526.html"}]
-image: {"src": "../../assets/photos/fade-triad-inroom-gold-lcr-1.webp", "alt": "The InRoom Gold LCR pair in textured black, two woofers to each cabinet", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-triad-inroom-gold-lcr-1.webp", "alt": "The InRoom Gold LCR pair in textured black, two woofers to each cabinet", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-triad-inroom-gold-lcr-1.webp", "alt": "The InRoom Gold LCR pair in textured black, two woofers to each cabinet", "fit": "contain", "tone": "studio", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/cut-triad-inroom-gold-lcr-1.webp", "alt": "The InRoom Gold LCR pair in textured black, two woofers to each cabinet", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -57,10 +57,6 @@ The drivers are proprietary to Triad and built by SEAS. Two 8.5-inch metal-cone 
 - **Fabric** tends to lose control gradually at the top of its range, without the sharp resonance of an undamped metal dome. Cymbals and sibilants are the usual beneficiaries.
 
 These are expectations drawn from the design. The room will have its say.
-
-![The pair in matte black, seen from the front with both woofers visible on each cabinet](../../assets/photos/fade-triad-inroom-gold-lcr-2.webp)
-
-*The pair in matte black, seen from the front with both woofers visible on each cabinet. Photo: tmraudio.com.*
 
 Sensitivity is the specification most likely to sell the speaker, and the one most worth reading twice. Triad quotes 92 dB at 2.83 volts and one meter. Into a nominal 4 ohms, 2.83 volts is two watts, so the equivalent for a single watt is about 89 dB. That remains healthy, if less lavish than the headline suggests. Impedance dips to 3.2 ohms, which means the amplifier must be comfortable supplying current as well as voltage.
 

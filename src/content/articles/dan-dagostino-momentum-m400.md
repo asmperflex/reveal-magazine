@@ -21,8 +21,8 @@ pros: ["Enormous power from a small case", "Failures were well supported by one 
 cons: ["Draws power and gives heat at idle", "Upgrades are very costly"]
 pull: "The central engineering problem is one of packing."
 sources: [{"label": "dandagostino.com: dagostino momentum amplifiers", "url": "https://dandagostino.com/dagostino-momentum-amplifiers"}, {"label": "Stereophile: dan dagostino momentum m400 mxv monoblock power amplifier measurements", "url": "https://www.stereophile.com/content/dan-dagostino-momentum-m400-mxv-monoblock-power-amplifier-measurements?qt-related_posts=0"}, {"label": "Hi-Fi News: dagostino m400mxv power amplifier", "url": "https://www.hifinews.com/content/dagostino-m400mxv-power-amplifier?qt-related_posts=2#qt-related_posts"}, {"label": "Stereophile: dan dagostino momentum m400 mxv monoblock power amplifier specifications", "url": "https://stereophile.com/content/dan-dagostino-momentum-m400-mxv-monoblock-power-amplifier-specifications"}, {"label": "Audiogon: dan d agostino m400 mxv solid state", "url": "https://www.audiogon.com/listings/lisbi0i9-dan-d-agostino-m400-mxv-solid-state"}, {"label": "What's Best Forum: dagostino momentum m400", "url": "https://www.whatsbestforum.com/threads/dagostino-momentum-m400.18932/#post-352897"}, {"label": "Audiogon: d agostino momentum stereo vs d agostino progression stereo amp", "url": "https://forum.audiogon.com/discussions/d-agostino-momentum-stereo-vs-d-agostino-progression-stereo-amp"}, {"label": "Steve Hoffman Music Forums: amp recommendations", "url": "https://forums.stevehoffman.tv/threads/amp-recommendations.1230701/#post-37250125"}, {"label": "ten.absolutesounds.com: product result", "url": "https://ten.absolutesounds.com/product_result.php?productid=2104"}, {"label": "invaluable.com: dan dagostino momentum m400 mxv amplifier 1205 c b9fd37f6e4", "url": "https://www.invaluable.com/auction-lot/dan-dagostino-momentum-m400-mxv-amplifier-1205-c-b9fd37f6e4"}]
-image: {"src": "../../assets/photos/fade-dan-dagostino-momentum-m400-1.webp", "alt": "Twin Momentum M400 monoblocks in black with copper flanks and green-lit meters, each raised on a black stand with cone feet", "fit": "cover", "tone": "graphite", "credit": "Dan D'Agostino"}
-thumb: {"src": "../../assets/photos/fade-dan-dagostino-momentum-m400-1.webp", "alt": "Twin Momentum M400 monoblocks in black with copper flanks and green-lit meters, each raised on a black stand with cone feet", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-dan-dagostino-momentum-m400-2.webp", "alt": "The silver-faced Momentum M400 head-on, copper flanks at either side and a round green dial marked from 0 to 400", "fit": "contain", "tone": "studio", "credit": "almaaudio.com"}
+thumb: {"src": "../../assets/photos/cut-dan-dagostino-momentum-m400-2.webp", "alt": "The silver-faced Momentum M400 head-on, copper flanks at either side and a round green dial marked from 0 to 400", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -46,9 +46,9 @@ The copper side pieces are the Momentum's signature, and they have a job. They a
 
 The MxV raises the thermal stakes deliberately. A new bias-stability circuit is claimed to raise operating bias by 50 percent, widening the region in which the output stage runs in Class A before moving into class-AB operation. More bias means devices that conduct more heavily at rest, which keeps small signals farther from the handover between the two halves of the output stage. It also means power drawn and shed as heat while the music is quiet, or absent.
 
-![The silver brushed faceplate and copper trim frame a round green dial marked from 0 to 400](../../assets/photos/fade-dan-dagostino-momentum-m400-2.webp)
+![Twin Momentum M400 monoblocks in black with copper flanks and green-lit meters, each raised on a black stand with cone feet](../../assets/photos/cut-dan-dagostino-momentum-m400-1.webp)
 
-*The silver brushed faceplate and copper trim frame a round green dial marked from 0 to 400. Photo: almaaudio.com.*
+*Twin Momentum M400 monoblocks in black with copper flanks and green-lit meters, each raised on a black stand with cone feet. Photo: Dan D'Agostino.*
 
 A figure of 105 watts of idle dissipation per chassis circulates on the forums. Taken at face value, a pair left idling around the clock would use about five kilowatt-hours a day before a note was played. Standby consumption, by one distributor's sheet, is under one watt each. The soft-touch button beneath the front edge earns its keep.
 
@@ -74,7 +74,7 @@ Distortion at full power is quoted as 0.09 percent, 0.1 percent or below 0.01 pe
 
 On the front, the meter's Breguet-style hand moves over a scale that is essentially uncalibrated. Watch it for activity, and leave the wattage to other instruments.
 
-![Black-faced version with copper side panels, slotted top, green-tinted meter and dark spiked feet](../../assets/photos/fade-dan-dagostino-momentum-m400-3.webp)
+![Black-faced version with copper side panels, slotted top, green-tinted meter and dark spiked feet](../../assets/photos/cut-dan-dagostino-momentum-m400-3.webp)
 
 *Black-faced version with copper side panels, slotted top, green-tinted meter and dark spiked feet. Photo: lmche.com.*
 

@@ -14,13 +14,15 @@ summary: "The product listing for the Bellari VP130 promises \"All tube circuitr
 date: "2026-04-10"
 updated: "2026-12-23"
 readMinutes: 10
+price: "$275 / VP130 MK2"
+priceUsd: 275
 type: "Phono Preamplifier"
 pros: ["Takes very little space", "A useful mute switch"]
 cons: ["Hum is a common complaint", "Treble lacks air for some"]
 pull: "Keep the three apart when reading about any of them, because complaints and compliments tend to drift from one model number to the next."
 sources: [{"label": "bellariaudio.com: mt502 matching transformer", "url": "https://www.bellariaudio.com/index.php/products/mt502-matching-transformer/#content"}, {"label": "Stereophile: low frequency noise", "url": "https://stereophile.com/content/low-frequency-noise"}, {"label": "AudioKarma: bellari vp130 tube phono stage headphone amp", "url": "https://audiokarma.org/forums/threads/bellari-vp130-tube-phono-stage-headphone-amp.414929/#post-5315480"}, {"label": "Audiogon: phone preamp question", "url": "https://forum.audiogon.com/discussions/phone-preamp-question/post?highlight=bellari%2Baudio&postid=2463780#2463780"}, {"label": "Steve Hoffman Music Forums: bellari vp130 tube phono preamp with nad c3050", "url": "https://forums.stevehoffman.tv/threads/bellari-vp130-tube-phono-preamp-with-nad-c3050.1217705/"}, {"label": "Head-Fi: belari vp 130 and he 400s pairing", "url": "https://www.head-fi.org/threads/belari-vp-130-and-he-400s-pairing.819856/"}, {"label": "crutchfield.com: Bellari VP130 MK2", "url": "https://www.crutchfield.com/S-U6y0MpyTK7A/p_409VP130MK/Reviews/Bellari-VP130-MK2.html"}, {"label": "store.acousticsounds.com", "url": "https://store.acousticsounds.com/detail.cfm?title_id=52248&print=t&n=Bellari-Rolls_VP130_Phono_Pre_Amp-Phono_Pre_Amps"}]
-image: {"src": "../../assets/photos/fade-bellari-vp130-1.webp", "alt": "The VP130 from the front in its familiar red: one glass valve on top, two black knobs, two white buttons and a blue power LED.", "fit": "cover", "tone": "graphite", "credit": "Bellari"}
-thumb: {"src": "../../assets/photos/fade-bellari-vp130-1.webp", "alt": "The VP130 from the front in its familiar red: one glass valve on top, two black knobs, two white buttons and a blue power LED.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-bellari-vp130-1.webp", "alt": "The VP130 MK2 in its familiar red: one glass valve on top, two black knobs, two white buttons and a blue power LED.", "fit": "contain", "tone": "studio", "credit": "Bellari"}
+thumb: {"src": "../../assets/photos/cut-bellari-vp130-1.webp", "alt": "The VP130 MK2 in its familiar red: one glass valve on top, two black knobs, two white buttons and a blue power LED.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -60,11 +62,11 @@ The input impedance sits close to the 47k ohms customary for moving magnets. The
 
 The equalization tolerance deserves a slower look. A window of plus or minus 1.5 dB allows a spread of as much as 3 dB between one part of the audible band and another. Across a broad region, a deviation of that size is easily heard as tonal character: a little extra weight in the lower registers, say, or a slight dimming of cymbals and string overtones. Any phono stage built to such a tolerance may owe some of its personality to its equalization, whatever is glowing on top.
 
-![In blue, with gold RCA jacks, a mute switch and a load switch marked 120pF/220pF.](../../assets/photos/fade-bellari-vp130-2.webp)
+![The Turntable Lab edition in blue, with gold RCA jacks, a mute switch and a load switch marked 120pF/220pF.](../../assets/photos/cut-bellari-vp130-2.webp)
 
-*In blue, with gold RCA jacks, a mute switch and a load switch marked 120pF/220pF. Photo: turntablelab.com.*
+*The Turntable Lab edition in blue, with gold RCA jacks, a mute switch and a load switch marked 120pF/220pF. Photo: turntablelab.com.*
 
-The photographs complicate the picture a little. Red is the finish most people associate with the VP130, but blue and teal examples appear here too, and the blue one carries a load switch marked 120pF and 220pF. It is a useful control. Capacitance interacts with the inductance of a moving-magnet cartridge and shifts its response in the upper octaves, so the choice of setting can make the same cartridge sound brighter or duller. Because the switch is missing from the usual list of features, confirm that a particular unit has it before counting on it.
+The photographs complicate the picture a little. Red is the finish most people associate with the VP130, but blue and teal examples appear here too, and the blue one carries a load switch marked 120pF and 220pF. It is a useful control. Capacitance interacts with the inductance of a moving-magnet cartridge and shifts its response in the upper octaves, so the choice of setting can make the same cartridge sound brighter or duller. The two coloured units are a Turntable Lab edition, and the red one is the MK2. Because the switch is missing from the usual list of features, confirm that a particular unit has it before counting on it.
 
 <!-- cut -->
 
@@ -92,9 +94,9 @@ The usual detective work still comes first. Check the turntable's ground connect
 
 Radio is a rarer guest. One user reports very audible static along with actual stations, and found that moving the unit around helped somewhat. The mechanism is familiar: stray radio energy enters at the input, is demodulated, and is then amplified as diligently as the music. Listeners who live near a transmitter should try the unit at home before committing to it.
 
-![In teal, with the glass tube in view, two black knobs, two white push buttons and RCA sockets at rear left.](../../assets/photos/fade-bellari-vp130-3.webp)
+![The same edition in teal, with the glass tube in view, two black knobs, two white push buttons and RCA sockets at rear left.](../../assets/photos/fade-bellari-vp130-3.webp)
 
-*In teal, with the glass tube in view, two black knobs, two white push buttons and RCA sockets at rear left. Photo: turntablelab.com.*
+*The same edition in teal, with the glass tube in view, two black knobs, two white push buttons and RCA sockets at rear left. Photo: turntablelab.com.*
 
 Opinion on the treble pulls in two directions. Some listeners find the top end rolled off, or short of air and fine detail beside more expensive phono stages. That sits awkwardly next to the report of sizzle, although both can be true. A rough-sounding tube can add grain to a treble that is, on balance, slightly recessed, much as a dim lamp can still flicker. Cartridge loading acts on the same octaves, and so does the equalization tolerance. Before blaming the preamplifier, try another tube and, where the load switch is fitted, its other setting.
 

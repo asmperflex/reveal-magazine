@@ -21,8 +21,8 @@ pros: ["Can drive a power amplifier directly", "Improves with the maker's own tr
 cons: ["Less authority with other transports", "The app is needed for full control"]
 pull: "The company calls it a digital-to-analogue controller, and the extra word has consequences."
 sources: [{"label": "ch-precision.com: CH Precision Product Catalogue C1", "url": "https://www.ch-precision.com/wp-content/uploads/2019/12/CH_Precision_Product_Catalogue_C1.pdf"}, {"label": "ch-precision.com: GY8 CHPrecision C1.2 Review", "url": "http://www.ch-precision.com/wp-content/uploads/2023/02/GY8-CHPrecision-C1.2-Review.pdf"}, {"label": "ch-precision.com: HIFI120 EqRev CH Precision LR", "url": "http://www.ch-precision.com/wp-content/uploads/2019/12/HIFI120_EqRev_CH-Precision_LR.pdf"}, {"label": "Stereophile: stenheim alumine 3 speakers ch precision c1 da controller d1 sacd cd drive l1", "url": "https://www.stereophile.com/content/stenheim-alumine-3-speakers-ch-precision-c1-da-controller-d1-sacd-cd-drive-l1-preamp-p1?qt-related_posts=0"}, {"label": "theaudiobeat.com: ch precision c1 d1 print", "url": "https://www.theaudiobeat.com/equipment/ch_precision_c1_d1_print.htm"}, {"label": "Hi-Fi Advice: ch precision c1 a1 part2", "url": "https://www.hifi-advice.com/blog/review/digital-reviews/spdif-dac-reviews/ch-precision-c1-a1-part2/?replytocom=5364#respond"}, {"label": "What's Best Forum: ch precison c1 configured in mono", "url": "https://www.whatsbestforum.com/threads/ch-precison-c1-configured-in-mono.15767/#footer"}, {"label": "Audiogon: ch precision c1 home theater", "url": "https://www.audiogon.com/listings/lis8jj82-ch-precision-c1-home-theater?refsource=hifishark"}, {"label": "Audiogon: ch precision or trinity or combo of both", "url": "https://forum.audiogon.com/discussions/ch-precision-or-trinity-or-combo-of-both/"}, {"label": "Naim Audio Community: nd555 technical relevance", "url": "https://community.naimaudio.com/t/nd555-technical-relevance/22611/75"}, {"label": "reference-audio-analyzer.pro: ch precision c1 apodising", "url": "https://reference-audio-analyzer.pro/en/report/dac/ch-precision-c1-apodising.php#rw14&gsc.tab=0"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/web2022/mobile/board/view.asp?table=brd_10281&pid=10709&brdcat=110"}]
-image: {"src": "../../assets/photos/fade-ch-precision-c1-1.webp", "alt": "A later guise of the subject: the C1.2 in silver, its black display reporting CH-LINK HD and AUDIO IN.", "fit": "cover", "tone": "graphite", "credit": "definitive.com"}
-thumb: {"src": "../../assets/photos/fade-ch-precision-c1-1.webp", "alt": "A later guise of the subject: the C1.2 in silver, its black display reporting CH-LINK HD and AUDIO IN.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-ch-precision-c1-1.webp", "alt": "A later guise of the subject: the C1.2 in silver, its black display reporting CH-LINK HD and AUDIO IN.", "fit": "contain", "tone": "studio", "credit": "definitive.com"}
+thumb: {"src": "../../assets/photos/cut-ch-precision-c1-1.webp", "alt": "A later guise of the subject: the C1.2 in silver, its black display reporting CH-LINK HD and AUDIO IN.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -40,7 +40,7 @@ This is a sensible hedge. Digital formats have a habit of changing shortly after
 
 The choice of card matters, because the inputs differ in what they will accept. CH-Link HD, the proprietary connection, takes PCM up to 32-bit/768 kHz and DSD up to 5.6448 MHz. AES/EBU, S/PDIF and TosLink stop at 24-bit/192 kHz and DSD64. The optional USB board reaches 24-bit/384 kHz, and DSD128 by DoP. The Ethernet board handles 24-bit/192 kHz, or 384 kHz for uncompressed material, and DSD up to DSD256. Buyers should decide what they intend to play before deciding which slots to fill.
 
-![The working end of a later version: XLR and RCA inputs and outputs, a power switch and the IEC mains inlet.](../../assets/photos/fade-ch-precision-c1-2.webp)
+![The working end of a later version: XLR and RCA inputs and outputs, a power switch and the IEC mains inlet.](../../assets/photos/cut-ch-precision-c1-2.webp)
 
 *The working end of a later version: XLR and RCA inputs and outputs, a power switch and the IEC mains inlet. Photo: audiophil-online.com.*
 
@@ -75,10 +75,6 @@ The closest of these is the D1. Joined by CH-Link, with the Sync I/O board keepi
 With other transports the picture is less flattering. Fed by Wadia or CEC machines, the C1 has been found to lose some of the musical authority it shows with the D1. Anyone budgeting for the converter alone, with an existing transport in mind, should hear that pairing before signing anything.
 
 Downstream, Controller mode lets the C1 drive CH's A1 power amplifiers directly. One reviewer tried a Jeff Rowland Corus preamplifier in between and preferred life without it, finding the direct route purer. This is what one might expect when a chassis, its circuits and a set of cables are removed, though it says nothing about every preamplifier. A complete CH chain with Wilson Benesch Cardinal loudspeakers has also been reported as a good match. At least one owner takes the opposite course, partnering the C1 with a Nagra Jazz preamplifier and a Trinity phono stage, and praises it for digital playback.
-
-![A later version from behind, with XLR and RCA outputs, BNC clock and digital inputs, a DC socket and the mains inlet.](../../assets/photos/fade-ch-precision-c1-3.webp)
-
-*A later version from behind, with XLR and RCA outputs, BNC clock and digital inputs, a DC socket and the mains inlet. Photo: krispyaudio.com.au.*
 
 Those without discs need not feel excluded. One reviewer rates the optional Ethernet board as the best-sounding digital input of all, particularly when served by a Melco N1A/2 running MinimServer. That verdict sits a little oddly beside the enthusiasm for CH-Link, and the sensible response is to hear both at home before buying the second box. The optional X1 external power supply has also been described as a substantial improvement, which is the sort of news owners receive with mixed feelings.
 

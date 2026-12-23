@@ -21,8 +21,8 @@ pros: ["Well suited to its owner's loudspeakers", "Plenty of power from a small 
 cons: ["High switching noise on the bench", "Less body than some rivals"]
 pull: "A 1kHz distortion figure cannot speak for the top octave, and ultrasonic noise is a different thing from a roughened violin."
 sources: [{"label": "peachtreeaudio.com: best selling products", "url": "https://www.peachtreeaudio.com/collections/best-selling-products/products/nova300"}, {"label": "peachtreeaudio.com: news and events", "url": "https://www.peachtreeaudio.com/pages/news-and-events?_pos=5&_ss=r"}, {"label": "Stereophile: peachtree audio nova300 integrated amplifier measurements", "url": "https://stereophile.com/content/peachtree-audio-nova300-integrated-amplifier-measurements"}, {"label": "High Fidelity (Poland): peachtree audio nova300", "url": "https://highfidelity.pl/news/peachtree-audio-nova300/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/search?q=%EB%82%A8%EC%9B%90%EC%B6%9C%EC%9E%A5%EC%83%B5%ED%9B%84%EA%B8%B0%E3%80%8E%EC%B9%B4%ED%86%A1%3A%20M%20o46%E3%80%8F%7Bmoo2%207.c%EF%BC%90M%7D%EB%A6%89%EC%BD%9C%EA%B1%B8%EC%83%B5%EC%BD%9C%EA%B1%B8%EC%B6%9C%EC%9E%A5%EC%95%88%EB%A7%88Y%E5%8D%90%E2%98%AA2019-02-19-03-27%EB%82%A8%EC%9B%90%E2%96%84AIJ%E2%98%AA%EC%B6%9C%EC%9E%A5%EB%A7%8C%EC%A1%B1%EB%B3%B4%EC%9E%A5%EC%BD%9C%EA%B1%B8%EB%A7%8C%EB%82%A8%EC%BD%9C%EA%B1%B8%ED%9B%84%EA%B8%B0%E3%80%93%EC%98%A4%ED%94%BC%E2%94%93%ED%9D%A5%EC%B6%9C%EC%9E%A5%EC%95%88%EB%A7%88%E2%96%A8%EB%82%A8%EC%9B%90&page=72"}, {"label": "Steve Hoffman Music Forums: peachtree carina x", "url": "https://forums.stevehoffman.tv/threads/peachtree-carina-x.1216542/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/n80/posts?page=20"}, {"label": "Audiogon: solid state 300wpc integrated with dacv save 500 00 now 2017 12 05 integrateds", "url": "https://www.audiogon.com/listings/solid-state-300wpc-integrated-with-dacv-save-500-00-now-2017-12-05-integrateds"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/peachtree-nova-300-review-dac-amplifier.22795/page-3#post-2059547"}, {"label": "TMR Audio: peachtree nova300 stereo integrated amplifier remote mm phono gloss ebony", "url": "https://tmraudio.com/products/peachtree-nova300-stereo-integrated-amplifier-remote-mm-phono-gloss-ebony"}, {"label": "crutchfield.com: Peachtree nova300 Gloss Ebony Mocha", "url": "https://www.crutchfield.com/S-7HLBmB2t9ZE/p_731N300GE/Peachtree-nova300-Gloss-Ebony-Mocha.html?archived=#customer-reviews-tab"}]
-image: {"src": "../../assets/photos/fade-peachtree-audio-nova300-1.webp", "alt": "The defendant, face on: a brushed aluminium fascia between dark wood-grain flanks, eight input buttons in a row, and a single red standby indicator beneath them.", "fit": "cover", "tone": "graphite", "credit": "Peachtree Audio"}
-thumb: {"src": "../../assets/photos/fade-peachtree-audio-nova300-1.webp", "alt": "The defendant, face on: a brushed aluminium fascia between dark wood-grain flanks, eight input buttons in a row, and a single red standby indicator beneath them.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-peachtree-audio-nova300-1.webp", "alt": "The defendant, face on: a brushed aluminium fascia between dark wood-grain flanks, eight input buttons in a row, and a single red standby indicator beneath them.", "fit": "contain", "tone": "studio", "credit": "Peachtree Audio"}
+thumb: {"src": "../../assets/photos/cut-peachtree-audio-nova300-1.webp", "alt": "The defendant, face on: a brushed aluminium fascia between dark wood-grain flanks, eight input buttons in a row, and a single red standby indicator beneath them.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -60,7 +60,7 @@ Yet something like glare has been alleged. One reviewer, ambivalent about the no
 
 Two further items go against the accused. Its rejection of jitter over S/PDIF was somewhat anomalous compared with USB, which gives a buyer with a computer a sound reason to prefer the USB socket. And when driven to very high power, the amplifier itself buzzed and hummed loudly. At those levels the music would probably bury the noise, but it is a strange footnote to a design argued on grounds of quiet.
 
-![The exits and entrances: gold binding posts, RCA jacks, USB and optical inputs, power switch and IEC inlet set into a black rear panel.](../../assets/photos/fade-peachtree-audio-nova300-3.webp)
+![The exits and entrances: gold binding posts, RCA jacks, USB and optical inputs, power switch and IEC inlet set into a black rear panel.](../../assets/photos/cut-peachtree-audio-nova300-3.webp)
 
 *The exits and entrances: gold binding posts, RCA jacks, USB and optical inputs, power switch and IEC inlet set into a black rear panel. Photo: Peachtree Audio.*
 
@@ -80,7 +80,7 @@ Break-in has also been raised. One owner found that the amplifier sounded better
 
 The sceptic concedes this much: the watts are there, with some to spare, and people who play their music loudly have found reasons to be content.
 
-![Three-quarter evidence: striped wood veneer, a large round knob on a silver face, and vented panels on top where the heat gets out.](../../assets/photos/fade-peachtree-audio-nova300-4.webp)
+![Three-quarter evidence: striped wood veneer, a large round knob on a silver face, and vented panels on top where the heat gets out.](../../assets/photos/cut-peachtree-audio-nova300-4.webp)
 
 *Three-quarter evidence: striped wood veneer, a large round knob on a silver face, and vented panels on top where the heat gets out. Photo: Peachtree Audio.*
 
@@ -94,7 +94,7 @@ The preamp output deserves its own hearing. Its 100-ohm impedance is comfortably
 
 Daily handling produces a complaint that needs no oscilloscope. Volume is shown by indicator lights with no numeric display, which one owner called a guessing game, adding that the button labels are hard to read in low light. Anyone who likes to return to an exact level for a given LP should take this seriously.
 
-![Controls under examination: the large rotary volume knob, eight input buttons, power button, red indicator and headphone jack, framed by a black surround.](../../assets/photos/fade-peachtree-audio-nova300-2.webp)
+![Controls under examination: the large rotary volume knob, eight input buttons, power button, red indicator and headphone jack, framed by a black surround.](../../assets/photos/cut-peachtree-audio-nova300-2.webp)
 
 *Controls under examination: the large rotary volume knob, eight input buttons, power button, red indicator and headphone jack, framed by a black surround. Photo: Peachtree Audio.*
 
