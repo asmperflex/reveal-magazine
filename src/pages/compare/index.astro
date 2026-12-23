@@ -9,7 +9,7 @@ const reviews = (await getCollection('articles', (e) => e.data.kind === 'review'
 const rows = await Promise.all(reviews.map(async (e) => {
   const d = e.data; const p = d.image ?? d.thumb;
   const img = p ? await getImage({ src: p.src, width: 520, format: 'webp', quality: 78 }) : undefined;
-  return { id: e.id, c: d.category, n: d.product ?? d.title, b: brandName(d.brand) ?? '', u: url(e), pr: d.price ?? tr('On application'), usd: d.priceUsd ?? 0, s: d.score ?? 0, t: d.type ?? '', tier: d.tier, i: img?.src ?? '', f: p?.fit ?? 'contain', w: p?.tone === 'white' ? 1 : 0, sp: d.specs ?? [] };
+  return { id: e.id, c: d.category, n: d.product ?? d.title, b: brandName(d.brand) ?? '', u: url(e), pr: d.price ?? tr('Not stated'), usd: d.priceUsd ?? 0, s: d.score ?? 0, t: d.type ?? '', tier: d.tier, i: img?.src ?? '', f: p?.fit ?? 'contain', w: p?.tone === 'white' ? 1 : 0, sp: d.specs ?? [] };
 }));
 const cats = (Object.keys(CATS) as Cat[]).filter((k) => rows.filter((r) => r.c === k).length >= 2);
 const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare' || e.data.kind === 'segment')).sort(tierFirst);

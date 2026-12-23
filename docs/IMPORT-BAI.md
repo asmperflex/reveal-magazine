@@ -10,6 +10,8 @@ Có hai cách chạy, cùng một quy trình và cùng máy kiểm:
 
 Cả hai đều **không tự lên site**. Site chỉ đổi khi PR được merge.
 
+> **23/12/2026, bài 11 đến 100:** theo yêu cầu của Cheetah, đợt này đưa **nguyên văn**, không kiểm tra lại số liệu, câu chữ và ảnh (script: `anh-thay-the/convert-nguyen-van.py` trong thư mục dự án). Bài nào có số từ 11 trở lên trong `pipeline/imported.json` đến nay đều thuộc đợt này. Bài không qua cổng kiểm duyệt thì chưa đăng.
+
 ## Chạy trên PowerShell
 
 ### Cài đặt lần đầu

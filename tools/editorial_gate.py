@@ -21,13 +21,17 @@ BANNED_VI = ["mua ngay", "đừng bỏ lỡ", "không thể bỏ qua", "đỉnh 
 FORUMS = ["whatsbestforum.com", "audiogon.com", "audioshark.org", "audiophilestyle.com", "head-fi.org", "audioasylum.com",
           "pinkfishmedia.net", "hifiwigwam.com", "stevehoffman.tv", "stereonet.com/forums", "forums.stereonet.com", "avsforum.com",
           "audiosciencereview.com", "superbestaudiofriends.org", "computeraudiophile.com", "lencoheaven.net", "vinylengine.com",
-          "audiokarma.org", "forum.headphones.com", "reddit.com/r/audiophile", "hifishark", "audiocircle.com", "diyaudio.com", "stereonet.co.uk/forums"]
+          "audiokarma.org", "forum.headphones.com", "reddit.com/r/audiophile", "hifishark", "audiocircle.com", "diyaudio.com", "stereonet.co.uk/forums",
+          "community.naimaudio.com", "analog-forum.de", "hifisentralen.no", "theartofsound.net", "aktives-hoeren.de", "hifivision.com",
+          "classicspeakerpages.net"]
 PRESS = ["stereophile.com", "theabsolutesound.com", "hifinews.com", "soundstage", "positive-feedback.com", "theaudiobeat.com",
          "parttimeaudiophile.com", "6moons.com", "stereonet.com", "audiophilemagazine", "hifi-advice.com", "hifiplus.com",
          "audiostream.com", "enjoythemusic.com", "monoandstereo.com", "dagogo.com", "audioholics.com", "whathifi.com",
          "hifistatement.net", "ultraaudio", "theaudiophileman.com", "twittering-machines.com", "mono-and-stereo", "hifitrends",
          "audiophilia.com", "hifi-knights.com", "headfonia.com", "audiotechnique", "fidelity-online.de", "image-hifi.com",
-         "audioreview", "nextlevelhifi", "hifipig.com", "headfonics.com"]
+         "audioreview", "nextlevelhifi", "hifipig.com", "headfonics.com", "highfidelity.pl", "hometheaterhifi.com", "stereotimes.com",
+         "the-ear.net", "audio.com.pl", "hifitest.de", "hifi-voice.com", "avmagazine.it", "u-audio.com.tw", "tnt-audio.com",
+         "fidelity-magazine.com", "connect.de", "stereo.ru"]
 H_EN = ["The rooms and systems", "Where owners agree", "The caveats", "System synergy"]
 H_VI = ["Phòng nghe và hệ thống", "Điều chủ sở hữu đồng thuận", "Mặt trái", "Phối ghép"]
 MIN = {'review': (900, 4), 'compare': (700, 3), 'essay': (700, 2), 'philosophy': (700, 2), 'segment': (600, 2), 'profile': (280, 1)}

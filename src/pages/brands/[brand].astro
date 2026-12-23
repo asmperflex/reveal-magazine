@@ -21,13 +21,14 @@ const groups = Object.entries(CATS).map(([k, c]) => ({ k, c, list: arts.filter((
       <p class="meta" style="margin:14px 0 0">{b.data.origin}{b.data.founded && ` · ${tr('Founded')} ${b.data.founded}`}</p>
       <p class="dek" style="max-width:40ch;margin:18px auto 0">{b.data.dek}</p>
     </div>
-    <div class="creedbox rv-off">
+    {/* A house known here from one review only has no philosophy written up yet. */}
+    {b.data.hallmarks.length > 0 && <div class="creedbox rv-off">
       <span class="kick">{tr('The philosophy')}</span>
       <p class="creed">“{b.data.creed}”</p>
       <p class="phil">{b.data.philosophy}</p>
       <ul class="hall">{b.data.hallmarks.map((h) => <li>{h}</li>)}</ul>
       {pieces.length > 0 && <p class="meta" style="margin:18px 0 0">{tr('Read more:')} {pieces.map((e, i) => <>{i > 0 && ' · '}<a href={url(e)}>{e.data.title}</a></>)}</p>}
-    </div>
+    </div>}
   </section>
   <section class="band" style="padding-top:8px">
     <div class="wrap">
