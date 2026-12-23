@@ -56,10 +56,6 @@ Notice what the aim does not include. It says nothing about adding sparkle, enla
 
 At either end are the company's large locking RCA connectors. The virtue of a locking plug is mechanical: once tightened, it grips the socket and is not easily disturbed by the weight of the cable or by the next expedition behind the rack. "Large" also deserves a moment of your attention. If your equipment has sockets set close together, a minute with a ruler before purchase may spare you an awkward afternoon.
 
-![A single RCA plug with silver barrel, gold ring and black strain relief. The gold-coloured braid seen here is the outer jacket; the anti-static one does its work out of sight.](../../assets/photos/fade-straight-wire-maestro-3.webp)
-
-*A single RCA plug with silver barrel, gold ring and black strain relief. The gold-coloured braid seen here is the outer jacket; the anti-static one does its work out of sight. Photo: buy-sell.com.my.*
-
 Buyers who like to match cables by numbers should know that we can offer no electrical figures for this one, impedance included. If you have a long run in mind, or a source that is fussy about what it drives, a home trial will have to do the work of the data sheet.
 
 ## Four Witnesses
