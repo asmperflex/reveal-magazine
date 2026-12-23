@@ -52,6 +52,10 @@ Around all of this lies the lining. The cabinet carries a dense anti-drumming ma
 
 The controls are modest in range and exact in purpose. TILT offers plus or minus 1 dB across 300 Hz to 15 kHz. SLOPE offers the same small allowance from 2 kHz to 15 kHz. A switchable low-frequency filter completes the set. The four-way crossover they adjust sits behind a removable panel at the bottom of the grille, within an engineer's reach and otherwise out of sight.
 
+![The same pair with black grilles in place, walnut sides and the Mk IV nameplates below](../../assets/photos/fade-imf-electronics-professional-monitor-mk-iv-3.webp)
+
+*Grilles on, the pair gives nothing away but its nameplates. Photo: rehifi.se.*
+
 One decibel is a small quantity, but spread across several octaves it is audible as a change of balance. A slightly bright control room, or a cartridge with a forward upper register, can be answered without redrawing the programme. The stated aim was a loudspeaker of low colouration and coherent phase, so that a professional could judge a recording, or a piece of ancillary equipment, without first subtracting the habits of the monitor. The dials reconcile the instrument with its surroundings. They are too gentle to disguise a bad room.
 
 The cabinets are supplied as a mirrored pair. In each, the drive units are clustered towards the inner edge, giving a skewed polar distribution that treats left and right as complementary halves. Exchange the two and the geometry is defeated. Correctly handed, the arrangement is meant to fix a singer midway between the cabinets and keep the players on either side in their proper order.
