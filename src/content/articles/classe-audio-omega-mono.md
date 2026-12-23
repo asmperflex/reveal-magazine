@@ -10,19 +10,19 @@ tier: "high"
 category: "amplification"
 product: "Classé Audio Omega Mono"
 dek: "Classé holds that running balanced outputs to balanced inputs gives the most realistic and natural sound."
-summary: "One owner of the Classé Omega Mono sold his pair because there was nothing wrong with them. His loudspeakers were JBL 4367s, rated at 94dB and content with very little, and he concluded that the amplifiers were far too much power for the job."
+summary: "Half the transistors in this 192-pound monoblock never touch the loudspeaker: they regulate the supply for those that do. The Classé Omega was $25,000 a pair in 2003."
 date: "2026-10-10"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$25,000 / pair"
+price: "$25,000 / pair, US, 2003, Stereophile"
 priceUsd: 25000
 type: "Monoblock Power Amplifier"
-pros: ["Regulated supply with ample current", "First 130 watts in Class A, by one owner's account"]
-cons: ["A big appetite for power", "Smaller amplifiers satisfy most loudspeakers"]
+pros: ["A regulator for every output device, so the supply hardly drops", "500 watts into 8 ohms, doubling down to 1 ohm on paper", "First 130 watts in Class A, by one owner's account"]
+cons: ["192 lb each, and hot", "Smaller amplifiers satisfy most loudspeakers", "Capacitors and service history need checking today"]
 pull: "A buyer whose loudspeakers need less may find that the smaller amplifier answers well."
-sources: [{"label": "classeaudio.com: omega mono v2", "url": "https://classeaudio.com/pdfs/Owners_manuals/Discontinued/omega-mono-v2.pdf"}, {"label": "Stereophile: class omega monoblock power amplifier", "url": "https://www.stereophile.com/content/class%C3%A9-omega-monoblock-power-amplifier"}, {"label": "Audiogon: classe audio omega mono solid state", "url": "https://www.audiogon.com/listings/lisb33d8-classe-audio-omega-mono-solid-state"}, {"label": "What's Best Forum: classe omega stereo experiences", "url": "https://www.whatsbestforum.com/threads/1999-classe-omega-stereo-experiences.9785/#footer"}, {"label": "Audiogon: mcintosh amp dilemna", "url": "https://forum.audiogon.com/discussions/mcintosh-amp-dilemna/post?postid=2906739"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/urgent-help-please-help-me-decide-krell-solo-575-vs-classe-omega.62969/#post-2307205"}, {"label": "SoundStage!: twbas 20090201", "url": "https://www.ultra.soundstagenetwork.com/twbas/twbas_20090201.htm"}, {"label": "manualslib.com: Classe Audio Omega V1 1", "url": "https://www.manualslib.com/manual/387880/Classe-Audio-Omega-V1-1.html#manual"}]
-image: {"src": "../../assets/photos/fade-classe-audio-omega-mono-1.webp", "alt": "A pair of Omega Monos from the front: brushed silver panels, black side cheeks and a blue Ω on each", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
-thumb: {"src": "../../assets/photos/fade-classe-audio-omega-mono-1.webp", "alt": "A pair of Omega Monos from the front: brushed silver panels, black side cheeks and a blue Ω on each", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: review by Brian Damkroger, July 2003", "url": "https://www.stereophile.com/content/class%C3%A9-omega-monoblock-power-amplifier"}, {"label": "Stereophile: specifications and price", "url": "https://www.stereophile.com/content/class%C3%A9-omega-monoblock-power-amplifier-specifications"}, {"label": "Classé: Omega Mono owner's manual (PDF)", "url": "https://classeaudio.com/pdfs/Owners_manuals/Discontinued/omega-mono-v2.pdf"}, {"label": "ManualsLib: Classé Omega manual", "url": "https://www.manualslib.com/manual/387880/Classe-Audio-Omega-V1-1.html"}, {"label": "SoundStage! Ultra: The World's Best Audio System, February 2009", "url": "https://www.ultra.soundstagenetwork.com/twbas/twbas_20090201.htm"}, {"label": "What's Best Forum: Omega stereo experiences", "url": "https://www.whatsbestforum.com/threads/1999-classe-omega-stereo-experiences.9785/"}, {"label": "Audiogon: a McIntosh owner's dilemma", "url": "https://forum.audiogon.com/discussions/mcintosh-amp-dilemna"}, {"label": "Audio Science Review: Krell Solo 575 or Classé Omega", "url": "https://www.audiosciencereview.com/forum/index.php?threads/urgent-help-please-help-me-decide-krell-solo-575-vs-classe-omega.62969/"}, {"label": "Audiogon: used listing", "url": "https://www.audiogon.com/listings/lisb33d8-classe-audio-omega-mono-solid-state"}]
+image: {"src": "../../assets/photos/fade-classe-audio-omega-mono-front.webp", "alt": "A pair of Classé Omega monoblocks standing upright: curved silver fronts with a blue omega sign and black side panels", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
+thumb: {"src": "../../assets/photos/fade-classe-audio-omega-mono-front.webp", "alt": "A pair of Classé Omega monoblocks standing upright: curved silver fronts with a blue omega sign and black side panels", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -32,7 +32,7 @@ Both seem to me to have reasoned well, which makes the Omega an awkward thing to
 
 ## A guard for every worker
 
-Classé introduced the Omega Mono in the early 2000s as the summit of its solid-state line, above the Omega stereo amplifier and, later, the smaller Omega Omicron Mono. Stereophile listed it at $25,000 a pair. A SoundStage article of 2009 put the larger Omega Mono at $35,000, and owners' recollections of the original price fall between roughly $30,000 and $35,000. On the used market it often goes by the name Omega Reference Mono.
+Classé introduced the Omega Mono in the early 2000s as the summit of its solid-state line, above the Omega stereo amplifier and, later, the smaller Omega Omicron Mono. *Stereophile* listed it at $25,000 a pair in July 2003, a price for people whose loudspeakers had outgrown ordinary amplifiers. A SoundStage article of 2009 put the larger Omega Mono at $35,000, and owners' recollections of the original price fall between roughly $30,000 and $35,000. On the used market it often goes by the name Omega Reference Mono.
 
 Its central idea takes a sentence to state and a great deal of hardware to carry out. Classé's manual counts 64 output devices in each monoblock: 32 deliver power to the loudspeaker, and 32 maintain the rail voltage that feeds them. Every power device has its own regulator, one guard for every worker, and Classé states that the arrangement holds the supply steady with only about one volt of drop under worst-case conditions.
 
@@ -52,23 +52,23 @@ The signal path is fully balanced from input to output. It begins with very-low-
 
 Up to roughly 30 to 35 per cent of rated output, the amplifier runs in pure class A. One owner puts the figure at the first 130W, a slightly more modest reading of the same generous region. Within it, the devices on both sides of the waveform remain conducting, so there is no handover between them to roughen the tail of a piano note as it sinks towards the noise of the hall. In most rooms, with most music, a great deal of listening will take place there.
 
-Beyond it lies the reserve. The manual rates the Omega at 500W into 8Ω, 1,000W into 4Ω and 2,000W into 2Ω, and Stereophile and dealer listings carry the progression on to 4,000W into 1Ω. That last figure exceeds the transformer's own rating and is best read as a measure of brief delivery, with the reservoir making up the difference. The pattern matters more than the final number: each halving of the load doubles the power, as it should when a supply holds its voltage.
+Beyond it lies the reserve. The manual rates the Omega at 500W into 8Ω, 1,000W into 4Ω and 2,000W into 2Ω, and *Stereophile* and dealer listings carry the progression on to 4,000W into 1Ω. That last figure exceeds the transformer's own rating and is best read as a measure of brief delivery, with the reservoir making up the difference. The pattern matters more than the final number: each halving of the load doubles the power, as it should when a supply holds its voltage.
 
 Sensitivity is 2.25V for rated output, voltage gain 29dB and input impedance 100kΩ, terms that few preamplifiers will find demanding.
 
-The published figures do not agree in every particular. The manual gives an output impedance of 0.05Ω, where Stereophile and a dealer listing give 0.017Ω; it gives THD+N as 0.003 per cent, where they give 0.002. On paper the lower impedance implies a damping factor near 470 into 8Ω, and the higher one 160. By either reckoning the amplifier should keep a firm electrical hold on a woofer, though cable resistance will have its own say. The manual also states a response of 20Hz to 20kHz within ±0.1dB and a signal-to-noise ratio of 135dB, the latter referenced, according to Stereophile, to rated output.
+The published figures do not agree in every particular. The manual gives an output impedance of 0.05Ω, where *Stereophile* and a dealer listing give 0.017Ω; it gives THD+N as 0.003 per cent, where they give 0.002. On paper the lower impedance implies a damping factor near 470 into 8Ω, and the higher one 160. By either reckoning the amplifier should keep a firm electrical hold on a woofer, though cable resistance will have its own say. The manual also states a response of 20Hz to 20kHz within ±0.1dB and a signal-to-noise ratio of 135dB, the latter referenced, according to *Stereophile*, to rated output.
 
 Measurement was not the whole method. Classé developed the Omega through repeated listening sessions, exchanging and mixing parts and adjusting operating voltages until the tonal character struck its designers as natural and realistic. The regulators and the reservoir settled what the circuit could withstand. The ear was left to decide subtler matters, such as how far the wood of a cello should stand apart from the rosin on its bow.
 
 ## What abundance costs
 
-Each monoblock weighs 87.3kg, or 192lb, stands 49.5cm high and runs 60.3cm deep. Its flight case brings the shipping weight past 200lb. Stereophile's reviewer needed help to get the two cases into his living room, where his partner, Trish, observed that the amplifiers were "awfully big." One owner says flatly that they cannot be moved alone.
+Each monoblock weighs 87.3kg, or 192lb, stands 49.5cm high and runs 60.3cm deep. Its flight case brings the shipping weight past 200lb. *Stereophile*'s Brian Damkroger needed help to get the two cases into his living room, where his partner, Trish, observed that the amplifiers were "awfully big." One owner says flatly that they cannot be moved alone.
 
-Anyone planning a rack or an alcove should take a tape measure to the actual unit, because the manual gives the width as 43.2cm and a dealer listing gives 11.5 inches, or about 29cm. Anyone planning to resell should budget for freight. One dealer expects $400 to $600 by pallet within the contiguous United States and more abroad; another estimates about $400 apiece for domestic carriage.
+Anyone planning a rack or an alcove should note that this is a tower, taller than it is wide. *Stereophile* and a dealer give the width as 11.5 inches, about 29cm; the manual's 43.2cm does not match the photographs, so take a tape measure to the actual unit. Anyone planning to resell should budget for freight. One dealer expects $400 to $600 by pallet within the contiguous United States and more abroad; another estimates about $400 apiece for domestic carriage.
 
-![The Omega Mono pair from behind: silver rear panels with XLR and RCA inputs, binding posts and IEC power inlets](../../assets/photos/fade-classe-audio-omega-mono-2.webp)
+![The rear of both monoblocks, with narrow silver panels carrying inputs, two pairs of binding posts and the mains inlet](../../assets/photos/fade-classe-audio-omega-mono-back.webp)
 
-*The Omega Mono pair from behind: silver rear panels with XLR and RCA inputs, binding posts and IEC power inlets. Photo: hifido.co.jp.*
+*From behind, the narrow panel holds both inputs and two pairs of binding posts. Photo: hifido.co.jp.*
 
 Once in place, they need air. The manual asks for six inches above and three at each side, while the German edition asks for 15cm above and at both sides. Grant the larger margin, since class-A operation gives off heat even when nothing is playing. Should an amplifier keep shutting itself down, the manual's counsel is to see that the room stays below 40°C. Once protection has been triggered, the power switch ceases to function and the unit must be unplugged, an awkward fact if the socket lies behind nearly two hundred pounds of amplifier.
 

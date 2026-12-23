@@ -10,21 +10,23 @@ tier: "high"
 category: "rooms"
 product: "Townshend Audio Seismic Sink"
 dek: "A bicycle pump, an air cushion and a resonance far below hearing."
-summary: "Three hertz looks like a misprint in an audio journal. It is three cycles in a second, slow enough to count against the sweep of a watch hand, and it lies far beneath anything music contains."
+summary: "A steel plate floating on an air bladder, pumped up by hand and tuned to about 3 Hz. The Seismic Sink of 1989 made its case under turntables and disc players, then gave its name to a design with steel springs."
 date: "2026-10-06"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$450 / and up to $1,100 by size, US, 2005"
+priceUsd: 450
 type: "Isolation Platform"
-pros: ["Isolates at about 3 Hz", "Praised beneath a Basis turntable"]
-cons: ["Over-inflation makes the sound lifeless", "Air has to be topped up"]
+pros: ["Isolates from a few hertz upwards", "Praised under turntables and disc players", "Later 3D version works sideways as well as vertically"]
+cons: ["Needs topping up every few weeks", "Too much air makes the sound lifeless", "Bladders of used examples may no longer hold"]
 pull: "An edge is a fault only when the listener thinks so."
-sources: [{"label": "townshendaudio.com", "url": "https://townshendaudio.com/company/"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/1102/townshend2d3d.htm"}, {"label": "Stereo Times", "url": "https://stereotimes.com/post/author/paulzsabady/page/8/"}, {"label": "theaudiobeat.com: nas2012 townshend", "url": "https://www.theaudiobeat.com/nas2012/nas2012_townshend.htm"}, {"label": "Audiogon: equipment rack how important in the grand scheme of things", "url": "https://forum.audiogon.com/discussions/equipment-rack-how-important-in-the-grand-scheme-of-things?sort_order=asc"}, {"label": "Audiogon: townshend audio the seismic sink tweaks", "url": "https://www.audiogon.com/listings/lis9h64j-townshend-audio-the-seismic-sink-tweaks"}, {"label": "What's Best Forum: are floor borne vibrations really the enemy", "url": "https://www.whatsbestforum.com/threads/are-floor-borne-vibrations-really-the-enemy.33671/page-3#post-775415"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=636a528f494e11569f40fcc3f3c98514&t=76326&pp=10&page=1"}, {"label": "StereoNET: townshend audio seismic sink pneumatic isolation vibration control", "url": "https://radar.stereonet.com/listing/84475-townshend-audio-seismic-sink-pneumatic-isolation-vibration-control"}, {"label": "townshendisolation.com: pods and platforms", "url": "https://townshendisolation.com/pods-and-platforms/?add-to-cart=11217"}]
-image: {"src": "../../assets/photos/fade-townshend-audio-seismic-sink-1.webp", "alt": "From the wider Townshend Audio range, not the Seismic Sink", "fit": "cover", "tone": "graphite", "credit": "trackingangle.com"}
-thumb: {"src": "../../assets/photos/fade-townshend-audio-seismic-sink-1.webp", "alt": "From the wider Townshend Audio range, not the Seismic Sink", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Townshend Audio: company history", "url": "https://townshendaudio.com/company/"}, {"label": "Enjoy the Music: 2D and 3D Seismic Sink review, November 2002", "url": "https://enjoythemusic.com/magazine/equipment/1102/townshend2d3d.htm"}, {"label": "Stereo Times: 3-D Seismic Sink review by Paul Szabady, February 2002", "url": "https://www.stereotimes.com/?p=3963"}, {"label": "Positive Feedback: 3D Seismic Sinks review by Robert H. Levi, January 2005", "url": "https://positive-feedback.com/Issue17/townshendsinks.htm"}, {"label": "Stereophile: Townshend's current isolation products, December 2025", "url": "https://www.stereophile.com/node/294906"}, {"label": "The Audio Beat: Townshend at a UK show, 2012", "url": "https://www.theaudiobeat.com/nas2012/nas2012_townshend.htm"}, {"label": "Townshend Isolation: Pods and Platforms", "url": "https://townshendisolation.com/pods-and-platforms/"}, {"label": "Audiogon: how important is the equipment rack?", "url": "https://forum.audiogon.com/discussions/equipment-rack-how-important-in-the-grand-scheme-of-things"}, {"label": "Audiogon: Seismic Sink listing", "url": "https://www.audiogon.com/listings/lis9h64j-townshend-audio-the-seismic-sink-tweaks"}, {"label": "What's Best Forum: are floor vibrations really the enemy?", "url": "https://www.whatsbestforum.com/threads/are-floor-borne-vibrations-really-the-enemy.33671/page-3"}, {"label": "The Art of Sound: Seismic Sink thread", "url": "https://theartofsound.net/forum/showthread.php?t=76326"}, {"label": "StereoNET: Seismic Sink listing", "url": "https://radar.stereonet.com/listing/84475-townshend-audio-seismic-sink-pneumatic-isolation-vibration-control"}]
+image: {"src": "../../assets/photos/cut-townshend-seismic-sink-disc.webp", "alt": "A silver Sony disc player standing on a black Townshend Seismic Sink, a flat metal platform with an air valve at one corner", "fit": "contain", "tone": "studio", "credit": "Positive Feedback"}
+thumb: {"src": "../../assets/photos/cut-townshend-seismic-sink-disc.webp", "alt": "A silver Sony disc player standing on a black Townshend Seismic Sink, a flat metal platform with an air valve at one corner", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
-Three hertz looks like a misprint in an audio journal. It is three cycles in a second, slow enough to count against the sweep of a watch hand, and it lies far beneath anything music contains. The lower limit usually quoted for human hearing is 20 Hz, nearly three octaves higher. No organ builder voices a pipe for 3 Hz, and no loudspeaker maker prints it with any pride. Yet it is the figure officially attached to a British isolation platform first produced in 1989, the Townshend Audio Seismic Sink, which was said to isolate down to that frequency. Its buyers cared about records and discs. They were being asked to care about the floor.
+Three hertz looks like a misprint in an audio journal. It is three cycles in a second, slow enough to count against the sweep of a watch hand, and it lies far beneath anything music contains. The lower limit usually quoted for human hearing is 20 Hz, nearly three octaves higher. No organ builder voices a pipe for 3 Hz, and no loudspeaker maker prints it with any pride. Yet it is the figure officially attached to a British isolation platform first produced in 1989, the Townshend Audio Seismic Sink, which was said to isolate down to that frequency. Its buyers cared about records and discs. They were being asked to care about the floor, at a price that ran from $450 to $1,100 in the United States by 2005.
 
 The number describes the support and says nothing about the signal. A mass resting on a soft spring forms a mechanical low-pass filter. Movement well below the system's resonance passes straight up to the equipment; movement near resonance is amplified; movement well above it is progressively turned away. The lower the resonance, the sooner protection begins.
 
@@ -57,16 +59,12 @@ Vertical movement is only part of what a floor does. The 3D version extended iso
 The 3D range as reviewed in 2002 came in three footprints and two strengths:
 
 | Footprint | Standard model | Capacity | Heavy-duty model | Capacity |
-
 |---|---|---|---|---|
-
 | 17 x 12 in | 1-3D | 25 lb | 1-3D HD | 130 lb |
-
 | 19 x 15 in | 2-3D | 33 lb | 2-3D HD | 175 lb |
-
 | 22 x 18 in | 3-3D | 40 lb | 3-3D HD | 225 lb |
 
-A Stereo Times listing from the same year agrees on 225 pounds for the largest heavy-duty model but gives the standard 2-3D a capacity of 45 pounds, twelve more than the review. Anyone buying a used 2-3D for a load near either figure should trust the lower one.
+A *Stereo Times* review from the same year, which priced that model at $600 and the standard 2-3D at $450, agrees on 225 pounds for the largest heavy-duty model but gives the standard 2-3D a capacity of 45 pounds, twelve more than the review. Anyone buying a used 2-3D for a load near either figure should trust the lower one.
 
 Capacity matters more here than it does for a shelf. A shelf need only refuse to break. The bladder has to carry the weight while remaining soft, so the choice of size and rating is in effect a choice of how hard the spring will be asked to work. The gulf between the two strengths is wide, too: the lightest heavy-duty model carries more than three times the load of the largest standard one. Weigh the component first.
 
@@ -84,7 +82,7 @@ Disc players had their advocates as well. The Sink was found effective under a P
 
 The most instructive of these reports is a partial complaint. One owner found that the platform over-mellowed his CD player, and decided that it did its best work under his preamplifier instead. If the Sink's purpose is to take away harshness, this is what taking away too much might sound like: a player whose bite had been part of its balance, now rounder than its owner wanted. An edge is a fault only when the listener thinks so. His remedy cost nothing but a change of shelf.
 
-The building remained the chief variable. A reviewer who considered Townshend's 2D speaker platforms suggested auditioning them on bouncy wood floors, noting that on a solid floor the outcome seemed to depend on the loudspeakers. A forum member was satisfied with Townshend isolation on his suspended wooden floor and would not vouch for any improvement on concrete. These remarks concern the maker's wider approach as much as the Sink, but the advice carries across. Examine the floor before the catalogue.
+The building remained the chief variable. A reviewer who considered Townshend's 2D speaker platforms suggested auditioning them on bouncy wood floors, noting that on a solid floor the outcome seemed to depend on the loudspeakers. A forum member was satisfied with Townshend isolation on his suspended wooden floor and would not vouch for any improvement on concrete. These remarks concern the maker's wider approach as much as the Sink. One review argues the other way. Robert H. Levi of *Positive Feedback* tried two 3D Sinks in 2005 in a room with a concrete floor, and heard a clear gain in definition and quiet from a modified Sony disc player, with a smaller one from a VPI Scout turntable. Examine the floor before the catalogue, then, but do not take concrete as the end of the question.
 
 ## Rivals, Bought and Built
 
@@ -105,6 +103,10 @@ Anyone who meets an early example today should inspect it as a working object of
 ## Steel Takes Over
 
 Townshend's own history tells what happened next. The Seismic Load Cell range, comprising Pods, Platforms and Podiums, superseded the Sink and replaced its maintenance-prone air bladders. The Load Cell is a high-tensile steel spring in a rubber jacket, with air damping. Air stayed in the design, but the job of holding up the equipment passed to steel.
+
+![A current Townshend Seismic Platform: a thin black star-shaped plate with a spring pod at each corner](../../assets/photos/cut-townshend-seismic-platform.webp)
+
+*What replaced the bladder: the current Seismic Platform, with a sprung pod at each corner. Photo: trackingangle.com.*
 
 The name outlived the mechanism that first gave it meaning. A later Sink built on Seismic Pods measured 43 by 30 cm, almost exactly the footprint of the old 1-3D, with no bladder inside. One owner who had lived with an original 2D, an inflatable 3D and the Pod-based version rated the last of them the best of the three.
 

@@ -10,24 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Guru Q10"
 dek: "A small box that asks to be pushed toward the wall and repays it in bass."
-summary: "The most important partner for this loudspeaker has no power supply and no badge, and you almost certainly own one already. It is the wall at the back of your room."
+summary: "A Swedish speaker with a four-inch driver that wants to stand less than 5 cm from the wall and claims 30 Hz there. Reviewers praise its scale; owners add warnings about volume and early versions."
 date: "2026-10-08"
 updated: "2026-12-23"
 readMinutes: 10
-price: "about £1,600 / pair, launch"
+price: "$2,160 / pair, converted from euros, 2025"
+priceUsd: 2160
 type: "Bookshelf Speaker"
-pros: ["Scale and composure from a small cabinet", "Works near a wall, where others cannot"]
-cons: ["First version takes less power than the second", "One owner's pair had to go back for repair"]
+pros: ["Large scale and low bass from a 232 mm high cabinet", "Made to stand close to a wall", "Wide listening area, sitting or standing"]
+cons: ["Bass detail and midrange body questioned by Alpha Audio", "Early versions can be overdriven, and the warning light is gone", "A buyer who shops for treble detail should compare first"]
 pull: "A small cone cannot move much air by being large, so it must do so by travelling further."
-sources: [{"label": "Naim Audio Community: guru tie up with project confirmed and positive review of guru 8 on the ear", "url": "https://community.naimaudio.com/t/guru-tie-up-with-project-confirmed-and-positive-review-of-guru-8-on-the-ear/42323/22"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/most-beautiful-speakers-in-the-world.17178/page-256#post-2247356"}, {"label": "Naim Audio Community: guru q10 or qm10", "url": "https://community.naimaudio.com/t/guru-q10-or-qm10/45187/4"}, {"label": "Naim Audio Community: guru q10 or qm10", "url": "https://community.naimaudio.com/t/guru-q10-or-qm10/45187/6"}, {"label": "freakuence.nl", "url": "https://freakuence.nl/en/product/guru-q10-3/"}, {"label": "audionation.ca: guru q10 monitor speaker", "url": "https://audionation.ca/products/guru-q10-monitor-speaker?variant=47668436795569"}]
-image: {"src": "../../assets/photos/fade-guru-q10-1.webp", "alt": "Wider than tall: the Q10 in a pale blue-grey matte cabinet with a white baffle, dome tweeter above woofer and slot port below", "fit": "cover", "tone": "graphite", "credit": "guruaudio.com"}
-thumb: {"src": "../../assets/photos/fade-guru-q10-1.webp", "alt": "Wider than tall: the Q10 in a pale blue-grey matte cabinet with a white baffle, dome tweeter above woofer and slot port below", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Alpha Audio (Netherlands): Guru Q10 review by Jaap Veenstra, October 2020", "url": "https://alpha-audio.net/review/review-guru-q10-monitor-loudspeaker/"}, {"label": "Stereophile: Guru at High End Munich 2025, with prices", "url": "https://www.stereophile.com/content/guru-speakers-promise-swede-sound"}, {"label": "Stone Audio (UK): Q10 specifications and price", "url": "https://www.stoneaudio.co.uk/products/guru-q10"}, {"label": "Freakuence (Netherlands): Guru Q10", "url": "https://freakuence.nl/en/product/guru-q10-3/"}, {"label": "Audio Nation (Canada): Guru Q10", "url": "https://audionation.ca/products/guru-q10-monitor-speaker"}, {"label": "Naim Audio Community: Q10 or QM10", "url": "https://community.naimaudio.com/t/guru-q10-or-qm10/45187"}, {"label": "Naim Audio Community: Guru 8 and the Pro-Ject tie-up", "url": "https://community.naimaudio.com/t/guru-tie-up-with-project-confirmed-and-positive-review-of-guru-8-on-the-ear/42323/22"}, {"label": "Audio Science Review: a thread on speaker design", "url": "https://www.audiosciencereview.com/forum/index.php?threads/most-beautiful-speakers-in-the-world.17178/page-256"}]
+image: {"src": "../../assets/photos/cut-guru-q10-grey.webp", "alt": "The Q10 in blue-grey with a white driver surround, dome tweeter above woofer and slot port below", "fit": "contain", "tone": "studio", "credit": "Guru Audio"}
+thumb: {"src": "../../assets/photos/cut-guru-q10-grey.webp", "alt": "The Q10 in blue-grey with a white driver surround, dome tweeter above woofer and slot port below", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 The most important partner for this loudspeaker has no power supply and no badge, and you almost certainly own one already. It is the wall at the back of your room. Guru's placement guide asks for the Q10 to stand less than 5 cm from it, because Ingvar Öhman, the company's co-founder and a researcher in psychoacoustics, designed the speaker for furnished rooms of the sort people inhabit rather than for the anechoic chamber, and counted the surface behind it as part of the response.
 
-The wall is being asked to underwrite something. The bass and midrange driver is 102 mm across, or four inches. The cabinet stands 232 mm high. The quoted response reaches down to 30 Hz, which is a large promise from a small box. The box has help.
+The wall is being asked to underwrite something. The bass and midrange driver is 102 mm across, or four inches. The cabinet stands 232 mm high. The quoted response reaches down to 30 Hz, which is a large promise from a small box. The box has help. It is meant for the listener who has to put loudspeakers where the furniture allows, and *Stereophile* listed it at $2,160 a pair, converted from euros, at the Munich show in May 2025.
 
 ## The silent partner
 
@@ -51,13 +52,13 @@ The driver that has to carry most of this is Guru's B59mf, a long-stroke unit wi
 
 Above it sits a 20.5 mm soft-dome tweeter. The handover between the two is spread across an unusually wide band, from 2 to 7 kHz, and the point of the arrangement is to keep the vocal range on a single driver. A singer can climb from chest to head voice without being passed from one kind of diaphragm to another halfway through the phrase. The crossover still exists, as crossovers do. It has merely been moved upstairs, out of the way.
 
-This goes some way to explaining what Alpha Audio heard when it described voices locking into place, and praised the sheer scale of the presentation, in a review quoted on a dealer's page. A single source for the voice is a plausible route to a stable vocal image, and wall-assisted bass gives the scale somewhere to stand. The verdict was that this is a remarkable speaker. It was not a verdict without conditions: the same review found a lack of detail in the bass, and a midrange that sometimes wanted a little body, which together made the price seem high. Bass that leans on a port and a boundary may reach low without drawing every line as firmly as the listener would like, and how it fares will depend a good deal on the wall in question.
+This goes some way to explaining what Alpha Audio heard when it described voices locking into place, and praised the sheer scale of the presentation, in a review quoted on a dealer's page. A single source for the voice is a plausible route to a stable vocal image, and wall-assisted bass gives the scale somewhere to stand. The verdict was that this is a remarkable speaker. It was not a verdict without conditions: the same review found a lack of detail in the bass, and a midrange that sometimes wanted a little body, which together made the price, about €2,800 with stands in 2020, seem high. Bass that leans on a port and a boundary may reach low without drawing every line as firmly as the listener would like, and how it fares will depend a good deal on the wall in question.
 
 Others heard the bottom end more warmly. Image hifi rated its depth and definition among the best it had recently encountered for an enclosure of this size. Stereo.de admired the thoughtful design, the timing, the balance and the surprisingly deep bass for a compact. Vumetre wrote of scale, composure, impact and a natural harmony that suited long sessions. These, too, come to us by way of dealers' pages, which are not in the habit of displaying the unkind ones. Still, Alpha Audio's grumbles got through, and there is a pattern in the praise. Scale and low reach recur, and they are the two things a four-inch driver is least expected to provide.
 
-![The Q10 in white matte, photographed at an angle, its port slot running below the woofer](../../assets/photos/fade-guru-q10-2.webp)
+![A white Guru Q10 on a wooden stand, wider than tall, with a slot port below the four-inch driver](../../assets/photos/fade-guru-q10-stand.webp)
 
-*The Q10 in white matte, photographed at an angle, its port slot running below the woofer. Photo: guruaudio.com.*
+*In white, on a wooden stand: broader than it is tall. Photo: alpha-audio.net.*
 
 ## The light that went out
 
@@ -83,9 +84,9 @@ Once the wall has been settled, there remains the matter of electronics. The own
 
 Another owner calls the pairing with a Nait 50 thrilling, and says the speakers gel with the sound of the main room. A Densen loyalist has used both Mk1 and Mk2 with good results, and one Densen system went as far as two pairs, stacked and bi-amped, with reports of incredible scale and dynamics. Doubling the cones is one way to ask less of each. It also rather tests the idea that one bought a compact speaker to save space.
 
-![Raised on a wooden tripod: a white Q10, port slot facing forward. Guru offers matching Standpoint stands in solid oak](../../assets/photos/fade-guru-q10-3.webp)
+![Guru loudspeakers on a white show stand: a grey Q10 at the left on an oak tripod, taller models beside it](../../assets/photos/fade-guru-q10-munich.webp)
 
-*Raised on a wooden tripod: a white Q10, port slot facing forward. Guru offers matching Standpoint stands in solid oak. Photo: alpha-audio.net.*
+*Guru's range at Munich in 2025, with a grey Q10 on its oak tripod at the left. Photo: Ken Micallef, Stereophile.*
 
 Stands are the more modest accessory. Guru's Standpoint Q10 is a solid-oak tripod machined to the speaker's footprint. The speaker itself, relaunched in new colours a few years ago, comes in Ocean Grey, White or Satin Black.
 

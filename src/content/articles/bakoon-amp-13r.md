@@ -10,25 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Bakoon AMP-13R"
 dek: "The part of a mechanical watch that decides whether you catch your train does almost none of the heavy lifting."
-summary: "The part of a mechanical watch that decides whether you catch your train does almost none of the heavy lifting. The mainspring drives the hands; the balance and its hairspring merely govern the rate."
+summary: "Twenty-five watts, no negative feedback and a small computer that does nothing but watch the temperature. The Bakoon AMP-13R was $6,000, and headphone listeners adopted it first."
 date: "2026-10-09"
 updated: "2026-12-23"
 readMinutes: 10
-price: "about $6,000"
+price: "$6,000 / US, 2019, Positive Feedback"
 priceUsd: 6000
 type: "Integrated Amplifier"
-pros: ["Very compact and fast-sounding", "Shows fine detail with headphones as well"]
-cons: ["Modest power narrows the choice of loudspeakers", "A renamed relative costs less"]
+pros: ["Very compact, fast and detailed", "Drives difficult headphones from the same circuit as the speakers", "Runs from relays and a resistor ladder, so volume steps repeat exactly"]
+cons: ["Twenty-five watts narrows the choice of loudspeakers", "Only two RCA inputs, and it runs hot", "Discontinued; its successor costs less"]
 pull: "It weighs 4 kg, or 5 kg in its shipping carton, and occupies slightly less than three litres."
-sources: [{"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/bakoon6/9/"}, {"label": "Positive Feedback: bakoon amp13r integrated amplifier", "url": "https://positive-feedback.com/reviews/hardware-reviews/bakoon-amp13r-integrated-amplifier/"}, {"label": "Positive Feedback: bakoon international amp 13r", "url": "https://positive-feedback.com/reviews/hardware-reviews/bakoon-international-amp-13r/"}, {"label": "Audiogon: bakoon amp 13r integrated headphone amplifier 25wpc winner of the 6moons blue", "url": "https://www.audiogon.com/listings/lis9f7ie-bakoon-amp-13r-integrated-headphone-amplifier-25wpc-winner-of-the-6moons-blue-solid-state"}, {"label": "Head-Fi: bakoon amp 13r", "url": "https://www.head-fi.org/classifieds/bakoon-amp-13r.28313/#hfc-comment-42578"}, {"label": "What's Best Forum: your personal top three speaker amp combos that youve actually heard", "url": "https://www.whatsbestforum.com/threads/your-personal-top-three-speaker-amp-combos-that-youve-actually-heard.29742/page-4"}, {"label": "Audiogon: anyone else attend the california audio show in oakland", "url": "https://forum.audiogon.com/discussions/anyone-else-attend-the-california-audio-show-in-oakland?sort_order=desc"}, {"label": "ifdesign.com: winner ranking", "url": "https://ifdesign.com/ko/winner-ranking/project/bakoon-amp-13r/280656"}, {"label": "TMR Audio: bakoon amp 13r stereo integrated amplifier", "url": "https://tmraudio.com/products/bakoon-amp-13r-stereo-integrated-amplifier"}]
-image: {"src": "../../assets/photos/fade-bakoon-amp-13r-1.webp", "alt": "The front face: a single round knob glowing red, orange scale markings, the Bakoon logo at left and a headphone jack", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-bakoon-amp-13r-1.webp", "alt": "The front face: a single round knob glowing red, orange scale markings, the Bakoon logo at left and a headphone jack", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: AMP-13R review, 2019", "url": "https://positive-feedback.com/reviews/hardware-reviews/bakoon-international-amp-13r/"}, {"label": "Positive Feedback: a second AMP-13R review", "url": "https://positive-feedback.com/reviews/hardware-reviews/bakoon-amp13r-integrated-amplifier/"}, {"label": "6moons: Bakoon AMP-13R", "url": "https://6moons.com/audioreview_articles/bakoon6/9/"}, {"label": "iF Design: AMP-13R award page", "url": "https://ifdesign.com/ko/winner-ranking/project/bakoon-amp-13r/280656"}, {"label": "What's Best Forum: favourite speaker and amplifier pairings", "url": "https://www.whatsbestforum.com/threads/your-personal-top-three-speaker-amp-combos-that-youve-actually-heard.29742/page-4"}, {"label": "Audiogon: the California Audio Show", "url": "https://forum.audiogon.com/discussions/anyone-else-attend-the-california-audio-show-in-oakland"}, {"label": "Head-Fi: used listing", "url": "https://www.head-fi.org/classifieds/bakoon-amp-13r.28313/"}, {"label": "TMR Audio: used listing", "url": "https://tmraudio.com/products/bakoon-amp-13r-stereo-integrated-amplifier"}]
+image: {"src": "../../assets/photos/cut-bakoon-amp-13r-front.webp", "alt": "The Bakoon AMP-13R: a thin black square case on round feet, with a red knob near the centre and orange markings", "fit": "contain", "tone": "studio", "credit": "ifdesign.com"}
+thumb: {"src": "../../assets/photos/cut-bakoon-amp-13r-front.webp", "alt": "The Bakoon AMP-13R: a thin black square case on round feet, with a red knob near the centre and orange markings", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 The part of a mechanical watch that decides whether you catch your train does almost none of the heavy lifting. The mainspring drives the hands; the balance and its hairspring merely govern the rate. Heat is among their oldest enemies, because a warm spring and a cold spring do not behave alike, so the watchmaker builds in compensation. When it works, the owner reads the time and never thinks about temperature.
 
-The Bakoon AMP-13R gives the same job to a circuit called JET Bias. It does not drive the loudspeaker. It watches the amplifier that does, holding bias current where it belongs while the transistors warm and cool, and it follows their temperature in milliseconds. In a chassis 55 mm tall, with heat close to everything, that vigilance is what makes the rest of the design possible.
+The Bakoon AMP-13R gives the same job to a circuit called JET Bias. It does not drive the loudspeaker. It watches the amplifier that does, holding bias current where it belongs while the transistors warm and cool, and it follows their temperature in milliseconds. In a chassis 55 mm tall, with heat close to everything, that vigilance is what makes the rest of the design possible. The amplifier was $6,000 when it appeared in 2019, for people with sensitive loudspeakers, difficult headphones, or both.
 
 ## Bias and Temperature
 
@@ -56,6 +56,10 @@ Bakoon set out to build the slimmest high-end analogue integrated amplifier it c
 
 Space that tight obliges parts to hold two jobs. The transformer, a single Avel Lindberg unit with automatic mains-voltage switching, is integrated into the bottom of the chassis along with the heat sinks, and together they serve as the feet. According to one forum member, the case is CNC-machined, with the transformer and power board in separate compartments. Keeping a mains transformer's field away from small signals is sound practice anywhere, and more pressing when the neighbours are this close.
 
+![The amplifier turned over: four finned heat sinks and one larger round transformer housing on its base](../../assets/photos/fade-bakoon-amp-13r-feet.webp)
+
+*Turned over, the amplifier shows its feet: finned heat sinks, and the transformer in its round housing. Photo: Positive Feedback.*
+
 On the front there is one knob, finished in Urushi lacquer by master craftsmen in Fukushima. It handles power, input selection and gain, and a remote control is supplied for those who prefer the sofa.
 
 Turn the knob and no potentiometer wiper drags along a track. A microprocessor switches a resistor ladder through relays in 50 steps, varying the gain of the amplifier itself and sparing the signal a separate, lossy preamplifier stage. The ladder is also repeatable: return to a given step and you return to the same resistors, which makes it easy to restore a favourite level for a favourite record.
@@ -76,9 +80,9 @@ The 8 Ω figure deserves more thought. Twenty-five watts is about 14 dB above on
 
 Impedance often doesn't. One forum member cautions that the current-drive design may not suit speakers that dip below 4 Ω or present highly reactive loads. He recommends sensitivity of 90 dB or more and an impedance curve that stays flat above 4 Ω. Before falling for the lacquer, look up the curve.
 
-![Rear panel with gold binding posts, RCA inputs and IEC mains inlet, orange warning labels, and ribbed heat sinks at the side](../../assets/photos/fade-bakoon-amp-13r-2.webp)
+![The rear edge and underside: gold terminals in a row, orange lettering and ribbed round feet](../../assets/photos/fade-bakoon-amp-13r-connections.webp)
 
-*Rear panel with gold binding posts, RCA inputs and IEC mains inlet, orange warning labels, and ribbed heat sinks at the side. Photo: ifdesign.com.*
+*The terminals, and the orange lettering printed along the base. Photo: Positive Feedback.*
 
 The speaker most often mentioned beside it is the Soundkaos VOX 3f. One reviewer called the match great, and an owner says it is supposed to be among the best available to that speaker. There may be a simple reason: Soundkaos's designer reportedly voiced speakers with this amplifier. If so, the partnership was settled at the workbench long before it reached anyone's living room.
 
@@ -96,9 +100,9 @@ The harder limit is scale. One reviewer judged that orchestral music would find 
 
 The quarter-inch jack on the front panel is driven by the same circuit as the loudspeaker terminals. Plenty of integrated amplifiers treat headphones as an afterthought. Here they get the main event.
 
-![The compact black case with its red knob at front left, orange input and level lettering, front headphone jack and ribbed side panel](../../assets/photos/fade-bakoon-amp-13r-3.webp)
+![The front panel in the dark with its knob glowing red](../../assets/photos/fade-bakoon-amp-13r-lit.webp)
 
-*The compact black case with its red knob at front left, orange input and level lettering, front headphone jack and ribbed side panel. Photo: ifdesign.com.*
+*The knob lit, with the headphone socket at the far right. Photo: Positive Feedback.*
 
 This has given the AMP-13R something of a second career, thanks largely to the HiFiMan Susvara. That headphone is notoriously hard to drive, and the pairing is so widely praised that one owner calls the Bakoon "the Susvara amp." Bakoon's published ratings do not include headphone output power, so anyone with a similarly stubborn model should try the two together before paying.
 

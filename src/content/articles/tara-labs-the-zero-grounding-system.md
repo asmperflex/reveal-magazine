@@ -10,17 +10,19 @@ tier: "high"
 category: "cables"
 product: "Tara Labs The Zero Grounding System"
 dek: "A box that carries no music at all, and asks to be judged by what fails to happen."
-summary: "A cable shield is very good at catching interference and has no idea what to do with it afterwards. In most systems the answer is an awkward one: whatever the shield collects is sent to ground through the same equipment it was put there to protect."
+summary: "The black box that comes with TARA Labs' dearest interconnects. The music never passes through it; its job is to give the noise caught by a cable's shield somewhere other than your amplifier to go."
 date: "2026-10-16"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$14,900 / pair of The Zero interconnects, station included, US, Stereophile, 2006"
+priceUsd: 14900
 type: "Grounding System"
-pros: ["Gives interference a way out of the signal path", "One user credits it with a lower noise floor"]
-cons: ["One more box on the shelf", "The benefit is hard to verify by eye"]
+pros: ["Gives interference a way out of the signal path", "A Positive Feedback reviewer heard its effect by unplugging it", "Lead fits almost any component with a ground post"]
+cons: ["Of use only with TARA Labs' floating-shield interconnects", "One more box and several more wires behind the rack", "The maker publishes no noise measurement"]
 pull: "If it lowers noise, the evidence should turn up in the quiet places."
-sources: [{"label": "taralabs.com: Positive Feedback The 0", "url": "http://www.taralabs.com/images/PDFreviews/Positive_Feedback_The_0.8.pdf"}, {"label": "test.taralabs.com: Positive Feedback Zero Evolution", "url": "https://test.taralabs.com/images/PDFreviews/Positive_Feedback_Zero_Evolution.pdf"}, {"label": "Audiogon: taralabs cables", "url": "https://forum.audiogon.com/discussions/taralabs-cables?page=21"}, {"label": "What's Best Forum: full loom of tara", "url": "https://www.whatsbestforum.com/threads/full-loom-of-tara.32534/#post-707109"}, {"label": "What's Best Forum: siltech triple crown", "url": "https://www.whatsbestforum.com/threads/siltech-triple-crown.15534/#post-282573"}, {"label": "Audiogon: ground box what s in them", "url": "https://forum.audiogon.com/discussions/ground-box-what-s-in-them/post?postid=108475"}, {"label": "usaudiomart.com: tara labs zero175m xlr", "url": "https://www.usaudiomart.com/details/650316508-tara-labs-zero175m-xlr/?utm_source=featured_ad&utm_medium=web&utm_content=category&utm_campaign=category-featured-ad-click&utm_term=650316508"}, {"label": "ag-forum.herokuapp.com: taralabs cables", "url": "https://ag-forum.herokuapp.com/discussions/taralabs-cables?page=37"}]
-image: {"src": "../../assets/photos/fade-tara-labs-the-zero-grounding-system-1.webp", "alt": "From the wider TARA Labs range, not the Zero Grounding System itself", "fit": "cover", "tone": "graphite", "credit": "Tara Labs"}
-thumb: {"src": "../../assets/photos/fade-tara-labs-the-zero-grounding-system-1.webp", "alt": "From the wider TARA Labs range, not the Zero Grounding System itself", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: The Zero interconnect review (2006)", "url": "https://www.stereophile.com/content/tara-labs-zero-interconnect-page-2"}, {"label": "Stereophile: The Zero, specifications and price", "url": "https://www.stereophile.com/content/tara-labs-zero-interconnect-specifications"}, {"label": "Positive Feedback: The Zero Evolution with HFX (2015)", "url": "https://positive-feedback.com/reviews/hardware-reviews/tara-labs-the-zero-evolution-interconnect-with-hfx/"}, {"label": "Positive Feedback: The 0.8 (PDF)", "url": "http://www.taralabs.com/images/PDFreviews/Positive_Feedback_The_0.8.pdf"}, {"label": "TARA Labs: HFX Ground Station", "url": "https://www.taralabs.com/hfx"}, {"label": "Audiogon: TARA Labs cables thread", "url": "https://forum.audiogon.com/discussions/taralabs-cables?page=21"}, {"label": "What's Best Forum: full loom of TARA", "url": "https://www.whatsbestforum.com/threads/full-loom-of-tara.32534/#post-707109"}, {"label": "Audiogon: what is inside a ground box?", "url": "https://forum.audiogon.com/discussions/ground-box-what-s-in-them"}, {"label": "US Audio Mart: listing for a Zero XLR pair", "url": "https://www.usaudiomart.com/details/650316508-tara-labs-zero175m-xlr/"}]
+image: {"src": "../../assets/photos/fade-tara-labs-hfx-box.webp", "alt": "The TARA Labs HFX Floating Ground Station, a flat black box with yellow-sleeved leads plugged into its end", "fit": "cover", "tone": "graphite", "credit": "Positive Feedback"}
+thumb: {"src": "../../assets/photos/fade-tara-labs-hfx-box.webp", "alt": "The TARA Labs HFX Floating Ground Station, a flat black box with yellow-sleeved leads plugged into its end", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -28,7 +30,7 @@ A cable shield is very good at catching interference and has no idea what to do 
 
 TARA Labs proposes a different address. The Zero Ground Station, also designated HFX, is an outboard box that sits near the preamplifier and takes charge of what the shield has gathered. Inside is a patented compound called Ceralex, a combination of ceramic materials and metallic compounds, whose job is to absorb the radio-frequency and electromagnetic interference riding on a cable's ground wire. The box does not amplify, filter or shape the music, because the music never goes through it.
 
-That makes it an odd thing to want. Most purchases in this hobby announce themselves. This one asks to be judged by what fails to happen.
+That makes it an odd thing to want, and it is not sold as a thing to want by itself. A station comes with every pair of The Zero, the interconnect that *Stereophile* listed at $14,900 a pair in 2006, so its natural owner is someone who has already spent heavily on cable. Most purchases in this hobby announce themselves. This one asks to be judged by what fails to happen.
 
 ## A Shield That Touches Nothing
 
@@ -49,6 +51,10 @@ All this explains why the station is no universal accessory. It is one part of a
 ## One Wire to the Quietest Place
 
 From the Ground Station, a single lead travels onward. It connects to a ground post on a preamplifier, or on another component that sits at a lower electrical potential. This is the step that completes the arrangement, and the one most easily hurried.
+
+![The end of the HFX box, with yellow-sleeved leads in sockets marked left, right and external ground, beside a Zero Evolution cable](../../assets/photos/fade-tara-labs-hfx-leads.webp)
+
+*Left, right and external ground: the shield leads go in at the sides, and the middle one leads to the ground post. Photo: Positive Feedback.*
 
 Electrical potential can be pictured rather like the height of a floor. Water spilled in a kitchen finds the low corner without being told. Unwanted current likewise moves according to differences in potential, and the lead offers it a settled, lower point at which to finish its journey. The analogy is homely and imperfect, but it captures why the choice of component matters. A ground post is a destination, and a destination has to be somewhere the traveller will actually go.
 
@@ -80,11 +86,17 @@ There is also an EVO grounding station, and one user who has compared the two de
 
 The reasoning is plausible. If the compound is what absorbs interference, a larger quantity of it might be expected to do more of that work, and a connection for grounding components extends the star beyond the cable alone. Plausible is still a different thing from measured, and the noise in any one home depends on its wiring, its equipment and its neighbours. The report is best received as a friend's remark over coffee: useful, specific and worth checking for oneself.
 
+A professional listener came upon the effect by accident. In 2015 a *Positive Feedback* reviewer had an HFX wired to the system while the Zero Evolution cable it came with, then $18,000 a metre, lay to one side still running in. The music sounded unusually good. He unplugged the station and the improvement went with it. Later he heard a faint electronic hash on transients, traced it to a halogen lamp, and cleared it by joining the station's ground lead to the chassis of his DAC. It is still one man's house, but at least the culprit had a name.
+
 It does help with a shopping distinction. "Grounding station" is a label that covers more than one object in this family, and a seller's short listing may not say which is on offer. A buyer would do well to confirm the model by name, ask for photographs, and establish that the pigtails, their mating parts and the lead to the component are present and suit the cables at home. A box that arrives without the means of connecting it is a handsome puzzle and little else.
 
 Ask about the small fittings as well. One owner found that a micro rotational adjustment hex screw was missing from a used unit. Performance was not affected, but tiny parts have a way of wandering off during moves and resales, and the question costs nothing.
 
-One larger gap deserves a buyer's attention. TARA Labs' description offers no before-and-after noise measurement, the one figure that would speak directly to this product's purpose. Until such a number appears, the case rests on the logic of the design and the ears of those who use it, which makes a home trial, or at least a generous return period, more valuable here than it would be with an amplifier whose output can be read off a page.
+One larger gap deserves a buyer's attention. TARA Labs' description offers no before-and-after noise measurement, the one figure that would speak directly to this product's purpose. Until such a number appears, the case rests on the logic of the design and on reports like that one, which makes a home trial, or at least a generous return period, more valuable here than it would be with an amplifier whose output can be read off a page.
+
+![A pair of TARA Labs Zero Evolution XLR interconnects with the black HFX box and its coil of ground leads](../../assets/photos/melt-tara-labs-zero-evolution-hfx.webp)
+
+*The complete kit: a pair of Zero Evolution interconnects, the HFX and the leads that join them. Photo: Positive Feedback.*
 
 ## A Promise With Two Edges
 

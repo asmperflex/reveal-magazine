@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Earthworks SR25"
 dek: "A cardioid microphone judged by what it lets in from behind."
-summary: "The most revealing sound an SR25 will ever receive is one nobody wants: a wedge monitor, a back wall, the crash cymbal that belongs to another microphone. It arrives from behind and meets the housing first."
+summary: "A drum microphone from Earthworks, about $620 to $650 each in its second generation. Engineers praise the clean spill and full snare; the maker's own figures do not always agree with one another."
 date: "2026-10-16"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$619–654 / each, SR25 Gen 2, US dealers, 2026"
+priceUsd: 619
 type: "Microphone"
-pros: ["Clean pattern with quieter bleed", "Useful on ringing metal percussion"]
-cons: ["Thin from a distance", "Can feed back at the very top in live use"]
+pros: ["Full snare tone from overhead height, reported by Tape Op", "Quieter, better-sounding bleed on a loud stage", "Gen 2 compared with the Schoeps MK41 for off-axis behaviour"]
+cons: ["22 dBA self-noise in the original: not for quiet acoustic sources", "Lifted treble in Gen 2 fed back at 12 kHz in live use", "No pad, no low-cut, and a fragile capsule tip"]
 pull: "The second is a low end that depends on distance: generous up close, thin from an overhead stand."
-sources: [{"label": "earthworksaudio.com: Earthworks Audio SR25mp User Guide 2022", "url": "https://earthworksaudio.com/wp-content/uploads/2022/03/Earthworks-Audio-SR25mp-User-Guide-2022.pdf"}, {"label": "earthworksaudio.com: modern drummer dk25 and dfk1 review", "url": "https://earthworksaudio.com/wp-content/uploads/2012/07/modern-drummer-dk25-and-dfk1-review.pdf"}, {"label": "earthworks.ru", "url": "http://earthworks.ru/sr25.html"}, {"label": "thomann.de: earthworks audio sr 25 gen2", "url": "https://www.thomann.de/ie/earthworks_audio_sr_25_gen2.htm"}, {"label": "recordinghacks.com", "url": "https://recordinghacks.com/microphones/Earthworks/SR25"}, {"label": "sweetwater.com: SR25mpG2 earthworks sr25 gen 2 small diaphragm condenser cymbal microphone", "url": "https://www.sweetwater.com/used/guide/SR25mpG2--earthworks-sr25-gen-2-small-diaphragm-condenser-cymbal-microphone-matched-pair"}, {"label": "markertek.com", "url": "https://www.markertek.com/Attachments/Specifications/EarthworksINC/DK25!R-Specifications.pdf"}, {"label": "djcity.com.au: earthworks sr25 gen2 small diaphragm instrument microphone matched pair", "url": "https://djcity.com.au/product/earthworks-sr25-gen2-small-diaphragm-instrument-microphone-matched-pair/"}]
-image: {"src": "../../assets/photos/fade-earthworks-sr25-1.webp", "alt": "A later version of the SR25, fitted with its black foam windscreen: brushed silver body, black label band, and not a switch in sight", "fit": "cover", "tone": "graphite", "credit": "frontendaudio.com"}
-thumb: {"src": "../../assets/photos/fade-earthworks-sr25-1.webp", "alt": "A later version of the SR25, fitted with its black foam windscreen: brushed silver body, black label band, and not a switch in sight", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Earthworks: SR25 user guide (2022, PDF)", "url": "https://earthworksaudio.com/wp-content/uploads/2022/03/Earthworks-Audio-SR25mp-User-Guide-2022.pdf"}, {"label": "Modern Drummer: DK25 and DFK1 review (PDF)", "url": "https://earthworksaudio.com/wp-content/uploads/2012/07/modern-drummer-dk25-and-dfk1-review.pdf"}, {"label": "Earthworks (Russia): SR25 page", "url": "http://earthworks.ru/sr25.html"}, {"label": "Thomann: SR25 Gen 2, with buyers' reviews", "url": "https://www.thomann.de/ie/earthworks_audio_sr_25_gen2.htm"}, {"label": "RecordingHacks: SR25 profile", "url": "https://recordinghacks.com/microphones/Earthworks/SR25"}, {"label": "Sweetwater: SR25 Gen 2 pair, with buyers' reviews", "url": "https://www.sweetwater.com/used/guide/SR25mpG2--earthworks-sr25-gen-2-small-diaphragm-condenser-cymbal-microphone-matched-pair"}, {"label": "Markertek: DK25/R specifications (PDF)", "url": "https://www.markertek.com/Attachments/Specifications/EarthworksINC/DK25!R-Specifications.pdf"}, {"label": "Vintage King: SR25 Gen 2 price", "url": "https://vintageking.com/products/earthworks-sr25-gen-2-cardioid-condenser-microphone"}, {"label": "DJ City (Australia): SR25 Gen 2 pair", "url": "https://djcity.com.au/product/earthworks-sr25-gen2-small-diaphragm-instrument-microphone-matched-pair/"}]
+image: {"src": "../../assets/photos/cut-earthworks-sr25-original-pair.webp", "alt": "Two original Earthworks SR25 microphones with long tapered bodies, in black stand clips", "fit": "contain", "tone": "studio", "credit": "drumcenternh.com"}
+thumb: {"src": "../../assets/photos/cut-earthworks-sr25-original-pair.webp", "alt": "Two original Earthworks SR25 microphones with long tapered bodies, in black stand clips", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
 The most revealing sound an SR25 will ever receive is one nobody wants: a wedge monitor, a back wall, the crash cymbal that belongs to another microphone. It arrives from behind and meets the housing first. There, a conical taper narrowing behind the capsule is meant to duct the wave into the capsule's rear ports, where it can be turned against itself, while reflections that might wander back towards the front are guided away. The intruder is reduced, not erased. What matters is how much of it is left, and at which frequencies.
 
-A sound from the front has a plainer route. In the original microphone it reaches a 9mm prepolarised electret capsule with a cardioid pattern, coupled directly to its own wideband preamplifier, a transformerless circuit with a low output impedance. The signal leaves by a three-pin XLR. None of this strains belief. The harder proposition is that the back of the pattern behaves as evenly as the front, so that spill arrives quieter but with its tonal proportions largely intact. Most cardioids reject treble well and bass poorly, and a drawing of a tapered tube does not prove this one different.
+A sound from the front has a plainer route. In the original microphone it reaches a 9mm prepolarised electret capsule with a cardioid pattern, coupled directly to its own wideband preamplifier, a transformerless circuit with a low output impedance. The signal leaves by a three-pin XLR. None of this strains belief. The harder proposition is that the back of the pattern behaves as evenly as the front, so that spill arrives quieter but with its tonal proportions largely intact. The question is worth asking of a microphone that now costs $619 to $654 and is meant for drummers, small studios and the engineers who record them. Most cardioids reject treble well and bass poorly, and a drawing of a tapered tube does not prove this one different.
 
 ## The Claim on File
 
@@ -60,13 +62,13 @@ Two other Sweetwater owners widen the picture. One combines SR25 overheads with 
 
 On the overhead question, then, a concession. The low end appears to survive distance, and several accounts point the same way. Even rejection from the rear has been suggested, not shown.
 
-![A pair of the later-version SR25 with tripod boom stands and XLR cables, the raw materials of an overhead array](../../assets/photos/fade-earthworks-sr25-2.webp)
+![An SR25 of the second generation with its black foam windscreen fitted over a straight silver body](../../assets/photos/cut-earthworks-sr25-gen2-windscreen.webp)
 
-*A pair of the later-version SR25 with tripod boom stands and XLR cables, the raw materials of an overhead array. Photo: sweetwater.com.*
+*The second generation wearing its foam windscreen, which one owner found only just adequate. The tapered neck of the original is gone. Photo: frontendaudio.com.*
 
 ## The Second Generation Cross-Examined
 
-In September 2024 the name returned on a revised microphone, aimed at hi-hat, cymbals and the live stage. Its pattern is supercardioid. The Class-A electronics have been hardened, with protection against accidental hot-swapping, and they draw 6 mA where the original took 10. Sensitivity rises to 15.8 mV/Pa, about 4 dB more output for the same pressure. Listed self-noise is 20 dBA, minimum load 1,000 ohms, and there is a new rim mounting system.
+In September 2024 the name returned on a revised microphone, aimed at hi-hat, cymbals and the live stage. American dealers list it at $619 to $654 each. Its pattern is supercardioid. The Class-A electronics have been hardened, with protection against accidental hot-swapping, and they draw 6 mA where the original took 10. Sensitivity rises to 15.8 mV/Pa, about 4 dB more output for the same pressure. Listed self-noise is 20 dBA, minimum load 1,000 ohms, and there is a new rim mounting system.
 
 The paperwork has not become tidier. Several retailers give a shorter, lighter body, about 105 by 22 mm and 0.10 kg, while Thomann lists the old 165 mm and 160 g. Maximum SPL appears as 148 dB peak in some places and 145 at Thomann. Anyone planning a tight fit between hi-hat and rack tom should settle the length before ordering.
 
@@ -83,10 +85,6 @@ The owner with the Schoeps yardstick found the choice between the SR25 and Sennh
 Other users reach for other benchmarks. A Sweetwater reviewer with a Gen 2 matched pair called them a "poor man's 4011", finding them hard to distinguish on acoustic guitar from DPA 4011s costing nearly four times as much. Another Sweetwater reviewer liked a pair at least as much as KM 184s for drum overheads. These are individual judgements on particular sources, admissible as preference and no substitute for measurement.
 
 A second concession, then. The later microphone's directionality has a credible advocate. Its tonal balance has a credible objector, who is the same person.
-
-![Two nickel-silver SR25s in black swivel clips, the black perforated sections of their bodies on view for inspection](../../assets/photos/fade-earthworks-sr25-3.webp)
-
-*Two nickel-silver SR25s in black swivel clips, the black perforated sections of their bodies on view for inspection. Photo: drumcenternh.com.*
 
 ## What Remains Unproven
 

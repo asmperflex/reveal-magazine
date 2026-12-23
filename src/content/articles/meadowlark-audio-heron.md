@@ -10,25 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Meadowlark Audio Heron"
 dek: "A sloping baffle keeps the drivers in step. Three pairs of terminals leave the balance to the owner."
-summary: "A view camera lets you tilt its front standard, angling the lens until the things you care about are sharp together. Meadowlark Audio tilted the front of the Heron for a related reason."
+summary: "Pat McGinty leaned the front of this speaker back so that four drivers would speak at once, then gave owners three bass settings called lean, normal and fat. About $5,500 to $6,000 a pair when new."
 date: "2026-10-15"
 updated: "2026-12-23"
 readMinutes: 8
-price: "about $5,500–6,000 / pair"
+price: "about $5,500–6,000 / pair, US, Heron i when new"
 priceUsd: 5500
 type: "Floorstanding Speaker"
-pros: ["Time-aligned by a sloping baffle", "Warm and easy to enjoy"]
-cons: ["Three tonal settings are two too many for a purist", "The lean suits some rooms and not others"]
+pros: ["Time-aligned by a sloping baffle and gentle crossovers", "Three bass settings to suit three kinds of room", "Fine imaging and deep bass even at low levels, says an owner"]
+cons: ["Warm enough that one auditioner thought it a matter of taste", "No factory behind it since Meadowlark closed", "Shows up weak sources and amplifiers"]
 pull: "There is no rotary control to grow noisy and no menu."
-sources: [{"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/earwax/0402/index.html"}, {"label": "Stereophile", "url": "https://www.stereophile.com/comment/311676#comment-311676"}, {"label": "Stereo Times: a visit to meadowlark audio", "url": "https://stereotimes.com/post/a-visit-to-meadowlark-audio/"}, {"label": "Audiogon: meadowlark audio heron floor standing speakers full range", "url": "https://www.audiogon.com/listings/lisb3i6b-meadowlark-audio-heron-floor-standing-speakers-full-range"}, {"label": "Hifisentralen (Norway): meadowlark audio gjenoppsttt", "url": "https://www.hifisentralen.no/forumet/threads/meadowlark-audio-gjenoppst%C3%A5tt.99273/#post-3112736"}, {"label": "Audiogon: meadowlark heron i compared to revel f 50 or f 30", "url": "https://forum.audiogon.com/discussions/meadowlark-heron-i-compared-to-revel-f-50-or-f-30"}, {"label": "diyAudio: fs meadowlark blue heron original pair maple finish very nice", "url": "https://www.diyaudio.com/community/threads/fs-meadowlark-blue-heron-original-pair-maple-finish-very-nice.134378/"}, {"label": "liveauctioneers.com: 2 heron i floor standing speakers by meadowlark audio", "url": "https://www.liveauctioneers.com/item/128165819_2-heron-i-floor-standing-speakers-by-meadowlark-audio"}, {"label": "patmcginty.com", "url": "https://www.patmcginty.com/bh2.htm"}]
-image: {"src": "../../assets/photos/fade-meadowlark-audio-heron-1.webp", "alt": "Later version of the Heron: tweeter, midrange and both woofers on a black baffle, with a pale wood flank for company", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-meadowlark-audio-heron-1.webp", "alt": "Later version of the Heron: tweeter, midrange and both woofers on a black baffle, with a pale wood flank for company", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: a visit to Meadowlark, part two (2002)", "url": "https://enjoythemusic.com/magazine/earwax/0402/index.html"}, {"label": "Enjoy the Music: Blue Heron review (2002)", "url": "https://www.enjoythemusic.com/magazine/equipment/0402/meadowlarkheron.htm"}, {"label": "Stereophile: reader's comment on Meadowlark", "url": "https://www.stereophile.com/comment/311676#comment-311676"}, {"label": "Stereo Times: a visit to Meadowlark Audio", "url": "https://stereotimes.com/post/a-visit-to-meadowlark-audio/"}, {"label": "Audiogon: Heron i compared with Revel F-50 and F-30", "url": "https://forum.audiogon.com/discussions/meadowlark-heron-i-compared-to-revel-f-50-or-f-30"}, {"label": "Audiogon: listing for a Heron pair", "url": "https://www.audiogon.com/listings/lisb3i6b-meadowlark-audio-heron-floor-standing-speakers-full-range"}, {"label": "Hifisentralen (Norway): Meadowlark thread", "url": "https://www.hifisentralen.no/forumet/threads/meadowlark-audio-gjenoppst%C3%A5tt.99273/#post-3112736"}, {"label": "diyAudio: Blue Heron pair for sale", "url": "https://www.diyaudio.com/community/threads/fs-meadowlark-blue-heron-original-pair-maple-finish-very-nice.134378/"}, {"label": "LiveAuctioneers: a pair of Heron i", "url": "https://www.liveauctioneers.com/item/128165819_2-heron-i-floor-standing-speakers-by-meadowlark-audio"}, {"label": "Pat McGinty: Blue Heron 2", "url": "https://www.patmcginty.com/bh2.htm"}]
+image: {"src": "../../assets/photos/cut-meadowlark-heron-pair.webp", "alt": "A pair of Meadowlark Herons in pale wood with sloping black baffles, each with a tweeter, a midrange and two woofers", "fit": "contain", "tone": "studio", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/cut-meadowlark-heron-pair.webp", "alt": "A pair of Meadowlark Herons in pale wood with sloping black baffles, each with a tweeter, a midrange and two woofers", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 A view camera lets you tilt its front standard, angling the lens until the things you care about are sharp together. Meadowlark Audio tilted the front of the Heron for a related reason. Three kinds of driver had to arrive at the listener's ear as one.
 
-Pat McGinty, who began Meadowlark in 1995, regarded time coherence as the least a loudspeaker should offer, and thought most of them disregarded it. So the Heron got first-order crossovers, a slanted baffle to bring its drivers into step, and a transmission line for its bass. What came out of the cabinet was meant to keep the shape of the waveform that went in. It is all the more interesting, then, that the improved Heron i arrived with separate binding posts offering lean, normal and fat.
+Pat McGinty, who began Meadowlark in 1995, regarded time coherence as the least a loudspeaker should offer, and thought most of them disregarded it. So the Heron got first-order crossovers, a slanted baffle to bring its drivers into step, and a transmission line for its bass. What came out of the cabinet was meant to keep the shape of the waveform that went in. At roughly $5,500 to $6,000 a pair it was a speaker for people who wanted hand-built cabinets and an argument to go with them. It is all the more interesting, then, that the improved Heron i arrived with separate binding posts offering lean, normal and fat.
 
 ## The Tilt
 
@@ -56,13 +56,13 @@ A purist may raise an eyebrow. If the object is to reproduce the input faithfull
 
 The unkind reading remains available. "Normal" is a modest word for the middle of three truths, and an owner who prefers "fat" is under no obligation to call it accurate.
 
-![Two Herons in two tones of wood, black grilles on, with the speaker wire keeping a low profile at the right-hand base](../../assets/photos/fade-meadowlark-audio-heron-2.webp)
+![Two Meadowlark Herons in warm wood with black grilles covering their sloping fronts](../../assets/photos/melt-meadowlark-heron-grilles.webp)
 
-*Two Herons in two tones of wood, black grilles on, with the speaker wire keeping a low profile at the right-hand base. Photo: invaluable.com.*
+*Grilles on, the slope is easier to see than the drivers. Photo: invaluable.com.*
 
 Amplification offers a happier surprise. A three-way floorstander with a pair of woofers and a transmission line looks like a customer for a large transistor amplifier. Yet one owner of the Hot Rod version, an upgraded Heron, drove his to satisfying volumes with an Audio Note P2, an 18-watt valve design, and judged the speakers very efficient and more in need of refinement than of power. Another found the Hot Rods easy to drive and good with all kinds of music.
 
-Those are owners' impressions, and they concern the Hot Rod specifically. Meadowlark's sensitivity and impedance figures are not available to settle the matter, so a buyer of a standard Heron or Heron i who has an 18-watt amplifier in mind should try the pairing before paying for it.
+Those are owners' impressions, and they concern the Hot Rod specifically. We found no maker's sensitivity or impedance figure for the Heron. The dearer Blue Heron, another three-way with two 7-inch woofers, was given as 90dB and 4 ohms, and its reviewer asked for robust amplification. That is a hint and no more, so a buyer of a standard Heron or Heron i who has an 18-watt amplifier in mind should try the pairing before paying for it.
 
 The advice about refinement travels well even if the wattage does not. A speaker that sets out to preserve the waveform has no particular talent for forgiving what arrives in it.
 
@@ -72,9 +72,9 @@ The workmanship is the easiest part to respect. Cabinets were built by hand and 
 
 The Heron i originally sold for around $5,500 to $6,000 and was praised as strong value for a hand-built speaker with premium parts. The family can confuse a newcomer. There is the original Heron, the improved Heron i, and the Hot Rod upgrade. A seller's description deserves a second reading, and the back panel a photograph.
 
-![A later version of the Heron, seen as a pair with one cabinet turned: four drivers apiece and light wood to the sides](../../assets/photos/fade-meadowlark-audio-heron-3.webp)
+![Close view of a Heron's black baffle: tweeter or midrange at the top and two 7-inch woofers below](../../assets/photos/fade-meadowlark-heron-drivers.webp)
 
-*A later version of the Heron, seen as a pair with one cabinet turned: four drivers apiece and light wood to the sides. Photo: springair.de.*
+*The leaning baffle up close. The two 7-inch woofers together have almost the area of one 10-inch cone. Photo: springair.de.*
 
 Dimensions need the same caution. One owner's listing gives a Heron as 10 inches wide, 11 deep and 40 high. An auction listing gives a Heron i as 10 inches wide, 16 deep and 44.5 high. Sellers do not all measure from the same places, so it would be rash to decide from these two entries exactly how much the cabinet grew. Audiogon's bluebook, meanwhile, puts the Heron at 200 pounds. For one cabinet of either size that looks implausibly heavy, and I would not hire removal men on the strength of it. Take a tape measure to the actual pair and ask the seller to weigh one.
 

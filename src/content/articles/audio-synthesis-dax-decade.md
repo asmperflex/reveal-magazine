@@ -10,42 +10,36 @@ tier: "high"
 category: "digital"
 product: "Audio Synthesis DAX Decade"
 dek: "A converter with its own volume control, preferred to a dCS by one owner and to nothing by another."
-summary: "One owner preferred the Audio Synthesis DAX Decade to the dCS Elgar Plus, and to the newer DAX Discrete as well. Another listener set it against its own predecessor, the DAX-2, and found the Decade noticeably less coherent."
+summary: "A British converter from the 1990s that set out to remove everything it could, first the preamplifier and then its own output stage. Listeners agree on its smooth treble and argue about its drive."
 date: "2026-10-11"
 updated: "2026-12-23"
 readMinutes: 9
 type: "Reference DAC"
-pros: ["Smooth, fluid, refined treble", "Runs straight into a power amplifier"]
-cons: ["A reviewer missed focus and rhythmic drive", "Older units may need factory repair"]
+pros: ["Smooth, fluid and very refined treble", "Built-in digital volume control, so it can feed a power amplifier directly", "Preferred by one owner to the dCS Elgar Plus"]
+cons: ["HiFi Advice missed focus, rhythm and bass articulation", "May pop or lose lock with a poor digital source", "Older units may need factory repair"]
 pull: "The listeners seldom contradict each other about character; smoothness, fluidity and a refined treble turn up repeatedly."
-sources: [{"label": "audiosynthesis.co.uk: transcend desire 0798", "url": "http://www.audiosynthesis.co.uk/reviews/transcend_desire_0798.pdf"}, {"label": "Hi-Fi Advice: audio synthesis dax decade", "url": "https://www.hifi-advice.com/blog/review/digital-reviews/spdif-dac-reviews/audio-synthesis-dax-decade/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/almarg/posts?page=605"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?156-Some-of-Jerry-s-CD-Spinners&s=0edfe9a6b54103b4ec504cccf12354a5&mode=hybrid"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/reverendo/posts?page=6"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?12607-Guys-explain-this-please&s=e65cacf62f4c92a677abd9e78b55efe6&p=239270&mode=threaded#post239270"}, {"label": "audio-forums.com: airport express streaming audibility tests", "url": "https://www.audio-forums.com/threads/airport-express-streaming-audibility-tests.107900/reply?quote=754994"}, {"label": "audio-talk.co.uk", "url": "https://www.audio-talk.co.uk/wd/phpBB3/viewtopic.php?p=15379&sid=144e23689036bffc591ca4a463860be0#p15379"}]
-image: {"src": "../../assets/photos/fade-audio-synthesis-dax-decade-1.webp", "alt": "The DAX Decade from the front: black panel, gold knob, a small blue-grey display, three small buttons at left and cables at the right edge.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-audio-synthesis-dax-decade-1.webp", "alt": "The DAX Decade from the front: black panel, gold knob, a small blue-grey display, three small buttons at left and cables at the right edge.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "HiFi Advice: DAX Decade review, 2011", "url": "https://www.hifi-advice.com/blog/review/digital-reviews/spdif-dac-reviews/audio-synthesis-dax-decade/"}, {"label": "Audio Synthesis: Transcend and Desire review reprint, July 1998 (PDF)", "url": "http://www.audiosynthesis.co.uk/reviews/transcend_desire_0798.pdf"}, {"label": "Audio Forums: Squeezebox and DAX Decade", "url": "https://www.audio-forums.com/threads/sb-and-as-dax-decade.102413/"}, {"label": "Audiogon: owners on the Audio Synthesis DAX", "url": "https://forum.audiogon.com/discussions/audio-synthesis-dax-1994"}, {"label": "The Art of Sound: a collection of CD players", "url": "https://theartofsound.net/forum/showthread.php?156-Some-of-Jerry-s-CD-Spinners"}, {"label": "The Art of Sound: a question about converters", "url": "https://theartofsound.net/forum/showthread.php?12607-Guys-explain-this-please"}, {"label": "Audio Talk (UK): forum thread", "url": "https://www.audio-talk.co.uk/wd/phpBB3/viewtopic.php?p=15379"}]
+image: {"src": "../../assets/photos/fade-audio-synthesis-dax-decade-front.webp", "alt": "The DAX Decade from the front: a slim black case with a grey display and a gold rotary knob", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
+thumb: {"src": "../../assets/photos/fade-audio-synthesis-dax-decade-front.webp", "alt": "The DAX Decade from the front: a slim black case with a grey display and a gold rotary knob", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
 One owner preferred the Audio Synthesis DAX Decade to the dCS Elgar Plus, and to the newer DAX Discrete as well. Another listener set it against its own predecessor, the DAX-2, and found the Decade noticeably less coherent.
 
-A reviewer went further. He heard a sound too smooth and too relaxed, its midrange set slightly back, its transients rounded at the start, its bass short of drive and articulation. Against other high-end converters he also missed focus and rhythmic push. That is a long charge sheet, but a specific one, and specific charges can be tested.
+Christiaan Punter of *HiFi Advice* went further when he reviewed his own upgraded unit in 2011. He heard a sound too smooth and too relaxed, its midrange set slightly back, its transients rounded at the start, its bass short of drive and articulation. Against other high-end converters he also missed focus and rhythmic push. That is a long charge sheet, but a specific one, and specific charges can be tested. He also called it very seductive.
 
-The converter that provoked all this is defined largely by what it leaves out. Its maker removed the preamplifier from the system and then, in one special version, removed the output stage from the converter. Whether the listeners above were hearing the benefit of that subtraction or its cost is the central question about the Decade. It starts with a practical one: what, exactly, is missing?
+The converter that provoked all this is defined largely by what it leaves out. Its maker removed the preamplifier from the system and then, in one special version, removed the output stage from the converter. Whether the listeners above were hearing the benefit of that subtraction or its cost is the central question about the Decade. It starts with a practical one: what, exactly, is missing? The other practical question is the price. We could not find a published original figure for the Decade, and today it is a used purchase for someone who runs a digital source straight into a power amplifier.
 
 ## The Ledger of Disagreement
 
 Before the parts, the split. It is wider than one reviewer against one loyal owner, and counting heads will not settle it.
 
 | For the Decade | Against the Decade |
-
 |---|---|
-
 | Preferred by one owner to the dCS Elgar Plus and the DAX Discrete | Judged less coherent than the DAX-2 |
-
 | A Beresford does not come close, to one listener's ears | Outperformed by a Perpetual Technologies P1-A, P-3A and Monolithic PS combination, to another's |
-
 | Much more fluid and subtle than a PS Audio PWD | Less lively and dynamic than the same PWD |
-
 | Treble more airy and refined than a Wadia 27ix GNSC's | Soundstaging and bass articulation behind that Wadia's |
-
 | Resembles a Marantz CD94MKII, with significantly better resolution | Lacks focus and rhythmic drive, to the reviewer |
 
 The Elgar Plus preference carries a footnote. The same owner ultimately bought a DAX Discrete, with the Black Gate capacitor upgrade. His ears went one way and his wallet the other, which makes him an awkward witness for either side.
@@ -66,9 +60,9 @@ Chief engineer David Heaton's method was subtraction, pursued over time. His aim
 
 <!-- cut -->
 
-![Gold rotary knob at right, purple-tinted display window and two small buttons at left, with cables resting on top of the glossy black case.](../../assets/photos/fade-audio-synthesis-dax-decade-2.webp)
+![The DAX Decade in a dark room with its display glowing violet and a gold knob to the right](../../assets/photos/fade-audio-synthesis-dax-decade-display.webp)
 
-*Gold rotary knob at right, purple-tinted display window and two small buttons at left, with cables resting on top of the glossy black case. Photo: aria-audio.com.*
+*The display lit, in an owner's rack. Photo: aria-audio.com.*
 
 **Third, in the special direct-coupled version, the output stage goes too.** Out come the buffer and the gain and filter stages. The DAC chip drives the matching power amplifier itself, with passive input and bandpass filtering. The intended partner is the Audio Synthesis Desire Decade. At this point the converter has stopped being a component that feeds whatever follows. It is half of a pair.
 
@@ -87,22 +81,17 @@ What might all this do to the sound? Fewer active stages mean fewer places to ad
 The parts and circuits that define the Decade make a short list.
 
 - Two UA D20400A DACs.
-
 - One PMD100 digital filter.
-
 - One CS8412-CP, the receiver for the incoming digital stream.
-
 - N Code, Audio Synthesis's proprietary digital interface, designed to minimise data-induced jitter.
-
 - X-lock, a crystal-lock circuit that locks to the incoming signal with low jitter.
-
 - Black Gate capacitors, offered as a factory upgrade.
 
 The balanced version provides both balanced and unbalanced outputs. It is the one recommended for fully balanced amplifiers such as the Krell FPB series.
 
-![Rear panel: RCA and XLR outputs, coaxial and TOSLINK digital inputs, IEC inlet and rocker switch, with ventilation slots on top.](../../assets/photos/fade-audio-synthesis-dax-decade-3.webp)
+![The rear panel with RCA and XLR outputs, several digital inputs and a mains socket](../../assets/photos/fade-audio-synthesis-dax-decade-back.webp)
 
-*Rear panel: RCA and XLR outputs, coaxial and TOSLINK digital inputs, IEC inlet and rocker switch, with ventilation slots on top. Photo: audiog.com.*
+*The rear panel: balanced and unbalanced outputs on the left, digital inputs in the middle. Photo: audiog.com.*
 
 Jitter claims two of the six lines, and that emphasis fits the rest of the design. A converter stripped of later stages has its character set early, at the interface, the clock, the filter and the DACs. Once a timing error has passed through conversion, an analogue stage cannot put it right.
 

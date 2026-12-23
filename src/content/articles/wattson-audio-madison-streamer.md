@@ -10,18 +10,19 @@ tier: "high"
 category: "digital"
 product: "Wattson Audio Madison Streamer"
 dek: "A small streamer in a solid aluminium billet, with a volume control of distinguished parentage."
-summary: "The Wattson Audio Madison Streamer keeps expensive company. It has been compared favourably with components at four times its price."
+summary: "A Swiss network DAC the size of a paperback, now owned by CH Precision and priced at £4,700. It leaves out USB, Wi-Fi and a display, and spends the money on clocks, a solid metal case and its own digital filter."
 date: "2026-10-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£4,700"
+price: "£4,700 / UK, Hi-Fi News, 2026; $4,995 in the US"
+priceUsd: 4995
 type: "Network Streamer"
-pros: ["Compact, well shielded streamer", "Low distortion and noise on paper"]
-cons: ["Several common features are left out", "Little gain for insensitive, high-impedance headphones"]
+pros: ["\"Clarity I associate with today's most elite DACs\", said Stereophile", "Solid central image and low noise", "Can drive a power amplifier directly"]
+cons: ["No USB, Wi-Fi, HDMI, display or handset", "The gentle filter lets more ultrasonic images through", "Little output for insensitive, high-impedance headphones"]
 pull: "It cannot lower the noise of the analogue circuits that follow; no digital volume control can."
-sources: [{"label": "Hi-Fi News: wattson madison streamer streaming dac", "url": "https://hifinews.com/content/wattson-madison-streamer-streaming-dac"}, {"label": "The Absolute Sound: wattson audio madison le streamer and madison power amplifier", "url": "https://www.theabsolutesound.com/articles/wattson-audio-madison-le-streamer-and-madison-power-amplifier/"}, {"label": "Hi-Fi+: tech talk wattson audio", "url": "https://test.hifiplus.com/articles/tech-talk-wattson-audio/"}, {"label": "Naim Audio Community: which brand ethernet cable do you use", "url": "https://community.naimaudio.com/t/which-brand-ethernet-cable-do-you-use/45461/274"}, {"label": "Head-Fi: new product madison power s", "url": "https://www.head-fi.org/threads/new-product-madison-power-s.978653/#post-18923444"}, {"label": "Naim Audio Community: which brand ethernet cable do you use", "url": "https://community.naimaudio.com/t/which-brand-ethernet-cable-do-you-use/45461/277"}, {"label": "Naim Audio Community: which brand ethernet cable do you use", "url": "https://community.naimaudio.com/t/which-brand-ethernet-cable-do-you-use/45461/278"}, {"label": "wattson.audio", "url": "https://www.wattson.audio/_files/ugd/136635_fdebba66ea5b4e339967a0753f6f0054.pdf"}, {"label": "moon-audio.com: wattson audio madison streamer le", "url": "https://www.moon-audio.com/products/wattson-audio-madison-streamer-le?pr_prod_strat=e5_desc&pr_rec_id=1ffc86329&pr_rec_pid=9844213776698&pr_ref_pid=10066238308666&pr_request_id=af56183f-0943-4037-9331-440697742b6b-1795309677&pr_seq=uniform"}]
-image: {"src": "../../assets/photos/fade-wattson-audio-madison-streamer-1.webp", "alt": "Grey textured face, brown top, a silver knob ringed in black: the Madison Streamer on pale feet, with headphone socket and indicator lamps.", "fit": "cover", "tone": "graphite", "credit": "audioemotion.co.uk"}
-thumb: {"src": "../../assets/photos/fade-wattson-audio-madison-streamer-1.webp", "alt": "Grey textured face, brown top, a silver knob ringed in black: the Madison Streamer on pale feet, with headphone socket and indicator lamps.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi News: Madison Streamer review (2026)", "url": "https://hifinews.com/content/wattson-madison-streamer-streaming-dac"}, {"label": "Stereophile: Madison LE review (2025)", "url": "https://www.stereophile.com/content/wattson-audio-madison-le-da-processor"}, {"label": "Stereophile: Madison LE measurements", "url": "https://www.stereophile.com/content/wattson-audio-madison-le-da-processor-measurements"}, {"label": "The Absolute Sound: Madison LE and Madison amplifier", "url": "https://www.theabsolutesound.com/articles/wattson-audio-madison-le-streamer-and-madison-power-amplifier/"}, {"label": "Hi-Fi+: Wattson Audio tech talk", "url": "https://test.hifiplus.com/articles/tech-talk-wattson-audio/"}, {"label": "Naim Audio Community: Ethernet-only streamers discussed", "url": "https://community.naimaudio.com/t/which-brand-ethernet-cable-do-you-use/45461/274"}, {"label": "Head-Fi: Madison Power S", "url": "https://www.head-fi.org/threads/new-product-madison-power-s.978653/"}, {"label": "Wattson Audio: Madison document (PDF)", "url": "https://www.wattson.audio/_files/ugd/136635_fdebba66ea5b4e339967a0753f6f0054.pdf"}, {"label": "Moon Audio: Madison Streamer LE", "url": "https://www.moon-audio.com/products/wattson-audio-madison-streamer-le"}]
+image: {"src": "../../assets/photos/cut-wattson-madison-front.webp", "alt": "The current Wattson Madison Streamer in light grey, with a headphone socket, four small lamps and a large black-ringed volume knob", "fit": "contain", "tone": "studio", "credit": "Hi-Fi News"}
+thumb: {"src": "../../assets/photos/cut-wattson-madison-front.webp", "alt": "The current Wattson Madison Streamer in light grey, with a headphone socket, four small lamps and a large black-ringed volume knob", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -31,7 +32,7 @@ The comparisons keep arising because the object and its ambitions look mismatche
 
 ## The Inheritance
 
-The family connection is easiest to trace in the volume control. The Madison attenuates in the digital domain at 64-bit precision, using an algorithm developed in-house with CH Precision. It moves in 0.5dB steps, verified to within ±0.1dB, and replaces the LEEDH processing used previously.
+The family connection is easiest to trace in the volume control. The Madison attenuates in the digital domain at 64-bit precision, using an algorithm developed in-house with CH Precision. Its 0.5dB steps are quoted as accurate to within ±0.1dB, and it replaces the LEEDH processing used previously. (On the earlier LE, *Stereophile* measured steps of between 0.6dB and 1dB.)
 
 A half-decibel step is fine enough to settle on a level without hunting between too loud and too polite, and a tolerance of a tenth of a decibel means the steps are the size they claim to be. The long word length keeps the arithmetic of attenuation from discarding low-order information. It cannot lower the noise of the analogue circuits that follow; no digital volume control can. Gain structure still counts.
 
@@ -43,9 +44,9 @@ The chassis is machined from a solid aluminium billet, chosen for mechanical dam
 
 Total harmonic distortion is quoted at 0.001%, and signal-to-noise ratio at better than 120dB, A-weighted. Those figures describe a quiet, low-distortion source without describing how it sounds. For that, the filter is the better place to look.
 
-![A later version of the model, faced in silver-white metal, with a large black-rimmed control at right, a small headphone socket and four status lamps.](../../assets/photos/fade-wattson-audio-madison-streamer-2.webp)
+![The earlier Madison Lounge Edition, with its name in script on a pale metal front](../../assets/photos/cut-wattson-madison-le.webp)
 
-*A later version of the model, faced in silver-white metal, with a large black-rimmed control at right, a small headphone socket and four status lamps. Photo: moon-audio.com.*
+*The earlier Lounge Edition. Its circuits are now standard and the script has gone. Photo: moon-audio.com.*
 
 <!-- cut -->
 
@@ -55,9 +56,13 @@ Every oversampling converter has to calculate values between the recorded sample
 
 Many filters favour the frequency domain: flat to the top of the band, steep beyond it. The price is paid in time. A sharp linear-phase filter rings both before and after a transient. Post-ringing has some cover, since real instruments also continue after they are struck, but pre-ringing has none. Nothing acoustic announces a rimshot before the stick lands.
 
-Wattson's answer is its own upsampling filter, called Spline. It uses cubic-spline interpolation, fitting smooth curves from sample to sample, and is optimised for time-domain accuracy, with pre- and post-ringing minimised. Interpolators of this kind usually give up some steepness and image rejection in exchange. Wattson specifies no frequency response for the Madison, so the size of that exchange cannot be read off a data sheet, but its direction is clear. The rimshot should arrive without a faint precursor, and its decay should owe as little as possible to the filter.
+Wattson's answer is its own upsampling filter, called Spline. It uses cubic-spline interpolation, fitting smooth curves from sample to sample, and is optimised for time-domain accuracy, with pre- and post-ringing minimised. Interpolators of this kind usually give up some steepness and image rejection in exchange. Wattson specifies no frequency response, but *Stereophile* measured the exchange on the LE: one cycle of ringing either side of an impulse, a gentle roll-off at the top of the audio band with CD data, and the ultrasonic image of a 19.1kHz tone only 10dB down. That is what the choice costs, and it is largely above hearing. The rimshot should arrive without a faint precursor, and its decay should owe as little as possible to the filter.
 
 The machinery behind this is divided. A Texas Instruments Sitara processor forms the base of the proprietary streaming engine, while ARM and SHARC DSPs handle the Spline filter. Because Wattson wrote its own filter, it is not confined to the interpolation options built into a DAC chip.
+
+![The red circuit board of the Madison Streamer, with gold output sockets along one edge](../../assets/photos/melt-wattson-madison-board.webp)
+
+*The whole streamer on one red board. Outputs line the top edge; the two halves of the analogue stage mirror each other. Photo: Hi-Fi News.*
 
 Conversion falls to two WM8742 chips, Wolfson parts now under the Cirrus Logic name, one per channel. This dual-mono arrangement reduces the opportunity for one channel to intrude on the other. A fully symmetrical balanced analogue stage follows, delivering 4.0V RMS from the XLR sockets and 2.0V RMS from the RCAs at digital full scale.
 
@@ -65,15 +70,17 @@ What reviewers report is consistent with that layout. The streamer has earned pa
 
 The other telling word is "straight", which one reviewer used with a caution attached: the Madison may need loudspeakers capable of supplying the warmth a listener wants. The designers' stated aim is a neutral, time-coherent sound without digital harshness or coldness, and an analogue feel that carries emotion instead of advertising technique. Both accounts can hold. A source may be free of glare and still decline to thicken a thin recording. Owners who want more body in cellos and baritones should look for it in the loudspeakers, because the streamer will not cover for a lean pair.
 
+Herb Reichert, who reviewed the LE for *Stereophile* in 2025, chose livelier words. He wrote of flow, presence and vibrancy, and of "a clarity I associate with today's most elite DACs", and preferred it to a Denafrips Terminator Plus fed by a Roon Nucleus+.
+
 ## The Short List
 
 The omissions are easily counted: no USB input, no Wi-Fi, no Bluetooth, no HDMI ARC, no display and no physical remote control.
 
 What remains is an RJ45 Ethernet port at 100Mbit/s, a coaxial S/PDIF input and a TOSLink input. Over the network the Madison accepts PCM to 32-bit/384kHz and DSD256; over S/PDIF the ceiling is 24-bit/192kHz. It supports UPnP/DLNA, AirPlay, Tidal Connect and Qobuz Connect, is Roon Ready, and works with Audirvana.
 
-![A later version of the model from behind: DC IN, network, optical and coaxial inputs, then paired XLR and RCA outputs on a silver panel.](../../assets/photos/fade-wattson-audio-madison-streamer-3.webp)
+![The rear of a Madison streamer: power, network, optical and coaxial inputs, then XLR and RCA outputs](../../assets/photos/cut-wattson-madison-rear.webp)
 
-*A later version of the model from behind: DC IN, network, optical and coaxial inputs, then paired XLR and RCA outputs on a silver panel. Photo: absolutehiend.com.*
+*The short list, from behind: one network socket, two digital inputs, two kinds of output. Photo: absolutehiend.com.*
 
 Each absence has a cost, and the owner pays it. A computer cannot feed the Madison by USB. A room without a network cable needs one run to it, or a wireless bridge of the owner's choosing. A television with only HDMI ARC must look elsewhere. Wired connection is consistent with high-end streaming practice, but the Naim shows that leaving Wi-Fi out is a choice and not a law.
 

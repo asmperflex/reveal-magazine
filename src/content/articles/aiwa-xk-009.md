@@ -10,23 +10,24 @@ tier: "high"
 category: "analogue"
 product: "Aiwa XK-009"
 dek: "A flagship cassette deck whose fortunes hang on the condition of a few rubber belts."
-summary: "Four millimetres wide. Four tenths of a millimetre thick."
+summary: "Aiwa's flagship cassette deck cost about 1,990 DM in 1988. Its three heads, dual capstans and 0.018 per cent wow and flutter all depend on two rubber belts being exactly the right size."
 date: "2026-10-12"
 updated: "2026-12-23"
 readMinutes: 9
+price: "1,990 DM / West Germany, 1988, approx."
 type: "Cassette Deck"
-pros: ["Stable, well-made transport", "Three noise reduction systems and off-tape monitoring"]
-cons: ["Fully serviced examples are hard to find", "Belts must be exactly the right size"]
+pros: ["Stable, well-made dual-capstan transport", "Dolby B, Dolby C and dbx, with off-tape monitoring", "Preferred to Nakamichi's CR-5 by one owner of both"]
+cons: ["Fully serviced examples are hard to find", "Belts must be exactly the right size", "Unforgiving of tapes recorded on other machines"]
 pull: "It has no badge and nothing about it to admire."
-sources: [{"label": "catawiki.com: aiwa excelia xk 009", "url": "https://www.catawiki.com/zh-Hans/l/106013094-aiwa-excelia-xk-009?po=search&poq=belt"}, {"label": "tapeheads.net: aiwa xk 009 excelia came to town", "url": "https://www.tapeheads.net/threads/aiwa-xk-009-excelia-came-to-town.24031/"}, {"label": "tapeheads.net: aiwa xk 009 w f issue at the end of the tape", "url": "https://www.tapeheads.net/threads/aiwa-xk-009-w-f-issue-at-the-end-of-the-tape.100339/page-2#post-775656628"}]
-image: {"src": "../../assets/photos/fade-aiwa-xk-009-2.webp", "alt": "Lid on, ambitions intact: the black front panel on a wooden workbench, 3 HEAD legend showing and cassette door shut.", "fit": "cover", "tone": "graphite", "credit": "nostubeshop.com"}
-thumb: {"src": "../../assets/photos/fade-aiwa-xk-009-2.webp", "alt": "Lid on, ambitions intact: the black front panel on a wooden workbench, 3 HEAD legend showing and cassette door shut.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "HiFi-Wiki: XK-009 specifications and price", "url": "https://hifi-wiki.com/index.php/Aiwa_XK-009"}, {"label": "Radiomuseum: Stereo Cassette Deck XK-009", "url": "https://www.radiomuseum.org/r/aiwa_stereo_cassette_deck_xk_0_3.html"}, {"label": "Tapeheads: an XK-009 comes to town", "url": "https://www.tapeheads.net/threads/aiwa-xk-009-excelia-came-to-town.24031/"}, {"label": "Tapeheads: wow and flutter at the end of the tape", "url": "https://www.tapeheads.net/threads/aiwa-xk-009-w-f-issue-at-the-end-of-the-tape.100339/page-2"}, {"label": "Catawiki: auction listing", "url": "https://www.catawiki.com/zh-Hans/l/106013094-aiwa-excelia-xk-009"}]
+image: {"src": "../../assets/photos/cut-aiwa-xk-009-deck.webp", "alt": "The Aiwa XK-009 from above and in front: a wide black deck with cassette door on the left and display on the right", "fit": "contain", "tone": "studio", "credit": "atomakustik.com"}
+thumb: {"src": "../../assets/photos/cut-aiwa-xk-009-deck.webp", "alt": "The Aiwa XK-009 from above and in front: a wide black deck with cassette door on the left and display on the right", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 Four millimetres wide. Four tenths of a millimetre thick. Two hundred and twenty-eight millimetres around the inside. Off the machine, belt B is a limp little loop of the sort one might sweep into a drawer with spare fuses and a screw of unknown origin. It has no badge and nothing about it to admire. It does have dimensions, and A.N.T. Audio, which supplies replacements, is particular about all three.
 
-Around it sits the Aiwa XK-009: some 10.2 kg of cassette deck, 46.9 cm across, 43.3 cm deep and 13.6 cm high, a true three-head machine with a dual-capstan closed-loop transport and a place in Aiwa's prestigious Excelia series. It carries three systems of noise reduction, HX-Pro headroom extension and off-tape monitoring. It was built to contest the finest decks of the late 1980s, and it does so subject to the cooperation of that loop.
+Around it sits the Aiwa XK-009: some 10.2 kg of cassette deck, 46.9 cm across, 43.3 cm deep and 13.6 cm high, a true three-head machine with a dual-capstan closed-loop transport and a place in Aiwa's prestigious Excelia series. It carries three systems of noise reduction, HX-Pro headroom extension and off-tape monitoring. It sold for about 1,990 DM in West Germany in 1988, to people who took recording as seriously as listening. It was built to contest the finest decks of its day, and it does so subject to the cooperation of that loop.
 
 ## Four Millimetres Wide
 
@@ -50,9 +51,9 @@ Three heads means that erasing, recording and replay each have their own, so the
 
 For noise, there are Dolby B, Dolby C and DBX. Normal, Chrome and Metal formulations are all accommodated, and on Metal the response is quoted as reaching 22 kHz. Treat that number as an indication of reach. It says nothing about how evenly the deck gets there.
 
-![The controls of an ambitious cassette deck: fluorescent multi-mode display, linear counter, Dolby and dbx buttons and transport keys.](../../assets/photos/fade-aiwa-xk-009-1.webp)
+![Close view of the deck's lit display, linear counter, noise reduction buttons and transport keys](../../assets/photos/fade-aiwa-xk-009-controls.webp)
 
-*The controls of an ambitious cassette deck: fluorescent multi-mode display, linear counter, Dolby and dbx buttons and transport keys. Photo: nostubeshop.com.*
+*The working half of the front panel: linear counter, level meters, noise reduction and transport keys. Photo: nostubeshop.com.*
 
 The construction is robust, the industrial design composed in the manner of a company that expected the thing to be looked at. The XK-009 has earned a name among enthusiasts for sound quality and reliability, and a deck that becomes unwell over a belt can still be a reliable one, in the way that a fine motorcar with a flat tyre remains a fine motorcar. It goes nowhere in particular until attended to.
 
@@ -66,9 +67,9 @@ This is one listener's account of one deck, and tape, alignment and age can each
 
 One owner reported excellent results from the kit and promoted the deck to the "Golden League". The league's admission rules are unpublished. The verdict also covers belts and electronics together, so it cannot tell us how much of the change to credit to steadier tape and how much to the new components. A technician keen to know would fit the belts first, listen, and only then reach for the soldering iron.
 
-![A cassette loaded and in view in the open door, with the linear counter and transport buttons alongside.](../../assets/photos/fade-aiwa-xk-009-3.webp)
+![The XK-009 lit up on a wooden workbench in front of shelves of parts](../../assets/photos/fade-aiwa-xk-009-bench.webp)
 
-*A cassette loaded and in view in the open door, with the linear counter and transport buttons alongside. Photo: atomakustik.com.*
+*An XK-009 switched on at the workbench, where most of them now spend some time. Photo: nostubeshop.com.*
 
 Thickness is not the only report from the listening chair. Another owner played his tape of Muddy Waters live at Newport in 1960, on Reference Maxima with 120µs equalisation, and praised impressive bass and a three-dimensional stage. A live blues band is a fair examination for a transport. Piano and harmonica show up unsteady speed, and the sense of players standing at different depths relies on small ambient cues keeping their place from one moment to the next. Steadiness of that kind is precisely what a closed loop, properly belted, is there to supply.
 
