@@ -10,25 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Croft Acoustics Phono Integrated"
 dek: "A measured curve records what a circuit does and leaves open what its maker meant by it."
-summary: "At 10 kHz, where a cymbal keeps much of its shimmer, the phono input of the Croft Acoustics Phono Integrated is already 3 dB down. By 20 kHz the shortfall has grown to 6 dB."
+summary: "A hand-wired British hybrid with a phono stage for $1,895. The bench found falling treble and high distortion; Art Dudley and Sam Tellig went on enjoying it all the same."
 date: "2026-10-14"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$1,895"
+price: "$1,895 / US, 2013, Stereophile"
 priceUsd: 1895
 type: "Integrated Amplifier"
-pros: ["Musical impact beyond its price", "Hand-wired, with very little circuit board"]
-cons: ["Response falls away in the treble", "Less colour than a far dearer Shindo"]
+pros: ["Musical impact close to a Shindo at five times the price, said Art Dudley", "Hand-wired, with valves in the phono stage and drivers and very little circuit board", "Line stage bandwidth reaches 50 kHz"]
+cons: ["Phono response is 3 dB down at 10 kHz and 6 dB down at 20 kHz", "1% distortion at 33 watts into 8 ohms, and little stamina into 4 ohms", "Two unmarked volume knobs, no remote, no headphone socket"]
 pull: "Would he look at that falling line and call it a fault?"
-sources: [{"label": "Stereophile: croft acoustics phono integrated integrated amplifier measurements", "url": "https://stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier-measurements"}, {"label": "Stereophile: croft acoustics phono integrated integrated amplifier", "url": "https://stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier"}, {"label": "Stereophile: croft acoustics phono integrated integrated amplifier sam tellig may 2014", "url": "https://stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier-sam-tellig-may-2014"}, {"label": "Audiogon: tube croft acoustics phono integrated amplifier 2016 10 04 integrateds 98506", "url": "https://www.audiogon.com/listings/tube-croft-acoustics-phono-integrated-amplifier-2016-10-04-integrateds-98506-lacey-wa"}, {"label": "AudioKarma: phono integrated", "url": "https://audiokarma.org/forums/tags/phono-integrated/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/168214-kratzen-und-verzerren-bei-vinyl-woran-kann-es-liegen/&postID=2582267#post2582267"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?28018-Croft-integrated-review-in-Stereophile&p=482881#post482881"}, {"label": "TMR Audio: croft phono integrated stereo integrated amplifier mm phono", "url": "https://tmraudio.com/products/croft-phono-integrated-stereo-integrated-amplifier-mm-phono"}, {"label": "StereoNET: croft acoustics phono integrated amplifier hand made in the uk by", "url": "https://radar.stereonet.com/listing/195077-croft-acoustics-phono-integrated-amplifier-hand-made-in-the-uk-by"}]
-image: {"src": "../../assets/photos/fade-croft-acoustics-phono-integrated-2.webp", "alt": "Seen from above: three glass valves to the left, a toroidal transformer and large capacitors to the right, and gold-plated terminals along the rear.", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
-thumb: {"src": "../../assets/photos/fade-croft-acoustics-phono-integrated-2.webp", "alt": "Seen from above: three glass valves to the left, a toroidal transformer and large capacitors to the right, and gold-plated terminals along the rear.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: review by Art Dudley, September 2013", "url": "https://www.stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier"}, {"label": "Stereophile: measurements by John Atkinson", "url": "https://www.stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier-measurements"}, {"label": "Stereophile: specifications and price", "url": "https://www.stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier-specifications"}, {"label": "Stereophile: Sam Tellig's follow-up, May 2014", "url": "https://www.stereophile.com/content/croft-acoustics-phono-integrated-integrated-amplifier-sam-tellig-may-2014"}, {"label": "AudioKarma: threads on the Phono Integrated", "url": "https://audiokarma.org/forums/tags/phono-integrated/"}, {"label": "Analog Forum (Germany): scratching and distortion from vinyl", "url": "https://www.analog-forum.de/wbboard/index.php?thread/168214-kratzen-und-verzerren-bei-vinyl-woran-kann-es-liegen/"}, {"label": "The Art of Sound: owners on the Stereophile review", "url": "https://theartofsound.net/forum/showthread.php?28018-Croft-integrated-review-in-Stereophile"}, {"label": "TMR Audio: used listing", "url": "https://tmraudio.com/products/croft-phono-integrated-stereo-integrated-amplifier-mm-phono"}, {"label": "StereoNET: used listing", "url": "https://radar.stereonet.com/listing/195077-croft-acoustics-phono-integrated-amplifier-hand-made-in-the-uk-by"}]
+image: {"src": "../../assets/photos/cut-croft-acoustics-phono-integrated-front.webp", "alt": "The Croft Phono Integrated: a slim black case with three silver knobs and a vented lid", "fit": "contain", "tone": "studio", "credit": "Croft Acoustics, via Stereophile"}
+thumb: {"src": "../../assets/photos/cut-croft-acoustics-phono-integrated-front.webp", "alt": "The Croft Phono Integrated: a slim black case with three silver knobs and a vented lid", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
 At 10 kHz, where a cymbal keeps much of its shimmer, the phono input of the Croft Acoustics Phono Integrated is already 3 dB down. By 20 kHz the shortfall has grown to 6 dB. Those are Stereophile's figures, and they describe an input whose one job, once it has amplified the cartridge's signal, is to undo the groove's deliberate treble tilt and hand back a level response. Croft does this with a passive RIAA network. The result misses the curve by far too much to blame on component tolerance.
 
-Glenn Croft set out to build a simple, purist amplifier by hand in the UK, one that put involvement and immediacy ahead of features and finish, at a price an ordinary enthusiast might manage. Would he look at that falling line and call it a fault? I cannot answer for him. A measured curve records what a circuit does and leaves open what its maker meant by it. But we can ask what else the bench found, what he put inside the box, and why experienced listeners went on enjoying it.
+Glenn Croft set out to build a simple, purist amplifier by hand in the UK, one that put involvement and immediacy ahead of features and finish, at a price an ordinary enthusiast might manage: $1,895 when Stereophile reviewed it in September 2013. It is meant for someone with a turntable, a moving-magnet cartridge and no wish for a menu. Would he look at that falling line and call it a fault? I cannot answer for him. A measured curve records what a circuit does and leaves open what its maker meant by it. But we can ask what else the bench found, what he put inside the box, and why experienced listeners went on enjoying it.
 
 ## The bench's complaint
 
@@ -52,9 +52,13 @@ None of this need be softened. The measurements are unflattering, and good inten
 
 What Croft built is easy to describe, which is part of its interest. There are three ECC83 valves, the type also known as the 12AX7. Two serve the moving-magnet phono stage; the third acts as driver for the output section. From there the work passes to transistors, with a complementary pair of MOSFETs, a J162 and a K1058, in each channel.
 
-The wiring is point-to-point and done by hand. The only circuit board is a small one carrying the warm-up timer and some relays. A plain analogue power supply sits in a rear corner, with separate rectifiers for the valves and the transistors. The chassis is steel, in two parts, and separate aluminium brackets hold the valves and the output devices.
+The wiring is point-to-point and done by hand. The only circuit board is a small one carrying the warm-up timer and some relays. A plain analogue power supply sits in a rear corner, with separate rectifiers for the valves and the transistors. The chassis is steel, in two parts, and the whole weighs only 5 kg; separate aluminium brackets hold the valves and the output devices.
 
-It would be hard to find much here to remove. Valves handle the small signals, where their tonal character can be heard. MOSFETs drive the loudspeaker, bringing reliability and economy without the output transformers that a conventional valve power stage would need. At $1895 when it appeared, around 2013, this arrangement let a small British maker offer hand wiring and a phono stage in one modest box. Croft's separate Micro 25 preamplifier and Series 7 power amplifier divide the same duties between two, with slightly different specifications.
+![The amplifier from above without its lid: three valves on the left, a toroidal transformer on the right](../../assets/photos/melt-croft-acoustics-phono-integrated-inside.webp)
+
+*Three ECC83 valves to the left, the transformer in its corner, and hand-run wire in between. Photo: Croft Acoustics, via Stereophile.*
+
+It would be hard to find much here to remove. Valves handle the small signals, where their tonal character can be heard. MOSFETs drive the loudspeaker, bringing reliability and economy without the output transformers that a conventional valve power stage would need. At its price, this arrangement let a small British maker offer hand wiring and a phono stage in one modest box. Croft's separate Micro 25 preamplifier and Series 7 power amplifier divide the same duties between two, with slightly different specifications.
 
 I suspect the simplicity lies behind both verdicts. A circuit with few stages gives its designer fewer places to correct its behaviour, and the bench sees every habit left uncorrected. The listener may hear that same brevity as directness. The supply makes a similar bargain: its plainness helps keep the price within reach, and it runs short of breath into a difficult load.
 
@@ -62,7 +66,7 @@ The distortion spectra are instructive, so long as we do not tidy them up. In th
 
 ## What the listeners heard
 
-Art Dudley set the Croft against the Shindo Cortese, a single-ended amplifier costing $9995. He found similar musical impact and excitement in the cheaper machine. He also found that it lacked the Shindo's timbral colour and what he called its "psychedelic flow". Both halves of that judgement deserve to be kept. The Croft could convey the force and urgency of a performance; the Shindo did more with the hues of the instruments and the way one phrase ran into the next.
+Art Dudley set the Croft against the Shindo Cortese, a single-ended amplifier costing $9,995. He found similar musical impact and excitement in the cheaper machine. He also found that it lacked the Shindo's timbral colour and what he called its "psychedelic flow". Both halves of that judgement deserve to be kept. The Croft could convey the force and urgency of a performance; the Shindo did more with the hues of the instruments and the way one phrase ran into the next.
 
 Sam Tellig's comparisons point in a related direction. Against the dearer LFD LE V, he heard less transparency, less definition and less air from the Croft, yet found it more immediate and more like a valve amplifier. With the Unison Research Simply Italy as another point of comparison, he described the Croft as sounding almost totally tubed, hybrid though it is. His sources included a Rega P25 turntable with a Goldring 1042 moving-magnet cartridge, a Musical Fidelity V90-DAC, and Bluetooth receivers from Arcam and Musical Fidelity.
 
@@ -80,9 +84,9 @@ Dudley and Tellig both had good results with DeVore Fidelity's Orangutan loudspe
 
 The front panel tells you early what sort of ownership this will be. Each channel has its own volume potentiometer, with no markings or detents to show where you have set it. Left and right must be matched by ear and by eye, and one reviewer found the arrangement ergonomically unsettling. Those who enjoy trimming a slightly off-centre recording may feel differently, since two volume controls can do the work of the missing balance knob, if not with its convenience.
 
-![The whole of the user interface: silver knobs on black, a selector marked Phono, Line 1, Line 2 and Line 3, a mute button and a power light.](../../assets/photos/fade-croft-acoustics-phono-integrated-1.webp)
+![Rear panel with red and black speaker terminals, ten gold RCA sockets and a mains inlet](../../assets/photos/melt-croft-acoustics-phono-integrated-back.webp)
 
-*The whole of the user interface: silver knobs on black, a selector marked Phono, Line 1, Line 2 and Line 3, a mute button and a power light. Photo: theartofsound.net.*
+*The rear panel, with one pair of loudspeaker terminals and line-out sockets beside the inputs. Photo: Croft Acoustics, via Stereophile.*
 
 There is no remote control, no headphone socket and no mono switch. The phono stage stays powered whenever the amplifier is on, even if you never play a record. Line-out sockets are provided alongside the three line inputs. The looks are very plain: a thin faceplate, knobs that recall the 1970s, and black as the only finish. One owner has also reported receiving a unit with the complaint that it blows its fuses. A single case proves little about the rest, but it is reason enough to have a used example checked before money changes hands.
 

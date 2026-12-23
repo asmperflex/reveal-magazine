@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Etymotic ER-4S"
 dek: "An earphone that looks less like jewellery than like something issued by a laboratory."
-summary: "This listening room has walls of skin and cartilage. Its door is a small flexible tip, its floor the narrow passage that runs from the outer ear to the drum, and it must be rebuilt every time the owner sits down to listen."
+summary: "An earphone that seals the ear canal and rebuilds the ear's own response by design. It cost $330 when Stereophile reviewed it in 1995, and its bass depends entirely on the fit."
 date: "2026-10-13"
 updated: "2026-12-23"
 readMinutes: 8
+price: "$330 / US, 1995, Stereophile"
+priceUsd: 330
 type: "In-Ear Headphones"
-pros: ["Isolates well, so it can be played quietly", "Transparent, with low distortion"]
-cons: ["Loses its bass without a proper seal", "Lean for some tastes"]
+pros: ["24 dB or more of passive isolation, so it can be played quietly", "Transparent enough to be compared with electrostatic headphones", "Filters and tips can be replaced by the owner"]
+cons: ["Loses its bass without a proper seal", "Lean for some tastes, and hard to drive from a phone", "Cable noise, and spare cables are scarce"]
 pull: "A quiet passage no longer has to be rescued from the din by turning everything up."
-sources: [{"label": "etymotic.com: er4 par 1997", "url": "http://www.etymotic.com/pdf/er4-par-1997.pdf"}, {"label": "Stereophile: etymotic research er 4s canal phone earspeakers page 2", "url": "https://www.stereophile.com/content/etymotic-research-er-4s-canal-phone-earspeakers-page-2?qt-related_posts=0#qt-related_posts"}, {"label": "Stereophile: etymotic research er 4s canal phone earspeakers specifications", "url": "https://stereophile.com/content/etymotic-research-er-4s-canal-phone-earspeakers-specifications"}, {"label": "Stereophile: etymotic research er 4s canal phone earspeakers", "url": "https://www.stereophile.com/content/etymotic-research-er-4s-canal-phone-earspeakers"}, {"label": "Head-Fi", "url": "https://www.head-fi.org/threads/etymotic.239172/#post-2959454"}, {"label": "Audiogon: etymotic headphone surprise", "url": "https://forum.audiogon.com/discussions/etymotic-headphone-surprise/post?postid=1020200#1020200"}, {"label": "Head-Fi: if you still love etymotic er4 this is the thread for you", "url": "https://www.head-fi.org/threads/if-you-still-love-etymotic-er4-this-is-the-thread-for-you.538615/page-1304#post-18792844"}, {"label": "Head-Fi: etymotic research questions", "url": "https://www.head-fi.org/threads/etymotic-research-questions.460694/"}, {"label": "ieeexplore.ieee.org", "url": "https://ieeexplore.ieee.org/document/7880450"}, {"label": "pcmag.com: etymotic er 4p er 4s", "url": "https://www.pcmag.com/reviews/etymotic-er-4p-er-4s"}]
-image: {"src": "../../assets/photos/fade-etymotic-er-4s-1.webp", "alt": "The building materials: black metal barrels, clear silicone tips and angled strain reliefs, joined by a twisted black cable", "fit": "cover", "tone": "graphite", "credit": "pcmag.com"}
-thumb: {"src": "../../assets/photos/fade-etymotic-er-4s-1.webp", "alt": "The building materials: black metal barrels, clear silicone tips and angled strain reliefs, joined by a twisted black cable", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: review by Wes Phillips, July 1995", "url": "https://www.stereophile.com/content/etymotic-research-er-4s-canal-phone-earspeakers"}, {"label": "Stereophile: review, page 2", "url": "https://www.stereophile.com/content/etymotic-research-er-4s-canal-phone-earspeakers-page-2"}, {"label": "Stereophile: specifications and price", "url": "https://www.stereophile.com/content/etymotic-research-er-4s-canal-phone-earspeakers-specifications"}, {"label": "Etymotic: Pro Audio Review reprint, 1997 (PDF)", "url": "http://www.etymotic.com/pdf/er4-par-1997.pdf"}, {"label": "PCMag: ER-4P and ER-4S", "url": "https://www.pcmag.com/reviews/etymotic-er-4p-er-4s"}, {"label": "IEEE Xplore: paper on insert earphones", "url": "https://ieeexplore.ieee.org/document/7880450"}, {"label": "Head-Fi: Etymotic thread", "url": "https://www.head-fi.org/threads/etymotic.239172/"}, {"label": "Head-Fi: owners who still love the ER4", "url": "https://www.head-fi.org/threads/if-you-still-love-etymotic-er4-this-is-the-thread-for-you.538615/page-1304"}, {"label": "Head-Fi: Etymotic questions", "url": "https://www.head-fi.org/threads/etymotic-research-questions.460694/"}, {"label": "Audiogon: an Etymotic surprise", "url": "https://forum.audiogon.com/discussions/etymotic-headphone-surprise"}]
+image: {"src": "../../assets/photos/cut-etymotic-er-4s-clear.webp", "alt": "Two Etymotic ER-4 earphones: slim black metal barrels with clear triple-flange tips", "fit": "contain", "tone": "studio", "credit": "pcmag.com"}
+thumb: {"src": "../../assets/photos/cut-etymotic-er-4s-clear.webp", "alt": "Two Etymotic ER-4 earphones: slim black metal barrels with clear triple-flange tips", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 This listening room has walls of skin and cartilage. Its door is a small flexible tip, its floor the narrow passage that runs from the outer ear to the drum, and it must be rebuilt every time the owner sits down to listen. Like any room, it is useless if the door does not close. Close it properly and the street falls away, but so do certain accidents of open air on which the ear had been quietly relying.
 
-The Etymotic ER-4S, introduced around 1991 as the company's flagship canal phone, is an instructive answer to that problem. Its makers proposed to seal the passage deeply, for monitoring and close listening in places that were anything but quiet, and then to accept the consequence. An ear so occupied no longer performs its ordinary acoustic work. Whatever the seal removes must be put back by design.
+The Etymotic ER-4S, introduced around 1991 as the company's flagship canal phone, is an instructive answer to that problem. It cost $330 when *Stereophile* reviewed it in 1995, and it was made for travellers and engineers who wanted the truth in noisy places. Its makers proposed to seal the passage deeply, for monitoring and close listening in places that were anything but quiet, and then to accept the consequence. An ear so occupied no longer performs its ordinary acoustic work. Whatever the seal removes must be put back by design.
 
 ## The Wall and the Door
 
@@ -54,9 +56,9 @@ The most ingenious fixture sits in the nozzle. A small replaceable filter guards
 
 The rest of the family shows how deliberately the tuning was chosen. The ER-4B is intended for binaural recordings, which are made with microphones placed to stand in for a pair of ears and so may already carry some of the ear's own colouring. It is the brighter sibling. The ER-4S is voiced for conventional stereo and is accordingly less bright. Acoustic polarity, for those who keep count, is positive.
 
-![Triple-flange silicone tips in white on angled black housings, three collars standing between the music and the street](../../assets/photos/fade-etymotic-er-4s-2.webp)
+![ER-4 earphones with opaque white triple-flange tips and twisted black cables](../../assets/photos/melt-etymotic-er-4s-white.webp)
 
-*Triple-flange silicone tips in white on angled black housings, three collars standing between the music and the street. Photo: amazon.sg.*
+*Triple-flange tips in white: three collars standing between the music and the street. Photo: amazon.sg.*
 
 ## The Resistors in the Splitter
 

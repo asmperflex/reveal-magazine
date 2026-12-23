@@ -10,23 +10,23 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Rockport Arrakis"
 dek: "A very heavy loudspeaker with a single ambition: to disappear."
-summary: "Rap a knuckle on most loudspeakers and the box answers. Andrew Payor spent more than 900 pounds per channel trying to make sure that his would not."
+summary: "Andrew Payor spent more than 900 pounds per channel trying to build a loudspeaker cabinet that would not be heard. The Arrakis cost $165,000 a pair in 2009, and it asks for a very large room."
 date: "2026-10-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$165,000 / pair, 2009"
+price: "$165,000 / pair, US, 2009; $235,000 in 2016"
 priceUsd: 165000
 type: "Floorstanding Speaker"
-pros: ["Drivers kept well within their range", "Stiff, heavily damped composite cabinet"]
-cons: ["Needs a large room", "The later Lyra is often called more refined"]
+pros: ["Enormous scale without strain, by most accounts", "Stiff, heavily damped composite cabinet", "Seven drivers kept well within their ranges"]
+cons: ["Needs a large room and high ceilings", "No published sensitivity or impedance figure that we could find", "The later Lyra is often called more refined"]
 pull: "The first fault calls for stiffness, damping and mass."
-sources: [{"label": "rockporttechnologies.com", "url": "http://rockporttechnologies.com/history/"}, {"label": "The Absolute Sound: rockport technologies altair loudspeaker tas 214 1", "url": "https://www.theabsolutesound.com/articles/rockport-technologies-altair-loudspeaker-tas-214-1/"}, {"label": "Dagogo: rockport technologies mira grand ii review", "url": "https://www.dagogo.com/rockport-technologies-mira-grand-ii-review/"}, {"label": "Stereophile: new rockport arrakis loudspeakers", "url": "https://stereophile.com/content/new-rockport-arrakis-loudspeakers"}, {"label": "Audiogon: full range rockport technologies arrakis loudspeakers 2016 09 25 speakers 75019", "url": "https://www.audiogon.com/listings/full-range-rockport-technologies-arrakis-loudspeakers-2016-09-25-speakers-75019-coppell-tx"}, {"label": "What's Best Forum: rockport technologies introduces orion loudspeaker", "url": "https://www.whatsbestforum.com/threads/rockport-technologies-introduces-orion-loudspeaker.34941/page-5"}, {"label": "diyAudio: ultimate loudspeaker", "url": "https://www.diyaudio.com/community/threads/ultimate-loudspeaker.118024/page-2#post-1437348"}, {"label": "What's Best Forum: rockport technologies introduces orion loudspeaker", "url": "https://www.whatsbestforum.com/threads/rockport-technologies-introduces-orion-loudspeaker.34941/page-3#post-860778"}, {"label": "SoundStage!: twbas 200909 rockport", "url": "https://www.ultra.soundstagenetwork.com/twbas/twbas_200909_rockport.htm"}, {"label": "ultraaudio.com", "url": "https://ultraaudio.com/index.php?view=article&id=352:magico-q7-rockport-technologies-arrakis-and-altair&catid=32"}]
-image: {"src": "../../assets/photos/fade-rockport-arrakis-1.webp", "alt": "Gloss-black curves and exposed drivers: the Arrakis on its plinth, grille-less, in a treated room", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-rockport-arrakis-1.webp", "alt": "Gloss-black curves and exposed drivers: the Arrakis on its plinth, grille-less, in a treated room", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Rockport Technologies: company history", "url": "http://rockporttechnologies.com/history/"}, {"label": "SoundStage! Ultra: The World's Best Audio System, 2009", "url": "https://www.ultra.soundstagenetwork.com/twbas/twbas_200909_rockport.htm"}, {"label": "Ultra Audio: Magico Q7 against Arrakis and Altair", "url": "https://ultraaudio.com/index.php?view=article&id=352:magico-q7-rockport-technologies-arrakis-and-altair&catid=32"}, {"label": "Sound & Vision: Rockport of Ages", "url": "https://www.soundandvision.com/content/rockport-ages"}, {"label": "Stereophile: new Rockport Arrakis", "url": "https://www.stereophile.com/content/new-rockport-arrakis-loudspeakers"}, {"label": "Mono and Stereo: Arrakis overview", "url": "https://www.monoandstereo.com/rockport-technologies-arrakis-speakers/"}, {"label": "The Absolute Sound: Rockport Altair review", "url": "https://www.theabsolutesound.com/articles/rockport-technologies-altair-loudspeaker-tas-214-1/"}, {"label": "Dagogo: Rockport Mira Grand II review", "url": "https://www.dagogo.com/rockport-technologies-mira-grand-ii-review/"}, {"label": "Audiogon: used listing, 2016", "url": "https://www.audiogon.com/listings/full-range-rockport-technologies-arrakis-loudspeakers-2016-09-25-speakers-75019-coppell-tx"}, {"label": "What's Best Forum: Rockport thread", "url": "https://www.whatsbestforum.com/threads/rockport-technologies-introduces-orion-loudspeaker.34941/page-5"}, {"label": "diyAudio: the ultimate loudspeaker", "url": "https://www.diyaudio.com/community/threads/ultimate-loudspeaker.118024/page-2"}]
+image: {"src": "../../assets/photos/fade-rockport-arrakis-room.webp", "alt": "A pair of gloss-black Rockport Arrakis in a dark listening room with record shelves and a wood-panelled front wall", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/fade-rockport-arrakis-room.webp", "alt": "A pair of gloss-black Rockport Arrakis in a dark listening room with record shelves and a wood-panelled front wall", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
-Rap a knuckle on most loudspeakers and the box answers. Andrew Payor spent more than 900 pounds per channel trying to make sure that his would not.
+Rap a knuckle on most loudspeakers and the box answers. Andrew Payor spent more than 900 pounds per channel trying to make sure that his would not. The result cost $165,000 a pair in 2009, and it was meant for the owner who could give it a room as well as a cheque.
 
 The mass went into a cabinet in three pieces. Each sub-cabinet has two composite shells, one inside the other, with a thick viscoelastic core between them to take up vibration and give it back as heat. Across the front run heavy baffles of carbon fibre and epoxy, drawn into long compound curves. Assembled, the structure stands nearly seven feet tall. Rockport Technologies introduced it in 2005 as its flagship, and as Payor's most ambitious loudspeaker to that date, under the name Arrakis.
 
@@ -58,7 +58,7 @@ The count can climb quickly. In its own listening room Rockport drove the Arraki
 
 The most extravagant scheme put Goldmund Telos 5000 amplifiers on the deep bass, through the active crossover, and FM Acoustics Resolution Series 118 amplification on the passive section, again with Transparent cable. Below all that came a pair of extra ambitions: Wilson Audio Thor's Hammer subwoofers and the Master Audio Systems Helius amplifiers to drive them.
 
-One hobbyist called the Arrakis "double everyone": double the interconnects, double the speaker cable, double the amplifiers, and some time before it all comes right. Another insisted on high-quality power. Since Rockport's sensitivity and impedance figures are not readily available, a buyer should obtain both before choosing amplifiers. Silence, it appears, is invoiced in instalments.
+One hobbyist called the Arrakis "double everyone": double the interconnects, double the speaker cable, double the amplifiers, and some time before it all comes right. Another insisted on high-quality power. We could not find a published sensitivity or impedance figure for the Arrakis; *Sound & Vision* gives only a response of 20 Hz to 40 kHz at the −3 dB points. A buyer should obtain both before choosing amplifiers. Silence, it appears, is invoiced in instalments.
 
 ## Where the Silence Ends
 
@@ -68,9 +68,9 @@ Two 15-inch woofers per side, with a pair of 8-inch mid-bass drivers above their
 
 Several enthusiasts maintain that the Arrakis works in very few typical audiophile rooms and needs a large, dedicated one. The figure in circulation is 17 by 30 feet, with anything smaller said to be a problem. A dealer has disagreed. Neither view should be taken as law, but the burden of proof falls on the smaller room, and it is best discharged before 1,800 pounds of loudspeaker come through the door.
 
-![A pair of Arrakis at home among record shelving, a black equipment rack, beige carpet and wood panelling](../../assets/photos/fade-rockport-arrakis-2.webp)
+![A single Arrakis seen from the side: a tall gloss-black tower in stacked sections, with a round panel over each side-firing woofer](../../assets/photos/fade-rockport-arrakis-side.webp)
 
-*A pair of Arrakis at home among record shelving, a black equipment rack, beige carpet and wood panelling. Photo: stereophile.com.*
+*The Arrakis in profile. The round shapes in the flank mark the side-firing 15-inch woofers. Photo: hifi-guide.com.*
 
 Floor area is only part of the calculation. Jeff Fritz, who described the front array as D'Appolito in both complement and positioning, noted that it disperses sound differently from the smaller Rockport Altair, which behaves as a quasi-point source. He believed the Arrakis would work in rooms with higher ceilings and much greater overall volume. The geometry supports him. Drivers spread over such a height need distance before their outputs knit together at the listening seat, and a cabinet this tall needs air above it.
 
