@@ -21,8 +21,8 @@ pros: ["Amplifier built and matched for the panel", "Lens spreads the treble wid
 cons: ["No choice of amplifier", "Less uniform output than later versions"]
 pull: "The Model 2's owner never has to wonder whether a muscular solid-state amplifier or a small triode would suit it better."
 sources: [{"label": "Audiogon: top ten speakers of all time", "url": "https://forum.audiogon.com/discussions/top-ten-speakers-of-all-time"}, {"label": "AudioKarma: beveridge model 5 restore", "url": "https://audiokarma.org/forums/threads/beveridge-model-5-restore.352331/page-9#post-6699654"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/beveridge-model-2sw-speakers-new-diaphragm.702364/#post-9418184"}, {"label": "Audio Asylum", "url": "https://audioasylum.com/cgi/t.mpl?f=mug&m=135351"}, {"label": "Audio Asylum", "url": "https://db.audioasylum.com/mhtml/m.html?forum=mug&n=41672&highlight=Arbelos&search_url=%2Fcgi%2Fsearch.mpl"}, {"label": "The history of the development of Beveridge speakers", "url": "https://www.cs.colostate.edu/~ross/personal/harold/BevHistory2.html"}, {"label": "Stereophile: Beveridge 2SW specifications", "url": "https://www.stereophile.com/content/beveridge-2sw-loudspeaker-system-specifications"}, {"label": "Stereophile: The Return of the Beveridge Electrostat (2007)", "url": "https://www.stereophile.com/content/return-beveridge-electrostat"}]
-image: {"src": "../../assets/photos/fade-beveridge-model-2-1.webp", "alt": "The amplifier of a Beveridge Model 2 on the bench: a green circuit board, yellow and black capacitors, three large black cans and two red film capacitors on a metal chassis", "fit": "cover", "tone": "graphite", "credit": "diyaudio.com"}
-thumb: {"src": "../../assets/photos/fade-beveridge-model-2-1.webp", "alt": "The amplifier of a Beveridge Model 2 on the bench: a green circuit board, yellow and black capacitors, three large black cans and two red film capacitors on a metal chassis", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-beveridge-model-2-1.webp", "alt": "Beveridge Model 2 in three views: the finished cabinet in dark wood, the acoustic lens standing free on its base, and the open rear with three electrostatic elements one above another", "fit": "contain", "tone": "studio", "credit": "stereonomono.blogspot.com"}
+thumb: {"src": "../../assets/photos/cut-beveridge-model-2-1.webp", "alt": "Beveridge Model 2 in three views: the finished cabinet in dark wood, the acoustic lens standing free on its base, and the open rear with three electrostatic elements one above another", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -43,6 +43,10 @@ Beveridge took the transformer out. Tubes are at home with high voltages, and an
 The panel departs from habit too. Its diaphragm is aluminized Mylar, fully conductive, and it works with what Beveridge called electrodes. The more familiar word for the fixed elements of an electrostatic is stators, and the difference in vocabulary points to a difference in job. These are made of an epoxy composite with both resistive and capacitive properties, so the material takes an active part in handling the two things the transducer must be fed at once: the steady DC polarizing voltage that establishes the field, and the alternating audio signal that sets the diaphragm moving within it.
 
 Part of the electrical work one might expect to find in a box of separate components has therefore been built into the structure of the transducer. Amplifier and panel are less like two products joined by a wire than two stages of one circuit, the second of which happens to move air.
+
+![The amplifier of a Beveridge Model 2 on the bench: a green circuit board, yellow and black capacitors, three large black cans and two red film capacitors on a metal chassis](../../assets/photos/fade-beveridge-model-2-2.webp)
+
+*The amplifier from the base of a Model 2, out on the bench. Photo: diyaudio.com*
 
 <!-- cut -->
 
