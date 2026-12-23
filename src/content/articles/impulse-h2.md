@@ -14,13 +14,14 @@ summary: "The most consequential part of the Impulse H2 is the part a visitor ne
 date: "2026-05-07"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£500–1,290 / pair, used"
 type: "Floorstanding Speaker"
 pros: ["Dynamic without aggression", "Praised for its low notes"]
 cons: ["Original crossover can be a hard load", "Old wiring and joints need attention"]
 pull: "A horn that reaches low must be long and must end in a large mouth, and neither requirement sits comfortably in a British sitting room."
-sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/showthread.php?5828-Impulse-speakers"}, {"label": "Hifisentralen (Norway): impulse h2 et forsk p en trdavlegger", "url": "https://www.hifisentralen.no/forumet/threads/impulse-h2-et-fors%C3%B8k-p%C3%A5-en-tr%C3%A5davlegger.22087/#post-557412"}, {"label": "AudioKarma: original rel monochord subwoofer help please", "url": "https://audiokarma.org/forums/threads/original-rel-monochord-subwoofer-help-please.738147/#post-10000506"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=62162&s=ffc382378a98b336cc71a31747996a37&pp=10"}, {"label": "ww2.mathworks.cn: how can i use impulseest to recreate the results of the deprecated impulse", "url": "https://ww2.mathworks.cn/matlabcentral/answers/112790-how-can-i-use-impulseest-to-recreate-the-results-of-the-deprecated-impulse-function?s_tid=srchtitle"}, {"label": "france-hydrogene.org: FH2 2025 07 French H2 global impulse", "url": "https://www.france-hydrogene.org/app/uploads/sites/4/2025/08/FH2_2025-07_French-H2-global-impulse.pdf"}]
-image: {"src": "../../assets/photos/fade-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer, a curved cutout and small feet: the cabinet meets rug and timber, and the bass horn meets its last boundary.", "fit": "cover", "tone": "graphite", "credit": "audioabattoir.com"}
-thumb: {"src": "../../assets/photos/fade-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer, a curved cutout and small feet: the cabinet meets rug and timber, and the bass horn meets its last boundary.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/showthread.php?5828-Impulse-speakers"}, {"label": "Hifisentralen (Norway): impulse h2 et forsk p en trdavlegger", "url": "https://www.hifisentralen.no/forumet/threads/impulse-h2-et-fors%C3%B8k-p%C3%A5-en-tr%C3%A5davlegger.22087/#post-557412"}, {"label": "AudioKarma: original rel monochord subwoofer help please", "url": "https://audiokarma.org/forums/threads/original-rel-monochord-subwoofer-help-please.738147/#post-10000506"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=62162&pp=10"}]
+image: {"src": "../../assets/photos/cut-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer framed by a curved black panel: the tall H2 cabinet seen from the side", "fit": "contain", "tone": "graphite", "credit": "audioabattoir.com"}
+thumb: {"src": "../../assets/photos/cut-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer framed by a curved black panel: the tall H2 cabinet seen from the side", "fit": "contain", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -59,10 +60,6 @@ The midrange arrangement gives the wall a further role. The tractrix horn, named
 The crossover divides the work at 800 Hz and 4 kHz, with a second-order summed response. The intention was to let one midrange driver cover a wide band and to keep any handover out of the ear's most sensitive region. Most sung fundamentals fall below the lower join and belong to the bass driver. The horn takes the harmonics above them, which carry much of a consonant's bite and of the difference between one instrument and another. The upper join is harder to square with the intention, since 4 kHz cannot be said to lie far from the region of keenest hearing. Above it, the Focal inverted dome takes over.
 
 The aim was a dynamic, live manner of reproduction that stopped short of aggression. One owner found the stage very similar to that of the Wilson Benesch Arc, with everything well placed and nothing pushed forward or over-emphasised. Another listener, comparing the H2 with Audio Note's E and D designs, thought the Impulse the more live and upfront on account of its horn loading, and suggested that the Audio Notes, set into corners, might sound the more cohesive in a smaller room. Position, partnering equipment and taste could each account for the distance between these two reports. On room size, at least, one owner was untroubled, finding that the speakers worked well in both relatively small spaces and huge ones.
-
-![Light wood tones and dark grilles on either side of a television on its glass stand: the tall British horn as domestic furniture, with all the claims on space that implies.](../../assets/photos/fade-impulse-h2-1.webp)
-
-*Light wood tones and dark grilles on either side of a television on its glass stand: the tall British horn as domestic furniture, with all the claims on space that implies. Photo: theartofsound.net.*
 
 ## Thirty Years On
 

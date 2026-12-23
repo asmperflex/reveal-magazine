@@ -14,15 +14,15 @@ summary: "Moving two hundred and ten kilograms of loudspeaker across a sitting-r
 date: "2026-05-23"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$85,000 / pair, Be version"
-priceUsd: 85000
+price: "$80,000 / pair, Be version"
+priceUsd: 80000
 type: "Floorstanding Speaker"
 pros: ["Massive cabinet keeps its own voice down", "Repays careful placement"]
 cons: ["Very hard to move", "Bass milder than its size suggests, for one listener"]
 pull: "A heavy wall is harder to set moving, and a wall that moves less adds less of its own voice to the note."
-sources: [{"label": "Stereophile: focal jmlab grande utopia be loudspeaker manufacturers comment", "url": "https://stereophile.com/content/focal-jmlab-grande-utopia-be-loudspeaker-manufacturers-comment"}, {"label": "Audiogon: anyone heard the new focal grande utopia em", "url": "https://forum.audiogon.com/discussions/anyone-heard-the-new-focal-grande-utopia-em/post?highlight=audio%2Balto&postid=149246#149246"}, {"label": "What's Best Forum: jm lab grande utopia first generation", "url": "https://www.whatsbestforum.com/threads/jm-lab-grande-utopia-first-generation.32313/"}, {"label": "Audiogon", "url": "https://www.audiogon.com/brands/focal"}, {"label": "AudioKarma: jm lab alto utopia or sf amati homage", "url": "https://audiokarma.org/forums/threads/jm-lab-alto-utopia-or-sf-amati-homage.209047/#post-2473933"}, {"label": "hwupgrade.it", "url": "https://www.hwupgrade.it/forum/archive/index.php/t-778071.html"}, {"label": "audio.com.pl: focal grande utopia be", "url": "https://audio.com.pl/testy/stereo/kolumny-glosnikowe/104-focal-grande-utopia-be"}]
-image: {"src": "../../assets/photos/fade-jmlab-grande-utopia-1.webp", "alt": "A tall household presence: the JMlab Grande Utopia, its angled panels stacked in brown and gloss black above a silver cylinder at the base", "fit": "cover", "tone": "graphite", "credit": "turbosquid.com"}
-thumb: {"src": "../../assets/photos/fade-jmlab-grande-utopia-1.webp", "alt": "A tall household presence: the JMlab Grande Utopia, its angled panels stacked in brown and gloss black above a silver cylinder at the base", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: focal jmlab grande utopia be loudspeaker manufacturers comment", "url": "https://stereophile.com/content/focal-jmlab-grande-utopia-be-loudspeaker-manufacturers-comment"}, {"label": "Audiogon: anyone heard the new focal grande utopia em", "url": "https://forum.audiogon.com/discussions/anyone-heard-the-new-focal-grande-utopia-em/post?postid=149246#149246"}, {"label": "What's Best Forum: jm lab grande utopia first generation", "url": "https://www.whatsbestforum.com/threads/jm-lab-grande-utopia-first-generation.32313/"}, {"label": "Audiogon", "url": "https://www.audiogon.com/brands/focal"}, {"label": "AudioKarma: jm lab alto utopia or sf amati homage", "url": "https://audiokarma.org/forums/threads/jm-lab-alto-utopia-or-sf-amati-homage.209047/#post-2473933"}, {"label": "hwupgrade.it", "url": "https://www.hwupgrade.it/forum/archive/index.php/t-778071.html"}, {"label": "audio.com.pl: focal grande utopia be", "url": "https://audio.com.pl/testy/stereo/kolumny-glosnikowe/104-focal-grande-utopia-be"}]
+image: {"src": "../../assets/photos/cut-jmlab-grande-utopia-pair.webp", "alt": "A pair of Grande Utopia Be loudspeakers, each a stack of angled cabinets nearly two metres tall", "fit": "contain", "tone": "graphite", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/cut-jmlab-grande-utopia-pair.webp", "alt": "A pair of Grande Utopia Be loudspeakers, each a stack of angled cabinets nearly two metres tall", "fit": "contain", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -49,6 +49,10 @@ The modules are then tilted. JMlab's term for this is Focus Time, and it means a
 <!-- cut -->
 
 Here the eighth of an inch begins to make sense. A speaker whose geometry is drawn around a listening position has, in effect, an opinion about where you are sitting. Turn it slightly and you change the angle at which the tweeter addresses you, the balance between its direct sound and what comes back off the side walls, and the way the left and right images knit together in the middle. If the cabinet is keeping its own counsel, there is less to blur the change. The manufacturer has described the Be as an exceptionally precise and sensitive musical instrument, and owners who have spent their evenings with a tape measure might agree, perhaps with a sigh.
+
+![The stack in profile: separate cabinets angled towards the listener, waiting on the dollies that move them](../../assets/photos/fade-jmlab-grande-utopia-side.webp)
+
+*The stack in profile: separate cabinets angled towards the listener, waiting on the dollies that move them. Photo: Audiogon listing.*
 
 ## Nothing to hide behind
 
@@ -78,7 +82,7 @@ The Grande Utopia arrived in 1996, though the original version is sometimes date
 
 Time is part of the price. One EM owner speaks of a long running-in, and another person with a new pair said Focal had advised 1,000 hours. At three hours an evening, that is most of a year.
 
-Money is the other part. One figure mentioned for the Be is $85,000 a pair, and the family offers its own temptation in the Nova Utopia Be. Listeners who compare the two tend to hear the Grande as better balanced, more relaxed and more refined, with a larger soundstage; the Nova pushes the music further towards the chair, and costs less to do it. One Grande Be owner thought the Nova much the better value and questioned whether the difference in price was justified, while remarking that improvements and prices do not climb at the same rate up here. Someone else has pointed out that the same money could buy Thiel CS7.2s or Vandersteen 5As, with top electronics and sources to feed them.
+Money is the other part. Stereophile listed the Be at $80,000 a pair, and the family offers its own temptation in the Nova Utopia Be. Listeners who compare the two tend to hear the Grande as better balanced, more relaxed and more refined, with a larger soundstage; the Nova pushes the music further towards the chair, and costs less to do it. One Grande Be owner thought the Nova much the better value and questioned whether the difference in price was justified, while remarking that improvements and prices do not climb at the same rate up here. Someone else has pointed out that the same money could buy Thiel CS7.2s or Vandersteen 5As, with top electronics and sources to feed them.
 
 On the other side, a listener who knew both the Be and a Rockport thought the latter's low end exaggerated and less tightly defined, and said the Grande filled the room at any volume. Set that beside the complaint of mild bass and you have two people describing what might be two different speakers. In a sense they may be. The room, the amplifier and the last round of positioning all have a hand in what reaches the chair, and an audition at home, if it can possibly be arranged, is the only one that includes your own.
 

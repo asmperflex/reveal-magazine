@@ -14,13 +14,14 @@ summary: "Two hundred watts at idle. That is what a 2008 German review measured 
 date: "2026-05-16"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£4,224 / at review"
 type: "Integrated Amplifier"
 pros: ["Low distortion at quiet levels", "Solidly built and quiet"]
 cons: ["Runs hot and uses much power", "Too tame with difficult loudspeakers"]
 pull: "Whatever warmth this amplifier has, it does not come from gross distortion at a murmur."
 sources: [{"label": "6moons", "url": "http://6moons.com/audioreviews2/audiovalve/4.html"}, {"label": "6moons", "url": "http://6moons.com/audioreviews2/audiovalve/3.html"}, {"label": "6moons", "url": "https://6moons.com/audioreviews2/audiovalve2/3.html"}, {"label": "Audiogon: tube audiovalve assistent 50 excellent 2016 10 08 integrateds 33431 boca raton", "url": "https://www.audiogon.com/listings/tube-audiovalve-assistent-50-excellent-2016-10-08-integrateds-33431-boca-raton-fl"}, {"label": "Hifisentralen (Norway): hvor stor rrforsterker", "url": "https://www.hifisentralen.no/forumet/threads/hvor-stor-r%C3%B8rforsterker.66172/#post-1475627"}, {"label": "Steve Hoffman Music Forums: audio companies with great customer service", "url": "https://forums.stevehoffman.tv/threads/audio-companies-with-great-customer-service.799556/"}, {"label": "Hifisentralen (Norway): audio valves venner", "url": "https://www.hifisentralen.no/forumet/threads/audio-valves-venner.54975/page-5"}, {"label": "soundofstrings.com.hk", "url": "https://www.soundofstrings.com.hk/image/data/review/Audio%20Valve/Assisrent%2050%202008.pdf"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=5515"}]
-image: {"src": "../../assets/photos/fade-audiovalve-assistent-50-1.webp", "alt": "Black gloss, gold knobs and gold feet: the Assistent 50 with its tubes alight behind the front window, beneath a perforated, chrome-edged vent", "fit": "cover", "tone": "graphite", "credit": "6moons.com"}
-thumb: {"src": "../../assets/photos/fade-audiovalve-assistent-50-1.webp", "alt": "Black gloss, gold knobs and gold feet: the Assistent 50 with its tubes alight behind the front window, beneath a perforated, chrome-edged vent", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-audiovalve-assistent-50-1.webp", "alt": "Black gloss, gold knobs and gold feet: the Assistent 50 with its tubes alight behind the front window, beneath a perforated, chrome-edged vent", "fit": "contain", "tone": "graphite", "credit": "6moons.com"}
+thumb: {"src": "../../assets/photos/cut-audiovalve-assistent-50-1.webp", "alt": "Black gloss, gold knobs and gold feet: the Assistent 50 with its tubes alight behind the front window, beneath a perforated, chrome-edged vent", "fit": "contain", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -81,10 +82,6 @@ The circuits suggest differences in that direction. A 70 kHz limit is generous f
 The same writer marked the limits on the other side. This was no ethereal, lit-up performer in the manner of a certain 45 single-ended triode amplifier he had known. It came close to the density of big 6550 monoblocks while seeming less hulking, and it escaped the restricted bandwidth and sluggishness he associated with direct-heated triodes. In overall character it reminded him of amplifiers built around the 6V6. That is a middle position, with substance placed ahead of sparkle.
 
 The 2008 German review, working with various loudspeakers, compared it with the Triode TRV-M300SE, the Magnat RV-1 and Malvalve's Preamp Three Line and Poweramp Three combination. It found the Audio Valve competitive, and wrote of its power and enthusiasm.
-
-![Two tall, dark floorstanders flank a low spread of five black chassis with blue displays, on a wooden floor before a dark screen](../../assets/photos/fade-audiovalve-assistent-50-2.webp)
-
-*Two tall, dark floorstanders flank a low spread of five black chassis with blue displays, on a wooden floor before a dark screen. Photo: 6moons.com.*
 
 Loudspeakers decide how much of the ledger is felt. The 6moons writer found Zu's Druid V, rated at 98 dB, a compelling match, with a big, dense sound, rich tone and powerful bass. At that sensitivity 50 watts is a generous allowance: on paper, about 115 dB at one metre from one speaker, before compression and room effects are considered.
 

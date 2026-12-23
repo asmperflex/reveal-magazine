@@ -14,13 +14,14 @@ summary: "A patch of wall, or the maker's base plate. A surface 1,120 mm high an
 date: "2026-05-09"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£2,910 / with floor base"
 type: "Floorstanding Speaker"
 pros: ["Hardly any depth in the room", "Easy output from many small drivers"]
 cons: ["Little below 65 Hz without help", "Reveals hiss from the amplifier"]
 pull: "A loudspeaker can be modest about floor area and demanding about everything else."
-sources: [{"label": "artcoustic.com: installation of the month january 2024", "url": "https://www.artcoustic.com/installation-of-the-month/installation-of-the-month-january-2024"}, {"label": "specifiedby.com: artcoustic loudspeakers", "url": "https://www.specifiedby.com/artcoustic-loudspeakers/sl-12-6-audio-equipment"}, {"label": "artcoustic.ru", "url": "http://www.artcoustic.ru/IOTM2019.html"}, {"label": "manualslib.com: Artcoustic Sl Series", "url": "https://www.manualslib.com/manual/3992326/Artcoustic-Sl-Series.html?page=10#manual"}, {"label": "stoneaudio.co.uk: artcoustic artcoustic sl 12 6 on wall loudspeaker", "url": "https://www.stoneaudio.co.uk/products/artcoustic-artcoustic-sl-12-6-on-wall-loudspeaker"}, {"label": "highendav.ru: artcoustic novinka na vystavke", "url": "https://www.highendav.ru/registration/novosti/artcoustic---novinka-na-vystavke/"}, {"label": "avreport.ru: artcoustic na vystavke ise 2019", "url": "https://www.avreport.ru/publication/artcoustic-na-vystavke-ise-2019/"}]
-image: {"src": "../../assets/photos/fade-artcoustic-sl-12-6-2.webp", "alt": "The base plate at work: a dark grey SL 12-6 on its round silver foot, eighteen small drivers in three columns above a blank lower half", "fit": "cover", "tone": "graphite", "credit": "avision.gr"}
-thumb: {"src": "../../assets/photos/fade-artcoustic-sl-12-6-2.webp", "alt": "The base plate at work: a dark grey SL 12-6 on its round silver foot, eighteen small drivers in three columns above a blank lower half", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "artcoustic.com: installation of the month january 2024", "url": "https://www.artcoustic.com/installation-of-the-month/installation-of-the-month-january-2024"}, {"label": "specifiedby.com: artcoustic loudspeakers", "url": "https://www.specifiedby.com/artcoustic-loudspeakers/sl-12-6-audio-equipment"}, {"label": "artcoustic.ru", "url": "http://www.artcoustic.ru/IOTM2019.html"}, {"label": "manualslib.com: Artcoustic Sl Series", "url": "https://www.manualslib.com/manual/3992326/Artcoustic-Sl-Series.html?page=10"}, {"label": "stoneaudio.co.uk: artcoustic artcoustic sl 12 6 on wall loudspeaker", "url": "https://www.stoneaudio.co.uk/products/artcoustic-artcoustic-sl-12-6-on-wall-loudspeaker"}, {"label": "highendav.ru: artcoustic novinka na vystavke", "url": "https://www.highendav.ru/registration/novosti/artcoustic---novinka-na-vystavke/"}, {"label": "avreport.ru: artcoustic na vystavke ise 2019", "url": "https://www.avreport.ru/publication/artcoustic-na-vystavke-ise-2019/"}]
+image: {"src": "../../assets/photos/cut-artcoustic-sl-12-6-2.webp", "alt": "The base plate at work: a dark grey SL 12-6 on its round silver foot, eighteen small drivers in three columns above a blank lower half", "fit": "contain", "tone": "graphite", "credit": "avision.gr"}
+thumb: {"src": "../../assets/photos/cut-artcoustic-sl-12-6-2.webp", "alt": "The base plate at work: a dark grey SL 12-6 on its round silver foot, eighteen small drivers in three columns above a blank lower half", "fit": "contain", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -46,9 +47,9 @@ Passive means the crossover is inside the loudspeaker and an external amplifier 
 
 The front carries eighteen drivers, in six rows of three. Dividing the work among many small diaphragms is one way to obtain output from a cabinet too shallow for a large cone with a deep magnet. Each unit moves a little; the group moves a useful amount of air. The price is geometry. A group of drivers is a larger source than a single one, and it asks the listener to sit far enough back for the separate contributions to arrive as one sound.
 
-![Eighteen black drivers, six rows of three, on a white panel against a pale wall](../../assets/photos/fade-artcoustic-sl-12-6-1.webp)
+![The smaller SL Evolve 12-6, which is easily confused with the SL 12-6: eighteen black drivers, six rows of three, on a white wall panel](../../assets/photos/fade-artcoustic-sl-12-6-1.webp)
 
-*Eighteen black drivers, six rows of three, on a white panel against a pale wall. Photo: stoneaudio.co.uk.*
+*The smaller SL Evolve 12-6, which is easily confused with the SL 12-6: eighteen black drivers, six rows of three, on a white wall panel. Photo: stoneaudio.co.uk.*
 
 <!-- cut -->
 
@@ -64,7 +65,7 @@ Compare a small sealed speaker of 85 dB sensitivity. To reach the same level at 
 
 Another concern takes its place. A 104 dB loudspeaker will report hiss that an 85 dB design would keep to itself, and it will spend most evenings within the first watt, where an amplifier's noise and crossover distortion are largest in proportion to the music. A quiet output stage is worth more here than a heavy one. So is a sensible gain structure, because a volume control that is already loud at eight o'clock leaves little room for a late-night string quartet.
 
-One gap matters before you choose that amplifier: the impedance is not specified. A solid-state design with a low output impedance will probably be untroubled. A low-power valve amplifier, which the sensitivity seems to invite, is another matter, since its higher output impedance lets the loudspeaker's load alter the tonal balance. Ask the dealer for the impedance curve first.
+One gap matters before you choose that amplifier: the impedance is given by one German dealer as a nominal 8 ohms, and nobody says how far it falls. A solid-state design with a low output impedance will probably be untroubled. A low-power valve amplifier, which the sensitivity seems to invite, is another matter, since its higher output impedance lets the loudspeaker's load alter the tonal balance. Ask the dealer for the impedance curve first.
 
 ## The Missing Octave
 

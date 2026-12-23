@@ -14,13 +14,15 @@ summary: "Before it needs a listening room, the DB Systems DB-1B needs a shelf. 
 date: "2026-05-10"
 updated: "2026-12-23"
 readMinutes: 8
+price: "$650 / with supply, 1985"
+priceUsd: 650
 type: "Preamplifier"
 pros: ["Phono input not fussy about cartridges", "Useful separate tone control"]
 cons: ["Volume control is a recurring weak point", "Several boxes to house"]
 pull: "With a good moving magnet or moving iron, the preamplifier is on home ground, and the odd thing is how little it offers its owner to admire."
-sources: [{"label": "AudioKarma: db systems db 1 preamplifier db 4 mc pre preamplifier 1977 audio review", "url": "https://audiokarma.org/forums/threads/db-systems-db-1-preamplifier-db-4-mc-pre-preamplifier-1977-audio-review.1009293/#post-17545809"}, {"label": "Audiogon: subwoofers are a superlative room treatment", "url": "https://forum.audiogon.com/discussions/subwoofers-are-a-superlative-room-treatment/post?postid=2746734#2746734"}, {"label": "Steve Hoffman Music Forums: in praise of tone controls", "url": "https://forums.stevehoffman.tv/threads/in-praise-of-tone-controls.743559/page-7"}, {"label": "diyAudio: does anyone else hate the term soundstage", "url": "https://www.diyaudio.com/community/threads/does-anyone-else-hate-the-term-soundstage.250850/page-16#post-3851715"}, {"label": "community.classicspeakerpages.net: db 1b5 vs db 15b vs allison esw", "url": "https://community.classicspeakerpages.net/topic/11207-db-1b5-vs-db-15b-vs-allison-esw/"}, {"label": "renaissa.blog03.linkclub.jp", "url": "http://renaissa.blog03.linkclub.jp/?&blogid=4852&archive=2009-2-21"}]
-image: {"src": "../../assets/photos/fade-db-systems-db-1b-1.webp", "alt": "From the wider DB Systems range, not the DB-1B", "fit": "cover", "tone": "graphite", "credit": "eiaudio.de"}
-thumb: {"src": "../../assets/photos/fade-db-systems-db-1b-1.webp", "alt": "From the wider DB Systems range, not the DB-1B", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: db systems db 1 preamplifier db 4 mc pre preamplifier 1977 audio review", "url": "https://audiokarma.org/forums/threads/db-systems-db-1-preamplifier-db-4-mc-pre-preamplifier-1977-audio-review.1009293/#post-17545809"}, {"label": "Audiogon: subwoofers are a superlative room treatment", "url": "https://forum.audiogon.com/discussions/subwoofers-are-a-superlative-room-treatment/post?postid=2746734#2746734"}, {"label": "Steve Hoffman Music Forums: in praise of tone controls", "url": "https://forums.stevehoffman.tv/threads/in-praise-of-tone-controls.743559/page-7"}, {"label": "diyAudio: does anyone else hate the term soundstage", "url": "https://www.diyaudio.com/community/threads/does-anyone-else-hate-the-term-soundstage.250850/page-16#post-3851715"}, {"label": "community.classicspeakerpages.net: db 1b5 vs db 15b vs allison esw", "url": "https://community.classicspeakerpages.net/topic/11207-db-1b5-vs-db-15b-vs-allison-esw/"}, {"label": "renaissa.blog03.linkclub.jp", "url": "http://renaissa.blog03.linkclub.jp/?blogid=4852&archive=2009-2-21"}, {"label": "Audio, October 1985: annual equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/80s/Audio-1985-10.pdf"}]
+image: {"src": "../../assets/photos/fade-db-systems-db-1b-1.webp", "alt": "A preamplifier of the DB-1 series: matt black panel, three silver knobs, phono low-cut and high-cut switches and the small db badge", "fit": "cover", "tone": "graphite", "credit": "eiaudio.de"}
+thumb: {"src": "../../assets/photos/fade-db-systems-db-1b-1.webp", "alt": "A preamplifier of the DB-1 series: matt black panel, three silver knobs, phono low-cut and high-cut switches and the small db badge", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 

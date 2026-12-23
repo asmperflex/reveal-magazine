@@ -604,7 +604,6 @@
   "616": "vivid-audio-giya-g1-spirit",
   "617": "avalon-acoustics-ascendant",
   "618": "sound-lab-ultimate-u-1px",
-  "619": "candeias-modelo-ii-d-a",
   "620": "simaudio-moon-888",
   "621": "dodd-audio-battery-powered-tube-preamp",
   "622": "audiovalve-assistent-50",
@@ -783,6 +782,7 @@
   "397": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/stax-sr-009.md)",
   "437": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/fostex-th900mk2.md)",
   "478": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/ergo-amt.md)",
-  "560": "not imported 2026-12-23: in-ear headphones (EarSonics EM10), which Reveal does not cover"
+  "560": "not imported 2026-12-23: in-ear headphones (EarSonics EM10), which Reveal does not cover",
+  "619": "withdrawn 2026-12-23: no usable photo of the machine could be found (draft kept in src/content/drafts/candeias-modelo-ii-d-a.md)"
  }
 }
