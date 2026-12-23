@@ -480,22 +480,118 @@ main{counter-reset:sec}
 .brands .bcr{font:500 italic 16px/1.35 var(--display);color:var(--rose)}
 
 /* ---------- Comparator ---------- */
-.pickers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
-.pickers select{width:100%}
-@media(width<=700px){.pickers{grid-template-columns:minmax(0,1fr)}}
-.ktbl{overflow-x:auto;margin-bottom:12px}
-.kt{min-width:620px;table-layout:fixed}
-.kt th:first-child{width:22%}
-.kt thead th{vertical-align:bottom;border-bottom:1px solid var(--ink);padding-bottom:18px}
-.kt thead a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink)}
-.kt thead .stage{aspect-ratio:4/3;margin-bottom:12px}
-.kt thead small{font:700 10.5px/1.2 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-.kt thead b{font:600 22px/1.15 var(--display)}
+.kx{display:grid;grid-template-columns:21% minmax(0,1fr);gap:24px;align-items:stretch;scroll-margin-top:84px}
+.kbar{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:20px}
+.kbar .kick{margin-bottom:10px}
+.kbar b{display:block;font:600 clamp(24px,2.3vw,32px)/1.08 var(--display)}
+.kbar p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--mute)}
+.kclear{min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:999px;background:none;color:var(--ink);font:700 13.5px var(--sans);cursor:pointer;transition:background .2s,color .2s}
+.kclear:hover{background:var(--ink);color:var(--paper)}
+.kslots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}
+.kslot{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding-bottom:20px}
+.kslot>a{display:block;width:100%;margin-bottom:16px}
+.kslot .stage{aspect-ratio:4/3;width:100%}
+.kslot small,.ktrios small,.kt thead small{font:700 10.5px/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.kslot>b{font:600 clamp(20px,1.9vw,25px)/1.12 var(--display);margin:5px 0 4px;overflow-wrap:anywhere}
+.kchange{margin-top:auto;min-height:44px;padding:0;border:0;background:none;color:var(--mute);font:600 13.5px var(--sans);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;cursor:pointer}
+.kchange:hover{color:var(--ink)}
+.kout{position:absolute;z-index:2;top:0;right:0;width:44px;height:44px;border:0;background:radial-gradient(circle,rgba(233,229,222,.86) 14.5px,rgba(233,229,222,0) 15.5px);color:var(--ink);font:300 24px/1 var(--sans);cursor:pointer}
+.kout:hover{opacity:.6}
+/* an empty place: a dark plinth under a single lamp, waiting */
+.kadd{width:100%;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:12px;border:0;cursor:pointer;color:var(--nink);font:600 italic clamp(17px,1.5vw,21px)/1.2 var(--display);background:radial-gradient(44% 40% at 50% 42%,rgba(216,192,143,.2),rgba(216,192,143,0)),linear-gradient(#1c1d20,#121315);transition:background-color .3s,opacity .3s}
+.kadd i{position:relative;width:44px;height:44px;border:1px solid var(--gold-l);border-radius:50%;transition:background .25s}
+.kadd i::before,.kadd i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1px;background:var(--gold-l);translate:-50% -50%}
+.kadd i::after{rotate:90deg}
+.kadd:hover:enabled i{background:rgba(216,192,143,.18)}
+.kadd:disabled{opacity:.45;cursor:default}
+/* the photographs lose their box here too */
+:is(.kslot,.kpix) .stage:is(.fx-cut,.fx-fade,.fx-melt){background:none;overflow:visible}
+:is(.kslot,.kpix) .stage:is(.fx-cut,.fx-fade,.fx-melt)::after{display:none}
+:is(.kslot,.kpix) .fx-cut>img{padding:3%;filter:drop-shadow(0 16px 14px rgba(30,22,14,.32))}
+:is(.kslot,.kpix) .fx-melt>img{padding:2%;mix-blend-mode:multiply}
+:is(.kslot,.kpix) .fx-fade>img{-webkit-mask:var(--melt);-webkit-mask-composite:source-in;mask:var(--melt);mask-composite:intersect}
+.kt,.kt tbody{display:block}
+.kt{border-top:1px solid var(--ink)}
+.kt tr{display:grid;grid-template-columns:21% repeat(3,minmax(0,1fr));column-gap:24px;border-bottom:1px solid var(--line);padding-block:15px}
+.kt :is(th,td){width:auto;padding:0;border:0;overflow-wrap:break-word}.kt th:focus{outline:0}
+.kt thead{display:block;position:sticky;top:57px;z-index:5;height:0}
+.kt thead tr{background:var(--paper);border-color:var(--ink);padding-block:11px;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.named .kt thead tr{opacity:1;visibility:visible}
+.kt thead th{font:600 16px/1.2 var(--display)}.kt thead small{display:block;margin-bottom:3px}
+.klone{display:block;min-height:44px;margin:12px 0 0;padding:0;border:0;background:none;color:var(--ink);font:600 14px var(--sans);text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;cursor:pointer}
+#kOut:not(:empty){margin-bottom:28px}
 .kt tbody th{font-size:13.5px}
-.kt tr.pr td{font:600 20px/1.2 var(--display);color:var(--ink)}
+.kt tr.pr td{font:600 19px/1.3 var(--display);color:var(--ink)}
+.kt .na{color:var(--mute);opacity:.6}
+.kt ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.kt li{padding-left:15px;position:relative}.kt li::before{content:"";position:absolute;left:0;top:.75em;width:7px;height:1px;background:var(--gold)}
 .kt .best{color:var(--rose);font-weight:700}
 .kt .best::after{content:" ★";font-size:.85em}
-@media(width<=700px){.kt th:first-child{position:sticky;left:0;background:var(--paper);z-index:1}}
+.ktrios{margin:26px 0 34px;padding-top:26px;border-top:1px solid var(--line)}
+.ktrios h2{font-size:clamp(24px,2.4vw,32px);margin-bottom:22px}
+.ktrios>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 32px}
+.ktrios a{display:flex;flex-direction:column;gap:7px;text-decoration:none}
+.ktrios a b{font:600 19px/1.25 var(--display);transition:color .2s}.ktrios a:hover b{color:var(--rose)}
+.kpix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}.kpix .stage{aspect-ratio:3/4}
+/* the collection: a dark drawer of names */
+html:has(.kdlg[open]){overflow:hidden}
+.kdlg{background-image:none;width:min(680px,calc(100vw - 32px));max-width:none;height:min(760px,calc(100dvh - 48px));max-height:none;padding:0;border:1px solid rgba(216,192,143,.3);color:var(--nink);overflow:hidden}
+.kdlg[open]{display:flex;flex-direction:column;animation:kup .28s cubic-bezier(.2,.7,.2,1)}
+@keyframes kup{from{opacity:0;transform:translateY(18px)}}
+.kdlg::backdrop{background:rgba(10,10,12,.66)}
+.khead{padding:22px 26px 14px;border-bottom:1px solid var(--line)}
+.khead>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.khead h2{font-size:clamp(25px,3vw,32px)}.khead h2:focus{outline:0}
+.kx-close{flex:none;width:44px;height:44px;margin-right:-12px;border:0;background:none;color:var(--nink);font:300 30px/1 var(--sans);cursor:pointer}
+#kLock{margin:4px 0 0;font-size:14px;color:var(--nmute)}
+#kLock span{margin-right:6px}
+#kLock button{min-height:44px;padding:0;border:0;background:none;color:var(--gold-l);font:600 14px var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.khead input{width:100%;height:50px;margin-top:8px;padding:0;border:0;border-bottom:1px solid var(--gold-l);border-radius:0;background:none;color:var(--nink);font:500 17px var(--sans);appearance:none;-webkit-appearance:none}
+.khead input::placeholder{color:var(--nmute);opacity:1}.khead input:focus{outline:0;box-shadow:0 1px 0 var(--gold-l)}
+.khead input::-webkit-search-cancel-button{filter:invert(1) grayscale(1)}
+.kkinds{display:flex;gap:6px;margin:14px -26px 0;padding:2px 26px}
+.kkinds button{flex:none;min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--nink);font:500 13.5px var(--sans);cursor:pointer}
+.kkinds button[aria-pressed=true]{background:var(--gold-l);border-color:var(--gold-l);color:var(--night);font-weight:700}
+.klist{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:0 26px 26px;scrollbar-width:thin;scrollbar-color:#55524b transparent}
+.klist h3{position:sticky;top:0;z-index:1;padding:18px 0 10px;background:var(--night);font:700 11px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l)}
+.klist ul{list-style:none;margin:0;padding:0}
+.klist li{content-visibility:auto;contain-intrinsic-size:auto 58px}
+.klist button{width:100%;min-height:58px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:9px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--nink);text-align:left;font:600 18px/1.2 var(--display);cursor:pointer}
+.klist button:hover:enabled{background:rgba(216,192,143,.08)}
+.klist button:focus-visible{outline-offset:-2px}
+.klist small{display:block;font:600 11.5px/1.3 var(--sans);letter-spacing:.06em;color:var(--nmute);margin-bottom:2px}
+.klist em{flex:none;font:500 12px var(--sans);color:var(--gold-l)}
+.klist button:disabled{opacity:.5;cursor:default}
+.knone span{font-style:italic}
+.kempty{padding:40px 0;text-align:center;color:var(--nmute)}
+@media(width<=820px){
+  .kx{grid-template-columns:minmax(0,1fr);gap:14px}
+  .kbar{flex-direction:row;align-items:flex-end;padding-bottom:4px}
+  .kclear{flex:none;white-space:nowrap;padding:0 16px}
+  .kslots{gap:14px 12px}
+  .kslot{padding-bottom:6px}
+  .kslot>b{font-size:17px}.kslot small{letter-spacing:.12em;font-size:9.5px}.kslot>a{margin-bottom:8px}
+  .kout{top:-6px;right:-6px}
+  .kadd{font-size:14.5px;gap:10px;padding:6px}.kadd i{width:36px;height:36px}
+  /* one chosen: it stands beside one open place. two chosen: the third place becomes a slim bar below them */
+  .kx:is([data-n="1"],[data-n="2"]) .kslots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kx[data-n="1"] .kslot:nth-child(3){display:none}
+  .kx[data-n="2"] .kslot:nth-child(3){grid-column:1/-1}
+  .kx[data-n="2"] .kslot:nth-child(3) .kadd{aspect-ratio:auto;min-height:56px;flex-direction:row}
+  .kx[data-n="2"] .kslot:nth-child(3) i{width:26px;height:26px}
+  /* the table: each figure's name runs above its values, so three columns fit a phone */
+  .kt tr{grid-template-columns:repeat(var(--n),minmax(0,1fr));column-gap:12px;padding-block:12px}
+  .kt tbody th{grid-column:1/-1;padding-bottom:6px;font:700 10.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .kt td{font-size:14px;line-height:1.45;hyphens:auto}
+  .kt tr.pr td{font-size:15px}
+  .kt thead tr{padding-block:9px}.kt thead th{font-size:14px}.kt thead th:first-child{display:none}
+  .kt thead small{font-size:9px;letter-spacing:.1em}
+  .kt .more{white-space:normal}
+  .kdlg{width:100vw;height:calc(100dvh - 28px);margin:auto 0 0;border-width:1px 0 0}
+  .khead{padding:14px 18px 12px}.kkinds{margin-inline:-18px;padding-inline:18px}.klist{padding-inline:18px}
+}
+@media(width<=360px){.kt td{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){.kdlg[open]{animation:none}}
 
 /* ---------- Daily archive ---------- */
 .day+.day{margin-top:48px}
