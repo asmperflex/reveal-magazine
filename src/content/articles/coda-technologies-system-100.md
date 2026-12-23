@@ -23,8 +23,8 @@ pros: ["Low output impedance, so consistent with any loudspeaker", "Separate sup
 cons: ["Rectifiers run too hot, one review found", "Draws a great deal at idle"]
 pull: "An amplifier that idles this generously deserves a sound outlet and open air around it."
 sources: [{"label": "Audiogon: Coda amplifiers listing", "url": "https://www.audiogon.com/listings/lisbidda-coda-sensibly-priced-reference-performance-amplifiers-solid-state"}, {"label": "Audiogon: Coda equipment", "url": "http://forum.audiogonstaging.com/discussions/coda-equipment/post?postid=493908#493908"}, {"label": "Audio magazine: Coda System 100 review (March 1993)", "url": "https://gammaelectronics.xyz/audio_03-1993_coda.html"}]
-image: {"src": "../../assets/photos/cut-coda-relative.webp", "alt": "A later Coda power amplifier from the S5 series, with a plain brushed front panel", "fit": "contain", "tone": "studio", "credit": "destinationhifi.com"}
-thumb: {"src": "../../assets/photos/cut-coda-relative.webp", "alt": "A later Coda power amplifier from the S5 series, with a plain brushed front panel", "fit": "contain", "tone": "studio"}
+image: {"src": "../../assets/photos/fade-coda-system-100-stack.webp", "alt": "The Coda System 100: the slim voltage amplifier resting on the finned current amplifier with its two large handles", "fit": "cover", "tone": "graphite", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/fade-coda-system-100-stack.webp", "alt": "The Coda System 100: the slim voltage amplifier resting on the finned current amplifier with its two large handles", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -35,6 +35,10 @@ The idea concerns a boundary. On a schematic, one can draw a line between the st
 Coda Technologies, founded by former Threshold engineers, built the wall. The System 100, a stereo power amplifier introduced in the early 1990s, places its input and voltage amplification in a unit called the 100v, and its output stages and power supply in another called the 100i. Two-conductor shielded cables run between them. The character of the design lies as much in that narrow passage as in either room.
 
 ## The Wall
+
+![The 100v voltage amplifier, one rack unit high, with the selector for balanced or unbalanced input](../../assets/photos/fade-coda-system-100-voltage.webp)
+
+*The 100v voltage amplifier, one rack unit high, with the selector for balanced or unbalanced input. Photo: Audiogon listing.*
 
 The designer's purpose was to eliminate crosstalk and distortion by keeping the sensitive front end away from the electrically noisy, high-current section. "Eliminate" is a large word, and engineering seldom grants it entirely. The intention is still physically sound. Large alternating currents create magnetic fields. Current drawn in pulses from a supply can disturb voltages that other circuits take to be steady. A conductor shared between a strong stage and a weak one gives the strong one a means of speaking where it was not invited.
 
@@ -61,6 +65,10 @@ The voltage gain is 26.5 dB, or about twenty-one times. A professional review me
 Frequency response is quoted from DC to 100 kHz at the −3 dB point. An amplifier that extends to DC places some trust in the equipment ahead of it, because a steady offset arriving at the input is, in principle, also something to be amplified. A buyer with an elderly preamplifier should check its output for DC before introducing the two.
 
 ## The Crowd
+
+![The current amplifier alone: bias and power lights, handles, and the words that name its job](../../assets/photos/cut-coda-system-100-current.webp)
+
+*The current amplifier alone: bias and power lights, handles, and the words that name its job. Photo: Audiogon listing.*
 
 The 100i employs 58 high-speed output transistors for each channel, all in the TO-220 package. It is a small and familiar case, the sort of part one might expect to find in modest numbers. Its virtue here lies in the plural. Current divided among many devices asks less of each, and heat divided among many mounting points has more paths by which to leave. A few large transistors would make a simpler drawing. The crowd makes each member's life easier, while giving the builder many more things to mount, feed and keep in agreement.
 

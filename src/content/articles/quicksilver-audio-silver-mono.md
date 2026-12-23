@@ -14,14 +14,15 @@ summary: "The Silver Mono is a hand-wired pair of KT88 amplifiers from 1991, sti
 date: "2026-09-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,945 / pair, for the current Silver 88"
+price: "$2,450 / pair, when new, Audiogon Bluebook"
+priceUsd: 2450
 type: "Push-pull valve monoblocks"
 specs: [["Power", "90 W per channel"], ["Output tubes", "Two KT88 per amplifier"], ["Other tubes", "12AX7, 12BH7, GZ34"], ["Speaker taps", "1, 4 and 8 Ω"], ["Introduced", "1991"]]
 specSource: "Figures from owners and dealers. For official information, consult Quicksilver Audio."
 pros: ["Full midrange with a gentle top", "Easy to maintain at home"]
 cons: ["List and manual give different bias figures", "Less transparent than VTL to one listener"]
 pull: "Routine setting is a job for the owner, not the service bench."
-sources: [{"label": "Steve Hoffman Music Forums: Quicksilver Audio", "url": "https://forums.stevehoffman.tv/threads/quicksilver-audio.1217631/"}, {"label": "Audiogon: VTL ST-85 against Quicksilver Silver Sixty", "url": "https://forum.audiogon.com/discussions/vtl-st-85-vs-quicksilver-silver-sixty?sort_order=desc"}, {"label": "Audiogon: used Silver 88 listing", "url": "https://www.audiogon.com/listings/lisa00ji-quicksilver-audio-silver-88-mono-tube-power-amplifier-pair-22871-tube"}, {"label": "AudioKarma: Quicksilver amplifiers", "url": "https://audiokarma.org/forums/threads/quicksilver-amplifiers.221199/page-2#post-5237318"}, {"label": "HiFiVerse: Quicksilver Audio", "url": "https://www.hifiverse.io/fr/brands/brand-quicksilver-audio"}, {"label": "StereoBuyers: Quicksilver Audio models", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/quicksilver-audio/"}, {"label": "LP Gear: Quicksilver Silver 88 specifications and price", "url": "https://www.lpgear.com/product/QUICKSILVERSIL88.html"}]
+sources: [{"label": "Steve Hoffman Music Forums: Quicksilver Audio", "url": "https://forums.stevehoffman.tv/threads/quicksilver-audio.1217631/"}, {"label": "Audiogon: VTL ST-85 against Quicksilver Silver Sixty", "url": "https://forum.audiogon.com/discussions/vtl-st-85-vs-quicksilver-silver-sixty?sort_order=desc"}, {"label": "Audiogon: used Silver 88 listing", "url": "https://www.audiogon.com/listings/lisa00ji-quicksilver-audio-silver-88-mono-tube-power-amplifier-pair-22871-tube"}, {"label": "AudioKarma: Quicksilver amplifiers", "url": "https://audiokarma.org/forums/threads/quicksilver-amplifiers.221199/page-2#post-5237318"}, {"label": "HiFiVerse: Quicksilver Audio", "url": "https://www.hifiverse.io/fr/brands/brand-quicksilver-audio"}, {"label": "StereoBuyers: Quicksilver Audio models", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/quicksilver-audio/"}, {"label": "LP Gear: Quicksilver Silver 88 specifications and price", "url": "https://www.lpgear.com/product/QUICKSILVERSIL88.html"}, {"label": "Audiogon Bluebook: Quicksilver Silver", "url": "https://www.audiogon.com/bluebook/brands/quicksilver/products/quicksilver-silver"}]
 image: {"src": "../../assets/photos/fade-quicksilver-kt88-pair.webp", "alt": "A pair of Quicksilver KT88 monoblocks, a related model and not the Silver Mono itself", "fit": "cover", "tone": "graphite", "credit": "audiophileshop.com.au"}
 thumb: {"src": "../../assets/photos/fade-quicksilver-kt88-pair.webp", "alt": "A pair of Quicksilver KT88 monoblocks, a related model and not the Silver Mono itself", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
@@ -31,7 +32,7 @@ One owner has lived with a VTL ST-85, the older 60-watt Quicksilver Silver Mono 
 
 A quieter disagreement exists on paper. Quicksilver's published bias list gives 80 milliamps for Silver Mono amplifiers running KT88 output tubes. One owner, citing his manual, gives 90 milliamps per amp. The gap is 10 milliamps, or 12.5 percent of the lower figure, and it has nothing to do with taste, room or loudspeaker. It concerns a screw on top of the chassis and the number an owner should reach by turning it.
 
-The Silver Mono is a hand-wired, push-pull monoblock of deliberately plain construction, introduced in 1991 and still popular on the secondhand market. We found no reliable figure for its original price. Its successor in the current range, the 80-watt Silver 88, is listed by LP Gear at $4,945 a pair, and that is the sum a used pair has to be weighed against by anyone who wants KT88 power without a circuit board. A buyer might expect such a thing to arrive with its questions settled. Who, then, is right about an amplifier this simple?
+The Silver Mono is a hand-wired, push-pull monoblock of deliberately plain construction, introduced in 1991 and still popular on the secondhand market. Audiogon's price guide gives $2,450 a pair when new. Its successor in the current range, the 80-watt Silver 88, is listed by LP Gear at $4,945 a pair, and that is the sum a used pair has to be weighed against by anyone who wants KT88 power without a circuit board. A buyer might expect such a thing to arrive with its questions settled. Who, then, is right about an amplifier this simple?
 
 ## Two Figures for One Screw
 
@@ -48,6 +49,10 @@ Respect the voltages while you are at it. A screw on top is a convenience. It do
 ## What Was Put on the Chassis in 1991
 
 The circuit says a good deal about what its designer cared for.
+
+![A pair of Silver Monos from above with the tubes removed: two black transformers, three capacitors and polished steel on each](../../assets/photos/fade-quicksilver-silver-mono-top.webp)
+
+*A pair of Silver Monos from above with the tubes removed: two black transformers, three capacitors and polished steel on each. Photo: Audiogon listing.*
 
 Each monoblock uses two KT88 output tubes in push-pull and is rated at 90 watts. A 12AX7, a 12BH7 and a GZ34 complete the set. The first two are long-established dual triodes, the 12AX7 a high-gain type and the 12BH7 a medium-gain one. The GZ34 is a rectifier, which means the high-voltage supply passes through a vacuum tube and not through silicon diodes. A tube rectifier brings that supply up gradually and gives away some voltage under load. It is also one more tube to replace, a trade its adherents make willingly.
 

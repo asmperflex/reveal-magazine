@@ -23,8 +23,8 @@ pros: ["Two outputs, valve and solid state", "Relaxed, detailed midrange"]
 cons: ["Rare on the used market", "Solid-state output needs a volume control or preamplifier"]
 pull: "A player may supply pitch and rhythm perfectly well while giving rather less of either."
 sources: [{"label": "Audiogon: Granite Audio Model 657 tube CD player", "url": "https://forum.audiogon.com/posts/196440"}, {"label": "Audio Asylum: owner review, May 2002", "url": "https://www.audioasylum.com/reviews/CD-Player-Recorder/Granite-Audio/657-Tube-CD-Player/digital/44685.html"}, {"label": "Audio Asylum: owner review, June 2002", "url": "https://www.audioasylum.com/reviews/CD-Player-Recorder/Granite-Audio/657-Tube-CD-Player/digital/45687.html"}, {"label": "Audiogon: used Granite 657 listing", "url": "https://www.audiogon.com/listings/granite-audio-657-cdp"}, {"label": "Audiogon: review of the Granite 650", "url": "https://forum.audiogon.com/discussions/review-granite-audio-650-cd-player"}]
-image: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative background. No photo of the Model 657 was available.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-granite-audio-model-657-cd-player-1.webp", "alt": "A decorative background. No photo of the Model 657 was available.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-granite-audio-657-front.webp", "alt": "The Granite Audio 657: a black case behind a speckled granite-look front panel, with the disc drawer and display in the centre", "fit": "contain", "tone": "studio", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/cut-granite-audio-657-front.webp", "alt": "The Granite Audio 657: a black case behind a speckled granite-look front panel, with the disc drawer and display in the centre", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -35,6 +35,10 @@ The player had a suggested price of $2,900 in 2002, and it was aimed at the owne
 Some owners have not. Where their accounts name a door, it is the solid-state one.
 
 This is a little awkward for a tube player, rather like learning that the regulars at a celebrated front entrance have all been using the side gate.
+
+![The 657 with its own remote control. Nothing on the front hints at the two outputs behind](../../assets/photos/fade-granite-audio-657-remote.webp)
+
+*The 657 with its own remote control. Nothing on the front hints at the two outputs behind. Photo: Audiogon listing.*
 
 ## Two Doors at the Back
 
