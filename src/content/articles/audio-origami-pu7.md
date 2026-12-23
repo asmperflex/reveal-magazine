@@ -14,14 +14,14 @@ summary: "The part to fear on a Syrinx PU3 was the one that held its armtube on.
 date: "2026-05-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£3,300 / 9-inch"
+price: "£3,300 / 9-inch PU7 GTS, 2026"
 type: "Tonearm"
 pros: ["Built around the owner's cartridge", "Simple, secure fixings"]
 cons: ["One reviewer found it microphonic", "No fine adjustment of tracking force"]
 pull: "The owner is no longer asked to judge how tight is too tight on a fine thread."
-sources: [{"label": "Stereophile: analog corner 231 palmer audio 25 turntable audio origami pu7 tonearm", "url": "https://www.stereophile.com/content/analog-corner-231-palmer-audio-25-turntable-audio-origami-pu7-tonearm?qt-related_posts=1#qt-related_posts"}, {"label": "Hi-Fi+: audio origami pu7 and uniarm tonearms", "url": "https://hifiplus.com/articles/audio-origami-pu7-and-uniarm-tonearms/"}, {"label": "theaudiobeat.com: audio origami pu7 print", "url": "https://www.theaudiobeat.com/equipment/audio_origami_pu7_print.htm"}, {"label": "Naim Audio Community: linn ekos se vs audio origami pu 7", "url": "https://community.naimaudio.com/t/linn-ekos-se-vs-audio-origami-pu-7/46561/9"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/mem2112/posts"}, {"label": "Audiogon: audio origami pu7 tonearms", "url": "https://www.audiogon.com/listings/lisa7i99-audio-origami-pu7-tonearms"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-2085.html?s=fa25ee42c07aa747a00cc1b487d6e108"}, {"label": "audio-origami.co.uk: pu7 gts tonearm", "url": "https://www.audio-origami.co.uk/pu7-gts-tonearm"}, {"label": "audiotechnique.com", "url": "https://www.audiotechnique.com/blog/categories/%e5%99%a8%e6%9d%90/page/18"}]
-image: {"src": "../../assets/photos/fade-audio-origami-pu7-1.webp", "alt": "The Audio Origami PU7 in silver: cylindrical counterweight astern, cueing lever and armrest amidships, and very little that looks as if it is there for decoration", "fit": "cover", "tone": "graphite", "credit": "audio-origami.co.uk"}
-thumb: {"src": "../../assets/photos/fade-audio-origami-pu7-1.webp", "alt": "The Audio Origami PU7 in silver: cylindrical counterweight astern, cueing lever and armrest amidships, and very little that looks as if it is there for decoration", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: analog corner 231 palmer audio 25 turntable audio origami pu7 tonearm", "url": "https://www.stereophile.com/content/analog-corner-231-palmer-audio-25-turntable-audio-origami-pu7-tonearm?qt-related_posts=1#qt-related_posts"}, {"label": "Hi-Fi+: audio origami pu7 and uniarm tonearms", "url": "https://hifiplus.com/articles/audio-origami-pu7-and-uniarm-tonearms/"}, {"label": "theaudiobeat.com: audio origami pu7 print", "url": "https://www.theaudiobeat.com/equipment/audio_origami_pu7_print.htm"}, {"label": "Naim Audio Community: linn ekos se vs audio origami pu 7", "url": "https://community.naimaudio.com/t/linn-ekos-se-vs-audio-origami-pu-7/46561/9"}, {"label": "Audiogon: audio origami pu7 tonearms", "url": "https://www.audiogon.com/listings/lisa7i99-audio-origami-pu7-tonearms"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-2085.html?s=fa25ee42c07aa747a00cc1b487d6e108"}, {"label": "audio-origami.co.uk: pu7 gts tonearm", "url": "https://www.audio-origami.co.uk/pu7-gts-tonearm"}, {"label": "audiotechnique.com", "url": "https://www.audiotechnique.com/blog/categories/%e5%99%a8%e6%9d%90/page/18"}]
+image: {"src": "../../assets/photos/cut-audio-origami-pu7-1.webp", "alt": "The Audio Origami PU7 in silver: cylindrical counterweight astern, cueing lever and armrest amidships, and very little that looks as if it is there for decoration", "fit": "contain", "tone": "studio", "credit": "audio-origami.co.uk"}
+thumb: {"src": "../../assets/photos/cut-audio-origami-pu7-1.webp", "alt": "The Audio Origami PU7 in silver: cylindrical counterweight astern, cueing lever and armrest amidships, and very little that looks as if it is there for decoration", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -73,9 +73,9 @@ That Palmer is the 2.5 turntable, and one veteran West Coast retailer considers 
 
 Linn LP12 owners are an obvious constituency, and one has moved from an Ekos SE to a PU7. A Linn adapter collar is required. The modern PU7 and PU8 have also dropped the third-point mounting for Linn cartridges, which one dealer considers a pity. If you own such a cartridge, so will you.
 
-![A later version of the PU7, pictured in a longer and a shorter length, with polished steel armtubes, cylindrical headshells and counterweights on view](../../assets/photos/fade-audio-origami-pu7-2.webp)
+![The PU7 in a longer and a shorter length, with polished armtubes, slotted headshells and cylindrical counterweights on view](../../assets/photos/cut-audio-origami-pu7-2.webp)
 
-*A later version of the PU7, pictured in a longer and a shorter length, with polished steel armtubes, cylindrical headshells and counterweights on view. Photo: audio-origami.co.uk.*
+*The PU7 in a longer and a shorter length, with polished armtubes, slotted headshells and cylindrical counterweights on view. Photo: audio-origami.co.uk.*
 
 Options move the price. A 9-inch example in black was tested at £2,460, and a Deluxe Signature model has been listed at £3,500. One review sample arrived with a five-pin connector lacking the usual collar and locating slot, leaving it open to accidental disconnection or bent pins. That was a non-standard arrangement specified for that particular arm by another reviewer, and Audio Origami does not recommend it. When almost anything can be ordered, some restraint falls to the customer.
 
@@ -93,7 +93,7 @@ A ProJect Carbon arm fared less well, sounding coarse and crude beside the PU7's
 
 The later PU7 GTS, dated 2026, reads very much like a reply to the tapping. Its armtube is a constrained-layer construction, with an aluminium or titanium outer tube and a suspended carbon-fibre inner tube bonded with damping resin. In such a structure, bending shears the layer between the two tubes, which turns some of the vibration into heat before it can ring on. The GTS also adds what Audio Origami calls the Meta-Material Arm Damping System, a Pro-Headshell with a Delrin cartridge enhancer, and Zavfino five-pin DIN connections.
 
-![Three layers at an open tube end: brushed metal outside, black carbon-fibre weave between and a white tube within](../../assets/photos/fade-audio-origami-pu7-3.webp)
+![Three layers at an open tube end: brushed metal outside, black carbon-fibre weave between and a white tube within](../../assets/photos/melt-audio-origami-pu7-3.webp)
 
 *Three layers at an open tube end: brushed metal outside, black carbon-fibre weave between and a white tube within. Photo: audio-origami.co.uk.*
 

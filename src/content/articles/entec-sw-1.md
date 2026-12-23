@@ -14,13 +14,15 @@ summary: "Picture a slender tower raised on a plot that was never large enough f
 date: "2026-06-05"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$4,500 / pair, new in 1982, per an owner"
+priceUsd: 4500
 type: "Subwoofer"
 pros: ["Fast, deep and tightly controlled", "Preferred to Velodyne's servo models"]
 cons: ["Servo and drivers are hard to repair", "93 pounds apiece"]
 pull: "The verdict is of some interest because both sides employ feedback, so the presence of a servo cannot by itself explain the preference."
-sources: [{"label": "Audiogon: entec sw 1 subwoofers", "url": "https://www.audiogon.com/listings/lisaidei-entec-sw-1-subwoofers"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/kink56/posts?page=6"}, {"label": "diyAudio: speaker building advice", "url": "https://www.diyaudio.com/community/threads/speaker-building-advice.361134/"}, {"label": "AudioKarma: hidden score on philly cl", "url": "https://audiokarma.org/forums/threads/hidden-score-on-philly-cl.279149/#post-3419204"}, {"label": "Audio Asylum", "url": "https://audioasylum.com/cgi/t.mpl?f=mug&m=149311"}, {"label": "audio-connexion.com: entec sw 1 series subwoofers w sc 1 crossover trade in", "url": "https://audio-connexion.com/entec-sw-1-series-subwoofers-w-sc-1-crossover-trade-in/"}]
-image: {"src": "../../assets/photos/fade-entec-sw-1-1.webp", "alt": "A decorative illustration, not a photograph of the SW-1: a pause at the foot of the tower before we inspect its supports", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-entec-sw-1-1.webp", "alt": "A decorative illustration, not a photograph of the SW-1: a pause at the foot of the tower before we inspect its supports", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: entec sw 1 subwoofers", "url": "https://www.audiogon.com/listings/lisaidei-entec-sw-1-subwoofers"}, {"label": "diyAudio: speaker building advice", "url": "https://www.diyaudio.com/community/threads/speaker-building-advice.361134/"}, {"label": "AudioKarma: hidden score on philly cl", "url": "https://audiokarma.org/forums/threads/hidden-score-on-philly-cl.279149/#post-3419204"}, {"label": "Audio Asylum", "url": "https://audioasylum.com/cgi/t.mpl?f=mug&m=149311"}, {"label": "audio-connexion.com: entec sw 1 series subwoofers w sc 1 crossover trade in", "url": "https://audio-connexion.com/entec-sw-1-series-subwoofers-w-sc-1-crossover-trade-in/"}, {"label": "Audiogon: Entec SW-1 listing", "url": "https://www.audiogon.com/listings/lis9fdfa"}]
+image: {"src": "../../assets/photos/cut-entec-sw-1-1.webp", "alt": "An Entec SW-1 with its grille off: three 10-inch woofers in a tall black baffle, a vertical brace running across all three", "fit": "contain", "tone": "studio", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/cut-entec-sw-1-1.webp", "alt": "An Entec SW-1 with its grille off: three 10-inch woofers in a tall black baffle, a vertical brace running across all three", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 

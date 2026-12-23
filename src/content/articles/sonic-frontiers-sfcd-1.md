@@ -78,9 +78,9 @@ A sealed design ages as one object. When a separate transport wears out, its own
 
 That mechanism is the chief worry with surviving players. One forum member attributes 85 per cent of the model's problems to the laser or transport. It is a single estimate, but original parts can become difficult to source as components age, which makes the warning hard to ignore. Transformers can fail too. One repairer found the original toroid's primary winding dead-shorted and beyond rescue, and fitted a custom EI-core replacement. Another owner's player developed a whooshing noise in the left channel that survived a relay replacement, raising the possibility of a failing DAC. A prospective buyer would be wise to play a disc from beginning to end, and to listen to each channel during quiet passages.
 
-![A later version of the SFCD-1: black front panel in a brushed silver-grey frame, with disc tray, dark display window and a row of transport buttons.](../../assets/photos/fade-sonic-frontiers-sfcd-1-2.webp)
+![An SFCD-1 at home: black front panel in a brushed silver-grey frame, with disc tray, dark display window and a row of transport buttons](../../assets/photos/fade-sonic-frontiers-sfcd-1-2.webp)
 
-*A later version of the SFCD-1: black front panel in a brushed silver-grey frame, with disc tray, dark display window and a row of transport buttons. Photo: hifi-unlimited.blogspot.com.*
+*An SFCD-1 at home: black front panel in a brushed silver-grey frame, with disc tray, dark display window and a row of transport buttons. Photo: hifi-unlimited.blogspot.com.*
 
 With no digital door, improvement has to happen inside the box or at its edges. Valve substitution is the gentlest route. Amperex 7308s, the JAN version and other new-old-stock Amperex types are frequent choices, and owners report better imaging, a richer sound and closer involvement with the music. Keep the original pair, since a change of valve is a change of voice and may not suit every system. One owner also praises a Shunyata Cobra power cord.
 

@@ -21,8 +21,8 @@ pros: ["Sweet, detailed and very quiet", "Configurable card by card"]
 cons: ["Failed modules are very hard to source", "Easy to connect wrongly"]
 pull: "It is a generous idea, though it places a small burden on the owner, who must know what he has."
 sources: [{"label": "What's Best Forum: cello audio suite with p603", "url": "https://www.whatsbestforum.com/threads/cello-audio-suite-with-p603.8138/"}, {"label": "Audiogon: solid state cello audio palette suite eq preamp 2017 04 24 preamplifiers 90057", "url": "https://www.audiogon.com/listings/solid-state-cello-audio-palette-suite-eq-preamp-2017-04-24-preamplifiers-90057-los-angeles-ca"}, {"label": "Audiogon: cello audio palate or suite still worth buying", "url": "https://forum.audiogon.com/discussions/cello-audio-palate-or-suite-still-worth-buying/post?postid=778086"}, {"label": "diyAudio: cello preamp pictures", "url": "https://www.diyaudio.com/community/threads/cello-preamp-pictures.104528/page-2"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/web2022/mobile/board/view.asp?table=brd_10270&pid=25428&brdcat=130"}, {"label": "eevblog.com: i need a datasheet or reference", "url": "https://www.eevblog.com/forum/projects/i-need-a-datasheet-or-reference/?prev_next=prev"}]
-image: {"src": "../../assets/photos/fade-cello-audio-suite-1.webp", "alt": "Silver panels, black knobs, toggle switches and printed scales: the Audio Suite presents its choices in plain view.", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-cello-audio-suite-1.webp", "alt": "Silver panels, black knobs, toggle switches and printed scales: the Audio Suite presents its choices in plain view.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-cello-audio-suite-1.webp", "alt": "Silver panels, black knobs, toggle switches and printed scales: the Audio Suite presents its choices in plain view.", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/cut-cello-audio-suite-1.webp", "alt": "Silver panels, black knobs, toggle switches and printed scales: the Audio Suite presents its choices in plain view.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -42,7 +42,7 @@ You buy the functions you need and leave the rest. A listener with no turntable 
 
 Choice of this kind was never cheap. A price sheet from 1991 put the P603 module alone at $5,000; with mainframe and power supply, the total went well above $12,000 in the dollars of that year. The supply is a separate Master unit, joined to the mainframe by a multi-line cable and set up for 230V operation with 115V switchable. A buyer importing a Suite should check that setting before anything is plugged into the wall.
 
-![At the back, the modular plan shows itself: plug-in sections, XLR and RCA-style jacks, red and black binding posts and the five-terminal master supply block.](../../assets/photos/fade-cello-audio-suite-2.webp)
+![At the back, the modular plan shows itself: plug-in sections, XLR and RCA-style jacks, red and black binding posts and the five-terminal master supply block.](../../assets/photos/cut-cello-audio-suite-2.webp)
 
 *At the back, the modular plan shows itself: plug-in sections, XLR and RCA-style jacks, red and black binding posts and the five-terminal master supply block. Photo: auralhifi.com.*
 

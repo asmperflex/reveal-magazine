@@ -14,13 +14,14 @@ summary: "A violin has a small spruce dowel standing inside it. The luthier call
 date: "2026-06-08"
 updated: "2026-12-23"
 readMinutes: 9
+price: "€6,200 / when new, per a German dealer"
 type: "Turntable"
 pros: ["Tonally balanced, with deep bass", "A clear step up from a Rega P9 for one owner"]
 cons: ["Motor noise reported on some units", "A rival proved more exact in the lowest octaves"]
 pull: "If listeners can hear a change of supply as a change of character, the box on the shelf below matters more than the modest platter suggests."
-sources: [{"label": "Audiogon: bauer audio dps 3 turntables", "url": "https://www.audiogon.com/listings/lisai4d9-bauer-audio-dps-3-turntables"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/143395-probleme-bauer-dps-3/&postID=1907544#post1907544"}, {"label": "Naim Audio Community: dps tt anyone", "url": "https://community.naimaudio.com/t/dps-tt-anyone/46472/36"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/171399-der-bauer-und-sein-arm/&postID=2780973#post2780973"}, {"label": "bauer-audio.de", "url": "https://www.bauer-audio.de/index.html"}, {"label": "stereo.ru: q46k1 test proigryvatelya vinilovyh plastinok bauer audio dps 3 nocturne redkaya", "url": "https://stereo.ru/p/q46k1-test-proigryvatelya-vinilovyh-plastinok-bauer-audio-dps-3-nocturne-redkaya/1072#1072"}]
-image: {"src": "../../assets/photos/fade-bauer-audio-dps-3-1.webp", "alt": "A later version of the dps 3 in high-gloss black, with a two-tier plinth, black platter mat, clamp and silver tonearm", "fit": "cover", "tone": "graphite", "credit": "stereo.ru"}
-thumb: {"src": "../../assets/photos/fade-bauer-audio-dps-3-1.webp", "alt": "A later version of the dps 3 in high-gloss black, with a two-tier plinth, black platter mat, clamp and silver tonearm", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: bauer audio dps 3 turntables", "url": "https://www.audiogon.com/listings/lisai4d9-bauer-audio-dps-3-turntables"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/143395-probleme-bauer-dps-3/&postID=1907544#post1907544"}, {"label": "Naim Audio Community: dps tt anyone", "url": "https://community.naimaudio.com/t/dps-tt-anyone/46472/36"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/171399-der-bauer-und-sein-arm/&postID=2780973#post2780973"}, {"label": "bauer-audio.de", "url": "https://www.bauer-audio.de/index.html"}, {"label": "stereo.ru: q46k1 test proigryvatelya vinilovyh plastinok bauer audio dps 3 nocturne redkaya", "url": "https://stereo.ru/p/q46k1-test-proigryvatelya-vinilovyh-plastinok-bauer-audio-dps-3-nocturne-redkaya/1072#1072"}, {"label": "SoundStage! Australia", "url": "https://soundstageaustralia.com/index.php/news/143-bauer-turntables-available-in-australia"}]
+image: {"src": "../../assets/photos/cut-bauer-audio-dps-3-3.webp", "alt": "The dps 3 in glossy black with walnut side panels, a white platter mat and a silver tonearm", "fit": "contain", "tone": "studio", "credit": "eligoaudioculture.com"}
+thumb: {"src": "../../assets/photos/cut-bauer-audio-dps-3-3.webp", "alt": "The dps 3 in glossy black with walnut side panels, a white platter mat and a silver tonearm", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -38,7 +39,7 @@ Consider the parts. A rubber mat underfoot. Plastic spacers. Foam pads. Cork, a 
 
 Owners describe the table as a set of separate parts that is easy to understand and set up. I grant that. Being easy to understand is a virtue, though hardly evidence of performance, and adjustable spacers still have to be adjusted by somebody.
 
-The platter does little to calm the sceptic. It is matte transparent acrylic, relatively light, and supplied without a mat; the record is held by a light screw-on plastic clamp. (The later version pictured above wears a black mat.) Less mass generally means less rotating inertia, which places more responsibility on the motor and its supply. Nor is acrylic universally loved. At least one prospective buyer was put off by it.
+The platter does little to calm the sceptic. It is matte transparent acrylic, relatively light, and supplied without a mat; the record is held by a light screw-on plastic clamp. Less mass generally means less rotating inertia, which places more responsibility on the motor and its supply. Nor is acrylic universally loved. At least one prospective buyer was put off by it.
 
 So far the charge stands. Light platter, plastic clamp, plastic spacers. A reader who equates cost with metal will have closed the file.
 
@@ -83,10 +84,6 @@ That second wish is partly answerable. The plinth is drilled for specific arms, 
 Cartridges named with approval include Lyra's Kleos and Atlas and the EMT JSD VM. Bauer's own phono stage has been found to work well with Lyra and Dynavector, if slightly lean. Its load is fixed at 47k, which may not suit a Koetsu Urushi.
 
 Furniture matters too, as one would expect of a structure with compliant layers. The table is reported to sit happily on a Naim Fraim glass shelf. One owner built a wall shelf of beech ply with a linoleum top; another used a Stoic wall rack. I would start with a rigid, level support and leave the deck's own layers to do their job.
-
-![A glossy black dps 3 with walnut side panels, a white platter mat and a silver tonearm carrying a cartridge](../../assets/photos/fade-bauer-audio-dps-3-3.webp)
-
-*A glossy black dps 3 with walnut side panels, a white platter mat and a silver tonearm carrying a cartridge. Photo: eligoaudioculture.com.*
 
 ## What the Witnesses Say
 

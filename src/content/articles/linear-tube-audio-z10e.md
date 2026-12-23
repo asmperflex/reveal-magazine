@@ -21,8 +21,8 @@ pros: ["A tireless sound with sensitive speakers", "Superior to two Stax amplifi
 cons: ["Clips with less sensitive loudspeakers", "Needs 90 dB or so to relax"]
 pull: "The aim is to keep the tonal realism, stage depth and dynamics of tubes while losing the coloration and limits of output iron."
 sources: [{"label": "lineartubeaudio.com: z10e electrostatic headphone amp integrated amp", "url": "https://www.lineartubeaudio.com/products/z10e-electrostatic-headphone-amp-integrated-amp"}, {"label": "lineartubeaudio.com: bundle z10e audeze lcd 5s", "url": "https://www.lineartubeaudio.com/products/bundle-z10e-audeze-lcd-5s"}, {"label": "lineartubeaudio.com: z10e makes sterephile magazines 2023 recommended component list", "url": "https://www.lineartubeaudio.com/news-blog/z10e-makes-sterephile-magazines-2023-recommended-component-list#top"}, {"label": "Stereophile: gramophone dreams 36 linear tube audio z10e integrated amplifier", "url": "https://www.stereophile.com/content/gramophone-dreams-36-linear-tube-audio-z10e-integrated-amplifier"}, {"label": "Stereophile: gramophone dreams 36 linear tube audio z10e integrated amplifier manufacturers", "url": "https://stereophile.com/content/gramophone-dreams-36-linear-tube-audio-z10e-integrated-amplifier-manufacturers-comment"}, {"label": "Stereophile: gramophone dreams 45 ta solitaire p headphones ha 200 dac headphone amplifier", "url": "https://stereophile.com/content/gramophone-dreams-45-ta-solitaire-p-headphones-ha-200-dac-headphone-amplifier-linear-tube"}, {"label": "Audiogon: linear tube audio z10e electrostatic headphone amp dynamic headphone amp", "url": "https://www.audiogon.com/listings/lisb252e-linear-tube-audio-z10e-electrostatic-headphone-amp-dynamic-headphone-amp-integrat-headphone-amps-dacs?refsource=hifishark"}, {"label": "Audiogon: integrated amp w decent headphone out under 5k", "url": "https://forum.audiogon.com/discussions/integrated-amp-w-decent-headphone-out-under-5k?sort_order=desc"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/bad-sounding-equipment-that-measures-well.20475/page-2#post-677304"}, {"label": "hifivision.com: stereophile recommend components 2021 awards some brands represented by", "url": "https://www.hifivision.com/threads/stereophile-recommend-components-2021-awards-some-brands-represented-by-absolute-phase.84079/"}, {"label": "fujiya-avic.co.jp", "url": "https://www.fujiya-avic.co.jp/shop/g/g200000067486?ismodesmartphone=on"}, {"label": "dastereo.ru: linear tube audio", "url": "https://dastereo.ru/t/linear-tube-audio/225523"}]
-image: {"src": "../../assets/photos/fade-linear-tube-audio-z10e-1.webp", "alt": "The Z10e from the front: black chassis, perforated top and sides, a large central knob and an LED display reading 13.", "fit": "cover", "tone": "graphite", "credit": "Linear Tube Audio (LTA)"}
-thumb: {"src": "../../assets/photos/fade-linear-tube-audio-z10e-1.webp", "alt": "The Z10e from the front: black chassis, perforated top and sides, a large central knob and an LED display reading 13.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-linear-tube-audio-z10e-1.webp", "alt": "The Z10e from the front: black chassis, perforated top and sides, a large central knob and an LED display reading 13.", "fit": "contain", "tone": "studio", "credit": "Linear Tube Audio (LTA)"}
+thumb: {"src": "../../assets/photos/cut-linear-tube-audio-z10e-1.webp", "alt": "The Z10e from the front: black chassis, perforated top and sides, a large central knob and an LED display reading 13.", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -58,7 +58,7 @@ The second suspicion is older than ZOTL. The Z10e sets out to be a speaker ampli
 
 On Audiogon, one poster made the general case that most integrated amplifiers have compromised headphone outputs, then allowed that LTA appeared to be an exception. Another held that a dedicated headphone amplifier is generally preferable. Both positions are reasonable. The first is about this product, the second about the odds.
 
-![Rear panel: power inlet, two RCA input pairs, one balanced XLR pair and four speaker terminals.](../../assets/photos/fade-linear-tube-audio-z10e-2.webp)
+![Rear panel: power inlet, two RCA input pairs, one balanced XLR pair and four speaker terminals.](../../assets/photos/cut-linear-tube-audio-z10e-2.webp)
 
 *Rear panel: power inlet, two RCA input pairs, one balanced XLR pair and four speaker terminals. Photo: Linear Tube Audio (LTA).*
 
@@ -105,10 +105,6 @@ The dedicated-amplifier argument has real candidates behind it. One is the Pass 
 ## What Owners Plugged In
 
 Among electrostatics, the recurring names are the Stax SR-X9000 and SR-009S, the Dan Clark Audio Voce and Corina, and the Audeze CRBN. LTA offers bundle deals with the CRBN, the Corina and the SR-X9000, so the maker evidently expects to be judged on these pairings.
-
-![The Z10e's black front panel and digital display beside headphones with mesh grilles on a dark wooden stand.](../../assets/photos/fade-linear-tube-audio-z10e-3.webp)
-
-*The Z10e's black front panel and digital display beside headphones with mesh grilles on a dark wooden stand. Photo: Linear Tube Audio (LTA).*
 
 One owner reported that the Z10e was clearly superior to two Stax amplifiers. Another called it tailored for the Voce. Both are single witnesses describing their own systems and ears, and both count for that much. An Audiogon seller went further and placed it in competition with the Carbon and the Blue Hawaii SE, two dedicated electrostatic amplifiers. A seller has an interest, and the claim should be discounted accordingly.
 

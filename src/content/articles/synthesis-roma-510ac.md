@@ -20,8 +20,8 @@ pros: ["Warmth kept under control", "Three-dimensional, realistic voices"]
 cons: ["Midrange slightly thin to its reviewer", "One tap for all loads"]
 pull: "The reviewer's verdict was that the 510AC puts overall naturalness ahead of strict neutrality."
 sources: [{"label": "synthesis.co.it", "url": "https://synthesis.co.it/product.php?id=1"}, {"label": "Audiogon: synthesis art in music roma 510ac tube integrated tube", "url": "https://www.audiogon.com/listings/lis8jcbb-synthesis-art-in-music-roma-510ac-tube-integrated-tube"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/127878-r%C3%B6hrenvollverst%C3%A4rker-synthesis-roma-510ac-defekt/&postID=1605298#post1605298"}, {"label": "Naim Audio Community: system pics 2020", "url": "https://community.naimaudio.com/t/system-pics-2020/5778/6886"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/europe-master-deals-thread-on-audio-product-sales.23706/page-165#post-2677235"}, {"label": "mister-hifi.nl: gebruikt en demo high end audio uitverkoop", "url": "https://mister-hifi.nl/en/product/gebruikt-en-demo-high-end-audio-uitverkoop/synthesis-roma-510ac-2/?attro-luidspreker-kabel=1595"}, {"label": "audio.com.pl: synthesis roma 510ac", "url": "https://audio.com.pl/testy/stereo/wzmacniacze-stereo/4219-synthesis-roma-510ac"}]
-image: {"src": "../../assets/photos/fade-synthesis-roma-510ac-3.webp", "alt": "The rear panel: five RCA input pairs, speaker binding posts, mains inlet. The options are quickly counted.", "fit": "cover", "tone": "graphite", "credit": "mister-hifi.nl"}
-thumb: {"src": "../../assets/photos/fade-synthesis-roma-510ac-3.webp", "alt": "The rear panel: five RCA input pairs, speaker binding posts, mains inlet. The options are quickly counted.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-synthesis-roma-510ac-3.webp", "alt": "The rear panel: five RCA input pairs, speaker binding posts, mains inlet. The options are quickly counted.", "fit": "contain", "tone": "studio", "credit": "mister-hifi.nl"}
+thumb: {"src": "../../assets/photos/cut-synthesis-roma-510ac-3.webp", "alt": "The rear panel: five RCA input pairs, speaker binding posts, mains inlet. The options are quickly counted.", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -45,7 +45,7 @@ Inside, the components are mounted on printed circuit boards. Relays on a separa
 
 The amplifier measures 410 mm wide, 420 mm deep and 210 mm high. Because it is nearly square in plan, measure the shelf front to back before ordering, and leave room for cables behind.
 
-![Dark wood-finish front, five blue input lights, one large knob, and the tubes just visible beneath a perforated cover.](../../assets/photos/fade-synthesis-roma-510ac-1.webp)
+![Dark wood-finish front, five blue input lights, one large knob, and the tubes just visible beneath a perforated cover.](../../assets/photos/cut-synthesis-roma-510ac-1.webp)
 
 *Dark wood-finish front, five blue input lights, one large knob, and the tubes just visible beneath a perforated cover. Photo: mister-hifi.nl.*
 
@@ -85,7 +85,7 @@ Another owner heard the amplifier with Klipsch Cornwall III loudspeakers and a M
 
 The working limit is easier to judge. In a room of about 20 square metres, with loudspeakers of about 86 dB sensitivity, the reviewer found that power imposed no practical restriction. A larger room, a less sensitive box or a heavier appetite for level will each move you away from that result. A German owner uses his in a room of 4.5 by 5.5 metres, a little under 25 square metres, mostly for rock and jazz on vinyl.
 
-![The black version: five input buttons, one large knob and a blue light at the remote receiver.](../../assets/photos/fade-synthesis-roma-510ac-2.webp)
+![The black version: five input buttons, one large knob and a blue light at the remote receiver.](../../assets/photos/cut-synthesis-roma-510ac-2.webp)
 
 *The black version: five input buttons, one large knob and a blue light at the remote receiver. Photo: audio.com.pl.*
 
