@@ -20,9 +20,9 @@ type: "Full-Range Loudspeaker Driver"
 pros: ["One cone, so every note comes from one source", "Paper shaped and divided to control breakup", "Fuller midrange than a Lowther PM2, for one owner"]
 cons: ["Treble called somewhat dark", "The mechanical crossover cannot be adjusted", "Works best in its own cabinet, which is hard to find"]
 pull: "Few products state their criterion for failure so plainly: if you can hear the loudspeaker's own note, it has not met the brief."
-sources: [{"label": "AudioKarma: my new Boffle speakers", "url": "https://audiokarma.org/forums/threads/the-curious-case-of-my-new-boffle-speakers.671646/#post-8959982"}, {"label": "AudioKarma: Hartley-Horton A speakers", "url": "https://audiokarma.org/forums/threads/hartley-horton-a-speakers.262201/#post-3187289"}, {"label": "AudioKarma: custom University and Hartley speakers", "url": "https://audiokarma.org/forums/threads/info-desired-on-big-beautiful-custom-university-hartley-speakers.821221/#post-11578775"}, {"label": "Shodhganga (India): a thesis chapter on loudspeaker history", "url": "https://shodhganga.inflibnet.ac.in/bitstream/10603/106847/10/10_chapter-ii.pdf"}, {"label": "World Radio History: Audiocraft, June 1956", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Archive-Audiocraft-IDX/IDX/Audiocraft-1956-06-OCR-Page-0007.pdf"}, {"label": "Stereophile: Listening #37, the Hartley company", "url": "https://www.stereophile.com/content/listening-37"}, {"label": "Stereophile: Listening #37, a modern Hartley driver", "url": "https://www.stereophile.com/content/listening-37-page-2"}]
-image: {"src": "../../assets/photos/fade-hartley-215-1.webp", "alt": "Close view of a later Hartley full-range driver, a pale cone with a smaller cone at its centre", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
-thumb: {"src": "../../assets/photos/fade-hartley-215-1.webp", "alt": "Close view of a later Hartley full-range driver, a pale cone with a smaller cone at its centre", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: my new Boffle speakers", "url": "https://audiokarma.org/forums/threads/the-curious-case-of-my-new-boffle-speakers.671646/#post-8959982"}, {"label": "AudioKarma: Hartley-Horton A speakers", "url": "https://audiokarma.org/forums/threads/hartley-horton-a-speakers.262201/#post-3187289"}, {"label": "AudioKarma: custom University and Hartley speakers", "url": "https://audiokarma.org/forums/threads/info-desired-on-big-beautiful-custom-university-hartley-speakers.821221/#post-11578775"}, {"label": "Shodhganga (India): a thesis chapter on loudspeaker history", "url": "https://shodhganga.inflibnet.ac.in/bitstream/10603/106847/10/10_chapter-ii.pdf"}, {"label": "World Radio History: Audiocraft, June 1956", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Archive-Audiocraft-IDX/IDX/Audiocraft-1956-06-OCR-Page-0007.pdf"}, {"label": "Stereophile: Listening #37, the Hartley company", "url": "https://www.stereophile.com/content/listening-37"}, {"label": "Stereophile: Listening #37, a modern Hartley driver", "url": "https://www.stereophile.com/content/listening-37-page-2"}, {"label": "soundup.ru (Russia): a Hartley-Turner 215 taken apart, 2016", "url": "https://www.soundup.ru/index.php?option=com_content&view=article&id=4594:hartley-turner-215-&catid=123:2016-&directory=17&Itemid=17"}]
+image: {"src": "../../assets/photos/cut-hartley-215-driver.webp", "alt": "A Hartley-Turner 215 driver lying on its magnet: brown paper cone divided by a ring, cast metal rim and black magnet", "fit": "contain", "tone": "studio", "credit": "soundup.ru"}
+thumb: {"src": "../../assets/photos/cut-hartley-215-driver.webp", "alt": "A Hartley-Turner 215 driver lying on its magnet: brown paper cone divided by a ring, cast metal rim and black magnet", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -62,13 +62,17 @@ The cast basket serves a humbler version of the same principle. A frame that fle
 
 None of this is decorative. The paper is shaped and divided to control breakup, the edge treated to discourage reflection. A dome extends the top without a network, and a large magnet restrains what the suspension releases. Whether the sum is neutral is a separate question. A coherent intention does not certify a result.
 
-![A round Hartley driver with a pale cone, black surround ring and metal rim](../../assets/photos/cut-hartley-215-2.webp)
+![Two views of the Hartley-Turner 215 on a maker's leaflet: the magnet and cast basket from behind, the divided cone from the front](../../assets/photos/melt-hartley-215-leaflet.webp)
 
-*Another driver from the Hartley range, not the 215 itself. The hero picture shows a modern nine-inch Hartley. Photo: Aural HiFi.*
+*The 215 on its maker's leaflet of 1952. The pale ring marks the place where the cone is divided. Photo: soundup.ru.*
 
 ## The Eighteen-Inch Cube
 
-The driver is only half of the design. The other half is the Boffle, Hartley's patented enclosure, which was explicitly recommended for the 215 in preference to conventional bass-reflex cabinets. The companion True-Bass Boffle was an eighteen-inch cube, and Boffles were built for one, two and four drivers.
+The driver is only half of the design. The other half is the Boffle, Hartley's patented enclosure, which was explicitly recommended for the 215 in preference to conventional bass-reflex cabinets. The companion True-Bass Boffle was an eighteen-inch cube, and Boffles were built for one, two and four drivers. A leaflet from Hartley's New York office lists three: the Grand at $250, the Dual at $95.75, and a plain gumwood Utility for those willing to paint it themselves.
+
+![Three Boffle cabinets on a Hartley leaflet: the large Grand, the narrow Dual with a lamp on top, and the small cube called the Utility](../../assets/photos/fade-hartley-215-boffles.webp)
+
+*The Boffle family, with prices. The cube at right is the Utility. Photo: soundup.ru.*
 
 The logic follows directly from the brief. In a bass-reflex cabinet, the air in the port resonates against the air in the box to reinforce the low end. It buys output by tuning. The Boffle was conceived as a non-resonant infinite baffle, meant to keep the cone's rear radiation from cancelling the front without adding a tuned contribution of its own. The bargain is familiar. One forgoes the port's assistance in order to avoid its signature, its added group delay and its loss of control over the cone below tuning.
 
@@ -87,6 +91,8 @@ What, then, of the result? The 215 has been described by a seller as rare, and o
 One owner set it against two celebrated British designs, the Goodmans Axiom 80 and the Lowther PM2, and placed its sound between them. This listener preferred the Hartley's body through the midrange and lower midrange to both, and found more bass than in other British drivers of its size. It is the most interesting praise the 215 receives, and the most awkward. A ten-inch paper cone with a strong motor could plausibly give a baritone his chest and a cello the wood beneath its strings. Yet "richness", the word attached to its vocal and lower-midrange performance, is not obviously a synonym for neutrality.
 
 Two explanations are available. The first is that the rivals sounded lean, and the Hartley merely restored harmonic weight that was in the recording. The second is that some gentle emphasis survived all that treatment, pleasing enough to be taken for truth. A resonance need not announce itself as a honk. A broad, well-damped rise can pass for generosity. Only the first explanation would satisfy Hartley's brief, and a listener charmed by the second might never think to ask.
+
+A Russian restorer who took a 215 apart in 2016 was warmer still. He called it the best sound he had heard from a loudspeaker, then noted that the upper midrange was slightly soft, and suspected old glue at the seam in the cone.
 
 The top of the band is less ambiguous. The highs have been called somewhat dark, and the Hartley judged to trail the PM2 in extension and response at both frequency extremes. Even the admirer of its midrange conceded that the Lowther reaches higher. Darkness is what one might risk when an inner dome must share a motor with a ten-inch cone, though a room, an amplifier or an ageing sample could each contribute. It also shades the midrange verdict, since a restrained treble makes everything beneath it seem fuller. Take some of the breath and sibilance from a voice, and what remains can sound richer without a single added decibel below.
 

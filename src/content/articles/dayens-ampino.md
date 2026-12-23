@@ -116,8 +116,6 @@ The Ampino has been set beside some improbable company, and the differences are 
 
 **AudioSector Patek SE.** Here the Ampino showed less mass and tone density. Instruments and voices, in other words, had less body behind them. The finding sits comfortably beside the remark about bass heft, though the two need not share a cause.
 
-**Mission Cyrus One.** This was a closer contest, decided by temperament. The Ampino was slightly brighter and more engaging, the Cyrus darker.
-
 **Glow Audio Amp One.** Against this 5-watt valve amplifier, the Ampino offered more treble and more bass, with greater resolution, energy, scale and dynamic range. Having five times the power, by the distributors' rating, is a reasonable place to begin explaining the last two.
 
 **Swedish valve monoblocks, €76,000 the pair.** On benign loads the Ampino held its own, and some listeners preferred its livelier presentation. The words "on benign loads" should travel with the price whenever the story is retold.

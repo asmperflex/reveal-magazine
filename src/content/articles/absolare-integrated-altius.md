@@ -24,8 +24,8 @@ specSource: "Specifications as published for the Integrated Altius in a 2021 Aud
 pros: ["Owners hear the midrange and body of Absolare's own 845 triodes, with more power", "Quiet enough that the maker demonstrates it on 108 dB Avantgarde horns", "Plays blues, jazz, rock and voices with no owner-reported preference", "Factory upgrade path from Signature to Altius"]
 cons: ["Very revealing of valves, so the tube-rolling never quite ends", "Strongly tied to Echole cables, inside and by reputation outside", "Less extension and slam than large solid-state monoblocks, in Harley's account", "No published rating below 4 ohms, and a 67 cm deep chassis"]
 sources: [{"label": "What's Best Forum: Absolare Integrated thread, Altius upgrade", "url": "https://www.whatsbestforum.com/threads/absolare-integrated.21186/page-7#post-438709"}, {"label": "What's Best Forum: Absolare Integrated thread, owner reports", "url": "https://www.whatsbestforum.com/threads/absolare-integrated.21186/page-10#post-501361"}, {"label": "The Absolute Sound: Absolare Integrated review (Robert Harley)", "url": "https://www.theabsolutesound.com/articles/absolare-integrated-amplifier/"}, {"label": "SoundStage! Australia: Absolare Signature Integrated review (2018)", "url": "https://soundstageaustralia.com/index.php/reviews/140-absolare-signature-integrated-amplifier"}, {"label": "AudioG: Absolare Integrated Altius listing and specifications (2021)", "url": "https://www.audiog.com/en/item.aspx?item=3070"}, {"label": "Absolare: Hybrid Integrated 2", "url": "https://www.absolare.com/integratedamplifier"}]
-image: {"src": "../../assets/photos/cut-absolare-integrated.webp", "alt": "Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink", "fit": "contain", "tone": "studio", "credit": "SoundStage! Australia (Signature version shown)"}
-thumb: {"src": "../../assets/photos/cut-absolare-integrated.webp", "alt": "Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink", "fit": "contain", "tone": "studio"}
+image: {"src": "../../assets/photos/cut-absolare-altius.webp", "alt": "An Absolare Integrated Altius in tan leather seen from the front, two small valves standing before the heatsink", "fit": "contain", "tone": "studio", "credit": "AudioG"}
+thumb: {"src": "../../assets/photos/cut-absolare-altius.webp", "alt": "An Absolare Integrated Altius in tan leather seen from the front, two small valves standing before the heatsink", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ask: "If the cable inside and the cable outside share a name, which of the two did you fall for?"
 ---
@@ -68,9 +68,9 @@ How much power stands behind it is easier to state: 150 watts into 8 ohms and 20
 
 A quiet amplifier is a poor keeper of secrets, and the first it gives away concern its own valves. Owners describe this one as very revealing of tubes. A change of small glass envelope, which in a noisier circuit might pass as a shade of difference, becomes a change of presentation that asks to be judged. That is a pleasure and an expense in equal measure.
 
-![An Absolare Integrated Altius in tan leather seen from the front, two small valves standing before the heatsink](../../assets/photos/cut-absolare-altius.webp)
+![Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink](../../assets/photos/cut-absolare-integrated.webp)
 
-*An Altius in tan leather, its two input valves in plain reach of anyone tempted to change them. Photo: AudioG.*
+*The earlier Signature version in red leather, its two input valves in plain reach of anyone tempted to change them. Photo: SoundStage! Australia.*
 
 The forum has done much of the experimenting already. The Sylvania 12BH7A, used in demonstrations at Munich, is considered much better than the stock RT tubes. A Sylvania 12AU7 with copper rods inside is also preferred. Among current production, the PSVANE 12AU7-TII is praised for detail and transparency, for extension in both the bass and the highs, and for extra gain, while the Telefunken ECC82 is heard as smooth, wide and transparent. Those who hunt older stock favour RCA and Tung-Sol valves from 1959 and Mullards from 1964.
 

@@ -33,7 +33,6 @@
   "31": "gik-acoustics-impression",
   "32": "bladelius-grendel",
   "33": "heybrook-hb1",
-  "34": "beard-audio-p1000",
   "35": "halcro-dm68",
   "36": "nordost-odin-2-loudspeaker-cable",
   "37": "bergmann-galder",
@@ -496,5 +495,7 @@
   "499": "innersound-kachina",
   "500": "bang-olufsen-beolab-90"
  },
- "skipped": {}
+ "skipped": {
+  "34": "withdrawn 2026-12-23: a one-off amplifier with no photo and no price (draft kept in src/content/drafts/beard-audio-p1000.md)"
+ }
 }
