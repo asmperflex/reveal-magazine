@@ -15,7 +15,7 @@ date: "2026-08-11"
 updated: "2026-12-23"
 readMinutes: 8
 priceUsd: 25000
-price: "$25,000 with disc transport, $19,000 without / US, CES 2011"
+price: "$25,000 / with disc transport, US, CES 2011; $19,000 without"
 type: "CD Player"
 pros: ["Both fast and precise, its owner says", "One box in place of several"]
 cons: ["Service harshly criticised", "Repairs costly outside France"]

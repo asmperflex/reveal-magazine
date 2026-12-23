@@ -15,7 +15,7 @@ date: "2026-08-12"
 updated: "2026-12-23"
 readMinutes: 9
 priceUsd: 13000
-price: "¥500,000 each / Japan, c. 1992; £10,000 / pair asked, used"
+price: "¥500,000 / each, Japan, c. 1992; £10,000 a pair asked, used"
 type: "Monoblock Power Amplifier"
 pros: ["Pure Class A, praised by an admirer", "Very rare"]
 cons: ["No going rate to judge a used price by", "47.5 kg and 460 watts of consumption for each channel"]

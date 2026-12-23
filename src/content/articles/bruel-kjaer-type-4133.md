@@ -15,7 +15,7 @@ date: "2026-08-08"
 updated: "2026-12-23"
 readMinutes: 8
 priceUsd: 180
-price: "about $180 each / used, a private seller's asking price"
+price: "about $180 / each, used, a private seller's asking price"
 type: "Measurement Microphone"
 pros: ["Flat to 40 kHz within 2 dB", "Stable reference with written procedures"]
 cons: ["Noise and low output limit very quiet work", "Polarisation supply needed"]

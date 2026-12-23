@@ -15,7 +15,7 @@ date: "2026-08-06"
 updated: "2026-12-23"
 readMinutes: 9
 priceUsd: 899
-price: "€799 each; £699 / UK; $899 / US"
+price: "€799 / each; £699 in the UK, $899 in the US"
 type: "Studio Monitor"
 pros: ["Coaxial driver keeps its balance at close range", "Deep response from a sealed box"]
 cons: ["Treble needs EQ, some owners say", "Not the equal of Genelec or Neumann, others conclude"]

@@ -14,7 +14,7 @@ summary: "A faceplate is the part of an amplifier designed to be believed. Emoti
 date: "2026-08-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$999 each / US, 2008"
+price: "$999 / each, US, 2008"
 priceUsd: 999
 type: "Monoblock Power Amplifier"
 pros: ["Woke up a pair of Gallo Reference 3.1s", "Very low distortion for the money"]
