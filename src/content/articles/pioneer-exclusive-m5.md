@@ -25,7 +25,7 @@ thumb: {"src": "../../assets/photos/fade-pioneer-exclusive-m5-1.webp", "alt": "T
 pen: "Crossfire"
 ---
 
-The Exclusive M5 is rated at 300 watts into 8 ohms, in pure Class A. Its official power consumption is 250 watts. A poster at ldsound.club noticed, and asked how 300 watts of Class A could come out of 500 watts in, a total he had evidently reached by counting a pair. It was a fair question, and a generous one. A pair would be rated at 600.
+The Exclusive M5 is rated at 300 watts into 8 ohms, in pure Class A. Its official power consumption is 250 watts. A reader of ldsound.club noticed, and asked how 300 watts of Class A could come out of 500 watts in, a total he had evidently reached by counting a pair. It was a fair question, and a generous one. A pair would be rated at 600.
 
 The amplifier that provoked it is a monoblock, introduced by Pioneer in 1982 as the flagship of its Exclusive line. It was sold in Japan alone, wired for that country's 100-volt mains, and priced at 430,000 yen per channel. A listener with the customary two ears was therefore looking at 860,000 yen before he had bought anything to feed them. For that he received Pioneer's most powerful amplifier of the years between 1970 and 1985, and a small problem in arithmetic.
 

@@ -21,8 +21,8 @@ pros: ["Fast and open in owners' accounts", "Wide dynamics beside a VAC"]
 cons: ["Slightly forward on some recordings", "Bass less deep than an Aesthetix"]
 pull: "A listener whose recordings are bright or whose loudspeakers are lean may well prefer the mellower account."
 sources: [{"label": "atma-sphere.com", "url": "http://www.atma-sphere.com/en/mp-1.html"}, {"label": "Stereophile: linear tube audio clayton shaw acoustic lab atma sphere anticables", "url": "https://stereophile.com/content/linear-tube-audio-clayton-shaw-acoustic-lab-atma-sphere-anticables"}, {"label": "Audiogon: are atma sphere mp 1 and vse rtp 3d similar", "url": "https://forum.audiogon.com/discussions/are-atma-sphere-mp-1-and-vse-rtp-3d-similar/#masthead"}, {"label": "What's Best Forum: atma sphere mp 1 in rare gold silver chassis", "url": "https://www.whatsbestforum.com/threads/atma-sphere-mp-1-in-rare-gold-silver-chassis.34969/#post-983204"}, {"label": "Audiogon: atma sphere mp 1 tube", "url": "https://www.audiogon.com/listings/lis8je92-atma-sphere-mp-1-tube"}, {"label": "Audiogon: atma sphere mp1 preamp mk ii vs bat vk 51se", "url": "https://forum.audiogon.com/discussions/atma-sphere-mp1-preamp-mk-ii-vs-bat-vk-51se"}, {"label": "manualzz.com: atma sphere mp 1 mk. 3.2 preamplifier owner s manual", "url": "https://manualzz.com/doc/1181659/atma-sphere-mp-1-mk.-3.2-preamplifier-owner-s-manual"}, {"label": "atma-sphere.manymanuals.fr: owners manual 44998", "url": "https://atma-sphere.manymanuals.fr/audio-amplifiers/mp-1-mk-ii/owners-manual-44998/4"}]
-image: {"src": "../../assets/photos/fade-atma-sphere-mp-1-1.webp", "alt": "Brushed silver front panels, with five toggle switches, a pair of gain trims and the large master level knob on the MP-1's preamplifier chassis.", "fit": "cover", "tone": "graphite", "credit": "audio-revolutions.com"}
-thumb: {"src": "../../assets/photos/fade-atma-sphere-mp-1-1.webp", "alt": "Brushed silver front panels, with five toggle switches, a pair of gain trims and the large master level knob on the MP-1's preamplifier chassis.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-atma-sphere-mp-1-1.webp", "alt": "Brushed silver front panels, with five toggle switches, a pair of gain trims and the large master level knob on the MP-1's preamplifier chassis.", "fit": "contain", "tone": "studio", "credit": "audio-revolutions.com"}
+thumb: {"src": "../../assets/photos/cut-atma-sphere-mp-1-1.webp", "alt": "Brushed silver front panels, with five toggle switches, a pair of gain trims and the large master level knob on the MP-1's preamplifier chassis.", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -70,7 +70,7 @@ The chassis need room as well. Power supply and head unit are separate boxes joi
 
 Inside, the active circuitry is mounted on an acoustically dead subchassis of stainless steel mated to machined aluminium, a sensible precaution around tubes that can turn vibration into signal. The Mk III brought enhanced supply regulation. The options list runs to V-Cap capacitors, Caddock resistors, a belt-driven Caddock volume attenuator, a damping package and remote control. The remote costs extra, and one owner without it considers the MP-1 fine for anyone content to rise from the chair.
 
-![Two black chassis seen from behind: the preamplifier above with its XLR and RCA jacks, the power supply below with three round metal fittings.](../../assets/photos/fade-atma-sphere-mp-1-2.webp)
+![Two black chassis seen from behind: the preamplifier above with its XLR and RCA jacks, the power supply below with three round metal fittings.](../../assets/photos/melt-atma-sphere-mp-1-2.webp)
 
 *Two black chassis seen from behind: the preamplifier above with its XLR and RCA jacks, the power supply below with three round metal fittings. Photo: Atma-Sphere.*
 

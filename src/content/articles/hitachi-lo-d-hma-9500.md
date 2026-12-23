@@ -14,13 +14,14 @@ summary: "Somewhere, a Hitachi electric fan stands guard over a Hitachi amplifie
 date: "2026-06-16"
 updated: "2026-12-23"
 readMinutes: 10
+price: "¥230,000 / 1977"
 type: "Power Amplifier"
 pros: ["Ambitious construction for its time", "Holds its own in owners' systems"]
 cons: ["Runs hot and needs open space", "Replacement relays are hard to find"]
 pull: "A MOSFET is controlled by the voltage at its gate, where a bipolar transistor needs a continuous base current."
 sources: [{"label": "AudioKarma: dynamic duo", "url": "https://audiokarma.org/forums/threads/dynamic-duo.236763/#post-2835074"}, {"label": "AudioKarma: lo d journey almost complete", "url": "https://audiokarma.org/forums/threads/lo-d-journey-almost-complete.983812/#post-15709957"}, {"label": "AudioKarma: hitachi hma 8300 power amplifier", "url": "https://audiokarma.org/forums/threads/hitachi-hma-8300-power-amplifier.274749/#post-6380738"}, {"label": "AudioKarma: can i replace one 48v relay with two 24v relays", "url": "https://audiokarma.org/forums/threads/can-i-replace-one-48v-relay-with-two-24v-relays.1035113/#post-16523636"}, {"label": "dzen.ru: hitachi lo d hs 580", "url": "https://dzen.ru/list/gadgets/hitachi-lo-d-hs-580"}, {"label": "avxforum.hu", "url": "https://avxforum.hu/forum/viewtopic.php?p=2962353&sid=645d91732a7656307808c35dca3eb039#p2962353"}]
-image: {"src": "../../assets/photos/fade-hitachi-lo-d-hma-9500-1.webp", "alt": "The HMA-9500 in black, its heatsink fins running vertically and a circuit diagram printed on the front specification panel, above a grey cart on casters", "fit": "cover", "tone": "graphite", "credit": "danteguatemala.com"}
-thumb: {"src": "../../assets/photos/fade-hitachi-lo-d-hma-9500-1.webp", "alt": "The HMA-9500 in black, its heatsink fins running vertically and a circuit diagram printed on the front specification panel, above a grey cart on casters", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-hitachi-lo-d-hma-9500-4.webp", "alt": "The HMA-9500 from above and to one side: four black covers with gold lettering, finned heatsinks at both flanks and tall rack handles", "fit": "contain", "tone": "studio", "credit": "audio-database.com"}
+thumb: {"src": "../../assets/photos/cut-hitachi-lo-d-hma-9500-4.webp", "alt": "The HMA-9500 from above and to one side: four black covers with gold lettering, finned heatsinks at both flanks and tall rack handles", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -38,7 +39,7 @@ The calendar complicates matters. The HMA-9500 is usually given as a 1977 releas
 
 Its standing within the company is clearer. Lo-D was a Hitachi line specific to Japan, described as the company's high end, and the HMA-9500 was its top power amplifier. That tells us how seriously Hitachi took the project. It does not tell us whether the project succeeded.
 
-Here a buyer needs a plain warning. Confirmed figures for power output, load rating, input sensitivity, gain, frequency response, weight and dimensions are not available for this article, so ask the seller for documentation, along with a legible photograph of that front panel, before money changes hands.
+Here a buyer needs plain numbers and a plain warning. The catalogue figures survive: 100 watts a channel into 8 ohms from 5 Hz to 100 kHz, 120 watts up to 20 kHz, an input sensitivity of 1 volt into 50 kilohms, a damping factor of 70 and loads from 4 to 16 ohms. The chassis is 435 mm wide, 192 mm high and 410 mm deep, and weighs 28 kg. Those numbers describe a new amplifier. Ask the seller for measurements of this one, along with a legible photograph of that front panel, before money changes hands.
 
 An amplifier's reputation can survive for decades on a phrase such as "first with MOSFETs" while more ordinary questions go unasked. How much current will it deliver into a difficult load? How large a signal does it need from the preamplifier? Neither answer has the romance of a historical first. Both will have more to do with whether the amplifier suits a given room.
 

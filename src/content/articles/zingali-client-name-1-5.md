@@ -73,10 +73,6 @@ Zingali itself presents the efficiency as making the speaker suitable for low-po
 
 At the more ambitious end, one German forum member runs the Evo with NAT Transmitter mono power amplifiers, fed by an EAR 912 preamplifier and a Lampizator DAC, a combination that a fellow enthusiast greeted as a dream system. The bi-wire and bi-amp terminals also leave scope for the owner who would like to give horn and woofer separate attention, and can face the additional cabling.
 
-![Walnut fronts and dark, wavy flanks in a living room, with the dome, horn and woofer of each cabinet in plain view](../../assets/photos/fade-zingali-client-name-1-5-3.webp)
-
-*Walnut fronts and dark, wavy flanks in a living room, with the dome, horn and woofer of each cabinet in plain view. Photo: whaudio.com.*
-
 ## A Matter of Arithmetic
 
 Prospective owners who like their specifications to agree with one another should sit down.

@@ -20,9 +20,9 @@ type: "Power Connector"
 pros: ["Excellent results in one owner's preamplifier cable", "Housing cut from solid aluminium and polyacetal"]
 cons: ["One listener heard rolled-off highs and less dynamics", "First impressions may change with use"]
 pull: "That trade will sound like a bargain to the owner of a thick, congested system and a poor one to somebody whose violins already lack body."
-sources: [{"label": "oyaide.com", "url": "https://www.oyaide.com/en/products?ccm_paging_p_b36140=1&ccm_order_by_b36140=p.cDisplayOrder&ccm_order_by_direction_b36140=asc"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=188338&sid=175a674bb274af0516fa893e4c1ddbcc#p188338"}, {"label": "What's Best Forum: installing 7 furutech gtx d nfc r outlets this morning", "url": "https://www.whatsbestforum.com/threads/installing-7-furutech-gtx-d-nfc-r-outlets-this-morning.19737/page-20"}, {"label": "Naim Audio Community: cableoholic or whats going on", "url": "https://community.naimaudio.com/t/cableoholic-or-whats-going-on/2209/45"}, {"label": "Audiogon: the best ac iec power plug combination oyaide iego neotech", "url": "https://forum.audiogon.com/discussions/the-best-ac-iec-power-plug-combination-oyaide-iego-neotech/by_member?username=richardhk"}, {"label": "store.miroc.co.jp", "url": "https://store.miroc.co.jp/item/1081491.html"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=774"}]
-image: {"src": "../../assets/photos/fade-oyaide-m-1-f1-1.webp", "alt": "Three silver-finished Oyaide connectors, two plugs and one IEC socket, with black insulators and knurled grip rings: what remains once the cutting stops.", "fit": "cover", "tone": "graphite", "credit": "Oyaide"}
-thumb: {"src": "../../assets/photos/fade-oyaide-m-1-f1-1.webp", "alt": "Three silver-finished Oyaide connectors, two plugs and one IEC socket, with black insulators and knurled grip rings: what remains once the cutting stops.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "oyaide.com", "url": "https://www.oyaide.com/en/products?ccm_paging_p_b36140=1&ccm_order_by_b36140=p.cDisplayOrder&ccm_order_by_direction_b36140=asc"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=188338&sid=175a674bb274af0516fa893e4c1ddbcc#p188338"}, {"label": "What's Best Forum: installing 7 furutech gtx d nfc r outlets this morning", "url": "https://www.whatsbestforum.com/threads/installing-7-furutech-gtx-d-nfc-r-outlets-this-morning.19737/page-20"}, {"label": "Naim Audio Community: cableoholic or whats going on", "url": "https://community.naimaudio.com/t/cableoholic-or-whats-going-on/2209/45"}, {"label": "Audiogon: the best ac iec power plug combination oyaide iego neotech", "url": "https://forum.audiogon.com/discussions/the-best-ac-iec-power-plug-combination-oyaide-iego-neotech"}, {"label": "store.miroc.co.jp", "url": "https://store.miroc.co.jp/item/1081491.html"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=774"}]
+image: {"src": "../../assets/photos/melt-oyaide-m-1-f1-1.webp", "alt": "Three silver-finished Oyaide connectors, two plugs and one IEC socket, with black insulators and knurled grip rings: what remains once the cutting stops.", "fit": "contain", "tone": "studio", "credit": "Oyaide"}
+thumb: {"src": "../../assets/photos/melt-oyaide-m-1-f1-1.webp", "alt": "Three silver-finished Oyaide connectors, two plugs and one IEC socket, with black insulators and knurled grip rings: what remains once the cutting stops.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -50,7 +50,7 @@ The surface preparation is pleasingly physical. The metal is first barrel-polish
 
 A bright, silvery contact tends to be taken for rhodium, and one sceptic has raised the hardness that some listeners associate with that metal. Whatever one thinks of rhodium, there is none in this recipe. Appearance is a poor guide to plating.
 
-![Polished metal plug body with knurled grip ring, rear sleeve and three prongs set in a black insulating face with small printed markings: the working end of all that polishing.](../../assets/photos/fade-oyaide-m-1-f1-2.webp)
+![Polished metal plug body with knurled grip ring, rear sleeve and three prongs set in a black insulating face with small printed markings: the working end of all that polishing.](../../assets/photos/melt-oyaide-m-1-f1-2.webp)
 
 *Polished metal plug body with knurled grip ring, rear sleeve and three prongs set in a black insulating face with small printed markings: the working end of all that polishing. Photo: hificollective.co.uk.*
 
@@ -71,10 +71,6 @@ What does the difference cost? Prices quoted for the M-1 and F1 include about $3
 Anyone needing a higher current rating should know that Oyaide's product list includes an F1-20A, despite one enthusiast's belief that the top model comes in no 20-amp form.
 
 Packaging deserves a glance before money changes hands. By one collector's account, genuine Oyaide plugs normally arrive in metal containers, with the M-1 and F1 as exceptions, supplied in large boxes. Counterfeits seen on eBay have usually come in paper ones. The absence of a metal tin is therefore no cause for alarm with this model, and the presence of a box is no reassurance. The seller's reputation is a better guide than either.
-
-![A later version of the model, shown on black cable with red moulded plug and IEC housings and a two-pin Schuko plug.](../../assets/photos/fade-oyaide-m-1-f1-3.webp)
-
-*A later version of the model, shown on black cable with red moulded plug and IEC housings and a two-pin Schuko plug. Photo: oyaide.bg.*
 
 ## Three Hundred Hours
 

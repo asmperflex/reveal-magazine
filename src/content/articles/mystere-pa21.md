@@ -54,7 +54,7 @@ Elsewhere the design is pragmatic about which old habits are worth keeping. Rect
 
 The stock 6SN7s are closely selected new-production Shuguangs, with an expected life of around 10,000 hours. The output tubes should be budgeted at roughly 2,000 to 3,000 hours, so a household that listens for three hours every evening may be shopping for a new quartet in two to three years. Automatic bias removes the labour of replacement. It does not remove the bill.
 
-![From behind: the binding posts, the mains inlet, a ventilated side panel, and the three covered blocks that dominate the top of the chassis.](../../assets/photos/fade-mystere-pa21-2.webp)
+![From behind: the binding posts, the mains inlet, a ventilated side panel, and the three covered blocks that dominate the top of the chassis.](../../assets/photos/cut-mystere-pa21-2.webp)
 
 *From behind: the binding posts, the mains inlet, a ventilated side panel, and the three covered blocks that dominate the top of the chassis. Photo: hometheaterhifi.com.*
 

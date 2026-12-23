@@ -21,8 +21,8 @@ pros: ["Kept current by upgrades since 1996", "Flexible enough for eleven subwoo
 cons: ["Upgrades can cost more than the machine", "Owners report faults"]
 pull: "Home theater processors age by format, and a sealed box that lacks the latest connector or decoding scheme soon finds its way to the classifieds."
 sources: [{"label": "Stereophile: ati buys theta digital", "url": "https://stereophile.com/content/ati-buys-theta-digital"}, {"label": "Audiogon: theta digital casablanca iv music and cinema controller processors", "url": "https://www.audiogon.com/listings/lis8gf1h-theta-digital-casablanca-iv-music-and-cinema-controller-processors"}, {"label": "What's Best Forum: the future of theta", "url": "https://www.whatsbestforum.com/threads/the-future-of-theta.218/#post-239506"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/curiosity-teardown-theta-casablanca.50973/#post-1835515"}, {"label": "AudioKarma: theta casablanca resale value", "url": "https://audiokarma.org/forums/threads/theta-casablanca-resale-value.73461/#post-724409"}, {"label": "thetadigital.com: theta digital ships new casablanca va reference balanced analog input board", "url": "https://www.thetadigital.com/press-releases/theta-digital-ships-new-casablanca-va-reference-balanced-analog-input-board/"}, {"label": "audioholics.com: theta digital introduces powerful casablanca iii music and cinema controller", "url": "https://www.audioholics.com/news/theta-digital-introduces-powerful-casablanca-iii-music-and-cinema-controller"}]
-image: {"src": "../../assets/photos/fade-theta-digital-casablanca-1.webp", "alt": "A later version of the Casablanca: brushed silver face, blue-lit source display, round navigation control, and power switches at left", "fit": "cover", "tone": "graphite", "credit": "thetadigital.com"}
-thumb: {"src": "../../assets/photos/fade-theta-digital-casablanca-1.webp", "alt": "A later version of the Casablanca: brushed silver face, blue-lit source display, round navigation control, and power switches at left", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/melt-theta-digital-casablanca-1.webp", "alt": "A later version of the Casablanca: brushed silver face, blue-lit source display, round navigation control, and power switches at left", "fit": "contain", "tone": "studio", "credit": "thetadigital.com"}
+thumb: {"src": "../../assets/photos/melt-theta-digital-casablanca-1.webp", "alt": "A later version of the Casablanca: brushed silver face, blue-lit source display, round navigation control, and power switches at left", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -60,7 +60,7 @@ Software moved in larger steps. The Casablanca III introduced the CB OS2 operati
 
 Video had further to travel. Early units had no component switching until an optional board was released. The III HD introduced HDMI 1.4 with four inputs and one output, and the V adds an HDMI 2.0 4K card with eight inputs and two outputs. Channel count grew in parallel, from a maximum of 12 in the III HD to 24 in the V. The platform has 18 output channels on board, and a stand-alone Xtreme D-3 supplies 12 channels of conversion outside the chassis.
 
-![Rear of a later version, fitted with three Xtreme D3 modules alongside HDMI, coax, TosLink, RCA and XLR connectors](../../assets/photos/fade-theta-digital-casablanca-2.webp)
+![Rear of a later version, fitted with three Xtreme D3 modules alongside HDMI, coax, TosLink, RCA and XLR connectors](../../assets/photos/melt-theta-digital-casablanca-2.webp)
 
 *Rear of a later version, fitted with three Xtreme D3 modules alongside HDMI, coax, TosLink, RCA and XLR connectors. Photo: thetadigital.com.*
 

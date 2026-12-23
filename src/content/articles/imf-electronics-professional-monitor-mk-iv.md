@@ -14,6 +14,8 @@ summary: "Push almost any loudspeaker into a corner and the bass swells, because
 date: "2026-06-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,195 / each, RSPM, US, 1977"
+priceUsd: 1195
 type: "Floorstanding Speaker"
 pros: ["Deep bass reach without a corner", "Modest, precise tonal controls"]
 cons: ["Hard to source and dear when found", "Placement and listening position matter"]

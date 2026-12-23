@@ -14,6 +14,8 @@ summary: "Two people lay the carton down before they open it, because the speake
 date: "2026-06-12"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$2,998 / pair, special; regular $3,598"
+priceUsd: 2998
 type: "Floorstanding Speaker"
 pros: ["Clear, very loud bass", "Preferred to a dearer Legacy in one blind test"]
 cons: ["Heavy, loose bass in one reviewer's room", "Needs distance from the rear wall"]

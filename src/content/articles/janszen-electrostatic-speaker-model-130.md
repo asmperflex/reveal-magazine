@@ -21,8 +21,8 @@ pros: ["A bargain once the supply is healthy", "Narrow vertical spread limits re
 cons: ["Repairs can be difficult and parts scarce", "Needs a well-controlled woofer beneath it"]
 pull: "If the words sink into the chest, it is too quiet."
 sources: [{"label": "AudioKarma: klh model one janszen model 130 recap restoration help", "url": "https://audiokarma.org/forums/threads/klh-model-one-janszen-model-130-recap-restoration-help.1050629/#post-16889388"}, {"label": "AudioKarma: my first electrostatic speakers janszen", "url": "https://audiokarma.org/forums/threads/my-first-electrostatic-speakers-janszen.446691/page-2#post-18507730"}, {"label": "AudioKarma", "url": "http://www.audiokarma.org/forums/index.php?tags/janszen/"}, {"label": "AudioKarma", "url": "https://audiokarma.org/forums/tags/janszen/"}, {"label": "worthpoint.com: janszen electostatic speakers model 205864065", "url": "https://www.worthpoint.com/worthopedia/janszen-electostatic-speakers-model-205864065"}, {"label": "archive.org: High Fidelity 1959 Nov djvu.txt", "url": "http://archive.org/stream/rm_High-Fidelity-1959-Nov/High-Fidelity-1959-Nov_djvu.txt"}]
-image: {"src": "../../assets/photos/fade-janszen-electrostatic-speaker-model-130-1.webp", "alt": "A Janszen from the wider range, not the Model 130 itself.", "fit": "cover", "tone": "graphite", "credit": "mid-century-friends.com"}
-thumb: {"src": "../../assets/photos/fade-janszen-electrostatic-speaker-model-130-1.webp", "alt": "A Janszen from the wider range, not the Model 130 itself.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-janszen-electrostatic-speaker-model-130-2.webp", "alt": "A JansZen array with its grille off: four perforated electrostatic elements set in an angled wooden cabinet", "fit": "contain", "tone": "studio", "credit": "Reverb listing"}
+thumb: {"src": "../../assets/photos/cut-janszen-electrostatic-speaker-model-130-2.webp", "alt": "A JansZen array with its grille off: four perforated electrostatic elements set in an angled wooden cabinet", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -49,6 +49,10 @@ Electrostatics, on the whole, do not age gracefully. The consolation is that muc
 ## Half an electrostatic
 
 Once the supply is healthy, the thing you have revived turns out to be a clever bargain. The Model 130, advertised by 1958, is an electrostatic for the middle and upper part of the range only, meant to sit with a separate dynamic woofer and leave the bass to it.
+
+![Two JansZen 1-30 arrays with pale grille cloth, each sitting on an Acoustic Research AR-1W woofer cabinet](../../assets/photos/fade-janszen-electrostatic-speaker-model-130-3.webp)
+
+*The usual partnership: a pair of 1-30 arrays on top of Acoustic Research AR-1W woofers. Photo: janszenaudio.com.*
 
 The reasoning is easy to follow from an armchair. An electrostatic panel moves a very thin diaphragm, with very little mass, by means of an electric field acting over its surface. A cone is pushed from a coil and must carry its own weight through every change of direction. The lighter diaphragm can start and stop promptly, which is what you want for a plectrum leaving a string, the stick on a cymbal, or the consonants that let you follow a singer without reading the sleeve.
 

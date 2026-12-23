@@ -14,13 +14,15 @@ summary: "Severe problems in the driver stage. A wimpy power supply."
 date: "2026-06-22"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$5,199 / kit, US"
+priceUsd: 5199
 type: "Integrated Amplifier"
 pros: ["Preferred by one owner to a 300 SEI", "Easy to repair and modify"]
 cons: ["Critics call the driver stage and supply weak", "Input controls easily overdriven"]
 pull: "A 2A3 asks its driver for a generous voltage swing before it delivers full power."
 sources: [{"label": "6moons: vsac 5", "url": "http://6moons.com/industryfeatures/vsac03/vsac_5.html"}, {"label": "diyAudio: sun audio sv 2a3", "url": "https://www.diyaudio.com/community/threads/sun-audio-sv-2a3.129594/#post-1607522"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/1873-rumpel-und-brumm/&pageNo=2"}, {"label": "AudioKarma: sun audio sv 2a3 preamp question", "url": "https://audiokarma.org/forums/threads/sun-audio-sv-2a3-preamp-question.613639/#post-10140382"}, {"label": "Audiogon: tubes on sun audio sv2a3", "url": "https://forum.audiogon.com/discussions/tubes-on-sun-audio-sv2a3?sort_order=desc"}, {"label": "catawiki.com: sun audio sv 2a3 amplificador de valvulas", "url": "https://www.catawiki.com/es/l/103316472-sun-audio-sv-2a3-amplificador-de-valvulas"}, {"label": "StereoNET: sun audio sv 2a3 integrated amplifier valve", "url": "https://www.stereonet.com/forums/classifieds/item/22579-sun-audio-sv-2a3-integrated-amplifier-valve/#elDates_menu"}]
-image: {"src": "../../assets/photos/fade-sun-audio-sv-2a3-1.webp", "alt": "Gold fascia, red top plate and black cover cans: the Sun Audio SV-2A3 with its two knobs, power toggle and four glass tubes on view", "fit": "cover", "tone": "graphite", "credit": "emavihifi.com"}
-thumb: {"src": "../../assets/photos/fade-sun-audio-sv-2a3-1.webp", "alt": "Gold fascia, red top plate and black cover cans: the Sun Audio SV-2A3 with its two knobs, power toggle and four glass tubes on view", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-sun-audio-sv-2a3-1.webp", "alt": "Gold fascia, red top plate and black cover cans: the Sun Audio SV-2A3 with its two knobs, power toggle and four glass tubes on view", "fit": "contain", "tone": "studio", "credit": "emavihifi.com"}
+thumb: {"src": "../../assets/photos/cut-sun-audio-sv-2a3-1.webp", "alt": "Gold fascia, red top plate and black cover cans: the Sun Audio SV-2A3 with its two knobs, power toggle and four glass tubes on view", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -70,7 +72,7 @@ The omissions tell a buyer as much as the purchases.
 
 There is no phono stage. The inputs are line level only, and a turntable needs an external phono preamplifier with RIAA equalisation. For a small single-ended amplifier this is sound housekeeping. A high-gain phono circuit on the same chassis would have been one more thing to feed and one more thing to keep quiet.
 
-The volume controls are passive, and they can be bypassed so that the SV-2A3 serves as a power amplifier. Figures quoted from the company's website give an input sensitivity of 150 millivolts and an input impedance of 100 kilohms. The second number makes the amplifier an easy load for most sources. The first explains a trap that can catch a new owner.
+The volume controls are passive, and they can be bypassed so that the SV-2A3 serves as a power amplifier. Figures quoted from the company's website give an input sensitivity of 150 millivolts and an input impedance of 100 kilohms; the New York shop that sells the kit, OJAS, agrees on the impedance but gives 0.7 volts for the sensitivity. The second number makes the amplifier an easy load for most sources. The first explains a trap that can catch a new owner.
 
 A standard CD player puts out about 2 volts at full scale, some 22 decibels more than the amplifier needs to reach its rating. Turn the controls only a short way and most of the available power has already been spoken for. One user warns that the gain pots on the left front raise the volume rapidly, and that a careless hand will overdrive the amplifier into distortion. He is describing arithmetic. It is also the point where the critics' concern about the driver stage becomes a matter of daily use.
 

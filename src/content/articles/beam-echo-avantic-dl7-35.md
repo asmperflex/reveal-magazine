@@ -71,7 +71,7 @@ Stereo asks for two of everything the DL7-35 contains. Mono asked for one. A sin
 
 This was tidy domestic engineering. A control unit fed from elsewhere need not carry a mains transformer of its own, with its bulk, heat and stray field close to sensitive low-level stages. When a second channel entered the picture, the SP-21 preamplifier was typically paired with two DL7-35 monoblocks, drawing its power from one of them.
 
-![Two dark grey units side by side, each marked DL7-35 and showing two large valves, two smaller ones and a pair of black terminal posts](../../assets/photos/fade-beam-echo-avantic-dl7-35-2.webp)
+![Two dark grey units side by side, each marked DL7-35 and showing two large valves, two smaller ones and a pair of black terminal posts](../../assets/photos/melt-beam-echo-avantic-dl7-35-2.webp)
 
 *Two dark grey units side by side, each marked DL7-35 and showing two large valves, two smaller ones and a pair of black terminal posts. Photo: audiomagical.com.*
 
