@@ -10,19 +10,21 @@ tier: "ultra"
 category: "loudspeakers"
 product: "EgglestonWorks Ivy Signature"
 dek: "Most of its drivers are hidden from view. The size of the room they want is not."
-summary: "Bob Ludwig works standing up. For most mastering engineers this would be a detail for the biographer."
+summary: "EgglestonWorks built the Ivy for a mastering engineer who works on his feet, then sold it to people who sit down. Eighteen cones a side, the load they present, and why listeners disagree about its colour."
 date: "2026-09-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$110,000 / pair"
+price: "$110,000 / pair, US; SE version $155,250, Stereophile"
 priceUsd: 110000
-type: "Floorstanding Speaker"
+specs: [["Drivers", "1 in dome, twelve 6 in, six 12 in"], ["Response", "13 Hz (−4 dB) to beyond 24 kHz"], ["Sensitivity", "88 dB at 2.83 V, 1 m"], ["Impedance", "8 ohms nominal, 5 minimum"], ["Dimensions", "15 × 36 × 76 in"], ["Weight", "600 lb each"]]
+specSource: "Figures from EgglestonWorks. For official information, consult the maker."
+type: "Floorstanding loudspeaker"
 pros: ["Relaxed and clear at low volume", "Deep bass from a hidden pair of woofers"]
-cons: ["Demanding load", "Bright with light bass in one room"]
+cons: ["Needs an amplifier with current in hand", "Bright with light bass in one owner's room"]
 pull: "The two requirements pull against each other."
-sources: [{"label": "egglestonworks.com: ivy signature se", "url": "https://egglestonworks.com/loudspeakers/ivy-signature-se/"}, {"label": "egglestonworks.com: the ivy signature", "url": "http://egglestonworks.com/products/the-ivy-signature/"}, {"label": "egglestonworks.com", "url": "https://egglestonworks.com/loudspeakers/"}, {"label": "Stereophile: egglestonworks wows", "url": "https://stereophile.com/content/egglestonworks-wows"}, {"label": "SoundStage!: twbas 200909 egglestonworks", "url": "http://mail.soundstageultra.com/twbas/twbas_200909_egglestonworks.htm"}, {"label": "Stereophile", "url": "http://stereophile.com/?page=540"}, {"label": "Audiogon: full range egglestonworks ivy signature se ces demo make offer 2016 06 23", "url": "https://www.audiogon.com/listings/full-range-egglestonworks-ivy-signature-se-ces-demo-make-offer-2016-06-23-speakers-06801-bethel-ct"}, {"label": "AudioKarma: high end speakers with 6 or more drivers", "url": "https://audiokarma.org/forums/threads/high-end-speakers-with-6-or-more-drivers.616320/#post-8144827"}, {"label": "Audiogon: what can beat wilson xvx for less money", "url": "https://forum.audiogon.com/discussions/what-can-beat-wilson-xvx-for-less-money/post?postid=2536390"}, {"label": "Hifisentralen (Norway): vinyl hos woodrand", "url": "https://www.hifisentralen.no/forumet/threads/vinyl-hos-woodrand.88412/?mode=threaded"}, {"label": "egglestonworks.com.cn", "url": "http://www.egglestonworks.com.cn/?p=1"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good99506.html"}]
-image: {"src": "../../assets/photos/fade-egglestonworks-ivy-signature-1.webp", "alt": "A later version of the Ivy in white, seen head-on: four small drivers in the upper section, three large woofers below, and a good deal more out of sight.", "fit": "cover", "tone": "graphite", "credit": "audiohum.com"}
-thumb: {"src": "../../assets/photos/fade-egglestonworks-ivy-signature-1.webp", "alt": "A later version of the Ivy in white, seen head-on: four small drivers in the upper section, three large woofers below, and a good deal more out of sight.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "EgglestonWorks: Ivy Signature SE", "url": "https://egglestonworks.com/loudspeakers/ivy-signature-se/"}, {"label": "EgglestonWorks: Ivy Signature", "url": "http://egglestonworks.com/products/the-ivy-signature/"}, {"label": "EgglestonWorks: loudspeakers", "url": "https://egglestonworks.com/loudspeakers/"}, {"label": "Stereophile: EgglestonWorks wows", "url": "https://stereophile.com/content/egglestonworks-wows"}, {"label": "SoundStage!: a visit to EgglestonWorks (2009)", "url": "http://mail.soundstageultra.com/twbas/twbas_200909_egglestonworks.htm"}, {"label": "Audiogon: Ivy Signature SE listing", "url": "https://www.audiogon.com/listings/full-range-egglestonworks-ivy-signature-se-ces-demo-make-offer-2016-06-23-speakers-06801-bethel-ct"}, {"label": "AudioKarma: loudspeakers with six or more drivers", "url": "https://audiokarma.org/forums/threads/high-end-speakers-with-6-or-more-drivers.616320/"}, {"label": "Audiogon: what can beat the Wilson XVX for less", "url": "https://forum.audiogon.com/discussions/what-can-beat-wilson-xvx-for-less-money/post?postid=2536390"}, {"label": "Hifisentralen (Norway): an owner's room", "url": "https://www.hifisentralen.no/forumet/threads/vinyl-hos-woodrand.88412/?mode=threaded"}, {"label": "EgglestonWorks China: Ivy", "url": "http://www.egglestonworks.com.cn/?p=1"}, {"label": "AV Comfort (Russia): Ivy", "url": "https://avcomfort.ru/good99506.html"}]
+image: {"src": "../../assets/photos/cut-egglestonworks-ivy-angle.webp", "alt": "The Ivy in white from an angle: a narrow upper column of four small drivers and a tweeter on a deep cabinet with three woofers", "fit": "contain", "tone": "studio", "credit": "EgglestonWorks"}
+thumb: {"src": "../../assets/photos/cut-egglestonworks-ivy-angle.webp", "alt": "The Ivy in white from an angle: a narrow upper column of four small drivers and a tweeter on a deep cabinet with three woofers", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -68,9 +70,9 @@ The company the Ivy has been seen keeping is instructive. A Stereophile show rep
 
 That remark is tantalising and should be handled with care, being one listener's impression. It does suggest that an owner may go on finding differences between amplifiers long after he had hoped to stop paying for them.
 
-![The later model at three-quarter view in matte white, its column of four upper drivers standing above three woofers, each with company behind it.](../../assets/photos/fade-egglestonworks-ivy-signature-2.webp)
+![The Ivy in white, seen head-on, with four six-inch drivers around the tweeter and three twelve-inch woofers below](../../assets/photos/cut-egglestonworks-ivy-front.webp)
 
-*The later model at three-quarter view in matte white, its column of four upper drivers standing above three woofers, each with company behind it. Photo: avgallery.com.au.*
+*Head-on, the Ivy shows eight drivers. Eleven more work behind them. Photo: audiohum.com.*
 
 ## Dark or Bright
 

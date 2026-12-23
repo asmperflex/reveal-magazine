@@ -10,18 +10,20 @@ tier: "high"
 category: "amplification"
 product: "Amptastic Mini-1"
 dek: "A ten-watt chip amplifier with a proper case and a power supply worth upgrading."
-summary: "\"Late January, or the middle of it?\" That, more or less, was what one forum member wanted to know about the Amptastic Mini-1, and anyone who has paid for something that did not yet quite exist will recognise the tone. The amplifier had been announced in December 2013, with pre-orders open for a limited first batch."
+summary: "Amptastic's Mini-1 put a Tripath chip and about ten watts in a £99 case that did not look like one. What owners set it against, which speakers it suits, and why people still hunt for it."
 date: "2026-09-07"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£99"
-type: "Integrated Amplifier"
+price: "£99 / UK, at launch"
+specs: [["Chip", "Tripath TA2020, Class T"], ["Output", "about 10 W, by users' reckoning"], ["Inputs", "one stereo RCA pair"], ["Supply", "external, 5 A"], ["Status", "discontinued"]]
+specSource: "Figures from Amptastic and owners; the maker published no power rating."
+type: "Class T integrated amplifier"
 pros: ["Detailed and tight for the money", "Handsomely finished"]
 cons: ["Only for sensitive loudspeakers or small rooms", "Stock power supply could be noisy"]
 pull: "Ten watts or thereabouts into a speaker of that kind can make a satisfying evening at a neighbourly level, and will run out of room if you ask for a party."
-sources: [{"label": "diyAudio: t amp advice please", "url": "https://www.diyaudio.com/community/threads/t-amp-advice-please.271149/"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?55401-Amptastic-Mini-1-PSU-Question&s=8b725745ae4ff6aceba7a1ec581f7e8b&p=924372#post924372"}, {"label": "AudioKarma: tpa 3116 vs the tripaths", "url": "https://audiokarma.org/forums/threads/tpa-3116-vs-the-tripaths.574806/page-457#post-14066675"}, {"label": "Audiogon: class d amplifier with tpa 3250 board", "url": "https://forum.audiogon.com/discussions/class-d-amplifier-with-tpa-3250-board?sort_order=desc"}, {"label": "the-saleroom.com: lot 6ba6c29d 2753 436a bafd a5a00095a393", "url": "https://www.the-saleroom.com/en-us/auction-catalogues/stroud-auctions-ltd/catalogue-id-srstr10042/lot-6ba6c29d-2753-436a-bafd-a5a00095a393"}, {"label": "hifipig.com: hifi review amptastic mini 1 amplifier", "url": "https://www.hifipig.com/hifi-review-amptastic-mini-1-amplifier/"}]
-image: {"src": "../../assets/photos/fade-amptastic-mini-1-1.webp", "alt": "Silver ahead, black above: the Mini-1, with its large knob to the right and its small knob and indicator lamp to the left.", "fit": "cover", "tone": "graphite", "credit": "Amptastic"}
-thumb: {"src": "../../assets/photos/fade-amptastic-mini-1-1.webp", "alt": "Silver ahead, black above: the Mini-1, with its large knob to the right and its small knob and indicator lamp to the left.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: T-amp advice", "url": "https://www.diyaudio.com/community/threads/t-amp-advice-please.271149/"}, {"label": "The Art of Sound: Mini-1 power supply question", "url": "https://theartofsound.net/forum/showthread.php?55401-Amptastic-Mini-1-PSU-Question&s=8b725745ae4ff6aceba7a1ec581f7e8b&p=924372#post924372"}, {"label": "AudioKarma: TPA3116 against the Tripaths", "url": "https://audiokarma.org/forums/threads/tpa-3116-vs-the-tripaths.574806/page-457"}, {"label": "Audiogon: Class D with a TPA3250 board", "url": "https://forum.audiogon.com/discussions/class-d-amplifier-with-tpa-3250-board"}, {"label": "The Saleroom: auction lot", "url": "https://www.the-saleroom.com/en-us/auction-catalogues/stroud-auctions-ltd/catalogue-id-srstr10042/lot-6ba6c29d-2753-436a-bafd-a5a00095a393"}, {"label": "Hifi Pig: Amptastic Mini-1 review", "url": "https://www.hifipig.com/hifi-review-amptastic-mini-1-amplifier/"}]
+image: {"src": "../../assets/photos/cut-amptastic-mini-1-front.webp", "alt": "The Mini-1 from the front: a brushed silver face with a small knob and lamp at the left and a large knob at the right, under a black top", "fit": "contain", "tone": "studio", "credit": "Amptastic"}
+thumb: {"src": "../../assets/photos/cut-amptastic-mini-1-front.webp", "alt": "The Mini-1 from the front: a brushed silver face with a small knob and lamp at the left and a large knob at the right, under a black top", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -41,9 +43,9 @@ The money that remained had to stretch to the outside. A brushed silver face mee
 
 Even the name carried a thought about the future. Mini-T had the chip's class more or less written into it; Mini-1 did not, and the change left Amptastic room to move beyond Class T in later models. That is an interesting door to leave open while launching a Class T amplifier. It suggests that the people making it had no illusions about the architecture lasting for ever, and wanted to see how much further careful work could take it in the meantime.
 
-![A desk-sized proposition: the Mini-1's compact case and two silver knobs, with a laptop alongside for company.](../../assets/photos/fade-amptastic-mini-1-2.webp)
+![The Mini-1 on a wooden desk beside a laptop](../../assets/photos/fade-amptastic-mini-1-desk.webp)
 
-*A desk-sized proposition: the Mini-1's compact case and two silver knobs, with a laptop alongside for company. Photo: Amptastic.*
+*On a desk, beside a laptop, which gives the scale. Photo: Amptastic.*
 
 ## Reserves Beside the Chip
 
@@ -59,9 +61,9 @@ The PSU-1 was not always a silent companion. One owner found that his gave off a
 
 The other remedy was to replace the switcher altogether. One Mini-1 was fed from an adjustable Chinese linear supply, low in noise and set to 13.5V, and the change was praised as a major upgrade. I would be careful about turning one man's success into a general instruction, since a supply set to the wrong voltage is a quick way to end an experiment. Still, it does suggest that the on-board management had not made the outside supply irrelevant. The amplifier cared what it was fed.
 
-![Plain dealing at the back: red and white RCA inputs, four gold-tone speaker terminals in clear shrouds, and the DC socket that admits the power.](../../assets/photos/fade-amptastic-mini-1-3.webp)
+![The rear of the Mini-1: RCA inputs, four gold speaker terminals in clear shrouds and a DC socket](../../assets/photos/cut-amptastic-mini-1-rear.webp)
 
-*Plain dealing at the back: red and white RCA inputs, four gold-tone speaker terminals in clear shrouds, and the DC socket that admits the power. Photo: Amptastic.*
+*The back, with full-sized speaker terminals and a socket for the external supply. Photo: Amptastic.*
 
 A small surprise awaited at least one person coming from the Mini-T, who noticed that he had to turn the volume control further round than before. That points to lower gain. A higher knob position is not in itself a shortage of power, but anyone with a quiet source would want to bear it in mind.
 

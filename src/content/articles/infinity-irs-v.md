@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Infinity IRS V"
 dek: "Four towers, a servo and an army of small panels that are getting hard to replace."
-summary: "Before anyone can hear an Infinity IRS V, someone must crate, haul, uncrate, stand and space four towers roughly ninety inches tall. Two of them carry six twelve-inch woofers apiece."
+summary: "Infinity's IRS V needs four towers, two servo amplifiers and ninety-six fragile planar drivers. How much of the legend is engineering, what wears out, and why some listeners prefer the smaller Beta."
 date: "2026-09-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$65,000 / original, forum figure"
+price: "$65,000 / system, when new, one owner's recollection"
 priceUsd: 65000
-type: "Floorstanding Speaker"
+specs: [["Bass", "twelve 12 in woofers, servo-controlled"], ["Panels", "72 EMIT tweeters, 24 EMIM midranges"], ["Response", "16 Hz to 40 kHz, ±2 dB"], ["Bass amplifiers", "2,000 W per channel"], ["Height", "90 in"], ["Built", "58 pairs, by most accounts"]]
+specSource: "Figures from The Absolute Sound and sale listings."
+type: "Four-tower loudspeaker system"
 pros: ["Scale that still impresses", "Servo-controlled bass"]
 cons: ["Panels burn out and are scarce", "Needs a large room and a strong floor"]
 pull: "The evidence for difficulty is excellent."
-sources: [{"label": "The Absolute Sound: tas legacy the infinity reference standard irs loudspeaker", "url": "https://www.theabsolutesound.com/articles/tas-legacy-the-infinity-reference-standard-irs-loudspeaker/"}, {"label": "Audiogon: ps audio irsv selling", "url": "https://forum.audiogon.com/discussions/ps-audio-irsv-selling"}, {"label": "Audiogon: full range infinity irs v system v 56 2016 09 20 speakers 37128 murfreesboro tn", "url": "https://www.audiogon.com/listings/full-range-infinity-irs-v-system-v-56-2016-09-20-speakers-37128-murfreesboro-tn"}, {"label": "AudioKarma: paul mcgowans irs vs", "url": "https://audiokarma.org/forums/threads/paul-mcgowans-irs-vs.1066089/#post-17285407"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/infinity-irs-amp-crossover-wiring-diagram-interconnect-cable-help.887028/"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/infinity/irs/"}, {"label": "invaluable.com: an infinity irs v tower speaker system 1197 c 63a42378ea", "url": "https://www.invaluable.com/auction-lot/an-infinity-irs-v-tower-speaker-system-1197-c-63a42378ea"}]
-image: {"src": "../../assets/photos/fade-infinity-irs-v-1.webp", "alt": "Four towers in dark wood veneer on black plinths, the outer pair showing their columns of square driver modules", "fit": "cover", "tone": "graphite", "credit": "johnmoran.com"}
-thumb: {"src": "../../assets/photos/fade-infinity-irs-v-1.webp", "alt": "Four towers in dark wood veneer on black plinths, the outer pair showing their columns of square driver modules", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: TAS Legacy, the IRS", "url": "https://www.theabsolutesound.com/articles/tas-legacy-the-infinity-reference-standard-irs-loudspeaker/"}, {"label": "Audiogon: PS Audio's IRS V for sale", "url": "https://forum.audiogon.com/discussions/ps-audio-irsv-selling"}, {"label": "Audiogon: IRS V listing, 2016", "url": "https://www.audiogon.com/listings/full-range-infinity-irs-v-system-v-56-2016-09-20-speakers-37128-murfreesboro-tn"}, {"label": "AudioKarma: Paul McGowan's IRS", "url": "https://audiokarma.org/forums/threads/paul-mcgowans-irs-vs.1066089/"}, {"label": "AudioKarma: IRS amplifier and crossover wiring", "url": "http://mail.audiokarma.org/forums/index.php?threads/infinity-irs-amp-crossover-wiring-diagram-interconnect-cable-help.887028/"}, {"label": "Vintage Technology Archive: Infinity IRS", "url": "https://vintagetechnologyarchive.com/audio/infinity/irs/"}, {"label": "Invaluable: IRS V auction lot", "url": "https://www.invaluable.com/auction-lot/an-infinity-irs-v-tower-speaker-system-1197-c-63a42378ea"}, {"label": "PS Audio: The IRSV for peanuts", "url": "https://psaudio.com/pauls-posts/the-irsv-for-peanuts"}, {"label": "Stereophile: Infinity IRS Beta", "url": "https://www.stereophile.com/content/infinity-irs-beta-loudspeaker"}]
+image: {"src": "../../assets/photos/cut-infinity-irs-v-towers.webp", "alt": "The four towers of an IRS V: two wide rosewood wings with columns of planar drivers, and between them two narrow bass towers with black grilles", "fit": "contain", "tone": "studio", "credit": "johnmoran.com"}
+thumb: {"src": "../../assets/photos/cut-infinity-irs-v-towers.webp", "alt": "The four towers of an IRS V: two wide rosewood wings with columns of planar drivers, and between them two narrow bass towers with black grilles", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -54,9 +56,9 @@ This is the centre of the matter. Each bass tower is driven by a dedicated servo
 
 The intended results are lower distortion and deeper extension. The official rating for the IRS system is 16 Hz to 40 kHz, within 2 dB, though a narrower 20 Hz to 20 kHz also circulates for the generic IRS. Neither figure predicts what a particular surviving pair will do in a particular room. What the topology does support is the expectation of bass that starts and stops under tighter control than these drivers could manage unaided. The low E of a bowed double bass, or a sustained organ pedal, would owe its steadiness of pitch more to the loop than to the cone.
 
-![A lone driver at rest on beige carpet: grey cone, pale dust cap, black frame and eight mounting holes](../../assets/photos/fade-infinity-irs-v-2.webp)
+![One twelve-inch woofer out of its cabinet, with a grey cone and pale dust cap](../../assets/photos/fade-infinity-irs-v-woofer.webp)
 
-*A lone driver at rest on beige carpet: grey cone, pale dust cap, black frame and eight mounting holes. Photo: vintagetechnologyarchive.com.*
+*One of the twelve woofers out of its cabinet. Photo: vintagetechnologyarchive.com.*
 
 The handover from bass towers to planar panels is placed, according to forum literature, at a variable 70 Hz. That low figure keeps the cones out of most of the musical range and leaves the upper bass, and everything above it, to the taller argument next door. The adjustment helps with matching to a room. It also hands the owner one more way to get it wrong.
 

@@ -10,19 +10,21 @@ tier: "high"
 category: "amplification"
 product: "David Berning ZH270"
 dek: "A valve amplifier without output transformers in the usual sense, and with a voice of its own."
-summary: "Most amplifier designers hide their bargains. David Berning put his on the front panel, on a switch, and left the owner to argue with it."
+summary: "David Berning's ZH270 replaces the output transformer with a radio-frequency carrier and puts a feedback switch on the front. What that does with real loudspeakers, and why owners disagree about the treble."
 date: "2026-09-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,500"
+price: "$4,500 / US, when new"
 priceUsd: 4500
-type: "Tube Power Amplifier"
+specs: [["Output", "about 84 W per channel, 8 ohms"], ["Feedback", "3, 7 or 12 dB, switched"], ["Output impedance", "1.8, 3.8 or 8.7 ohms"], ["Input impedance", "25 kΩ"], ["Dimensions", "32 × 38.6 × 11.5 cm"], ["Weight", "4.5 kg"]]
+specSource: "Figures from David Berning's manual. For official information, consult the maker."
+type: "Valve power amplifier"
 pros: ["Alive and transparent beside a BAT", "Selectable feedback to suit the system"]
-cons: ["Bright or thin to some listeners", "Wants a good preamplifier"]
+cons: ["Bright or thin with some loudspeakers", "Usually wants an active preamplifier"]
 pull: "One who does not will call it brightness, or thinness, or a midrange that steps forward."
-sources: [{"label": "davidberning.com", "url": "http://www.davidberning.com/images/zh270/ZH270_Manual.pdf"}, {"label": "davidberning.com: siegfried gizmo", "url": "https://www.davidberning.com/reviews/siegfried-gizmo"}, {"label": "davidberning.com", "url": "https://www.davidberning.com/reviews"}, {"label": "The Absolute Sound: linear tube audio zotl ultralinear power amplifier", "url": "https://test.theabsolutesound.com/articles/linear-tube-audio-zotl-ultralinear-power-amplifier/"}, {"label": "Stereo Times: the berning zero hysteresis zh 270 otl stereo amplifier", "url": "http://stereotimes.com/post/the-berning-zero-hysteresis-zh-270-otl-stereo-amplifier/#content"}, {"label": "Positive Feedback: david berning the zero hysteresis zh270 amplifier", "url": "https://pollux.positive-feedback.com/nos/david-berning-the-zero-hysteresis-zh270-amplifier/"}, {"label": "Audiogon: problems getting the best out of my berning", "url": "https://forum.audiogon.com/discussions/problems-getting-the-best-out-of-my-berning/"}, {"label": "What's Best Forum: berning forum", "url": "https://www.whatsbestforum.com/threads/berning-forum.3127/"}, {"label": "AudioKarma: you can have my class ab when you pry it from my cold dead fingers", "url": "https://audiokarma.org/forums/threads/you-can-have-my-class-ab-when-you-pry-it-from-my-cold-dead-fingers.832988/page-4#post-11858437"}, {"label": "Audiogon: amp shootout tenor 75wi verses berning zh270", "url": "https://forum.audiogon.com/discussions/amp-shootout-tenor-75wi-verses-berning-zh270/post?postid=1032020#1032020"}, {"label": "d2dve11u4nyc18.cloudfront.net: berning zh270 ap virgos magic", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/berning-zh270-ap-virgos-magic?sort_order=desc"}, {"label": "Audio Asylum", "url": "https://db.audioasylum.com/cgi/m.mpl?forum=mug&n=44926&highlight=Marchand+tube"}]
-image: {"src": "../../assets/photos/fade-david-berning-zh270-1.webp", "alt": "Two handles, a row of switches, one level knob and a window lit red: the controls through which the owner meets Berning's bargain.", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-david-berning-zh270-1.webp", "alt": "Two handles, a row of switches, one level knob and a window lit red: the controls through which the owner meets Berning's bargain.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "David Berning: ZH270 manual (PDF)", "url": "http://www.davidberning.com/images/zh270/ZH270_Manual.pdf"}, {"label": "David Berning: Siegfried on the ZH270", "url": "https://www.davidberning.com/reviews/siegfried-gizmo"}, {"label": "David Berning: reviews", "url": "https://www.davidberning.com/reviews"}, {"label": "The Absolute Sound: Linear Tube Audio ZOTL Ultralinear", "url": "https://test.theabsolutesound.com/articles/linear-tube-audio-zotl-ultralinear-power-amplifier/"}, {"label": "StereoTimes: the Berning ZH-270", "url": "http://stereotimes.com/post/the-berning-zero-hysteresis-zh-270-otl-stereo-amplifier/#content"}, {"label": "Positive Feedback: the ZH270", "url": "https://pollux.positive-feedback.com/nos/david-berning-the-zero-hysteresis-zh270-amplifier/"}, {"label": "Audiogon: getting the best from a Berning", "url": "https://forum.audiogon.com/discussions/problems-getting-the-best-out-of-my-berning/"}, {"label": "What's Best Forum: Berning forum", "url": "https://www.whatsbestforum.com/threads/berning-forum.3127/"}, {"label": "AudioKarma: class AB discussion", "url": "https://audiokarma.org/forums/threads/you-can-have-my-class-ab-when-you-pry-it-from-my-cold-dead-fingers.832988/page-4"}, {"label": "Audiogon: Tenor 75Wi against the ZH270", "url": "https://forum.audiogon.com/discussions/amp-shootout-tenor-75wi-verses-berning-zh270/post?postid=1032020#1032020"}, {"label": "Audiogon: ZH270 and Virgos", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/berning-zh270-ap-virgos-magic"}, {"label": "Audio Asylum: valve amplifier discussion", "url": "https://db.audioasylum.com/cgi/m.mpl?forum=mug&n=44926"}]
+image: {"src": "../../assets/photos/fade-berning-zh270-front.webp", "alt": "The ZH270 from the front corner: a black case with two handles, a red-tinted window, a level knob and small switches", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/fade-berning-zh270-front.webp", "alt": "The ZH270 from the front corner: a black case with two handles, a red-tinted window, a level knob and small switches", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -84,9 +86,9 @@ The chassis is non-magnetic, and the construction is based on a circuit board, w
 
 Lightness has its own costs. The rear panel is crowded, and heavy cables can drag the amplifier across its shelf. A buyer who has spent years choosing thick speaker leads may find that they now choose where the Berning sits. In front, one reviewer objected that the red window obscures the tubes it might have shown.
 
-![Four RCA inputs, four binding posts, a mains inlet and a warning label share a small black panel where heavy cables will compete for room.](../../assets/photos/fade-david-berning-zh270-2.webp)
+![The rear of the ZH270, with RCA inputs, speaker posts and a mains inlet close together](../../assets/photos/fade-berning-zh270-rear.webp)
 
-*Four RCA inputs, four binding posts, a mains inlet and a warning label share a small black panel where heavy cables will compete for room. Photo: tmraudio.com.*
+*The rear panel, where heavy cables compete for room. Photo: tmraudio.com.*
 
 Some care has been taken on the owner's behalf. Bias is set automatically. A servo holds DC offset in check, which matters in a circuit DC-coupled almost throughout, and there is protection against brown-out and current imbalance. These features reduce the chores. They do not stop the years. A used ZH270 may be old or worn, and one forum member has cautioned against buying an aged example. Condition, tubes and service history deserve more questions than cosmetics.
 

@@ -10,25 +10,27 @@ tier: "high"
 category: "loudspeakers"
 product: "Yamaha NS-5000"
 dek: "A monitor with almost no stuffing, and two small tubes doing its work."
-summary: "Cut open a Yamaha NS-5000 and the surprise is how little falls out. Most loudspeaker cabinets are packed with fibre or foam."
+summary: "Yamaha emptied its flagship monitor of wadding and set two tuned tubes to do the work. How the NS-5000 compares with the NS-1000M it answers to, where its bass divides listeners, and what drives it well."
 date: "2026-09-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$14,999 / pair, with stands"
+price: "$14,999 / pair with stands, US, The Absolute Sound, 2020"
 priceUsd: 14999
-type: "Bookshelf Speaker"
-pros: ["Very coherent, even in a poor room", "A touch warm of neutral"]
-cons: ["Definite sweet spot", "Prefers solid-state power"]
+specs: [["Drivers", "3 cm, 8 cm and 30 cm, all ZYLON"], ["Crossover", "750 Hz and 4.5 kHz"], ["Response", "26 Hz to 40 kHz, −10 dB"], ["Sensitivity", "88 dB at 2.83 V, 1 m"], ["Impedance", "6 ohms"], ["Weight", "35 kg each"]]
+specSource: "Figures from Yamaha. For official information, consult the maker."
+type: "Standmount loudspeaker"
+pros: ["Very coherent, even in a poor room", "Quick to reveal what feeds it"]
+cons: ["Definite sweet spot", "Bass called loose beside sealed Yamahas"]
 pull: "Their most persistent complaint is not that the NS-5000 adds too much."
-sources: [{"label": "ca.yamaha.com: home audio", "url": "https://ca.yamaha.com/en/audio/home-audio/products/speakers/ns-5000/?modal=sign_in"}, {"label": "au.yamaha.com: custom installation", "url": "https://au.yamaha.com/en/business/audio/products/custom-installation/ns-5000/"}, {"label": "archive.yamaha.com: news release", "url": "https://archive.yamaha.com/ja/news_release/2015/pdf/1509240201.pdf"}, {"label": "The Absolute Sound: yamaha c 5000 preamplifier m 5000 power amp ns 5000 loudspeaker gt 5000", "url": "https://www.theabsolutesound.com/articles/yamaha-c-5000-preamplifier-m-5000-power-amp-ns-5000-loudspeaker-gt-5000-turntable/"}, {"label": "The Absolute Sound: product of the year awards high end loudspeaker of the year", "url": "https://test.theabsolutesound.com/articles/2020-product-of-the-year-awards-high-end-loudspeaker-of-the-year/"}, {"label": "Stereophile: yamaha event near los angeles", "url": "https://www.stereophile.com/content/yamaha-event-near-los-angeles#comments-link"}, {"label": "diyAudio: yamahas acoustic absorber tubes reverse engineering", "url": "https://www.diyaudio.com/community/threads/yamahas-acoustic-absorber-tubes-reverse-engineering.399659/"}, {"label": "Audiogon: yamaha ns5000", "url": "https://forum.audiogon.com/discussions/yamaha-ns5000/by_member?username=deep_333"}, {"label": "AudioKarma: a rare comparison", "url": "https://audiokarma.org/forums/threads/a-rare-comparison.1063402/#post-17219096"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/understanding-subwoofers.63662/page-5"}, {"label": "yamaha.com.cn: xinyinxiangNS 5000", "url": "http://www.yamaha.com.cn/uploads/file/20170508/xinyinxiangNS-5000.pdf"}, {"label": "yamaha-audio.ro: boxe ns 5000", "url": "https://yamaha-audio.ro/produs/boxe-ns-5000/?add_to_wishlist=4823&_wpnonce=9a7aeff0b7"}]
-image: {"src": "../../assets/photos/fade-yamaha-ns-5000-1.webp", "alt": "The NS-5000 with its side cut away, showing the internal bracing behind tweeter, midrange and woofer", "fit": "cover", "tone": "graphite", "credit": "Yamaha"}
-thumb: {"src": "../../assets/photos/fade-yamaha-ns-5000-1.webp", "alt": "The NS-5000 with its side cut away, showing the internal bracing behind tweeter, midrange and woofer", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Yamaha Canada: NS-5000", "url": "https://ca.yamaha.com/en/audio/home-audio/products/speakers/ns-5000/?modal=sign_in"}, {"label": "Yamaha Australia: NS-5000", "url": "https://au.yamaha.com/en/business/audio/products/custom-installation/ns-5000/"}, {"label": "Yamaha Japan: launch release, 2015 (PDF)", "url": "https://archive.yamaha.com/ja/news_release/2015/pdf/1509240201.pdf"}, {"label": "The Absolute Sound: Yamaha 5000 Series", "url": "https://www.theabsolutesound.com/articles/yamaha-c-5000-preamplifier-m-5000-power-amp-ns-5000-loudspeaker-gt-5000-turntable/"}, {"label": "The Absolute Sound: 2020 Product of the Year", "url": "https://test.theabsolutesound.com/articles/2020-product-of-the-year-awards-high-end-loudspeaker-of-the-year/"}, {"label": "Stereophile: Yamaha event near Los Angeles", "url": "https://www.stereophile.com/content/yamaha-event-near-los-angeles#comments-link"}, {"label": "diyAudio: Yamaha's absorber tubes", "url": "https://www.diyaudio.com/community/threads/yamahas-acoustic-absorber-tubes-reverse-engineering.399659/"}, {"label": "Audiogon: Yamaha NS-5000", "url": "https://forum.audiogon.com/discussions/yamaha-ns5000"}, {"label": "AudioKarma: a rare comparison", "url": "https://audiokarma.org/forums/threads/a-rare-comparison.1063402/"}, {"label": "Audio Science Review: understanding subwoofers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/understanding-subwoofers.63662/page-5"}, {"label": "Yamaha China: NS-5000 brochure (PDF)", "url": "http://www.yamaha.com.cn/uploads/file/20170508/xinyinxiangNS-5000.pdf"}, {"label": "Yamaha Romania: NS-5000", "url": "https://yamaha-audio.ro/produs/boxe-ns-5000/?add_to_wishlist=4823&_wpnonce=9a7aeff0b7"}]
+image: {"src": "../../assets/photos/fade-yamaha-ns-5000-cutaway.webp", "alt": "The NS-5000 with one corner cut away to show birch bracing and an almost empty cabinet behind the three drivers", "fit": "cover", "tone": "graphite", "credit": "Yamaha"}
+thumb: {"src": "../../assets/photos/fade-yamaha-ns-5000-cutaway.webp", "alt": "The NS-5000 with one corner cut away to show birch bracing and an almost empty cabinet behind the three drivers", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
 Cut open a Yamaha NS-5000 and the surprise is how little falls out. Most loudspeaker cabinets are packed with fibre or foam. This one, a 65-litre box of Hokkaido birch, has almost none. In place of the wadding are braces, shaped tubes and a good deal of confidence.
 
-From outside, nothing gives the decision away. Black piano lacquer covers all six faces, including those that will spend their lives turned to a wall or resting on a stand. Yamaha uses the paint, primer and polishing processes of its grand pianos, and says the coating adds rigidity and suppresses fine vibrations. That makes the finish an engineering claim, open to the same scrutiny as a brace or a capacitor. The category deserves a raised eyebrow too. Yamaha's flagship is nominally a bookshelf speaker, but it stands 69 cm tall and weighs 35 kg. Pity the shelf.
+From outside, nothing gives the decision away. Black piano lacquer covers all six faces, including those that will spend their lives turned to a wall or resting on a stand. Yamaha uses the paint, primer and polishing processes of its grand pianos, and says the coating adds rigidity and suppresses fine vibrations. That makes the finish an engineering claim, open to the same scrutiny as a brace or a capacitor. The category deserves a raised eyebrow too. Yamaha's flagship, $14,999 a pair with its stands in the United States, is nominally a bookshelf speaker, but it stands 69 cm tall and weighs 35 kg. Pity the shelf.
 
 ## The Emptied Box
 
@@ -68,9 +70,9 @@ Heritage is a poor measuring instrument, but people who know the old speaker mak
 
 The family quarrel widens. An Audiokarma member who auditioned the NS-5000 several times judged the NS-2000 the better speaker: tighter and more precise in the bass, sturdier in the cabinet. He thought the newcomer's timing good but not as taut. He also gave the edge to the NSX-10000, with its beryllium drivers, while granting that the NS-5000 is among the best-sounding loudspeakers on the current market.
 
-Bass is the sharpest point of dispute, and it follows from the drawing board. The NS-1000M was a sealed box. The NS-5000 is ported, which buys extension and changes the way a low note stops. The Audiokarma listener called the result boomy beside the NS-2000. Russell Dawkins, commenting at Stereophile, described it as slightly loose and reverberant next to the sealed ancestor.
+Bass is the sharpest point of dispute, and it follows from the drawing board. The NS-1000M was a sealed box. The NS-5000 is ported, which buys extension and changes the way a low note stops. The Audiokarma listener called the result boomy beside the NS-2000. A reader commenting at Stereophile described it as slightly loose and reverberant next to the sealed ancestor.
 
-Dawkins also questioned the arithmetic. Distributor literature quotes 26 Hz to 40 kHz, with the limits taken at 10 dB down, a generous place to draw the line. Yamaha's own response graph shows a steady roll-off beginning around 60 Hz, which suggests that the 26 Hz point counts on help from the room. Take that seriously when choosing where the speakers will go. The lowest notes of an organ pedal or a synthesiser will owe much to the walls, and a room already inclined to boom will not be talked out of it.
+The same reader questioned the arithmetic. Distributor literature quotes 26 Hz to 40 kHz, with the limits taken at 10 dB down, a generous place to draw the line. Yamaha's own response graph shows a steady roll-off beginning around 60 Hz, which suggests that the 26 Hz point counts on help from the room. Take that seriously when choosing where the speakers will go. The lowest notes of an organ pedal or a synthesiser will owe much to the walls, and a room already inclined to boom will not be talked out of it.
 
 ## Placing and Driving It
 
@@ -78,9 +80,9 @@ The dedicated stand makes its case openly. The SPS-5000, sold separately but inc
 
 That magazine cited $14,999 with stands, called the speaker an "underpriced overachiever" and named it High-End Loudspeaker of the Year for 2020. Its review system was Yamaha from end to end: C-5000 preamplifier, M-5000 power amplifier, GT-5000 turntable.
 
-![Silver domes against black gloss, in company with a silver amplifier, an amber-lit display and a black turntable](../../assets/photos/fade-yamaha-ns-5000-2.webp)
+![A pair of NS-5000 loudspeakers with Yamaha's silver C-5000 and M-5000 amplifiers and the black GT-5000 turntable](../../assets/photos/fade-yamaha-5000-series.webp)
 
-*Silver domes against black gloss, in company with a silver amplifier, an amber-lit display and a black turntable. Photo: stereophile.com.*
+*The whole 5000 Series: loudspeakers, preamplifier, power amplifier and turntable. Photo: stereophile.com.*
 
 Few buyers will match badges so faithfully, and those who mix brands should choose the amplifier with care. Sensitivity is 88 dB for 2.83 V at one metre. Nominal impedance is 6 ohms, with a minimum given as 3.2 ohms in the Japanese launch material and 3.5 ohms by a European distributor. Rated input is 200 W, with a 600 W maximum. The published impedance curves look somewhat demanding and come without phase angles, so a home trial is wise, particularly with valve amplifiers, whose lower damping factor may leave the woofer less firmly held.
 
