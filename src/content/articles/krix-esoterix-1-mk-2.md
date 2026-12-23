@@ -21,9 +21,9 @@ specSource: "Figures from Decibel Hi-Fi and owners. For official information, co
 pros: ["Welcome weight in a generous room", "Easy, unforced treble"]
 cons: ["Dull to some owners", "A smaller Krix was preferred in one room"]
 pull: "Distance from the wall is the other control, and since it costs nothing it should be the first one tried."
-sources: [{"label": "StereoNET: integrated amplifier for Krix Esoterix", "url": "https://www.stereonet.com/forums/topic/91491-intergrated-amp-for-krix-esoterix/#comment-1474773"}, {"label": "StereoNET: suitable amplifier for Krix", "url": "https://www.stereonet.com/forums/topic/9229-suitable-amp-for-krix/#comment-171630"}, {"label": "StereoNET: KDX or Esoterix in a small room", "url": "https://www.stereonet.com/forums/topic/9643-small-room-kdx-easily-sound-nicer-then-esoterix/#comment-165675"}, {"label": "Decibel Hi-Fi (Australia): Esoterix 1 Mk 2 specifications", "url": "https://www.decibelhifi.com.au/esoterix-1-mk2-speakers"}]
-image: {"src": "../../assets/photos/cut-krix-relative.webp", "alt": "A Krix loudspeaker from the maker’s wider range, not the Esoterix 1 Mk 2", "fit": "contain", "tone": "studio", "credit": "Krix"}
-thumb: {"src": "../../assets/photos/cut-krix-relative.webp", "alt": "A Krix loudspeaker from the maker’s wider range, not the Esoterix 1 Mk 2", "fit": "contain", "tone": "studio"}
+sources: [{"label": "StereoNET: integrated amplifier for Krix Esoterix", "url": "https://www.stereonet.com/forums/topic/91491-intergrated-amp-for-krix-esoterix/#comment-1474773"}, {"label": "StereoNET: suitable amplifier for Krix", "url": "https://www.stereonet.com/forums/topic/9229-suitable-amp-for-krix/#comment-171630"}, {"label": "StereoNET: KDX or Esoterix in a small room", "url": "https://www.stereonet.com/forums/topic/9643-small-room-kdx-easily-sound-nicer-then-esoterix/#comment-165675"}, {"label": "Decibel Hi-Fi (Australia): Esoterix 1 Mk 2 specifications", "url": "https://www.decibelhifi.com.au/esoterix-1-mk2-speakers"}, {"label": "StereoNET: Krix Esoterix 1 Mk 2, listing", "url": "https://www.stereonet.com/forums/topic/579904-krix-esoterix-1-mk2-floorstandig-speakers/"}]
+image: {"src": "../../assets/photos/cut-krix-esoterix-1-mk-2-pair.webp", "alt": "A pair of Krix Esoterix 1 Mk 2 loudspeakers in pale timber veneer, the tweeter set below the midrange and the woofer near the floor", "fit": "contain", "tone": "studio", "credit": "StereoNET listing"}
+thumb: {"src": "../../assets/photos/cut-krix-esoterix-1-mk-2-pair.webp", "alt": "A pair of Krix Esoterix 1 Mk 2 loudspeakers in pale timber veneer, the tweeter set below the midrange and the woofer near the floor", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -35,6 +35,10 @@ Owners of the Krix Esoterix 1 Mk 2, an older Australian floorstander that now ch
 
 Begin with the front baffle, as one would begin with the seat of a chair. It is where the designer says what the object expects of the body in front of it.
 
+![The order that starts the argument: midrange above, tweeter below](../../assets/photos/fade-krix-esoterix-1-mk-2-tweeter.webp)
+
+*The order that starts the argument: midrange above, tweeter below. Photo: StereoNET listing.*
+
 Here the expectation is slightly odd. At least one owner finds that the tweeter sits below his ear when he is seated. Chairs and spines differ, so this is no universal measurement. Still, a floorstander is a piece of furniture with one fixed relationship to honour, and that is the one between its treble source and a sitting head.
 
 The relationship matters because high frequencies are directional. As wavelength shortens, a driver's output narrows, and a listener above its axis may hear a different balance from one seated on it. Height also changes how the outputs of neighbouring drivers arrive and combine where the crossover hands one to the next. The size of either effect depends on the particular speaker and the particular chair, but both are plausible contributors to a complaint that recurs among owners: the top of the range sounds reticent.
@@ -43,11 +47,15 @@ The identity of the parts is a matter of amateur detective work. One owner, havi
 
 That judgement has been challenged. One owner, noting that the speaker originally sold for more than $3,000, questioned the tweeter's placement at the price; the reported bracket when new was roughly $3,000 to $4,000. It is a fair objection. A buyer spending that much might reasonably expect the geometry to suit a sofa without improvisation.
 
-The remedy proposed by another enthusiast is pleasingly low in technology: lean the speakers back until the tweeters point at ear level. In principle this brings the listener closer to the tweeter's axis without altering a single component. It also changes the angle of every other driver, and it asks a floorstanding cabinet to balance in a posture it may not have been drawn for. Anyone trying it should use stable wedges or properly adjusted feet, mind children and pets, and listen for a week before making it permanent. Spoken voice is a good test, since most of us know what a person sounds like when we stand up and sit down again.
+The remedy proposed by another enthusiast is pleasingly low in technology: lean the speakers back until the tweeters point at ear level. In principle this brings the listener closer to the tweeter's axis without altering a single component. It also changes the angle of every other driver, and it asks a floorstanding cabinet to balance in a posture it may not have been drawn for. The maker had the same thought: one seller describes a fixed base that already tilts the cabinet back by about five degrees. Anyone going further should use stable wedges or properly adjusted feet, mind children and pets, and listen for a week before making it permanent. Spoken voice is a good test, since most of us know what a person sounds like when we stand up and sit down again.
 
 <!-- cut -->
 
 ## A Port Facing the Wall
+
+![From behind: two small ports side by side and a panel of terminals low on the cabinet](../../assets/photos/fade-krix-esoterix-1-mk-2-rear.webp)
+
+*From behind: two small ports side by side and a panel of terminals low on the cabinet. Photo: StereoNET listing.*
 
 If the treble placement looks like an afterthought, the bass does not. Low-frequency output is what owners most readily credit, and they describe it as very strong.
 
@@ -59,7 +67,7 @@ Accessories have a habit of parting company with their owners. One second-hand b
 
 Sometimes neither is enough. One owner living in a small flat found the Esoterix overwhelming there. He and his partner preferred Krix's own KDX bookshelf speakers in that room, hearing more delicacy and clarity from them. The smaller box did not have to be better in every respect to be better in that space. It only had to stop asking the room to absorb energy the room could not manage.
 
-The specifications, as quoted by an enthusiast, are straightforward: 88 dB sensitivity for 2.83 volts at one metre, a nominal impedance of 8 ohms and a maximum amplifier power of 150 watts RMS. A dealer’s listing adds a response of 30 Hz to 20 kHz, without a tolerance, and a cabinet 940 mm tall, 254 mm wide and 406 mm deep. A buyer should still take some familiar low notes to the viewing.
+The specifications, as quoted by an enthusiast, are straightforward: 88 dB sensitivity for 2.83 volts at one metre, a nominal impedance of 8 ohms and a maximum amplifier power of 150 watts RMS. A dealer’s listing adds an 8-inch woofer, a 5-inch midrange and a 28 mm cloth dome, a response of 30 Hz to 20 kHz without a tolerance, and a cabinet 940 mm tall, 254 mm wide and 406 mm deep, at 30 kg each. A buyer should still take some familiar low notes to the viewing.
 
 Into 8 ohms, 2.83 volts corresponds to one watt, which makes the sensitivity moderate. Ten watts would bring the nominal output to 98 dB at a metre, and each further 3 dB doubles the demand. That arithmetic helps to explain why one owner insists that the speakers need plenty of power to give their best. A modest amplifier will carry an evening of quiet voices. An explosion at cinema level, with its energy concentrated in the lowest octaves, is a different request. The 150-watt figure, meanwhile, is a ceiling and should not be read as a recommendation.
 

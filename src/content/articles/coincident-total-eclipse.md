@@ -23,8 +23,8 @@ pros: ["High impedance, easy on valve amplifiers", "Tight bass that reaches abou
 cons: ["Measured far less sensitive than claimed", "Needs a large room and some volume"]
 pull: "This is an old and sensible bargain."
 sources: [{"label": "Coincident: Inner Ear review", "url": "https://www.coincidentspeaker.com/innerear.htm"}, {"label": "Coincident: StereoTimes review", "url": "https://www.coincidentspeaker.com/total_stereotimes_review.html"}, {"label": "Coincident: The Absolute Sound review", "url": "https://www.coincidentspeaker.com/total_review_tas_137.html"}, {"label": "Enjoy the Music: CES 2001", "url": "https://enjoythemusic.com/ces2001/monday/"}, {"label": "StereoTimes: reviews", "url": "https://stereotimes.com/post/author/jont-gale/"}, {"label": "SoundStage!: reader feedback", "url": "https://www.soundstagehifi.com/feedback/resp54.htm"}, {"label": "Audiogon: an owner's account", "url": "https://forum.audiogon.com/users/after_hrs/posts?page=8"}, {"label": "Audiogon: an owner's system", "url": "https://www.audiogon.com/systems/4927?by_user=charles1dad#68059"}, {"label": "diyAudio: loudspeakers for an OTL amplifier", "url": "https://www.diyaudio.com/community/threads/10-16-ohm-project-for-atma-sphere-otl-amp.79171/"}, {"label": "What's Best Forum: single-ended amplifier owners", "url": "https://www.whatsbestforum.com/threads/set-amp-owners-thread.27070/page-106"}, {"label": "StereoNET: Total Eclipse listing", "url": "https://www.stereonet.com/forums/topic/69113-sold-fs-coincident-speaker-technology-total-eclipse-loudspeaker-pair/#comment-1163805"}, {"label": "Audio Asylum: loudspeaker discussion", "url": "https://audioasylum.com/audio/speakers/messages/4/45364.html"}, {"label": "SoundStage!: Coincident Total Eclipse (2001)", "url": "https://www.soundstagenetwork.com/hifi/revequip/coincident_total_eclipse.htm"}]
-image: {"src": "../../assets/photos/fade-coincident-range-detail.webp", "alt": "A loudspeaker from Coincident's wider range, not the Total Eclipse: two yellow-coned drivers around a tweeter, beside a curved wooden side panel", "fit": "cover", "tone": "graphite", "credit": "Coincident Speaker Technology"}
-thumb: {"src": "../../assets/photos/fade-coincident-range-detail.webp", "alt": "A loudspeaker from Coincident's wider range, not the Total Eclipse: two yellow-coned drivers around a tweeter, beside a curved wooden side panel", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-coincident-total-eclipse-pair.webp", "alt": "A pair of Coincident Total Eclipse loudspeakers in red-brown veneer, with midranges and tweeter on the narrow front and two woofers in the side", "fit": "contain", "tone": "studio", "credit": "Audiogon Bluebook"}
+thumb: {"src": "../../assets/photos/cut-coincident-total-eclipse-pair.webp", "alt": "A pair of Coincident Total Eclipse loudspeakers in red-brown veneer, with midranges and tweeter on the narrow front and two woofers in the side", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -61,6 +61,10 @@ Further up the power scale the reports are less surprising. A friend of one enth
 One owner sounded a different note. To his ears the midrange was warm, and he therefore steered away from Coincident's own amplifiers, which he also considered warm; a Wavac 300B displeased him with these speakers too. His is a single account, but the lesson travels. A loudspeaker's balance and an amplifier's can lean the same way, and two agreeable tendencies, added together, may become one tendency too many.
 
 ## A narrow face, a wide flank
+
+![The flank, where the two ten-inch woofers live. The flared port and brass spikes are at the right](../../assets/photos/fade-coincident-total-eclipse-woofers.webp)
+
+*The flank, where the two ten-inch woofers live. The flared port and brass spikes are at the right. Photo: Audiogon Bluebook.*
 
 Seen from the listening chair, the cabinet is slender: nine inches across and 52 high. Walk around it and the bulk appears, 22 inches deep, with two ten-inch woofers set into the side. This is an old and sensible bargain. The narrow baffle keeps the front surface around the midranges and tweeter small, for the sake of the stereo image, while the large cones, asked to cover everything from 125 Hz down to 24, are moved to where there is wood enough to take them.
 
