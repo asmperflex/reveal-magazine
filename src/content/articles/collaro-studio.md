@@ -14,13 +14,15 @@ summary: "The tape would not run. One Collaro Studio owner pressed Play on a col
 date: "2026-08-14"
 updated: "2026-12-23"
 readMinutes: 8
+priceUsd: 34
+price: "about £12 / UK, 1961, bought with a Heathkit amplifier"
 type: "Tape Deck"
 pros: ["Sensible precautions against hum", "One owner rates the mechanism highly"]
 cons: ["Heat could cause trouble", "Idlers need regular cleaning"]
 pull: "Both routes asked the same thing of it: move tape reliably, and accept whatever electronics turn up."
-sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/printthread.php?s=e94dccd1fc7402eac4fb40ed722157cb&t=67594&pp=10&page=1"}, {"label": "Steve Hoffman Music Forums: magnavox stereo cabinet", "url": "https://forums.stevehoffman.tv/threads/1970-magnavox-stereo-cabinet.60372/"}, {"label": "Naim Audio Community: red mat", "url": "https://community.naimaudio.com/t/red-mat/4275"}, {"label": "Naim Audio Community: show us your sondek", "url": "https://community.naimaudio.com/t/show-us-your-sondek/7909/914"}, {"label": "fragments.dbpedia.org", "url": "https://fragments.dbpedia.org/2014/en?subject=http%3A%2F%2Fdbpedia.org%2Fresource%2FCollaro"}, {"label": "dacapoaudio.com: collaro studio stylus", "url": "https://www.dacapoaudio.com/2221-collaro-studio-stylus.html"}]
-image: {"src": "../../assets/photos/fade-collaro-studio-1.webp", "alt": "The Collaro Studio in a beige textured case: grey-green deck, clear plastic reel, transport buttons and grey control panel, with the STUDIO badge in white and gold", "fit": "cover", "tone": "graphite", "credit": "tech-ops.co.uk"}
-thumb: {"src": "../../assets/photos/fade-collaro-studio-1.webp", "alt": "The Collaro Studio in a beige textured case: grey-green deck, clear plastic reel, transport buttons and grey control panel, with the STUDIO badge in white and gold", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/printthread.php"}, {"label": "Radiomuseum: Collaro Studio", "url": "https://www.radiomuseum.org/r/collaro_studio.html"}, {"label": "The Tape Recorder, July 1961: Heathkit prices with the Studio deck", "url": "https://www.worldradiohistory.com/UK/Tape-Recorder/The-Tape-Recorder-1961-07.pdf"}, {"label": "The Tape Recorder, February 1961: REPS advertisement", "url": "https://worldradiohistory.com/UK/Tape-Recorder/The-Tape-Recorder-1961-02.pdf"}]
+image: {"src": "../../assets/photos/fade-collaro-studio-1.webp", "alt": "A Collaro Studio deck fitted in a complete recorder: beige textured case, grey-green deck, clear plastic reel, transport buttons and a grey control panel", "fit": "cover", "tone": "graphite", "credit": "tech-ops.co.uk"}
+thumb: {"src": "../../assets/photos/fade-collaro-studio-1.webp", "alt": "A Collaro Studio deck fitted in a complete recorder: beige textured case, grey-green deck, clear plastic reel, transport buttons and a grey control panel", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -34,7 +36,7 @@ The Studio belongs to the early 1960s and to a British trade in which a tape dec
 
 It succeeded the Collaro Transcriptor Mk IV, a more complex deck, and has generally been thought the better proposition of the two. Its place was in the middle of the market, as a rugged and well-equipped transport. The equipment is easily listed. Three fully screened four-pole induction motors did the work, governed by an interlocking push-button transport. Screening matters in a tape deck because a playback head is a sensitive magnetic pickup, and a motor is a source of stray magnetic field sitting only a short distance away. Whatever hum the finished recorder produced, Collaro had at least taken a precaution at the source.
 
-The practical attractions were plain enough. The deck took 7-inch reels where a 5.75-inch limit would have restricted the user, and so played for longer before anyone had to get up. It provided three selectable speeds, the highest being 7.5 inches per second. A household could choose economy of tape or a better account of the upper frequencies, according to what was being recorded. Speech could be allowed to crawl. A piano, whose sustained notes make any unsteadiness of pitch easy to hear, had a stronger claim on the fastest setting.
+The price was modest. A Heathkit advertisement of July 1961 offered the TA-1M tape amplifier for £18 2s 6d alone and £30 10s with the Studio, which puts the deck at a little over £12. The practical attractions were plain enough. The deck took 7-inch reels where a 5.75-inch limit would have restricted the user, and so played for longer before anyone had to get up. It provided three selectable speeds, 1⅞, 3¾ and 7½ inches per second. A household could choose economy of tape or a better account of the upper frequencies, according to what was being recorded. Speech could be allowed to crawl. A piano, whose sustained notes make any unsteadiness of pitch easy to hear, had a stronger claim on the fastest setting.
 
 There was also an empty space. As supplied, the deck had two heads, but provision for a third allowed either a monitor head or a stereo playback head to be added. For a constructor this was an invitation to build in stages. One could begin with a modest recorder and keep open the possibility of checking a recording off the tape, or of replaying stereo, when funds and confidence allowed. Many owners may never have taken up the offer. It cost them little to have it.
 

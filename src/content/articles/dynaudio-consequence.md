@@ -14,13 +14,15 @@ summary: "Bronze is what we reach for when a thing has to go on being itself for
 date: "2026-07-12"
 updated: "2026-12-23"
 readMinutes: 9
+price: "DM 30,000 / pair, Germany, 1984; $70,000 Ultimate Edition, Stereophile, 2009"
+priceUsd: 70000
 type: "Floorstanding Speaker"
 pros: ["Extremely dynamic in a large room", "Coherence is the central aim"]
 cons: ["Unkind to harsh recordings", "Hard to move and to service"]
 pull: "A design that declines to soften a harsh recording will be loved and resented for the same habit."
-sources: [{"label": "dynaudio.com", "url": "http://www.dynaudio.com/eng/archive/data/Consequence.pdf"}, {"label": "dynaudio.com: discontinued models", "url": "https://dynaudio.com/discontinued-models/consequence"}, {"label": "dynaudio.com: discontinued models", "url": "https://dynaudio.com/discontinued-models/editions/consequence"}, {"label": "Stereophile", "url": "https://stereophile.com/writer/83%20rel%3d?page=102"}, {"label": "Stereophile: dynaudios ultimate consequence", "url": "https://stereophile.com/content/dynaudios-ultimate-consequence"}, {"label": "Stereophile", "url": "https://www.stereophile.com/taxonomy/term-a/233?page=1"}, {"label": "Audiogon: dynaudio evidence platinum or consequence ue", "url": "https://forum.audiogon.com/discussions/dynaudio-evidence-platinum-or-consequence-ue?sort_order=asc"}, {"label": "What's Best Forum: keithrs dream speaker search", "url": "https://www.whatsbestforum.com/threads/keithrs-dream-speaker-search.27069/page-96#post-604959"}, {"label": "AudioKarma: dynaudio or kef", "url": "https://audiokarma.org/forums/threads/dynaudio-or-kef.766124/#post-10459668"}, {"label": "Steve Hoffman Music Forums: ruminations from rmaf rocky mountain audio fest 09", "url": "https://forums.stevehoffman.tv/threads/ruminations-from-rmaf-rocky-mountain-audio-fest-09.195884/#post-4832686"}, {"label": "dynaudio.cn: consequence ultimate edition", "url": "https://dynaudio.cn/home-audio/consequence/consequence-ultimate-edition"}, {"label": "dynaudio.de: consequence ultimate edition", "url": "https://dynaudio.de/home-audio/consequence/consequence-ultimate-edition#produkt_spezifikationen"}]
-image: {"src": "../../assets/photos/fade-dynaudio-consequence-1.webp", "alt": "The big woofer takes the high ground, with midrange and tweeter in view against dark red veneer and gold-coloured surrounds.", "fit": "cover", "tone": "graphite", "credit": "Dynaudio"}
-thumb: {"src": "../../assets/photos/fade-dynaudio-consequence-1.webp", "alt": "The big woofer takes the high ground, with midrange and tweeter in view against dark red veneer and gold-coloured surrounds.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: the Consequence Ultimate Edition (2009)", "url": "https://stereophile.com/content/dynaudios-ultimate-consequence"}, {"label": "Dynaudio: Consequence data sheet (PDF)", "url": "http://www.dynaudio.com/eng/archive/data/Consequence.pdf"}, {"label": "Dynaudio: discontinued Consequence series", "url": "https://dynaudio.com/discontinued-models/consequence"}, {"label": "Dynaudio: discontinued Consequence editions", "url": "https://dynaudio.com/discontinued-models/editions/consequence"}, {"label": "Dynaudio (China): Consequence Ultimate Edition", "url": "https://dynaudio.cn/home-audio/consequence/consequence-ultimate-edition"}, {"label": "Dynaudio (Germany): Consequence Ultimate Edition", "url": "https://dynaudio.de/home-audio/consequence/consequence-ultimate-edition"}, {"label": "Audiogon: Evidence Platinum or Consequence UE", "url": "https://forum.audiogon.com/discussions/dynaudio-evidence-platinum-or-consequence-ue"}, {"label": "What's Best Forum: a dream speaker search", "url": "https://www.whatsbestforum.com/threads/keithrs-dream-speaker-search.27069/page-96"}, {"label": "AudioKarma: Dynaudio or KEF", "url": "https://audiokarma.org/forums/threads/dynaudio-or-kef.766124/"}, {"label": "Steve Hoffman Music Forums: Rocky Mountain Audio Fest 2009", "url": "https://forums.stevehoffman.tv/threads/ruminations-from-rmaf-rocky-mountain-audio-fest-09.195884/"}]
+image: {"src": "../../assets/photos/fade-dynaudio-consequence-dark.webp", "alt": "The top of a Dynaudio Consequence in dark red veneer, its large gold-ringed woofer above a smaller driver", "fit": "cover", "tone": "graphite", "credit": "Dynaudio"}
+thumb: {"src": "../../assets/photos/fade-dynaudio-consequence-dark.webp", "alt": "The top of a Dynaudio Consequence in dark red veneer, its large gold-ringed woofer above a smaller driver", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -38,9 +40,9 @@ The work is divided five ways. A 28 mm soft-dome tweeter and a 21 mm soft-dome s
 
 The crossover points fall at 800, 1,400, 2,700 and 15,000 Hz, with a slope of 6 dB per octave for the woofer and 12 for the tweeter. Those are gentle enough that neighbouring drivers share a good deal of ground, which is one more reason to care where each of them stands. The network is impedance-corrected and built with polypropylene capacitors and air-cored coils. Connection is by gold WBT posts plus OCOS, with provision for three parallel cables. Four chambers divide the enclosure, intended to keep the systems from interfering with one another and to decouple the cabinet acoustically from the floor.
 
-![Upside down by design: a large top woofer, a midrange driver and four brass-ringed units gathered below, in red-stained wood.](../../assets/photos/fade-dynaudio-consequence-2.webp)
+![The whole Consequence from the front in red-stained wood: a large woofer at the top, then a midwoofer and three small domes going down](../../assets/photos/cut-dynaudio-consequence-front.webp)
 
-*Upside down by design: a large top woofer, a midrange driver and four brass-ringed units gathered below, in red-stained wood. Photo: Dynaudio.*
+*Upside down by design: the big woofer at the top, the midwoofer beneath it and the three domes going down towards the floor. Photo: Dynaudio.*
 
 The floor, all the same, is where the argument starts. A tweeter mounted so low is close to a large reflecting surface, and one listener has held that this brings real drawbacks. It is a reasonable suspicion. An owner of the Consequence II reports otherwise: at around four metres, the low-mounted treble drew itself into a fantastic soundstage, delicate and also energetic.
 
@@ -78,7 +80,7 @@ The lesson is modest. Buy the amplifier first, or already own it, and judge it b
 
 When Dynaudio returned to the idea as the Consequence Ultimate Edition, priced at 70,000 dollars a pair, the speaker grew two inches taller and 30 percent heavier. The drivers were renewed: Esotar2 tweeters of 21 and 28 mm, a 52 mm Esotar2 midrange, a 17 cm Esotar MSP midwoofer and two 30 cm Esotar2 MSP5 woofers.
 
-![From a later version of the model: a glossy black driver surround and grey cone, set against dark wood grain.](../../assets/photos/fade-dynaudio-consequence-3.webp)
+![From a later version of the model: a glossy black driver surround and grey cone, set against dark wood grain.](../../assets/photos/fade-dynaudio-consequence-driver.webp)
 
 *From a later version of the model: a glossy black driver surround and grey cone, set against dark wood grain. Photo: Dynaudio.*
 

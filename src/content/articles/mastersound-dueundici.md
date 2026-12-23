@@ -10,18 +10,21 @@ tier: "high"
 category: "amplification"
 product: "Mastersound Dueundici"
 dek: "Eleven single-ended watts, and a list of the loudspeakers that made the most of them."
-summary: "Before anyone asks what the Mastersound Dueundici sounds like, they should measure the room. A small one is best."
+summary: "A hand-built Italian integrated with one EL34 per channel and eleven watts, from €1,950 in 2013. Which loudspeakers let it breathe, which make it struggle, and what to ask before paying for the word triode."
 date: "2026-08-27"
 updated: "2026-12-23"
 readMinutes: 9
-price: "from €1,950"
+price: "€1,950 / starting price, Europe, fairaudio, 2013"
+priceUsd: 2600
 type: "Integrated Amplifier"
-pros: ["Delicate and open with the right partner", "Very musical and well made, owners say"]
-cons: ["Can lack body at low volume", "Results depend heavily on the loudspeaker"]
+pros: ["Delicate and open with the right partner", "Very musical and well made, owners say", "4-ohm and 8-ohm taps to tune the bass"]
+cons: ["Can lack body at low volume", "No fuses or protection on the output valves, a critic notes", "Results depend heavily on the loudspeaker"]
 pull: "A listener who heard both, in different systems, found each well made and very musical, with the signature he was after."
-sources: [{"label": "Stereophile: mastersound return", "url": "https://stereophile.com/content/mastersound-return"}, {"label": "6moons", "url": "http://6moons.com/audioreviews/mastersound4/1.html"}, {"label": "What's Best Forum: help me choose the better integrated", "url": "https://www.whatsbestforum.com/threads/help-me-choose-the-better-integrated.35633/#post-829392"}, {"label": "Audiogon: mastersound dueundici tube", "url": "https://www.audiogon.com/listings/lis8g23h-mastersound-dueundici-tube"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/141657-zeigt-her-eure-r%C3%B6hrenger%C3%A4te/&postID=2072099#post2072099"}, {"label": "Hifisentralen (Norway): mastersound dueundici", "url": "https://www.hifisentralen.no/forumet/threads/mastersound-dueundici.67773/#post-1549316"}, {"label": "mastersound.com.pl", "url": "https://www.mastersound.com.pl/dueundici"}, {"label": "fairaudio.de: mastersound dueundici roehren vollverstaerker test 1 dwt", "url": "https://www.fairaudio.de/test/mastersound-dueundici-roehren-vollverstaerker-test-1-dwt/mastersound-dueundici-roehren-vollverstaerker-test-2-dwt/"}]
-image: {"src": "../../assets/photos/fade-mastersound-dueundici-2.webp", "alt": "Walnut flanks, two black transformer covers and four valves beneath a glass shelf: the Dueundici in full.", "fit": "cover", "tone": "graphite", "credit": "grooveaudio.com"}
-thumb: {"src": "../../assets/photos/fade-mastersound-dueundici-2.webp", "alt": "Walnut flanks, two black transformer covers and four valves beneath a glass shelf: the Dueundici in full.", "fit": "cover", "tone": "graphite"}
+specs: [["Power", "2 × 11 W, single-ended class A"], ["Valves", "2 × EL34, 2 × ECC802"], ["Inputs", "Three line-level"], ["Outputs", "4 and 8 ohms"], ["Dimensions", "41 × 29.5 × 20 cm"], ["Weight", "15 kg"]]
+specSource: "Mastersound and fairaudio"
+sources: [{"label": "Stereophile: Mastersound returns", "url": "https://stereophile.com/content/mastersound-return"}, {"label": "6moons: Mastersound Dueundici review", "url": "http://6moons.com/audioreviews/mastersound4/1.html"}, {"label": "What's Best Forum: choosing an integrated", "url": "https://www.whatsbestforum.com/threads/help-me-choose-the-better-integrated.35633/"}, {"label": "Audiogon: Dueundici listing", "url": "https://www.audiogon.com/listings/lis8g23h-mastersound-dueundici-tube"}, {"label": "Analog Forum (Germany): owners' valve amplifiers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/141657-zeigt-her-eure-r%C3%B6hrenger%C3%A4te/"}, {"label": "Hifisentralen (Norway): Dueundici thread", "url": "https://www.hifisentralen.no/forumet/threads/mastersound-dueundici.67773/"}, {"label": "Mastersound Poland: Dueundici specifications", "url": "https://www.mastersound.com.pl/dueundici"}, {"label": "fairaudio (Germany): Dueundici test", "url": "https://www.fairaudio.de/test/mastersound-dueundici-roehren-vollverstaerker-test-1-dwt/mastersound-dueundici-roehren-vollverstaerker-test-2-dwt/"}]
+image: {"src": "../../assets/photos/cut-mastersound-dueundici-front.webp", "alt": "The Dueundici from the front: walnut sides, three black transformer covers and four valves behind a glass guard", "fit": "contain", "tone": "studio", "credit": "grooveaudio.com"}
+thumb: {"src": "../../assets/photos/cut-mastersound-dueundici-front.webp", "alt": "The Dueundici from the front: walnut sides, three black transformer covers and four valves behind a glass guard", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -57,7 +60,7 @@ Then the dissent begins. One forum post says the output stage is wired in ultral
 
 The valve itself permits every one of these readings. An EL34 is a pentode by construction, but connect its screen grid to its anode and it behaves as a triode. In ultralinear, the screen is fed from a tap on the output transformer, which places its behaviour between the two and amounts to a form of local feedback. An ultralinear Dueundici could therefore be free of global feedback, exactly as the review says, and still not be a triode amplifier. That would reconcile two of the camps without proving either right. A buyer who cares about the letters SET should put the question to Mastersound directly, and have the answer before paying for them.
 
-![Gold lettering, a black selector knob and exposed glass valves on brushed metal. The front panel says less about the circuit than its owners do.](../../assets/photos/fade-mastersound-dueundici-3.webp)
+![Gold lettering, a black selector knob and exposed glass valves on brushed metal. The front panel says less about the circuit than its owners do.](../../assets/photos/fade-mastersound-dueundici-controls.webp)
 
 *Gold lettering, a black selector knob and exposed glass valves on brushed metal. The front panel says less about the circuit than its owners do. Photo: grooveaudio.com.*
 
@@ -69,7 +72,7 @@ A more practical concern is what happens when a valve dies. One forum critic poi
 
 Turn the Dueundici around and the most useful control on it proves to be a choice of terminals: common, 4 ohm and 8 ohm.
 
-![Gold-plated terminals marked 8 Ohm, 4 Ohm and Common, beside the IEC mains inlet. Try both taps before forming a view of the bass.](../../assets/photos/fade-mastersound-dueundici-1.webp)
+![Gold-plated terminals marked 8 Ohm, 4 Ohm and Common, beside the IEC mains inlet. Try both taps before forming a view of the bass.](../../assets/photos/melt-mastersound-dueundici-rear.webp)
 
 *Gold-plated terminals marked 8 Ohm, 4 Ohm and Common, beside the IEC mains inlet. Try both taps before forming a view of the bass. Photo: grooveaudio.com.*
 

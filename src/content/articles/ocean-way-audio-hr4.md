@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Ocean Way Audio HR4"
 dek: "A studio monitor designed to sound right from more than one chair."
-summary: "One hundred degrees across, forty degrees up and down. For a monitor meant to work at close range, the figures look almost wilfully lopsided."
+summary: "A studio monitor with a wide horn that keeps its balance for several people at once. $6,000 a pair at launch, $8,798 as Rev.2. What the pattern means in a room, how heavy it is on a console, and whether the box is ported."
 date: "2026-08-18"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$6,000 / pair, launch"
+price: "$6,000 / pair, US, 2016"
 priceUsd: 6000
 type: "Active Studio Monitor"
-pros: ["Even sound across a wide zone", "Generous peak level for close distances"]
-cons: ["Careful placement still pays", "A best seat remains"]
+pros: ["Even sound across a wide zone", "250 watts built into each cabinet", "Analogue and digital inputs"]
+cons: ["57 lb each is a lot for a console", "Careful placement still pays", "Maker and dealers disagree about the port"]
 pull: "Even a generous monitor, it seems, rewards the hour spent placing it."
-sources: [{"label": "oceanwayaudio.com", "url": "https://oceanwayaudio.com/hr4/"}, {"label": "Enjoy the Music: THE Show Newport 2016", "url": "https://www.enjoythemusic.com/THE_Show_Newport_2016/Ocean_Way_Audio/"}, {"label": "Secrets of Home Theater and High Fidelity: ocean way audio now shipping new high res near and mid field monitors pro2a hr4", "url": "https://hometheaterhifi.com/press-releases/ocean-way-audio-now-shipping-new-high-res-near-and-mid-field-monitors-pro2a-hr4-and-hr4s/"}, {"label": "sweetwater.com: HR4rev2 ocean way audio hr4 8 inch powered studio monitor", "url": "https://www.sweetwater.com/store/detail/HR4rev2--ocean-way-audio-hr4-8-inch-powered-studio-monitor?irclickid=ymtQsqWA3xyZT63VN92wz3VpUkrx%3AR294Re%3AUI0&irgwc=1&afsrc=1&utm_source=Impact&utm_medium=Equipboard%20Inc.&utm_campaign=Test%20Catalog%20Ad"}, {"label": "vintageking.com: ocean way audio hr4 single", "url": "https://vintageking.com/products/ocean-way-audio-hr4-single"}, {"label": "bhphotovideo.com: lit files", "url": "https://www.bhphotovideo.com/lit_files/1034746.pdf"}, {"label": "economik.com: ocean way audio", "url": "http://economik.com/ocean-way-audio/hr4-rev-2?lang=en"}, {"label": "soniccircus.com: ocean way audio hr4 studio monitors", "url": "https://soniccircus.com/product/ocean-way-audio-hr4-studio-monitors/?add_to_wishlist=31708&page&post_type=product&product=ocean-way-audio-hr4-studio-monitors"}, {"label": "patentimages.storage.googleapis.com", "url": "https://patentimages.storage.googleapis.com/27/a9/37/cce565b8198590/USD871370.pdf"}]
-image: {"src": "../../assets/photos/fade-ocean-way-audio-hr4-3.webp", "alt": "The angled black cabinet, its dark horn-style waveguide framing a silver centre driver, the Ocean Way Audio logo at lower left.", "fit": "cover", "tone": "graphite", "credit": "soniccircus.com"}
-thumb: {"src": "../../assets/photos/fade-ocean-way-audio-hr4-3.webp", "alt": "The angled black cabinet, its dark horn-style waveguide framing a silver centre driver, the Ocean Way Audio logo at lower left.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Active two-way, horn-loaded"], ["Drivers", "8 in aluminium cone, 1 in silk dome"], ["Coverage", "100° × 40°"], ["Amplifiers", "2 × 125 W per speaker"], ["Response", "35 Hz–22 kHz"], ["Peak level", "116 dB"], ["Dimensions", "25.5 × 14 × 14 in"], ["Weight", "57 lb each"], ["Rev.2 price", "$4,399 each"]]
+specSource: "Ocean Way Audio"
+sources: [{"label": "Ocean Way Audio: HR4", "url": "https://oceanwayaudio.com/hr4/"}, {"label": "Enjoy the Music: THE Show Newport 2016", "url": "https://www.enjoythemusic.com/THE_Show_Newport_2016/Ocean_Way_Audio/"}, {"label": "Secrets of Home Theater and High Fidelity: HR4 now shipping", "url": "https://hometheaterhifi.com/press-releases/ocean-way-audio-now-shipping-new-high-res-near-and-mid-field-monitors-pro2a-hr4-and-hr4s/"}, {"label": "Sweetwater: HR4 Rev.2", "url": "https://www.sweetwater.com/store/detail/HR4rev2--ocean-way-audio-hr4-8-inch-powered-studio-monitor"}, {"label": "Vintage King: HR4", "url": "https://vintageking.com/products/ocean-way-audio-hr4-single"}, {"label": "B&H: HR4 manual (PDF)", "url": "https://www.bhphotovideo.com/lit_files/1034746.pdf"}, {"label": "Economik (Canada): HR4 Rev.2", "url": "http://economik.com/ocean-way-audio/hr4-rev-2?lang=en"}, {"label": "Sonic Circus: HR4", "url": "https://soniccircus.com/product/ocean-way-audio-hr4-studio-monitors/"}, {"label": "US design patent D871,370 (PDF)", "url": "https://patentimages.storage.googleapis.com/27/a9/37/cce565b8198590/USD871370.pdf"}]
+image: {"src": "../../assets/photos/cut-ocean-way-audio-hr4-front.webp", "alt": "The HR4 lying on its long side: a black cabinet whose whole front is a wide horn, with a silver driver visible in the throat", "fit": "contain", "tone": "studio", "credit": "soniccircus.com"}
+thumb: {"src": "../../assets/photos/cut-ocean-way-audio-hr4-front.webp", "alt": "The HR4 lying on its long side: a black cabinet whose whole front is a wide horn, with a silver driver visible in the throat", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
-One hundred degrees across, forty degrees up and down. For a monitor meant to work at close range, the figures look almost wilfully lopsided.
+One hundred degrees across, forty degrees up and down. For a monitor meant to work at close range, the figures look almost wilfully lopsided. At $6,000 a pair when it arrived, the Ocean Way Audio HR4 is meant for people who have to share the good seat.
 
 The reason becomes plain once we stop imagining a single listener in a single chair and picture the way people actually gather at a console: an engineer in the middle, a producer leaning in from one side, a musician wanting to hear the take from the other. Their heads range side by side at roughly one height. They are seldom stacked.
 
@@ -66,9 +68,9 @@ A professional reviewer reported that, at the listening position finally determi
 
 Is there a contradiction in a speaker built to free the listener from one position being praised from a determined one? Perhaps not. A broad zone can still have a centre, and the hope is that leaving it costs less.
 
-![Two large dark horn speakers in a wood-panelled control room, with two black monitors on top and a curved mixing console in the same room.](../../assets/photos/fade-ocean-way-audio-hr4-2.webp)
+![A long mixing console in a dark control room, with two low, wide horn monitors standing on it beside upright black monitors](../../assets/photos/fade-ocean-way-audio-hr4-console.webp)
 
-*Two large dark horn speakers in a wood-panelled control room, with two black monitors on top and a curved mixing console in the same room. Photo: provsv.com.*
+*Low and wide, on the console: horn monitors of the HR4's shape in a working control room. The source does not name the exact model. Photo: provsv.com.*
 
 ## What the Meter Bridge Will Bear
 
@@ -88,9 +90,9 @@ Placement complicates the matter further. A subwoofer on the floor near a wall o
 
 Nor are the subwoofers a small addition, at 18 by 18 by 21.5 inches and 76 to 78 pounds apiece. A monitor chosen for its compactness can, by this route, become a sizeable installation again.
 
-![Tall wood-cabinet speakers, two woofers apiece, flank a console above smaller black speakers and horn units; theirs is a far larger format than the single-woofer HR4.](../../assets/photos/fade-ocean-way-audio-hr4-1.webp)
+![A control room with tall wooden main monitors above, and two low, wide horn monitors on the console below](../../assets/photos/fade-ocean-way-audio-hr4-wood-room.webp)
 
-*Tall wood-cabinet speakers, two woofers apiece, flank a console above smaller black speakers and horn units; theirs is a far larger format than the single-woofer HR4. Photo: provsv.com.*
+*Small monitors on the desk, big ones above. The horn-fronted pair below has the HR4's shape, though the source does not name the model. Photo: provsv.com.*
 
 ## Ported, or Sealed
 

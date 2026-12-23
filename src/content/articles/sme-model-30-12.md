@@ -10,22 +10,25 @@ tier: "high"
 category: "analogue"
 product: "SME Model 30/12"
 dek: "A suspended turntable for twelve-inch arms that has spent years denying a charge of dullness."
-summary: "Fifty kilograms of turntable, and the parts that matter most are made of rubber. There are sixty O-rings in the SME Model 30/12, manufactured for the purpose and stretched so that each presents two strands to the load."
+summary: "SME's former flagship: 50 kilograms of turntable hung on sixty rubber rings, with a twelve-inch arm. £22,500 in 2009. What the long arm gains, why some call the sound slow, and what differs in the current MK2."
 date: "2026-08-18"
 updated: "2026-12-23"
 readMinutes: 8
-price: "£22,500"
+price: "£22,500 / UK, Hi-Fi News, 2009"
+priceUsd: 35000
 type: "Turntable"
-pros: ["Twelve-inch arm lowers tracking error", "Preferred to a Brinkmann Bardo by one owner"]
-cons: ["Some hear suspended SMEs as slow", "Needs a substantial, level support"]
+pros: ["Twelve-inch arm lowers tracking error", "Deeper bass than the 30/2, Hi-Fi News found", "Preferred to a Brinkmann Bardo by one owner"]
+cons: ["Some hear suspended SMEs as slow", "Arm offers no azimuth adjustment", "Needs a substantial, level support"]
 pull: "A listener who winces at the last five minutes of a symphony side has a sound geometrical reason to prefer twelve inches."
-sources: [{"label": "sme.co.uk", "url": "https://sme.co.uk/product/mk2-model-30-12/"}, {"label": "Hi-Fi News: sme model 3012 turntable arm 22500", "url": "https://www.hifinews.com/content/sme-model-3012-turntable-arm-%C2%A322500?qt-related_posts=0#qt-related_posts"}, {"label": "Audiogon: clearaudio innovation wood or sme 20 3", "url": "https://forum.audiogon.com/discussions/clearaudio-innovation-wood-or-sme-20-3/by_member?username=peterayer"}, {"label": "What's Best Forum: idlers vs direct drive vs belt drive", "url": "https://www.whatsbestforum.com/threads/idlers-vs-direct-drive-vs-belt-drive.18869/page-14"}, {"label": "Audiogon: clearaudio innovation wood or sme 20 3", "url": "https://forum.audiogon.com/discussions/clearaudio-innovation-wood-or-sme-20-3"}, {"label": "What's Best Forum", "url": "https://www.whatsbestforum.com/threads/koetsu.24324/page-8"}, {"label": "manualslib.com: Sme 30 12", "url": "https://www.manualslib.com/manual/974173/Sme-30-12.html?page=10"}, {"label": "extremehifi.com: sme model 3012 989n", "url": "https://www.extremehifi.com/product/sme-model-3012-989n"}]
-image: {"src": "../../assets/photos/fade-sme-model-30-12-30.webp", "alt": "A later version of the Model 30/12, shown on a three-tier plinth with knurled feet, black platter, mat and tonearm, its speed controller housed in a separate box", "fit": "cover", "tone": "graphite", "credit": "SME (Standard Series)"}
-thumb: {"src": "../../assets/photos/fade-sme-model-30-12-30.webp", "alt": "A later version of the Model 30/12, shown on a three-tier plinth with knurled feet, black platter, mat and tonearm, its speed controller housed in a separate box", "fit": "cover", "tone": "graphite"}
+specs: [["Drive", "Belt, bi-phase AC motor, 33⅓ and 45 rpm"], ["Suspension", "60 O-rings, four fluid dampers"], ["Arm", "SME Series V-12, 12 in magnesium"], ["Platter", "330 mm, 7.5 kg"], ["Dimensions", "530 × 400 × 232 mm"], ["Weight", "50 kg"]]
+specSource: "SME and Hi-Fi News"
+sources: [{"label": "SME: MK2 Model 30/12", "url": "https://sme.co.uk/product/mk2-model-30-12/"}, {"label": "Hi-Fi News: SME Model 30/12 test", "url": "https://www.hifinews.com/content/sme-model-3012-turntable-arm-%C2%A322500"}, {"label": "What's Best Forum: idler, direct or belt drive", "url": "https://www.whatsbestforum.com/threads/idlers-vs-direct-drive-vs-belt-drive.18869/page-14"}, {"label": "Audiogon: Clearaudio Innovation Wood or SME 20/3", "url": "https://forum.audiogon.com/discussions/clearaudio-innovation-wood-or-sme-20-3"}, {"label": "What's Best Forum: Koetsu thread", "url": "https://www.whatsbestforum.com/threads/koetsu.24324/page-8"}, {"label": "ManualsLib: SME 30/12 manual", "url": "https://www.manualslib.com/manual/974173/Sme-30-12.html?page=10"}, {"label": "Extreme Hi-Fi: SME Model 30/12", "url": "https://www.extremehifi.com/product/sme-model-3012-989n"}]
+image: {"src": "../../assets/photos/cut-sme-model-30-12-hero.webp", "alt": "The SME Model 30/12 in black: a square deck on four ribbed towers, a twelve-inch arm at the right and the speed control box at the left", "fit": "contain", "tone": "studio", "credit": "SME"}
+thumb: {"src": "../../assets/photos/cut-sme-model-30-12-hero.webp", "alt": "The SME Model 30/12 in black: a square deck on four ribbed towers, a twelve-inch arm at the right and the speed control box at the left", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-Fifty kilograms of turntable, and the parts that matter most are made of rubber. There are sixty O-rings in the SME Model 30/12, manufactured for the purpose and stretched so that each presents two strands to the load. A hundred and twenty strands therefore carry the sub-chassis, a platter of seven and a half kilograms, a record and a twelve-inch arm. Beside them, in each of four suspension columns, sits a fluid damper with a trimmer, by which the owner decides how the whole assembly shall come to rest after a footfall, a careless hand or the lowering of the clamp. It may bob a little. It is meant to return to its place and stay there.
+Fifty kilograms of turntable, and the parts that matter most are made of rubber. There are sixty O-rings in the SME Model 30/12, manufactured for the purpose and stretched so that each presents two strands to the load. A hundred and twenty strands therefore carry the sub-chassis, a platter of seven and a half kilograms, a record and a twelve-inch arm. Beside them, in each of four suspension columns, sits a fluid damper with a trimmer, by which the owner decides how the whole assembly shall come to rest after a footfall, a careless hand or the lowering of the clamp. It may bob a little. It is meant to return to its place and stay there. All this cost £22,500 in 2009, and it was built for the listener who means to buy a turntable once.
 
 The deck was announced around 2008 as the twelve-inch-arm version of the Model 30/2. It served as SME's flagship, supplied in its arm-inclusive "A" form with the Series V-12, until the Model 60 succeeded it. The company claimed a performance more than thirty per cent better than that of the standard Model 30, a percentage best read as enthusiasm. *Hi-Fi News*, in 2009, called the deck a high-end default, and a bargain at £22,500. The noun and the price both deserve examination.
 
@@ -61,7 +64,11 @@ A suspension that settles promptly is of limited use if the platter above it wav
 
 The controller offers 33⅓ and 45 rpm, each with its own memory setting, and a rotary control for fine pitch specified at ±0.01 per cent. Its case is machined from billet polymer resin, with aluminium fascia, base and rear panel. The mains transformer lives apart, in an independent Power Unit, which keeps its field away from the controller and from the cables carrying the cartridge's very small signal. Versions are listed for supplies of 90–110, 105–125 and 220–240 V, at 50 or 60 Hz.
 
-A dealer's description of an "MK2" variant tells another story. It lists a three-phase brushless outrunner motor with eight-pole neodymium magnets, Hall sensors, a closed-loop controller using a PI algorithm, and a 78 rpm speed. The two accounts cannot describe the same drive, and SME's published description does not explain the difference. Purchasers should have the version before them identified by SME or a competent agent, particularly if 78s are part of the collection.
+![The SME Model 30/12 from behind, showing the lower chassis, two corner towers and the sockets for the arm cable](../../assets/photos/cut-sme-model-30-12-rear.webp)
+
+*The back of the deck: arm sockets on the left, motor socket on the right. Photo: SME.*
+
+A dealer's description of an "MK2" variant tells another story. It lists a three-phase brushless outrunner motor with eight-pole neodymium magnets, Hall sensors, a closed-loop controller using a PI algorithm, and a 78 rpm speed. The two accounts cannot describe the same drive. SME's own page for the current MK2 lists the bi-phase AC motor and two speeds, 33⅓ and 45 rpm, so the dealer's text should be treated with caution. Purchasers should have the version before them identified by SME or a competent agent, particularly if 78s are part of the collection.
 
 ## Composed, or Merely Dark
 

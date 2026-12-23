@@ -10,7 +10,7 @@ tier: "high"
 category: "digital"
 product: "Bluesound NODE"
 dek: "A popular streamer examined for what it does between songs as well as during them."
-summary: "The Bluesound NODE is quiet. The figures say so, and the circuit was laid out with that aim."
+summary: "The Bluesound NODE of 2024 is a compact network streamer with a converter, HDMI and a headphone amplifier, $549 at launch. It suits a household that wants one tidy box in front of an existing amplifier. Some owners report clicks between tracks and an occasional lost connection."
 date: "2026-07-28"
 updated: "2026-12-23"
 readMinutes: 9
@@ -20,15 +20,15 @@ type: "Network Streamer"
 pros: ["Low published noise and distortion", "One dedicated job, done simply"]
 cons: ["Small noises reported between tracks", "Wi-Fi less steady than Ethernet for some"]
 pull: "A dedicated player has one job, and no spreadsheet open behind the music."
-sources: [{"label": "bluesound.com", "url": "https://www.bluesound.com/products/node?variant=45180181381167&_pos=1&_fid=ab8357cae&_ss=c"}, {"label": "bluesound.com", "url": "https://www.bluesound.com/products/node?_pos=1&_fid=c22713a0f&_ss=c"}, {"label": "bluesound.com: bluesound introduces three new node wireless hi res music streamers with class", "url": "https://www.bluesound.com/blogs/news/bluesound-introduces-three-new-node-wireless-hi-res-music-streamers-with-class-leading-performance"}, {"label": "Naim Audio Community: bluesound node icon", "url": "https://community.naimaudio.com/t/bluesound-node-icon/38451/26"}, {"label": "AudioKarma: bluesound node or usb into parasound p6", "url": "https://audiokarma.org/forums/threads/bluesound-node-or-usb-into-parasound-p6.1096853/#post-18059801"}, {"label": "Audiogon: bluesound node 2i with denafrips ares ii", "url": "https://forum.audiogon.com/discussions/bluesound-node-2i-with-denafrips-ares-ii/post?postid=2771022"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/bluesound-node-n132-pops-on-every-stream-state-change.72736/"}, {"label": "bluesound.cn", "url": "https://www.bluesound.cn/index/details/pid/177/ty/182/id/398.html"}, {"label": "bluesound.ru: ИНСТРУКЦИЯ ПО ЭКСПЛУАТАЦИИ BLUESOUND NODE", "url": "https://www.bluesound.ru/ИНСТРУКЦИЯ_ПО_ЭКСПЛУАТАЦИИ_BLUESOUND_NODE.pdf"}]
-image: {"src": "../../assets/photos/fade-bluesound-node-1.webp", "alt": "The NODE in white, its black touch panel on top and a single blue indicator lit", "fit": "cover", "tone": "graphite", "credit": "Bluesound"}
-thumb: {"src": "../../assets/photos/fade-bluesound-node-1.webp", "alt": "The NODE in white, its black touch panel on top and a single blue indicator lit", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Bluesound: NODE", "url": "https://www.bluesound.com/products/node"}, {"label": "Bluesound: launch of three NODE streamers, 2024", "url": "https://www.bluesound.com/blogs/news/bluesound-introduces-three-new-node-wireless-hi-res-music-streamers-with-class-leading-performance"}, {"label": "Naim Audio Community: NODE ICON", "url": "https://community.naimaudio.com/t/bluesound-node-icon/38451/26"}, {"label": "AudioKarma: NODE or USB into a Parasound P6", "url": "https://audiokarma.org/forums/threads/bluesound-node-or-usb-into-parasound-p6.1096853/"}, {"label": "Audiogon: NODE 2i with an outside converter", "url": "https://forum.audiogon.com/discussions/bluesound-node-2i-with-denafrips-ares-ii/post?postid=2771022"}, {"label": "Audio Science Review: N132 pops on stream changes", "url": "https://www.audiosciencereview.com/forum/index.php?threads/bluesound-node-n132-pops-on-every-stream-state-change.72736/"}, {"label": "Bluesound China: NODE", "url": "https://www.bluesound.cn/index/details/pid/177/ty/182/id/398.html"}, {"label": "Bluesound Russia: NODE manual (PDF)", "url": "https://www.bluesound.ru/ИНСТРУКЦИЯ_ПО_ЭКСПЛУАТАЦИИ_BLUESOUND_NODE.pdf"}, {"label": "What Hi-Fi?: Bluesound Node (2024) review", "url": "https://www.whathifi.com/us/reviews/bluesound-node-2024"}]
+image: {"src": "../../assets/photos/melt-bluesound-node-white.webp", "alt": "The NODE in white, its black touch panel on top and a single blue indicator lit", "fit": "contain", "tone": "studio", "credit": "Bluesound"}
+thumb: {"src": "../../assets/photos/melt-bluesound-node-white.webp", "alt": "The NODE in white, its black touch panel on top and a single blue indicator lit", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 The Bluesound NODE is quiet.
 
-The figures say so, and the circuit was laid out with that aim. The matter looks closed. Yet one owner of the current version, designated N132, has described an audible pop each time the stream changes state: when the unit reboots, when playback begins, when Spotify's lossless service moves between a 16-bit track and a 24-bit one. Having heard it through both the analogue and headphone outputs, that owner went on to measure DC excursions of up to 10mV at the RCA sockets, which is a small number with a long shadow.
+The figures say so, and the circuit was laid out with that aim. At $549 it is offered to anyone with a good amplifier and no wish to fill a shelf. The matter looks closed. Yet one owner of the current version, designated N132, has described an audible pop each time the stream changes state: when the unit reboots, when playback begins, when Spotify's lossless service moves between a 16-bit track and a 24-bit one. Having heard it through both the analogue and headphone outputs, that owner went on to measure DC excursions of up to 10mV at the RCA sockets, which is a small number with a long shadow.
 
 Where, then, does silence live? Some of it belongs to the converter chip, and to the care taken to keep one circuit from troubling another. The rest lies in the order of events: which switch closes first, which one waits, and what escapes in the fraction of a second when no music is playing and the machine is deciding what to do next. We usually measure the first kind. We live with both.
 
@@ -44,13 +44,13 @@ So far the portrait holds still. Then one turns to a Chinese-language Bluesound 
 
 The official N132 specification is the sensible one to hold to, and I hold to it here. But a specification is a promise about a particular object, and when two pages make two promises, the buyer has to check which object is in the box. Look for the version number before looking at anything else.
 
-Price is just as unsettled. The press release announcing the model on 20 August 2024 gave $549 in the United States, $749 in Canada, €599 in Europe and £499 in Britain. Official product pages show $899 for the white version and $749 for the black. I cannot reconcile these, and I will not pretend that one of them is obviously right. Ask the dealer, and ask about the colour.
+Price is just as unsettled. The press release announcing the model on 20 August 2024 gave $549 in the United States, $749 in Canada, €599 in Europe and £499 in Britain. *What Hi-Fi?* tested it at the same $549 and £499. Later listings show $749 for the black version, and an official page has had $899 for the white, so the American price appears to have risen since launch. Ask the dealer, and ask about the colour.
 
 The history, at least, is plain. Bluesound introduced its original wireless high-resolution streamer in 2013, and it calls this machine, shipping since 24 September 2024, a remastering of that design, its most popular product. In the current family it sits above the NODE NANO and below the NODE ICON, offered as the step up for serious listeners.
 
 It carries that lineage in a modest body, 220mm wide, 46mm high and 146mm deep, weighing 1.09kg. The enclosure is finished in matte satin paint, black or white. Sensors in the touch panel on top register an approaching hand, five presets can be programmed, and the front can learn commands from an infrared remote. Mains power goes straight in through a two-pin inlet that accepts 100 to 240 volts.
 
-![The black finish, with blue status LED, touch controls above and the round headphone jack in front](../../assets/photos/fade-bluesound-node-2.webp)
+![The black finish, with blue status LED, touch controls above and the round headphone jack in front](../../assets/photos/cut-bluesound-node-black.webp)
 
 *The black finish, with blue status LED, touch controls above and the round headphone jack in front. Photo: Bluesound.*
 
@@ -76,7 +76,7 @@ Headphones also sit very close to the ear. A click that might pass unremarked ac
 
 Bluesound wants this box to be the centre of a home system, added to whatever stereo amplifier or powered speakers are already there. HDMI eARC with Dolby Digital decoding brings in the television, and a combined socket takes mini-optical or 3.5mm analogue. Out come RCA, coaxial, optical and USB Audio 2.0, along with a subwoofer feed and a 12-volt trigger. The network arrives by Gigabit Ethernet or dual-band Wi-Fi 5, while Bluetooth 5.2 with aptX Adaptive works in both directions.
 
-![Round the back: RCA and optical outputs, network and USB ports, HDMI eARC and the mains inlet](../../assets/photos/fade-bluesound-node-3.webp)
+![Round the back: RCA and optical outputs, network and USB ports, HDMI eARC and the mains inlet](../../assets/photos/cut-bluesound-node-rear.webp)
 
 *Round the back: RCA and optical outputs, network and USB ports, HDMI eARC and the mains inlet. Photo: Bluesound.*
 
@@ -92,9 +92,9 @@ An owner deciding how to feed a Parasound P6, by the NODE or by a laptop's USB p
 
 The habits owners recommend to one another are unglamorous. They run Ethernet in preference to Wi-Fi, for stability. They play Tidal from within the BluOS app, avoiding AirPlay and Bluetooth, to keep high resolution intact. Several have found that Tidal Connect playlists stop after somewhere between six and sixteen songs, with the app disappearing; one moved to Amazon HD to get around it. The music resumes. The workaround becomes routine, and after a while it is hard to say whether it is still a workaround.
 
-![Three black streamers on grey steps, one with album art on a touchscreen, the others with front buttons](../../assets/photos/fade-bluesound-node-4.webp)
+![The family on grey steps: the NODE ICON with its screen, the NODE, and the smaller NODE NANO](../../assets/photos/fade-bluesound-node-family.webp)
 
-*Three black streamers on grey steps, one with album art on a touchscreen, the others with front buttons. Photo: Bluesound.*
+*The family on grey steps: the NODE ICON with its screen, the NODE, and the smaller NODE NANO. Photo: Bluesound.*
 
 ## What the Others Do Better
 

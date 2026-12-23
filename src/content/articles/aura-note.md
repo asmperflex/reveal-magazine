@@ -14,15 +14,15 @@ summary: "Put a chrome box on a sideboard and it will spend its life reflecting 
 date: "2026-08-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,400–2,500"
-priceUsd: 2400
+price: "$2,500 / US, Aura Note V2, Stereophile, 2016"
+priceUsd: 2500
 type: "Integrated Amplifier"
 pros: ["Beautiful continuous surfaces", "Plays most lossless files up to 24/96"]
-cons: ["WAV files limited to 16/44.1", "Resale has been weak"]
+cons: ["WAV files from a USB stick limited to 16/44.1", "Resale has been weak"]
 pull: "A design critic can admire this, since the surfaces read as continuous planes rather than access panels."
-sources: [{"label": "Stereophile: april music aura note v2 cd receiver", "url": "https://stereophile.com/content/april-music-aura-note-v2-cd-receiver"}, {"label": "Audiogon: aura note why such low resale", "url": "https://forum.audiogon.com/discussions/aura-note-why-such-low-resale/#masthead"}, {"label": "Audiogon: solid state april music inc aura note v2 2016 stereophile a class 2016 10 02", "url": "https://www.audiogon.com/listings/solid-state-april-music-inc-aura-note-v2-2016-stereophile-a-class-2016-10-02-integrateds-22101-mc-lean-va"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/TomicaFanClub/posts/9662323900482326/?ref=fb_answers"}, {"label": "Hifisentralen (Norway): eximus og stellos vennetrd", "url": "https://www.hifisentralen.no/forumet/threads/eximus-og-stellos-vennetr%C3%85d.66568/?mode=threaded"}, {"label": "apps.apple.com", "url": "https://apps.apple.com/ky/app/auranote/id6744442512"}, {"label": "aurafit.ai: auranote n1 ai voice", "url": "https://aurafit.ai/products/auranote-n1-ai-voice"}]
-image: {"src": "../../assets/photos/fade-aura-note-1.webp", "alt": "Silver casework under a glass panel, with front-mounted knobs, a narrow horizontal display and the black keypad remote in attendance.", "fit": "cover", "tone": "graphite", "credit": "soundreference.com.au"}
-thumb: {"src": "../../assets/photos/fade-aura-note-1.webp", "alt": "Silver casework under a glass panel, with front-mounted knobs, a narrow horizontal display and the black keypad remote in attendance.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: april music aura note v2 cd receiver", "url": "https://stereophile.com/content/april-music-aura-note-v2-cd-receiver"}, {"label": "Audiogon: aura note why such low resale", "url": "https://forum.audiogon.com/discussions/aura-note-why-such-low-resale/#masthead"}, {"label": "Audiogon: solid state april music inc aura note v2 2016 stereophile a class 2016 10 02", "url": "https://www.audiogon.com/listings/solid-state-april-music-inc-aura-note-v2-2016-stereophile-a-class-2016-10-02-integrateds-22101-mc-lean-va"}, {"label": "Hifisentralen (Norway): eximus og stellos vennetrd", "url": "https://www.hifisentralen.no/forumet/threads/eximus-og-stellos-vennetr%C3%85d.66568/?mode=threaded"}, {"label": "Stereo Times: April Music Aura Note V2", "url": "https://www.stereotimes.com/post/april-music-aura-note-v2/"}, {"label": "6moons: April Music Aura Note V2 (2012)", "url": "https://6moons.com/audioreviews/aprilmusic12/1.html"}]
+image: {"src": "../../assets/photos/cut-aura-note-1.webp", "alt": "Silver casework under a glass panel, with front-mounted knobs, a narrow horizontal display and the black keypad remote in attendance.", "fit": "contain", "tone": "studio", "credit": "soundreference.com.au"}
+thumb: {"src": "../../assets/photos/cut-aura-note-1.webp", "alt": "Silver casework under a glass panel, with front-mounted knobs, a narrow horizontal display and the black keypad remote in attendance.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -30,7 +30,7 @@ Put a chrome box on a sideboard and it will spend its life reflecting the lamp, 
 
 The idea dates from 2005, when music was leaving the shelf for the hard drive and the stack of separates was beginning to look like a habit in need of a reason. April Music, the company behind Aura, answered with a one-box music centre, the Note Premier, and gave the casework to Sir Kenneth Grange. The wager was that a listener would surrender the choice of individual components in exchange for one good object.
 
-By 2014, when the Version 2 arrived at $2500, the premise was intact and much of what had dated around it had been replaced. The original's 50 watts per channel became 125, and a digital converter that stopped at 48kHz gave way to one that accepts 192kHz material. Nine years had changed what people expected to plug into such a thing far more than they had changed the reason for wanting it.
+By 2012, when the Version 2 was first reviewed, the premise was intact and much of what had dated around it had been replaced; Stereophile gave the American price as $2,500 in 2016. The original's 50 watts per channel became 125, and a digital converter that stopped at 48kHz gave way to one that accepts 192kHz material. Seven years had changed what people expected to plug into such a thing far more than they had changed the reason for wanting it.
 
 ## A Square Under Glass
 
@@ -60,19 +60,19 @@ That case does not invite inspection. Getting inside means removing multiple cas
 
 This is the bargain at the centre of the Note. Chrome, glass and closed assembly all follow from treating the product as a finished thing. You are invited to use it, look at it and leave it shut.
 
-## One Pair of Sockets
+## Mostly Digital Doors
 
 Turn the square around and its loyalties are plainly digital. There is a TosLink optical input rated to 24-bit, 192kHz. There is a USB Type B port, for connection to a computer, also to 24/192. A USB Type A port takes stored files, and its limits are narrower: MP3, WMA, FLAC up to 24/96, and WAV only up to 16/44.1.
 
 Those distinctions matter in daily use. A library of high-resolution WAV files on a memory stick will run into the Type A port's ceiling. Convert the same collection to FLAC, which costs no musical information, and everything up to 24/96 is within reach. Anything at 192kHz belongs on the computer connection or the optical input. None of this is difficult, but the owner should know which door each file is meant to use.
 
-![A later version of the Note: silver top and face, black sides, a row of small black buttons, a segmented display and the glass tray open with a disc in place.](../../assets/photos/fade-aura-note-2.webp)
+![The Note with black side panels: silver top and face, a row of small buttons, a segmented display and the glass tray open over a disc](../../assets/photos/cut-aura-note-2.webp)
 
-*A later version of the Note: silver top and face, black sides, a row of small black buttons, a segmented display and the glass tray open with a disc in place. Photo: maplatine.com.*
+*The Note with black side panels, its glass tray open over a disc. The headphone socket and the two USB ports sit low on the flank. Photo: maplatine.com.*
 
 Around these sit the conveniences that justify the phrase music centre. A Bluetooth receiver takes a stream from a phone. An FM tuner holds 20 presets. A headphone jack serves the late hour. Together with the CD transport, they mean that a household can reach most of what it listens to with one mains lead and a pair of loudspeaker cables.
 
-Analogue is where the generosity stops. The specification lists a single RCA line output, while one owner writes of feeding analogue sources through a single RCA input. Anyone with such a source should examine the back of the actual unit and establish what goes in and what comes out. They should also ask the seller about input sensitivity, for which no figure is published, before connecting anything with a modest output.
+Analogue is where the generosity thins. The Version 2 has two line-level inputs and one stereo pre-out for a power amplifier or a subwoofer, and nothing for a turntable; one owner of a Note writes of making do with a single RCA input. Anyone with an analogue source should examine the back of the actual unit. They should also ask the seller about input sensitivity, which the published specifications leave out, before connecting anything with a modest output.
 
 That same owner was slightly disappointed by the analogue input, and suspected that the preamplifier stage had not been a priority in a product intended mainly for digital media. It is one person's experience and a guess about its cause. It does, however, agree with everything else the back of the box says.
 
@@ -84,11 +84,11 @@ What the owners' accounts share is habitat: a living room, an office, places whe
 
 ## Who Should Leave It on the Shelf
 
-The Note has a serious credential. Stereophile listed the Version 2 in Class A among integrated amplifiers in its 2016 Recommended Components. For a compact all-in-one with a switching output stage, that is a notable placing, and a prospective buyer is entitled to give it weight.
+The Note has a serious credential in a full Stereophile review of the Version 2, published in March 2016. A dealer's listing from that year also claims a Class A rating in the magazine's Recommended Components. For a compact all-in-one with a switching output stage that would be a notable placing, and a buyer who means to lean on it should look up the issue.
 
-The market has been cooler. Used Notes have been seen under $1000, against a new price quoted at $2400 to $2500. The explanations offered include brand recognition and the all-in-one form itself, which asks a second-hand buyer to want every part of the package at once. A separate amplifier can be sold to anyone who needs an amplifier. A chrome square with a disc transport, a tuner and a converter must find someone who wants a chrome square.
+The market has been cooler. In 2010, two years before the Version 2, one Audiogon owner saw first-generation Notes in excellent condition change hands under $1,000, against a new price of $2,400. The explanations offered include brand recognition and the all-in-one form itself, which asks a second-hand buyer to want every part of the package at once. A separate amplifier can be sold to anyone who needs an amplifier. A chrome square with a disc transport, a tuner and a converter must find someone who wants a chrome square.
 
-A 60-day warranty has been raised as a possible concern, and so has the brand's long-term support, along with speculation about Chinese manufacture. The last, even if true, would say little about quality. Support is the more practical question. A tightly closed product with an integrated transport depends heavily on someone being willing and able to open it. Ask who that would be before you pay, and check the warranty terms attached to the specific unit.
+The same discussion raised a 60-day warranty as a possible concern, though the Version 2 came with two years in the United States. It also raised the brand's long-term support, along with speculation about Chinese manufacture. The last, even if true, would say little about quality. Support is the more practical question. A tightly closed product with an integrated transport depends heavily on someone being willing and able to open it. Ask who that would be before you pay, and check the warranty terms attached to the specific unit.
 
 There are alternatives. The Peachtree Nova has been weighed against the Note as a competing all-in-one. At least one listener auditioned the Aura and chose a valve integrated amplifier and a dedicated CD player instead. That is a perfectly coherent decision. It trades one object for two, and accepts more shelf in return for the freedom to change either half.
 

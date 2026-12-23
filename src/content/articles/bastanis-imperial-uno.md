@@ -10,22 +10,22 @@ tier: "high"
 category: "loudspeakers"
 product: "Bastanis Imperial Uno"
 dek: "An open-baffle loudspeaker that settles the midrange and leaves the bass amplifier to you."
-summary: "The bass amplifier is missing. It is not in the price, and it is not a fixed model; the buyer has to choose it."
+summary: "The Bastanis Imperial Uno is an open-baffle loudspeaker with one crossoverless 12-inch driver and a horn-loaded bass, €49,852 without its bass amplifier. It suits owners of small valve amplifiers who like finishing a design themselves. One listener found the treble of a related model too forward."
 date: "2026-07-31"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€49,852"
+price: "€49,852 / Dutch VAT included, bass amplifier extra"
 type: "Open Baffle Loudspeaker"
 pros: ["Vivid and highly musical at a show", "Friendly to small valve amplifiers"]
 cons: ["Too aggressive at the top for one listener", "Bass amplification must be added"]
 pull: "The sound was reported as vivid and highly musical."
-sources: [{"label": "bastanis.com: 87 open baffles", "url": "https://www.bastanis.com/audio/cables/87-open-baffles"}, {"label": "bastanis.com: bastanis speakers", "url": "https://www.bastanis.com/audio/bastanis-speakers"}, {"label": "What's Best Forum: wilson alexx v vs rockport orion", "url": "https://www.whatsbestforum.com/threads/wilson-alexx-v-vs-rockport-orion.37902/page-18#post-1079715"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?postID=2895716&thread/177480-dutch-audio-event-5-6-10-2024/"}, {"label": "Audiogon: classic mkii garrard 401 by jean nantais turntables", "url": "https://www.audiogon.com/listings/lisb677i-classic-mkii-garrard-401-by-jean-nantais-turntables?refsource=hifishark"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/90484-lautsprecher-gesucht/&postID=1147835#post1147835"}, {"label": "fairaudio.de: bastanis imperial uno duo lautsprecher", "url": "https://www.fairaudio.de/news/bastanis-imperial-uno-duo-lautsprecher/"}, {"label": "bastanis.de", "url": "https://www.bastanis.de/#welcome-to-jsn-mini"}]
-image: {"src": "../../assets/photos/fade-bastanis-imperial-uno-1.webp", "alt": "One baffle, one large black cone, one wooden horn tweeter: the Imperial Uno in pale oak on its black metal base with gold B emblem.", "fit": "cover", "tone": "graphite", "credit": "fairaudio.de"}
-thumb: {"src": "../../assets/photos/fade-bastanis-imperial-uno-1.webp", "alt": "One baffle, one large black cone, one wooden horn tweeter: the Imperial Uno in pale oak on its black metal base with gold B emblem.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Bastanis: open baffles", "url": "https://www.bastanis.com/audio/cables/87-open-baffles"}, {"label": "Bastanis: speakers", "url": "https://www.bastanis.com/audio/bastanis-speakers"}, {"label": "What's Best Forum: Bastanis mentioned among owners", "url": "https://www.whatsbestforum.com/threads/wilson-alexx-v-vs-rockport-orion.37902/page-18"}, {"label": "Analog Forum (Germany): Dutch Audio Event 2024", "url": "https://www.analog-forum.de/wbboard/index.php?postID=2895716&thread/177480-dutch-audio-event-5-6-10-2024/"}, {"label": "Analog Forum (Germany): loudspeaker wanted", "url": "https://www.analog-forum.de/wbboard/index.php?thread/90484-lautsprecher-gesucht/&postID=1147835"}, {"label": "fairaudio: Imperial Uno and Duo", "url": "https://www.fairaudio.de/news/bastanis-imperial-uno-duo-lautsprecher/"}, {"label": "Bastanis (Germany)", "url": "https://www.bastanis.de/"}]
+image: {"src": "../../assets/photos/cut-bastanis-imperial-uno-oak.webp", "alt": "One baffle, one large black cone, one wooden horn tweeter: the Imperial Uno in pale oak on its black metal base with gold B emblem.", "fit": "contain", "tone": "studio", "credit": "fairaudio.de"}
+thumb: {"src": "../../assets/photos/cut-bastanis-imperial-uno-oak.webp", "alt": "One baffle, one large black cone, one wooden horn tweeter: the Imperial Uno in pale oak on its black metal base with gold B emblem.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
-The bass amplifier is missing. It is not in the price, and it is not a fixed model; the buyer has to choose it. Whatever is chosen must drive the 15-inch floor-firing horn built into the foot of this open baffle and link, by analog means or through DSP, to a midrange that will be powered by something else again.
+The bass amplifier is missing. It is not in the price of €49,852, and it is not a fixed model; the buyer, most likely someone with a few prized valve watts, has to choose it. Whatever is chosen must drive the 15-inch floor-firing horn built into the foot of this open baffle and link, by analogue means or through DSP, to a midrange that will be powered by something else again.
 
 This is no oversight. A maker who wanted a closed system could have specified one amplifier, fitted it, priced it and ended the discussion. Bastanis instead offers a choice of amplifiers from outside suppliers, advises on matching them and leaves the decision open. The wideband driver above has been relieved of its crossover; the bass below has been handed to a partner. Which raises a plain question about the Imperial Uno: who is its co-designer?
 
@@ -35,11 +35,11 @@ Introduced in 2024, the Uno is the smaller of two Imperial open-baffle models an
 
 The division has a sound engineering logic. An open baffle lets the front and rear waves of a driver meet around its edges, and as wavelengths grow long they increasingly cancel. A panel of domestic size cannot fight this indefinitely. One can make it enormous, equalise heavily and spend excursion, or give the low frequencies to a different mechanism. Bastanis takes the third course. The horn does the work the open panel is poorly equipped to do, and an active amplifier does the work a few single-ended watts should not be asked to do.
 
-The choice of link matters as much as the choice of amplifier. An analog connection keeps digital conversion out of an otherwise analog chain. DSP generally offers finer control of level, filtering and timing, which counts when a horn-loaded source and an open cone must agree on where one ends and the other begins. It also inserts conversion into the bass path if the source is analog. Neither answer is free.
+The choice of link matters as much as the choice of amplifier. An analogue connection keeps digital conversion out of an otherwise analogue chain. DSP generally offers finer control of level, filtering and timing, which counts when a horn-loaded source and an open cone must agree on where one ends and the other begins. It also inserts conversion into the bass path if the source is analogue. Neither answer is free.
 
 In practice, then, the maker's matching advice is part of the product, and a buyer should ask for it in specific terms. Which amplifier? Which form of linking? What adjustment of level and crossover point does it permit? What does it cost?
 
-That last question has teeth, because the quoted figures sit far apart. Fairaudio gives €49,852, including Dutch VAT and excluding the bass amplifier. A Montreal show report cites $85,000. These are prices from different markets, and a currency converter will not reconcile them. A written quotation will, provided it says whether the bass electronics are inside the number or outside it.
+That last question has teeth, because the quoted figures sit far apart. Fairaudio gives €49,852, including Dutch VAT and excluding the bass amplifier (the Duo is €124,388 on the same terms). A Montreal show report cites $85,000. These are prices from different markets, and a currency converter will not reconcile them. A written quotation will, provided it says whether the bass electronics are inside the number or outside it.
 
 ## One Cone, Six Octaves
 
@@ -71,15 +71,11 @@ Baffle and horn are handcrafted in solid wood. Natural oak is the finish shown f
 
 The feet adjust with high precision, and they are acoustic controls as much as levelling aids. Rake changes the listener's angle to both drivers, and with a first-order overlap that angle affects the blend. A few careful turns could shift the balance around 7 kHz more than a change of cable ever would. One practical gap remains: weight and dimensions are not published, so obtain both before promising anyone that the pair will clear the stairs.
 
-![Figured, walnut-like veneer on a larger arrangement, with two woofers and a small midrange per side and three tube amplifiers on the central sideboard; this is not the Uno's single-wideband layout.](../../assets/photos/fade-bastanis-imperial-uno-2.webp)
+![The larger Imperial Duo, not the Uno: two 12-inch drivers and a horn on each baffle, with the Spectre bass sideboard and its amplifiers between them](../../assets/photos/fade-bastanis-imperial-uno-duo.webp)
 
-*Figured, walnut-like veneer on a larger arrangement, with two woofers and a small midrange per side and three tube amplifiers on the central sideboard; this is not the Uno's single-wideband layout. Photo: stereoindex.com.*
+*The larger Imperial Duo, not the Uno: two 12-inch drivers and a horn on each baffle, with the Spectre bass sideboard and its amplifiers between them. Photo: stereoindex.com.*
 
 The larger sibling shows what the Uno leaves out. The Imperial Duo uses two 12-inch wideband drivers on each baffle and moves the bass into a separate sideboard, the Spectre, which houses four 15-inch bass horns. It is meant for medium to very large rooms. The Duo separates the speaker from its foundation; the Uno fuses them. I find the fused version the more disciplined drawing, though it offers less freedom to put the bass where the room would like it.
-
-![Dark front panels, four drivers apiece and red wood flanks on black spiked stands, with tube amplifiers between them: a busier composition than the two-driver face of the Uno.](../../assets/photos/fade-bastanis-imperial-uno-3.webp)
-
-*Dark front panels, four drivers apiece and red wood flanks on black spiked stands, with tube amplifiers between them: a busier composition than the two-driver face of the Uno. Photo: stereoindex.com.*
 
 ## Small Watts, Divided Opinion
 

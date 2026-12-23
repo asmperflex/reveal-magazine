@@ -10,24 +10,27 @@ tier: "ultra"
 category: "amplification"
 product: "Audia Flight Strumento N°1"
 dek: "A large Italian preamplifier whose stated ambition is to leave no trace of itself."
-summary: "Before it asks anything of your ears, the Audia Flight Strumento N°1 in its later forms asks for a shelf, one that can give up forty-five centimetres of width and forty-five of depth and carry twenty-two and a half kilograms without developing a sag or a grievance. It is an odd thing to clear so much room for a component whose declared ambition is to leave no mark."
+summary: "An Italian preamplifier that tries to add nothing: four transformers, sealed gain modules and a relay volume control. €12,900 around 2013, far more as the Signature. Who will hear the point, and who should keep a warmer one."
 date: "2026-08-23"
 updated: "2026-12-23"
 readMinutes: 9
-price: "HK$286,400"
+price: "€12,900 / original version, 6moons, about 2013"
+priceUsd: 17100
 type: "Preamplifier"
-pros: ["Wide dynamic swing in the earlier mk2", "Fine casework and finish"]
-cons: ["Will not soften a bright system", "Large, and priced for few"]
+pros: ["Volume control keeps its tone at low levels", "Wide dynamic swing in the earlier mk2", "Fine casework and finish"]
+cons: ["Will not soften a bright system", "Remote control feels crude for the price", "45 cm deep and warm in a closed cabinet"]
 pull: "Shot-peening, the peppering of a metal surface with small beads, leaves a fine, even texture that is kind to lamplight."
-sources: [{"label": "Hifisentralen (Norway): nyhet audia flight i norge", "url": "https://www.hifisentralen.no/forumet/threads/nyhet-audia-flight-i-norge.85376/#post-2350278"}, {"label": "Hifisentralen (Norway): unik mulighet audia flight strumento no1 mk2 no4 mk2", "url": "https://www.hifisentralen.no/forumet/classifieds/unik-mulighet-audia-flight-strumento-no1-mk2-no4-mk2.256583/"}, {"label": "audiotechnique.com: audia flight ss", "url": "https://www.audiotechnique.com/single-post/audia-flight-ss"}, {"label": "sieveking-sound.com: strumento no 1 signature", "url": "https://www.sieveking-sound.com/strumento-no-1-signature.html"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good50544.html"}, {"label": "instalaudio.pl", "url": "https://instalaudio.pl/print/id/7449"}, {"label": "sieveking-sound.de: strumento no 1 evo", "url": "https://www.sieveking-sound.de/audiaflightprodukte/strumento-no-1-evo.html"}, {"label": "audioht.co.kr", "url": "https://audioht.co.kr/news/articleView.html?idxno=7149"}]
-image: {"src": "../../assets/photos/fade-audia-flight-strumento-n1-1.webp", "alt": "Five sets of inputs with XLR and RCA sockets, a record output and two balanced outputs: allow generous room behind the shelf", "fit": "cover", "tone": "graphite", "credit": "kronosav.com"}
-thumb: {"src": "../../assets/photos/fade-audia-flight-strumento-n1-1.webp", "alt": "Five sets of inputs with XLR and RCA sockets, a record output and two balanced outputs: allow generous room behind the shelf", "fit": "cover", "tone": "graphite"}
+specs: [["Circuit", "Balanced, class A current feedback"], ["Gain", "−90 to +10 dB in 0.5 dB steps"], ["Bandwidth", "1 Hz–1 MHz, −3 dB"], ["Impedance", "15 kΩ in, 5 Ω out"], ["Signal-to-noise", "105 dB"], ["Weight", "22.5 kg (EVO and Signature)"], ["Signature price", "HK$286,400, Hong Kong"]]
+specSource: "Audia Flight"
+sources: [{"label": "Hifisentralen (Norway): Audia Flight thread", "url": "https://www.hifisentralen.no/forumet/threads/nyhet-audia-flight-i-norge.85376/"}, {"label": "Hifisentralen (Norway): used N°1 mk2 and N°4 mk2", "url": "https://www.hifisentralen.no/forumet/classifieds/unik-mulighet-audia-flight-strumento-no1-mk2-no4-mk2.256583/"}, {"label": "Audiotechnique (Hong Kong): Strumento Signature", "url": "https://www.audiotechnique.com/single-post/audia-flight-ss"}, {"label": "Sieveking Sound: Strumento N°1 Signature", "url": "https://www.sieveking-sound.com/strumento-no-1-signature.html"}, {"label": "AV Comfort (Russia): Strumento N°1", "url": "https://avcomfort.ru/good50544.html"}, {"label": "Instal Audio (Poland): Strumento N°1 review", "url": "https://instalaudio.pl/print/id/7449"}, {"label": "Sieveking Sound: Strumento N°1 evo", "url": "https://www.sieveking-sound.de/audiaflightprodukte/strumento-no-1-evo.html"}, {"label": "AudioHT (Korea): Strumento review", "url": "https://audioht.co.kr/news/articleView.html?idxno=7149"}]
+image: {"src": "../../assets/photos/cut-audia-flight-strumento-n1-front.webp", "alt": "The Strumento N°1 evo in silver: a sculpted front with a curved display slot, five small buttons and one large knob", "fit": "contain", "tone": "studio", "credit": "theaudiotailor.com.au"}
+thumb: {"src": "../../assets/photos/cut-audia-flight-strumento-n1-front.webp", "alt": "The Strumento N°1 evo in silver: a sculpted front with a curved display slot, five small buttons and one large knob", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Before it asks anything of your ears, the Audia Flight Strumento N°1 in its later forms asks for a shelf, one that can give up forty-five centimetres of width and forty-five of depth and carry twenty-two and a half kilograms without developing a sag or a grievance.
 
-It is an odd thing to clear so much room for a component whose declared ambition is to leave no mark. We make space willingly for loudspeakers, which have the decency to make noise, and for power amplifiers, which run warm and look as though they're working. A preamplifier chooses between sources and sets how loud they will be, and the better it does this, the less there is to say that it has done anything at all. Yet here is one as deep as it is wide, and it doesn't expect to live alone. Its natural companion is Audia Flight's own Strumento N°4 power amplifier, and beyond that it expects loudspeakers of some consequence, the sort that have opinions about where they stand and are usually given their way. A household, in other words. One begins by finding a shelf and ends by rearranging the sitting room.
+It also asks for money: about €12,900 for the original around 2013, and HK$286,400 for today's Signature. It is an odd thing to clear so much room for a component whose declared ambition is to leave no mark. We make space willingly for loudspeakers, which have the decency to make noise, and for power amplifiers, which run warm and look as though they're working. A preamplifier chooses between sources and sets how loud they will be, and the better it does this, the less there is to say that it has done anything at all. Yet here is one as deep as it is wide, and it doesn't expect to live alone. Its natural companion is Audia Flight's own Strumento N°4 power amplifier, and beyond that it expects loudspeakers of some consequence, the sort that have opinions about where they stand and are usually given their way. A household, in other words. One begins by finding a shelf and ends by rearranging the sitting room.
 
 ## The Shelf It Asks For
 
@@ -39,9 +42,9 @@ Much of what you are lifting is the housing. The chassis is custom-cast aluminiu
 
 The back panel tells you what sort of life is anticipated. There are balanced and single-ended connections, a pair of balanced outputs and an unbalanced one, and enough inputs for a person who has not yet given up any of their sources. Should the household grow, the box need not. Optional modules can add further analogue inputs, an MM/MC phono stage for the turntable, or digital inputs for SPDIF and for USB up to 192 kHz and 32 bits, so that a record player or a computer can move in without a separate phono stage or converter in tow.
 
-![A later version of the Strumento N°1 with one input module drawn out and set down in front, gold-tipped RCA connectors among its neighbours](../../assets/photos/fade-audia-flight-strumento-n1-2.webp)
+![A Strumento N°1 with one cover plate removed, showing the empty bay for an optional input module](../../assets/photos/fade-audia-flight-strumento-n1-bay.webp)
 
-*A later version of the Strumento N°1 with one input module drawn out and set down in front, gold-tipped RCA connectors among its neighbours. Photo: krispyaudio.com.au.*
+*One cover plate removed: the empty bay takes an optional input module. Photo: krispyaudio.com.au.*
 
 In the later versions the whole establishment draws a nominal 90 watts, up from 50 in the earlier ones. That is a fair amount for something whose job is to stay out of the way, and you may think of it on a summer evening, or when deciding whether the cabinet doors can really be closed. They should not be.
 
@@ -57,9 +60,9 @@ The Strumento's answer is a constant-impedance attenuator. Instead of a wiper tr
 
 The practical test for any preamplifier of this kind is the late-night one. Put on a solo guitar when the house is asleep. If the fingernail against the string and the wooden bloom that follows it shrink together, in the same proportion they had at eight o'clock, the volume control has done its work. If the bloom goes and only the fingernail remains, something other than loudness has been altered. Some of that loss belongs to the ear, which hears bass poorly at low levels, and no attenuator can mend it. The Strumento's circuit is intended to add nothing to the bill.
 
-![A later version of the Strumento N°1: one large knob, five small buttons and a blue dot-matrix display to say how far you've turned](../../assets/photos/fade-audia-flight-strumento-n1-3.webp)
+![The back panel in low light: two rows of XLR and RCA sockets, one row for each channel](../../assets/photos/fade-audia-flight-strumento-n1-back.webp)
 
-*A later version of the Strumento N°1: one large knob, five small buttons and a blue dot-matrix display to say how far you've turned. Photo: theaudiotailor.com.au.*
+*The back, one row of sockets for each channel. Allow generous room behind the shelf. Photo: kronosav.com.*
 
 The steps are half a decibel apiece, fine enough that the hunt for the right level need not end in the usual bargain between slightly too much and not quite enough. The attenuator is quoted as covering 127 decibels, while the published gain figures run from minus 90 to plus 10. The two are best read as separate descriptions. Either way there is far more travel than any domestic evening will use.
 
@@ -87,6 +90,6 @@ The mk2 had already been praised for wide dynamic swing, abundant detail and cle
 
 Which brings us to the houseguests. The N°4 mk2 is the obvious one. The N°1 has also kept company with Magico's M2, Rockport's Avior II, Focal's Scala Utopia Evo and Dynaudio's Evidence Platinum, and with Alare's Remiga 2 at a listening event. Upstream it has been fed by a CH Precision retinue of D1.5 transport, C10 converter, X1 power supply and T1 clock, which will want shelves of their own. Marten and Magico have both used Strumento electronics to show their loudspeakers. None of this obliges anyone to shop at that level, but it does suggest the manners required at table.
 
-The admission fee for the Signature is HK$286,400, and a Polish price of 176,500 złoty has also been listed. It is a great deal to pay for absence. The honest case for it is that absence turns out to be laborious, requiring resin, relays, four transformers and a shelf you may have to build. The honest case against it is that a buyer who enjoys what their present preamplifier contributes, a little warmth in the cellos, a little polish on the voices, may miss that contribution when it goes, and will have paid handsomely to lose it.
+The admission fee for the Signature is HK$286,400, and a Polish price of 176,500 złoty has also been listed. Earlier versions were a good deal cheaper: 6moons gave €12,900 for the original, and the mk2 was reported at €12,500 in 2017. It is a great deal to pay for absence. The honest case for it is that absence turns out to be laborious, requiring resin, relays, four transformers and a shelf you may have to build. The honest case against it is that a buyer who enjoys what their present preamplifier contributes, a little warmth in the cellos, a little polish on the voices, may miss that contribution when it goes, and will have paid handsomely to lose it.
 
 So the question is how much your present preamplifier is saying, and whether you have grown fond of its voice. Borrow this one, if a dealer will let you and a friend will take the other end of the box. Play something you know well, late, when the street has gone quiet. Then turn it down, and listen for what leaves the room besides the volume.

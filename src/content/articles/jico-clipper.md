@@ -10,23 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Jico Clipper"
 dek: "A Japanese stylus maker builds a whole cartridge, and leaves the needle for others to change."
-summary: "When a company makes its first wholly original moving magnet cartridge, it usually changes the locks. The new socket accepts one stylus assembly and no other; the older needles that owners have hoarded in drawers are retired by silent omission; and every future replacement returns by a single road to the new part number and the new margin."
+summary: "Jico has made needles for other firms' cartridges for decades. The $500 Clipper is its first original moving magnet, and old Shure M44 styli fit it too. What the curved cantilever does, and what critics question at the price."
 date: "2026-08-25"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$500"
+price: "$500 / US, with stylus, 2024"
 priceUsd: 500
 type: "Phono Cartridge"
-pros: ["Stylus can be replaced by the owner", "Clear middle and upper frequencies"]
-cons: ["Not the bargain Seto-Hori some hoped for", "Fine tip is less forgiving than a conical"]
+pros: ["Stylus can be replaced by the owner", "Accepts Jico N44 and vintage Shure 44 needles", "Strong output that suits rock"]
+cons: ["Channel balance of 1.5 dB is loose for the money", "Conical tip struggles in inner grooves, sceptics say", "Finger lift is awkward for some hands"]
 pull: "The Clipper, launched by JICO on October 22, 2024, leaves the gate standing open."
-sources: [{"label": "AudioKarma: jico introduces new phono cartridge", "url": "https://audiokarma.org/forums/threads/jico-introduces-new-phono-cartridge.1079781/#_xfUid-1-1786286813"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/178455-jico-mit-eigener-soundvorstellung/&postID=2928711#post2928711"}, {"label": "What's Best Forum: if you are into mm cartridges then try to get one of these", "url": "https://www.whatsbestforum.com/threads/if-you-are-into-mm-cartridges-then-try-to-get-one-of-these.39166/#post-997216"}, {"label": "Steve Hoffman Music Forums: shure v15 to replace ortofon 2m black a good idea", "url": "https://forums.stevehoffman.tv/threads/shure-v15-to-replace-ortofon-2m-black-a-good-idea.784602/#navigation"}, {"label": "jico-stylus.com: blog test01", "url": "https://jico-stylus.com/blogs/news/blog-test01"}, {"label": "analogplanet.com: jico clipper moving magnet cartridge", "url": "https://www.analogplanet.com/content/jico-clipper-moving-magnet-cartridge?qt-related_posts=1#qt-related_posts"}]
-image: {"src": "../../assets/photos/fade-jico-clipper-1.webp", "alt": "A later version of the Clipper: two mounting screws crown the glossy black body, with the stylus tip resting on a black record", "fit": "cover", "tone": "graphite", "credit": "jico-stylus.com"}
-thumb: {"src": "../../assets/photos/fade-jico-clipper-1.webp", "alt": "A later version of the Clipper: two mounting screws crown the glossy black body, with the stylus tip resting on a black record", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Moving magnet"], ["Output", "5.0–8.0 mV"], ["Stylus", "Conical, 0.7 mil, S-shaped aluminium cantilever"], ["Tracking force", "2.0 g, ±0.2 g"], ["Load", "47 kΩ"], ["Channel separation", "20 dB"], ["Weight", "about 16.7 g with headshell"], ["Replacement stylus", "$135"]]
+specSource: "Jico"
+sources: [{"label": "AudioKarma: Jico's new cartridge", "url": "https://audiokarma.org/forums/threads/jico-introduces-new-phono-cartridge.1079781/"}, {"label": "Analog Forum (Germany): Jico and its own sound", "url": "https://www.analog-forum.de/wbboard/index.php?thread/178455-jico-mit-eigener-soundvorstellung/"}, {"label": "What's Best Forum: moving-magnet cartridges", "url": "https://www.whatsbestforum.com/threads/if-you-are-into-mm-cartridges-then-try-to-get-one-of-these.39166/"}, {"label": "Steve Hoffman Music Forums: Shure V15 or Ortofon 2M Black", "url": "https://forums.stevehoffman.tv/threads/shure-v15-to-replace-ortofon-2m-black-a-good-idea.784602/"}, {"label": "Jico: Clipper listening report", "url": "https://jico-stylus.com/blogs/news/blog-test01"}, {"label": "Analog Planet: Jico Clipper", "url": "https://www.analogplanet.com/content/jico-clipper-moving-magnet-cartridge"}]
+image: {"src": "../../assets/photos/fade-jico-clipper-side.webp", "alt": "The Jico Clipper in profile, a glossy black hull with two mounting screws, its stylus just above a record", "fit": "cover", "tone": "graphite", "credit": "jico-stylus.com"}
+thumb: {"src": "../../assets/photos/fade-jico-clipper-side.webp", "alt": "The Jico Clipper in profile, a glossy black hull with two mounting screws, its stylus just above a record", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
-When a company makes its first wholly original moving magnet cartridge, it usually changes the locks. The new socket accepts one stylus assembly and no other; the older needles that owners have hoarded in drawers are retired by silent omission; and every future replacement returns by a single road to the new part number and the new margin. The Clipper, launched by JICO on October 22, 2024, leaves the gate standing open. Other needles fit.
+When a company makes its first wholly original moving magnet cartridge, it usually changes the locks. The new socket accepts one stylus assembly and no other; the older needles that owners have hoarded in drawers are retired by silent omission; and every future replacement returns by a single road to the new part number and the new margin. The Clipper, launched by JICO on October 22, 2024, leaves the gate standing open. Other needles fit. At $500 it is meant for the listener who likes to change styli and compare them.
 
 The name is borrowed from Pan Am, whose Clipper identity belonged to a business class as well as to the aircraft of an airline that sold distance with a certain ceremony. The allusion is modest in a precise way, since business class is neither the bench at the back nor the private suite. JICO describes the cartridge in matching terms, as a "slightly higher quality" model, a step above the ordinary mass-market moving magnet. It costs five hundred dollars, stylus included.
 
@@ -50,9 +52,9 @@ At the end of it sits a solid natural diamond with a conical profile, specified 
 
 That preference has been challenged. Several sceptics question the idea that a conical tip can lift mid-to-high clarity, and one argues that a spherical stylus cannot properly fit the inner grooves. The geometry behind the objection is familiar. Near the label the groove passes more slowly under the needle, short wavelengths are packed more tightly, and a rounded contact has more difficulty tracing the smallest of them than a line-contact shape would. A conical tip has its virtues, among them tolerance of modest setup error. But an owner whose favourite sides end in dense choral writing or heavily struck cymbals should listen to those last minutes with attention.
 
-![A later version of the Clipper, its pointed stylus tip touching a silver-rimmed record, with the tonearm visible at the right](../../assets/photos/fade-jico-clipper-2.webp)
+![The Clipper on a record, its central finger lift standing up like an aircraft's tail](../../assets/photos/fade-jico-clipper-record.webp)
 
-*A later version of the Clipper, its pointed stylus tip touching a silver-rimmed record, with the tonearm visible at the right. Photo: jico-stylus.com.*
+*The Clipper on a record, its central finger lift standing up like an aircraft's tail. Photo: jico-stylus.com.*
 
 The body is made of UVCRM, an ultraviolet-curable resin mixture, finished in glossy black and fitted with stainless steel screws. JICO speaks of a sound both timeless and fresh, inspired by the natural surroundings of the San'in region, where its factory stands on the side of western Japan that faces the Sea of Japan. A landscape cannot be measured at the output pins. The engineering choices are easier to read: a tip chosen by ear for its upper range, and a cantilever shaped for energy.
 
@@ -68,9 +70,9 @@ The Clipper arrives with the ApexGlide universal headshell, which places its fin
 
 The hand has its own opinion. One critic estimates only about 1.5 cm of clearance for the fingers, with a corresponding risk of bumping the shell while cueing. Others call the arrangement odd or toy-like. On an S-shaped arm, one observer notes, the central fin breaks the symmetry it was presumably meant to serve. Balance on the drawing and ease at the fingertips are separate properties. Anyone who cues by hand should rehearse the gesture away from a record before trusting it over one. Those who rely on a cue lever will touch the fin far less often.
 
-![The triangular emblem on the Clipper's glossy black flank, seen with a ball-topped chrome rod and a black tonearm above the record](../../assets/photos/fade-jico-clipper-3.webp)
+![The Clipper from the front, with the triangular emblem on its nose and the finger lift above it](../../assets/photos/fade-jico-clipper-nose.webp)
 
-*The triangular emblem on the Clipper's glossy black flank, seen with a ball-topped chrome rod and a black tonearm above the record. Photo: jico-stylus.com.*
+*The Clipper from the front, with the triangular emblem on its nose and the finger lift above it. Photo: jico-stylus.com.*
 
 Setup offers its consolations. One owner measured 52 mm from the stylus to the end of the headshell and found alignment straightforward, a helpful figure for arms designed around that dimension, though a protractor remains the proper judge. The cartridge uses a standard half-inch mount, stands 16 mm high and has a screw length of 18 mm. With the headshell it weighs approximately 16.7 g, which must fall within the range of the counterweight and suit the arm's effective mass. For straight tonearms, JICO later added the Clipper-S, at approximately 13.4 g.
 

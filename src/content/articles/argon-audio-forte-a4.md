@@ -10,27 +10,31 @@ tier: "high"
 category: "loudspeakers"
 product: "Argon Audio Forte A4"
 dek: "A small active loudspeaker for the desk or the shelf, and a remote you must not lose."
-summary: "Beneath one owner's desk sits a DALI E-12F subwoofer on a concrete slab, and beneath the slab is a layer of the rubber sold for washing machines. On top of the desk sits the reason for all this: a pair of Argon Audio Forte A4 MK2s, each 24 centimetres tall."
+summary: "A small active pair with its amplifiers, phono input and HDMI built in. £599 in Britain with WiFi, less without. Good at a desk, short of bass for films. What the remote, the cable and the left-hand box mean for your room."
 date: "2026-08-22"
+price: "£599 / WiFi version, Richer Sounds, UK"
+priceUsd: 760
 updated: "2026-12-23"
 readMinutes: 9
 type: "Bookshelf Speaker"
-pros: ["Good for close listening at low volume", "Generous amplifier power for its size"]
-cons: ["Fast, heavy bass needs an audition", "No controls on the speaker itself"]
+pros: ["Good for close listening at low volume", "Phono, optical and HDMI ARC inputs", "Cheaper MK2 has the better Bluetooth"]
+cons: ["Bass alone is thin for films", "No controls on the speaker itself", "Cable between the speakers is only 3 m"]
 pull: "Any of these numbers suggests a generous supply for drivers of this size."
-sources: [{"label": "argonaudio.com: forte a4 wifi", "url": "https://argonaudio.com/es-es/products/forte-a4-wifi?pr_prod_strat=pinned&pr_rec_id=9b6123bb9&pr_rec_pid=9057536115017&pr_ref_pid=10075671789897&pr_seq=uniform"}, {"label": "argonaudio.com: forte a4 wifi", "url": "https://argonaudio.com/de-de/products/forte-a4-wifi?pr_prod_strat=pinned&pr_rec_id=58c14b33d&pr_rec_pid=9057536115017&pr_ref_pid=6863121514584&pr_seq=uniform"}, {"label": "argonaudio.com: forte a4 wifi", "url": "https://argonaudio.com/fr-fr/products/forte-a4-wifi?pr_prod_strat=pinned&pr_rec_id=049993743&pr_rec_pid=9057536115017&pr_ref_pid=9057536999753&pr_seq=uniform"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/compiling-a-list-of-power-dacs-full-digital-amplifiers.61426/"}, {"label": "Hifisentralen (Norway): hjelp til hjemmekontor", "url": "https://www.hifisentralen.no/forumet/threads/hjelp-til-hjemmekontor.112171/#post-4311164"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/looking-for-active-speakers-pc-desktop-usage-with-lively-vocal-forward-sound-prefer-walnut-classic-look.63795/"}, {"label": "Hifisentralen (Norway): makrellens anlegg tar form", "url": "https://www.hifisentralen.no/forumet/threads/makrellens-anlegg-tar-form.109997/page-2#post-4310738"}, {"label": "blog.son-video.com: argon audio forte a4 wifi power and versatility in a mini format", "url": "https://blog.son-video.com/en/2024/11/argon-audio-forte-a4-wifi-power-and-versatility-in-a-mini-format/#configuration"}, {"label": "richersounds.com: argon audio forte a4 wifi white", "url": "https://www.richersounds.com/argon-audio-forte-a4-wifi-white/?__cf_chl_f_tk=b8lCiAD7_3W6tEVrfhx3ZuEkhwv3C35FjgvI0oZ_vX4-1783401687-1.0.1.1-1QRo7eLWFM9GdnJ49VbXthcgP_7uyJm2FLPe269CsTE"}]
-image: {"src": "../../assets/photos/fade-argon-audio-forte-a4-1.webp", "alt": "The A4 in navy blue: a small tweeter, a larger woofer ringed in silver, and a blue status light beside them.", "fit": "cover", "tone": "graphite", "credit": "Argon Audio"}
-thumb: {"src": "../../assets/photos/fade-argon-audio-forte-a4-1.webp", "alt": "The A4 in navy blue: a small tweeter, a larger woofer ringed in silver, and a blue status light beside them.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Active two-way pair"], ["Drivers", "1 in soft dome, 4 in midbass"], ["Amplifiers", "4 × 80 W"], ["Response", "50 Hz–20 kHz (MK2)"], ["Inputs", "RCA, MM phono, optical, HDMI ARC"], ["Dimensions", "24 cm high, about 14 cm wide"], ["Weight", "6.7 kg the pair"], ["MK2 price", "€549"]]
+specSource: "Argon Audio"
+sources: [{"label": "Argon Audio: Forte A4 WiFi", "url": "https://argonaudio.com/es-es/products/forte-a4-wifi"}, {"label": "Argon Audio: Forte A4 WiFi (German page)", "url": "https://argonaudio.com/de-de/products/forte-a4-wifi"}, {"label": "Audio Science Review: digital amplifiers list", "url": "https://www.audiosciencereview.com/forum/index.php?threads/compiling-a-list-of-power-dacs-full-digital-amplifiers.61426/"}, {"label": "Hifisentralen (Norway): home office speakers", "url": "https://www.hifisentralen.no/forumet/threads/hjelp-til-hjemmekontor.112171/"}, {"label": "Audio Science Review: active desktop speakers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/looking-for-active-speakers-pc-desktop-usage-with-lively-vocal-forward-sound-prefer-walnut-classic-look.63795/"}, {"label": "Hifisentralen (Norway): owner's system", "url": "https://www.hifisentralen.no/forumet/threads/makrellens-anlegg-tar-form.109997/page-2"}, {"label": "Son-Vidéo: Forte A4 WiFi test", "url": "https://blog.son-video.com/en/2024/11/argon-audio-forte-a4-wifi-power-and-versatility-in-a-mini-format/"}, {"label": "Richer Sounds: Forte A4 WiFi", "url": "https://www.richersounds.com/argon-audio-forte-a4-wifi-white/?__cf_chl_f_tk=b8lCiAD7_3W6tEVrfhx3ZuEkhwv3C35FjgvI0oZ_vX4-1783401687-1.0.1.1-1QRo7eLWFM9GdnJ49VbXthcgP_7uyJm2FLPe269CsTE"}]
+image: {"src": "../../assets/photos/fade-argon-audio-forte-a4-shelf.webp", "alt": "The Forte A4 in navy blue on a shelf: a small dome and a larger woofer, both ringed in silver", "fit": "cover", "tone": "graphite", "credit": "Argon Audio"}
+thumb: {"src": "../../assets/photos/fade-argon-audio-forte-a4-shelf.webp", "alt": "The Forte A4 in navy blue on a shelf: a small dome and a larger woofer, both ringed in silver", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
 Beneath one owner's desk sits a DALI E-12F subwoofer on a concrete slab, and beneath the slab is a layer of the rubber sold for washing machines. On top of the desk sits the reason for all this: a pair of Argon Audio Forte A4 MK2s, each 24 centimetres tall. The same owner praises them for close listening at low volume. He is equally firm that they do not produce much bass alone, and that for television and film he would definitely want the subwoofer.
 
-Another buyer weighed the small model against its larger sibling and took the small one, partly to save money and partly because a subwoofer was already to hand. Neither of them is wrong. They are describing different evenings spent with the same two boxes, and the useful question is which of those evenings belongs to you.
+Another buyer weighed the small model against its larger sibling and took the small one, partly to save money and partly because a subwoofer was already to hand. Neither of them is wrong. The pair costs £599 in Britain with WiFi and less without, so it is aimed at people furnishing a desk, a bedroom or a first flat. They are describing different evenings spent with the same two boxes, and the useful question is which of those evenings belongs to you.
 
 ## The Argument at Arm's Length
 
-The Forte A4 is a compact active pair from a Scandinavian brand, and it comes in two forms. The WiFi streaming model, described as the third generation of the Forte line, arrived around 2024 at under €700. A cheaper MK2 does without the network features. Much of what owners have to say concerns the MK2, but the two cabinets are so nearly the same width and height that the question of bass follows both of them onto the table.
+The Forte A4 is a compact active pair from a Scandinavian brand, and it comes in two forms. The WiFi streaming model, described as the third generation of the Forte line, arrived around 2024 at under €700. A cheaper MK2, at €549, does without the network features. The first A4 of 2020 cost €400 and had half the power. Much of what owners have to say concerns the MK2, but the two cabinets are so nearly the same width and height that the question of bass follows both of them onto the table.
 
 The case for the speaker on its own begins with proximity. At a desk, the direct sound from the drivers counts for a great deal and the room for somewhat less. At modest levels a 4-inch midbass driver has little trouble with speech, a string quartet or the middle of a piano keyboard, because none of them asks the cone to travel far. The MK2 is quoted at 50 Hz to 20 kHz, which takes in the lowest string of a double bass only by its overtones, and leaves the ear to infer the note beneath. No equivalent range is stated for the WiFi model, so anyone hoping to run that version without a subwoofer should hear it with bass-heavy material first.
 
@@ -52,9 +56,9 @@ The published power figures call for a little care. Each module is rated at 80 w
 
 The tweeter is a 1-inch soft dome with a neodymium magnet motor. Below it, the midbass unit uses a two-layer cone and a motor system described as low in distortion. A soft dome is a familiar choice for a speaker that will often sit close to its listener, where any hardness on sibilants or cymbals soon becomes tiring, though the material of a dome does not by itself decide how it will sound. Neodymium earns its place for a simpler reason: it gives a strong magnetic field from a small piece of metal, and space is scarce in a cabinet this size.
 
-![On a wooden shelf in matte blue: two drivers, two brushed silver surrounds, and no visible screws.](../../assets/photos/fade-argon-audio-forte-a4-2.webp)
+![The A4 on a wire table in a living room, a small blue status light beside its tweeter](../../assets/photos/fade-argon-audio-forte-a4-table.webp)
 
-*On a wooden shelf in matte blue: two drivers, two brushed silver surrounds, and no visible screws. Photo: Argon Audio.*
+*The A4 on a wire table in a living room, a small blue status light beside its tweeter. Photo: Argon Audio.*
 
 The enclosure has rounded edges, magnetic grilles and concealed fixings, and one forum member singles out the walnut finish and the desktop proportions for praise. Behind the brand stands its founder, Peter Lyngdorf, a name also associated with DALI and with Lyngdorf. The ambition here is a practical one. Amplification and switching are gathered into two small boxes, with streaming added in the WiFi version, so that no rack, separate amplifier or nest of interconnects need follow them home.
 
@@ -66,9 +70,9 @@ The subwoofer socket is the telling item on that list. Argon has supplied the do
 
 To put everything in one box is to decide where that box must go. The master is the left speaker, and a Danish review observes that there is no channel-swap switch. A turntable, a computer or a television socket sitting to the right must either be moved or be reached with a long cable. The Chinese review raises the same objection. It is a small matter in a showroom and a considerable one in a room whose equipment has always lived on the other side.
 
-![Where the decisions are collected: the pair from behind, with RCA, optical, HDMI and mains connections on a black rear panel.](../../assets/photos/fade-argon-audio-forte-a4-3.webp)
+![The pair from behind: a plain right-hand speaker, and a left-hand one with RCA, optical, HDMI and mains sockets](../../assets/photos/cut-argon-audio-forte-a4-back.webp)
 
-*Where the decisions are collected: the pair from behind, with RCA, optical, HDMI and mains connections on a black rear panel. Photo: Argon Audio.*
+*Where the decisions are collected: the left speaker carries every socket, the right one only the link cable. Photo: Argon Audio.*
 
 The cable between the speakers imposes its own geometry. One professional reviewer found that the pair works well about 2 metres apart, where it gives a wide soundstage and makes a better proposition than a soundbar for stereo television sound. The advantage is easy to picture: with real distance between the channels, dialogue can hold the centre while a passing car crosses from one side of the screen to the other, a journey that a single short bar has difficulty suggesting.
 

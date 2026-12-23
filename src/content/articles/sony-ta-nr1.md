@@ -14,12 +14,13 @@ summary: "Ten thousand pounds, for a pair of Sony power amplifiers, on eBay. The
 date: "2026-08-12"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£10,000 / pair, used"
+priceUsd: 13000
+price: "¥500,000 / each, Japan, c. 1992; £10,000 a pair asked, used"
 type: "Monoblock Power Amplifier"
 pros: ["Pure Class A, praised by an admirer", "Very rare"]
-cons: ["No going rate to judge a price by", "Hard to audition before buying"]
+cons: ["No going rate to judge a used price by", "47.5 kg and 460 watts of consumption for each channel"]
 pull: "The best short account of the circuit comes from an admirer, who calls the TA-NR1 \"Pure class A BiPolar high current bliss\"."
-sources: [{"label": "AudioKarma: why doesnt sony hi fi gear get much coverage or respect", "url": "https://audiokarma.org/forums/threads/why-doesn%E2%80%99t-sony-hi-fi-gear-get-much-coverage-or-respect.879158/page-4#post-12954166"}, {"label": "AudioKarma: show us your sonys", "url": "https://audiokarma.org/forums/threads/show-us-your-sonys.52651/page-140#post-5736376"}, {"label": "avforums.com: sony n55es discussion help experiences", "url": "https://www.avforums.com/threads/sony-n55es-discussion-help-experiences.1774026/page-2"}]
+sources: [{"label": "AudioKarma: why doesnt sony hi fi gear get much coverage or respect", "url": "https://audiokarma.org/forums/threads/why-doesn%E2%80%99t-sony-hi-fi-gear-get-much-coverage-or-respect.879158/page-4#post-12954166"}, {"label": "AudioKarma: show us your sonys", "url": "https://audiokarma.org/forums/threads/show-us-your-sonys.52651/page-140#post-5736376"}, {"label": "avforums.com: sony n55es discussion help experiences", "url": "https://www.avforums.com/threads/sony-n55es-discussion-help-experiences.1774026/page-2"}, {"label": "Audio Database (Japan): Sony TA-NR1, price and specifications", "url": "https://audio-database.com/SONY-ESPRIT/amp/ta-nr1.html"}, {"label": "Hifi-Wiki: Sony TA-NR 1", "url": "https://hifi-wiki.com/index.php/Sony_TA-NR_1"}]
 image: {"src": "../../assets/photos/fade-sony-ta-nr1-1.webp", "alt": "Silver brushed aluminium, a SONY logo, a round window and a square power button: the TA-NR1's front panel, with six dark perforated vent panels above and wood-look trim at the sides", "fit": "cover", "tone": "graphite", "credit": "hirose1117.ocnk.net"}
 thumb: {"src": "../../assets/photos/fade-sony-ta-nr1-1.webp", "alt": "Silver brushed aluminium, a SONY logo, a round window and a square power button: the TA-NR1's front panel, with six dark perforated vent panels above and wood-look trim at the sides", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
@@ -31,7 +32,7 @@ It looks less like one beside the words that travelled with it. The listing's ti
 
 ## The Price as Evidence
 
-An asking price is a proposal, made by the party with the most to gain from its acceptance. It shows what a seller hoped for on the day the listing went up. A valuation needs a second person, one with money and an alternative use for it.
+The amplifier did once have a proper price. A Japanese reference site records ¥500,000 for each chassis around 1992, so a million yen for the pair. An asking price is a different thing. It is a proposal, made by the party with the most to gain from its acceptance. It shows what a seller hoped for on the day the listing went up. A valuation needs a second person, one with money and an alternative use for it.
 
 The distinction is easily lost, because high asking prices tend to be repeated until they sound like facts. Someone sees the listing and mentions it. Someone else remembers the mention, minus the word "asking". Before long the amplifier is "a ten-thousand-pound Sony", and the figure has acquired an authority that no handshake ever gave it.
 
@@ -53,13 +54,13 @@ Class A abolishes the shifts. Every output device conducts through the whole wav
 
 The bill arrives as heat. A Class A stage draws its heavy current whether it is playing Mahler or nothing at all, and even in theory a conventional push-pull version turns no more than half of what it consumes into output. In practice, with music, the share is far smaller. The rest warms the room. The word "pure" raises the stakes, because many amplifiers run in Class A for their first few watts and slide into Class AB when pressed. To stay in Class A all the way up, a designer must set the standing current for the loudest moment and pay for it during every silent one.
 
-"BiPolar" names the transistor. A bipolar device is controlled by current at its base, where a field-effect type answers to voltage at its gate. The practical consequence lies one stage upstream: bipolar outputs need a driver circuit able to supply that base current without strain. Good and bad amplifiers have been built with both kinds, and anyone who claims to hear "the bipolar sound" through a wall is guessing. The word matters here because it is specific. People who only admire a faceplate seldom mention what the transistors are.
+"BiPolar" names the transistor. A bipolar device is controlled by current at its base, where a field-effect type answers to voltage at its gate. The practical consequence lies one stage upstream: bipolar outputs need a driver circuit able to supply that base current without strain. Good and bad amplifiers have been built with both kinds, and anyone who claims to hear "the bipolar sound" through a wall is guessing. In the TA-NR1 there are twenty of them, ten pairs in push-pull, each rated for 17 amperes. The word matters here because it is specific. People who only admire a faceplate seldom mention what the transistors are.
 
-"High current" is where the loudspeaker enters the argument. A speaker sold as an 8-ohm load may fall to half that, or lower, at some frequencies, and each halving of impedance doubles the current demanded for the same voltage. An amplifier that cannot supply it will compress or clip in just that region, and the listener hears a bass line lose its shape or a crescendo that stops growing before the orchestra does. Low impedance also shortens the Class A range, since the standing current is used up sooner. The two halves of the admirer's phrase therefore belong together. Class A without ample current is a promise kept only for easy loads.
+"High current" is where the loudspeaker enters the argument. A speaker sold as an 8-ohm load may fall to half that, or lower, at some frequencies, and each halving of impedance doubles the current demanded for the same voltage. An amplifier that cannot supply it will compress or clip in just that region, and the listener hears a bass line lose its shape or a crescendo that stops growing before the orchestra does. Low impedance also shortens the Class A range, since the standing current is used up sooner. The two halves of the admirer's phrase therefore belong together. Class A without ample current is a promise kept only for easy loads. Sony's figures suggest it kept this one: 100 watts into 8 ohms, 200 into 4, 400 into 2 and, at 1kHz, 550 into a single ohm.
 
 "Bliss" is the seventh word. It is the witness's own business, and he is entitled to it.
 
-![A pair, stacked: two champagne-gold brushed-aluminium amplifiers, each with a round meter, a power button and side panels](../../assets/photos/fade-sony-ta-nr1-2.webp)
+![A pair, stacked: two champagne-gold brushed-aluminium amplifiers, each with a round meter, a power button and side panels](../../assets/photos/cut-sony-ta-nr1-2.webp)
 
 *A pair, stacked: two champagne-gold brushed-aluminium amplifiers, each with a round meter, a power button and side panels. Photo: audio-pro.jp.*
 
@@ -95,7 +96,7 @@ The reply came from another member, who would prefer whichever of the two sounde
 
 ## Before the Money Moves
 
-For anyone still tempted, the questions are practical, and the first concerns power. I can give no verified output rating for the TA-NR1. One forum participant's remark that "100 watts per speaker is probably plenty of headroom" is an opinion about sufficiency and should not be read as a specification. Ask the seller for the manual, and set its figures against the sensitivity and minimum impedance of your loudspeakers before discussing price. Class A watts are costly to produce, and a speaker that needs a great many of them may be the wrong partner.
+For anyone still tempted, the questions are practical, and the first concerns power and weight. The rating is 100 watts into 8 ohms, doubling into 4; set it against the sensitivity and minimum impedance of your loudspeakers before discussing price. Each chassis weighs 47.5 kilograms, measures 470 by 190 by 455 millimetres and is listed at 460 watts of consumption, so the floor, the shelf and the circuit all need checking twice, once for each amplifier.
 
 Next, ask about the mains. Japan's domestic supply is 100 volts, so a home-market amplifier may need a suitable step-down transformer elsewhere, and one generous enough for a continuous Class A draw. Check the voltage marked on each unit; do not rely on the listing.
 

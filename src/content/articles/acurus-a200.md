@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Acurus A200"
 dek: "A plain American power amplifier that waits before it plays, and is still in use decades later."
-summary: "Turn off an Acurus A200 in the middle of a record and the record goes on. Owners report 20 to 30 seconds of continued music, sometimes more, while the power supply's capacitors give up their charge."
+summary: "The Acurus A200 is a 200-watt American power amplifier of the 1990s with no speaker relays, usually $300 to $600 used. It suits owners of current-hungry panels and vintage loudspeakers on a budget. A bright source will be exposed, and there is no DC protection for rare drivers."
 date: "2026-07-25"
 updated: "2026-12-23"
 readMinutes: 8
@@ -20,25 +20,25 @@ type: "Power Amplifier"
 pros: ["Powerful, clean bass", "Reliable, owners say"]
 cons: ["Too revealing for some speakers", "Used prices are easy to overpay"]
 pull: "Owners of ADS L1290s describe powerful, clean bass and firm control of the sealed 8-inch woofers."
-sources: [{"label": "AudioKarma: considering an acurus please advise", "url": "https://audiokarma.org/forums/threads/considering-an-acurus-please-advise.493875/#post-6404307"}, {"label": "Audiogon: solid state acurus modial a200 amplifier 200w rms into 8 ohms x2 2013 04 28", "url": "https://www.audiogon.com/listings/solid-state-acurus-modial-a200-amplifier-200w-rms-into-8-ohms-x2-2013-04-28-amplifiers-55408-minneapolis-mn"}, {"label": "Audiogon: can the acurus a200 amp drive the magnepan lrs", "url": "https://forum.audiogon.com/discussions/can-the-acurus-a200-amp-drive-the-magnepan-lrs?sort_order=desc"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/magnapan-mgiiia-crossover-upgrade-w-pics.187468/#post-2203007"}, {"label": "StereoNET: mondial acurus a200 2 channel class ab power amp", "url": "https://radar.stereonet.com/listing/100536-mondial-acurus-a200-2-channel-class-ab-power-amp"}, {"label": "AVS Forum", "url": "https://www.avsforum.com/threads/acurus-a200.670181/"}]
-image: {"src": "../../assets/photos/fade-acurus-a200-2.webp", "alt": "The plain dress of Mondial's junior marque: brushed front panel, oval badge, power switch at the left and finned heatsinks along the sides", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-acurus-a200-2.webp", "alt": "The plain dress of Mondial's junior marque: brushed front panel, oval badge, power switch at the left and finned heatsinks along the sides", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: considering an Acurus", "url": "https://audiokarma.org/forums/threads/considering-an-acurus-please-advise.493875/"}, {"label": "Audiogon: A200, listing", "url": "https://www.audiogon.com/listings/solid-state-acurus-modial-a200-amplifier-200w-rms-into-8-ohms-x2-2013-04-28-amplifiers-55408-minneapolis-mn"}, {"label": "Audiogon: the A200 with Magnepan LRS", "url": "https://forum.audiogon.com/discussions/can-the-acurus-a200-amp-drive-the-magnepan-lrs?sort_order=desc"}, {"label": "AudioKarma: Magnepan MGIIIa crossover upgrade", "url": "http://mail.audiokarma.org/forums/index.php?threads/magnapan-mgiiia-crossover-upgrade-w-pics.187468/"}, {"label": "StereoNET: A200, listing", "url": "https://radar.stereonet.com/listing/100536-mondial-acurus-a200-2-channel-class-ab-power-amp"}, {"label": "AVS Forum: Acurus A200", "url": "https://www.avsforum.com/threads/acurus-a200.670181/"}, {"label": "AudioKarma: 200X3 and A200 review", "url": "https://audiokarma.org/forums/threads/acurus-200x3-a200-review.486349/"}]
+image: {"src": "../../assets/photos/cut-acurus-a200-front.webp", "alt": "The plain dress of Mondial's junior marque: black front panel, oval badge, power switch at the left and finned heatsinks along the sides", "fit": "contain", "tone": "studio", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/cut-acurus-a200-front.webp", "alt": "The plain dress of Mondial's junior marque: black front panel, oval badge, power switch at the left and finned heatsinks along the sides", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
-Turn off an Acurus A200 in the middle of a record and the record goes on. Owners report 20 to 30 seconds of continued music, sometimes more, while the power supply's capacitors give up their charge. The sound then sinks away in a descending tone, which one of them assures newcomers is normal. Anyone meeting this for the first time may suspect a stuck switch.
+Turn off an Acurus A200 in the middle of a record and the record goes on. Owners report 20 to 30 seconds of continued music, sometimes more, while the power supply's capacitors give up their charge. The sound then sinks away in a descending tone, which one of them assures newcomers is normal. Anyone meeting this for the first time may suspect a stuck switch. Today the amplifier costs $300 to $600 second-hand, and it finds its buyers among people with demanding loudspeakers and modest funds.
 
 Nothing is stuck. The A200 has no relay to cut the loudspeakers loose, so whatever the capacitors still hold, the amplifier goes on spending. That half-minute is the most candid demonstration of how the thing was designed, and of what its designers were prepared to leave out.
 
 ## The House That Mondial Built
 
-Mondial Designs introduced Acurus in 1993 as the more accessible counterpart to its Aragon line, aimed at the specialty AV market. A company with a respected name takes a risk when it builds a cheaper one underneath: the junior line needs some of the senior's reputation, but should not run off with its customers. Acurus had a clear enough brief. It was to offer serious performance through minimal design and American manufacture, at a price below that of the boutique imports.
+Mondial Designs introduced Acurus in 1993 as the more accessible counterpart to its Aragon line, aimed at the specialist AV market. A company with a respected name takes a risk when it builds a cheaper one underneath: the junior line needs some of the senior's reputation, but should not run off with its customers. Acurus had a clear enough brief. It was to offer serious performance through minimal design and American manufacture, at a price below that of the boutique imports.
 
-The A200 carried that brief in a black chassis with a brushed front panel, an oval badge, a power switch at the left, a perforated top vent and finned heatsinks down both flanks. Sellers put its weight at about 35 pounds. There is little on it to admire at leisure, and less to adjust.
+The A200 carried that brief in a black chassis with a black front panel, an oval badge, a power switch at the left, a perforated top vent and finned heatsinks down both flanks. Sellers put its weight at about 35 pounds. There is little on it to admire at leisure, and less to adjust.
 
 Its direct ancestor was the A250, and anyone who reads model numbers as a ranking will be misled, because the larger figure belongs to the older amplifier. Owners remember the A250 as quick and faithful to its input. Several of them prefer the A200.
 
-The rest of the family is no tidier. The multichannel A200X3, by one owner's account, borrows the A250's transformer and runs its supply rails in the mid-80-volt range, against the mid-70s of the stereo A200. There is an A200X5 besides. Some home theaters use all three together, and their owners praise them for reliability and an even hand.
+The rest of the family is no tidier. The multichannel A200X3, by one owner's account, borrows the A250's transformer and runs its supply rails in the mid-80-volt range, against the mid-70s of the stereo A200. There is an A200X5 besides. Some home theatres use all three together, and their owners praise them for reliability and an even hand.
 
 One owner calls the A200 the sweet spot of the Acurus power amplifiers. The case for it over the A250 rests on build quality and smoother high frequencies, and neither is a claim about force. "Smoother" is also a comparative word, and should be left as one. An amplifier can be gentler in the treble than its predecessor and still strike some ears as forward, a complaint that has followed Acurus for years.
 
@@ -52,7 +52,7 @@ No relays or protection switches stand between the A200's output stage and the l
 
 It is tempting to credit the amplifier's reputation for speed to this austerity. The temptation should be resisted. Owners do describe the A200 as fast and high in current, but the supply and the output stage have a larger say in both than a missing pair of contacts is likely to have.
 
-![Inside the A200: a central toroidal transformer, blue capacitors, circuit boards on threaded rods and finned heatsinks to left and right](../../assets/photos/fade-acurus-a200-1.webp)
+![Inside the A200: a central toroidal transformer, blue capacitors, circuit boards on threaded rods and finned heatsinks to left and right](../../assets/photos/fade-acurus-a200-inside.webp)
 
 *Inside the A200: a central toroidal transformer, blue capacitors, circuit boards on threaded rods and finned heatsinks to left and right. Photo: diyaudio.com.*
 
@@ -88,7 +88,7 @@ A bright source is the next disqualification. Some listeners hear Acurus amplifi
 
 The remedy one owner proposes is a sweet-sounding preamplifier. A Yamaha C70 has been used with the A200, and so has an NAD C320 BEE pressed into service as a preamp; an Adcom GTP-500 and a Rogue RP-1 have been mentioned only as prospects. None comes with testimony strong enough to call it the cure.
 
-Speakers may offer a surer correction. One owner finds that the Acurus 200X3 works quite well with Snell Type Ds, and another describes Snells as leaning somewhat warm, which is the sort of balance a candid amplifier might welcome at the far end of the cable. A forum member expects good results from DCM Time Windows and NHTs, though that is a forecast. Home theater is safer ground: there the A200 has been favored over the Marantz MA700 as the better and more reliable performer.
+Speakers may offer a surer correction. One owner finds that the Acurus 200X3 works quite well with Snell Type Ds, and another describes Snells as leaning somewhat warm, which is the sort of balance a candid amplifier might welcome at the far end of the cable. A forum member expects good results from DCM Time Windows and NHTs, though that is a forecast. Home theatre is safer ground: there the A200 has been favoured over the Marantz MA700 as the better and more reliable performer.
 
 Guardians of rare or irreplaceable drivers should think hardest of all. For them the fused rails and the missing relay matter more than any description of the treble.
 

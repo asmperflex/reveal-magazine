@@ -20,23 +20,27 @@ type: "Floorstanding Speaker"
 pros: ["Realistic, spacious soundfield", "Hard to leave, one owner says"]
 cons: ["Foam surrounds perish", "Clarity falls at high volume for one owner"]
 pull: "The review praised the realism of the resulting soundfield, and the praise belongs with the geometry."
-sources: [{"label": "Audiogon: alon phalanx extraordinary never used full range", "url": "https://www.audiogon.com/listings/lisag2e2-alon-phalanx-extraordinary-never-used-full-range"}, {"label": "diyAudio: ultimate open baffle gallery", "url": "https://www.diyaudio.com/community/threads/ultimate-open-baffle-gallery.123512/page-251#post-8404531"}, {"label": "What's Best Forum: nola concert grands", "url": "https://www.whatsbestforum.com/threads/nola-concert-grands.13729/page-11"}, {"label": "Audiogon: speakers known for great midrange", "url": "https://forum.audiogon.com/discussions/speakers-known-for-great-midrange?page=2"}, {"label": "usaudiomart.com", "url": "https://www.usaudiomart.com/search.php?keywords=Alon&sortby=name_asc"}, {"label": "sonoris.co.kr", "url": "http://www.sonoris.co.kr/review/reviews/audioadv/aa_phx.htm"}]
-image: {"src": "../../assets/photos/fade-alon-phalanx-1.webp", "alt": "The Alon Phalanx in gloss black, with amplifiers sharing the room.", "fit": "cover", "tone": "graphite", "credit": "usedhifi.uk"}
-thumb: {"src": "../../assets/photos/fade-alon-phalanx-1.webp", "alt": "The Alon Phalanx in gloss black, with amplifiers sharing the room.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: Alon Phalanx listing", "url": "https://www.audiogon.com/listings/lisag2e2-alon-phalanx-extraordinary-never-used-full-range"}, {"label": "diyAudio: open baffle gallery", "url": "https://www.diyaudio.com/community/threads/ultimate-open-baffle-gallery.123512/page-251"}, {"label": "What's Best Forum: Nola Concert Grands", "url": "https://www.whatsbestforum.com/threads/nola-concert-grands.13729/page-11"}, {"label": "Audiogon: speakers known for great midrange", "url": "https://forum.audiogon.com/discussions/speakers-known-for-great-midrange?page=2"}, {"label": "US Audio Mart: Alon listings", "url": "https://www.usaudiomart.com/search.php?keywords=Alon&sortby=name_asc"}, {"label": "Sonoris: The Audio Adventure review", "url": "http://www.sonoris.co.kr/review/reviews/audioadv/aa_phx.htm"}]
+image: {"src": "../../assets/photos/fade-alon-phalanx-one-side.webp", "alt": "One gloss black Alon Phalanx in a listening room, its curved upper baffle of six small cones standing on a separate bass cabinet", "fit": "cover", "tone": "graphite", "credit": "usedhifi.uk"}
+thumb: {"src": "../../assets/photos/fade-alon-phalanx-one-side.webp", "alt": "One gloss black Alon Phalanx in a listening room, its curved upper baffle of six small cones standing on a separate bass cabinet", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
 Both bass drivers had blown, and so had almost all of the mid-bass units. The owner who made that discovery had already concluded that the Alon Phalanx was built with poor drive units, and eventually replaced the speakers altogether. Yet the same listener still maintained that, with the right material, the Phalanx could scale greater heights than its successor.
 
-Few loudspeakers earn a complaint and a compliment of that size from one person. The Phalanx invites both, because designer Carl Marchisotto set it a difficult brief: delicacy and nuance ahead of sheer loudness, with distortion held low enough across the midrange and treble to expose everything in a recording without punishing the listener.
+Few loudspeakers earn a complaint and a compliment of that size from one person. The Phalanx invites both, because designer Carl Marchisotto set it a difficult brief: delicacy and nuance ahead of sheer loudness, with distortion held low enough across the midrange and treble to expose everything in a recording without punishing the listener. It was priced for the committed: $37,000 in its day with the matching subwoofers, about $22,000 without.
 
 His chosen means began with the magnets. A professional review states that every driver uses cobalt, for a stronger field and reduced distortion. One forum poster says instead that Alon's magnets are all Alnico. Since Alnico is itself an alloy of aluminium, nickel and cobalt, among other elements, the two accounts may be closer than they sound, though anyone ordering replacement drivers should find out which is right.
 
 ## Six Cones on a Curved Board
 
-The Phalanx was the flagship of Alon's 1990s range, from the years before the company became Nola. The review priced it at $37,000 with the Poseidon subwoofer system, which accounted for $15,000 of the total. One owner dates a pair to 2002 and gives an original Norwegian retail price of 270,000 kroner. A classified listing calls it the best Alon speaker ever made, which is a seller's sentence and should be weighed as one.
+The Phalanx was the flagship of Alon's 1990s range, from the years before the company became Nola. The Poseidon subwoofer system accounted for $15,000 of that larger figure in the review. One owner dates a pair to 2002 and gives an original Norwegian retail price of 270,000 kroner. A classified listing calls it the best Alon speaker ever made, which is a seller's sentence and should be weighed as one.
 
 The upper structure is a curved, unusually shaped baffle. On it sits a single 5.25-inch midrange, surrounded by five more 5.25-inch cones serving as mid-woofers. Those five cover 125 to 400 Hz. The span is less than two octaves, but it carries much of the body of a cello, the lower register of a voice and the working range of a pianist's left hand.
+
+![The pair in the same room, each narrow upper baffle on its own bass cabinet, with amplifiers and disc players between them](../../assets/photos/fade-alon-phalanx-room.webp)
+
+*The pair in the same room, each narrow upper baffle on its own bass cabinet, with amplifiers and disc players between them. Photo: usedhifi.uk.*
 
 Why five? A dipole radiates from the back as well as the front, and the two waves are opposite in polarity. As frequency falls, they increasingly cancel around the edges of the baffle. Cone area is one answer to that loss, and five drivers sharing the work offer far more of it than one, although each remains a modest unit with its own limited travel.
 

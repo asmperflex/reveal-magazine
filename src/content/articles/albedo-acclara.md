@@ -14,14 +14,15 @@ summary: "Before the walnut, do the sum. Feed 2.83 volts into four ohms and you 
 date: "2026-07-11"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€49,500 / pair"
+price: "€49,500 / pair; $82,230 US, Diamond SGS, Stereophile, 2025"
+priceUsd: 82230
 type: "Floorstanding Speaker"
 pros: ["Deep, firm and controlled bass", "Slim, leaning cabinet"]
 cons: ["140 kilograms to place", "Two versions at very different prices"]
 pull: "The stated aim is bass that is deep, firm and tonally controlled."
-sources: [{"label": "Stereophile: supreme acoustic systems albedo accustic arts bennyaudio and more close out", "url": "http://stereophile.com/content/supreme-acoustic-systems-albedo-accustic-arts-bennyaudio-and-more-close-out-axpona-style"}, {"label": "What's Best Forum: thoughts and reflections on axpona 2025", "url": "https://www.whatsbestforum.com/threads/thoughts-and-reflections-on-axpona-2025.40730/#post-1049845"}, {"label": "albedoaudio.com", "url": "https://www.albedoaudio.com/loudspeakers/acclara"}, {"label": "hifi-bamberg.de: Albedo Audio Acclara 3 Wege Standlautsprecher 1 Paar", "url": "https://www.hifi-bamberg.de/Albedo-Audio-Acclara-3-Wege-Standlautsprecher-1-Paar/MM11406.2"}]
-image: {"src": "../../assets/photos/fade-albedo-acclara-1.webp", "alt": "The Acclara from the front: a slim black baffle beside a walnut side panel, silver-rimmed drivers, and silver spiked feet at the floor", "fit": "cover", "tone": "graphite", "credit": "albedoaudio.com"}
-thumb: {"src": "../../assets/photos/fade-albedo-acclara-1.webp", "alt": "The Acclara from the front: a slim black baffle beside a walnut side panel, silver-rimmed drivers, and silver spiked feet at the floor", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Albedo at AXPONA (April 2025)", "url": "http://stereophile.com/content/supreme-acoustic-systems-albedo-accustic-arts-bennyaudio-and-more-close-out-axpona-style"}, {"label": "Albedo Audio: Acclara", "url": "https://www.albedoaudio.com/loudspeakers/acclara"}, {"label": "HiFi Bamberg (Germany): Acclara listing", "url": "https://www.hifi-bamberg.de/Albedo-Audio-Acclara-3-Wege-Standlautsprecher-1-Paar/MM11406.2"}, {"label": "What's Best Forum: reflections on AXPONA 2025", "url": "https://www.whatsbestforum.com/threads/thoughts-and-reflections-on-axpona-2025.40730/"}]
+image: {"src": "../../assets/photos/fade-albedo-acclara-room.webp", "alt": "A tall Albedo Acclara in black and walnut standing in a dark loft room with a red sofa and a wide window", "fit": "cover", "tone": "graphite", "credit": "albedoaudio.com"}
+thumb: {"src": "../../assets/photos/fade-albedo-acclara-room.webp", "alt": "A tall Albedo Acclara in black and walnut standing in a dark loft room with a red sofa and a wide window", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -57,9 +58,9 @@ Albedo's answer is two heavy metal plates, tensioned together by steel threaded 
 
 Here the purpose is audible. A side panel that flexes becomes an extra radiator with its own timing and its own favourite pitches, and whatever it emits lands on top of what the drivers were asked to play. In the upper bass and lower midrange, that second voice can put a chestiness on a baritone or smear the body of a cello, so that every note seems to have been played in the same small wooden room. The cage is there to keep the box from joining in.
 
-![Tweeter and mesh-fronted midrange with two white woofer cones below, set against black textured panelling and a strip of wood veneer](../../assets/photos/fade-albedo-acclara-3.webp)
+![Close view of the Acclara's mesh-covered tweeter and midrange on a black grained baffle, with walnut on the flank](../../assets/photos/fade-albedo-acclara-drivers.webp)
 
-*Tweeter and mesh-fronted midrange with two white woofer cones below, set against black textured panelling and a strip of wood veneer. Photo: albedoaudio.com.*
+*Mesh-covered tweeter and midrange above the first of three white woofers, on a black grained baffle beside the walnut. Photo: albedoaudio.com.*
 
 The baffle leans back slightly, and this is the most legible piece of intention in the design. Its rake helps bring the acoustic centres of all five drivers into one plane, in pursuit of linear phase. Sound from the treble, midrange and bass units should then set out for the listener on equal terms. On a piano recording, the knock of the hammer and the bloom of the string should register as one action, not as a click followed by a note.
 
@@ -81,7 +82,7 @@ The lines open at the rear, near knee height, behind vertically profiled grilles
 
 Albedo quotes a frequency response of 35 Hz to 33,000 Hz. The lower limit clears the bottom string of a double bass in standard tuning, at about 41 Hz, with a little in hand. It stops short of the deepest octave of a large pipe organ, which is a reasonable place to stop for a cabinet of this width and a room with a sofa in it.
 
-![A pair of Acclaras, walnut-veneered sides against black fronts, each raised on metal spiked feet](../../assets/photos/fade-albedo-acclara-2.webp)
+![A pair of Acclaras, walnut-veneered sides against black fronts, each raised on metal spiked feet](../../assets/photos/cut-albedo-acclara-pair.webp)
 
 *A pair of Acclaras, walnut-veneered sides against black fronts, each raised on metal spiked feet. Photo: albedoaudio.com.*
 

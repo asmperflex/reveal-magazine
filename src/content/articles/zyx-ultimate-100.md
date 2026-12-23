@@ -14,14 +14,15 @@ summary: "Boron had become unavailable, and ZYX had a cartridge to build. For ye
 date: "2026-08-09"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€1,800 / H version"
+priceUsd: 2200
+price: "about $2,200 / US, 2020; €1,800 for the H version in Germany"
 type: "Phono Cartridge"
 pros: ["Stiff, light cantilever", "High-output version suits ordinary phono inputs"]
 cons: ["Build quality mocked by one owner", "Some may prefer its predecessor"]
 pull: "A rod both rigid and light is precisely what one wants between a stylus and a set of coils."
-sources: [{"label": "zyx-audio.com: products mc ultimate series", "url": "http://zyx-audio.com/products_mc_ultimate_series.html"}, {"label": "zyx-audio.com: products mc ultimate series", "url": "http://www.zyx-audio.com/jp/products_mc_ultimate_series.html"}, {"label": "Steve Hoffman Music Forums: opinions on zyx cartridges", "url": "https://forums.stevehoffman.tv/threads/opinions-on-zyx-cartridges.1205951/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/126146-zyx-es-hat-sich-einiges-ge%C3%A4ndert/&postID=2515371#post2515371"}, {"label": "Audiogon: zyx ultimate 100 new product cartridges", "url": "https://www.audiogon.com/listings/lis96d72-zyx-ultimate-100-new-product-cartridges"}, {"label": "Audiogon: new cartridge ideas", "url": "https://forum.audiogon.com/discussions/new-cartridge-ideas/post?postid=2725995#2725995"}, {"label": "soundofstrings.com.hk: zyx ultimate 100 mc", "url": "https://soundofstrings.com.hk/en/product/zyx-ultimate-100-mc/"}, {"label": "hifitest.de: zyx ultimate 100 h 14365", "url": "https://www.hifitest.de/test/tonabnehmer/zyx-ultimate-100-h-14365"}]
-image: {"src": "../../assets/photos/fade-zyx-ultimate-100-1.webp", "alt": "Exhibit one: the translucent brown body, with Ultimate 100 lettering on its flank and a mounting screw at the right.", "fit": "cover", "tone": "graphite", "credit": "hifitest.de"}
-thumb: {"src": "../../assets/photos/fade-zyx-ultimate-100-1.webp", "alt": "Exhibit one: the translucent brown body, with Ultimate 100 lettering on its flank and a mounting screw at the right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "zyx-audio.com: products mc ultimate series", "url": "http://zyx-audio.com/products_mc_ultimate_series.html"}, {"label": "zyx-audio.com: products mc ultimate series", "url": "http://www.zyx-audio.com/jp/products_mc_ultimate_series.html"}, {"label": "Steve Hoffman Music Forums: opinions on zyx cartridges", "url": "https://forums.stevehoffman.tv/threads/opinions-on-zyx-cartridges.1205951/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/126146-zyx-es-hat-sich-einiges-ge%C3%A4ndert/"}, {"label": "Audiogon: zyx ultimate 100 new product cartridges", "url": "https://www.audiogon.com/listings/lis96d72-zyx-ultimate-100-new-product-cartridges"}, {"label": "Audiogon: new cartridge ideas", "url": "https://forum.audiogon.com/discussions/new-cartridge-ideas"}, {"label": "soundofstrings.com.hk: zyx ultimate 100 mc", "url": "https://soundofstrings.com.hk/en/product/zyx-ultimate-100-mc/"}, {"label": "hifitest.de: zyx ultimate 100 h 14365", "url": "https://www.hifitest.de/test/tonabnehmer/zyx-ultimate-100-h-14365"}, {"label": "Part-Time Audiophile: ZYX Ultimate 100 review (2020)", "url": "https://parttimeaudiophile.com/2020/05/31/zyx-ultimate-100-phono-cartridge-review/"}]
+image: {"src": "../../assets/photos/cut-zyx-ultimate-100-1.webp", "alt": "Exhibit one: the translucent brown body, with Ultimate 100 lettering on its flank and a mounting screw at the right.", "fit": "contain", "tone": "studio", "credit": "hifitest.de"}
+thumb: {"src": "../../assets/photos/cut-zyx-ultimate-100-1.webp", "alt": "Exhibit one: the translucent brown body, with Ultimate 100 lettering on its flank and a mounting screw at the right.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -57,7 +58,7 @@ Opinion among listeners is divided. One who had heard an Ultimate 100 was not fo
 
 At the far end sits a solid diamond of Micro-Ridge, or Micro-spine, profile. Its contact radius is 3 × 60 µm: narrow along the groove, to follow fine modulation closely, and tall against the wall, to spread the load. It is rated for 2,000 hours at 2.0 g. That is not the stylus a manufacturer fits when it is merely filling a gap in the catalogue. The coils are wound from 6N OFC crystal copper wire of 0.035 mm diameter, and the whole cartridge is cryogenically treated at −196°C, a process on whose audible consequences I remain agnostic.
 
-![The case as presented: a gold-coloured body with a blue front label under a transparent cover, in a light wood box with a clear acrylic lid.](../../assets/photos/fade-zyx-ultimate-100-2.webp)
+![The case as presented: a gold-coloured body with a blue front label under a transparent cover, in a light wood box with a clear acrylic lid.](../../assets/photos/melt-zyx-ultimate-100-2.webp)
 
 *The case as presented: a gold-coloured body with a blue front label under a transparent cover, in a light wood box with a clear acrylic lid. Photo: hifitest.de.*
 
@@ -79,7 +80,7 @@ Loading offers some room to adjust. The maker asks only for more than 100 Ω. Fo
 
 Gain needs a little more care. Internal impedance is 8 Ω for the H and 4 Ω for the standard model, with outputs of 0.48 mV and 0.24 mV respectively at 3.54 cm/sec. One review quotes the H figure at 5 cm/sec, which would make it a quieter cartridge than ZYX's own rating implies. Anyone whose phono stage is short of gain should allow for the less generous number.
 
-![Four gold pins, a clear stylus guard and a short code on a white label: the dark translucent body keeps its identification brief.](../../assets/photos/fade-zyx-ultimate-100-3.webp)
+![Four gold pins, a clear stylus guard and a short code on a white label: the dark translucent body keeps its identification brief.](../../assets/photos/melt-zyx-ultimate-100-3.webp)
 
 *Four gold pins, a clear stylus guard and a short code on a white label: the dark translucent body keeps its identification brief. Photo: hifitest.de.*
 
@@ -90,6 +91,8 @@ So I concede the main point. This was no makeshift. The rod has a reason, and so
 ## What It Leaves to Others
 
 Winning the argument is not the same as winning every listener.
+
+A favourable American review from 2020, of the low-output version on a Rega P10, heard a flat balance that was neither bright nor warm, a tight and deep low end and a stable centre image, and called the cartridge good value at about $2,200.
 
 The older 4D gave slightly more nuance in the bass, set its midrange further forward and opened a wider, airier soundstage. Anyone who values those things may prefer the cartridge this one succeeded. The SPU Synergy GM, for its part, kept a fuller midrange and a heavier bass foundation. For large voices and low strings, that difference could decide the purchase.
 

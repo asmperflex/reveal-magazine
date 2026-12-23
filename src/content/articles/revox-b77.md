@@ -1,6 +1,6 @@
 ---
 title: "Eighteen Kilograms, Reels Not Included"
-seoTitle: "Revox B77 review: owners' reports and price"
+seoTitle: "Revox B77 MK III review: owners' reports and price"
 brand: "revox"
 kind: "review"
 layout: "poster"
@@ -8,26 +8,27 @@ ending: "columns"
 next: "cards"
 tier: "high"
 category: "analogue"
-product: "Revox B77"
+product: "Revox B77 MK III"
 dek: "A tape recorder brought back from the 1970s, at a price that leaves the tapes for later."
 summary: "Bend your knees. Take it by the sides, lift 18.2 kilograms, and set it upright on something that will not sag."
 date: "2026-08-15"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€15,950"
+priceUsd: 18995
+price: "€15,950 / Germany, 2025; $18,995 / US"
 type: "Tape Recorder"
 pros: ["Exemplary measured response in review", "Pure logic control, no software"]
 cons: ["Recorded tapes are expensive too", "Reels are not included"]
 pull: "A professional review found the measured response exemplary in its smoothness with both CCIR and NAB equalisation."
-sources: [{"label": "revox.com: 06 EN STEREO Revox B77 web", "url": "https://revox.com/media/pdf/ae/5f/fd/2025_06_EN_STEREO_Revox-B77_web.pdf"}, {"label": "revox.com: 02 HomeTheaterHifi secrets revox b77 mk iii analog reel to reel tape deck review", "url": "https://revox.com/media/pdf/8b/07/4e/2026-02_HomeTheaterHifi_secrets-revox-b77-mk-iii-analog-reel-to-reel-tape-deck-review.pdf"}, {"label": "Audiogon: revox b77 mkiii", "url": "https://forum.audiogon.com/discussions/revox-b77-mkiii/by_member?username=billstevenson"}, {"label": "AudioKarma: the sticker on this revox says neither nab or iec ccir", "url": "https://audiokarma.org/forums/threads/the-sticker-on-this-revox-says-neither-nab-or-iec-ccir.1028804/#post-16371536"}, {"label": "hifivision.com: help fixing revox b77 reel to reel", "url": "https://www.hifivision.com/threads/help-fixing-revox-b77-reel-to-reel.99095/"}, {"label": "diyAudio: improving on a revox b77 frequency curve", "url": "https://www.diyaudio.com/community/threads/improving-on-a-revox-b77-frequency-curve.414076/page-3"}, {"label": "revoxb77.com: 10 multi peptides copper peptides", "url": "https://www.revoxb77.com/products/10-multi-peptides-copper-peptides?pr_prod_strat=jac&pr_rec_id=4c38d5c26&pr_rec_pid=15536053616989&pr_ref_pid=15507941589341&pr_request_id=d51eb8d3-59b5-4d44-9e74-b63444390384-1796708793&pr_seq=uniform"}, {"label": "incibeauty.com", "url": "https://incibeauty.com/es/produit/5060565107854"}]
-image: {"src": "../../assets/photos/fade-revox-b77-1.webp", "alt": "A later version of the B77 in black: black metal reels above, with VU meters, knobs and transport buttons ranged across the front", "fit": "cover", "tone": "graphite", "credit": "Revox"}
-thumb: {"src": "../../assets/photos/fade-revox-b77-1.webp", "alt": "A later version of the B77 in black: black metal reels above, with VU meters, knobs and transport buttons ranged across the front", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "revox.com: 06 EN STEREO Revox B77 web", "url": "https://revox.com/media/pdf/ae/5f/fd/2025_06_EN_STEREO_Revox-B77_web.pdf"}, {"label": "revox.com: 02 HomeTheaterHifi secrets revox b77 mk iii analog reel to reel tape deck review", "url": "https://revox.com/media/pdf/8b/07/4e/2026-02_HomeTheaterHifi_secrets-revox-b77-mk-iii-analog-reel-to-reel-tape-deck-review.pdf"}, {"label": "Audiogon: revox b77 mkiii", "url": "https://forum.audiogon.com/discussions/revox-b77-mkiii"}, {"label": "AudioKarma: the sticker on this revox says neither nab or iec ccir", "url": "https://audiokarma.org/forums/threads/the-sticker-on-this-revox-says-neither-nab-or-iec-ccir.1028804/#post-16371536"}, {"label": "hifivision.com: help fixing revox b77 reel to reel", "url": "https://www.hifivision.com/threads/help-fixing-revox-b77-reel-to-reel.99095/"}, {"label": "diyAudio: improving on a revox b77 frequency curve", "url": "https://www.diyaudio.com/community/threads/improving-on-a-revox-b77-frequency-curve.414076/page-3"}, {"label": "Revox: B77 MKI, built 1977 to 1980", "url": "https://revox.com/en/classic/classic-products/171/b77-mki-tape-recorder"}]
+image: {"src": "../../assets/photos/cut-revox-b77-1.webp", "alt": "The B77 MK III in black: metal reels above, with VU meters, knobs and transport buttons ranged across the front", "fit": "contain", "tone": "studio", "credit": "Revox"}
+thumb: {"src": "../../assets/photos/cut-revox-b77-1.webp", "alt": "The B77 MK III in black: metal reels above, with VU meters, knobs and transport buttons ranged across the front", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Bend your knees. Take it by the sides, lift 18.2 kilograms, and set it upright on something that will not sag. It stands about 45 cm wide, 41.5 cm high and 21 cm deep, and it will accept reels of up to 26.5 cm. It does not bring any. The brochure reportedly excludes reels and NAB adapters, while the owner's manual lists what you do get: the machine, a mains cable and XLR/Cinch adapters. Plug it in and there is nothing to play. You have bought a transport, a set of meters and an intention.
 
-Now step back. The object in front of you is recognisably a B77, a name that dates to 1979 and a line that continued, in MK II form, until 1998. Anyone who last saw one in a friend's study would know it across the room. Yet Revox describes the MK III, introduced around 2025, as completely redesigned, and asks €15,950, or $18,995, for it. The limited Alice Cooper edition is €27,950, and there is a Deep Purple edition besides. The maker has kept the face and redrawn almost everything behind it, which leaves a buyer to ask what, at this price, is new.
+Now step back. The object in front of you is recognisably a B77, a name that dates to 1977 and a line that continued, in MK II form, until 1998. Anyone who last saw one in a friend's study would know it across the room. Yet Revox describes the MK III, introduced around 2025, as completely redesigned, and asks €15,950, or $18,995, for it. The limited Alice Cooper edition is €27,950, and there is a Deep Purple edition besides. The maker has kept the face and redrawn almost everything behind it, which leaves a buyer to ask what, at this price, is new.
 
 ## The Face That Stayed
 
@@ -59,9 +60,9 @@ Control is by pure logic, with no computer and no software in charge. This may b
 
 The inspiration Revox names is professional: the Studer A810 and A812. That is a high bar to mention aloud. The parts list is at least consistent with it, spending its effort on head alignment, tape speed and the connections to other equipment.
 
-![The Deep Purple edition, a later version of the B77, in dark blue with artwork on both reels, a turntable and a white cylinder keeping it company](../../assets/photos/fade-revox-b77-2.webp)
+![The Deep Purple edition of the MK III, in dark blue with artwork on both reels, a turntable and a white cylinder keeping it company](../../assets/photos/fade-revox-b77-2.webp)
 
-*The Deep Purple edition, a later version of the B77, in dark blue with artwork on both reels, a turntable and a white cylinder keeping it company. Photo: Revox.*
+*The Deep Purple edition of the MK III, in dark blue with artwork on both reels, a turntable and a white cylinder keeping it company. Photo: Revox.*
 
 ## What Was Edited Out
 
@@ -81,13 +82,13 @@ The most instructive comparison sets the B77 MK III against a Nagra Seven, a dig
 
 The comparison with its own predecessor is subtler. The same school of careful listening regarded the MK II's performance as flawless, yet heard the MK III go further in composure, inner order and refinement, the qualities that once separated even a two-track B77 from Revox's studio machines. "Inner order" is the useful term. It suggests that when the music thickens, each line can still be followed: the violas do not dissolve into the cellos. The plausible causes are the ones already met, namely a new capstan, improved heads on a heavy carrier, and reworked electronics with a balanced path. No single part can be given the credit.
 
-The company the machine has kept is telling. One reviewer heard it through a Pass Labs XP-32 preamplifier, a Balanced Audio Technology VK-500 power amplifier and Sonus faber Lillium loudspeakers. Few buyers will match that chain, but it is a reminder that a source at this price needs a system able to show the difference between two good tapes.
+The company the machine has kept is telling. One reviewer heard it through a Pass Labs XP-32 preamplifier, a Balanced Audio Technology VK-500 power amplifier and Sonus faber Lilium loudspeakers. Few buyers will match that chain, but it is a reminder that a source at this price needs a system able to show the difference between two good tapes.
 
 As for speed, a listener who has owned Revox, Tandberg, Teac and Sony decks told a prospective buyer that, in his experience, the Revox machines always sounded best, especially at 15 ips, the 38 cm/s setting. He was speaking of the marque across its history, so his remark is no verdict on the MK III. The specifications do side with him on the choice of speed.
 
-![The Deep Purple finish seen as a product study: a later version of the B77 in navy blue, with printed reels, silver knobs, VU meters and a carry handle](../../assets/photos/fade-revox-b77-3.webp)
+![The Deep Purple finish seen as a product study: the MK III in navy blue, with printed reels, silver knobs, VU meters and a carry handle](../../assets/photos/cut-revox-b77-3.webp)
 
-*The Deep Purple finish seen as a product study: a later version of the B77 in navy blue, with printed reels, silver knobs, VU meters and a carry handle. Photo: Revox.*
+*The Deep Purple finish seen as a product study: the MK III in navy blue, with printed reels, silver knobs, VU meters and a carry handle. Photo: Revox.*
 
 ## The Second Bill
 

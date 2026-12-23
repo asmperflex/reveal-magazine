@@ -10,17 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Joseph Audio Pearl3"
 dek: "A two-box floorstander built around very steep crossover slopes and the calm they promise."
-summary: "How much of the spectrum should two drivers share before the sharing becomes a problem? The conventional answer is a generous one."
+summary: "Jeff Joseph's three-way floorstander uses very steep filters so that its drivers barely overlap. It was $31,500 a pair late in its life. Whether the idea works in a small room, and which amplifiers have pleased."
 date: "2026-08-23"
+price: "$31,500 / pair, US, later list"
+priceUsd: 31500
 updated: "2026-12-23"
 readMinutes: 9
 type: "Floorstanding Speaker"
-pros: ["Drivers contribute little outside their own bands", "Upper enclosure isolated from the woofers"]
-cons: ["Sensitivity and load need checking against the amplifier", "Some claims rest on the maker's word"]
+pros: ["Drivers contribute little outside their own bands", "Balanced even in a very small show room, a reviewer found", "An easy 8-ohm load, 6 ohms at its lowest"]
+cons: ["Sensitivity of 86 dB asks for power", "More forward than some listeners find restful", "Name shared with the dearer Pearl Graphene"]
 pull: "The tweeter and midrange occupy their own upper enclosure, isolated from the woofer cabinet beneath by solid brass points."
-sources: [{"label": "Stereophile: josephaudios pearl3", "url": "https://stereophile.com/content/josephaudios-pearl3"}, {"label": "Secrets of Home Theater and High Fidelity: rocky mountain international audio fest rmaf launches nations largest consumer", "url": "https://hometheaterhifi.com/press-releases/rocky-mountain-international-audio-fest-rmaf-launches-nations-largest-consumer-high-end-audio-show-friday-dtc-marriott/"}, {"label": "Stereophile", "url": "http://stereophile.com/?page=747"}, {"label": "Audiogon: full range joseph audio pearl 3 loudspeaker w cardas clear beyond jumpers", "url": "https://www.audiogon.com/listings/full-range-joseph-audio-pearl-3-loudspeaker-w-cardas-clear-beyond-jumpers-rosewood-dealer-demo-2016-10-25-speakers-80222-glendale-co"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/prof/posts?page=89"}, {"label": "Audiogon: what are the top 3 dream speakers you wanna buy next regardless of pric", "url": "https://forum.audiogon.com/discussions/what-are-the-top-3-dream-speakers-you-wanna-buy-next-regardless-of-pric/post?postid=1715671"}, {"label": "Audiogon: sonus faber alternatives that offer similar sound and performance your", "url": "https://forum.audiogon.com/discussions/sonus-faber-alternatives-that-offer-similar-sound-and-performance-your/"}, {"label": "techhive.com: 13 outrageous loudspeakers that blew us away at ces", "url": "https://www.techhive.com/article/582671/13-outrageous-loudspeakers-that-blew-us-away-at-ces.html"}, {"label": "josephaudio.net: come see joseph audio at high end 2017 atrium 42 room e209", "url": "https://www.josephaudio.net/news/2017/5/12/come-see-joseph-audio-at-high-end-2017-atrium-42-room-e209"}]
-image: {"src": "../../assets/photos/fade-joseph-audio-pearl3-1.webp", "alt": "The Pearl3 in gloss black, tweeter uppermost, standing on black outrigger feet.", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
-thumb: {"src": "../../assets/photos/fade-joseph-audio-pearl3-1.webp", "alt": "The Pearl3 in gloss black, tweeter uppermost, standing on black outrigger feet.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three-way floorstander, two enclosures"], ["Drivers", "Two 8 in woofers, 7 in midrange, 1 in dome"], ["Crossover", "130 Hz and 2 kHz"], ["Response", "25 Hz–20 kHz, ±2 dB"], ["Sensitivity", "86 dB, 2.83 V, 1 m"], ["Impedance", "8 ohms nominal, 6 ohms minimum"], ["Dimensions", "43 × 11 × 18 in"]]
+specSource: "Joseph Audio"
+sources: [{"label": "Stereophile: Joseph Audio's Pearl3", "url": "https://stereophile.com/content/josephaudios-pearl3"}, {"label": "Secrets of Home Theater and High Fidelity: RMAF show news", "url": "https://hometheaterhifi.com/press-releases/rocky-mountain-international-audio-fest-rmaf-launches-nations-largest-consumer-high-end-audio-show-friday-dtc-marriott/"}, {"label": "Audiogon: Pearl3 demonstration pair", "url": "https://www.audiogon.com/listings/full-range-joseph-audio-pearl-3-loudspeaker-w-cardas-clear-beyond-jumpers-rosewood-dealer-demo-2016-10-25-speakers-80222-glendale-co"}, {"label": "Audiogon: dream speakers thread", "url": "https://forum.audiogon.com/discussions/what-are-the-top-3-dream-speakers-you-wanna-buy-next-regardless-of-pric/post?postid=1715671"}, {"label": "Audiogon: alternatives to Sonus faber", "url": "https://forum.audiogon.com/discussions/sonus-faber-alternatives-that-offer-similar-sound-and-performance-your/"}, {"label": "TechHive: loudspeakers at CES", "url": "https://www.techhive.com/article/582671/13-outrageous-loudspeakers-that-blew-us-away-at-ces.html"}, {"label": "Joseph Audio: High End 2017", "url": "https://www.josephaudio.net/news/2017/5/12/come-see-joseph-audio-at-high-end-2017-atrium-42-room-e209"}]
+image: {"src": "../../assets/photos/cut-joseph-audio-pearl3-speaker.webp", "alt": "The Pearl3 in gloss black: a tapered upper cabinet for tweeter and midrange, set on a separate woofer cabinet with outrigger feet", "fit": "contain", "tone": "studio", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/cut-joseph-audio-pearl3-speaker.webp", "alt": "The Pearl3 in gloss black: a tapered upper cabinet for tweeter and midrange, set on a separate woofer cabinet with outrigger feet", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -28,7 +32,7 @@ How much of the spectrum should two drivers share before the sharing becomes a p
 
 Joseph Audio's Pearl3 proposes to cut it short. This three-way floorstander hands over from its woofers to its midrange at 130 Hz and from midrange to tweeter at 2 kHz, using what the maker calls a Series/Parallel Asymmetrical Infinite Slope crossover. Each driver is given its territory and then very nearly removed from everyone else's. My first instinct is doubt. Steep filters have a reputation for solving one difficulty by manufacturing another, and a name containing the word "infinite" invites a raised eyebrow.
 
-What follows is an examination of the design and of what others have heard from it. It is not a listening report, and the verdicts on sound belong to the people who gave them. The question is how far the engineering and the testimony support each other.
+It is not a cheap experiment. The Pearl3 was introduced at a little over $28,000 a pair and reached $31,500, so it is a speaker for someone settling down, not passing through. What follows is an examination of the design and of what others have heard from it. It is not a listening report, and the verdicts on sound belong to the people who gave them. The question is how far the engineering and the testimony support each other.
 
 ## The Narrow Handover
 
@@ -61,6 +65,10 @@ The specification that invites cross-examination is the low-frequency one. Josep
 A specification of this kind also says nothing of what 25 Hz will do between your particular walls, where it may be reinforced, cancelled or left ringing. For that we need witnesses.
 
 The first is a professional reviewer who confessed to some nervousness on finding the large Pearl3 installed in a very small exhibit room. The apprehension was reasonable: four drivers, deep claimed extension, no space to breathe. The sound proved well balanced nonetheless, without bass bloat. This is useful testimony because the witness arrived expecting the opposite. It remains one room at one show.
+
+![The Pearl3 in a hotel show room, dark gloss against a pale wall, beside a Cardas cable display](../../assets/photos/fade-joseph-audio-pearl3-show.webp)
+
+*The Pearl3 at a show, where most reports of it come from. Photo: stereophile.com.*
 
 The second is a former owner of Joseph Audio's Pulsar, who declared himself sure that the Pearls would work in a room measuring 13 by 15 by 8 feet, given careful setup and treatment, with the speakers pulled out from the walls and the toe-in adjusted. His conditions are sensible and he knows the house sound, but this is a forecast. Against him stands another listener's plain view that the Pearl3 needs a fairly large room to perform at its best. I see no way to dismiss that, though the words "at its best" leave space for both to be right.
 

@@ -1,12 +1,12 @@
 ---
 title: "Robert Koda K-15 Counts Two Resistors Where Others Count Decibels"
-seoTitle: "Robert Koda K-15 review: owners' reports"
+seoTitle: "Robert Koda K-15 review: owners' reports and price"
 brand: "robert-koda"
 kind: "review"
 layout: "noir"
 ending: "columns"
 next: "index"
-tier: "high"
+tier: "ultra"
 category: "amplification"
 product: "Robert Koda K-15"
 dek: "A preamplifier that puts two resistors in the signal path and spends the rest on silence."
@@ -14,23 +14,29 @@ summary: "Eight decibels is not much to show for 27 kilograms. It is a voltage r
 date: "2026-07-08"
 updated: "2026-12-23"
 readMinutes: 9
+price: "180,000 PLN / Poland, Positive Feedback, 2014 (then about $59,000)"
+priceUsd: 59000
 type: "Preamplifier"
 pros: ["Extremely low noise and distortion", "Beautifully made attenuator"]
 cons: ["No remote and no balance control", "The older model has more body, some say"]
 pull: "The volume control is a custom-built, eight-channel L-pad attenuator populated with 256 audio-grade nude resistors."
-sources: [{"label": "robert-koda.com", "url": "http://robert-koda.com/file/rk/k15_ex.pdf"}, {"label": "robert-koda.com", "url": "https://robert-koda.com/cn3/k15exspec.html"}, {"label": "robert-koda.com: bro k15", "url": "http://robert-koda.com/file/rk/bro_k15.pdf"}, {"label": "Hi-Fi+: robert koda k 15 ex line preamplifier", "url": "https://hifiplus.com/articles/robert-koda-k-15-ex-line-preamplifier/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-476&lang=en"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=1381"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=117731&sid=732b80290ca148d03a97c02dfcb7b172#p117731"}, {"label": "What's Best Forum: robert koda takumi k15 preamp", "url": "https://www.whatsbestforum.com/threads/robert-koda-takumi-k15-preamp.15009/page-2"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/114570-robert-koda-takumi-k-15-preamplifier/&postID=2150322#post2150322"}, {"label": "Audiogon: robert koda takumi r15 ex reference pre amp very low hours solid state", "url": "https://www.audiogon.com/listings/lis8ib21-robert-koda-takumi-r15-ex-reference-pre-amp-very-low-hours-solid-state"}, {"label": "review.u-audio.com.tw", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1556"}, {"label": "What Hi-Fi?: robert koda takumi k 15 ex preamp joins absolute sounds lavish audio range ten", "url": "https://www.whathifi.com/news/robert-koda-takumi-k-15-ex-preamp-joins-absolute-sounds-lavish-audio-range-ten"}]
-image: {"src": "../../assets/photos/fade-robert-koda-k-15-15.webp", "alt": "Source and Volume: two gold-ringed knobs carry the daily business of a later version of the K-15", "fit": "cover", "tone": "graphite", "credit": "whathifi.com"}
-thumb: {"src": "../../assets/photos/fade-robert-koda-k-15-15.webp", "alt": "Source and Volume: two gold-ringed knobs carry the daily business of a later version of the K-15", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Robert Koda: K-15 owner's guide (PDF)", "url": "http://robert-koda.com/file/rk/bro_k15.pdf"}, {"label": "Positive Feedback: Robert Koda Takumi K-15 (2014)", "url": "https://positive-feedback.com/Issue73/koda_takumi.htm"}, {"label": "High Fidelity (Poland): Robert Koda K-15", "url": "https://www.highfidelity.pl/@main-476&lang=en"}, {"label": "Mono and Stereo: Robert Koda K-15", "url": "https://www.monoandstereo.com/?p=1381"}, {"label": "Hi-Fi+: Robert Koda K-15 EX", "url": "https://hifiplus.com/articles/robert-koda-k-15-ex-line-preamplifier/"}, {"label": "What Hi-Fi?: K-15 EX joins Absolute Sounds Ten", "url": "https://www.whathifi.com/news/robert-koda-takumi-k-15-ex-preamp-joins-absolute-sounds-lavish-audio-range-ten"}, {"label": "What's Best Forum: Robert Koda Takumi K-15", "url": "https://www.whatsbestforum.com/threads/robert-koda-takumi-k15-preamp.15009/page-2"}, {"label": "Analog Forum (Germany): Robert Koda Takumi K-15", "url": "https://www.analog-forum.de/wbboard/index.php?thread/114570-robert-koda-takumi-k-15-preamplifier/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=117731"}]
+image: {"src": "../../assets/photos/fade-robert-koda-k-15-front.webp", "alt": "The original Robert Koda Takumi K-15 on a dark wooden rack, its champagne front carrying two gold-ringed knobs", "fit": "cover", "tone": "graphite", "credit": "Positive Feedback / Wojciech Pacuła"}
+thumb: {"src": "../../assets/photos/fade-robert-koda-k-15-front.webp", "alt": "The original Robert Koda Takumi K-15 on a dark wooden rack, its champagne front carrying two gold-ringed knobs", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
-Eight decibels is not much to show for 27 kilograms. It is a voltage ratio of roughly two and a half, and it is all the gain the Robert Koda K-15 will ever supply. Many modern sources can drive a power amplifier without help of that order, so a volume control and a selector would cover much of the job. In gain terms the K-15 sits close to a passive preamplifier, yet it draws mains power, holds an active stage and wraps both in several layers of metal. What is all of it for?
+Eight decibels is not much to show for 27 kilograms. It is a voltage ratio of roughly two and a half, and it is all the gain the Robert Koda K-15 will ever supply. Many modern sources can drive a power amplifier without help of that order, so a volume control and a selector would cover much of the job. In gain terms the K-15 sits close to a passive preamplifier, yet it draws mains power, holds an active stage and wraps both in several layers of metal. It also cost 180,000 złoty when it was reviewed in Poland in 2014, about $59,000 at the time. What is all of it for?
 
 Part of the answer lies in the circuit's stated purpose. Robert Koch, the designer, calls it ITC, for Inverted Transconductance Coupling: a proprietary arrangement of semiconductors intended to combine high power gain with very low distortion and strong immunity to power-supply noise. The operative word is power, as distinct from voltage. The stage exists to drive the load while adding little of its own, and little of the supply that feeds it. Koch's wider aim was to outperform tube preamplifiers without acquiring a solid-state colour, an ambition he describes as "dynamic simplicity". The K-15 is his company's third product. It succeeded the K-10 and served as the flagship line stage until the K-15 EX and EX SuperGround were placed above it.
 
 ## Entry One: Two in the Path
 
 The volume control is a custom-built, eight-channel L-pad attenuator populated with 256 audio-grade nude resistors. At any setting, only two of them per channel phase are in the signal path. The rest wait their turn. The contacts are solid silver.
+
+![The K-15 with its lid off: a long rack of gold-coloured resistors on orange boards behind the volume knob](../../assets/photos/fade-robert-koda-k-15-attenuator.webp)
+
+*The attenuator, all 256 resistors of it. Only two are in the path at any setting. Photo: Positive Feedback / Wojciech Pacuła.*
 
 The arithmetic matters. An L-pad consists of one series element and one shunt element, whereas a series-type stepped attenuator can string a longer chain of parts and joints between input and output. Here the count holds at two from the quietest position to the loudest. The cost is paid in inventory and switching hardware, which is why a control that uses so few resistors at once has to contain so many.
 
@@ -78,6 +84,10 @@ Anyone who reads the owner's guide, the official website and a professional revi
 
 Production revisions, rounding and test method could each account for some of this. A buyer considering a particular unit should ask which specification belongs to it, and size the shelf for the larger figures.
 
+![The rear panel of the K-15 with rows of XLR and RCA sockets, a gold maker's plate and cables connected](../../assets/photos/fade-robert-koda-k-15-back.webp)
+
+*Balanced and single-ended sockets for every input, with no conversion between them. Photo: Positive Feedback / Wojciech Pacuła.*
+
 One further question deserves to be put to the seller. Although the design is described as having no solid-state switches in the signal path, a forum contributor has queried the use of 74HC4052AP multiplexer chips in the input switching. That part is a solid-state analogue switch. Others replied that such devices are common in high-end audio and may not degrade the sound, which is a fair point but a different one. Where the chips sit, what they carry and which version contained them has not been established publicly. A schematic would settle it.
 
 The remaining conditions are domestic. Allow about twenty minutes of warm-up for the best sound, and two to three days powered on after a move or a long lay-off. The unit is not designed to be left on permanently. It should not stand directly on other components, nor have them placed on top of it, and a hot power amplifier makes an especially poor plinth. Mains voltage is selectable for 230V or 115V, with a 1A or 2A fuse respectively.
@@ -97,6 +107,10 @@ The family comparison is the most instructive. Next to the K-10, the K-15 is des
 One reviewer has cautioned that the EX cannot be inserted into any system in the expectation of magic. The same logic applies to the original, which needs balanced company and an amplifier that agrees with its gain.
 
 The later versions change the terms somewhat. The EX is reported to offer lower distortion and greater drive. The EX SuperGround adds circuitry designed to facilitate external grounding boxes, to which it is said to respond well. One owner of that version, using a Gryphon Mephisto Class A amplifier, called the pairing a "match made in heaven", citing nuance, clarity and authority. It is an encouraging report about the SuperGround, and should not be transferred wholesale to its predecessor.
+
+![The later Robert Koda K-15 EX with a white front, gold trim line and two white knobs](../../assets/photos/cut-robert-koda-k-15-ex.webp)
+
+*The later K-15 EX, which kept the two knobs and the refusal of a remote. Photo: Robert Koda.*
 
 Which leaves those eight decibels. Most of what the K-15 contains is there to prevent something: a third resistor, a stray field, a trace of the mains, a conversion between sockets. That is an odd thing to pay for, because its success can only be heard as the character of everything else in the chain. An owner may find that the preamplifier has little to say and that the source, the amplifier and the loudspeakers suddenly have a great deal. Whether that is welcome depends on what they have been keeping quiet about.
 

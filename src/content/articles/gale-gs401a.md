@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Gale GS401A"
 dek: "Chrome ends and a sealed box: a 1970s British loudspeaker that still draws loyalty."
-summary: "There is no port. No slot, flared tube or passive radiator offers the air inside a second way out, and the cabinet, packed tight with fibreglass, keeps to itself whatever the drivers send backwards."
+summary: "A sealed British loudspeaker of 1973, chrome-ended and styled by a yacht designer, at £180 a pair when new. What it does well in the bass, why it earned a name as an amplifier killer, and what has to be repaired on a pair today."
 date: "2026-08-27"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,000 / pair, 1974"
+price: "$1,000 / pair, US, 1974, an owner recalls"
 priceUsd: 1000
-type: "Floorstanding Speaker"
-pros: ["Solid, tight low frequencies", "Midrange likened to an electrostatic"]
-cons: ["A sealed box gives up efficiency", "Wants a powerful amplifier"]
+type: "Stand-mount Speaker"
+pros: ["Solid, tight low frequencies", "Midrange likened to an electrostatic", "A design that still looks modern after fifty years"]
+cons: ["Low sensitivity, so it needs power", "Foam surrounds perish and need replacing", "Glued chrome caps make repairs risky"]
 pull: "One listener was taken by solid, tight low frequencies along with full and accurate imagery."
-sources: [{"label": "AudioKarma: hifi system worth messing with", "url": "https://audiokarma.org/forums/threads/1974-hifi-system-worth-messing-with.879367/#post-12952167"}, {"label": "diyAudio: class d gale gs401a", "url": "https://www.diyaudio.com/community/threads/class-d-gale-gs401a.405556/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/mgattmch/posts?page=9"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=21c7e846819a5aae4dabd5449d915771&t=54872&pp=50"}, {"label": "World Radio History: magazine archive: Classic Hi Fi 1998 06 IDX 8", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Hi-Fi-News-UK/IDX/90s/Classic-Hi-Fi-1998-06-IDX-8.pdf"}, {"label": "ag-forum.herokuapp.com", "url": "https://ag-forum.herokuapp.com/discussions/gale-401-s/by_member?username=mgattmch"}]
-image: {"src": "../../assets/photos/fade-gale-gs401a-1.webp", "alt": "The closed back: black panel, chrome flanks, and a single rear plate carrying bass and treble controls, terminals and fuse holder.", "fit": "cover", "tone": "graphite", "credit": "2ndhandhifi.co.uk"}
-thumb: {"src": "../../assets/photos/fade-gale-gs401a-1.webp", "alt": "The closed back: black panel, chrome flanks, and a single rear plate carrying bass and treble controls, terminals and fuse holder.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three-way, sealed box"], ["Bass drivers", "Two 8 in"], ["Response", "55 Hz–20 kHz, ±3 dB"], ["Crossover", "475 Hz and 5 kHz"], ["Power handling", "60 W"], ["Dimensions", "605 × 330 × 270 mm"], ["Launch price", "£180 / pair, UK, April 1973"]]
+specSource: "Z Stereo, period review data"
+sources: [{"label": "AudioKarma: 1974 system with Gale speakers", "url": "https://audiokarma.org/forums/threads/1974-hifi-system-worth-messing-with.879367/"}, {"label": "diyAudio: Gale GS401A and class D amplifiers", "url": "https://www.diyaudio.com/community/threads/class-d-gale-gs401a.405556/"}, {"label": "The Art of Sound: Gale 401 thread", "url": "https://theartofsound.net/forum/printthread.php?t=54872&pp=50"}, {"label": "Classic Hi-Fi: Gale feature (June 1998)", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Hi-Fi-News-UK/IDX/90s/Classic-Hi-Fi-1998-06-IDX-8.pdf"}, {"label": "Audiogon: Gale 401 discussion", "url": "https://ag-forum.herokuapp.com/discussions/gale-401-s"}, {"label": "Z Stereo: Gale GS401A", "url": "https://zstereo.co.uk/2014/01/19/gale-gs401a/"}, {"label": "GS401 archive: versions and history", "url": "https://gale-electronics.github.io/GS401"}]
+image: {"src": "../../assets/photos/cut-gale-gs401a-stand.webp", "alt": "The Gale GS401A on its chrome tube stand, seen from behind: black back panel, small control plate and bright chrome ends", "fit": "contain", "tone": "studio", "credit": "2ndhandhifi.co.uk"}
+thumb: {"src": "../../assets/photos/cut-gale-gs401a-stand.webp", "alt": "The Gale GS401A on its chrome tube stand, seen from behind: black back panel, small control plate and bright chrome ends", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-There is no port. No slot, flared tube or passive radiator offers the air inside a second way out, and the cabinet, packed tight with fibreglass, keeps to itself whatever the drivers send backwards.
+There is no port. No slot, flared tube or passive radiator offers the air inside a second way out, and the cabinet, packed tight with fibreglass, keeps to itself whatever the drivers send backwards. The Gale GS401A cost £180 a pair in Britain in 1973, and it still calls to anyone who wants a loudspeaker to be looked at as well as heard, and who owns an amplifier with muscle.
 
 That quiet was designed, and it was built up in layers. An 18mm wall of a proprietary three-layer material resists the pressure within. An internal brace shortens the unsupported spans of that wall, and a separate enclosure shields the midrange driver from the heaving of the basses. The fibreglass, densely stuffed, absorbs much of what the rear of each woofer throws back into the dark.
 
@@ -42,13 +44,13 @@ Proportion carries much of the effect. A DIY researcher gives the dimensions as 
 
 Though often filed among floorstanders, the GS401A was designed as a stand-mounter. The optional stands raise it about 450mm, which is low by the habits of later compact monitors, but then this is a much bulkier thing. The stand works as a plinth in negative: thin tube under dense box, open air under closed volume. Put the cabinet straight on the carpet and it loses its stance, along with the height at which it was meant to address a seated listener.
 
-![On its chrome tubular stand, seen from behind: the side bars frame a black back interrupted only by a small terminal plate.](../../assets/photos/fade-gale-gs401a-2.webp)
+![The closed back: black panel, chrome ends and a single plate carrying the bass and treble controls, terminals and fuse](../../assets/photos/fade-gale-gs401a-back.webp)
 
-*On its chrome tubular stand, seen from behind: the side bars frame a black back interrupted only by a small terminal plate. Photo: 2ndhandhifi.co.uk.*
+*The closed back: black panel, chrome ends and a single plate carrying the bass and treble controls, terminals and fuse. Photo: 2ndhandhifi.co.uk.*
 
-The speaker was heard at the Olympia Hi-Fi show in 1973, and it was expensive. One owner paid $1,000 a pair in 1974, and the form goes some way to explaining why such a sum might be handed over: this is a loudspeaker that expects to be looked at. It has since acquired a cult following, and one enthusiast calls it arguably among the best-looking and best-sounding speakers of its era. Few designs of any decade are praised for both in the same breath.
+The speaker went on sale in April 1973 at £180 a pair, was heard at the Olympia Hi-Fi show that year, and was expensive. One American owner paid $1,000 a pair in 1974, and the form goes some way to explaining why such a sum might be handed over: this is a loudspeaker that expects to be looked at. It has since acquired a cult following, and one enthusiast calls it arguably among the best-looking and best-sounding speakers of its era. Few designs of any decade are praised for both in the same breath.
 
-Not everyone wants the shine. One contributor to the forums where these speakers are still argued over prefers the wood-finished version, and the preference is a reasonable one. Wood softens the outline and lets the cabinet sit among other things in a room. Chrome insists on its edges. Even so, it is in chrome that Bannenberg's drawing is easiest to read.
+Not everyone wants the shine. One contributor to the forums where these speakers are still argued over prefers a wood-finished version (Gale used the letter A for chrome ends, B for walnut ends and C for walnut all round), and the preference is a reasonable one. Wood softens the outline and lets the cabinet sit among other things in a room. Chrome insists on its edges. Even so, it is in chrome that Bannenberg's drawing is easiest to read.
 
 The shape has also gone on working as an idea. A DIY thread proposed a modern three-way called the Force 8, conceived as a homage in both looks and performance, and it cited the features worth carrying forward: the aspect ratio, the cabinet material, the internal brace and the stand mounting. It is a good critic's list. Proportion and structure appear on it side by side, and neither is treated as decoration.
 
@@ -74,7 +76,7 @@ Now the invoice. The GS401A has a reputation as an "amp killer", blamed on low s
 
 One owner's Marantz PM84 II cut out when played loud. That is a plain event, and it is easy to believe.
 
-The counter-testimony is just as plain. The Gale has been called a normal 4-ohm speaker, and one contributor says it is not particularly hard to drive, and that any modern amplifier of higher quality will manage without trouble. An owner, on the other hand, holds that it needs a powerful one. With no sensitivity figure or impedance plot to settle the argument, a buyer should try the intended amplifier at the intended volume before money changes hands. "Normal" at 4 ohms is still a heavier demand than an 8-ohm load makes, and differences in room size and listening level can separate two honest reports.
+The counter-testimony is just as plain. The Gale has been called a normal 4-ohm speaker, and one contributor says it is not particularly hard to drive, and that any modern amplifier of higher quality will manage without trouble. An owner, on the other hand, holds that it needs a powerful one. With no published sensitivity figure or impedance plot to settle the argument, a buyer should try the intended amplifier at the intended volume before money changes hands. "Normal" at 4 ohms is still a heavier demand than an 8-ohm load makes, and differences in room size and listening level can separate two honest reports.
 
 The partners that owners name are a mixed company. One ran the speakers from a Yamaha CR-1000 receiver, his original pairing, and thought it more than man enough. Another Yamaha, the CR-2040, did the job for an owner's brother-in-law. McIntosh power and preamplifiers turn up in one system, and a Michell Engineering GyroDec turntable has been put at the front of a Gale chain. For rock, the names praised as good matches are the Musical Fidelity A370, the Chord SPM800, the DPA 100S, the Michell Alecto and a modified Quad 405. One owner reports that a 300W amplifier drives the speakers admirably.
 
@@ -92,7 +94,7 @@ Here the styling presents its own account. The chrome end caps are glued. Removi
 
 Restraint applies to the circuit too. Fresh capacitors of the correct value return the crossover to what it was. Redesigning it is another matter, and one contributor warns that altering the network, or converting to active drive, could make things worse unless a competent technician does the work. The original chrome stands, meanwhile, are rare, especially in the United States. A buyer offered a pair complete with them should understand that the tubing is part of the find.
 
-![In monochrome: black front, pale flanks, chrome tube, a cable crossing the painted boards and a pendant lamp overhead.](../../assets/photos/fade-gale-gs401a-3.webp)
+![In monochrome: black front, pale flanks, chrome tube, a cable crossing the painted boards and a pendant lamp overhead.](../../assets/photos/fade-gale-gs401a-room.webp)
 
 *In monochrome: black front, pale flanks, chrome tube, a cable crossing the painted boards and a pendant lamp overhead. Photo: zstereo.co.uk.*
 

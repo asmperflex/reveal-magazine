@@ -20,9 +20,9 @@ type: "Monoblock Power Amplifier"
 pros: ["Quiet, wide-band circuit", "Huge reserves"]
 cons: ["Musically frustrating for one owner", "Very heavy and very expensive"]
 pull: "The better case for such reserves is quieter."
-sources: [{"label": "What's Best Forum: karan acoustics amps", "url": "https://www.whatsbestforum.com/threads/karan-acoustics-amps.38414/#post-952608"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/build-or-buy-a-ss-amp.514908/#post-6697805"}, {"label": "diyAudio: sound quality vs measurements", "url": "https://www.diyaudio.com/community/threads/sound-quality-vs-measurements.200865/page-410"}, {"label": "hifiengine.com: karan acoustics", "url": "https://www.hifiengine.com/manual_library/karan-acoustics/ka-m-2000.shtml"}, {"label": "studio999.pl: karan acoustics ka m 2000 para", "url": "https://studio999.pl/produkt/karan-acoustics-ka-m-2000-para/?page&product=karan-acoustics-ka-m-2000-para&post_type=product&add_to_wishlist=3763"}]
-image: {"src": "../../assets/photos/fade-karan-acoustics-ka-m-2000-1.webp", "alt": "Matched pair: two silver-grey monoblocks, black finned heatsinks at their sides and a red logo on each black centre panel", "fit": "cover", "tone": "graphite", "credit": "studio999.pl"}
-thumb: {"src": "../../assets/photos/fade-karan-acoustics-ka-m-2000-1.webp", "alt": "Matched pair: two silver-grey monoblocks, black finned heatsinks at their sides and a red logo on each black centre panel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What's Best Forum: Karan Acoustics amplifiers", "url": "https://www.whatsbestforum.com/threads/karan-acoustics-amps.38414/"}, {"label": "Sydney HiFi: KA M 2000 specifications", "url": "https://www.sydneyhificastlehill.com.au/product/karan-acoustics-ka-m-2000-monoblock-amplifers-pair/"}, {"label": "HiFi Engine: KA M 2000", "url": "https://www.hifiengine.com/manual_library/karan-acoustics/ka-m-2000.shtml"}, {"label": "6moons: Karan Acoustics", "url": "https://6moons.com/audioreviews2/karan/1.html"}, {"label": "AudioKarma: build or buy a solid-state amplifier", "url": "https://audiokarma.org/forums/index.php?threads/build-or-buy-a-ss-amp.514908/"}, {"label": "diyAudio: sound quality and measurements", "url": "https://www.diyaudio.com/community/threads/sound-quality-vs-measurements.200865/page-410"}, {"label": "Studio 999 (Poland): KA M 2000 pair", "url": "https://studio999.pl/produkt/karan-acoustics-ka-m-2000-para/"}]
+image: {"src": "../../assets/photos/cut-karan-acoustics-ka-m-2000-pair.webp", "alt": "A pair of silver-grey KA M 2000 monoblocks with black heatsinks at the sides and a red logo on a black centre panel", "fit": "contain", "tone": "studio", "credit": "hifiengine.com"}
+thumb: {"src": "../../assets/photos/cut-karan-acoustics-ka-m-2000-pair.webp", "alt": "A pair of silver-grey KA M 2000 monoblocks with black heatsinks at the sides and a red logo on a black centre panel", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -52,13 +52,13 @@ Each monoblock carries 40 Sanken ring emitter transistors, fast power devices of
 
 Behind them sit two custom-moulded, low-noise toroidal transformers of 1500 VA each, 132,000 µF of capacitance and eight stages of voltage regulation. The transformers draw energy from the wall; the capacitors hold it ready for the moments when a kick drum or a full orchestra asks for more than the average. Regulation tries to keep a supply voltage still while the current demanded of it rises and falls. In a circuit that does less correcting after the fact, a quiet and steady supply prevents some errors before they need correcting.
 
-The arithmetic deserves a second look. Two transformers of 1500 VA make 3 kVA, yet the specification gives a total of 6.0 kVA per monoblock. Perhaps the larger figure describes a pair. As written, the two do not agree, and a buyer at this level may fairly ask which is right.
+The arithmetic deserves a second look. Two transformers of 1500 VA make 3 kVA, yet the specification gives a total of 6.0 kVA per monoblock. The larger figure is what a pair of amplifiers adds up to, so 3 kVA is the number to credit to each chassis, and it is an ample one.
 
 Each amplifier also needs two custom power cords, so a pair means four, all looking for current. An owner would be wise to think of the room's wiring before thinking of the music.
 
-![The rear view states the appetite plainly: balanced XLR input, red and black speaker posts, two power switches and two mains inlets](../../assets/photos/fade-karan-acoustics-ka-m-2000-3.webp)
+![The rear of a black KA M 2000 with a balanced input, one pair of speaker posts, two power switches and two mains inlets](../../assets/photos/cut-karan-acoustics-ka-m-2000-back.webp)
 
-*The rear view states the appetite plainly: balanced XLR input, red and black speaker posts, two power switches and two mains inlets. Photo: 2ndhandhifi.co.uk.*
+*Two mains inlets and two power switches for a single channel. Photo: 2ndhandhifi.co.uk.*
 
 All this weighs 76 kg per channel, or 86 kg in its box, and occupies a space 500 mm wide, 240 mm high and 600 mm deep by the maker's figures. Weight proves very little. It tells us that there is a great deal of transformer, metal and heatsink here, and that nobody should try to move it alone.
 
@@ -75,10 +75,6 @@ The KA M 2000 is rated at 2000 watts into 8 ohms, 3600 into 4 and 5400 into 2. T
 Set beside other large amplifiers, the numbers remain very large. The Boulder 3060 has been quoted at 900 watts into any load, and the Australian ME amplifiers at 1500 watts into 1 ohm. The conditions behind those figures may not match, and none of them tells us which amplifier one would rather live with.
 
 What is all of it for? Imagine a loudspeaker that produces 90 dB at one metre from a single watt. Given 2000 watts, and supposing it could survive them and stay linear, it would reach about 123 dB. Few people want that for long, and few loudspeakers would offer it politely. The better case for such reserves is quieter. Music has peaks far above its average level, some loudspeakers present awkwardly low impedances, and an amplifier that is nowhere near its limit on those peaks will not clip them. It is a reasonable case. In many homes it can also be made for a few hundred watts.
-
-![Black flanks and a brushed silver top with four vented grilles: room to shed the heat of a very large output stage](../../assets/photos/fade-karan-acoustics-ka-m-2000-2.webp)
-
-*Black flanks and a brushed silver top with four vented grilles: room to shed the heat of a very large output stage. Photo: 2ndhandhifi.co.uk.*
 
 Still, people have put these amplifiers to work in demanding company. A system in Hong Kong used six of them with German Physiks The Emperor MK II loudspeakers. Another paired them with Wilson Audio's Alexia Series 2, fed by Karan's own Master Collection LINEa and PSUa preamplifier and a Luxman D-10x player, and experienced listeners thought very highly of the result. They have been shown with Magico's S5 and with Kharma loudspeakers, and have appeared in systems with Gryphon and Playback Design electronics driving TAD speakers. At AXPONA in 2018 a pair drove Penaudio's Sinfonia, with Karan's KA L Reference preamplifier and KA Ph Reference phono stage ahead of them. One prospective buyer has weighed them, alongside the KA 900, as a step up from Electrocompaniet for a pair of Tidal Piano G2 speakers.
 

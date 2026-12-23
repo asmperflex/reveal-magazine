@@ -10,23 +10,29 @@ tier: "high"
 category: "amplification"
 product: "Tsakiridis Devices Aeolos"
 dek: "A Greek EL34 integrated with triode mode, and a bias control that asks to be trusted only so far."
-summary: "Most integrated amplifiers are point-and-shoot cameras, content to make the decisions for you. The Tsakiridis Aeolos is the old manual body that hands over aperture, shutter and focus and waits, quite politely, to see what you will do with them."
+summary: "The Greek firm's entry-level valve integrated: four EL34s, 35 watts, and controls for triode mode, feedback and bias. About $2,395 in America in 2020. What those controls do, and which one to leave alone."
 date: "2026-08-28"
+price: "$2,395 / US, Zero Fidelity, 2020"
+priceUsd: 2395
 updated: "2026-12-23"
 readMinutes: 9
 type: "Integrated Amplifier"
-pros: ["Triode mode ample with Tannoy HPDs", "Preferred to a dearer Sugden by one listener"]
-cons: ["Bias control can be turned too far", "A harder load may sound smaller"]
+pros: ["Triode mode was ample with one owner's Tannoys", "Preferred to a dearer Sugden by one listener", "Feedback can be adjusted to suit the speaker"]
+cons: ["Bias control can be turned too far", "Settings sit under the valve cage", "One owner of sensitive speakers suffered hum"]
 pull: "It is an unusual thing to be given: a control, together with a frank request to leave part of its range alone."
-sources: [{"label": "Hi-Fi+: tsakiridis devices aeolos super plus integrated amplifier", "url": "https://hifiplus.com/articles/tsakiridis-devices-aeolos-super-plus-integrated-amplifier/"}, {"label": "Audiogon: amplifier less than 10 watts for phy speakers", "url": "https://forum.audiogon.com/discussions/amplifier-less-than-10-watts-for-phy-speakers/post?highlight=musical%2Baffairs&postid=673900#673900"}, {"label": "Audiogon: special deal on a true reference 13 000 two chassis tube preamp must see", "url": "https://www.audiogon.com/listings/lis9h39e-special-deal-on-a-true-reference-13-000-two-chassis-tube-preamp-must-see-pictures-fr-tube"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/129142-transrotor-leonardo-sme-3009-series-ii-improved-r-gr%C3%A4tke-modifikation-bronzelage/&postID=1629611#post1629611"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?52968-FS-Tsakiridis-Aeolos-Super-Plus-KT120-integrated-power-amplifier-with-remote&s=0c6d3170cb2da174f7ae5db808a2cfa4&p=885994&mode=threaded#post885994"}, {"label": "tsakiridis-devices.com: aeolos ultima", "url": "https://www.tsakiridis-devices.com/product/aeolos-ultima/#content"}, {"label": "salonav.com: tsakiridis devices high end bez pafosa", "url": "https://www.salonav.com/arch/2026/04/tsakiridis-devices-high-end-bez-pafosa.htm?ysclid=mon71yss38785643501"}]
-image: {"src": "../../assets/photos/fade-tsakiridis-devices-aeolos-1.webp", "alt": "Black face, blue ring: a large central volume knob, a select button and four line inputs, with a green display and the valves standing above", "fit": "cover", "tone": "graphite", "credit": "belhifi.com"}
-thumb: {"src": "../../assets/photos/fade-tsakiridis-devices-aeolos-1.webp", "alt": "Black face, blue ring: a large central volume knob, a select button and four line inputs, with a green display and the valves standing above", "fit": "cover", "tone": "graphite"}
+specs: [["Power", "35 W in pentode mode, about 20 W in triode"], ["Valves", "4 × EL34, 4 × 12AT7"], ["Input impedance", "50 kΩ"], ["Sensitivity", "350 mV"], ["Dimensions", "29 × 46 × 23 cm"], ["Weight", "20 kg"]]
+specSource: "Tsakiridis Devices, via Athens Pro Audio"
+sources: [{"label": "Hi-Fi+: Aeolos Super Plus review", "url": "https://hifiplus.com/articles/tsakiridis-devices-aeolos-super-plus-integrated-amplifier/"}, {"label": "Audiogon: amplifiers for PHY speakers", "url": "https://forum.audiogon.com/discussions/amplifier-less-than-10-watts-for-phy-speakers/post?postid=673900"}, {"label": "Analog Forum (Germany): owner's system", "url": "https://www.analog-forum.de/wbboard/index.php?thread/129142-transrotor-leonardo-sme-3009-series-ii-improved-r-gr%C3%A4tke-modifikation-bronzelage/"}, {"label": "The Art of Sound: used Aeolos Super Plus", "url": "https://theartofsound.net/forum/showthread.php?52968-FS-Tsakiridis-Aeolos-Super-Plus-KT120-integrated-power-amplifier-with-remote&p=885994"}, {"label": "Tsakiridis Devices: Aeolos Ultima product page", "url": "https://www.tsakiridis-devices.com/product/aeolos-ultima/"}, {"label": "Salon AV (Russia): Tsakiridis Devices profile", "url": "https://www.salonav.com/arch/2026/04/tsakiridis-devices-high-end-bez-pafosa.htm"}, {"label": "HiFiHub: Aeolos listing and Zero Fidelity review", "url": "https://hifihub.ai/products/tsakiridis-devices-aeolos"}, {"label": "Athens Pro Audio: Aeolos specifications", "url": "https://www.athensproaudio.gr/en/tsakiridis-devices-aeolos-black.html"}]
+image: {"src": "../../assets/photos/cut-tsakiridis-devices-aeolos-angle.webp", "alt": "The Aeolos with a silver front and transformer cover on a black chassis, its four large output valves and four smaller ones in the open", "fit": "contain", "tone": "studio", "credit": "salonav.com"}
+thumb: {"src": "../../assets/photos/cut-tsakiridis-devices-aeolos-angle.webp", "alt": "The Aeolos with a silver front and transformer cover on a black chassis, its four large output valves and four smaller ones in the open", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 Most integrated amplifiers are point-and-shoot cameras, content to make the decisions for you. The Tsakiridis Aeolos is the old manual body that hands over aperture, shutter and focus and waits, quite politely, to see what you will do with them.
 
 The three exposure controls, in this case, are a switch that runs the output valves as triodes or as pentodes, an adjustment for global feedback, and a bias setting that the owner is expected to look after. The last of these travels further than it ought to, past the recommended Class AB1 operating point and into pure Class A. The people who built it advise against taking it there, because the valves will pay for the privilege in shortened lives. It is an unusual thing to be given: a control, together with a frank request to leave part of its range alone.
+
+The price is moderate for a hand-built valve amplifier: $2,395 when it was reviewed in America in 2020, and about €1,850 from one Athens dealer. It suits somebody who enjoys adjusting things and owns loudspeakers that are easy to drive.
 
 ## The Kit Lens
 
@@ -52,9 +58,9 @@ The second control, global feedback, is subtler. Feedback takes a portion of the
 
 No setting is correct in the abstract. A loudspeaker that sounds thick in the bass may welcome more feedback; one that sounds dry and held back may be happier with less. The attraction is that the question can be put to the amplifier you already own, with records you know well, before any money goes on a different one.
 
-![A later version of the Aeolos, in silver, with a black slotted cover and a clear acrylic window through which the valves glow](../../assets/photos/fade-tsakiridis-devices-aeolos-2.webp)
+![The Aeolos in silver, with a black slotted cover and a clear acrylic window through which the valves glow](../../assets/photos/fade-tsakiridis-devices-aeolos-cage.webp)
 
-*A later version of the Aeolos, in silver, with a black slotted cover and a clear acrylic window through which the valves glow. Photo: belhifi.com.*
+*The Aeolos in silver, with a black slotted cover and a clear acrylic window through which the valves glow. Photo: belhifi.com.*
 
 Bias is the control with the warning attached. It sets the idle current flowing through the output valves when nothing much is being asked of them. In Class AB1, where the maker recommends the amplifier should live, the two halves of the push-pull pair share the work, and each rests for part of the cycle as the signal grows. Raise the idle current far enough and both stay conducting throughout, which is Class A.
 
@@ -68,13 +74,13 @@ A manual camera has its awkwardnesses: the dial that sits where the thumb does n
 
 So the controls that give the amplifier its character are tucked behind the thing that protects you from it, and an owner who imagines flicking between settings in the middle of an album should abandon the idea. These are adjustments to be made deliberately, with the maker's instructions or the dealer's help, and then lived with for some weeks. That is probably the better way to judge them in any case.
 
-The case itself is narrow but chunky, powder grey with a black crackle finish, a practical surface with something of the workshop about it. Narrow should not be read as small. One prospective buyer found that the Aeolos would not go into the space intended for it because of its depth. Dimensions for the base version are not published here, so ask before you clear a shelf; the Super Plus, at 28.5 by 40 by 20 centimetres and 12 kilograms, gives a rough sense of the family's proportions. Valves also need air above them, which makes a closed cabinet a poor home.
+The case itself is narrow but chunky, powder grey with a black crackle finish, a practical surface with something of the workshop about it. Narrow should not be read as small. One prospective buyer found that the Aeolos would not go into the space intended for it because of its depth. A dealer in Athens lists the base version at 29 centimetres wide, 46 deep and 23 high, with a weight of 20 kilograms, so measure the depth of the shelf first. Valves also need air above them, which makes a closed cabinet a poor home.
 
 Looks have divided people. The front panel drew criticism in some reviews, though at least one owner liked it, and Tsakiridis is reported to have flattened the design since. Photographs show both black and silver faces, and a buyer with firm views would do well to confirm which version and which panel is on offer. None of this changes the circuit. It does change what you look at every evening, and there is no shame in caring.
 
-![Silver panel and silver transformer cover on a black chassis, with four large output valves and four smaller ones in the open](../../assets/photos/fade-tsakiridis-devices-aeolos-3.webp)
+![Black face, blue ring: a large central volume knob, a select button and a green display above](../../assets/photos/fade-tsakiridis-devices-aeolos-front.webp)
 
-*Silver panel and silver transformer cover on a black chassis, with four large output valves and four smaller ones in the open. Photo: salonav.com.*
+*Black face, blue ring: the darker of the two front panels, with a green display above. Photo: belhifi.com.*
 
 ## What Other People Saw
 

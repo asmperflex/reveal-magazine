@@ -6,7 +6,7 @@ kind: "review"
 layout: "classic"
 ending: "checklist"
 next: "cards"
-tier: "high"
+tier: "ultra"
 category: "loudspeakers"
 product: "Kudos Audio Titan 808"
 dek: "A large British floorstander shown to work in a room that ought to have been too small."
@@ -14,14 +14,15 @@ summary: "A foot from a bay window, in a small room, is no place for a loudspeak
 date: "2026-07-03"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£28,500 / pair, 2023"
+price: "£30,000 / pair, UK dealer, 2026; £28,500 in 2023"
+priceUsd: 40000
 type: "Floorstanding Speaker"
 pros: ["Bass port acts against a known surface", "Two bass drivers work out of sight"]
-cons: ["A mild lift in the mid-bass", "Price has risen sharply"]
+cons: ["A mild lift in the mid-bass", "The price has risen by about 40 per cent since 2016"]
 pull: "More loudspeaker is only an advantage if the room can use it."
-sources: [{"label": "kudosaudio.com: kudos audio titan 808 wins stereo sound award", "url": "https://kudosaudio.com/kudos-audio-titan-808-wins-stereo-sound-award/"}, {"label": "kudosaudio.com: kudos audio open day at the audiobarn", "url": "https://kudosaudio.com/kudos-audio-open-day-at-the-audiobarn/"}, {"label": "kudosaudio.com", "url": "https://kudosaudio.com/4678-2/"}, {"label": "Hi-Fi+: kudos audio titan 808 floorstanding loudspeakers", "url": "https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/"}, {"label": "the-ear.net: most exakt titan", "url": "https://the-ear.net/news/most-exakt-titan/"}, {"label": "Hi-Fi+: new kudos audio flagship titan 808 loudspeaker with ground breaking linn exakt", "url": "https://hifiplus.com/articles/new-kudos-audio-flagship-titan-808-loudspeaker-with-ground-breaking-linn-exakt-technology-now-shipping/"}, {"label": "Audiogon: looking for a room friendly speaker with great bass kudos titan 808", "url": "https://forum.audiogon.com/discussions/looking-for-a-room-friendly-speaker-with-great-bass-kudos-titan-808?sort_order=desc"}, {"label": "What's Best Forum: looking for a room friendly speaker with great bass kudos titan 808 a hidden", "url": "https://www.whatsbestforum.com/threads/looking-for-a-room-friendly-speaker-with-great-bass-kudos-titan-808-a-hidden-gem-in-the-usa.42387/#post-1128938"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=93056&sid=6e8b2be5d5bf40c87694bc00ef44fd8b#p93056"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/kudos-titan-808.45178/#post-1618227"}, {"label": "lydogbilde.no: ny toppmodell fra kudos", "url": "https://www.lydogbilde.no/nyheter/hoyttalere/ny-toppmodell-fra-kudos/"}, {"label": "What Hi-Fi?: bristol show 2015 kudos unveils three speakers linn exakt support", "url": "https://www.whathifi.com/news/bristol-show-2015-kudos-unveils-three-speakers-linn-exakt-support"}]
-image: {"src": "../../assets/photos/fade-kudos-audio-titan-808-1.webp", "alt": "Grey baffle, timber flanks, a single dome above a single cone: the face offers few clues, so the inquiry has to go inside", "fit": "cover", "tone": "graphite", "credit": "Kudos Audio"}
-thumb: {"src": "../../assets/photos/fade-kudos-audio-titan-808-1.webp", "alt": "Grey baffle, timber flanks, a single dome above a single cone: the face offers few clues, so the inquiry has to go inside", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi+: Kudos Titan 808 review", "url": "https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/"}, {"label": "Hi-Fi+: Titan 808 now shipping (2016)", "url": "https://hifiplus.com/articles/new-kudos-audio-flagship-titan-808-loudspeaker-with-ground-breaking-linn-exakt-technology-now-shipping/"}, {"label": "The Ear: Most Exakt Titan", "url": "https://the-ear.net/news/most-exakt-titan/"}, {"label": "Kudos: Stereo Sound award", "url": "https://kudosaudio.com/kudos-audio-titan-808-wins-stereo-sound-award/"}, {"label": "Stone Audio: Titan 808 price and data", "url": "https://www.stoneaudio.co.uk/products/kudos-titan-808"}, {"label": "What's Best Forum: a room-friendly speaker with great bass", "url": "https://www.whatsbestforum.com/threads/looking-for-a-room-friendly-speaker-with-great-bass-kudos-titan-808-a-hidden-gem-in-the-usa.42387/"}, {"label": "Audiogon: a room-friendly speaker with great bass", "url": "https://forum.audiogon.com/discussions/looking-for-a-room-friendly-speaker-with-great-bass-kudos-titan-808"}, {"label": "Audio Science Review: Kudos Titan 808", "url": "https://www.audiosciencereview.com/forum/index.php?threads/kudos-titan-808.45178/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=93056"}]
+image: {"src": "../../assets/photos/cut-kudos-audio-titan-808-tineo.webp", "alt": "The upper cabinet of a Titan 808 with a grey baffle, dome tweeter, single cone and striped tineo wood sides, a grilled one behind it", "fit": "contain", "tone": "studio", "credit": "Kudos Audio"}
+thumb: {"src": "../../assets/photos/cut-kudos-audio-titan-808-tineo.webp", "alt": "The upper cabinet of a Titan 808 with a grey baffle, dome tweeter, single cone and striped tineo wood sides, a grilled one behind it", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -33,7 +34,7 @@ That result deserves suspicion before it earns applause. Here is a flagship floo
 
 Begin with the ear. Derek Gilligan, the designer, draws on experience of live sound, a respectable schooling that nonetheless invites a question, and one member of the Audio Science Review forum has asked it: does Kudos design only by listening? The quoted bandwidth of 20Hz to 30kHz is the manufacturer's average in-room response, given without a decibel tolerance, so a buyer cannot tell from it how level the journey is between those two points. Another forum member observed that the smaller Titan 606 appears to measure rather treble-heavy. That is a different loudspeaker and proves nothing about this one, but it will not calm a cautious buyer.
 
-The money is harder to argue with. When the 808 began shipping in January 2016, having been launched the previous year to succeed the Titan 88, the British price was £21,250 a pair. By the time of a 2023 review it was £28,500, or £30,000 in piano gloss: a rise of roughly a third before anyone pays for the shine.
+The money is harder to argue with. When the 808 began shipping in January 2016, having been launched the previous year to succeed the Titan 88, the British price was £21,250 a pair. By the time of a 2023 review it was £28,500, or £30,000 in piano gloss, and in 2026 a British dealer lists £30,000 with no mention of a lower price. That is a rise of about two-fifths in ten years.
 
 Even the physical particulars have moved. The 2016 listing gave 66kg and dimensions of 1115 by 275 by 370mm (height, width, depth), while the 2023 specification gives 75kg and 1168 by 348 by 404mm. Anyone with a tight alcove should measure the actual pair on offer. The tweeter has changed too, from the K2 at launch to the K3 in later specification, so listening impressions separated by several years may not describe identical loudspeakers.
 
@@ -63,21 +64,21 @@ The crossover is sparse: first-order low-pass filters on the bass and bass-mid d
 
 A sound mechanism still has to survive a carpet, a sofa and a chimney breast. The bay-window account is the most useful evidence that it does, and owners point the same way, with good results from a few inches to a foot off the rear wall and also from a couple of feet out. This is what the port plate and the compact isobaric loading would lead one to hope for, although a handful of rooms do not make a law.
 
-The history within the range adds something. One listener found the old 88's bass imprecise and short of texture in his room, and the 808 has been described as a level up from it. In the same comparison the Naim SL2 seemed a little light in the bass, although another listener, after auditioning the original 88, heard no massive difference in scale over the SL2 at home. A third moved to the 808 from Linn's Keltik running actively under Exakt, a substantial thing to give up, and says he would choose the Titan again, though not easily at today's prices. I give the second half of that sentence the same weight as the first.
+The history within the range adds something. One listener found the old 88's bass imprecise and short of texture in his room, and the 808 has been described as a level up from it. In the same comparison the Naim SL2 seemed a little light in the bass, although another listener, after auditioning the original 88, heard no massive difference in scale over the SL2 at home. A third moved to the 808 from Linn's Keltik running actively under Exakt, a substantial thing to give up, and says he would choose the Titan again, though not easily at today's prices. The second half of that sentence deserves the same weight as the first.
 
 Imaging needs more care than bass. Kudos does not recommend toe-in, yet a professional reviewer listening nearfield in a small room found that firing the speakers straight ahead left a hole in the centre of the image. A slight inward turn and a narrower spacing helped. The maker's advice is a starting position and no more. Width remains a plain obstacle: one owner warns that the cabinets may be too wide for some rooms, and another reports that his own room was too small for them. Room-friendly cannot mean friendly to every room.
 
 Floors and sources also have a vote. An owner with old, wobbly parquet found that Townshend Podiums, with Harmonix bases beneath them, tightened the bass and improved its contour and clarity, which suggests that the supplied plinth and spikes are not the last word on every surface. Another, on upgrading his streamer to Linn's Organik DAC, heard the tonal balance shift and had to reposition the speakers. Easy to place, evidently, is different from indifferent to placement.
 
-One owner also reports that his pair needed about nine months to settle fully, although they played at a high level well before then. I would not advise anyone to buy on the expectation of a rescue in the tenth month.
+One owner also reports that his pair needed about nine months to settle fully, although they played at a high level well before then. Nobody should buy on the expectation of a rescue in the tenth month.
 
-![The pair in black and white with a bright chrome line: handsome, broad-shouldered and in need of a tape measure before delivery day](../../assets/photos/fade-kudos-audio-titan-808-2.webp)
+![A pair of Titan 808s with black fronts and white gloss sides, each built as two stacked cabinets with a chrome plate between them](../../assets/photos/fade-kudos-audio-titan-808-white.webp)
 
-*The pair in black and white with a bright chrome line: handsome, broad-shouldered and in need of a tape measure before delivery day. Photo: the-ear.net.*
+*The pair in black and white. The bright line between the cabinets is where both ports breathe. Photo: the-ear.net.*
 
 ## Twenty-Four Watts
 
-The amplifier evidence is where my resistance began to weaken.
+The amplifier evidence is where the case for the speaker grows stronger.
 
 On paper the load looks civil: 91dB for one watt at one metre, 8 ohms nominal, with 25 to 300 watts recommended. One owner preferred a Lejonklou Tundra Stereo, rated at 24 watts and so a shade below that window, to a Linn Klimax Stereo of 100 watts, finding the smaller amplifier more open and, more surprisingly, better in its grip. Sensitivity makes this less mysterious than it sounds, since 24 watts into a 91dB speaker corresponds in simple arithmetic to about 105dB at one metre from each cabinet, before any real-world losses. Grip, meanwhile, depends on more than the number on the back panel.
 

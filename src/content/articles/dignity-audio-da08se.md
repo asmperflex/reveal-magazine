@@ -14,15 +14,15 @@ summary: "Lift a Dignity Audio DA08SE and the scales will tell you fifteen pound
 date: "2026-07-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$799"
+price: "$799 each / US, importer's figure, 2006"
 priceUsd: 799
 type: "Mono Tube Amplifier"
-pros: ["Natural body and presence in the midrange", "Plays loudly with efficient speakers"]
-cons: ["Transformer hum in early units", "Mains voltage cannot be converted by the user"]
+pros: ["Natural body and presence in the midrange", "Plays loudly with efficient speakers", "Can take a DAC or CD player directly, with no preamplifier"]
+cons: ["Transformer hum in early units", "The 300B must be gripped by its glass", "Mains voltage cannot be converted by the user"]
 pull: "With 95 dB speakers, one reviewer rarely took the volume control past ten o'clock."
-sources: [{"label": "Dagogo: dignity audio da08se 300b monoblocks amplifier review", "url": "https://www.dagogo.com/dignity-audio-da08se-300b-monoblocks-amplifier-review/"}, {"label": "Stereo Times: dignity audio da08se 300b mono tube amplifiers", "url": "https://stereotimes.com/post/dignity-audio-da08se-300b-mono-tube-amplifiers/#respond"}, {"label": "Enjoy the Music: monarchy audio se 100 delux mk2", "url": "https://www.enjoythemusic.com/magazine/equipment/1109/monarchy_audio_se_100_delux_mk2.htm"}, {"label": "review33.com: forum message", "url": "https://www.review33.com/avforum/forum_message.php?topic=99121218172143&page=&item=&post=40&sortby="}, {"label": "highfidelityreview.com: dignity audio da08se", "url": "https://www.highfidelityreview.com/dignity-audio-da08se.html"}]
-image: {"src": "../../assets/photos/fade-dignity-audio-da08se-1.webp", "alt": "Decorative illustration, not a photograph of the DA08SE. The question it keeps company with is one of proportion: how much should go to what is heard, and how much to what is touched?", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-dignity-audio-da08se-1.webp", "alt": "Decorative illustration, not a photograph of the DA08SE. The question it keeps company with is one of proportion: how much should go to what is heard, and how much to what is touched?", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: DA08SE review (August 2006)", "url": "https://www.dagogo.com/dignity-audio-da08se-300b-monoblocks-amplifier-review/"}, {"label": "Stereo Times: DA08SE review (May 2006)", "url": "https://stereotimes.com/post/dignity-audio-da08se-300b-mono-tube-amplifiers/"}, {"label": "High Fidelity Review: DA08SE review (February 2008)", "url": "https://www.highfidelityreview.com/dignity-audio-da08se.html"}, {"label": "Review33 (Hong Kong): 300B discussion", "url": "https://www.review33.com/avforum/forum_message.php?topic=99121218172143&page=&item=&post=40&sortby="}]
+image: {"src": "../../assets/photos/cut-dignity-audio-da08se-open.webp", "alt": "The Dignity Audio DA08SE with its cover off: a narrow chassis with a silver front, one 300B, one small driver valve and the transformers behind them", "fit": "contain", "tone": "studio", "credit": "High Fidelity Review"}
+thumb: {"src": "../../assets/photos/cut-dignity-audio-da08se-open.webp", "alt": "The Dignity Audio DA08SE with its cover off: a narrow chassis with a silver front, one 300B, one small driver valve and the transformers behind them", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -43,6 +43,10 @@ The power transformer and filter choke use Z11 silicon steel laminates, a sensib
 One may disagree with such an allocation. It is difficult to call it careless.
 
 <!-- cut -->
+
+![Two narrow Dignity Audio DA08SE amplifiers with brushed fronts, one covered and one open to show its 300B](../../assets/photos/fade-dignity-audio-da08se-pair.webp)
+
+*One chassis for each channel: the left one covered, the right one open to show the 300B and its driver. Photo: High Fidelity Review.*
 
 ## What the Hand Finds
 
@@ -78,7 +82,7 @@ The wall outlet is the third. The amplifier is sensitive to impurities on the AC
 
 The fourth economy is a box one need not buy. With an input sensitivity of 200 millivolts, an input impedance of 100 kilohms and a volume control on board, each monoblock can take its signal straight from a CD player or DAC. A Monarchy M24 tube DAC connected in this way gave gratifying results. Another reviewer preferred to add a Parasound P/LD-2000 line stage for its source switching and its ability to drive current, though the direct connection satisfied there too. The inconvenience is that two monoblocks mean two volume controls, to be set by hand and kept in step. For a system with one source, that may be a fair exchange for a preamplifier's price and another set of cables.
 
-Price ought to be the simplest part of the story, and it is the least tidy. The amplifier appeared around 2006. A figure of $490 each was printed and then corrected by the importer to a suggested retail of $799, with $499 the dealer's cost. Elsewhere it was given as $800 per monoblock, and elsewhere again as $1,600 a pair at retail with a promotional price of $990. By 2013 a figure of roughly HKD 9,000 per unit was being quoted in Hong Kong, in a discussion where an Air Tight 300B was also raised as an alternative.
+Price ought to be the simplest part of the story, and it is the least tidy. The amplifier appeared around 2006. In August 2006 Dagogo printed $490 each, which the importer then corrected to a suggested retail of $799, explaining that the first figure had been the dealer's cost. Stereo Times gave $800 per monoblock that May. In February 2008 High Fidelity Review listed $1,600 a pair at retail and a short-term special of $990. By 2013 a figure of roughly HKD 9,000 per unit was being quoted in Hong Kong, in a discussion where an Air Tight 300B was also raised as an alternative.
 
 Set side by side, the American numbers fall into two camps, one near $500 a channel and the other near $800, and the gap is large enough to change the judgement. At the lower figure, the plastic nuts are easy to forgive. At full retail they are harder, and the DIYHIFISUPPLY Lady Day 300B, offered at the same $799, stood as a serious rival.
 

@@ -14,15 +14,15 @@ summary: "Before it asks for loudspeakers, the Sugden A21SE Signature asks for a
 date: "2026-06-30"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,250–4,750"
+price: "£4,198 / UK dealer, 2026; $3,250–4,750 / US"
 priceUsd: 3250
 type: "Integrated Amplifier"
 pros: ["Free of listening fatigue", "No frills"]
 cons: ["Needs a long warm-up", "Limited power for difficult speakers"]
 pull: "One reviewer praised it as free of listening fatigue and devoid of frills."
-sources: [{"label": "sugdenaudio.com", "url": "https://www.sugdenaudio.com/_files/ugd/1ba66a_130a31a93b324442a280042ba37bdbbd.pdf"}, {"label": "sugdenaudio.com: a21se integrated amplifier", "url": "https://www.sugdenaudio.com/a21se-integrated-amplifier"}, {"label": "tonepublications.com: sugden a21se signature edition", "url": "http://www.tonepublications.com/review/sugden-a21se-signature-edition/"}, {"label": "Audiogon: sugden audio products a21se signature integrated amplifier solid state", "url": "https://www.audiogon.com/listings/lisbji97-sugden-audio-products-a21se-signature-integrated-amplifier-solid-state"}, {"label": "Audiogon: low powered integrated recommendation", "url": "https://forum.audiogon.com/discussions/low-powered-integrated-recommendation"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/sugden-a21se.17846/page-2"}, {"label": "Naim Audio Community: nova harbeth 40 p3 bloated swollen mushy", "url": "https://community.naimaudio.com/t/nova-harbeth-40-p3-bloated-swollen-mushy/18040/115"}, {"label": "sugden.fr: SUGDEN a21 series", "url": "http://www.sugden.fr/SUGDEN_a21_series.htm"}, {"label": "TMR Audio: sugden audio a21se signature integrated amplifier 3", "url": "https://tmraudio.com/products/sugden-audio-a21se-signature-integrated-amplifier-3"}]
-image: {"src": "../../assets/photos/fade-sugden-a21se-signature-1.webp", "alt": "The violet front panel beneath a vented black top cover, with two large black knobs for volume and line selection", "fit": "cover", "tone": "graphite", "credit": "dougbradyhifi.com"}
-thumb: {"src": "../../assets/photos/fade-sugden-a21se-signature-1.webp", "alt": "The violet front panel beneath a vented black top cover, with two large black knobs for volume and line selection", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Sugden: A21SE manual (PDF)", "url": "https://www.sugdenaudio.com/_files/ugd/1ba66a_130a31a93b324442a280042ba37bdbbd.pdf"}, {"label": "Sugden: A21SE integrated amplifier", "url": "https://www.sugdenaudio.com/a21se-integrated-amplifier"}, {"label": "TONEAudio: Sugden A21SE Signature Edition", "url": "https://www.tonepublications.com/review/sugden-a21se-signature-edition/"}, {"label": "Stone Audio: A21SE Signature price and data", "url": "https://www.stoneaudio.co.uk/products/sugden-a21se-signature-integrated-amplifier"}, {"label": "ON-mag (France): A21SE Signature test", "url": "https://www.on-mag.fr/index.php/topaudio/tests-auditions/16719-test-amplificateur-sugden-a21-se-signature-la-delicieuse-musicalite-de-la-pure-class-a"}, {"label": "Audiogon: low-powered integrated recommendation", "url": "https://forum.audiogon.com/discussions/low-powered-integrated-recommendation"}, {"label": "Audio Science Review: Sugden A21SE", "url": "https://www.audiosciencereview.com/forum/index.php?threads/sugden-a21se.17846/page-2"}, {"label": "Naim Audio Community: Harbeth with Nova", "url": "https://community.naimaudio.com/t/nova-harbeth-40-p3-bloated-swollen-mushy/18040/115"}, {"label": "Sugden France: A21 series", "url": "http://www.sugden.fr/SUGDEN_a21_series.htm"}]
+image: {"src": "../../assets/photos/fade-sugden-a21se-signature-front.webp", "alt": "The violet front of an A21SE Signature under a vented black cover, with two large black knobs for volume and line selection", "fit": "cover", "tone": "graphite", "credit": "dougbradyhifi.com"}
+thumb: {"src": "../../assets/photos/fade-sugden-a21se-signature-front.webp", "alt": "The violet front of an A21SE Signature under a vented black cover, with two large black knobs for volume and line selection", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -38,7 +38,7 @@ Class A is an old and simple bargain. The output devices conduct through the who
 
 The SE Signature revises that inheritance in three specific places. The power supply is 50 per cent larger than the A21's. Output is higher. The preamplifier stage has been reworked, with the stated aim of greater clarity without added brightness. The larger supply is meant to give firmer control over a wider range of loudspeakers; the new front end should keep small differences of level intact when the volume is low, which is where many domestic evenings are actually spent.
 
-The object itself is hand-built in Britain and compact: 115mm high, 430mm wide and 360mm deep, with a packed weight of 15kg. The violet fascia carries two large knobs, a small power lamp, a central button and very little else. Behind are five line-level inputs, switched by relays, one variable pre-out, one fixed tape output and gold-plated multi-way posts for the loudspeakers. The volume control is motorised. Pricing has moved with time and market, from roughly $3,250 to $4,750.
+The object itself is hand-built in Britain and compact: 115mm high, 430mm wide and 360mm deep, with a packed weight of 15kg. The violet fascia carries two large knobs, a small power lamp, a central button and very little else. Behind are five line-level inputs, switched by relays, one variable pre-out, one fixed tape output and gold-plated multi-way posts for the loudspeakers. The volume control is motorised. Pricing has moved with time and market, from roughly $3,250 to $4,750 in the United States; a British dealer lists £4,198 in 2026.
 
 On paper the circuit is wide open: 12Hz to 141kHz within 1dB, with a quoted bandwidth of 6Hz to 280kHz and a signal-to-noise ratio better than 90dB. The upper figure lies far beyond anything a human ear can register, so there is no support here for the idea that the treble has been rounded off to flatter. If owners hear softness, the explanation must be sought in subtler places, including the loudspeaker on the end of the cable.
 
@@ -56,9 +56,9 @@ Comparisons with other makers fill in the outline. Set against a Naim Nait XS2, 
 
 That last preference is worth pausing over. A third of the power, and a valve circuit, won the argument for at least one pair of ears; the person who wants glow may still want glass envelopes to supply it. The Sugden's case rests on something cooler than its casework: quickness, clear outlines, and enough body in the tone to keep the detail from turning thin. One reviewer praised it as free of listening fatigue and devoid of frills. That is a more useful compliment than "warm", since a presentation can be easy to live with for hours without being dim.
 
-![The rear panel: five pairs of RCA inputs, tape and pre-amp outputs, four gold loudspeaker posts and the mains inlet](../../assets/photos/fade-sugden-a21se-signature-2.webp)
+![The rear panel with five pairs of line inputs, tape and pre outputs, four gold loudspeaker posts and the mains inlet](../../assets/photos/cut-sugden-a21se-signature-back.webp)
 
-*The rear panel: five pairs of RCA inputs, tape and pre-amp outputs, four gold loudspeaker posts and the mains inlet. Photo: theaudiobeatnik.com.*
+*Five line inputs, tape and pre outputs, one pair of loudspeaker terminals per channel. Photo: theaudiobeatnik.com.*
 
 ## What Thirty Watts Will Hold
 
@@ -84,9 +84,9 @@ The second concerns gain. Just 110mV at the input, into 50 kilohms, is enough fo
 
 The third is a tolerance for doing without. The remote adjusts the volume and, as one owner noted, will neither switch the amplifier on nor change its source. There are no balanced inputs, no tone controls and no phono stage. A record player needs its own preamplifier, and one owner uses a valve-based Tavish Design Classic in that role, which restores a little glass to the chain for anyone who misses it.
 
-![Inside the chassis: finned silver heatsinks along the sides, a black toroidal transformer at the centre and green circuit boards](../../assets/photos/fade-sugden-a21se-signature-3.webp)
+![The amplifier from above with its lid off: finned heatsinks down both sides, a large toroidal transformer and green circuit boards](../../assets/photos/fade-sugden-a21se-signature-inside.webp)
 
-*Inside the chassis: finned silver heatsinks along the sides, a black toroidal transformer at the centre and green circuit boards. Photo: avworld.co.nz.*
+*Where the heat goes: fins down both flanks, the transformer between them. Photo: avworld.co.nz.*
 
 Not every ownership story is a contented one. One Cornwall IV owner reported a buzz in one channel. Another was left with a unit standing unused after, by that owner's account, the manufacturer showed little interest in repairing it. These are individual histories and establish no rate of failure, but a buyer would do well to ask a dealer how service is handled before money changes hands. Efficient loudspeakers also deserve a trial at home, since they will reveal any noise a system has to offer.
 

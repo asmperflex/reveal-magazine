@@ -9,18 +9,20 @@ next: "index"
 tier: "high"
 category: "amplification"
 product: "EAR Yoshino M-100A"
-dek: "A solid-state monoblock from a valve designer, at its best before the fifth watt."
+dek: "A single-ended transistor monoblock from a valve designer, at its best before the fifth watt."
 summary: "The gain control was the busiest part of the system. Stereophile's reviewer, working in 2001 with a pair of Ear Yoshino M-100A monoblocks, eased it up until the music had some size, then drew it back before the edges began to fray."
 date: "2026-07-13"
 updated: "2026-12-23"
 readMinutes: 8
+price: "$35,000 / pair, US, Stereophile, 2002"
+priceUsd: 35000
 type: "Monoblock Power Amplifier"
 pros: ["Very clear at low power", "Quiet once well installed"]
-cons: ["Lean and underpowered in one system", "Needs watching with hard loads"]
+cons: ["Clipped below 10 W on the matching tap", "Lean and underpowered in one system", "Runs extremely hot"]
 pull: "Some listeners will accept such vigilance as the cost of hearing so clearly."
-sources: [{"label": "Stereophile: earyoshino m100a monoblock power amplifier page 4", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-page-4"}, {"label": "Stereophile: earyoshino m100a monoblock power amplifier page 3", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-page-3"}, {"label": "Stereophile: solid state power amp reviews 0", "url": "https://www.stereophile.com/category/solid-state-power-amp-reviews-0?page=14#main-content"}, {"label": "diyAudio: power follower", "url": "https://www.diyaudio.com/community/threads/power-follower.51902/"}]
-image: {"src": "../../assets/photos/fade-ear-yoshino-m-100a-1.webp", "alt": "A later version from the wider Ear Yoshino range, not the M-100A reviewed in 2001.", "fit": "cover", "tone": "graphite", "credit": "earyoshino.com"}
-thumb: {"src": "../../assets/photos/fade-ear-yoshino-m-100a-1.webp", "alt": "A later version from the wider Ear Yoshino range, not the M-100A reviewed in 2001.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: EAR/Yoshino M100A review", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier"}, {"label": "Stereophile: M100A review, the design", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-page-2"}, {"label": "Stereophile: M100A review, page 3", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-page-3"}, {"label": "Stereophile: M100A review, page 4", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-page-4"}, {"label": "Stereophile: M100A measurements", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-measurements"}, {"label": "Stereophile: M100A specifications and price", "url": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier-specifications"}, {"label": "diyAudio: power followers", "url": "https://www.diyaudio.com/community/threads/power-follower.51902/"}]
+image: {"src": "../../assets/photos/cut-ear-yoshino-m-100a-pair.webp", "alt": "A pair of EAR Yoshino M100A monoblocks: tall silver towers with an oval recess holding two yellow meters and a gold volume knob", "fit": "contain", "tone": "studio", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-ear-yoshino-m-100a-pair.webp", "alt": "A pair of EAR Yoshino M100A monoblocks: tall silver towers with an oval recess holding two yellow meters and a gold volume knob", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -30,7 +32,7 @@ The amplifiers were specified at 100W.
 
 ## The Missing Ninety-Five
 
-The M-100A had been shown at CES 2001 and reached Stereophile's pages that same year: a high-end solid-state monoblock designed by Tim de Paravicini, equipped with meters and with separate speaker taps for 8 and 4 ohms. The manufacturer's figure for maximum power was an ordinary sort of number to print, the kind a buyer reads once, files away and assumes will look after itself.
+The M-100A had been shown at CES 2001 and was in the reviewer's room by that summer: a solid-state monoblock designed by Tim de Paravicini at $35,000 a pair, nearly 23 inches tall and 154 pounds in weight, with two old-fashioned meters in an art deco face and separate speaker taps for 4, 8 and 16 ohms. The manufacturer's figure for maximum power was an ordinary sort of number to print, the kind a buyer reads once, files away and assumes will look after itself.
 
 In use it did no such thing. The distance between 100W and 5W is 13 decibels; between 100W and the habitual 2.5W it is 16. Those are not margins that can be put down to a cautious listener or a fastidious ear. The remaining gap, from 2.5W up to 5W, is a mere 3dB, and that is the one that governs daily life with such an amplifier. Orchestral and well-recorded acoustic music can easily throw peaks 10dB or more above its average level. Allow for a peak of that size beneath a 5W ceiling and the average must sit at half a watt.
 
@@ -38,7 +40,7 @@ There was, at first, an obvious suspect. The first production pair had endured e
 
 Changes elsewhere in the system offered no such reprieve. The amplifiers sounded lean and underpowered regardless of power cord or electrical configuration. High-end practice in those years, as now, held that a disappointing component might be rescued by what fed it, and the reviewer went looking for rescue with some diligence. The wall supply was rearranged, the cords were changed, the speaker connections were reconsidered. The noise came down. The leanness stayed.
 
-One of those connections bears directly on available power. The loudspeakers were JMlab Utopias, whose 6-ohm nominal impedance falls between the M-100A's two taps, and intuition might send an owner to the 4-ohm pair in search of more drive. The result there was weaker bass and seemingly less power. The manual directed the Utopias to the 8-ohm taps, and the manual was right. Following it recovered what the wrong tap had given away, though it did not turn 5W into 50.
+One of those connections bears directly on available power. The loudspeakers were JMlab Utopias, whose 6-ohm nominal impedance falls between two of the M-100A's taps, and intuition might send an owner to the 4-ohm pair in search of more drive. The result there was weaker bass and seemingly less power. The manual directed the Utopias to the 8-ohm taps, and the manual was right. Following it recovered what the wrong tap had given away, though it did not turn 5W into 50.
 
 <!-- cut -->
 
@@ -48,7 +50,9 @@ The most revealing comparison was an unexpected one for a solid-state design. Th
 
 Readers of the period would have caught the implication. Atkinson's measurements were where a reviewer's impressions met the test bench, and a product that troubled him there was one whose appeal could not be read from its figures in any straightforward way. To liken a transistor amplifier to such a tube design was to place it among components prized for what they revealed at modest levels, whatever the numbers on the box suggested.
 
-It is tempting to look inside for the reason. That phrase, "another single-ended," implies that the reviewer counted the EAR among single-ended designs, and the M100A's name has also surfaced in an online discussion of power-follower circuits. Either clue could be made to account for an eloquent first watt and an early ceiling. Neither is a schematic. Anyone considering a used pair should ask for a service manual and the input sensitivity before buying, because the circuit and the gain are undocumented here and both affect how the amplifier can be repaired and what should drive it.
+The circuit explains a good deal. The M-100A is a single-ended Class A design using power MOSFETs, a configuration rare among transistor amplifiers, and it couples them to the loudspeaker through an output transformer, a part de Paravicini was famous for designing. Its devices never switch off, so the first watts are handled in the straightest part of their range. The costs are heat, which was fierce enough to make the casework painful to touch, and efficiency.
+
+Atkinson's bench then supplied the number that the volume control had been hinting at. On the 8-ohm tap into 8 ohms the amplifier clipped at less than 10W. It reached its 100W only when the load was half the value of the tap, 4 ohms on the 8-ohm terminals, and once driven into clipping it broke into ultrasonic oscillation. Below that point its intermodulation distortion was vanishingly low. Anyone considering a used pair should therefore plan on connecting the loudspeaker to a tap twice its impedance, and check that a technician who knows the design is within reach.
 
 What the resemblance does supply is a guide to expectations. A buyer who sees "solid-state" and "100W" together will imagine a certain kind of ease: large loudspeakers driven without a second thought, the volume set by mood. The Cary parallel points to a different bargain, familiar to followers of low-powered tube amplifiers, in which the loudspeaker is chosen to protect the first few watts. The M-100A asked for that arrangement without announcing it. Its owner would have had to discover from the gain control what a tube enthusiast would have known from the brochure.
 

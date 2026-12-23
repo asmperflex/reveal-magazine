@@ -10,25 +10,27 @@ tier: "high"
 category: "amplification"
 product: "Lexicon MC-12"
 dek: "A flagship processor from around 2002 that keeps its clock in a shielded room of its own."
-summary: "One owner of a Lexicon MC-12 listens to music with the front panel dark. When the LCD is lit, he reports, a slight noise finds its way into the audio signal, and he advises others to switch it off too."
+summary: "Lexicon's $8,995 surround processor of 2002 was built to turn five channels into seven, and films are where it shines. What owners say about stereo, what it cannot do without HDMI, and two checks to make on a used one."
 date: "2026-08-26"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$8,995 / list"
+price: "$8,995 / US list, 2002"
 priceUsd: 8995
 type: "AV Processor"
-pros: ["Carefully shielded clock circuit", "Smooth to owners coming from the MC-1"]
-cons: ["Slight noise reported in one system", "Some found rivals better value for sound"]
+pros: ["Logic 7 fills a seven-channel room convincingly", "Room correction tackles bass resonances", "Smooth to owners coming from the MC-1"]
+cons: ["No HDMI, TrueHD or DTS-HD", "Stereo rated below dedicated converters by several owners", "Slight noise from the display in one system"]
 pull: "Deep in the MC-12 is an isolated module, enclosed in shielding, that holds a voltage-controlled oscillator."
-sources: [{"label": "lexicon.com: prod 15 634472767450230406 Lexicon MC 12HD V200 00 RN", "url": "http://www.lexicon.com/downloads/products/prod_15_634472767450230406_Lexicon_MC-12HD_V200_00_RN.pdf"}, {"label": "Secrets of Home Theater and High Fidelity: lexicon mc 12b processor 4 2003", "url": "https://hometheaterhifi.com/volume_10_2/lexicon-mc-12b-processor-4-2003.html"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/magazine/viewpoint/0807/aachapter94.htm"}, {"label": "Secrets of Home Theater and High Fidelity: lexicon mc 12 auto room correction 1 2004", "url": "https://hometheaterhifi.com/volume_11_1/lexicon-mc-12-auto-room-correction-1-2004.html"}, {"label": "Audiogon: lexicon mc 12 anyone with hands on experience", "url": "https://forum.audiogon.com/discussions/lexicon-mc-12-anyone-with-hands-on-experience"}, {"label": "diyAudio: lexicon pre users please enter", "url": "https://www.diyaudio.com/community/threads/lexicon-pre-users-please-enter.335681/#post-5781709"}, {"label": "Audiogon: lexicon mc 12 digital home theater processor as is analog input issue 15323", "url": "https://www.audiogon.com/listings/lis9727c-lexicon-mc-12-digital-home-theater-processor-as-is-analog-input-issue-15323-processors"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/upmixing-where-are-we-at-have-people-compared-upmixers.30253/page-28#post-2453955"}, {"label": "archive.org: lexicon mc 12 djvu.txt", "url": "http://archive.org/stream/lexicon_lexicon_mc-12/lexicon_mc-12_djvu.txt"}, {"label": "soundandvision.com: lexicon mc 12 surround sound processor page 2", "url": "https://www.soundandvision.com/content/lexicon-mc-12-surround-sound-processor-page-2?qt-related_posts=0"}]
-image: {"src": "../../assets/photos/fade-lexicon-mc-12-12.webp", "alt": "The silver faceplate, black display reading DVD1 and 5.1 L7 FILM, with the large central knob keeping its own counsel.", "fit": "cover", "tone": "graphite", "credit": "soundandvision.com"}
-thumb: {"src": "../../assets/photos/fade-lexicon-mc-12-12.webp", "alt": "The silver faceplate, black display reading DVD1 and 5.1 L7 FILM, with the large central knob keeping its own counsel.", "fit": "cover", "tone": "graphite"}
+specs: [["Channels", "7.1, four 32-bit SHARC processors"], ["Converters", "24-bit/192 kHz, two per main channel"], ["Response", "10 Hz–40 kHz, −0.75 dB"], ["Distortion", "0.003 per cent claimed, 0.008 per cent measured"], ["Input impedance", "100 kΩ"], ["Weight", "45 lb"]]
+specSource: "Lexicon and Secrets of Home Theater and High Fidelity"
+sources: [{"label": "Lexicon: MC-12HD release notes (PDF)", "url": "http://www.lexicon.com/downloads/products/prod_15_634472767450230406_Lexicon_MC-12HD_V200_00_RN.pdf"}, {"label": "Secrets of Home Theater and High Fidelity: MC-12B review (2003)", "url": "https://hometheaterhifi.com/volume_10_2/lexicon-mc-12b-processor-4-2003.html"}, {"label": "Enjoy the Music: Lexicon processor feature", "url": "https://www.enjoythemusic.com/magazine/viewpoint/0807/aachapter94.htm"}, {"label": "Secrets of Home Theater and High Fidelity: MC-12 room correction (2004)", "url": "https://hometheaterhifi.com/volume_11_1/lexicon-mc-12-auto-room-correction-1-2004.html"}, {"label": "Audiogon: hands-on experience with the MC-12", "url": "https://forum.audiogon.com/discussions/lexicon-mc-12-anyone-with-hands-on-experience"}, {"label": "diyAudio: Lexicon preamplifier users", "url": "https://www.diyaudio.com/community/threads/lexicon-pre-users-please-enter.335681/"}, {"label": "Audiogon: used MC-12 listing", "url": "https://www.audiogon.com/listings/lis9727c-lexicon-mc-12-digital-home-theater-processor-as-is-analog-input-issue-15323-processors"}, {"label": "Audio Science Review: comparing upmixers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/upmixing-where-are-we-at-have-people-compared-upmixers.30253/page-28"}, {"label": "Internet Archive: Lexicon MC-12 manual", "url": "http://archive.org/stream/lexicon_lexicon_mc-12/lexicon_mc-12_djvu.txt"}, {"label": "Sound & Vision: Lexicon MC-12 review", "url": "https://www.soundandvision.com/content/lexicon-mc-12-surround-sound-processor-page-2"}]
+image: {"src": "../../assets/photos/cut-lexicon-mc-12-mc-12.webp", "alt": "The Lexicon MC-12 from the front: silver faceplate, blue display reading DVD1 and L7 Film, a large knob and three banks of buttons", "fit": "contain", "tone": "studio", "credit": "soundandvision.com"}
+thumb: {"src": "../../assets/photos/cut-lexicon-mc-12-mc-12.webp", "alt": "The Lexicon MC-12 from the front: silver faceplate, blue display reading DVD1 and L7 Film, a large knob and three banks of buttons", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
 One owner of a Lexicon MC-12 listens to music with the front panel dark. When the LCD is lit, he reports, a slight noise finds its way into the audio signal, and he advises others to switch it off too.
 
-This is a curious thing to hear about a processor that keeps its clock in solitary confinement. Deep in the MC-12 is an isolated module, enclosed in shielding, that holds a voltage-controlled oscillator. A permeable-core inductor and a varactor diode tune it, the diode's capacitance shifting with the voltage applied. The oscillator belongs to a phase-locked loop, which compares it with a reference and nudges it back whenever it strays. From this come the master clocks. A great deal of busy digital circuitry works nearby and would, given half a chance, make itself felt. The shielding is there to deny it that chance.
+The machine cost $8,995 when it was new, around 2002, and was meant for people building a serious home cinema. This is a curious thing to hear about a processor that keeps its clock in solitary confinement. Deep in the MC-12 is an isolated module, enclosed in shielding, that holds a voltage-controlled oscillator. A permeable-core inductor and a varactor diode tune it, the diode's capacitance shifting with the voltage applied. The oscillator belongs to a phase-locked loop, which compares it with a reference and nudges it back whenever it strays. From this come the master clocks. A great deal of busy digital circuitry works nearby and would, given half a chance, make itself felt. The shielding is there to deny it that chance.
 
 Nobody, it seems, thought to do the same for the display.
 
@@ -81,6 +83,10 @@ For a buyer the practical course is clear enough. If films and multichannel mate
 ## Left Behind at the Slot
 
 Inside are three expansion slots, provided so that future processing could be added. It was a considerate thought. The future, when it arrived, wanted HDMI. The original MC-12 has no HDMI input and cannot decode Dolby TrueHD or DTS-HD Master Audio. Lexicon announced an updated MC-12HD, but had no plans to bring original units up to HDMI status.
+
+![The later Lexicon MC-12HD, almost identical in silver but with an HDMI logo beneath the display](../../assets/photos/cut-lexicon-mc-12-mc-12hd.webp)
+
+*The later MC-12HD. The HDMI logo under the display is the way to tell it from the original. Photo: studio-22.com.*
 
 There remains a serviceable back door. A good Blu-ray player can do the decoding and deliver its output to the Lexicon's 5.1 inputs. The cost is two channels, a particular pity in a room arranged with care for seven.
 

@@ -10,21 +10,27 @@ tier: "high"
 category: "amplification"
 product: "Audio Experience Symphonies Plus"
 dek: "A valve preamplifier wired largely by hand, with one circuit board and one part owners like to replace."
-summary: "There is a printed circuit board in the kettle. There is one in the television, and another in the remote control that went missing beneath the sofa last winter."
+summary: "A hand-wired valve line stage from Hong Kong, made to order in the 2000s and much modified since. The plain Symphonies listed at $995 in 2004. What owners changed, what they heard, and what to ask about a used one."
 date: "2026-08-23"
+price: "$995 / plain Symphonies, TNT-Audio, 2004"
+priceUsd: 995
 updated: "2026-12-23"
 readMinutes: 9
 type: "Tube Preamplifier"
-pros: ["Musically and emotionally satisfying, one owner says", "Responds well to valve changes"]
-cons: ["Stock coupling capacitor seen as a weak point", "Faint hiss reported after burn-in"]
+pros: ["Musically and emotionally satisfying, one owner says", "Simple wiring that is easy to repair", "Responds well to valve changes"]
+cons: ["Stock coupling capacitor seen as a weak point", "Faint hiss reported after burn-in", "No remote on the base model"]
 pull: "One called it an outstanding, superb product made for music lovers, and found it satisfying both musically and emotionally."
-sources: [{"label": "Hifisentralen (Norway): audio experience symphonies plus", "url": "https://www.hifisentralen.no/forumet/threads/audio-experience-symphonies-plus.16598/#post-1522012"}, {"label": "AudioKarma: ys audio experience v2", "url": "https://audiokarma.org/forums/threads/ys-audio-experience-v2.1076555/"}, {"label": "Audiogon: anybody own audio experience symphonies", "url": "https://forum.audiogon.com/discussions/anybody-own-audio-experience-symphonies/post?postid=1035932"}, {"label": "Audiogon: tube ys audio experience symphonies plus se tube line preamlifier 2013 09 25", "url": "https://www.audiogon.com/listings/tube-ys-audio-experience-symphonies-plus-se-tube-line-preamlifier-2013-09-25-preamplifiers-hong-kong"}, {"label": "ys-audio.com", "url": "https://ys-audio.com/symplussign.htm"}, {"label": "ag-forum.herokuapp.com: anybody own audio experience symphonies", "url": "https://ag-forum.herokuapp.com/discussions/anybody-own-audio-experience-symphonies/post?postid=1035927#1035927"}]
-image: {"src": "../../assets/photos/fade-audio-experience-symphonies-plus-1.webp", "alt": "The Symphonies Plus in silver, with its gold badge, three knobs for volume, balance and input selection, and a vented cover to let the valves breathe.", "fit": "cover", "tone": "graphite", "credit": "njuskalo.hr"}
-thumb: {"src": "../../assets/photos/fade-audio-experience-symphonies-plus-1.webp", "alt": "The Symphonies Plus in silver, with its gold badge, three knobs for volume, balance and input selection, and a vented cover to let the valves breathe.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Valve line stage, point-to-point wiring"], ["Valves", "12AX7 signal valves, 6X4 rectifier"], ["Controls", "Volume, balance, input"], ["Made", "Hong Kong, 2000s, to order"], ["Burn-in", "100 hours, per the manual"]]
+specSource: "YS Audio and TNT-Audio"
+sources: [{"label": "Hifisentralen (Norway): Symphonies Plus thread", "url": "https://www.hifisentralen.no/forumet/threads/audio-experience-symphonies-plus.16598/"}, {"label": "AudioKarma: Audio Experience V2", "url": "https://audiokarma.org/forums/threads/ys-audio-experience-v2.1076555/"}, {"label": "Audiogon: Audio Experience Symphonies owners", "url": "https://forum.audiogon.com/discussions/anybody-own-audio-experience-symphonies/post?postid=1035932"}, {"label": "Audiogon: Symphonies Plus-SE listing (2013)", "url": "https://www.audiogon.com/listings/tube-ys-audio-experience-symphonies-plus-se-tube-line-preamlifier-2013-09-25-preamplifiers-hong-kong"}, {"label": "YS Audio: Symphonies Plus Signature", "url": "https://ys-audio.com/symplussign.htm"}, {"label": "TNT-Audio: Audio Experience Symphonies review (2004)", "url": "https://www.tnt-audio.com/ampli/audio_experience_e.html"}]
+image: {"src": "../../assets/photos/fade-audio-experience-symphonies-plus-front.webp", "alt": "The Symphonies Plus from the front: a slim silver panel with a gold badge and three knobs", "fit": "cover", "tone": "graphite", "credit": "njuskalo.hr"}
+thumb: {"src": "../../assets/photos/fade-audio-experience-symphonies-plus-front.webp", "alt": "The Symphonies Plus from the front: a slim silver panel with a gold badge and three knobs", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
 There is a printed circuit board in the kettle. There is one in the television, and another in the remote control that went missing beneath the sofa last winter. It is flat, cheap to repeat and obedient to machines, and nobody remarks on it. In the Audio Experience Symphonies Plus it appears exactly once.
+
+The Plus is a bargain hunter's preamplifier, for someone who can solder or knows a person who can. TNT-Audio gave the plain Symphonies a list price of $995 in 2004; we could not confirm what the Plus itself cost.
 
 That single appearance is in the power supply, and the rest of the chassis shows how little company it has. This is a valve line stage of the plainest sort. 12AX7s handle the signal, while a 6X4 rectifier serves the supply from a position inside the case, where nobody can admire it or change it without first opening the lid. Everywhere beyond that one board the wiring runs from point to point, component to terminal and terminal to component, in the old manner that asks for a person with a soldering iron and some patience. There are not many parts to look at. Those who have looked describe the construction as solid and very simple, two adjectives that seldom sell anything and are, for that reason, rather reassuring when they turn up together.
 
@@ -52,9 +58,9 @@ The SE added a solid-state regulator for the high-voltage B+ supply, Sonicap or 
 
 Getting one home was its own small adventure. Reports of delivery run from three days to somewhere between four and five weeks, a spread wide enough to accommodate both delight and a certain amount of pacing about. Warranty support from overseas was the more serious consideration. A fault in a preamplifier bought across town is an errand. The same fault in one bought across an ocean is a correspondence, followed by a parcel.
 
-![Brushed silver, a centre mounting hole and the Audio Experience badge in orange: the front panel keeps its ornament to a minimum.](../../assets/photos/fade-audio-experience-symphonies-plus-2.webp)
+![The Symphonies Plus from above, with a slotted black cover that lets the valves breathe](../../assets/photos/fade-audio-experience-symphonies-plus-angle.webp)
 
-*Brushed silver, a centre mounting hole and the Audio Experience badge in orange: the front panel keeps its ornament to a minimum. Photo: njuskalo.hr.*
+*The Symphonies Plus from above, with a slotted black cover that lets the valves breathe. Photo: njuskalo.hr.*
 
 ## What Owners Did Next
 
@@ -71,6 +77,8 @@ The Plus-SE answers the modifiers from the factory side. Its solid-state regulat
 Before any of this comes the manual's request for 100 hours of burn-in. That is a little over four days if left running continuously, or about seven weeks of evenings at two hours apiece. The sensible course is to complete it before reaching for the iron, if only to know what one is trying to change.
 
 ## Who Should Leave It Alone
+
+The most detailed magazine test concerns the plain Symphonies, reviewed by TNT-Audio in July 2004. Its reviewer did not recommend that model as it came from the factory, and thought it much better once parts had been changed, which supports what the owners of the Plus say.
 
 The word owners keep returning to is "kupp", a bargain, and the sense is of something that competes well above what was paid for it. One called it an outstanding, superb product made for music lovers, and found it satisfying both musically and emotionally. More useful is the remark that it could have stayed permanently in a main system that was awaiting EAR products, and could stand in for an EAR 864 without an obvious penalty in noise. That names the thing being replaced and the respect in which the deputy held up.
 

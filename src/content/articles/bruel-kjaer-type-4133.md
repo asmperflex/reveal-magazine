@@ -14,13 +14,15 @@ summary: "Between the back electrode of the Brüel & Kjær Type 4133 and its str
 date: "2026-08-08"
 updated: "2026-12-23"
 readMinutes: 8
+priceUsd: 180
+price: "about $180 / each, used, a private seller's asking price"
 type: "Measurement Microphone"
 pros: ["Flat to 40 kHz within 2 dB", "Stable reference with written procedures"]
 cons: ["Noise and low output limit very quiet work", "Polarisation supply needed"]
 pull: "Open-circuit sensitivity at 1000 Hz is 12.5 mV/Pa, or −38 dB re 1 V/Pa."
-sources: [{"label": "bksv.com", "url": "https://www.bksv.com/media/doc/Bp1697.pdf"}, {"label": "bksv.com: TechnicalReview1963 1", "url": "https://www.bksv.com/media/doc/TechnicalReview1963-1.pdf"}, {"label": "bksv.com", "url": "https://www.bksv.com/media/doc/Bu0190.pdf"}, {"label": "apps.dtic.mil", "url": "https://apps.dtic.mil/sti/pdfs/ADA148695.pdf"}, {"label": "referencelaboratoriet.dk: reflab orientering 28", "url": "https://referencelaboratoriet.dk/wp-content/uploads/2010/07/reflab_orientering_28.pdf"}]
-image: {"src": "../../assets/photos/fade-bruel-kjaer-type-4133-1.webp", "alt": "From the wider Brüel & Kjær range, not the Type 4133.", "fit": "cover", "tone": "graphite", "credit": "Bruel & Kjaer"}
-thumb: {"src": "../../assets/photos/fade-bruel-kjaer-type-4133-1.webp", "alt": "From the wider Brüel & Kjær range, not the Type 4133.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "bksv.com", "url": "https://www.bksv.com/media/doc/Bp1697.pdf"}, {"label": "bksv.com: TechnicalReview1963 1", "url": "https://www.bksv.com/media/doc/TechnicalReview1963-1.pdf"}, {"label": "bksv.com", "url": "https://www.bksv.com/media/doc/Bu0190.pdf"}, {"label": "apps.dtic.mil", "url": "https://apps.dtic.mil/sti/pdfs/ADA148695.pdf"}, {"label": "referencelaboratoriet.dk: reflab orientering 28", "url": "https://referencelaboratoriet.dk/wp-content/uploads/2010/07/reflab_orientering_28.pdf"}, {"label": "GroupDIY: two B&K 4133 capsules for sale", "url": "https://groupdiy.com/threads/2-pcs-b-k-4133-capsules-for-sale.63240/"}]
+image: {"src": "../../assets/photos/cut-bruel-kjaer-type-4133-1.webp", "alt": "A Brüel & Kjær Type 4133 cartridge in its wooden case, with the maker's calibration chart for serial number 489177 in the lid", "fit": "contain", "tone": "studio", "credit": "reverb.com"}
+thumb: {"src": "../../assets/photos/cut-bruel-kjaer-type-4133-1.webp", "alt": "A Brüel & Kjær Type 4133 cartridge in its wooden case, with the maker's calibration chart for serial number 489177 in the lid", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -86,7 +88,7 @@ For room equalisation and loudspeaker system measurement, the cartridge has been
 
 For reciprocity calibration, the protection grid comes off and Adaptor Ring UA 0825 goes on, so that the cartridge can be fitted to the couplers of System Type 9699 or Apparatus Type 5998. In the Hydrophone Calibrator Type 4229, used with coupler UA 0548 and dummy hydrophone DO 0077, the 4133 is one of the specified monitor microphones, listed beside the Types 4134, 4189 and 4190. For the owner of an older cartridge this has practical value: there are still written procedures in which it has a place.
 
-None of this establishes the condition of any individual specimen. The stability figures describe expectation under stated temperatures. They do not record a dropped capsule, a touched diaphragm or a decade in a desiccator. An old cartridge should be calibrated before it is believed.
+None of this establishes the condition of any individual specimen. The stability figures describe expectation under stated temperatures. They do not record a dropped capsule, a touched diaphragm or a decade in a desiccator. An old cartridge should be calibrated before it is believed. One private seller asked 1,200 Danish kroner, about $180, for each of a pair that had been calibrated in 2012; without the certificate the same object is a paperweight with a good pedigree.
 
 ## Asked the Wrong Question
 

@@ -10,22 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Lansche Audio No. 7.2"
 dek: "A plasma tweeter with almost no mass, and the problem of finding a woofer to keep up."
-summary: "The tweeter is the least of this loudspeaker's problems. It has no voice coil, no magnet gap, no membrane to resonate and no suspension to misbehave."
+summary: "A German floorstander whose tweeter is a glowing arc of ionised air. €65,000 a pair. The hard part is making paper and aluminium cones keep up with it. What amplifier and room it needs, and which published figures disagree."
 date: "2026-08-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€65,000 / pair, 2026"
+price: "€65,000 / pair, Europe, 2026"
+priceUsd: 70000
 type: "Floorstanding Speaker"
-pros: ["Ionised air in place of a moving dome", "Construction rarely disputed"]
-cons: ["Costly, with long waits for delivery", "Needs a generous room"]
+pros: ["Ionised air in place of a moving dome", "One pair of midrange cones covers most of the voice", "Construction rarely disputed"]
+cons: ["Impedance falls to 3 ohms", "Needs a generous room, 35 square metres by one dealer's advice", "Long waits for delivery"]
 pull: "A conventional tweeter persuades a solid object to move and hopes the air will follow."
-sources: [{"label": "What's Best Forum: capital audio fest 2022", "url": "https://www.whatsbestforum.com/threads/capital-audio-fest-2022.35426/#post-821832"}, {"label": "Audiogon: naim nap 300dr with power supply power amps", "url": "https://www.audiogon.com/listings/lisbeade-naim-nap-300dr-with-power-supply-power-amps"}, {"label": "Audiogon: pass labs xs preamplifier solid state", "url": "https://www.audiogon.com/listings/lisbb952-pass-labs-xs-preamplifier-solid-state"}, {"label": "hifiverse.io", "url": "https://www.hifiverse.io/en/components/loudspeakers/floorstanding/no-7-2"}, {"label": "topaudio.co.kr", "url": "http://www.topaudio.co.kr/shop/shopdetail.html?GfDT=bmV%2f&branduid=1154426&cur_code=001001&mcode=001&sort=order&type=X&xcode=001"}]
-image: {"src": "../../assets/photos/fade-lansche-audio-no-7-2-1.webp", "alt": "A pair of No. 7.2 floorstanders, with glossy dark ebony-look sides and black front baffles, on black stands", "fit": "cover", "tone": "graphite", "credit": "studio-22.com"}
-thumb: {"src": "../../assets/photos/fade-lansche-audio-no-7-2-1.webp", "alt": "A pair of No. 7.2 floorstanders, with glossy dark ebony-look sides and black front baffles, on black stands", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three-way, bass-reflex floorstander"], ["Drivers", "Two 11 in woofers, two 6 in midrange, plasma tweeter"], ["Crossover", "250 Hz and 2.5 kHz"], ["Response", "23 Hz–150 kHz"], ["Sensitivity", "92 dB (other sources 87–89 dB)"], ["Impedance", "4 ohms, 3 ohms minimum"], ["Weight", "150 kg each"]]
+specSource: "Extreme Hi-Fi, dealer data sheet"
+sources: [{"label": "What's Best Forum: Capital Audiofest 2022", "url": "https://www.whatsbestforum.com/threads/capital-audio-fest-2022.35426/"}, {"label": "Hifiverse: Lansche No. 7.2", "url": "https://www.hifiverse.io/en/components/loudspeakers/floorstanding/no-7-2"}, {"label": "Top Audio (Korea): Lansche No. 7.2", "url": "http://www.topaudio.co.kr/shop/shopdetail.html?GfDT=bmV%2f&branduid=1154426&cur_code=001001&mcode=001&sort=order&type=X&xcode=001"}, {"label": "Extreme Hi-Fi: Lansche No. 7.2 data", "url": "https://www.extremehifi.com/product/lansche-no72-26W8-ni"}, {"label": "Lansche Audio: company site", "url": "https://www.lansche-audio.com/"}]
+image: {"src": "../../assets/photos/cut-lansche-audio-no-7-2-tower.webp", "alt": "One No. 7.2 in black gloss: two woofers at the ends of the baffle, two midrange cones inside them and the plasma tweeter in the centre", "fit": "contain", "tone": "studio", "credit": "lansche-audio.com"}
+thumb: {"src": "../../assets/photos/cut-lansche-audio-no-7-2-tower.webp", "alt": "One No. 7.2 in black gloss: two woofers at the ends of the baffle, two midrange cones inside them and the plasma tweeter in the centre", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-The tweeter is the least of this loudspeaker's problems. It has no voice coil, no magnet gap, no membrane to resonate and no suspension to misbehave. The difficulty lies with everything that works below 2.5 kHz: two papyrus midrange cones, two aluminium woofers and a large cabinet, all of which have mass, momentum and opinions of their own, and all of which must somehow keep company with a small electrical flame.
+The tweeter is the least of this loudspeaker's problems. It has no voice coil, no magnet gap, no membrane to resonate and no suspension to misbehave. The difficulty lies with everything that works below 2.5 kHz: two papyrus midrange cones, two aluminium woofers and a large cabinet, all of which have mass, momentum and opinions of their own, and all of which must somehow keep company with a small electrical flame. At €65,000 a pair it is a speaker for the listener who has tried the best domes and still hears them.
 
 That flame is visible. It glows blue-violet while the speaker operates, and it is the one part of the No. 7.2 that a visitor is likely to watch, although nothing there can be seen to move. The cones at least have the decency to stir when a bass drum is struck. The glow merely sits between them, looking decorative, while answering for everything from the upper partials of a violin to a frequency some seven times beyond the customary limit of human hearing.
 
@@ -59,9 +62,9 @@ At the bottom, two aluminium woofers take over in a bass-reflex enclosure. The N
 
 The port helps the system reach a quoted 23 Hz. It also means that placement near walls will matter, since a reflex speaker of this size is unlikely to take kindly to being pushed into a corner.
 
-![A later version of the No. 7.2 in black high gloss on chrome feet, its grey grille showing two woofers, two midrange drivers and the central tweeter](../../assets/photos/fade-lansche-audio-no-7-2-2.webp)
+![A pair of No. 7.2 towers with dark ebony sides and black baffles, on black outrigger feet in a white room](../../assets/photos/fade-lansche-audio-no-7-2-pair.webp)
 
-*A later version of the No. 7.2 in black high gloss on chrome feet, its grey grille showing two woofers, two midrange drivers and the central tweeter. Photo: lansche-audio.com.*
+*The pair in dark ebony. The tweeter is the small opening in the middle of each baffle. Photo: studio-22.com.*
 
 ## Several Loudspeakers of the Same Name
 

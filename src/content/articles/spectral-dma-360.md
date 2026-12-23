@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Spectral DMA-360"
 dek: "A very fast American monoblock that comes with firm views on the cable you use."
-summary: "Start at the preamplifier, which should be a Spectral. Signal leaves its output, travels down an MIT interconnect and meets 10 kΩ at the amplifier's balanced input."
+summary: "The Spectral DMA-360 is a 300-watt monoblock of very wide bandwidth, $17,990 a pair in 2009. It must be used with a Spectral preamplifier and MIT cables to keep its warranty. It suits listeners who want speed and precise placement and will accept the maker's terms."
 date: "2026-07-27"
 updated: "2026-12-23"
 readMinutes: 9
@@ -20,15 +20,15 @@ type: "Monoblock Power Amplifier"
 pros: ["Very low distortion by its dynamic test", "Wide-band and quick"]
 cons: ["Restricts the choice of cable", "A Pass amplifier sounded warmer"]
 pull: "The dynamic test uses a cluster of eight tones and returns 0.01% at 8 Ω and 0.015% at 4 Ω."
-sources: [{"label": "spectralaudio.com: tas theperfectrealization", "url": "http://www.spectralaudio.com/tas_the%20perfect%20realization.pdf"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/spectral.53540/?mode=hybrid"}, {"label": "What's Best Forum: spectral amps warranty question", "url": "https://www.whatsbestforum.com/threads/spectral-amps-warranty-question.4017/#post-66177"}, {"label": "Audiogon: where would you measure temp", "url": "https://forum.audiogon.com/discussions/where-would-you-measure-temp/"}, {"label": "Audiogon: spectral dma 360 monoblocks in boxes ny nj ct trades ok solid state", "url": "https://www.audiogon.com/listings/lis8f2h2-spectral-dma-360-monoblocks-in-boxes-ny-nj-ct-trades-ok-solid-state"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleList.html?page=1&total=8&sc_section_code=&sc_sub_section_code=&sc_serial_code=&sc_area=A&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=Spectral&box_idxno=&sc_multi_code=&sc_is_image=&sc_is_movie=&sc_order_by=E&view_type=sm"}, {"label": "skyfiaudio.com: spectral dma 360 solid state monoblock pair", "url": "https://skyfiaudio.com/products/spectral-dma-360-solid-state-monoblock-pair"}]
-image: {"src": "../../assets/photos/fade-spectral-dma-360-1.webp", "alt": "One chassis, one channel: a silver front rail, a black faceplate, three indicator lights and finned heatsinking above.", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
-thumb: {"src": "../../assets/photos/fade-spectral-dma-360-1.webp", "alt": "One chassis, one channel: a silver front rail, a black faceplate, three indicator lights and finned heatsinking above.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Spectral: The Absolute Sound's DMA-360 review (PDF)", "url": "http://www.spectralaudio.com/tas_the%20perfect%20realization.pdf"}, {"label": "Hifisentralen (Norway): Spectral", "url": "https://www.hifisentralen.no/forumet/threads/spectral.53540/?mode=hybrid"}, {"label": "What's Best Forum: Spectral warranty", "url": "https://www.whatsbestforum.com/threads/spectral-amps-warranty-question.4017/"}, {"label": "Audiogon: amplifier temperature", "url": "https://forum.audiogon.com/discussions/where-would-you-measure-temp/"}, {"label": "Audiogon: DMA-360, listing", "url": "https://www.audiogon.com/listings/lis8f2h2-spectral-dma-360-monoblocks-in-boxes-ny-nj-ct-trades-ok-solid-state"}, {"label": "Audio HT (Korea): Spectral reports", "url": "https://www.audioht.co.kr/news/articleList.html?page=1&total=8&sc_section_code=&sc_sub_section_code=&sc_serial_code=&sc_area=A&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=Spectral&box_idxno=&sc_multi_code=&sc_is_image=&sc_is_movie=&sc_order_by=E&view_type=sm"}, {"label": "SkyFi Audio: DMA-360 pair", "url": "https://skyfiaudio.com/products/spectral-dma-360-solid-state-monoblock-pair"}]
+image: {"src": "../../assets/photos/fade-spectral-dma-360-front.webp", "alt": "One chassis, one channel: a silver front rail, a black faceplate, three indicator lights and finned heatsinking above.", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
+thumb: {"src": "../../assets/photos/fade-spectral-dma-360-front.webp", "alt": "One chassis, one channel: a silver front rail, a black faceplate, three indicator lights and finned heatsinking above.", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
 Start at the preamplifier, which should be a Spectral. Signal leaves its output, travels down an MIT interconnect and meets 10 kΩ at the amplifier's balanced input. It passes into a shielded double-cascode of matched J-FET pairs, then on to radio-frequency bipolar transistors, also in cascode. Eight VMOS-FET amplifiers take over from there. Then out through the binding posts, and into a terminated loudspeaker cable.
 
-That is the circuit as the DMA-360 requires it to be understood, and a good part of it lies outside the box for which the customer pays. Other manufacturers leave those parts to taste, budget and whatever happens to be in the cupboard. Spectral, through its operating and warranty terms, specifies them all the way to the loudspeaker.
+That is the circuit as the DMA-360 requires it to be understood, and a good part of it lies outside the box for which the customer pays. Other manufacturers leave those parts to taste, budget and whatever happens to be in the cupboard. Spectral, through its operating and warranty terms, specifies them all the way to the loudspeaker. The price was $17,990 a pair in 2009, before the obligatory companions, so the buyer has to want a whole system and not merely an amplifier.
 
 The DMA-360 was the company's first limited-production monaural amplifier, positioned as the most powerful of its high-speed designs. The original was reviewed in 2009 at $17,990 per pair. A Series 2 followed, by way of updates made without announcement. Both carry the same proposition: the amplifier is very fast, and the speed has terms attached.
 
@@ -72,9 +72,9 @@ The case measures 20 in wide, 7.23 in high and 19.6 in deep in both series. The 
 
 Because the changes arrived without fanfare, anyone considering a used pair should establish which series is on offer, and that both chassis belong to it.
 
-![A pair in silver and black, side handles and small display windows forward, photographed against a dealer's backdrop.](../../assets/photos/fade-spectral-dma-360-2.webp)
+![A pair in silver and black, side handles and small display windows forward](../../assets/photos/fade-spectral-dma-360-pair.webp)
 
-*A pair in silver and black, side handles and small display windows forward, photographed against a dealer's backdrop. Photo: wenwaudio.nl.*
+*A pair in silver and black, side handles and small display windows forward. Photo: wenwaudio.nl.*
 
 ## The Conditions
 
@@ -112,7 +112,7 @@ Within Spectral's own range, one owner judges the DMA-360 monoblocks superior to
 
 Other models complicate matters. One poster suggests the later DMA-250 may share more of the Series 2's character, while noting that the monoblocks offer more power. Another says that if he had Wilson loudspeakers, and played dynamically demanding classical music at higher volume, he would take the DMA-360 Series II over the DMA-260. The conditions in that sentence are worth keeping. It is a choice for a particular speaker, repertoire and level, which is how amplifier choices ought to be stated.
 
-![The working end of the pair: vertical heatsink fins, red binding posts, XLR input and blue 360 badges on black cloth.](../../assets/photos/fade-spectral-dma-360-3.webp)
+![The working end of the pair: vertical heatsink fins, red binding posts, XLR input and blue 360 badges on black cloth](../../assets/photos/fade-spectral-dma-360-rear.webp)
 
 *The working end of the pair: vertical heatsink fins, red binding posts, XLR input and blue 360 badges on black cloth. Photo: wenwaudio.nl.*
 

@@ -10,18 +10,21 @@ tier: "high"
 category: "amplification"
 product: "Leema Acoustics Pyxis"
 dek: "A Welsh preamplifier with real tone controls and a good deal of circuitry nobody is asked to notice."
-summary: "The volume knob on a Leema Pyxis need not turn anything down inside the Pyxis. Connect the preamplifier to a pair of the company's Altair IV monoblocks through its five-pin XLR system link, and the level can be set at the power amplifiers' own input stage, at the far end of the cable."
+summary: "Two former BBC engineers built this balanced preamplifier so that a whole family could use it. £3,925 in 2009, about €6,000 by 2020. What the tone controls and system link do, and why its digital inputs show their age."
 date: "2026-08-20"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£3,925 / 2009"
+price: "£3,925 / UK, Hi-Fi News, 2009"
+priceUsd: 6150
 type: "Preamplifier"
-pros: ["Useful tone correction without a converter", "Extra smoothness with Naim streamers"]
-cons: ["Noise figure matters with sensitive speakers", "Price has risen since launch"]
+pros: ["Useful tone correction without a converter", "Each input remembers its own settings", "Extra smoothness with Naim streamers"]
+cons: ["USB limited to 16-bit/48 kHz", "Output impedance not published", "Price has risen since launch"]
 pull: "A turntable owner can warm a thin pressing without sending it through a converter and back."
-sources: [{"label": "leema-acoustics.com", "url": "https://www.leema-acoustics.com/images/user/Pyxis%20manual%201.2.pdf"}, {"label": "leema-acoustics.com", "url": "http://www.leema-acoustics.com/uploads/fck/file/Leemabrochure2011.pdf"}, {"label": "Hi-Fi News: leema acoustics pyxisaltair iv 3925 8325 each", "url": "https://www.hifinews.com/content/leema-acoustics-pyxisaltair-iv-%c2%a33925-%c2%a38325-each"}, {"label": "Audiogon: leema acoustics pyxis ii stereo preamplifier dac remote mm mc phono 23314 solid", "url": "https://www.audiogon.com/listings/lisa0d25-leema-acoustics-pyxis-ii-stereo-preamplifier-dac-remote-mm-mc-phono-23314-solid-state"}, {"label": "AudioKarma: the official build thread for the wyn phono line warp headphone pre amp", "url": "https://audiokarma.org/forums/threads/the-official-build-thread-for-the-wyn-phono-line-warp-headphone-pre-amp.946223/page-52#post-15815511"}, {"label": "Naim Audio Community: british amps still the best match to british speakers", "url": "https://community.naimaudio.com/t/british-amps-still-the-best-match-to-british-speakers/45342/23"}, {"label": "Audiogon: threshold t 200 help me choose a preamplifier", "url": "https://forum.audiogon.com/discussions/threshold-t-200-help-me-choose-a-preamplifier/by_member?username=big_greg"}, {"label": "archive.org: Hi Fi News Year Book 2010 djvu.txt", "url": "https://archive.org/stream/Hi-Fi_News_Year_Book_2010/Hi-Fi_News_Year_Book_2010_djvu.txt"}, {"label": "audiot.co.uk: p 16196 leema acoustics pyxis ii pre amplifier audio t.aspx", "url": "https://audiot.co.uk/p-16196-leema-acoustics-pyxis-ii-pre-amplifier-audio-t.aspx?si=16196&st=pyxis"}]
-image: {"src": "../../assets/photos/fade-leema-acoustics-pyxis-1.webp", "alt": "The Pyxis in silver, with brushed front panel and top cover, two large knobs, a row of indicator LEDs and black heatsink fins along the flanks.", "fit": "cover", "tone": "graphite", "credit": "hifisound.co.uk"}
-thumb: {"src": "../../assets/photos/fade-leema-acoustics-pyxis-1.webp", "alt": "The Pyxis in silver, with brushed front panel and top cover, two large knobs, a row of indicator LEDs and black heatsink fins along the flanks.", "fit": "cover", "tone": "graphite"}
+specs: [["Circuit", "Balanced from input to output"], ["Response", "20 Hz–20 kHz, +0/−0.2 dB"], ["Signal-to-noise", "better than 126 dBA"], ["Distortion", "0.005 per cent at 1 kHz"], ["Tone controls", "±6 dB at 50 Hz and 15 kHz"], ["Dimensions", "110 × 440 × 330 mm"], ["Weight", "11 kg"]]
+specSource: "Leema Acoustics"
+sources: [{"label": "Leema Acoustics: Pyxis manual (PDF)", "url": "https://www.leema-acoustics.com/images/user/Pyxis%20manual%201.2.pdf"}, {"label": "Leema Acoustics: brochure 2011 (PDF)", "url": "http://www.leema-acoustics.com/uploads/fck/file/Leemabrochure2011.pdf"}, {"label": "Hi-Fi News: Pyxis and Altair IV review", "url": "https://www.hifinews.com/content/leema-acoustics-pyxisaltair-iv-%c2%a33925-%c2%a38325-each"}, {"label": "Audiogon: Pyxis II listing", "url": "https://www.audiogon.com/listings/lisa0d25-leema-acoustics-pyxis-ii-stereo-preamplifier-dac-remote-mm-mc-phono-23314-solid-state"}, {"label": "Naim Audio Community: British amplifiers and speakers", "url": "https://community.naimaudio.com/t/british-amps-still-the-best-match-to-british-speakers/45342/23"}, {"label": "Audiogon: a preamplifier for the Threshold T-200", "url": "https://forum.audiogon.com/discussions/threshold-t-200-help-me-choose-a-preamplifier"}, {"label": "Hi-Fi News Yearbook 2010 (Internet Archive)", "url": "https://archive.org/stream/Hi-Fi_News_Year_Book_2010/Hi-Fi_News_Year_Book_2010_djvu.txt"}, {"label": "Audio T: Pyxis II", "url": "https://audiot.co.uk/p-16196-leema-acoustics-pyxis-ii-pre-amplifier-audio-t.aspx?si=16196&st=pyxis"}]
+image: {"src": "../../assets/photos/cut-leema-acoustics-pyxis-silver.webp", "alt": "The Leema Pyxis in silver, with two large knobs, a column of source lights and black heatsink fins along the side", "fit": "contain", "tone": "studio", "credit": "hifisound.co.uk"}
+thumb: {"src": "../../assets/photos/cut-leema-acoustics-pyxis-silver.webp", "alt": "The Leema Pyxis in silver, with two large knobs, a column of source lights and black heatsink fins along the side", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -59,13 +62,11 @@ For analogue sources, both level and equalisation are handled entirely in the an
 
 The Pyxis also remembers. Settings are stored for each input, and each input's gain can be trimmed by up to 10dB either way, with source and channel matching listed at approximately 0.1dB. This may be the feature a family values most, probably without knowing it exists. A CD player, a tuner and a phono stage rarely arrive at the same loudness. Once they have been aligned, anyone can move from one to another without lunging for the volume. A studio would call it good gain staging. At home, it means nobody is startled.
 
-![A later version of the Pyxis in black, showing the large volume knob, source selector, source buttons, headphone jack and standby button.](../../assets/photos/fade-leema-acoustics-pyxis-2.webp)
+![The Pyxis in black: large volume knob at left, source selector at right, four small buttons between them](../../assets/photos/cut-leema-acoustics-pyxis-black.webp)
 
-*A later version of the Pyxis in black, showing the large volume knob, source selector, source buttons, headphone jack and standby button. Photo: audiot.co.uk.*
+*The Pyxis in black: large volume knob at left, source selector at right, four small buttons between them. Photo: audiot.co.uk.*
 
 The volume knob itself is a rotary encoder. It carries no audio; it tells a microprocessor what is wanted, and the processor switches Burr Brown gain elements built around precision binary-weighted resistor stacks. Each setting is therefore a defined combination of resistances. There is no wiper to wear along a track, and no pair of tracks to drift apart at the bottom of the range, where a conventional potentiometer can pull a singer off centre during quiet late-night listening. There is no motor either.
-
-An unverified claim on one hobbyist forum names a different volume device, a PG2310. It conflicts with Leema's official description, which is the one followed here.
 
 Hi-Fi News, considering the Pyxis with the Altair IVs, observed that the combination proved complex high-end products really can be easy to use. It is a modest sentence, and quite possibly the one the designers most wanted to read.
 
@@ -85,9 +86,9 @@ The same listener reported a very smooth, detailed presentation with a massive s
 
 Elsewhere, an Audiogon member looking for a preamplifier to drive a Threshold T-200 considered the Pyxis II alongside models from Pass Labs, Electrocompaniet, Krell, Audia Flight, Audio Research, BAT and McIntosh. A place on a shortlist is no verdict, but it shows that the Leema can be considered outside its own family.
 
-![A later version of the Pyxis in black, pictured on top of a black power amplifier. Leema advises against stacking units directly, so follow the instruction and not the photograph.](../../assets/photos/fade-leema-acoustics-pyxis-3.webp)
+![The Pyxis in black on top of a Hydra II power amplifier](../../assets/photos/cut-leema-acoustics-pyxis-pair.webp)
 
-*A later version of the Pyxis in black, pictured on top of a black power amplifier. Leema advises against stacking units directly, so follow the instruction and not the photograph. Photo: stereoindex.com.*
+*The Pyxis on a Hydra II power amplifier. Leema advises against stacking units directly, so follow the instruction and not the photograph. Photo: stereoindex.com.*
 
 ## House Rules
 

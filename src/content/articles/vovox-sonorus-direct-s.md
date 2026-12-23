@@ -10,21 +10,23 @@ tier: "high"
 category: "cables"
 product: "Vovox Sonorus Direct S"
 dek: "A Swiss interconnect with solid conductors, natural fibre and no screen at all."
-summary: "The Vovox Sonorus Direct S has the look of haberdashery. Its woven cotton sleeve, grey and black, sits where one expects the glossy, rubbery skin of ordinary studio cable."
+summary: "The Vovox Sonorus Direct S is a Swiss balanced interconnect with solid copper cores, natural-fibre sleeves and no screen, at about $196 for a 1.5-metre pair. Owners hear openness and clarity, and one met severe hum. It suits calm rooms and short, tidy runs to active loudspeakers."
 date: "2026-08-05"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$196 / pair, 1.5 m XLR, Thomann US"
+priceUsd: 196
 type: "Interconnect Cable"
 pros: ["Open, clear and well resolved", "Good performance at the price, owners say"]
 cons: ["No shielding, so hum must be managed", "Slightly darker than one rival"]
 pull: "Against Sommer's Carbokab and Epilogue, the reports favour the Vovox: more open, clearer, better resolved."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/163429-hat-jemand-erfahrungen-zum-vovox-sonorus-direkt-s-gesammelt/&postID=2439219#post2439219"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=66522"}, {"label": "Hifisentralen (Norway): valg av xlr kabel", "url": "https://www.hifisentralen.no/forumet/threads/valg-av-xlr-kabel.80068/#post-2073700"}, {"label": "Audiogon: thiel owners 2", "url": "https://forum.audiogon.com/discussions/thiel-owners-2?page=212&sort_order=asc"}, {"label": "woodbrass.com: microphone cables vovox sonorus direct s100 xlr xlr p181513", "url": "https://www.woodbrass.com/en-be/synthesizers/modular+eurorack/microphone-cables-vovox-sonorus-direct-s100-xlr-xlr-p181513.html"}, {"label": "kmraudio.com: vovox 6 3308 sonorus direct s balanced cable stereo pair 2 x xlrf xlrm 1000 cm", "url": "https://kmraudio.com/products/vovox-6-3308-sonorus-direct-s-balanced-cable-stereo-pair-2-x-xlrf-xlrm-1000-cm"}]
-image: {"src": "../../assets/photos/fade-vovox-sonorus-direct-s-1.webp", "alt": "Two coils, four connectors: a pair of Sonorus Direct S cables in grey-and-black braid, the black XLR bodies ringed in red.", "fit": "cover", "tone": "graphite", "credit": "purewaveaudio.com"}
-thumb: {"src": "../../assets/photos/fade-vovox-sonorus-direct-s-1.webp", "alt": "Two coils, four connectors: a pair of Sonorus Direct S cables in grey-and-black braid, the black XLR bodies ringed in red.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Analog Forum (Germany): Sonorus Direct S experiences", "url": "https://www.analog-forum.de/wbboard/index.php?thread/163429-hat-jemand-erfahrungen-zum-vovox-sonorus-direkt-s-gesammelt/&postID=2439219"}, {"label": "Aktives Hören (Germany): Sonorus Direct S", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=66522"}, {"label": "Hifisentralen (Norway): choosing an XLR cable", "url": "https://www.hifisentralen.no/forumet/threads/valg-av-xlr-kabel.80068/"}, {"label": "Audiogon: Thiel owners", "url": "https://forum.audiogon.com/discussions/thiel-owners-2?page=212&sort_order=asc"}, {"label": "Woodbrass: Sonorus Direct S100", "url": "https://www.woodbrass.com/en-be/synthesizers/modular+eurorack/microphone-cables-vovox-sonorus-direct-s100-xlr-xlr-p181513.html"}, {"label": "KMR Audio: Sonorus Direct S stereo pair", "url": "https://kmraudio.com/products/vovox-6-3308-sonorus-direct-s-balanced-cable-stereo-pair-2-x-xlrf-xlrm-1000-cm"}, {"label": "Thomann: Sonorus Direct S, 1.5 m XLR pair", "url": "https://www.thomannmusic.com/vovox_sonorus_direct_s_2x150_xlr_xlr.htm"}]
+image: {"src": "../../assets/photos/melt-vovox-sonorus-direct-s-xlr-pair.webp", "alt": "Two coils, four connectors: a pair of Sonorus Direct S cables in grey-and-black braid, the black XLR bodies ringed in red.", "fit": "contain", "tone": "studio", "credit": "purewaveaudio.com"}
+thumb: {"src": "../../assets/photos/melt-vovox-sonorus-direct-s-xlr-pair.webp", "alt": "Two coils, four connectors: a pair of Sonorus Direct S cables in grey-and-black braid, the black XLR bodies ringed in red.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
-The Vovox Sonorus Direct S has the look of haberdashery. Its woven cotton sleeve, grey and black, sits where one expects the glossy, rubbery skin of ordinary studio cable. Beneath it run three solid-core copper conductors, each a single continuous strand and not a bundle of fine hairs, each dressed in its own braid of natural fibre. The three are laid around one another in a helix that carries signal and ground from end to end. The insulation is a very pure polymer, mixed without pigments or plasticisers. There is no screen: no woven copper jacket, no wrapped foil, no drain wire waiting at the connector. Even the brand marking has a job beyond identification, for the cable is directional and the name is meant to face the component receiving the signal. At either end sit Neutrik XLR connectors with gold-plated contacts, the businesslike barrels of the recording world, faintly incongruous on a lead so plainly clothed.
+The Vovox Sonorus Direct S has the look of haberdashery. Its woven cotton sleeve, grey and black, sits where one expects the glossy, rubbery skin of ordinary studio cable. Beneath it run three solid-core copper conductors, each a single continuous strand and not a bundle of fine hairs, each dressed in its own braid of natural fibre. The three are laid around one another in a helix that carries signal and ground from end to end. The insulation is a very pure polymer, mixed without pigments or plasticisers. There is no screen: no woven copper jacket, no wrapped foil, no drain wire waiting at the connector. Even the brand marking has a job beyond identification, for the cable is directional and the name is meant to face the component receiving the signal. At either end sit Neutrik XLR connectors with gold-plated contacts, the businesslike barrels of the recording world, faintly incongruous on a lead so plainly clothed. A 1.5-metre XLR pair is listed at about $196 in the United States, modest money for a cable that asks more care in placement than most.
 
 Something is missing, and on purpose.
 
@@ -52,7 +54,7 @@ Twisting is the remedy. As the helix turns, each conductor takes its share of th
 
 The advice supplied with the design is frank on the point: keep the cable away from power supplies and power cables. That is good practice with any signal lead; here it is closer to a condition of use. Run it along one side of the rack and the mains along the other, and where the two must meet, let them cross at right angles instead of lying side by side. The brand marking, facing the receiver, is the other thing to check before the furniture goes back.
 
-![The twist beneath the cotton is the cable's own defence against interference; the balanced input must supply the rest.](../../assets/photos/fade-vovox-sonorus-direct-s-2.webp)
+![The twist beneath the cotton is the cable's own defence against interference; the balanced input must supply the rest](../../assets/photos/melt-vovox-sonorus-direct-s-xlr.webp)
 
 *The twist beneath the cotton is the cable's own defence against interference; the balanced input must supply the rest. Photo: lunchboxaudio.com.*
 
@@ -66,7 +68,7 @@ The obvious place for a lead like this is the stretch between a preamplifier or 
 
 The company it keeps there is serious. Owners mention Neumann 310 and O 410 monitors, the MEG RL-922K and RL 901K, and ATC loudspeakers. One connection runs from a Pass preamplifier to RL 901Ks over nine metres; another links an EAR preamplifier to Neumann 310s. Lengths of 3.5, 4, 5, 7.5, 9 and 10 metres all appear in user accounts and listings, stereo pairs are offered, and those whose rooms fall between sizes can turn to Apke Tontechnik for a custom run. TRS jacks are the alternative to XLR for equipment that asks for them.
 
-![For gear with jack sockets: a TRS-terminated version, with black plug bodies and a flash of orange heat-shrink against the dark weave.](../../assets/photos/fade-vovox-sonorus-direct-s-3.webp)
+![For gear with jack sockets: a TRS-terminated version, with black plug bodies and a flash of orange heat-shrink against the dark weave](../../assets/photos/melt-vovox-sonorus-direct-s-trs.webp)
 
 *For gear with jack sockets: a TRS-terminated version, with black plug bodies and a flash of orange heat-shrink against the dark weave. Photo: vovox.com.*
 
@@ -84,7 +86,7 @@ Against Sommer's Carbokab and Epilogue, the reports favour the Vovox: more open,
 
 The Funk A-120 produces a finer disagreement. One owner found the gap marginal, with the Vovox leaning slightly darker and giving up a little detail. Another preferred the Vovox precisely for its openness and directness. Darker to one ear and more open to another is less of a contradiction than it looks when each listener has a different chain, a different room and different expectations of what detail should sound like.
 
-The sterner challenge comes from the home workbench. A forum member called Harald makes his own cable, and one listener found it clearly superior in fine resolution, while granting that the Vovox was still very good. Another voice, predicting more than reporting, suggested that beside Harald's wire the Swiss lead might sound almost *mulmig*, a German word that here suggests something muddied. A forecast is not a hearing, and should be weighed accordingly. The first judgement deserves more respect, and it suggests that a commercial cable built around purity can be bettered, for at least one listener, on the very ground it claims.
+The sterner challenge comes from the home workbench. One forum member makes his own cable, and one listener found it clearly superior in fine resolution, while granting that the Vovox was still very good. Another voice, predicting more than reporting, suggested that beside that home-made wire the Swiss lead might sound almost *mulmig*, a German word that here suggests something muddied. A forecast is not a hearing, and should be weighed accordingly. The first judgement deserves more respect, and it suggests that a commercial cable built around purity can be bettered, for at least one listener, on the very ground it claims.
 
 Brightness divides opinion differently. In a system of PS Audio DirectStream converter, BHK preamplifier, M700 monoblocks and Thiel CS 2.2 loudspeakers, an owner of Vovox Sonorus interconnects set them against Cardas Clear Reflection. The Vovox brought more sparkle, the Cardas more smoothness, and the listener could not decide which to keep for the long term. The indecision is instructive. Extra light on the upper registers can lift cymbals and string overtones in one arrangement and wear on the patience in another. As one forum member has cautioned, the cable's character may well depend on what sits upstream and down, and a different system might be better served by a different lead.
 

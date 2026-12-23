@@ -10,22 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Harwood Acoustics LS3/5a"
 dek: "An unlicensed take on the BBC's small monitor that asks a good deal of the amplifier."
-summary: "Start with the amplifier, because it is half of this loudspeaker. One reviewer of the Harwood used a Musical Fidelity M6si integrated, with the matching CD player and DAC and a WiiM Pro Plus streamer, and judged the match a sensible one."
+summary: "A German-designed, Chinese-built copy of the BBC's small monitor, without the BBC licence, for €1,498 a pair. What it does with voices, which amplifiers suit its 15-ohm load, and where the saving shows."
 date: "2026-08-24"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€1,498 / pair, at review"
+price: "€1,498 / pair, fairaudio"
+priceUsd: 1620
 type: "Bookshelf Speaker"
-pros: ["Works well with several valve amplifiers", "Bass unit said to avoid the original's 1 kHz peak"]
-cons: ["Low sensitivity of 82 dB", "Less vivid staging than a rival, one listener judged"]
+pros: ["Vivid, close voices", "Works well with several valve amplifiers", "About half the price of licensed rivals"]
+cons: ["Low sensitivity of 82 dB", "Little deep bass, and dense scores crowd it", "Finish short of the top class"]
 pull: "The Leben owner is one instance, and his path through other makers suggests a preference reached by trial."
-sources: [{"label": "Hi-Fi+: falcon acoustics ls3 5a stand mount loudspeaker", "url": "https://hifiplus.com/articles/falcon-acoustics-ls3-5a-stand-mount-loudspeaker/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/171544-harwood-ls3-5a-bausatz-bzw-falcon-q7-pers%C3%B6nliche-erfahrungen/&postID=2684494#post2684494"}, {"label": "AudioKarma: kef t27 related question", "url": "https://audiokarma.org/forums/threads/kef-t27-related-question.832747/#post-11850625"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/anyone-heard-falcon-acoustics-speakers.38195/#post-1345403"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43337-harbeth-spendor-co-thread/&postID=2368404#post2368404"}, {"label": "fairaudio.de: harwood acoustics ls 3 5a kompakt lautsprecher", "url": "https://www.fairaudio.de/test/harwood-acoustics-ls-3-5a-kompakt-lautsprecher/"}, {"label": "hifisound.de", "url": "https://www.hifisound.de/out/media/pdf.php?r=2XVDkmhOQdws6Ahi%2B6%2B2ehqlmV%2BCVesMGyRKCSWZQ6kGNOOUPiVJFEk%2BhYU%2Bmp0p4JxOdMmRBP6B2UF9qiwYzw%3D%3D.pdf"}]
-image: {"src": "../../assets/photos/fade-harwood-acoustics-ls3-5a-3.webp", "alt": "A yellow label on reddish-brown wood grain: specifications in print, a serial number by hand.", "fit": "cover", "tone": "graphite", "credit": "fairaudio.de"}
-thumb: {"src": "../../assets/photos/fade-harwood-acoustics-ls3-5a-3.webp", "alt": "A yellow label on reddish-brown wood grain: specifications in print, a serial number by hand.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Two-way, sealed box"], ["Drivers", "19 mm Mylar dome, 110 mm Bextrene cone"], ["Impedance", "15 ohms (Classic 15)"], ["Sensitivity", "82 dB"], ["Power handling", "30 W"], ["Crossover", "3 kHz"], ["Dimensions", "190 × 305 × 165 mm"], ["Weight", "6.3 kg"]]
+specSource: "Hifisound, and the label on the speaker"
+sources: [{"label": "Hi-Fi+: Falcon Acoustics LS3/5a review", "url": "https://hifiplus.com/articles/falcon-acoustics-ls3-5a-stand-mount-loudspeaker/"}, {"label": "Analog Forum (Germany): Harwood kit experiences", "url": "https://www.analog-forum.de/wbboard/index.php?thread/171544-harwood-ls3-5a-bausatz-bzw-falcon-q7-pers%C3%B6nliche-erfahrungen/"}, {"label": "AudioKarma: KEF T27 question", "url": "https://audiokarma.org/forums/threads/kef-t27-related-question.832747/"}, {"label": "Audio Science Review: Falcon Acoustics speakers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/anyone-heard-falcon-acoustics-speakers.38195/"}, {"label": "Analog Forum (Germany): Harbeth and Spendor owners", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43337-harbeth-spendor-co-thread/"}, {"label": "fairaudio (Germany): Harwood LS3/5a test", "url": "https://www.fairaudio.de/test/harwood-acoustics-ls-3-5a-kompakt-lautsprecher/"}, {"label": "Hifisound (Germany): Harwood data sheet (PDF)", "url": "https://www.hifisound.de/out/media/pdf.php?r=2XVDkmhOQdws6Ahi%2B6%2B2ehqlmV%2BCVesMGyRKCSWZQ6kGNOOUPiVJFEk%2BhYU%2Bmp0p4JxOdMmRBP6B2UF9qiwYzw%3D%3D.pdf"}]
+image: {"src": "../../assets/photos/cut-harwood-acoustics-ls3-5a-drivers.webp", "alt": "The Harwood LS3/5a without its grille: small dome in a felt frame above the black mid-bass cone, in a dark wood cabinet", "fit": "contain", "tone": "studio", "credit": "fairaudio.de"}
+thumb: {"src": "../../assets/photos/cut-harwood-acoustics-ls3-5a-drivers.webp", "alt": "The Harwood LS3/5a without its grille: small dome in a felt frame above the black mid-bass cone, in a dark wood cabinet", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
-Start with the amplifier, because it is half of this loudspeaker. One reviewer of the Harwood used a Musical Fidelity M6si integrated, with the matching CD player and DAC and a WiiM Pro Plus streamer, and judged the match a sensible one. Sensible is a modest word, but this speaker makes it hard to earn: its sensitivity is 82 dB for one watt at one metre. That is low. The owner of another LS3/5a-type speaker went through Sugden and Audio Note designs before reporting excellent results with a Leben CS600X. Owners of these boxes audition partners. They have to.
+Start with the amplifier, because it is half of this loudspeaker. The Harwood costs €1,498 a pair, about half the price of some licensed rivals, and it will tempt anyone who loves voices and sits fairly close. One reviewer of the Harwood used a Musical Fidelity M6si integrated, with the matching CD player and DAC and a WiiM Pro Plus streamer, and judged the match a sensible one. Sensible is a modest word, but this speaker makes it hard to earn: its sensitivity is 82 dB for one watt at one metre. That is low. The owner of another LS3/5a-type speaker went through Sugden and Audio Note designs before reporting excellent results with a Leben CS600X. Owners of these boxes audition partners. They have to.
 
 What is a loudspeaker, then, if the thing we unpack, weigh in our hands and set on its stands can say nothing until something else has been chosen for it, and if that second choice will colour every judgement we later make about the first? We speak of a speaker's character as though it lived inside the cabinet. Perhaps some of it does. But a small sealed box of low sensitivity is a question put to an amplifier, and what we hear is the answer, which changes with the respondent. The Harwood Acoustics LS3/5a, a 2019 re-creation of the BBC monitor made without an official BBC licence, inherits this condition as completely as any approved example could. It even arrives with a disagreement about what, electrically, it is asking.
 
@@ -33,7 +36,7 @@ What is a loudspeaker, then, if the thing we unpack, weigh in our hands and set 
 
 Hifisound and fairaudio both give the figure of 82 dB. A review of the licensed Falcon version quotes 83 dB, so the family resemblance extends to its appetite. Every 3 dB of lost sensitivity asks for twice the power to reach the same level, which means that this speaker, set beside one rated at 88 dB, wants four times as many watts before the two are equally loud. The consequences are domestic: an amplifier that sounds relaxed into an easier partner may be working hard here while the volume in the room remains modest.
 
-Impedance is where the accounts part company. The hifisound specification sheet states a nominal 8 ohms; fairaudio states 15. The difference is larger than it looks. At the same output voltage, a 15-ohm load draws a little over half the current of an 8-ohm load and takes a little over half the power. A buyer matching a transistor amplifier by its wattage, or a valve amplifier by its output taps, needs to know which number to believe, and should ask the seller before ordering. The prudent course after that is to listen with the intended amplifier, which is where owners of these small monitors seem to arrive in any case.
+Impedance is where the accounts part company. The hifisound specification sheet states a nominal 8 ohms; fairaudio states 15. The difference is larger than it looks. At the same output voltage, a 15-ohm load draws a little over half the current of an 8-ohm load and takes a little over half the power. A buyer matching a transistor amplifier by its wattage, or a valve amplifier by its output taps, needs to know which number to believe. The label on the pair fairaudio photographed answers for that version: it is called the Classic 15 and is marked 15 ohms. Ask the seller to confirm the same of yours. The prudent course after that is to listen with the intended amplifier, which is where owners of these small monitors seem to arrive in any case.
 
 Several of them favour valves. The Leben owner is one instance, and his path through other makers suggests a preference reached by trial. Others look elsewhere. A forum member planning a Harwood system said he would like to try Naim, and named a used Nait 2 or a UnitiQute 2; this is an intention, and should be weighed as one. Another recalled that the magazine Stereoplay had tested the Harwood with the Musical Fidelity A-1 and reviewed it very well. Set beside the M6si, these make a varied company, some of it tried and some merely hoped for.
 
@@ -47,7 +50,7 @@ Raimund Saerbeck of Hifisound in Münster did not take a BBC licence. The hifiso
 
 One may ask what a licence confers that a report does not. A licence is permission. A report is a description. A person can obey a description scrupulously without anyone's leave, and another can hold permission and still have to solve the same problem of building, decades later, a thing designed around the parts of another time.
 
-![Grille in place, brass badge forward: the Harwood name on a form the BBC made familiar.](../../assets/photos/fade-harwood-acoustics-ls3-5a-2.webp)
+![Grille in place, brass badge forward: the Harwood name on a form the BBC made familiar.](../../assets/photos/fade-harwood-acoustics-ls3-5a-grille.webp)
 
 *Grille in place, brass badge forward: the Harwood name on a form the BBC made familiar. Photo: fairaudio.de.*
 
@@ -63,9 +66,9 @@ Some have doubted that the copy is even Saerbeck's own. Several forum members su
 
 The cabinet is 12 mm birch plywood, its walls damped with bitumen and further treated with foam. The bitumen adds loss to thin panels so that they store less energy and release less of it late; in a box this small, whose walls lie close to the mid-bass driver, that lateness could be heard as a thickening of voices. Felt surrounds the T27 tweeter to absorb early reflections from the baffle, which bear on how sharply a central image can be drawn. A felt pad also sits between the tweeter magnet and the crossover board. The front baffle is screwed in, and a single pair of terminals is mounted directly on the rear panel. The whole measures 190 by 305 by 165 mm and weighs 6.3 kg according to hifisound; the licensed Falcon is listed at 5.35 kg.
 
-![Grille removed: dome above cone on a felt-lined baffle, the working face usually kept from view.](../../assets/photos/fade-harwood-acoustics-ls3-5a-1.webp)
+![The brass-coloured label on the cabinet: Harwood Acoustics, LS3/5A Classic 15, nominal impedance 15 ohms, power handling 30 watts](../../assets/photos/fade-harwood-acoustics-ls3-5a-label.webp)
 
-*Grille removed: dome above cone on a felt-lined baffle, the working face usually kept from view. Photo: fairaudio.de.*
+*The label settles the question of impedance for this version, the Classic 15: 15 ohms, and 30 watts. Photo: fairaudio.de.*
 
 The grille is meant to stay on. Take it off and one finds visible Velcro stapling and a baffle that is no pleasure to look at. This can be defended: the grille is part of the design as intended, and what lies behind it was never offered for admiration. It can also be said that a careful maker finishes the places the owner is not supposed to look. Cabinet finish and build have been described as short of the top class, and one poster noted that the Harwood's cabinet is reportedly worse than that of the Rogers Classic. The word "reportedly" deserves to be kept.
 

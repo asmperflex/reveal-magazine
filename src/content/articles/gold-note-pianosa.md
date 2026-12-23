@@ -10,22 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Gold Note Pianosa"
 dek: "A curved Italian plinth of wood, steel and acrylic that looks heavier than it is."
-summary: "Thirteen and a half kilograms is a modest figure for a turntable that carries itself like the Gold Note Pianosa. The eye takes in the deep sweep of the lower plinth, the black deck laid across it and the broad cones beneath, and it braces the arms for a heavier lift than the one that follows."
+summary: "Gold Note's mid-range turntable looks heavier than it is, and costs about €2,500 with its own arm. What the curved plinth and electronic motor bring, where the arm annoys its owners, and who will find it too polite."
 date: "2026-08-25"
 updated: "2026-12-23"
 readMinutes: 8
-price: "about €2,500 / 2021"
+price: "€2,500 / Europe, end of 2021"
+priceUsd: 2830
 type: "Turntable"
-pros: ["Adjustable VTA, prized by one owner", "Handsome mixed-material plinth"]
-cons: ["Resale reported as weak", "Cartridge alignment demands care"]
+pros: ["Adjustable VTA, prized by one owner", "Motor and control derived from dearer Gold Notes", "Handsome plinth, and a dust cover included"]
+cons: ["Resale reported as weak", "Cartridge alignment demands care", "Smooths over music meant to be harsh, a reviewer found"]
 pull: "The aim is plain enough: stylus and record need a quiet, rigid place in which to meet."
-sources: [{"label": "goldnote.it", "url": "https://www.goldnote.it/fr/product/pianosa/#content"}, {"label": "goldnote.it", "url": "https://www.goldnote.it/de/PRODUKTE/leise/"}, {"label": "goldnote.it", "url": "https://www.goldnote.it/it/giradischi/pianosa/#content"}, {"label": "Hi-Fi+: gold note pianosa turntable with b 5 1 tonearm", "url": "https://hifiplus.com/articles/gold-note-pianosa-turntable-with-b-5-1-tonearm/#respond"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-3303&lang="}, {"label": "Hi-Fi+: 7 best turntables under 3000", "url": "https://test.hifiplus.com/articles/7-best-turntables-under-3000/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/178001-gold-note-pianosa/&pageNo=1"}, {"label": "Audiogon: most beautiful turntable under 5k", "url": "https://forum.audiogon.com/discussions/most-beautiful-turntable-under-5k/by_member?username=ja_kub_sz"}, {"label": "Naim Audio Community: which turntable should get a chance", "url": "https://community.naimaudio.com/t/which-turntable-should-get-a-chance/19006"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/vinylturntables/posts/1991737921260645/"}, {"label": "goldnoteusa.com", "url": "https://goldnoteusa.com/product/pianosa/"}, {"label": "goldnote.pl", "url": "https://goldnote.pl/pianosa.html"}]
-image: {"src": "../../assets/photos/fade-gold-note-pianosa-1.webp", "alt": "Seen from the front, the wavy profile of the wooden base does the visual heavy lifting beneath a black platter and top plate, with three dark cone feet below and the tonearm at the right rear", "fit": "cover", "tone": "graphite", "credit": "Gold Note"}
-thumb: {"src": "../../assets/photos/fade-gold-note-pianosa-1.webp", "alt": "Seen from the front, the wavy profile of the wooden base does the visual heavy lifting beneath a black platter and top plate, with three dark cone feet below and the tonearm at the right rear", "fit": "cover", "tone": "graphite"}
+specs: [["Drive", "Belt, 12 V synchronous motor, 33⅓ and 45 rpm"], ["Platter", "23 mm damped polymer"], ["Arm", "B-5.1, 9 in, 223 mm effective length"], ["Wow and flutter", "0.1 per cent"], ["Rumble", "−77 dB"], ["Dimensions", "425 × 170 × 360 mm"], ["Weight", "13.5 kg"], ["US list price", "$4,495"]]
+specSource: "Gold Note"
+sources: [{"label": "Gold Note: Pianosa (French page)", "url": "https://www.goldnote.it/fr/product/pianosa/"}, {"label": "Gold Note: turntable range (German page)", "url": "https://www.goldnote.it/de/PRODUKTE/leise/"}, {"label": "Gold Note: Pianosa (Italian page)", "url": "https://www.goldnote.it/it/giradischi/pianosa/"}, {"label": "Hi-Fi+: Pianosa with B-5.1 arm review", "url": "https://hifiplus.com/articles/gold-note-pianosa-turntable-with-b-5-1-tonearm/"}, {"label": "High Fidelity (Poland): Gold Note review", "url": "https://highfidelity.pl/@main-3303&lang="}, {"label": "Hi-Fi+: seven turntables under 3,000", "url": "https://test.hifiplus.com/articles/7-best-turntables-under-3000/"}, {"label": "Analog Forum (Germany): Pianosa thread", "url": "https://www.analog-forum.de/wbboard/index.php?thread/178001-gold-note-pianosa/&pageNo=1"}, {"label": "Audiogon: most beautiful turntable under 5k", "url": "https://forum.audiogon.com/discussions/most-beautiful-turntable-under-5k"}, {"label": "Naim Audio Community: choosing a turntable", "url": "https://community.naimaudio.com/t/which-turntable-should-get-a-chance/19006"}, {"label": "Gold Note USA: Pianosa", "url": "https://goldnoteusa.com/product/pianosa/"}, {"label": "Gold Note Poland: Pianosa", "url": "https://goldnote.pl/pianosa.html"}]
+image: {"src": "../../assets/photos/cut-gold-note-pianosa-deck.webp", "alt": "The Pianosa in walnut and black: a curved wooden base under a square black deck, with cone feet and a black arm", "fit": "contain", "tone": "studio", "credit": "Gold Note"}
+thumb: {"src": "../../assets/photos/cut-gold-note-pianosa-deck.webp", "alt": "The Pianosa in walnut and black: a curved wooden base under a square black deck, with cone feet and a black arm", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-Thirteen and a half kilograms is a modest figure for a turntable that carries itself like the Gold Note Pianosa. The eye takes in the deep sweep of the lower plinth, the black deck laid across it and the broad cones beneath, and it braces the arms for a heavier lift than the one that follows. It is the sideboard that promises solid timber and then, on moving day, turns out to be surprisingly obliging.
+Thirteen and a half kilograms is a modest figure for a turntable that carries itself like the Gold Note Pianosa. At around €2,500 with its arm, it is aimed at the listener who wants one good deck in the living room and means to keep it. The eye takes in the deep sweep of the lower plinth, the black deck laid across it and the broad cones beneath, and it braces the arms for a heavier lift than the one that follows. It is the sideboard that promises solid timber and then, on moving day, turns out to be surprisingly obliging.
 
 The deception is deliberate. Gold Note says the catenary-curved plinth is there to provide rigidity and isolation from its surroundings while giving the visual impression of greater mass, and it states the second purpose as openly as the first. The official net weight is 13.5kg. One Polish distributor lists 15kg, so the illusion may have found at least one believer inside the trade.
 
@@ -37,9 +40,9 @@ Behind the line is a sandwich. Above the curved section sits an upper plinth of 
 
 Three adjustable conical feet carry the whole. Three is a sensible number, because a tripod does not rock, and the owner is left only with the business of bringing the deck level. A transparent hinged acrylic cover completes the cabinet. Purists may lift it off. In a room where people live, cook and own cats, it will earn its keep, and it suits a deck designed for easy setup and everyday use.
 
-![Walnut tones against black: the curved base carries the matte platter and tonearm on black cone feet](../../assets/photos/fade-gold-note-pianosa-2.webp)
+![The Pianosa from the front, walnut curve below, black deck and platter above, standing on cone feet](../../assets/photos/fade-gold-note-pianosa-plinth.webp)
 
-*Walnut tones against black: the curved base carries the matte platter and tonearm on black cone feet. Photo: Gold Note.*
+*The Pianosa from the front, walnut curve below, black deck and platter above, standing on cone feet. Photo: Gold Note.*
 
 Owners add a caution that the styling does not. One reports clear gains from placing supports beneath his Pianosa, and wall shelves and aftermarket platforms are likewise said to help. The curve and the cones, then, do not settle the question of isolation by themselves. A buyer with suspended floorboards and a light rack would be prudent to set aside something for a shelf. The Pianosa is hardly alone in asking: one forum member makes the same point about Rega decks, which he says often need wall mounting to perform at their best.
 
@@ -53,9 +56,9 @@ What has the Pianosa been allowed to bring down from the upper floor? Chiefly it
 
 How that motor is fed matters as much as what it is. Power is converted from AC to DC and back to AC by pulse-width modulation, so the motor runs on a waveform generated for it, not on whatever the household mains happens to be offering. The object is to reduce motor vibration. The motor is then decoupled from the chassis on elastomer mounts and lodged in a quasi-independent housing. The first measure treats vibration at its origin; the second obstructs its path. Both are worth the trouble, because a cartridge cannot distinguish a movement cut into the groove from one that has wandered in from the motor.
 
-![The matte black deck and tonearm with wooden side plinth and brass-coloured feet, a gold-finished unit alongside](../../assets/photos/fade-gold-note-pianosa-3.webp)
+![The arm and platter from above, with the walnut edge of the plinth and a gold-finished unit behind](../../assets/photos/fade-gold-note-pianosa-arm.webp)
 
-*The matte black deck and tonearm with wooden side plinth and brass-coloured feet, a gold-finished unit alongside. Photo: Gold Note.*
+*The arm and platter from above, with the walnut edge of the plinth and a gold-finished unit behind. Photo: Gold Note.*
 
 Gold Note quotes wow and flutter of 0.1%, rumble of -77dB and speed accuracy of ±0.1%. The figures come without a stated weighting or test method, so anyone tempted to rank the Pianosa against a rival's brochure should resist.
 
@@ -73,9 +76,9 @@ Alignment demands more care still. One owner found that his Gold Note Donatello 
 
 Once set, the arm has found agreeable company. Owners report good results with the Donatello Red and Donatello Gold cartridges, while the Machiavelli Red has been praised by both a reviewer and a forum member. One owner runs a Dynavector DV-20X2 MK II, so the choice need not end with the house catalogue. Gold Note's PH-10 phono stage is well liked as a partner, in one case fed by the PSU-10 external supply. Another owner has gone the whole Italian way, with Gold Note's IS-1000 and Sonus faber Sonetto III loudspeakers. These are individual arrangements in individual rooms: good places to start a demonstration, and no substitute for having one.
 
-![A matte black cone with a polished brass base beneath walnut grain, a dark grey component above and brass-coloured chassis behind](../../assets/photos/fade-gold-note-pianosa-4.webp)
+![One black cone foot under the walnut curve of the plinth](../../assets/photos/fade-gold-note-pianosa-foot.webp)
 
-*A matte black cone with a polished brass base beneath walnut grain, a dark grey component above and brass-coloured chassis behind. Photo: Gold Note.*
+*One of the three cone feet, under the walnut curve. Photo: Gold Note.*
 
 Newcomers should also hold their verdict for a weekend. One dealer advises that the bearing wants one to two days of running in before the deck sounds its best, which is little to ask and worth knowing before the first evening hardens into an opinion.
 

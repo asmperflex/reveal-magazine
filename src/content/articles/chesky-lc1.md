@@ -10,23 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Chesky LC1"
 dek: "A small loudspeaker whose baffle is made to disappear, and whose measurements do not quite agree."
-summary: "An owner who posts as JD_Spoon bought a pair of Chesky LC1s, said they sounded good enough to his hearing, and then sent them away to be measured. The results were not kind."
+summary: "One owner bought a pair of Chesky LC1s, said they sounded good enough, and then sent them away to be measured. The results were not kind."
 date: "2026-07-09"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$996 / pair, black"
+price: "$996 / pair, black, US"
 priceUsd: 996
 type: "Bookshelf Loudspeaker"
 pros: ["Hard to locate as a source", "Low price for the design"]
 cons: ["Uneven bass in measurements", "Results vary between samples"]
 pull: "Several listeners' warmth centres on how hard the speaker is to locate."
-sources: [{"label": "Stereophile: lucca chesky fresh prince hi fi", "url": "https://stereophile.com/content/lucca-chesky-fresh-prince-hi-fi?qt-related_posts=0"}, {"label": "Enjoy the Music: Chesky Audio LC1 Bookshelf Monitor Loudspeaker Review", "url": "https://enjoythemusic.com/magazine/equipment/0725/Chesky_Audio_LC1_Bookshelf_Monitor_Loudspeaker_Review.htm"}, {"label": "The Absolute Sound: chesky audio lc1 bookshelf monitor review", "url": "https://test.theabsolutesound.com/articles/chesky-audio-lc1-bookshelf-monitor-review/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/erin-reviews-chesky-lc1.62297/#post-2284809"}, {"label": "Audiogon: chesky audio lc1 bookshelf speakers a sonic bargain", "url": "https://forum.audiogon.com/discussions/chesky-audio-lc1-bookshelf-speakers-a-sonic-bargain/post?postid=2796016"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/erin-reviews-chesky-lc1.62297/page-5#post-2342355"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/celtic66/posts?page=20"}, {"label": "cheskyaudio.com", "url": "https://www.cheskyaudio.com/products/lc1-red?variant=42188749734023"}, {"label": "futureaudiophile.com: chesky audio lc1 3d printed bookshelf monitors reviewed", "url": "https://futureaudiophile.com/chesky-audio-lc1-3d-printed-bookshelf-monitors-reviewed/"}]
-image: {"src": "../../assets/photos/fade-chesky-lc1-1.webp", "alt": "Matte grey on a dark stand, the LC1 wears its larger radiator on the flank, where a conventional monitor would show a plain panel.", "fit": "cover", "tone": "graphite", "credit": "futureaudiophile.com"}
-thumb: {"src": "../../assets/photos/fade-chesky-lc1-1.webp", "alt": "Matte grey on a dark stand, the LC1 wears its larger radiator on the flank, where a conventional monitor would show a plain panel.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: LC1 review", "url": "https://www.theabsolutesound.com/articles/chesky-audio-lc1-bookshelf-monitor-review/"}, {"label": "Enjoy the Music: LC1 review (July 2025)", "url": "https://enjoythemusic.com/magazine/equipment/0725/Chesky_Audio_LC1_Bookshelf_Monitor_Loudspeaker_Review.htm"}, {"label": "Future Audiophile: LC1 review", "url": "https://futureaudiophile.com/chesky-audio-lc1-3d-printed-bookshelf-monitors-reviewed/"}, {"label": "Stereophile: Lucca Chesky", "url": "https://stereophile.com/content/lucca-chesky-fresh-prince-hi-fi"}, {"label": "Audio Science Review: Erin's LC1 measurements", "url": "https://www.audiosciencereview.com/forum/index.php?threads/erin-reviews-chesky-lc1.62297/"}, {"label": "Audiogon: the LC1, a sonic bargain?", "url": "https://forum.audiogon.com/discussions/chesky-audio-lc1-bookshelf-speakers-a-sonic-bargain"}, {"label": "Chesky Audio: LC1", "url": "https://www.cheskyaudio.com/products/lc1-red"}]
+image: {"src": "../../assets/photos/fade-chesky-lc1-side.webp", "alt": "The dark grey Chesky LC1 on a stand, turned to show the large passive radiator on its side, with a patterned tweeter panel on the front", "fit": "cover", "tone": "graphite", "credit": "futureaudiophile.com"}
+thumb: {"src": "../../assets/photos/fade-chesky-lc1-side.webp", "alt": "The dark grey Chesky LC1 on a stand, turned to show the large passive radiator on its side, with a patterned tweeter panel on the front", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
-An owner who posts as JD_Spoon bought a pair of Chesky LC1s, said they sounded good enough to his hearing, and then sent them away to be measured. The results were not kind. Few of us are so brave about our purchases.
+One owner bought a pair of Chesky LC1s, said they sounded good enough, and then sent them away to be measured. The results were not kind. Few of us are so brave about our purchases.
 
 Photographers know the feeling. A lens can record soft corners, colour drift and crushed shadows on a test chart, then produce a lovely print from an exposure made with care in decent light. Neither sheet of paper is lying.
 
@@ -58,7 +58,7 @@ The engineering brief is more ambitious than the price would predict. The cabine
 
 On the sides are two eight-inch passive radiators, fluid-coupled and inertially balanced, tuned in an arrangement likened to a transmission line. Balancing a pair in this way has an obvious attraction. Moving in mirror image, their reaction forces can largely offset one another instead of rocking an 18-pound box on its stand. They also offer far more radiating area than the front of so small an enclosure could hold.
 
-![Textured panels flank the dome tweeter, with the mid/bass driver below and a round radiator set into the side of the dark grey cabinet.](../../assets/photos/fade-chesky-lc1-2.webp)
+![Textured panels flank the dome tweeter, with the mid/bass driver below and a round radiator set into the side of the dark grey cabinet.](../../assets/photos/fade-chesky-lc1-front.webp)
 
 *Textured panels flank the dome tweeter, with the mid/bass driver below and a round radiator set into the side of the dark grey cabinet. Photo: futureaudiophile.com.*
 
@@ -76,7 +76,7 @@ Several listeners' warmth centres on how hard the speaker is to locate. One revi
 
 These reports come with conditions, and the conditions belong to the evidence.
 
-Power is the first. Ron Nagle, who used a Parasound preamplifier, found that the speakers want a solid-state amplifier with "grunt and drive". He was working from the 86dB figure; the measured one only strengthens his point. A budget receiver in a large room is a poor bet. At one show demonstration the partner was Cambridge Audio's EXA integrated amplifier, fed from a laptop, with IsoAcoustics Aperta stands, Orea isolators and AudioQuest cables. The EXA costs $1,299, more than the black pair it was driving.
+Power is the first. Ron Nagle, who used a Parasound preamplifier, found that the speakers want a solid-state amplifier with some muscle. He was working from the 86dB figure; the measured one only strengthens his point. A budget receiver in a large room is a poor bet. At one show demonstration the partner was Cambridge Audio's EXA integrated amplifier, fed from a laptop, with IsoAcoustics Aperta stands, Orea isolators and AudioQuest cables. The EXA costs $1,299, more than the black pair it was driving.
 
 Placement is the second. Chesky advises three to four feet from the walls and stands of about 34 to 36 inches, with the sides left unobstructed on shelves or in nearfield use. A row of books pressed against a radiator is an obvious mistake. One reviewer used 36-inch stands, tweeters near ear level and about 25 degrees of toe-in, an arrangement that also respects the vertical-directivity problem. At AXPONA, driven by a Benchmark stack, the LC1 struck one visitor as forward and slightly bright, probably because it stood close to the wall in a small room.
 
@@ -86,7 +86,7 @@ The fourth is optional but telling. FutureAudiophile's reviewer added a REL T5 s
 
 So the print is real, but it was made under good light.
 
-![Stacked in black, a pair shows its twin diamond-shaped tweeter panels; how closely two such cabinets match is the sharpest question the bench has raised.](../../assets/photos/fade-chesky-lc1-3.webp)
+![Stacked in black, a pair shows its twin diamond-shaped tweeter panels; how closely two such cabinets match is the sharpest question the bench has raised.](../../assets/photos/cut-chesky-lc1-stack.webp)
 
 *Stacked in black, a pair shows its twin diamond-shaped tweeter panels; how closely two such cabinets match is the sharpest question the bench has raised. Photo: futureaudiophile.com.*
 

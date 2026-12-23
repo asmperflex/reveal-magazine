@@ -10,18 +10,21 @@ tier: "high"
 category: "amplification"
 product: "Duson PA50"
 dek: "A modest integrated amplifier that runs in Class A for its first few watts and then lets go."
-summary: "The hardest thing to build in a small house is a floor that changes without being noticed. Picture one in the Netherlands, narrow in the frontage and plain in the brick, whose best room is the vestibule."
+summary: "A plain Dutch integrated amplifier of the early 1990s, £650 in Britain, whose first eight watts are in class A. Two magazines tested it and disagreed. What each heard, and what to check now that Duson is gone."
 date: "2026-08-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£650"
+price: "£650 / UK, Hi-Fi World, 1993"
+priceUsd: 970
 type: "Integrated Amplifier"
-pros: ["Refinement and detail, a Dutch team wrote", "Smooth passage out of Class A"]
-cons: ["Input and speaker terminals crowded together", "Rivals judged better value in the same test"]
+pros: ["Refinement and detail, a Dutch magazine wrote", "Punchy with rock and jazz, according to Hi-Fi World", "First eight watts are in class A"]
+cons: ["Treble coarse in the British test", "No protection against short circuits", "The maker is no longer active"]
 pull: "Duson intended the glide from one condition to the other to be smooth."
-sources: [{"label": "World Radio History: magazine archive: Hi Fi World 1993 12", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1993/Hi-Fi-World-1993-12.pdf"}, {"label": "ronald.beetz.nl: hifi 03", "url": "https://ronald.beetz.nl/tom/hifi_03.html"}, {"label": "high-endforum.nl: duson set voor 2995 gulden cdtunerversterker", "url": "https://www.high-endforum.nl/topic/1966-duson-set-voor-2995-gulden-cdtunerversterker"}, {"label": "carousell.com.my: portable music players", "url": "https://www.carousell.com.my/audio/portable-music-players/amplifier-stereo/q-6022/"}, {"label": "acousticend.pl: sprzet audio", "url": "https://acousticend.pl/sprzet-audio/duson-pa-75/"}]
-image: {"src": "../../assets/photos/fade-duson-pa50-1.webp", "alt": "Decorative illustration, not a photograph of the PA50: a prelude to eight watts of Class A and the glide into Class AB.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-duson-pa50-1.webp", "alt": "Decorative illustration, not a photograph of the PA50: a prelude to eight watts of Class A and the glide into Class AB.", "fit": "cover", "tone": "graphite"}
+specs: [["Power", "50 W, first 8 W in class A"], ["Measured", "55 W into 8 ohms, 90 W into 4 ohms"], ["Distortion", "0.03 per cent"], ["Noise", "101 dB"], ["Sensitivity", "550 mV"], ["Inputs", "Five, including phono"]]
+specSource: "Hi-Fi World, December 1993"
+sources: [{"label": "Hi-Fi World: Duson PA50 test (December 1993, PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1993/Hi-Fi-World-1993-12.pdf"}, {"label": "Ronald Beetz: Dutch comparison of four amplifiers", "url": "https://ronald.beetz.nl/tom/hifi_03.html"}, {"label": "High-End Forum (Netherlands): Duson set", "url": "https://www.high-endforum.nl/topic/1966-duson-set-voor-2995-gulden-cdtunerversterker"}, {"label": "Hifi4sale: PA50 owner's description and photos", "url": "https://www.hifi4sale.net/t64826-duson-pa50-integrated-amplifier-sold"}]
+image: {"src": "../../assets/photos/cut-duson-pa50-top.webp", "alt": "The Duson PA50 seen from its corner: a low, mid-grey steel case with four square-edged knobs along the front", "fit": "contain", "tone": "studio", "credit": "Hifi4sale"}
+thumb: {"src": "../../assets/photos/cut-duson-pa50-top.webp", "alt": "The Duson PA50 seen from its corner: a low, mid-grey steel case with four square-edged knobs along the front", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -53,7 +56,7 @@ Pressed close to full output at high frequencies, the PA50's distortion rose to 
 
 The second finding is stranger. When the volume control was turned quickly, DC bounced on the output: the voltage at the loudspeaker terminals swung away from rest before settling again. *Hi-Fi World* read this as a sign of response extending well below the audible band, governed by DC servo circuits that act slowly, and flagged it as potentially problematic.
 
-The mechanism is easy to picture. A servo watches the output for any steady voltage and applies a correction to cancel it. Set to act very slowly, it leaves the lowest musical frequencies alone, but it also answers a sudden disturbance at its leisure. The measured response through CD, tuner and tape ran from 4Hz to 30kHz, and that lower figure sits far beneath the fundamental of any instrument likely to visit a domestic room. (The MM/MD phono input is a separate path, and these limits should not be assumed for it.)
+The mechanism is easy to picture. A servo watches the output for any steady voltage and applies a correction to cancel it. Set to act very slowly, it leaves the lowest musical frequencies alone, but it also answers a sudden disturbance at its leisure. The measured response through CD, tuner and tape ran from 4Hz to 30kHz, and that lower figure sits far beneath the fundamental of any instrument likely to visit a domestic room. (The MM/MC phono input is a separate path, and these limits should not be assumed for it.)
 
 The practical counsel is to turn the volume knob with a patient hand. A woofer asked to follow a slow lurch of voltage is doing work that has nothing to do with music.
 
@@ -85,6 +88,14 @@ That left the PA50 costing more than three times as much as the Marantz, without
 
 The daily fittings ask for some forbearance too. The fascia is spare: a mid-grey face with four rotary knobs, for volume, balance, listening source and recording source, and a small power button, all on a dark-grey enamelled steel case. The lettering is pale blue. The Dutch team found it completely illegible, leaving older users to guess the knob positions by touch. The balance control makes corrections of a few decibels, enough for an off-centre chair or a slightly lopsided room.
 
+![Close view of the PA50's front: the Duson name in pale blue and four grey knobs](../../assets/photos/fade-duson-pa50-front.webp)
+
+*The pale blue lettering that the Dutch testers could not read. Photo: Hifi4sale.*
+
 At the back the provision is generous for so plain a box. There are five inputs including phono, a tape-monitor loop, a pre-output and a binding post for earth, with gold-plated phono sockets and nickel-plated speaker posts. A fuse cover sits above a mains lead that is wired in permanently, which settles any thought of experimenting with power cables. The team complained that the input and speaker terminals are crowded together, making connection difficult. Given the absence of short-circuit protection, that difficulty deserves a good lamp and an unhurried quarter of an hour.
+
+![The rear of the PA50: rows of gold-plated sockets, red and black speaker posts and a fixed mains lead](../../assets/photos/fade-duson-pa50-rear.webp)
+
+*The crowded back panel, with the mains lead wired in for good. Photo: Hifi4sale.*
 
 And the sill? Neither survey complained of a lip there. Their quarrels were with the rooms beyond, where one party found the ceiling lower than the wattage promised and the other ran a hand along the wall and came away with grit. Perhaps that is the most a builder on a modest budget can ask, that nobody mentions the joint he worried over. It is an odd sort of success, since the visitor who never notices the threshold has no reason to thank anyone for it, and will spend his complaints on the parlour. But some people keep their evenings small. They play a quartet after supper, turn the handle gently, and stay in the vestibule until it is time for bed, never asking how large the rest of the house might be.

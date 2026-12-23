@@ -10,19 +10,21 @@ tier: "high"
 category: "rooms"
 product: "Custom Design FS 104 Signature"
 dek: "A steel speaker stand with several pillars, and a case for judging it by what you do not hear."
-summary: "Nobody looks at a sharp print and compliments the tripod. If the legs were stiff, the head held the camera firmly and the feet found solid ground through the grass, the support has left no evidence of itself."
+summary: "A British five-column steel stand for small loudspeakers, about $325 a pair in America, with a centre tube you can fill. What owners heard, how much filler is too much, and what to measure before you order."
 date: "2026-08-24"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$325 / pair, two-tone"
+price: "$325 / pair, two-tone, US dealer"
 priceUsd: 325
 type: "Speaker Stand"
-pros: ["Punchier bass with Monitor Audio Studio 6s", "Clearer separation, the same owner heard"]
-cons: ["Plate can obstruct a downward-firing port", "Plain steel makes no claim to be furniture"]
+pros: ["Punchier bass with Monitor Audio Studio 6s", "Clearer separation, the same owner heard", "Top plate can be made to order"]
+cons: ["Plate can obstruct a downward-firing port", "Outer tubes are slow to fill", "Looks industrial beside furniture"]
 pull: "With Monitor Audio Studio 6s, another owner heard punchier bass and a clearer separation between instruments."
-sources: [{"label": "customdesign.co.uk: speaker stands speaker stand supports custom built speaker stands high mass", "url": "https://www.customdesign.co.uk/speaker-stands-acoustic-steel-hifi-isolation-platform-speaker-stand-supports-hifi-stands-hifi-isolation-support-hifi-furniture-hifi-table-hifi-supports-hifi-isolation-stand-hifi-equipment-support-CDp-hifi-equipment-stand-speaker-stand-hifi-stand-supports/speaker-stands-speaker-stand-supports-custom-built-speaker-stands-high-mass-speaker-stands-mass-loading-speaker-stands-open-frame-speaker-stands-Supports-speaker-stand-hifi-stands-hifi-tables-speaker-stand-hifi-isolation-speakers-stand-support-speaker-sta/Speaker-Stands-FS-104-signature-Speaker-stands-acoustic-steel-performance-enhancing-speaker-stands-speaker-isolation-supports-FS104-Signature-speaker-stands-Acoustic-Steel-Isolation-top-plates-CD104s-speaker-stands-isolation-support-Speaker-Stand-HiFi-Fur?sort=pd.name&order=DESC"}, {"label": "customdesign.co.uk: speaker stands speaker stand supports custom built speaker stands high mass", "url": "https://www.customdesign.co.uk/speaker-stands-acoustic-steel-hifi-isolation-platform-speaker-stand-supports-hifi-stands-hifi-isolation-support-hifi-furniture-hifi-table-hifi-supports-hifi-isolation-stand-hifi-equipment-support-CDp-hifi-equipment-stand-speaker-stand-hifi-stand-supports/speaker-stands-speaker-stand-supports-custom-built-speaker-stands-high-mass-speaker-stands-mass-loading-speaker-stands-open-frame-speaker-stands-Supports-speaker-stand-hifi-stands-hifi-tables-speaker-stand-hifi-isolation-speakers-stand-support-speaker-sta/Speaker-stands-FS104-signature-Studio-monitor-speaker-stands-inert-filler-atabites-inert-filler-studio-monitor-1-metre-high-speaker-stands-fs-104-signature-studio-monitor-speaker-stands-39-inch-high-speaker-stands-studio-monitor-speaker-stands-custom-buil?sort=p.model&order=DESC&limit=50"}, {"label": "customdesign.co.uk: speaker stands speaker stand supports custom built speaker stands high mass", "url": "https://www.customdesign.co.uk/speaker-stands-acoustic-steel-hifi-isolation-platform-speaker-stand-supports-hifi-stands-hifi-isolation-support-hifi-furniture-hifi-table-hifi-supports-hifi-isolation-stand-hifi-equipment-support-CDp-hifi-equipment-stand-speaker-stand-hifi-stand-supports/speaker-stands-speaker-stand-supports-custom-built-speaker-stands-high-mass-speaker-stands-mass-loading-speaker-stands-open-frame-speaker-stands-Supports-speaker-stand-hifi-stands-hifi-tables-speaker-stand-hifi-isolation-speakers-stand-support-speaker-sta/ATC-SCM11-Speaker-Stands-Inert-Filler-ATC-speaker-stands-Atabites-Inert-Filler-HiFi-Stands-Hifi-Supports-hifi-furniture-hifi-table-ATC-speaker-stands-FS104-signature-ATC-scm11-speaker-stands-Atabites-inert-filler-wood-speaker-stands-custom-made-ATC-speake?sort=p.model&order=DESC&limit=75"}, {"label": "Naim Audio Community: system pics 2026", "url": "https://community.naimaudio.com/t/system-pics-2026/43068/1667"}, {"label": "Audiogon: custom design fs 104 signature speaker stands blk new in box speaker stands", "url": "https://www.audiogon.com/listings/lisbi7cc-custom-design-fs-104-signature-speaker-stands-blk-new-in-box-speaker-stands-mounts"}, {"label": "AudioKarma: the lexington listening lounge february 2 2021", "url": "https://audiokarma.org/forums/threads/the-lexington-listening-lounge%E2%84%A2-february-2-2021.947481/"}, {"label": "Naim Audio Community: system pics 2026", "url": "https://community.naimaudio.com/t/system-pics-2026/43068/1663"}]
-image: {"src": "../../assets/photos/fade-custom-design-fs-104-signature-1.webp", "alt": "Five columns, one job: a white speaker takes its place above the FS 104 Signature's steel frame", "fit": "cover", "tone": "graphite", "credit": "Custom Design"}
-thumb: {"src": "../../assets/photos/fade-custom-design-fs-104-signature-1.webp", "alt": "Five columns, one job: a white speaker takes its place above the FS 104 Signature's steel frame", "fit": "cover", "tone": "graphite"}
+specs: [["Columns", "Five, welded steel tube"], ["Heights", "510 and 610 mm, 990 mm studio version"], ["Top plate", "165 × 180 or 150 × 180 mm, 4 mm thick"], ["Base", "220 × 260 mm, 4 mm steel"], ["Spikes", "M8, adjustable, 25 mm"], ["Filler", "Two 1.6 kg bags per stand"]]
+specSource: "Custom Design"
+sources: [{"label": "Custom Design: maker's site", "url": "https://www.customdesign.co.uk/"}, {"label": "Naim Audio Community: owners' systems (2026)", "url": "https://community.naimaudio.com/t/system-pics-2026/43068/1667"}, {"label": "Audiogon: FS 104 Signature listing", "url": "https://www.audiogon.com/listings/lisbi7cc-custom-design-fs-104-signature-speaker-stands-blk-new-in-box-speaker-stands-mounts"}, {"label": "AudioKarma: owner's report (2021)", "url": "https://audiokarma.org/forums/threads/the-lexington-listening-lounge%E2%84%A2-february-2-2021.947481/"}, {"label": "Naim Audio Community: another owner's stands (2026)", "url": "https://community.naimaudio.com/t/system-pics-2026/43068/1663"}]
+image: {"src": "../../assets/photos/cut-custom-design-fs-104-signature-stand.webp", "alt": "The FS 104 in black: a wide central column with four slim tubes around it, on a base with adjustable feet", "fit": "contain", "tone": "studio", "credit": "Custom Design"}
+thumb: {"src": "../../assets/photos/cut-custom-design-fs-104-signature-stand.webp", "alt": "The FS 104 in black: a wide central column with four slim tubes around it, on a base with adjustable feet", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -30,7 +32,7 @@ Nobody looks at a sharp print and compliments the tripod. If the legs were stiff
 
 A stand-mount loudspeaker asks for much the same service from whatever sits beneath it. In the Custom Design FS 104 Signature, five steel columns stand in for the legs, a 4mm plate of damped "acoustic steel" for the head, and adjustable M8 spikes for the feet. The assembly has to hold a vibrating box at ear height and add as little as it can to what the box is saying.
 
-But no tripod maker offers you a bag of ground steel and suggests you tune the picture with it. Custom Design does. The filling is optional, and it is where the argument starts.
+At about $325 a pair from an American dealer, it is for the owner of a good small speaker who suspects that the furniture is getting a say in the sound. But no tripod maker offers you a bag of ground steel and suggests you tune the picture with it. Custom Design does. The filling is optional, and it is where the argument starts.
 
 ## Four Corners and a Centre
 
@@ -58,9 +60,9 @@ Strike a sheet of ordinary steel and it sings. The top plate here is made of som
 
 Its position is what counts. Sitting between a cabinet and a frame of hollow tubes, a damped plate can blunt what each would otherwise hand to the other at its own resonant frequencies. The hoped-for result is easiest to picture at the end of a note rather than the beginning. A plucked bass string should stop when the player stops it, and a piano chord should fade at the rate the room and the soundboard dictate, without a faint metallic companion fading alongside.
 
-![The meeting surface: four corner bolts and one at the centre on the black top plate, with the outer legs below](../../assets/photos/fade-custom-design-fs-104-signature-4.webp)
+![The top plate from above, cut in the shape of an H, with four corner bolts and one in the centre](../../assets/photos/cut-custom-design-fs-104-signature-top.webp)
 
-*The meeting surface: four corner bolts and one at the centre on the black top plate, with the outer legs below. Photo: Custom Design.*
+*The meeting surface, cut in the shape of an H: four corner bolts and one in the centre. Photo: Custom Design.*
 
 There is a tension in the maker's reasoning. Having damped the plate, Custom Design declines to use aluminium on the grounds that it can prevent mechanical feedback and reduce dynamics. The wording implies that some return of energy is welcome. The platform is meant to isolate, yet it is evidently not meant to be inert.
 
@@ -75,10 +77,6 @@ The spikes complete the path. They are zinc-plated M8, supplied with covers and 
 The centre column can be loaded, and Custom Design offers this as a way to fine-tune bass control. Its own Inert Filler has a pleasing economy about it: ground trimmings of acoustic steel, so that the offcuts of the damping plate return as ballast. It comes in 1.6kg bags, with two recommended per centre column at 610mm. That makes 3.2kg per stand, or four bags for a pair.
 
 Filling a tube does two things. It adds mass, which steadies the stand and shifts the frequencies at which it prefers to move. It also puts loose grains against the tube wall, where they rub on it and on one another and take energy out of the ringing. With a single filler, both effects change with every scoop. You cannot have more of one and keep the other where it was.
-
-![Before any filling: the central column stands ringed by four slimmer tubes, above a black base on adjustable spiked feet](../../assets/photos/fade-custom-design-fs-104-signature-2.webp)
-
-*Before any filling: the central column stands ringed by four slimmer tubes, above a black base on adjustable spiked feet. Photo: Custom Design.*
 
 The practical difficulty is getting the stuff in. One owner put the openings at about 3mm on the outer columns and around 10mm on the centre, and warned that Atacama's Atabites will not pass through them. Another reports using Atabites in the centre column of his 610mm pair without complaint. The safe course is to check the aperture on the stand in front of you before buying anything by the kilo, or to use the maker's finer filler.
 
@@ -102,9 +100,9 @@ Neat speakers turn up twice. The Motive SX3 gave excellent results on the 610mm 
 
 The owner with the ATC SCM7s had ProAc's Tablette 10 Signature next in line, and the H-shaped top was judged a near-ideal fit for it. That is a remark about dimensions rather than sound, but given the maker's faith in corners, it may be the more useful kind.
 
-![An open frame in black: four slender tubes, a top plate and a rectangular base on adjustable feet](../../assets/photos/fade-custom-design-fs-104-signature-3.webp)
+![A white two-way speaker on an FS 104 Signature with bright outer tubes, beside a table and a fireplace](../../assets/photos/fade-custom-design-fs-104-signature-room.webp)
 
-*An open frame in black: four slender tubes, a top plate and a rectangular base on adjustable feet. Photo: Custom Design.*
+*The two-tone version at home: bright outer tubes around a black centre column. Photo: Custom Design.*
 
 Custom versions have also been shown for Dali speakers and for Fyne Audio's F 500, and one dealer lists the Signature as suitable for medium to medium-heavy monitors. As for rivals, owners who switched from the Atacama Nexus and Nexus 6 preferred the FS 104 Signature for bass grip and imaging. The Solidsteel SS6 has been recommended on the Naim forum as another good stand, without a direct comparison.
 

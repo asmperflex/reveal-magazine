@@ -14,21 +14,21 @@ summary: "The 6moons review of the Audio Magic Oracle puts its weight at approxi
 date: "2026-07-22"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$8,500"
+price: "$8,500 / with liquid conductor upgrade"
 priceUsd: 8500
 type: "Power Conditioner"
 pros: ["Wider soundstage and lower noise reported", "Excellent build"]
 cons: ["Benefits depend on the mains you have", "Published weights do not agree"]
 pull: "When a source that praises the build also declines to wave the buyer through, I am inclined to listen."
-sources: [{"label": "6moons", "url": "http://6moons.com/audioreviews/audiomagic5/1.html"}, {"label": "Positive Feedback", "url": "https://www.positive-feedback.com/Issue27/rmaf6.htm"}, {"label": "6moons", "url": "http://www.6moons.com/audioreviews/audiomagic5/4.html"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/isochronism/posts?page=95"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/792?by_user=barbapapa#21332"}, {"label": "What's Best Forum: friday night listening", "url": "https://www.whatsbestforum.com/threads/friday-night-listening.28569/page-4#post-643406"}, {"label": "Head-Fi: thieaudio oracle mkiii", "url": "https://www.head-fi.org/showcase/thieaudio-oracle-mkiii.27471/reviews?order=rating"}, {"label": "StereoNET: audio magic audio magic oracle original eu ausfuhrung 230 v aber mit", "url": "https://radar.stereonet.com/listing/101919-audio-magic-audio-magic-oracle-original-eu-ausfuhrung-230-v-aber-mit"}, {"label": "d2dve11u4nyc18.cloudfront.net: audioquest niagara 5000 vs ps audio p5 mk2 dsp5", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/audioquest-niagara-5000-vs-ps-audio-p5-mk2-dsp5/by_member?username=audiotroy"}]
-image: {"src": "../../assets/photos/fade-audio-magic-oracle-2.webp", "alt": "The Oracle on its clear acrylic base, with multiple outlets, two black Liquid Air module boxes, a blue heatsink component and black cables tipped in green.", "fit": "cover", "tone": "graphite", "credit": "6moons.com"}
-thumb: {"src": "../../assets/photos/fade-audio-magic-oracle-2.webp", "alt": "The Oracle on its clear acrylic base, with multiple outlets, two black Liquid Air module boxes, a blue heatsink component and black cables tipped in green.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "6moons: Audio Magic Oracle, page 1", "url": "http://6moons.com/audioreviews/audiomagic5/1.html"}, {"label": "Positive Feedback: RMAF report", "url": "https://www.positive-feedback.com/Issue27/rmaf6.htm"}, {"label": "6moons: Audio Magic Oracle, page 4", "url": "http://www.6moons.com/audioreviews/audiomagic5/4.html"}, {"label": "Audiogon: owner discussions", "url": "https://forum.audiogon.com/"}, {"label": "Audiogon: owner systems", "url": "https://www.audiogon.com/systems/792?by_user=barbapapa"}, {"label": "What's Best Forum: Friday night listening", "url": "https://www.whatsbestforum.com/threads/friday-night-listening.28569/page-4"}, {"label": "StereoNET: Oracle 230 V listing", "url": "https://radar.stereonet.com/listing/101919-audio-magic-audio-magic-oracle-original-eu-ausfuhrung-230-v-aber-mit"}, {"label": "Audiogon: AudioQuest Niagara 5000 vs PS Audio P5", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/audioquest-niagara-5000-vs-ps-audio-p5-mk2-dsp5"}]
+image: {"src": "../../assets/photos/fade-audio-magic-oracle-above.webp", "alt": "The Oracle seen from above through its clear acrylic case: two black Liquid Air module boxes, a blue toroidal transformer and black cables tipped in green", "fit": "cover", "tone": "graphite", "credit": "6moons"}
+thumb: {"src": "../../assets/photos/fade-audio-magic-oracle-above.webp", "alt": "The Oracle seen from above through its clear acrylic case: two black Liquid Air module boxes, a blue toroidal transformer and black cables tipped in green", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 The 6moons review of the Audio Magic Oracle puts its weight at approximately 30 pounds. A used listing calls it a "massive 25-pound build." The review also supplies a metric figure, 12 kilograms, which works out to a little over 26 pounds and so agrees rather better with the seller than with its own imperial number. For most components this would be a footnote. Here it is a fair introduction, because the weight of an Oracle is one of the few claims about it that an owner could settle with a bathroom scale.
 
-The larger claims come with a larger number. The review lists the Oracle at $8,500 with its liquid conductor wiring upgrade, a good deal of money for a passive box that asks to be judged by what it takes away. Removal is hard to put on display. My starting position is doubt, and what follows weighs published testimony, not listening of my own: what the object is, what is said to be inside it, who vouches for it, and what each witness may have overlooked.
+The larger claims come with a larger number. The review lists the Oracle at $8,500 with its liquid conductor wiring upgrade, a good deal of money for a passive box that asks to be judged by what it takes away. Removal is hard to put on display. My starting position is doubt, and what follows weighs published testimony, not listening of my own: what the object is, what is said to be inside it, who vouches for it, and what each witness may have overlooked. The likely buyer already has the amplifiers, the speakers and the good cables, and suspects the wall.
 
 ## What the Box Does, and Declines to Do
 
@@ -52,11 +52,11 @@ The reasoning behind the Oracle is easy to follow. Interference rides in on the 
 
 As a hypothesis it is respectable. Equipment differs in how well its own power supply rejects mains-borne noise, and households differ enormously in how much of it they generate. The benefit should therefore vary from system to system, and even from one evening to the next as the neighbourhood's dimmers and chargers come and go. A buyer should expect exactly that, and distrust any promise of a fixed improvement.
 
-The means are murkier. An owner who posts as isochronism reports that the unit under discussion contains two Pulse Gen Modules, and believes these to be the same as the I.P.F. Modules in the Oracle. That is one owner's belief about an equivalence. It is a useful lead for a question to the manufacturer, and a poor substitute for a schematic.
+The means are murkier. One owner reports that the unit under discussion contains two Pulse Gen Modules, and believes these to be the same as the I.P.F. Modules in the Oracle. That is one owner's belief about an equivalence. It is a useful lead for a question to the manufacturer, and a poor substitute for a schematic.
 
-![Inside the open acrylic base: a blue toroidal transformer, black circuit breakers with green-tipped wiring, black braided cables and a red switch.](../../assets/photos/fade-audio-magic-oracle-1.webp)
+![Inside the acrylic case: a blue toroidal transformer, a circuit breaker and braided cables with green-tipped ends](../../assets/photos/fade-audio-magic-oracle-wiring.webp)
 
-*Inside the open acrylic base: a blue toroidal transformer, black circuit breakers with green-tipped wiring, black braided cables and a red switch. Photo: 6moons.com.*
+*Inside the acrylic case: a blue toroidal transformer, a circuit breaker and braided cables with green-tipped ends. Photo: 6moons.*
 
 The interior photograph raises a question of its own. A blue toroidal transformer is plainly visible, in a product that the review is clear is not an isolation transformer. The two need not conflict, because a toroid can do several jobs inside a chassis. If it sits in the main current path, it bears on the unit's behaviour with large amplifiers. If it serves some auxiliary circuit, it does not. This is the first thing I would ask Audio Magic to explain.
 
@@ -64,7 +64,7 @@ The liquid conductor wiring is the other headline feature, and because it is an 
 
 ## Witnesses for the Defence
 
-The most emphatic testimony comes from a contributor posting as audiotroy, who is a dealer. That fact belongs at the front of everything audiotroy says. Dealers handle more products than most owners ever will, which gives their comparisons breadth. They also work in a trade where a preference can have commercial consequences.
+The most emphatic testimony comes from a forum contributor who is a dealer. That fact belongs at the front of everything the dealer says. Dealers handle more products than most owners ever will, which gives their comparisons breadth. They also work in a trade where a preference can have commercial consequences.
 
 The account is certainly vivid. In a direct comparison between AudioQuest's $9,000 Niagara and what the dealer prices as a $9,000 Oracle, the system reportedly sounded worse with the Niagara, which was sent back the next day. The dealer adds that among many conditioners tried, from Audience, Running Springs, Shunyata, Isotek, Silver Circle and PS Audio, the Audio Magic was the most effective at producing noticeable improvements.
 
@@ -76,19 +76,19 @@ The same source reports using the unit with huge amplifiers and hearing no curre
 
 The dealer also volunteers a cost that the price tag hides. An Isotek Syncro active power cord is said to have made a huge difference with the Audio Magic, and the higher-end models are said to require two high-end cords. Anyone budgeting $8,500 should budget beyond it, check that any cords already owned actually fit the inlets, and ask how much of a reported gain belongs to the box and how much to what feeds it.
 
-An owner posting as emoonie brings a different kind of credibility: a long line of conditioners and regenerators owned since the mid-1980s, upon which the Oracle Liquid Power is said to have substantially improved. The reported gains are an expanded soundstage and a lower noise floor. The second is what one would hope for from EMI filtering. The first could follow from it. Our sense of a hall's size rests on faint, late reflections, and those are the first things lost when hash fills the gaps between notes. That is my inference about a mechanism, and no proof that it occurred.
+Another owner brings a different kind of credibility: a long line of conditioners and regenerators owned since the mid-1980s, upon which the Oracle Liquid Power is said to have substantially improved. The reported gains are an expanded soundstage and a lower noise floor. The second is what one would hope for from EMI filtering. The first could follow from it. Our sense of a hall's size rests on faint, late reflections, and those are the first things lost when hash fills the gaps between notes. That is my inference about a mechanism, and no proof that it occurred.
 
 The setup complicates the credit. This Oracle works alongside Audio Magic Pulse Gen ZX units and Nano-Liquid fuses, so the result belongs to an ensemble. The same owner observes that Audio Magic products can sound a bit subdued at first and need time to settle. A sceptic will reply that listeners settle too, and the two explanations are hard to separate at home. Either way, it is a good reason to negotiate a trial measured in weeks.
 
 The 6moons review is the most even-handed voice. It sets the Oracle beside the $8,500 Audience adeptResponse aR12, the $4,499 Running Springs Audio Dmitri and the $4,499 PS Audio PerfectWave Power Plant, allows that each has considerable virtue, and finds that the Oracle's build quality alone makes it a contender. That is a finding about construction, and it should not be quietly promoted into a finding about sound. Two of those three rivals cost little more than half as much.
 
-As for isochronism, everything in that system is plugged into the Oracle, 300B amplifiers included. It is a meaningful vote, since an owner is free to send amplifiers straight to the wall. A shortage of space also puts them directly above the unit, an arrangement I would not copy. Valve amplifiers shed heat, acrylic tolerates it less well than metal, and a clear plastic case will do nothing to screen one set of transformers from another. A 2011 Hong Kong show demonstration kept similar company, pairing the Oracle with Zu Audio Essence speakers and Line Magnetic valve electronics.
+The owner who counted the modules has gone further, and everything in that system is plugged into the Oracle, 300B amplifiers included. It is a meaningful vote, since an owner is free to send amplifiers straight to the wall. A shortage of space also puts them directly above the unit, an arrangement I would not copy. Valve amplifiers shed heat, acrylic tolerates it less well than metal, and a clear plastic case will do nothing to screen one set of transformers from another. A 2011 Hong Kong show demonstration kept similar company, pairing the Oracle with Zu Audio Essence speakers and Line Magnetic valve electronics.
 
 ## The Case for Hesitation
 
 The 6moons reviewer questions the Oracle's cost-effectiveness at its lofty price, and says that extensive listening to rivals is essential before deciding. When a source that praises the build also declines to wave the buyer through, I am inclined to listen.
 
-Others have paused at the same point. A contributor posting as barbapapa, shopping for a Cary Audio-based system, hesitated between the Oracle, Audio Magic's own Transcendence and the LessLoss Firewall. Another acquired a fully loaded Oracle to set against a Shunyata Hydra AV, with a Triton V2 planned to follow. Even emoonie, with all those decades of conditioners, has not compared the Oracle with the MiniRefII. These are people already persuaded that mains treatment matters. Their uncertainty is about whose, and at what price.
+Others have paused at the same point. One contributor, shopping for a Cary Audio-based system, hesitated between the Oracle, Audio Magic's own Transcendence and the LessLoss Firewall. Another acquired a fully loaded Oracle to set against a Shunyata Hydra AV, with a Triton V2 planned to follow. Even the owner with all those decades of conditioners has not compared the Oracle with the MiniRefII. These are people already persuaded that mains treatment matters. Their uncertainty is about whose, and at what price.
 
 The second-hand market adds a practical trap. A 2026 listing asks €3,500 for an original EU 230-volt unit. An asking price is not a sale, though it shows that a seller still expects the name to command serious money. The same listing speaks of "US Schuko sockets" requiring an adapter. Schuko is a European socket type, so the description is muddled as it stands. Ask for clear photographs of every inlet and outlet, and confirm the voltage before any money moves. A mains product is a poor place for improvisation.
 

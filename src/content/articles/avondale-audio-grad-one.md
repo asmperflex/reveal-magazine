@@ -1,6 +1,6 @@
 ---
 title: "How Much of a Room Should a Preamplifier Ask For?"
-seoTitle: "Avondale Audio Grad One review: owners' reports"
+seoTitle: "Avondale Audio Grad One review: owners' reports and price"
 brand: "avondale-audio"
 kind: "review"
 layout: "noir"
@@ -14,19 +14,20 @@ summary: "Somebody has to get up to turn it down. The Avondale Grad One has no r
 date: "2026-07-24"
 updated: "2026-12-23"
 readMinutes: 8
+price: "A$2,800 / used with ASX supply"
 type: "Preamplifier"
 pros: ["Smooth, refined version of a familiar sound", "Warmly recommended by former Naim owners"]
 cons: ["Demanding loudspeakers may ask for more", "Opinions differ on its tone"]
 pull: "The case in the Grad One's favour is put warmly by those who came to it from Naim."
-sources: [{"label": "What's Best Forum: recommendations for cartridge up to around 1000 gbp", "url": "https://www.whatsbestforum.com/threads/recommendations-for-cartridge-up-to-around-%C2%A31000-gbp.12016/#post-217629"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-259.html?s=a2664233644c4b5ea6a612fa46919baa"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-76142.html?s=73bf45d670a96f33fce3744d729ad3cb"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-33549.html?s=d3aea6183bec42fbce51ecac047e9c3f"}, {"label": "usaudiomart.com: avondale audio engineering grad one line stage cw asx power supply", "url": "https://www.usaudiomart.com/details/650330728-avondale-audio-engineering-grad-one-line-stage-cw-asx-power-supply"}, {"label": "de.trustpilot.com", "url": "https://de.trustpilot.com/review/avondaleaudio.com"}]
-image: {"src": "../../assets/photos/fade-avondale-audio-grad-one-1.webp", "alt": "The Grad One's green circuit board inside its black chassis, with two LS2 linestage boards, a brown transformer and the RCA sockets in view.", "fit": "cover", "tone": "graphite", "credit": "Avondale Audio"}
-thumb: {"src": "../../assets/photos/fade-avondale-audio-grad-one-1.webp", "alt": "The Grad One's green circuit board inside its black chassis, with two LS2 linestage boards, a brown transformer and the RCA sockets in view.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What's Best Forum: cartridges up to £1,000", "url": "https://www.whatsbestforum.com/threads/recommendations-for-cartridge-up-to-around-%C2%A31000-gbp.12016/"}, {"label": "The Art of Sound: Avondale thread", "url": "https://theartofsound.net/forum/archive/index.php/t-259.html"}, {"label": "The Art of Sound: Avondale owners", "url": "https://theartofsound.net/forum/archive/index.php/t-76142.html"}, {"label": "The Art of Sound: Avondale preamplifiers", "url": "https://theartofsound.net/forum/archive/index.php/t-33549.html"}, {"label": "US Audio Mart: Grad One with ASX supply", "url": "https://www.usaudiomart.com/details/650330728-avondale-audio-engineering-grad-one-line-stage-cw-asx-power-supply"}, {"label": "StereoNET: Grad One with ASX supply, listing", "url": "https://www.stereonet.com/forums/classifieds/item/14167-avondale-audio-grad-one-asx-psu-pre-amplifier/"}, {"label": "Pink Fish Media: Avondale preamplifiers", "url": "https://pinkfishmedia.net/forum/threads/avondale-pre-amps.256497/"}]
+image: {"src": "../../assets/photos/fade-avondale-audio-grad-one-bench.webp", "alt": "The Grad One's green circuit board in its black chassis on a workbench, with two LS2 line-stage boards and a brown transformer in view", "fit": "cover", "tone": "graphite", "credit": "Avondale Audio"}
+thumb: {"src": "../../assets/photos/fade-avondale-audio-grad-one-bench.webp", "alt": "The Grad One's green circuit board in its black chassis on a workbench, with two LS2 line-stage boards and a brown transformer in view", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
 Somebody has to get up to turn it down. The Avondale Grad One has no remote control, so the volume knob must be reached by hand, and the first thing the preamplifier changes in a house is where the chair goes. Some owners will draw it up to the rack. Others will accept a short walk between one record and the next. A second box, the power supply, joins the first through a lead with a five-pin DIN plug, and the pair claims two places on the shelf where one might have been expected. None of this is hard to live with. It becomes a matter of habit and furniture, in the way that a favourite reading lamp decides which end of the sofa belongs to whom.
 
-Looks will not plead its case. One owner complained that it resembled laboratory equipment, and it is fair to ask what such an object is doing in a sitting room. Avondale Audio, Les Wolstenholme's small British company, is known chiefly for modifying and upgrading Naim electronics, and the Grad One reads as the work of someone whose attention goes first to circuits and supplies. Built in small numbers, it has been in domestic use since at least 2008 and was still being discussed in the 2020s. Those who keep it have presumably made their peace with its plainness, much as one comes to like a sturdy kitchen table that was never chosen for its legs.
+Looks will not plead its case. One owner complained that it resembled laboratory equipment, and it is fair to ask what such an object is doing in a sitting room. Avondale Audio, Les Wolstenholme's small British company, is known chiefly for modifying and upgrading Naim electronics, and the Grad One reads as the work of someone whose attention goes first to circuits and supplies. Built in small numbers, it has been in domestic use since at least 2008 and was still being discussed in the 2020s. Those who keep it have presumably made their peace with its plainness, much as one comes to like a sturdy kitchen table that was never chosen for its legs. We found no original list price. As a guide to the used market, one Australian owner has asked A$2,800 for a serviced example with the ASX supply, and the natural buyer is a Naim listener curious about life next door.
 
 ## Within Arm's Reach
 

@@ -1,6 +1,6 @@
 ---
 title: "Against the Voltage Source, Eighty Ohms of Refusal"
-seoTitle: "First Watt F1 review: owners' reports"
+seoTitle: "First Watt F1 review: owners' reports and price"
 brand: "first-watt"
 kind: "review"
 layout: "poster"
@@ -14,19 +14,21 @@ summary: "Connect a First Watt F1 to a typical loudspeaker and its own manual ex
 date: "2026-07-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$2,500 / 2004"
+priceUsd: 2500
 type: "Power Amplifier"
 pros: ["Crisper outlines and more detail with the right driver", "Stronger dynamic contrast"]
 cons: ["Disappoints with typical loudspeakers", "Runs hot and needs open air"]
 pull: "The F1 draws notes with a crisper outline, exposes more detail and makes more of a dynamic contrast."
-sources: [{"label": "firstwatt.com", "url": "https://www.firstwatt.com/product/f1/?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail"}, {"label": "firstwatt.com: prod f1 man", "url": "https://www.firstwatt.com/wp-content/uploads/2023/08/prod_f1_man.pdf"}, {"label": "firstwatt.com", "url": "https://www.firstwatt.com/product/f1j/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/content/listening-25#comments"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/1204/firstwattf1.htm"}, {"label": "6moons", "url": "http://www.6moons.com/audioreviews/firstwatt2/f2_5.html"}, {"label": "diyAudio: starting an f1 for the first time", "url": "https://www.diyaudio.com/community/threads/starting-an-f1-for-the-first-time.161788/"}, {"label": "Head-Fi: k1000 amps first watt f1 red wine audio signature 30 a mini blog", "url": "https://www.head-fi.org/threads/k1000-amps-first-watt-f1-red-wine-audio-signature-30-a-mini-blog.189756/page-8"}, {"label": "Audiogon: pass first watt models confused", "url": "https://forum.audiogon.com/discussions/pass-first-watt-models-confused?highlight=first%2Bwatt"}, {"label": "Audiogon: first watt f 1 first edition by nelson pass solid state", "url": "https://www.audiogon.com/listings/lisa81hc-first-watt-f-1-first-edition-by-nelson-pass-solid-state?refsource=hifishark"}, {"label": "passlabs.com: product tags", "url": "https://www.passlabs.com/product_tags/firstwatt/"}, {"label": "vandersteen.com: ask richard", "url": "https://www.vandersteen.com/support/ask-richard"}]
-image: {"src": "../../assets/photos/fade-first-watt-f1-1.webp", "alt": "Inside the family: an interior view from the wider First Watt range, not the F1.", "fit": "cover", "tone": "graphite", "credit": "tonepublications.com"}
-thumb: {"src": "../../assets/photos/fade-first-watt-f1-1.webp", "alt": "Inside the family: an interior view from the wider First Watt range, not the F1.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "First Watt: F1", "url": "https://www.firstwatt.com/product/f1/"}, {"label": "First Watt: F1 owner's manual (PDF)", "url": "https://www.firstwatt.com/wp-content/uploads/2023/08/prod_f1_man.pdf"}, {"label": "First Watt: F1J", "url": "https://www.firstwatt.com/product/f1j/"}, {"label": "Stereophile: Listening #25", "url": "https://www.stereophile.com/content/listening-25"}, {"label": "Enjoy the Music: First Watt F1", "url": "https://enjoythemusic.com/magazine/equipment/1204/firstwattf1.htm"}, {"label": "6moons: First Watt F2", "url": "http://www.6moons.com/audioreviews/firstwatt2/f2_5.html"}, {"label": "diyAudio: starting an F1 for the first time", "url": "https://www.diyaudio.com/community/threads/starting-an-f1-for-the-first-time.161788/"}, {"label": "Head-Fi: K1000 amplifiers, First Watt F1", "url": "https://www.head-fi.org/threads/k1000-amps-first-watt-f1-red-wine-audio-signature-30-a-mini-blog.189756/page-8"}, {"label": "Audiogon: First Watt models compared", "url": "https://forum.audiogon.com/discussions/pass-first-watt-models-confused"}, {"label": "Audiogon: F1 first edition listing", "url": "https://www.audiogon.com/listings/lisa81hc-first-watt-f-1-first-edition-by-nelson-pass-solid-state"}, {"label": "Pass Labs: First Watt", "url": "https://www.passlabs.com/product_tags/firstwatt/"}, {"label": "Vandersteen: Ask Richard", "url": "https://www.vandersteen.com/support/ask-richard"}]
+image: {"src": "../../assets/photos/cut-first-watt-f1-front.webp", "alt": "The First Watt F1 in blue-black anodised aluminium, its engraved badge on the front panel and ventilation slots along the top", "fit": "contain", "tone": "studio", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-first-watt-f1-front.webp", "alt": "The First Watt F1 in blue-black anodised aluminium, its engraved badge on the front panel and ventilation slots along the top", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
 Connect a First Watt F1 to a typical loudspeaker and its own manual expects you to be disappointed. The warning is sincere, and it follows from a question most amplifiers never raise: when a driver's impedance shifts with frequency and temperature, which quantity should stay faithful to the signal, the voltage across the coil or the current through it?
 
-The F1, released around 2004, answers with current. It is a two-channel transconductance amplifier in balanced single-ended Class A, a circuit that turns an input voltage into a proportional output current. Nelson Pass set up First Watt as a kitchen-table outlet for designs that did not suit Pass Labs, and this one was aimed at high-efficiency full-range drivers from the likes of Lowther and Fostex. Its heresy is an output impedance of 80 ohms, ten times the nominal load on which most amplifier ratings are quoted. Convention wants that figure as near zero as the designer can manage.
+The F1, released around 2004 and listed at $2,500 that December, answers with current. It is a two-channel transconductance amplifier in balanced single-ended Class A, a circuit that turns an input voltage into a proportional output current. Nelson Pass set up First Watt as a kitchen-table outlet for designs that did not suit Pass Labs, and this one was aimed at high-efficiency full-range drivers from the likes of Lowther and Fostex. Its heresy is an output impedance of 80 ohms, ten times the nominal load on which most amplifier ratings are quoted. Convention wants that figure as near zero as the designer can manage.
 
 ## What the Coil Is Told
 
@@ -35,6 +37,10 @@ The force on a voice coil is the product of magnetic flux density, the length of
 A current source withdraws that vote. Set the current and the force follows, and with it the control of voice-coil acceleration that Pass was after. Series resistance may change and series inductance may oppose, but within the amplifier's voltage range the output current stays close to where the input put it. The coil still heats and its resistance still rises. The F1 raises the voltage across it to suit.
 
 The gain figure shows how this works in practice. Officially it is 14 dB into 8 ohms, a voltage ratio of about five. Allowing for the 80-ohm output impedance in parallel with that load, the transconductance comes to roughly 0.7 amps per volt. Raise the load impedance and the voltage gain rises with it, which is precisely what a voltage source is designed to prevent.
+
+![Inside the F1: the toroidal transformer, the bank of supply capacitors, and one narrow circuit board along each side for each channel](../../assets/photos/fade-first-watt-f1-inside.webp)
+
+*Inside the F1: the toroidal transformer, the bank of supply capacitors, and one narrow circuit board along each side for each channel. Photo: Stereophile.*
 
 The circuit is spare. Each channel has one gain stage: a differential pair of MOSFETs, biased by three more wired as constant-current sources. That makes five devices and no negative feedback, apart from a DC loop that holds the operating points. The Son of Zen, a DIY relative, uses resistors where the F1 uses current sources. The substitution improves efficiency and noise rejection, and lifts output impedance from about 16 ohms to 80.
 

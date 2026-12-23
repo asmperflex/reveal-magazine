@@ -10,25 +10,27 @@ tier: "high"
 category: "loudspeakers"
 product: "DeVore Fidelity Gibbon X"
 dek: "A floorstander whose bamboo walls are part of the design and not merely its dress."
-summary: "Part of this cabinet is meant to vibrate. DeVore Fidelity builds the Gibbon X as two structures, one inside the other: an inner enclosure of plywood and an outer shell of solid bamboo, assembled by hand."
+summary: "John DeVore's Gibbon X is a slim bamboo tower with four drivers and a cabinet partly built to move. It cost $11,000 a pair at launch. What Stereophile measured, where it works in a room, and which amplifiers owners prefer."
 date: "2026-08-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$11,000 / pair, launch"
+price: "$11,000 / pair, Stereophile, 2013"
 priceUsd: 11000
 type: "Floorstanding Speaker"
-pros: ["A magical match with a Leben amplifier, one owner found", "Test bench results that found things to admire"]
-cons: ["Bass less tight than a sealed box", "Loudness has a limit"]
+pros: ["An easy load, close to 6 ohms at its lowest", "Clean decay on Stereophile's bench", "A magical match with a Leben amplifier, one owner found"]
+cons: ["Bass less tight than a sealed box", "Recessed lower midrange, as measured", "Loudness has a limit"]
 pull: "In most loudspeakers a second layer is there to make the first one quieter."
-sources: [{"label": "devorefidelity.com: devore fidelity gibbon x speakers", "url": "https://devorefidelity.com/devore-fidelity-speakers/gibbon-series/devore-fidelity-gibbon-x-speakers/?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail"}, {"label": "devorefidelity.com", "url": "http://www.devorefidelity.com/StereophileInterview.pdf"}, {"label": "devorefidelity.com", "url": "https://devorefidelity.com/"}, {"label": "Stereophile: devore fidelity gibbon x loudspeaker measurements", "url": "https://www.stereophile.com/content/devore-fidelity-gibbon-x-loudspeaker-measurements?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "Stereophile: john devore gibbon x", "url": "https://stereophile.com/content/john-devore-gibbon-x"}, {"label": "Stereophile: devore fidelity gibbon x", "url": "https://www.stereophile.com/content/devore-fidelity-gibbon-x?qt-related_posts=0#qt-related_posts"}, {"label": "Audiogon: devore fidelity gibbon x full range", "url": "https://www.audiogon.com/listings/lisb91a0-devore-fidelity-gibbon-x-full-range?refsource=hifishark"}, {"label": "What's Best Forum: devore fidelity gibbon x", "url": "https://www.whatsbestforum.com/threads/devore-fidelity-gibbon-x.19138/#top"}, {"label": "Audiogon: upgrade from devore nines", "url": "https://forum.audiogon.com/discussions/upgrade-from-devore-nines"}, {"label": "hifivision.com: stereophile recommend components 2021 awards some brands represented by", "url": "https://www.hifivision.com/threads/stereophile-recommend-components-2021-awards-some-brands-represented-by-absolute-phase.84079/"}, {"label": "TMR Audio: devore fidelity gibbon x floorstanding speaker pair bamboo", "url": "https://tmraudio.com/products/devore-fidelity-gibbon-x-floorstanding-speaker-pair-bamboo"}, {"label": "cnet.com: denver takes high end audio to new heights pictures", "url": "https://www.cnet.com/pictures/denver-takes-high-end-audio-to-new-heights-pictures/3/"}]
-image: {"src": "../../assets/photos/fade-devore-fidelity-gibbon-x-owners-1.webp", "alt": "Light wood sides frame a gloss black baffle, where a large cone and a smaller dome sit with the DeVore Fidelity lettering.", "fit": "cover", "tone": "graphite", "credit": "cnet.com"}
-thumb: {"src": "../../assets/photos/fade-devore-fidelity-gibbon-x-owners-1.webp", "alt": "Light wood sides frame a gloss black baffle, where a large cone and a smaller dome sit with the DeVore Fidelity lettering.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three-way, ported floorstander"], ["Drivers", "0.75 in dome, 7 in midrange, two 9 in woofers"], ["Sensitivity", "90 dB claimed, 88.8 dB measured"], ["Impedance", "8.5 ohms nominal"], ["Dimensions", "44 × 9 × 17.5 in"]]
+specSource: "DeVore Fidelity and Stereophile"
+sources: [{"label": "DeVore Fidelity: Gibbon X product page", "url": "https://devorefidelity.com/devore-fidelity-speakers/gibbon-series/devore-fidelity-gibbon-x-speakers/"}, {"label": "DeVore Fidelity: Stereophile interview (PDF)", "url": "http://www.devorefidelity.com/StereophileInterview.pdf"}, {"label": "Stereophile: Gibbon X measurements", "url": "https://www.stereophile.com/content/devore-fidelity-gibbon-x-loudspeaker-measurements"}, {"label": "Stereophile: John DeVore's Gibbon X (2013)", "url": "https://stereophile.com/content/john-devore-gibbon-x"}, {"label": "Stereophile: Gibbon X review", "url": "https://www.stereophile.com/content/devore-fidelity-gibbon-x"}, {"label": "Audiogon: Gibbon X listing", "url": "https://www.audiogon.com/listings/lisb91a0-devore-fidelity-gibbon-x-full-range"}, {"label": "What's Best Forum: Gibbon X thread", "url": "https://www.whatsbestforum.com/threads/devore-fidelity-gibbon-x.19138/"}, {"label": "Audiogon: upgrading from DeVore Nines", "url": "https://forum.audiogon.com/discussions/upgrade-from-devore-nines"}, {"label": "TMR Audio: used Gibbon X pair", "url": "https://tmraudio.com/products/devore-fidelity-gibbon-x-floorstanding-speaker-pair-bamboo"}, {"label": "CNET: Denver show pictures", "url": "https://www.cnet.com/pictures/denver-takes-high-end-audio-to-new-heights-pictures/3/"}]
+image: {"src": "../../assets/photos/cut-devore-fidelity-gibbon-x-owners-pair.webp", "alt": "A pair of Gibbon X towers in bamboo: one from the front with its dome and midrange driver, one turned to show the woofer on its side", "fit": "contain", "tone": "studio", "credit": "DeVore Fidelity"}
+thumb: {"src": "../../assets/photos/cut-devore-fidelity-gibbon-x-owners-pair.webp", "alt": "A pair of Gibbon X towers in bamboo: one from the front with its dome and midrange driver, one turned to show the woofer on its side", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
-Part of this cabinet is meant to vibrate. DeVore Fidelity builds the Gibbon X as two structures, one inside the other: an inner enclosure of plywood and an outer shell of solid bamboo, assembled by hand. In most loudspeakers a second layer is there to make the first one quieter. Here the arrangement is interrupted. The bass enclosure is divided into four tuned chambers, and in the one just above the lowest, the plywood box has no side walls. At that height, only bamboo stands between the air inside the speaker and the room outside it. The omission is deliberate, and it leaves the outer walls free to move.
+Part of this cabinet is meant to vibrate. DeVore Fidelity builds the Gibbon X as two structures, one inside the other: an inner enclosure of plywood and an outer shell of solid bamboo, assembled by hand. In most loudspeakers a second layer is there to make the first one quieter. Here, in a speaker that cost $11,000 a pair when Stereophile first saw it in 2013, the arrangement is interrupted. The bass enclosure is divided into four tuned chambers, and in the one just above the lowest, the plywood box has no side walls. At that height, only bamboo stands between the air inside the speaker and the room outside it. The omission is deliberate, and it leaves the outer walls free to move.
 
-The manufacturer's account of the same object pulls in another direction. It presents the Gibbon X as the reference speaker of the Gibbon line: absolutely full-range, utterly transparent, easy to drive and easy to place in any room. Transparency ordinarily means that a component adds as little of itself as possible. A panel permitted to vibrate may well add something. The two ideas can be reconciled, since a designer decides which resonances to suppress and which to manage, but they sit uneasily together. The rest of the design does nothing to hurry them toward agreement.
+The manufacturer's account of the same object pulls in another direction. It presents the Gibbon X as the reference speaker of the Gibbon line: absolutely full-range, utterly transparent, easy to drive and easy to place in any room. Transparency ordinarily means that a component adds as little of itself as possible. A panel permitted to vibrate may well add something. The two ideas can be reconciled, since a designer decides which resonances to suppress and which to manage, but they sit uneasily together. Anyone shopping for a slim, easily driven tower should understand both before paying. The rest of the design does nothing to hurry them toward agreement.
 
 ## The Wall That Isn't There
 
@@ -60,7 +62,7 @@ The electrical load is well mannered too. DeVore rates it at 8.5 ohms nominal, w
 
 In a room, the portrait gains some context. John Atkinson's spatially averaged measurements, made with an Ayre EX-8 integrated, allowed a comparison with the small KEF LS50. The Gibbon X delivered more low bass, and cleaner low frequencies; the KEF had more energy in the presence region. Both results follow from the design. Two 9-inch woofers should outreach a compact monitor, and a speaker with a presence dip should sound less forward in that band.
 
-![The rear view shows dark wood grain, a rear plate, two ports, gold-tone spiked feet and a round grille on the side.](../../assets/photos/fade-devore-fidelity-gibbon-x-owners-2.webp)
+![The rear view shows dark wood grain, a rear plate, two ports, gold-tone spiked feet and a round grille on the side.](../../assets/photos/cut-devore-fidelity-gibbon-x-owners-rear.webp)
 
 *The rear view shows dark wood grain, a rear plate, two ports, gold-tone spiked feet and a round grille on the side. Photo: kjwestone.co.uk.*
 
@@ -84,7 +86,7 @@ Amplifiers make useful character witnesses. After comparisons at home, one owner
 
 Tubes recur in these accounts, and there is a plausible reason. One listener felt that they somewhat eased the recessed lower-midrange character that the measurements show. A tube amplifier cannot redraw a crossover. Its own tonal balance, and its interaction with a speaker's impedance, can shift emphasis slightly; into a load this gentle, any such shift is likely to be modest. Treat it as seasoning, then, and do the serious work with placement.
 
-Solid state has its own credentials. John DeVore demonstrated the speaker at CES with a Sugden amplifier, and an AudioStream writer used it as a reference with an Ayre AX5. Leanness is the thing to avoid. By one forum account, the reviewer Jim Austin swapped out Pass monoblocks, which were too lean, for PS Audio hybrids. A speaker already reserved in its lower midrange has little body to spare.
+Solid state has its own credentials. John DeVore demonstrated the speaker at CES with a Sugden amplifier, and a reviewer for one of Stereophile's sister websites used it as a reference with an Ayre AX5. Leanness is the thing to avoid. By one forum account, the reviewer Jim Austin swapped out Pass monoblocks, which were too lean, for PS Audio hybrids. A speaker already reserved in its lower midrange has little body to spare.
 
 Power is a smaller concern, within limits. One owner drove the X loudly with 27 watts, which on the measured sensitivity allows roughly 103dB from one speaker at a metre, on paper. A 9-watt single-ended triode starts nearly 5dB lower. It proved a poor match for one owner, who sold the speakers and remarked that they were barely broken in at 200 to 250 hours. The Voxativ 9.87 has been named as a better partner for an amplifier of that kind. A benign impedance helps a small amplifier; it does not enlarge it.
 
@@ -93,10 +95,6 @@ Rivals testify too. Against DeVore's own Orangutan O/96, one listener preferred 
 Stereophile's reviewer reported dynamics that could startle, realism well beyond that of his own DeVore Nines, and better imaging than he had heard from the company's other models. An owner who came from Zu described a huge gap in performance, and another listener judged the DeVore far more natural and coherent than the Zu. One listener chose the Harbeth 40.2 instead, while calling both good. Another considered the X great value and wanted to hear it against speakers costing three or four times as much, the Wilson Alexia among them.
 
 Anyone shopping for a used pair should walk around it first. One dealer's listing showed damage to the top front corners. The original boxes are very large, enough for one owner to prefer local pickup.
-
-![Two Gibbon X speakers in gloss black stand side by side on light wood-tone feet.](../../assets/photos/fade-devore-fidelity-gibbon-x-owners-3.webp)
-
-*Two Gibbon X speakers in gloss black stand side by side on light wood-tone feet. Photo: vinylsound.com.*
 
 ## What the Bamboo Admits
 

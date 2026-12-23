@@ -14,15 +14,15 @@ summary: "The parts count for the crossover in the Epicure EPI 100 is one. A sin
 date: "2026-07-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$110 / 1980"
-priceUsd: 110
+price: "$89 each / US, Audio, May 1970; about $110 in 1980"
+priceUsd: 89
 type: "Bookshelf Speaker"
 pros: ["Open, precise tweeter", "Punchy, crisp bass"]
-cons: ["Lower midrange presence for one owner", "Older tweeters need gentle volume"]
+cons: ["Little below 45 Hz", "Lower midrange presence for one owner", "Older tweeters need gentle volume"]
 pull: "Another calls the tweeter open and precise."
-sources: [{"label": "AudioKarma", "url": "https://audiokarma.org/forums/threads/epi-100.166036/#footer"}, {"label": "Audiogon: anyone else own epi epicure quot back in the day quot", "url": "https://forum.audiogon.com/discussions/anyone-else-own-epi-epicure-quot-back-in-the-day-quot?sort_order=desc"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/omnidirectional-loudspeakers-best-design-available.19024/page-22#post-1405253"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?members/mrpajamas.60578/recent-content"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/epi/100/"}, {"label": "humanspeakers.com: epi a100", "url": "http://www.humanspeakers.com/e/epi-a100.htm"}]
-image: {"src": "../../assets/photos/fade-epicure-epi-100-1.webp", "alt": "Walnut veneer and black front panels, each pairing a gold-ringed tweeter with a large dark-coned woofer: the two drivers on which the case rests.", "fit": "cover", "tone": "graphite", "credit": "community.classicspeakerpages.net"}
-thumb: {"src": "../../assets/photos/fade-epicure-epi-100-1.webp", "alt": "Walnut veneer and black front panels, each pairing a gold-ringed tweeter with a large dark-coned woofer: the two drivers on which the case rests.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio: Epicure EPI-100 profile (May 1970)", "url": "https://gammaelectronics.xyz/audio_05-1970_epi.html"}, {"label": "Human Speakers: EPI 100 versions and specifications", "url": "https://www.humanspeakers.com/e/epi100.htm"}, {"label": "Human Speakers: EPI A100", "url": "http://www.humanspeakers.com/e/epi-a100.htm"}, {"label": "Vintage Technology Archive: EPI 100", "url": "https://vintagetechnologyarchive.com/audio/epi/100/"}, {"label": "AudioKarma: EPI 100", "url": "https://audiokarma.org/forums/threads/epi-100.166036/"}, {"label": "Audiogon: who owned EPI back in the day?", "url": "https://forum.audiogon.com/discussions/anyone-else-own-epi-epicure-quot-back-in-the-day-quot"}, {"label": "Audio Science Review: omnidirectional loudspeakers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/omnidirectional-loudspeakers-best-design-available.19024/page-22"}]
+image: {"src": "../../assets/photos/fade-epicure-epi-100-open.webp", "alt": "A pair of EPI 100s without grilles: walnut veneer, black baffles, a gold-ringed tweeter above a large woofer in each", "fit": "cover", "tone": "graphite", "credit": "community.classicspeakerpages.net"}
+thumb: {"src": "../../assets/photos/fade-epicure-epi-100-open.webp", "alt": "A pair of EPI 100s without grilles: walnut veneer, black baffles, a gold-ringed tweeter above a large woofer in each", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -32,7 +32,7 @@ The explanation is less incriminating. A lone series capacitor forms a first-ord
 
 ## The suspicious economy
 
-The circumstances do not at first help the defence. The EPI 100 was a mass-market bookshelf speaker, produced from roughly 1970 to 1980, with later versions running into the early 1980s. An advertisement from January 1980 put its price at around $110. Human Speakers lists a suggested retail price of $300 for the later version, a different figure for a different iteration. Either way, this was a product built to be affordable.
+The circumstances do not at first help the defence. The EPI 100 was a mass-market bookshelf speaker, produced from roughly 1970 to 1980, with later versions running into the early 1980s. *Audio* gave the price as $89 in May 1970, and an advertisement from January 1980 put it at around $110. Human Speakers lists a suggested retail price of $300 for the later version, a different figure for a different iteration. Either way, this was a product built to be affordable.
 
 It was also built in quantity. EPI's advertising claimed more than half a million units sold, which is the company's own number and should be weighed as such. Consumer Reports gave the speaker top ratings, and that is testimony from a party with no cabinet to sell. Neither proves that one capacitor was the right answer. Together they suggest that a great many buyers, and at least one independent tester, found no scandal in it.
 
@@ -58,11 +58,11 @@ The tweeter has been credited with near-hemispherical dispersion. If so, the tre
 
 Version matters too. Early EPI 100s used butyl rubber woofer surrounds and a tweeter with a masonite flange and a linen dome. Later ones used foam surrounds and a tweeter with a plastic flange and a phenolic dome. These are changes to the moving parts and their mounting, in a design where the moving parts do nearly all the shaping. Two examples bearing the same model number should not be assumed to sound alike.
 
-![Behind a dark woven grille and a small brass EPI badge at lower left, the arithmetic is unchanged: two drivers and one capacitor.](../../assets/photos/fade-epicure-epi-100-2.webp)
+![The EPI 100 pair with dark woven grilles and small brass EPI badges at lower left](../../assets/photos/fade-epicure-epi-100-grilles.webp)
 
 *Behind a dark woven grille and a small brass EPI badge at lower left, the arithmetic is unchanged: two drivers and one capacitor. Photo: community.classicspeakerpages.net.*
 
-The advertising also spoke of treble nuance that most speakers lost, and of pure, uncolored sound. Advertisements say such things. What can be granted is narrower: a small dome, broad dispersion and a minimal filter are reasonable means toward an open top end. Whether they arrived there is a question for witnesses.
+The advertising also spoke of treble nuance that most speakers lost, and of pure, uncoloured sound. Advertisements say such things. What can be granted is narrower: a small dome, broad dispersion and a minimal filter are reasonable means toward an open top end. The May 1970 test in *Audio* is some support: it measured a smooth response from about 55 Hz to 15 kHz, rolling off sharply below 45 Hz, praised the lifelike percussion and a dispersion close to omnidirectional, and also noted front panels that worked loose and had to be glued back. Whether they arrived there is a question for witnesses.
 
 ## Cross-examination
 
@@ -74,7 +74,7 @@ Against the Dynaco A-25, the testimony splits. One owner found the EPI punchier 
 
 The comparison with the AR-4x goes better for the Epicure. Several owners prefer it, citing a clearer, brighter tweeter and superior bass. Yet one who had lived with both found each of them lacking in midrange presence. This deserves attention, because the midrange is precisely where the minimal crossover asks the two drivers to cooperate. It does not convict the capacitor. An 8-inch cone working up toward 2 kHz narrows its output as it climbs, and either cause could leave a singer standing a step behind the band.
 
-Then comes the outright dissent. One listener, comparing the EPI 100 with modern speakers, found it closed-in and wooly, with rolled-off treble and bass that did not go very low. The last charge is conceded by the specifications. The first two sit awkwardly beside "open and precise", though the contradiction may be less mysterious than it looks. A speaker of this age with its original electrolytic capacitor may no longer be the speaker that left the factory. That is a possible explanation, not an acquittal, and anyone accustomed to current designs should take the complaint seriously.
+Then comes the outright dissent. One listener, comparing the EPI 100 with modern speakers, found it closed-in and woolly, with rolled-off treble and bass that did not go very low. The last charge is conceded by the specifications. The first two sit awkwardly beside "open and precise", though the contradiction may be less mysterious than it looks. A speaker of this age with its original electrolytic capacitor may no longer be the speaker that left the factory. That is a possible explanation, not an acquittal, and anyone accustomed to current designs should take the complaint seriously.
 
 The relatives offer a little corroboration. The Genesis 1 and the Epicure Model 10 are regarded as close kin, with similar drivers. An owner of both the Genesis 1+ and the EPI 100V reported that the EPI had the better bass, and this from the vinyl-wrapped version, with the thinner walls.
 
@@ -86,9 +86,9 @@ By this stage the original suspicion is harder to maintain. The objections that 
 
 ## What the years do to one part
 
-Minimalism has a consequence that no advertisement was likely to mention. When the crossover consists of one component, the health of that component is the health of the crossover. Aging electrolytic capacitors drift, and when this one does, the treble changes with it. A shift in value moves the point at which the tweeter comes in, and added internal resistance can dull its output. Recapping is often necessary, but the repair is correspondingly brief. Owners discuss replacing the old 10 µF part with a good film type, and a job with so few solder joints is one argument for the design that even a sceptic can accept.
+Minimalism has a consequence that no advertisement was likely to mention. When the crossover consists of one component, the health of that component is the health of the crossover. Ageing electrolytic capacitors drift, and when this one does, the treble changes with it. A shift in value moves the point at which the tweeter comes in, and added internal resistance can dull its output. Recapping is often necessary, but the repair is correspondingly brief. Owners discuss replacing the old 10 µF part with a good film type, and a job with so few solder joints is one argument for the design that even a sceptic can accept.
 
-![Front and back of the pair: one black rear panel shows its terminal cups and label, the point where many owners' improvements begin.](../../assets/photos/fade-epicure-epi-100-3.webp)
+![Front and back of the pair: one black rear panel shows its terminal cups and label, the point where many owners' improvements begin.](../../assets/photos/fade-epicure-epi-100-back.webp)
 
 *Front and back of the pair: one black rear panel shows its terminal cups and label, the point where many owners' improvements begin. Photo: vintagetechnologyarchive.com.*
 

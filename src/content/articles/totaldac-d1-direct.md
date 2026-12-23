@@ -14,14 +14,15 @@ summary: "Most converters end with a small amplifier. The d1-direct ends with it
 date: "2026-08-06"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€19,000"
+priceUsd: 20000
+price: "€19,000 / Europe, including VAT"
 type: "Reference DAC"
 pros: ["Transparent, natural and three-dimensional", "One owner heard gains in every respect"]
 cons: ["Weaker dynamics than the seven", "Less flexible with partners"]
 pull: "The d1-direct is described as the more transparent, natural, agile and three-dimensional of the two."
-sources: [{"label": "totaldac.com: d1 switch haute fidelite", "url": "https://www.totaldac.com/fichiers/d1-switch_haute_fidelite.pdf"}, {"label": "totaldac.com: Amp 1 test haute fidelite", "url": "http://totaldac.com/fichiers/Amp-1_test_haute_fidelite.pdf"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=9076"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/taiko/4/"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?cat=27&paged=2"}, {"label": "What's Best Forum: the first totaldac d1 twelve mk2 dac in hong kong", "url": "https://www.whatsbestforum.com/threads/the-first-totaldac-d1-twelve-mk2-dac-in-hong-kong.26402/page-9#post-606068"}, {"label": "Audiogon: totaldac d1 direct dac da converters", "url": "https://www.audiogon.com/listings/lisbb475-totaldac-d1-direct-dac-da-converters"}, {"label": "Audiogon: top notch integrated vs dac direct into stereo amp", "url": "https://forum.audiogon.com/discussions/top-notch-integrated-vs-dac-direct-into-stereo-amp/by_member?username=thieliste"}, {"label": "Naim Audio Community: nd555 technical relevance", "url": "https://community.naimaudio.com/t/nd555-technical-relevance/22611/43"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/review/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mzt9&bmode=view&idx=162958924&t=board&category=r8S6020N30"}, {"label": "audioexposeoul.co.kr: 5cdd9f22 8972 4892 9ae1 ad5f39a7c37a", "url": "https://www.audioexposeoul.co.kr/group/chamgajepumsogae/discussion/5cdd9f22-8972-4892-9ae1-ad5f39a7c37a"}]
-image: {"src": "../../assets/photos/fade-totaldac-d1-direct-1.webp", "alt": "Black case, brushed lid and a lit display reading INPUT4 USB, with a small companion box and its orange LED to the left.", "fit": "cover", "tone": "graphite", "credit": "soundstageaustralia.com"}
-thumb: {"src": "../../assets/photos/fade-totaldac-d1-direct-1.webp", "alt": "Black case, brushed lid and a lit display reading INPUT4 USB, with a small companion box and its orange LED to the left.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "totaldac.com: d1 switch haute fidelite", "url": "https://www.totaldac.com/fichiers/d1-switch_haute_fidelite.pdf"}, {"label": "totaldac.com: Amp 1 test haute fidelite", "url": "http://totaldac.com/fichiers/Amp-1_test_haute_fidelite.pdf"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=9076"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/taiko/4/"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?cat=27&paged=2"}, {"label": "What's Best Forum: the first totaldac d1 twelve mk2 dac in hong kong", "url": "https://www.whatsbestforum.com/threads/the-first-totaldac-d1-twelve-mk2-dac-in-hong-kong.26402/page-9"}, {"label": "Audiogon: totaldac d1 direct dac da converters", "url": "https://www.audiogon.com/listings/lisbb475-totaldac-d1-direct-dac-da-converters"}, {"label": "Audiogon: top notch integrated vs dac direct into stereo amp", "url": "https://forum.audiogon.com/discussions/top-notch-integrated-vs-dac-direct-into-stereo-amp"}, {"label": "Naim Audio Community: nd555 technical relevance", "url": "https://community.naimaudio.com/t/nd555-technical-relevance/22611/43"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/review/?bmode=view&idx=162958924&t=board"}, {"label": "audioexposeoul.co.kr: 5cdd9f22 8972 4892 9ae1 ad5f39a7c37a", "url": "https://www.audioexposeoul.co.kr/group/chamgajepumsogae/discussion/5cdd9f22-8972-4892-9ae1-ad5f39a7c37a"}]
+image: {"src": "../../assets/photos/cut-totaldac-d1-direct-1.webp", "alt": "The d1-direct, a black case with brushed lid and a lit display reading INPUT4 USB, with its separate power supply to the left", "fit": "contain", "tone": "studio", "credit": "soundstageaustralia.com"}
+thumb: {"src": "../../assets/photos/cut-totaldac-d1-direct-1.webp", "alt": "The d1-direct, a black case with brushed lid and a lit display reading INPUT4 USB, with its separate power supply to the left", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -51,9 +52,9 @@ Volume is set digitally, at 69-bit precision inside the FPGA, on all inputs, wit
 
 The inputs are asynchronous XMOS USB up to 192 kHz, optical, RCA and AES/EBU, with coaxial BNC as an option. PCM is accepted from 44.1 to 192 kHz at 16 to 24 bits; DSD, carried as DoP, costs extra, as does an internal RoonReady streamer. Power comes from a separate box, with discrete regulators for the audio sections, and consumption is a modest 14 watts, or 18 with the streamer. The main enclosure combines aluminium and PMMA with a massive pure copper anti-vibration plate. It measures 360 mm wide, 290 mm deep and 110 mm high, while the supply needs a space 122 mm wide and 180 mm deep. The listed weight is 7 kg.
 
-![The brushed black top carries the Totaldac name in yellow; the matching display shows the selected input and a level bar.](../../assets/photos/fade-totaldac-d1-direct-2.webp)
+![The black front panel of the d1-direct with the Totaldac name in yellow and a display showing the AES-EBU input, 192K and minus 8 dB](../../assets/photos/melt-totaldac-d1-direct-2.webp)
 
-*The brushed black top carries the Totaldac name in yellow; the matching display shows the selected input and a level bar. Photo: soundstageaustralia.com.*
+*The front panel: the display shows the selected input, the sampling rate and the digital volume. Photo: soundstageaustralia.com.*
 
 ## What the Seven Keeps
 

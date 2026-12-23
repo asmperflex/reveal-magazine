@@ -10,25 +10,27 @@ tier: "high"
 category: "analogue"
 product: "Charisma Audio Signature One"
 dek: "A cartridge from a maker who distrusts detail for its own sake, and warmth for its own sake too."
-summary: "\"Everything the ART 9 has just more.\" That is one owner's verdict on the Charisma Audio Signature One, set beside the Audio-Technica ART9XA. A reviewer looked in the other direction."
+summary: "Bernard Li's $3,990 moving-coil cartridge aims for the middle: detailed without glare, warm without syrup. How it compared with dearer rivals, what arm and phono stage it asks for, and who should look elsewhere."
 date: "2026-08-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,990 / later list"
+price: "$3,990 / US, Stereo Times"
 priceUsd: 3990
 type: "Phono Cartridge"
-pros: ["Good retrieval of detail in one reviewer's system", "Avoids both glare and heavy warmth"]
-cons: ["Not the last word, in one critic's opinion", "The right load changes from system to system"]
+pros: ["Good retrieval of detail in one reviewer's system", "Avoids both glare and heavy warmth", "0.4 mV output suits many phono stages"]
+cons: ["Not the last word in resolution, in one critic's opinion", "The right load changes from system to system", "Needs about 50 hours to settle"]
 pull: "In the second, warmth is ladled on so generously that every album begins to resemble every other."
-sources: [{"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=6641"}, {"label": "Stereo Times: charisma audio signature one cartridge by mike wright", "url": "https://stereotimes.com/post/charisma-audio-signature-one-cartridge-by-mike-wright/"}, {"label": "SoundStage!", "url": "https://soundstageultra.com/index.php/videos?catid=106&id=1241:charisma-audio-signature-two-moving-coil-phono-cartridge&view=article"}, {"label": "Audiogon: review sempersonus te 2 idler type turntable system tw raven 12 chari", "url": "https://forum.audiogon.com/discussions/review-sempersonus-te-2-idler-type-turntable-system-tw-raven-12-chari/by_member?username=dodgealum"}, {"label": "Steve Hoffman Music Forums: phono stage for lyra delos", "url": "https://forums.stevehoffman.tv/threads/phono-stage-for-lyra-delos.1192156/"}, {"label": "Audiogon: charisma audio signature one mc cartridge very low hours cartridges", "url": "https://www.audiogon.com/listings/lisb874d-charisma-audio-signature-one-mc-cartridge-very-low-hours-cartridges"}, {"label": "What's Best Forum: retip or upgrade ortofon spu synergy", "url": "https://www.whatsbestforum.com/threads/retip-or-upgrade-ortofon-spu-synergy.36229/#post-966958"}, {"label": "avmagazine.it: audiogamma distribuisce i fonorivelatori charisma audio 21799", "url": "https://www.avmagazine.it/news/stampa/audio/audiogamma-distribuisce-i-fonorivelatori-charisma-audio_21799.html"}, {"label": "audioingang.nl: Charisma Audio Signature One Manual Final", "url": "https://audioingang.nl/wp-content/uploads/2018/11/Charisma-Audio-Signature-One-Manual-Final.pdf"}]
-image: {"src": "../../assets/photos/fade-charisma-audio-signature-one-2.webp", "alt": "The walnut box, its lid engraved Signature One, holds the cartridge in a cutout beside a stylus brush, a round level and a clear case.", "fit": "cover", "tone": "graphite", "credit": "pt.audio"}
-thumb: {"src": "../../assets/photos/fade-charisma-audio-signature-one-2.webp", "alt": "The walnut box, its lid engraved Signature One, holds the cartridge in a cutout beside a stylus brush, a round level and a clear case.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Moving coil, pure iron square core"], ["Output", "0.4 mV at 3.54 cm/s"], ["Impedance", "12 ohms; load 100–1,000 ohms"], ["Stylus", "Super fine line contact, ruby cantilever"], ["Tracking force", "1.9 g, ±0.1 g"], ["Compliance", "10 µm/mN"], ["Weight", "8.4 g"]]
+specSource: "Charisma Audio, owner's manual"
+sources: [{"label": "Mono and Stereo: Charisma Audio Signature One review", "url": "https://www.monoandstereo.com/?p=6641"}, {"label": "Stereo Times: Signature One review by Mike Wright", "url": "https://stereotimes.com/post/charisma-audio-signature-one-cartridge-by-mike-wright/"}, {"label": "SoundStage! Ultra: Charisma Audio Signature Two", "url": "https://soundstageultra.com/index.php/videos?catid=106&id=1241:charisma-audio-signature-two-moving-coil-phono-cartridge&view=article"}, {"label": "Audiogon: Sempersonus TE-2 system with a Signature One", "url": "https://forum.audiogon.com/discussions/review-sempersonus-te-2-idler-type-turntable-system-tw-raven-12-chari"}, {"label": "Steve Hoffman Music Forums: phono stage thread", "url": "https://forums.stevehoffman.tv/threads/phono-stage-for-lyra-delos.1192156/"}, {"label": "Audiogon: Signature One listing", "url": "https://www.audiogon.com/listings/lisb874d-charisma-audio-signature-one-mc-cartridge-very-low-hours-cartridges"}, {"label": "What's Best Forum: retip or upgrade thread", "url": "https://www.whatsbestforum.com/threads/retip-or-upgrade-ortofon-spu-synergy.36229/"}, {"label": "AV Magazine (Italy): Charisma Audio distribution news", "url": "https://www.avmagazine.it/news/stampa/audio/audiogamma-distribuisce-i-fonorivelatori-charisma-audio_21799.html"}, {"label": "Charisma Audio: Signature One manual (PDF)", "url": "https://audioingang.nl/wp-content/uploads/2018/11/Charisma-Audio-Signature-One-Manual-Final.pdf"}, {"label": "Part-Time Audiophile: Signature One review (2020)", "url": "https://parttimeaudiophile.com/2020/12/26/charisma-audio-signature-one-moving-coil-phono-cartridge-review/"}]
+image: {"src": "../../assets/photos/fade-charisma-audio-signature-one-mounted.webp", "alt": "The Signature One mounted in a silver headshell, its four leads in red, blue, green and white, with a record on the platter beyond", "fit": "cover", "tone": "graphite", "credit": "pt.audio"}
+thumb: {"src": "../../assets/photos/fade-charisma-audio-signature-one-mounted.webp", "alt": "The Signature One mounted in a silver headshell, its four leads in red, blue, green and white, with a record on the platter beyond", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
 "Everything the ART 9 has just more." That is one owner's verdict on the Charisma Audio Signature One, set beside the Audio-Technica ART9XA. A reviewer looked in the other direction. He placed the cartridge in the same league as the Lyra Olympos, the My Sonic Lab Signature Platinum and the Clearaudio Goldfinger Statement, then found that it did not quite match the ZYX Optimum 1 Ohm in ultimate resolution.
 
-What sort of object earns both judgments? They need not contradict each other. One looks back at what has been gained, the other ahead at what remains. Bernard Li, the cartridge's designer, set an aim that sits between the two: performance comparable to much more expensive designs at a price that stayed affordable, with a sound neither hyper-detailed and antiseptic nor overly lush and romantic. He chose a middle. The question is what a middle is worth.
+The Signature One costs $3,990 on the list quoted by Stereo Times, and it is meant for someone who already owns a good medium-mass arm and wants to stop short of the prices those rivals ask. What sort of object earns both judgments? They need not contradict each other. One looks back at what has been gained, the other ahead at what remains. Bernard Li, the cartridge's designer, set an aim that sits between the two: performance comparable to much more expensive designs at a price that stayed affordable, with a sound neither hyper-detailed and antiseptic nor overly lush and romantic. He chose a middle. The question is what a middle is worth.
 
 ## The Middle as a Position
 
@@ -49,10 +51,6 @@ Still, one can see why the coil is where a designer might place his conviction. 
 Iron brings a bargain of its own. It concentrates magnetic flux through the windings, so a given output can be had with fewer turns of wire than an air-cored coil would need. It also adds mass to the part that must move, and it brings magnetic behaviour that an air core avoids. Every iron-cored cartridge strikes some version of this trade. Here it yields 0.4 mV, enough to spare many phono stages the struggle that very low-output coils impose, from an internal impedance of 12 ohms.
 
 <!-- cut -->
-
-![The open-topped dark wood body leaves the gold-coloured cylindrical generator in plain view, with two gold pins at the rear.](../../assets/photos/fade-charisma-audio-signature-one-1.webp)
-
-*The open-topped dark wood body leaves the gold-coloured cylindrical generator in plain view, with two gold pins at the rear. Photo: Charisma Audio.*
 
 The other choices gather around this one. The damper is custom-made to the designer's specification, and it governs how freely the moving assembly follows the groove and how promptly it settles afterwards. The cantilever is ruby, low in mass and stiff, a short beam charged with carrying the stylus's movement to the coil. At its tip is a nude diamond with a super fine line contact profile, shaped to meet the groove wall along a narrow, extended line and so to trace high-frequency modulation more closely than a rounder tip can. The body is ebony, semi-open in construction. The complete cartridge weighs 8.4 grams.
 
@@ -76,9 +74,9 @@ The mechanical side asks for more care. Dynamic compliance is 10 µm/mN, and the
 
 Tracking force is 1.9 grams, give or take 0.1, and vertical tracking angle is specified at 20 degrees. Tracking ability is given as 80 µm at 315 Hz with 2 grams applied, the top of the recommended range. M2.5 mounting screws are supplied. Force should be set with a gauge and alignment with a protractor, and both should be checked again, along with arm height, once the suspension has had its hours.
 
-![Mounted in a silver headshell, the cartridge meets four leads in red, blue, green and white, with a record on the platter beyond.](../../assets/photos/fade-charisma-audio-signature-one-3.webp)
+![The walnut box, its lid engraved Signature One, holds the cartridge in a cutout beside a stylus brush, a round level and a clear case](../../assets/photos/fade-charisma-audio-signature-one-box.webp)
 
-*Mounted in a silver headshell, the cartridge meets four leads in red, blue, green and white, with a record on the platter beyond. Photo: pt.audio.*
+*The walnut box, its lid engraved Signature One, holds the cartridge in a cutout beside a stylus brush, a round level and a clear case. Photo: pt.audio.*
 
 Owners have reached the Signature One by different roads, and each system is a single person's testimony. One ran it in a TW Raven 12 tonearm on a Sempersonus TE-2 turntable, with a Herron VTPH-2a phono stage and WyWires Platinum cables, and reported excellent results after break-in. One paired it with a Michell Gyro SE and an SME 309 arm. Another used a heavily modified SME turntable. A further encounter came at a High Water Sound demonstration, with a TW Raven tonearm and high-efficiency horn loudspeakers. A reviewer working with Luxman EQ-500 and Tenor P1 phono stages noted good detail retrieval.
 

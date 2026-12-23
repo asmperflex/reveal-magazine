@@ -14,14 +14,14 @@ summary: "Buy the heavier Heco and you get less bass. That is the awkward bargai
 date: "2026-07-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€4,800 / pair"
+price: "€4,800 / pair, Germany, AUDIO"
 type: "Floorstanding Speaker"
 pros: ["Works with delicate, low-power amplifiers", "Well-braced cabinet"]
 cons: ["Needs space around it", "Electric guitars slightly forward in one test"]
 pull: "AUDIO found that this modest appetite let it work well with delicate, low-power amplifiers."
-sources: [{"label": "heco-audio.de: The New Statement audiotest 1 13", "url": "http://www.heco-audio.de/media/articles/detail/The_New_Statement_audiotest_1_13.pdf"}, {"label": "heco-audio.de: The New Statement stpl 9 12 en", "url": "http://www.heco-audio.de/media/articles/detail/The_New_Statement_stpl_9_12_en.pdf"}, {"label": "heco-audio.de: The New Statement audiotest 1 13 en", "url": "http://www.heco-audio.de/media/articles/detail/The_New_Statement_audiotest_1_13_en.pdf"}, {"label": "devialet.cn: expert pro sam ready speakers", "url": "https://www.devialet.cn/zh-cn/expert-pro-sam-ready-speakers/heco/the-new-statement/?country=CN"}, {"label": "devialet.com: expert pro sam ready speakers", "url": "https://www.devialet.com/fr-fr/expert-pro-sam-ready-speakers/heco/the-new-statement/?country=FR"}]
-image: {"src": "../../assets/photos/fade-heco-the-new-statement-1.webp", "alt": "A pair of The New Statement in high-gloss dark walnut, with silver driver rings and metal spike feet.", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-heco-the-new-statement-1.webp", "alt": "A pair of The New Statement in high-gloss dark walnut, with silver driver rings and metal spike feet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "stereoplay (Germany): The New Statement (September 2012, PDF)", "url": "http://www.heco-audio.de/media/articles/detail/The_New_Statement_stpl_9_12_en.pdf"}, {"label": "AUDIO TEST (Germany): The New Statement (January 2013, PDF)", "url": "http://www.heco-audio.de/media/articles/detail/The_New_Statement_audiotest_1_13_en.pdf"}, {"label": "AUDIO TEST (Germany): original German text (PDF)", "url": "http://www.heco-audio.de/media/articles/detail/The_New_Statement_audiotest_1_13.pdf"}, {"label": "Devialet: speakers with SAM processing", "url": "https://www.devialet.com/fr-fr/expert-pro-sam-ready-speakers/heco/the-new-statement/?country=FR"}, {"label": "Devialet (China): speakers with SAM processing", "url": "https://www.devialet.cn/zh-cn/expert-pro-sam-ready-speakers/heco/the-new-statement/?country=CN"}]
+image: {"src": "../../assets/photos/cut-heco-the-new-statement-pair.webp", "alt": "A pair of Heco The New Statement in glossy dark walnut, each with four silver-ringed drivers and metal spikes", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-heco-the-new-statement-pair.webp", "alt": "A pair of Heco The New Statement in glossy dark walnut, each with four silver-ringed drivers and metal spikes", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -75,7 +75,7 @@ The wattage point matters in practice. Efficiency is listed at 93 dB and nominal
 
 There is a second route. The terminals are solid insulated posts arranged for tri-wiring or tri-amping, so each section can have its own cable or amplifier channel. Devialet also lists the model for Speaker Active Matching, the processing in its Expert Pro amplifiers that applies time alignment and excursion protection while extending the bass. On one test track, the claimed lower limit moves from 29.6 Hz to 17.8 Hz. That is the amplifier maker's claim, for that combination alone. It offers something to an owner who wants depth back, but reaching lower is not the same as sounding fuller, and fullness is what some may miss from the older model.
 
-![The New Statement in gloss black on terracotta tiles, the left cabinet showing its sculpted curved top and the right wearing its black grille.](../../assets/photos/fade-heco-the-new-statement-2.webp)
+![The New Statement in gloss black on terracotta tiles, the left cabinet showing its sculpted curved top and the right wearing its black grille.](../../assets/photos/fade-heco-the-new-statement-room.webp)
 
 *The New Statement in gloss black on terracotta tiles, the left cabinet showing its sculpted curved top and the right wearing its black grille. Photo: audiog.com.*
 

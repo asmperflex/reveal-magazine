@@ -10,22 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Kii Audio Kii THREE"
 dek: "A small active loudspeaker that steers its own bass, and takes ninety milliseconds to do it."
-summary: "The Kii THREE is late. In its optimal phase setting, sound leaves it about 90 milliseconds after the signal arrives."
+summary: "The Kii THREE is a compact active loudspeaker that steers its own bass by computer, at $11,500 a pair in 2017. Owners praise its clarity near walls and its large stage. It suits listeners with awkward rooms who want few boxes, and it runs out of force before a big floorstander does."
 date: "2026-08-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €10,000–14,000 / pair"
+price: "$11,500 / pair, Stereophile 2017"
+priceUsd: 11500
 type: "Active Loudspeaker"
 pros: ["Placement near walls causes less boom", "Controlled directivity from 54Hz up"]
 cons: ["Latency in its most exact mode", "Severe room modes may still need subwoofers"]
 pull: "It also explains why the speaker may be placed near a wall or in a corner with less of the usual boom."
-sources: [{"label": "Stereophile: recommended components 2020 edition loudspeakers", "url": "https://stereophile.com/content/recommended-components-2020-edition-loudspeakers"}, {"label": "Secrets of Home Theater and High Fidelity: to a kii three bxt system sometimes it is good to meet your heroes", "url": "https://hometheaterhifi.com/editorial/listening-to-a-kii-three-bxt-system-sometimes-it-is-good-to-meet-your-heroes/"}, {"label": "Hi-Fi News: kii audio three loudspeaker interview bruno putzeys", "url": "https://www.hifinews.com/content/kii-audio-three-loudspeaker-interview-bruno-putzeys"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=99174&sid=eee69eb3abf07df648acedad4f98f35a#p99174"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/diy-active-cardioid-implementation-using-global-optimization-algorithm.61208/"}, {"label": "diyAudio: bruno putzeys kii speakers technology", "url": "https://www.diyaudio.com/community/threads/bruno-putzeys-kii-speakers-technology.299263/#_xfUid-1-1762930154"}, {"label": "Audiogon: absolute top tier dac for standard res redbook cd", "url": "https://forum.audiogon.com/discussions/absolute-top-tier-dac-for-standard-res-redbook-cd?page=43&sort_order=desc"}, {"label": "kiiaudio.com: kii three lifestyle listening old", "url": "https://www.kiiaudio.com/kii-three-lifestyle-listening-old/"}, {"label": "kii-three.com", "url": "http://kii-three.com/media/GENERAL/docs/reviews/vumetre26kiithree.pdf"}]
-image: {"src": "../../assets/photos/fade-kii-audio-kii-three-2.webp", "alt": "Matte dark grey, seen at an angle: midrange and tweeter above, four woofers stacked on the front and another on the flank. The THREE on its own keeps its woofers to the sides and rear, so this front view shows more cabinet than the compact monitor alone.", "fit": "cover", "tone": "graphite", "credit": "hometheaterhifi.com"}
-thumb: {"src": "../../assets/photos/fade-kii-audio-kii-three-2.webp", "alt": "Matte dark grey, seen at an angle: midrange and tweeter above, four woofers stacked on the front and another on the flank. The THREE on its own keeps its woofers to the sides and rear, so this front view shows more cabinet than the compact monitor alone.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Recommended Components 2020", "url": "https://stereophile.com/content/recommended-components-2020-edition-loudspeakers"}, {"label": "Secrets of Home Theater and High Fidelity: Kii THREE BXT", "url": "https://hometheaterhifi.com/editorial/listening-to-a-kii-three-bxt-system-sometimes-it-is-good-to-meet-your-heroes/"}, {"label": "Hi-Fi News: interview with Bruno Putzeys", "url": "https://www.hifinews.com/content/kii-audio-three-loudspeaker-interview-bruno-putzeys"}, {"label": "Aktives Hören (Germany): Kii THREE", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=99174&sid=eee69eb3abf07df648acedad4f98f35a"}, {"label": "Audio Science Review: cardioid loudspeaker design", "url": "https://www.audiosciencereview.com/forum/index.php?threads/diy-active-cardioid-implementation-using-global-optimization-algorithm.61208/"}, {"label": "diyAudio: Bruno Putzeys and Kii technology", "url": "https://www.diyaudio.com/community/threads/bruno-putzeys-kii-speakers-technology.299263/"}, {"label": "Audiogon: DACs for CD playback", "url": "https://forum.audiogon.com/discussions/absolute-top-tier-dac-for-standard-res-redbook-cd?page=43&sort_order=desc"}, {"label": "Kii Audio: Kii THREE", "url": "https://www.kiiaudio.com/kii-three-lifestyle-listening-old/"}, {"label": "Vumetre: Kii THREE review (PDF)", "url": "http://kii-three.com/media/GENERAL/docs/reviews/vumetre26kiithree.pdf"}, {"label": "Stereophile: Kii THREE specifications", "url": "https://stereophile.com/content/kii-audio-three-loudspeaker-specifications"}]
+image: {"src": "../../assets/photos/cut-kii-audio-kii-three-front.webp", "alt": "The Kii THREE from the front: tweeter in its waveguide above a five-inch midrange. The four woofers are on the sides and back, out of sight.", "fit": "contain", "tone": "studio", "credit": "Kii Audio, via Stereophile"}
+thumb: {"src": "../../assets/photos/cut-kii-audio-kii-three-front.webp", "alt": "The Kii THREE from the front: tweeter in its waveguide above a five-inch midrange. The four woofers are on the sides and back, out of sight.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-The Kii THREE is late. In its optimal phase setting, sound leaves it about 90 milliseconds after the signal arrives. That complicates life in a multichannel system, makes partnership with conventional loudspeakers difficult, and hands anyone watching pictures a synchronisation problem to settle.
+The Kii THREE is late. In its optimal phase setting, sound leaves it about 90 milliseconds after the signal arrives. That complicates life in a multichannel system, makes partnership with conventional loudspeakers difficult, and hands anyone watching pictures a synchronisation problem to settle. *Stereophile* gave its price as $11,500 a pair in 2017. The likely owner has a room that spoils ordinary bass and no wish to house a rack of amplifiers.
 
 What the delay buys is time. In it, a 40-bit floating-point processor can divide the signal three ways, align six drivers, correct their phase and instruct four woofers to work partly against one another, so that a sealed cabinet 20 centimetres wide delivers its frequencies in step while sending much less of its bass toward the wall behind.
 
@@ -73,11 +74,7 @@ The speaker can also sit at the end of a more elaborate chain. The larger BXT sy
 
 Nor will the speaker flatter what it is fed. Vumetre observed that these quasi-professional monitors expose lesser-quality signals with particular acuity. That is consistent with a flat, controlled design: a hard, compressed master has less loudspeaker colouration and less room bloom to hide behind.
 
-On price, the pair has been listed at about €10,000 to €14,000, depending on configuration and region. That is serious money for two compact boxes, and less startling for what amounts to speakers, twelve amplifier channels, conversion and processing. One German commentator, taking the lower figure, remarked that €10,000 would not even secure a B&M Prime 14. Kal Rubinson of Stereophile set aside conventional rivals and called the B&O BeoLab 90 the only valid comparison.
-
-![A black pair flanking a fireplace, each with a single driver at the top and four woofers below. For buyers who want floorstanding scale, the Kii range offers the BXT bass module as an upgrade to the THREE.](../../assets/photos/fade-kii-audio-kii-three-1.webp)
-
-*A black pair flanking a fireplace, each with a single driver at the top and four woofers below. For buyers who want floorstanding scale, the Kii range offers the BXT bass module as an upgrade to the THREE. Photo: hometheaterhifi.com.*
+On price, *Stereophile* listed the pair at $11,500 in 2017, with stands at $1,450 and the Kii Control at $1,600; European listings run from about €10,000 to €14,000, depending on configuration. That is serious money for two compact boxes, and less startling for what amounts to speakers, twelve amplifier channels, conversion and processing. One German commentator, taking the lower figure, remarked that €10,000 would not even secure a B&M Prime 14. Kal Rubinson of Stereophile set aside conventional rivals and called the B&O BeoLab 90 the only valid comparison.
 
 ## Where the Cardioid Lets Go
 
@@ -86,6 +83,14 @@ Somewhere between 80 and 40Hz the pattern gives way, and the THREE becomes incre
 Extension and loudness are also separate questions. A DSP can equalise a small sealed system to reach very low, but it cannot enlarge the volume of air the cones are able to move. Scepticism about how loudly four 6.5-inch woofers can play at 20Hz is therefore reasonable. Limiters with excursion management protect the drivers, which means that at sufficient level the speaker will hold back. In a modest room at sensible volumes, the reservation may rarely matter. In a large one, with organ pedals or film effects and a heavy hand on the control, it may matter a good deal.
 
 Kii's answer is the BXT module. It is described as tripling low-frequency output and extending bass by half an octave, with processing remaining in the THREE's DSP. It turns the monitor into a floorstanding system, and so trades away the compactness that made the original proposition striking.
+
+![The THREE on top of its BXT bass module, which adds the four front woofers and more on the flanks](../../assets/photos/fade-kii-audio-kii-three-bxt.webp)
+
+*The THREE on top of its BXT bass module, which adds the four front woofers and more on the flanks. Photo: hometheaterhifi.com.*
+
+![A pair of THREE BXT systems beside a fireplace: the compact monitor turned into a floorstander](../../assets/photos/fade-kii-audio-kii-three-bxt-pair.webp)
+
+*A pair of THREE BXT systems beside a fireplace: the compact monitor turned into a floorstander. Photo: hometheaterhifi.com.*
 
 Rubinson's account is useful because it does not award the small speaker every point. He found the Kii competitive with any speaker in his room. Against the Focal Sopra No3 he heard a bigger soundstage and more midrange transparency from the THREE, and greater harmonic weight from the Focals. That division is plausible on engineering grounds. With less early reflected sound, a voice has fewer copies of itself arriving just behind it, and its position and texture are easier to follow. A large passive floorstander spreading its energy into the room can give the same voice, or the cellos beneath it, a fuller body. A buyer who prizes that fullness should know what is being exchanged for clarity.
 

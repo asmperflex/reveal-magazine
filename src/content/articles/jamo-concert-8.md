@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Jamo Concert 8"
 dek: "A Danish stand-mount remembered for speed, and for a treble that wants the right company."
-summary: "Put the Jamo Concert 8 up against the ATC 20 and the Danish box, by at least one account, comes away well. The comparison singles out one difference: the Jamo has the more prominent treble sparkle."
+summary: "Jamo's prize-winning Danish bookshelf speaker of 1996, about $2,400 a pair when new. What independent measurements say about its lively treble and light bass, what amplifier it needs, and what to check on a used pair."
 date: "2026-08-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,400–2,800 / pair"
+price: "$2,400 / pair, Audio magazine, 1997"
 priceUsd: 2400
 type: "Bookshelf Speaker"
-pros: ["Flat, fast and accurate, says one owner", "Works well at low volume"]
-cons: ["Treble peak heard in the original crossover", "Limited deep bass"]
+pros: ["Flat, fast and accurate, says one owner", "Works well at low volume", "Very low distortion at moderate level"]
+cons: ["Treble peak heard in the original crossover", "Limited deep bass", "Original drivers cannot be bought new"]
 pull: "A tilted treble can win admirers in a showroom."
-sources: [{"label": "jamo.com: concert legacy 8", "url": "https://www.jamo.com/zh/products/concert-legacy-8?variant=50663438745833"}, {"label": "jamo.com: jamos journey where heritage meets innovation", "url": "https://www.jamo.com/zh/blogs/in-focus/jamos-journey-where-heritage-meets-innovation"}, {"label": "hifivision.com: my nos jamo d830 concert 8s", "url": "https://www.hifivision.com/threads/my-nos-jamo-d830-concert-8s.25259/page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/jamo-concert-8-d830-spinorama-measurements-cta-2034.55557/"}, {"label": "Naim Audio Community: jamo concert 8 bookshelves with sn3", "url": "https://community.naimaudio.com/t/1993-jamo-concert-8-bookshelves-with-sn3/27156"}, {"label": "Audiogon: anyone tried to improve jamo s concert 8 speakers", "url": "https://forum.audiogon.com/discussions/anyone-tried-to-improve-jamo-s-concert-8-speakers?sort_order=asc"}, {"label": "blog.son-video.com: jamo returns with new concert legacy and element speakers", "url": "https://blog.son-video.com/en/2026/06/jamo-returns-with-new-concert-legacy-and-element-speakers/"}, {"label": "spinorama.org: index misc ageve", "url": "https://www.spinorama.org/speakers/Jamo%20Concert%208/Misc/index_misc-ageve.html"}]
-image: {"src": "../../assets/photos/fade-jamo-concert-8-1.webp", "alt": "Three Jamo speakers in a row, the tall model at left with woodgrain side, black front, woofer, dome tweeter and port: the evidence, lined up for inspection", "fit": "cover", "tone": "graphite", "credit": "Jamo"}
-thumb: {"src": "../../assets/photos/fade-jamo-concert-8-1.webp", "alt": "Three Jamo speakers in a row, the tall model at left with woodgrain side, black front, woofer, dome tweeter and port: the evidence, lined up for inspection", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Two-way, rear-ported stand-mount"], ["Drivers", "6.5 in magnesium cone, 25 mm soft dome (SEAS)"], ["Bass limit", "−3 dB at 48 Hz, measured by Audio"], ["Sensitivity", "90 dB claimed, 86 dB measured"], ["Impedance", "4 ohms nominal, 4.4 ohms minimum"], ["Dimensions", "380 × 245 × 310 mm"], ["Weight", "11.3 kg each"]]
+specSource: "Jamo and Audio magazine, May 1997"
+sources: [{"label": "Jamo: Concert Legacy 8 product page", "url": "https://www.jamo.com/zh/products/concert-legacy-8?variant=50663438745833"}, {"label": "Jamo: the company's history", "url": "https://www.jamo.com/zh/blogs/in-focus/jamos-journey-where-heritage-meets-innovation"}, {"label": "HiFiVision: owner's thread on the D830", "url": "https://www.hifivision.com/threads/my-nos-jamo-d830-concert-8s.25259/page-2"}, {"label": "Audio Science Review: Concert 8 measurements", "url": "https://www.audiosciencereview.com/forum/index.php?threads/jamo-concert-8-d830-spinorama-measurements-cta-2034.55557/"}, {"label": "Naim Audio Community: Concert 8 with a SuperNait 3", "url": "https://community.naimaudio.com/t/1993-jamo-concert-8-bookshelves-with-sn3/27156"}, {"label": "Audiogon: improving the Concert 8", "url": "https://forum.audiogon.com/discussions/anyone-tried-to-improve-jamo-s-concert-8-speakers"}, {"label": "Son-Vidéo: Concert Legacy speakers (2026)", "url": "https://blog.son-video.com/en/2026/06/jamo-returns-with-new-concert-legacy-and-element-speakers/"}, {"label": "Spinorama.org: Concert 8 data", "url": "https://www.spinorama.org/speakers/Jamo%20Concert%208/Misc/index_misc-ageve.html"}, {"label": "Audio: Jamo Concert 8 review (May 1997)", "url": "https://gammaelectronics.xyz/audio_may1997_Jamo-Concert8.html"}, {"label": "TNT-Audio: Jamo Concert 8 review", "url": "https://tnt-audio.com/casse/jamo8e.html"}]
+image: {"src": "../../assets/photos/cut-jamo-concert-8-front.webp", "alt": "The Jamo Concert 8 without its grille: pale magnesium woofer cone with a copper phase plug, and a dome tweeter above", "fit": "contain", "tone": "studio", "credit": "Audio, May 1997"}
+thumb: {"src": "../../assets/photos/cut-jamo-concert-8-front.webp", "alt": "The Jamo Concert 8 without its grille: pale magnesium woofer cone with a copper phase plug, and a dome tweeter above", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -42,7 +44,9 @@ At the other end, the bass is called lean, especially beside floorstanders, and 
 
 In musical terms, the lowest string of a double bass in standard tuning sits at about 41 Hz. The Concert 8 should let you follow the line, helped by the string's harmonics, but the fundamental of that bottom note will arrive much reduced. There is only so much air to be moved by a two-way bass-reflex box 380 mm high, 245 mm wide and 310 mm deep.
 
-Sensitivity deserves a second look too. The vendor quotes 91 dB; one owner's specification sheet gives 90 dB for 2.8 volts at one metre. Into a nominal 4 ohms, 2.8 volts is about two watts, so the per-watt figure implied by that sheet is nearer 87 dB. That is respectable for a small two-way, but an amplifier buyer who reads "91" and relaxes may be relaxing too early.
+The American magazine *Audio*, which tested the speaker in May 1997, found the same limit by another route: its response was 3 dB down at 48 Hz.
+
+Sensitivity deserves a second look too. The vendor quotes 91 dB; one owner's specification sheet gives 90 dB for 2.8 volts at one metre. Into a nominal 4 ohms, 2.8 volts is about two watts, so the per-watt figure implied by that sheet is nearer 87 dB. *Audio* measured 86 dB. That is respectable for a small two-way, but an amplifier buyer who reads "91" and relaxes may be relaxing too early.
 
 Forward treble, two blemishes high in the band, modest bass extension and a headline sensitivity that wants a footnote: I have seen weaker cases succeed.
 
@@ -64,11 +68,15 @@ That acquits no one. It does suggest that the passive crossover was given a than
 
 ## Sand in the Baffle
 
-The defence opens with the front panel. Jamo made the baffle from its patented NCC, or Noise Cancelling Compound, a composite of sand and damping adhesive. Behind it is a cabinet of 25 mm MDF dressed in real wood veneer, with internal padding about 2.5 inches thick. Each speaker weighs 13 kg.
+The defence opens with the front panel. Jamo made the baffle from its patented NCC, or Non Coloration Compound, a composite of sand and damping adhesive. Behind it is a cabinet of 25 mm MDF dressed in real wood veneer, with internal padding about 2.5 inches thick. *Audio* gave the weight as 11.3 kg each; owners quote 13 kg.
+
+![The Jamo Concert range in a dim hall: a tall floorstander at left, a slimmer one behind it and the Concert 8 on a stand at right](../../assets/photos/fade-jamo-concert-8-range.webp)
+
+*The Concert range as Jamo photographed it. The Concert 8 is the small one on a stand, at right. Photo: Jamo.*
 
 The reasoning is sound. Every movement of the woofer's cone pushes back against the driver's frame, and the frame pushes against the baffle. A panel that stores this energy and releases it late becomes a second, unwanted radiator. A dense, granular, damped material should turn some of that energy into heat and keep the drivers' mechanical motion out of the rest of the box. If it works as described, the quiet end of a decaying piano note has less cabinet chatter to compete with, and its length is decided by the pianist and the hall.
 
-The construction has a side effect. One owner found the cabinet front-heavy enough to make a three-point stand unstable, and advised placing two spikes in front and one at the rear. It is a small point, best learned before 13 kg of loudspeaker goes over.
+The construction has a side effect. One owner found the cabinet front-heavy enough to make a three-point stand unstable, and advised placing two spikes in front and one at the rear. It is a small point, best learned before that much loudspeaker goes over.
 
 The strongest exhibit for the defence is a measurement. At 86 dB SPL at one metre, distortion is 0.28 per cent, with the highest peak 51 dB below the fundamental. For a small passive two-way this is a clean result. It applies to that level only and offers no promises about what happens when the volume climbs. Still, it weighs against the idea that the reported harshness is gross distortion at ordinary listening levels. Tonal balance and resonance remain the likelier suspects.
 
@@ -90,9 +98,9 @@ A Cambridge Audio 840A, used with Bogdan Audio Goldy interconnects, earned one o
 
 Stands drew their own testimony. One listener preferred wood to metal for a greater "density" of sound, and another proposed Blu-Tack between speaker and platform. The second idea is cheap and mechanically sensible, as it discourages rocking and rattling. The first I would try before believing.
 
-![A white tower speaker with black front panel and four round driver openings, on a silver base beside a lamp and armchair: a taller shape to ponder when a bookshelf box runs short of bass](../../assets/photos/fade-jamo-concert-8-2.webp)
+![The back of the Concert 8, with its reflex port and two pairs of gold-plated terminals](../../assets/photos/melt-jamo-concert-8-rear.webp)
 
-*A white tower speaker with black front panel and four round driver openings, on a silver base beside a lamp and armchair: a taller shape to ponder when a bookshelf box runs short of bass. Photo: Jamo.*
+*The back of the Concert 8: a reflex port above two pairs of gold-plated terminals. Photo: Audio, May 1997.*
 
 The most instructive witness is a long-term user who set the Concert 8 against Jamo's later C803. The older D830 was flatter, faster and more detailed, and leaner in the bass. The C803 was warmer and punchier. Listeners who want weight under a rhythm section have their answer there. So do those who would rather hear exactly when the bassist's finger left the string.
 

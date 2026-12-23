@@ -14,13 +14,15 @@ summary: "Before a note is played, the GX-747 moves. Its tension arms swing to t
 date: "2026-08-13"
 updated: "2026-12-23"
 readMinutes: 9
+priceUsd: 1200
+price: "about DM 2,900 / Germany, 1981 to 1984; ¥230,000 for the dbx version in Japan, 1982"
 type: "Tape Recorder"
 pros: ["Real-time counter that stops at zero", "Striking looks"]
 cons: ["Counter display may fail with no replacement", "Service access is difficult"]
 pull: "A microprocessor keeps the counter in real time, counts in both directions and stops the tape precisely at 0000."
-sources: [{"label": "AudioKarma: autoreverse akai gx series", "url": "https://audiokarma.org/forums/threads/autoreverse-akai-gx-series.58755/#post-564804"}, {"label": "Audiogon: akai gx 747d reel to reel", "url": "https://www.audiogon.com/listings/lis8j3cg-akai-gx-747d-reel-to-reel"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/68408-akai-gx-747-l%C3%A4uft-net-richtig/&postID=868415#post868415"}, {"label": "diyAudio: akai gx747 erases side b while recording side a", "url": "https://www.diyaudio.com/community/threads/akai-gx747-erases-side-b-while-recording-side-a.305116/#post-5017739"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/akai/"}, {"label": "archive.org: 85AkaiAudioVideo text", "url": "http://archive.org/download/1984-85-akai-audio-video/1984-85%20Akai%20Audio%20Video_text.pdf"}]
-image: {"src": "../../assets/photos/fade-akai-gx-747-1.webp", "alt": "The silver face and dark wood cheeks of the GX-747, a metal reel on the right spindle and the left hub waiting", "fit": "cover", "tone": "graphite", "credit": "audio-exchange.com"}
-thumb: {"src": "../../assets/photos/fade-akai-gx-747-1.webp", "alt": "The silver face and dark wood cheeks of the GX-747, a metal reel on the right spindle and the left hub waiting", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: autoreverse akai gx series", "url": "https://audiokarma.org/forums/threads/autoreverse-akai-gx-series.58755/#post-564804"}, {"label": "Audiogon: akai gx 747d reel to reel", "url": "https://www.audiogon.com/listings/lis8j3cg-akai-gx-747d-reel-to-reel"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/68408-akai-gx-747-l%C3%A4uft-net-richtig/"}, {"label": "diyAudio: akai gx747 erases side b while recording side a", "url": "https://www.diyaudio.com/community/threads/akai-gx747-erases-side-b-while-recording-side-a.305116/#post-5017739"}, {"label": "archive.org: 85AkaiAudioVideo text", "url": "http://archive.org/download/1984-85-akai-audio-video/1984-85%20Akai%20Audio%20Video_text.pdf"}, {"label": "Audio Database (Japan): Akai GX-747dbx, price and specifications", "url": "https://audio-database.com/AKAI/player/gx-747dbx.html"}, {"label": "Hifi-Wiki: Akai GX-747", "url": "https://hifi-wiki.com/index.php/Akai_GX-747"}]
+image: {"src": "../../assets/photos/cut-akai-gx-747-1.webp", "alt": "The dbx version of the GX-747: silver face, dark wood cheeks, twin VU meters, a metal reel on the right spindle and the left hub waiting", "fit": "contain", "tone": "studio", "credit": "audio-exchange.com"}
+thumb: {"src": "../../assets/photos/cut-akai-gx-747-1.webp", "alt": "The dbx version of the GX-747: silver face, dark wood cheeks, twin VU meters, a metal reel on the right spindle and the left hub waiting", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -32,15 +34,15 @@ The hand has less to do here than the eye expects. A microprocessor keeps the co
 
 ## The Jumbo-Jet in the Room
 
-The GX-747 was Akai's flagship consumer reel-to-reel deck and the last of its big ones. Owners date the version without noise reduction to 1982 and 1983, and the dbx version to 1983 and 1984. It arrived as the most heavily featured large machine the company had offered, with professional-style facilities at a consumer price. The deck borrows the vocabulary of the studio, but it was made for the living room. Set beside a Revox or a Studer, it belongs on the consumer and prosumer side of the line.
+The GX-747 was Akai's flagship consumer reel-to-reel deck and the last of its big ones. In Germany it cost about 2,900 marks; in Japan the dbx version was listed at ¥230,000. It stands 49 cm high and weighs 21 to 23 kilograms, depending on version. Owners date the version without noise reduction to 1982 and 1983, and the dbx version to 1983 and 1984. It arrived as the most heavily featured large machine the company had offered, with professional-style facilities at a consumer price. The deck borrows the vocabulary of the studio, but it was made for the living room. Set beside a Revox or a Studer, it belongs on the consumer and prosumer side of the line.
 
 Its afterlife has been kind. The phrase that follows the GX-747 around is "trophy deck," and buyers seek it out for its styling and its feature set alike. One of those attractions can be checked against a list. The other works from across the room.
 
 The two versions present different faces. The deck without dbx reads signal level on LED meters, which give the fascia the look of its decade: bright segments and quick steps. The dbx version uses analogue VU meters, whose slower movement the eye can follow. Neither choice settles anything about the sound. It does settle a good deal about the character of the object, and here the choice of meter and the choice of noise reduction arrive bundled. Decide which face you want to live with, then ask whether you can accept what comes attached to it.
 
-![A white-faced GX-747 with both metal reels mounted, digital counter and lit meter bar set between wood side panels](../../assets/photos/fade-akai-gx-747-2.webp)
+![A GX-747 without dbx, both metal reels mounted, with a digital counter and an LED level display between wood side panels](../../assets/photos/melt-akai-gx-747-2.webp)
 
-*A white-faced GX-747 with both metal reels mounted, digital counter and lit meter bar set between wood side panels. Photo: reel-reel.com.*
+*A GX-747 without dbx: both metal reels mounted, a digital counter, and LED level bars in place of the VU meters. Photo: reel-reel.com.*
 
 Owners dress the thing, too. At least one has fitted knock-off hubs in the Studer style, a gesture both understandable and revealing. The costume is Swiss and professional. The wearer is Japanese and domestic. Hubs change nothing in the signal path, but they show what some people want the GX-747 to be: its proportions invite the fantasy of the control room, and a pair of borrowed hubs completes the picture.
 
@@ -56,7 +58,7 @@ There is sense in shared boards. A proven audio circuit is a known quantity, for
 
 What, then, did the extra money buy? Those same owners answer: styling, LED meters and the standing of being Akai's last big deck. None of these is trivial to a collector. None is a reason to expect better sound.
 
-Akai's own documentation states a frequency response of 20 to 33,000 Hz at 19 cm/s, or 7.5 ips, using EE tape. Read the figure with its conditions attached. It names a speed and a tape formulation, but gives no decibel tolerance, so it says where the response was claimed to reach and nothing about how level it stayed on the way there. Nor does it promise anything for whatever reel happens to be on the spindle. On paper, the upper limit clears the highest overtones of a cymbal with room to spare. Whether a given deck still records them faithfully depends on its condition, its setup and its tape.
+The published frequency response is 25 to 33,000 Hz within 3 decibels at 19 cm/s, or 7.5 ips, using EE tape. At 9.5 cm/s the upper limit falls to 25,000 Hz. Signal-to-noise is given as 65 dB, rising to 100 dB with the dbx engaged, and wow and flutter as 0.03 per cent. Read the figures with their conditions attached. They name a speed and a tape formulation, and promise nothing for whatever reel happens to be on the spindle. On paper, the upper limit clears the highest overtones of a cymbal with room to spare. Whether a given deck still records them faithfully depends on its condition, its setup and its tape.
 
 The choice of tape is a practical one. One owner recommends TDK, Maxell, Scotch and Sony as reliable, and considers EE stock too expensive to justify at 7.5 ips. That is a sensible position with a consequence: anyone who records on other formulations should not quote the EE figure as their own.
 
@@ -78,9 +80,9 @@ Service access compounds each problem. The circuit boards are difficult to reach
 
 Noise reduction is where owners most often depart from Akai's plan. The built-in dbx Type I has its critics, who find it too sensitive to tape dropouts and to high-frequency roll-off. The complaint makes technical sense. A compander works on the assumption that what comes off the tape matches what went on. When the oxide drops out or the top end sags, the decoder acts on a faulty signal and can exaggerate the error, so that a brief dip becomes an audible lurch in level. Some owners leave the internal system aside and patch in an outboard dbx Type II unit, such as the dbx 224, which they find less troubled by dropouts. The two types are not interchangeable: a tape should be decoded by the same system that encoded it. Anyone with an archive of Type I recordings has a reason to keep the internal boards in working order.
 
-![The VU-metered face of the GX-747: green meters, a red LED counter and two metal reels above a silver panel](../../assets/photos/fade-akai-gx-747-3.webp)
+![A GX-747 with its lower flap open: LED level bars, recording controls and two metal reels](../../assets/photos/fade-akai-gx-747-3.webp)
 
-*The VU-metered face of the GX-747: green meters, a red LED counter and two metal reels above a silver panel. Photo: reel-reel.com.*
+*The same version with its lower flap open, showing the LED level bars and the recording controls. Photo: reel-reel.com.*
 
 ## Who Should Own One
 

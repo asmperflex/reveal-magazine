@@ -14,13 +14,15 @@ summary: "The only silver in the description of an Atlas Ascent is the colour of
 date: "2026-07-21"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£1,100 / 3 m pair of the 3.5 MkII, UK, Hifi Pig, 2013"
+priceUsd: 1750
 type: "Speaker Cable"
-pros: ["Good imaging and bass control", "Impressed most visitors, one owner says"]
-cons: ["Gives up some glint", "The thinner version is not a cheaper equal"]
+pros: ["Good imaging and bass control", "Terminations are cold-welded, with no solder", "Impressed most visitors, one owner says"]
+cons: ["Gives up some glint", "One review heard dry bass and little depth", "The thinner version is not a cheaper equal"]
 pull: "What Atlas gave up was the extra glint that some listeners hear as detail."
-sources: [{"label": "atlascables.com: Ascent 3.5 HFC Apr 2014", "url": "https://www.atlascables.com/assets/files/pdfs-reviews/Ascent-3.5_HFC-Apr-2014.pdf"}, {"label": "Naim Audio Community: speakers cables", "url": "https://community.naimaudio.com/t/speakers-cables/12708"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?38009-Atlas-Interconnect-Cables#top"}, {"label": "Audiogon: speaker cables", "url": "https://forum.audiogon.com/discussions/speaker-cables?sort_order=asc"}, {"label": "hifivision.com: b w 683 5 1 theatre vs cm9 theatre for 221 sq ft bedroom", "url": "https://www.hifivision.com/threads/b-w-683-5-1-theatre-vs-cm9-theatre-for-221-sq-ft-bedroom.38864/page-3"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/make12.html?seria=Ascent"}, {"label": "brl.se: atlas ascent ultra signalkabel", "url": "https://www.brl.se/sv/artiklar/atlas-ascent-ultra-signalkabel-.html"}]
-image: {"src": "../../assets/photos/fade-atlas-cables-ascent-1.webp", "alt": "Grey braided Ascent cable with red and black sleeves and metal-tipped terminals, photographed with two boxes and a blue cable at the right.", "fit": "cover", "tone": "graphite", "credit": "contrado-audio.nl"}
-thumb: {"src": "../../assets/photos/fade-atlas-cables-ascent-1.webp", "alt": "Grey braided Ascent cable with red and black sleeves and metal-tipped terminals, photographed with two boxes and a blue cable at the right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi Choice: Ascent 3.5 MkII review (April 2014, PDF)", "url": "https://www.atlascables.com/assets/files/pdfs-reviews/Ascent-3.5_HFC-Apr-2014.pdf"}, {"label": "Hifi Pig: Ascent 3.5 MkII review (October 2013)", "url": "https://www.hifipig.com/atlas-ascent-3-5-mkii-speaker-cables/"}, {"label": "TechRadar: Ascent 2.0 review (2007)", "url": "https://techradar.com/reviews/audio-visual/hi-fi-and-audio/hi-fi-accessories/atlas-ascent-2-0-94196/review"}, {"label": "Naim Audio Community: speaker cables", "url": "https://community.naimaudio.com/t/speakers-cables/12708"}, {"label": "The Art of Sound: Atlas cables", "url": "https://theartofsound.net/forum/showthread.php?38009-Atlas-Interconnect-Cables#top"}, {"label": "Audiogon: speaker cables", "url": "https://forum.audiogon.com/discussions/speaker-cables"}, {"label": "HiFi Vision (India): front speaker cables compared", "url": "https://www.hifivision.com/threads/b-w-683-5-1-theatre-vs-cm9-theatre-for-221-sq-ft-bedroom.38864/page-3"}, {"label": "AVcomfort (Russia): Ascent figures", "url": "https://avcomfort.ru/make12.html?seria=Ascent"}]
+image: {"src": "../../assets/photos/fade-atlas-cables-ascent-pair.webp", "alt": "Grey braided Ascent loudspeaker cable with red and black tails, laid out on pale wood with an Atlas box and a thin teal cable", "fit": "cover", "tone": "graphite", "credit": "contrado-audio.nl"}
+thumb: {"src": "../../assets/photos/fade-atlas-cables-ascent-pair.webp", "alt": "Grey braided Ascent loudspeaker cable with red and black tails, laid out on pale wood with an Atlas box and a thin teal cable", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -50,11 +52,11 @@ Ordinary drawn copper is a crowd of small crystal grains with boundaries between
 
 This is where FEP earns its place. It melts at a lower temperature than PTFE, the more familiar Teflon, so it can be applied with less heat reaching the conductor. Atlas also chose it with signal velocity in mind, since the insulation around a wire governs how fast a signal moves along it. A retail listing puts the velocity of propagation at 0.74, or 74% of the speed of light in a vacuum.
 
-The conductors are stranded, and retail listings give the finished cable a diameter of 8.2 mm. Lengths vary by variant and include 2 m, 3 m, 5 m and 7 m.
+The conductors are stranded, and retail listings give the finished cable a diameter of 8.2 mm. Reviews have also described the insulation as PTFE, so the maker's literature is the better guide. Lengths vary by variant and include 2 m, 3 m, 5 m and 7 m.
 
 <!-- cut -->
 
-![Close view of the ribbed dark-metal connector bodies, with red and black conductors exposed at the ends and an Ascent card beside the blue-purple Atlas tag.](../../assets/photos/fade-atlas-cables-ascent-3.webp)
+![Close view of the ribbed dark-metal connector bodies, with red and black conductors exposed at the ends and an Ascent card beside the blue-purple Atlas tag.](../../assets/photos/fade-atlas-cables-ascent-tag.webp)
 
 *Close view of the ribbed dark-metal connector bodies, with red and black conductors exposed at the ends and an Ascent card beside the blue-purple Atlas tag. Photo: contrado-audio.nl.*
 
@@ -74,15 +76,15 @@ Retail figures for the 3.5 put capacitance at 90.54 pF/m, so a 5 m run presents 
 
 The inductance figure is stranger. It is printed as 0.557 mH/m, where speaker cable is normally described in microhenries, a unit a thousand times smaller. A slip of the prefix is by far the likeliest explanation.
 
-![Three bundles on pale wood: grey braid, teal braid with gold spade and bullet ends, and red and black leads with gold-tone terminals.](../../assets/photos/fade-atlas-cables-ascent-2.webp)
+![Grey braided loudspeaker cable beside a thinner teal cable with gold bullet ends, on pale wood](../../assets/photos/fade-atlas-cables-ascent-trio.webp)
 
-*Three bundles on pale wood: grey braid, teal braid with gold spade and bullet ends, and red and black leads with gold-tone terminals. Photo: contrado-audio.nl.*
+*The grey Ascent and the thin teal lead photographed with it, which belongs to Atlas's Grun earthing system. Photo: contrado-audio.nl.*
 
 A Naim forum contributor offered a more practical reading. By that account, most Atlas cable has about half the inductance per metre of Naim's own NAC5. Naim recommends a minimum inductance for the cable its amplifiers drive, and a low-inductance design can reach it only by being longer. With a NAP300, the contributor reckoned on runs of around 7 m.
 
 The remark concerned Atlas cable in general, so it should not be taken as a measurement of the Ascent. It still turns a familiar virtue inside out. Low inductance usually helps keep the highest frequencies intact on the way to the loudspeaker; here it means buying several more metres and finding somewhere to put them. Naim owners should ask Naim, or a dealer who knows the amplifiers, before ordering a short pair.
 
-As for price, the 2014 review called it high and recommended the cable anyway.
+As for price, a three-metre pair of the 3.5 MkII was £1,100 when *Hifi Pig* tried it in October 2013, and a terminated three-metre set of the older 2.0 had been £460 in 2007. The 2014 magazine review called the cost high and recommended the cable anyway. *Hifi Pig* was cooler: its reviewer admired the Ascent more than he loved it, found the bass dry, and heard the stage as a well-drawn wall of sound with little depth behind it.
 
 ## The Cost in Listening
 

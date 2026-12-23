@@ -6,7 +6,7 @@ kind: "review"
 layout: "poster"
 ending: "brief"
 next: "index"
-tier: "high"
+tier: "ultra"
 category: "loudspeakers"
 product: "Morel Fat Lady"
 dek: "A curved composite loudspeaker whose walls are allowed to move, on conditions."
@@ -14,15 +14,15 @@ summary: "Half of what a loudspeaker cone does is aimed at nobody. As it pushes 
 date: "2026-07-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$32,000 / pair"
+price: "$32,000 / pair, US, The Absolute Sound"
 priceUsd: 32000
 type: "Floorstanding Speaker"
 pros: ["Light, thin-walled composite shell", "Handles 300 W continuously"]
 cons: ["Bass divided opinion", "Treble a little soft"]
 pull: "Suppose an enclosure need not be silenced at all, provided its movement can be governed."
-sources: [{"label": "The Absolute Sound: morel fat lady loudspeaker tas 209", "url": "https://test.theabsolutesound.com/articles/morel-fat-lady-loudspeaker-tas-209/"}, {"label": "Secrets of Home Theater and High Fidelity: morel expands in north america leverages profitability for dealers", "url": "https://hometheaterhifi.com/press-releases/morel-expands-in-north-america-leverages-profitability-for-dealers/"}, {"label": "The Absolute Sound", "url": "https://www.theabsolutesound.com/tag/morel/"}, {"label": "hifivision.com: morel the fat lady sang with some excellent company", "url": "https://www.hifivision.com/threads/morel-the-fat-lady-sang-with-some-excellent-company.16451/#post-226614"}, {"label": "What's Best Forum: ces 2011 picture thread", "url": "https://www.whatsbestforum.com/threads/ces-2011-picture-thread.2550/page-2#post-33596"}, {"label": "diyAudio: morels fat lady speakers what do you think of them", "url": "https://www.diyaudio.com/community/threads/morels-fat-lady-speakers-what-do-you-think-of-them.193524/page-2"}, {"label": "Hifisentralen (Norway): monitor med bunn og presisjon", "url": "https://www.hifisentralen.no/forumet/threads/monitor-med-bunn-og-presisjon.46746/#post-934039"}, {"label": "soundandvision.com: fat lady sings 0", "url": "https://www.soundandvision.com/content/fat-lady-sings-0?qt-related_posts=2"}, {"label": "feature.u-audio.com.tw", "url": "https://feature.u-audio.com.tw/featuredetail.asp?featureid=239"}]
-image: {"src": "../../assets/photos/fade-morel-fat-lady-2.webp", "alt": "Carbon against carbon: a woofer with a glossy dust cap, screwed into the curved face of an enclosure meant to move in sympathy with it.", "fit": "cover", "tone": "graphite", "credit": "morelhifi.com"}
-thumb: {"src": "../../assets/photos/fade-morel-fat-lady-2.webp", "alt": "Carbon against carbon: a woofer with a glossy dust cap, screwed into the curved face of an enclosure meant to move in sympathy with it.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: Morel Fat Lady", "url": "https://www.theabsolutesound.com/articles/morels-statement-loudspeaker-the-fat-lady"}, {"label": "Sound & Vision: The Fat Lady Sings", "url": "https://www.soundandvision.com/content/fat-lady-sings-0"}, {"label": "hifitest.de: Fat Lady data sheet", "url": "https://www.hifitest.de/test/ausstattungsliste/lautsprecher-stereo/morel-fat-lady-60844"}, {"label": "hifivision.com: a demonstration in Mumbai", "url": "https://www.hifivision.com/threads/morel-the-fat-lady-sang-with-some-excellent-company.16451/"}, {"label": "What's Best Forum: CES 2011 pictures", "url": "https://www.whatsbestforum.com/threads/ces-2011-picture-thread.2550/page-2"}, {"label": "diyAudio: Morel's Fat Lady", "url": "https://www.diyaudio.com/community/threads/morels-fat-lady-speakers-what-do-you-think-of-them.193524/page-2"}, {"label": "Hifisentralen (Norway): monitor thread", "url": "https://www.hifisentralen.no/forumet/threads/monitor-med-bunn-og-presisjon.46746/"}]
+image: {"src": "../../assets/photos/fade-morel-fat-lady-closeup.webp", "alt": "A carbon-fibre woofer with a glossy dome, set into the curved black shell of the Fat Lady", "fit": "cover", "tone": "graphite", "credit": "morelhifi.com"}
+thumb: {"src": "../../assets/photos/fade-morel-fat-lady-closeup.webp", "alt": "A carbon-fibre woofer with a glossy dome, set into the curved black shell of the Fat Lady", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -32,7 +32,7 @@ Russell Kauffman does not share it. The British designer holds that a heavily st
 
 His alternative is easy to state and harder to accept. Suppose an enclosure need not be silenced at all, provided its movement can be governed. It would be light and rigid, so that it took up energy quickly and gave it up quickly. It would be shaped to offer internal waves few parallel surfaces between which to settle. It would carry no filling, and it would be allowed to vibrate with its drivers on one condition: when they stop, it stops.
 
-Everything rests on that condition. A wall that moves in step with a cone is a design choice; a wall that carries on afterwards is a fault. Morel staked its flagship on the distinction, and called it the Fat Lady.
+Everything rests on that condition. A wall that moves in step with a cone is a design choice; a wall that carries on afterwards is a fault. Morel staked its $32,000 flagship on the distinction, and called it the Fat Lady.
 
 ## A Shell That Is Allowed to Move
 
@@ -60,9 +60,9 @@ The two 9-inch woofers and single 6-inch midrange use a sandwich of carbon fibre
 
 The woofers add hybrid neodymium and ferrite double-magnet motors in diecast aluminium baskets. The midrange has a copper shield on its pole piece, which Morel calls the Dynamic Linear Impedance Stabilizer, or DLIS; as the name suggests, its task is to keep the driver's impedance steady as it works.
 
-![Two woofers, front and back: the dark woven cone and black surround of one, the magnet, basket and spade terminals of the other.](../../assets/photos/fade-morel-fat-lady-1.webp)
+![Two loose Morel woofers on blue cloth, one showing its woven carbon cone, the other its magnet and basket](../../assets/photos/fade-morel-fat-lady-woofers.webp)
 
-*Two woofers, front and back: the dark woven cone and black surround of one, the magnet, basket and spade terminals of the other. Photo: audioxpress.com.*
+*Morel woofers out of the box, front and back: woven carbon cone, one-piece dome, cast basket. Photo: audioxpress.com.*
 
 Below 200 Hz the woofers have charge. Above 2.2 kHz the work passes to a 28 mm soft dome with a hand-applied coating, a pancake neodymium magnet and its own underhung aluminium coil. Morel deliberately lets it roll off from about 18 kHz. Between those two points a single driver covers more than three octaves, so that much of what identifies a voice or a violin reaches the listener from one cone, with no crossover in the middle of the phrase.
 

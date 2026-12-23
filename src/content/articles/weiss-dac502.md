@@ -10,25 +10,27 @@ tier: "high"
 category: "digital"
 product: "Weiss DAC502"
 dek: "A Swiss converter with a very low noise floor, and a set of tools for changing what it says."
-summary: "The Weiss DAC502 is careful even about being switched on. A semiconductor relay handles the mains and acts only when the alternating voltage crosses zero, so that power arrives and departs without a glitch."
+summary: "A Swiss studio firm's home converter with room correction, tone controls and a volume control good enough to replace a preamplifier. From $9,850. What the tools do, how it measured, and who can spend far less."
 date: "2026-08-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$9,850–12,995"
+price: "$9,850 / US, Stereophile"
 priceUsd: 9850
 type: "Reference DAC"
-pros: ["Very low noise by specification", "Room and tone tools that answer real faults"]
-cons: ["Touchscreen called too small", "Owners needing only room correction can spend less"]
+pros: ["Very low noise by specification", "Room and tone tools that answer real faults", "Mark II upgrade fits older units"]
+cons: ["Touchscreen called too small", "Remote feels cheap for the money", "Owners needing only room correction can spend less"]
 pull: "A piano chord left to die away should thin into quiet without turning grainy at the end."
-sources: [{"label": "weiss.ch: high end hi fi", "url": "https://weiss.ch/support/faq/high-end-hi-fi/dac502/#primary"}, {"label": "weiss.ch", "url": "http://www.weiss.ch/downloads/dac501/DAC501e.pdf"}, {"label": "weiss.ch: White paper on the DAC50x 4ch", "url": "http://weiss.ch/wp-content/uploads/2022/07/White-paper-on-the-DAC50x-4ch.pdf"}, {"label": "Stereophile: weiss dac501502 mk2 now available us and canada", "url": "https://stereophile.com/content/weiss-dac501502-mk2-now-available-us-and-canada"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-1231&lang=en"}, {"label": "Stereophile: weiss engineering dac502 da processor", "url": "https://www.stereophile.com/content/weiss-engineering-dac502-da-processor?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "Head-Fi: weiss engineering dac50x dac501 and dac502 review", "url": "https://www.head-fi.org/threads/weiss-engineering-dac50x-dac501-and-dac502-review.965926/page-34"}, {"label": "What's Best Forum: new weiss dac 501 502", "url": "https://www.whatsbestforum.com/threads/new-weiss-dac-501-502.23028/#post-822560"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/a-high-end-dac-that-actually-isnt-garbage.14908/"}, {"label": "Audiogon: da converters the latest dac from weiss is here 2018 01 16 digital", "url": "https://www.audiogon.com/listings/da-converters-the-latest-dac-from-weiss-is-here-2018-01-16-digital"}, {"label": "asiaweiss.com: dac502 mk2 4ch", "url": "https://www.asiaweiss.com/hifi-products/dac502-mk2-4ch/"}, {"label": "ihodomi.com: weiss dac502", "url": "https://ihodomi.com/en/categories/weiss-dac502.html"}]
-image: {"src": "../../assets/photos/fade-weiss-dac502-1.webp", "alt": "The face of the DAC502: headphone jack and small LED to the left, colour display, and a large round knob to the right", "fit": "cover", "tone": "graphite", "credit": "asiaweiss.com"}
-thumb: {"src": "../../assets/photos/fade-weiss-dac502-1.webp", "alt": "The face of the DAC502: headphone jack and small LED to the left, colour display, and a large round knob to the right", "fit": "cover", "tone": "graphite"}
+specs: [["Inputs", "AES/EBU, S/PDIF, optical, USB, Ethernet"], ["Formats", "PCM to 384 kHz, DSD to DSD128"], ["Processing", "All signals resampled to about 195 kHz"], ["Balanced output", "6.85 V maximum, measured"], ["Output impedance", "94 ohms balanced, 47 ohms unbalanced"], ["Dimensions", "45 × 30 × 6.6 cm"], ["Mark II upgrade", "$2,495 (US)"]]
+specSource: "Weiss and Stereophile's measurements"
+sources: [{"label": "Weiss: DAC502 questions and answers", "url": "https://weiss.ch/support/faq/high-end-hi-fi/dac502/"}, {"label": "Weiss: DAC501 manual (PDF)", "url": "http://www.weiss.ch/downloads/dac501/DAC501e.pdf"}, {"label": "Weiss: four-channel white paper (PDF)", "url": "http://weiss.ch/wp-content/uploads/2022/07/White-paper-on-the-DAC50x-4ch.pdf"}, {"label": "Stereophile: DAC501 and DAC502 Mk2 announced", "url": "https://stereophile.com/content/weiss-dac501502-mk2-now-available-us-and-canada"}, {"label": "High Fidelity (Poland): Weiss review", "url": "https://highfidelity.pl/@main-1231&lang=en"}, {"label": "Stereophile: Weiss DAC502 review", "url": "https://www.stereophile.com/content/weiss-engineering-dac502-da-processor"}, {"label": "Head-Fi: DAC50x owners", "url": "https://www.head-fi.org/threads/weiss-engineering-dac50x-dac501-and-dac502-review.965926/page-34"}, {"label": "What's Best Forum: new Weiss DAC 501 and 502", "url": "https://www.whatsbestforum.com/threads/new-weiss-dac-501-502.23028/"}, {"label": "Audio Science Review: DAC502 discussion", "url": "https://www.audiosciencereview.com/forum/index.php?threads/a-high-end-dac-that-actually-isnt-garbage.14908/"}, {"label": "Audiogon: DAC502 listing (2018)", "url": "https://www.audiogon.com/listings/da-converters-the-latest-dac-from-weiss-is-here-2018-01-16-digital"}, {"label": "Asia Weiss: DAC502 Mk2", "url": "https://www.asiaweiss.com/hifi-products/dac502-mk2-4ch/"}, {"label": "iHoDoMi: DAC502", "url": "https://ihodomi.com/en/categories/weiss-dac502.html"}]
+image: {"src": "../../assets/photos/cut-weiss-dac502-front.webp", "alt": "The Weiss DAC502 in silver: a slim front with a headphone socket at left, a colour display and one large knob at right", "fit": "contain", "tone": "studio", "credit": "asiaweiss.com"}
+thumb: {"src": "../../assets/photos/cut-weiss-dac502-front.webp", "alt": "The Weiss DAC502 in silver: a slim front with a headphone socket at left, a colour display and one large knob at right", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
 The Weiss DAC502 is careful even about being switched on. A semiconductor relay handles the mains and acts only when the alternating voltage crosses zero, so that power arrives and departs without a glitch. Around it sits a stainless steel chassis, faced with 10mm of solid aluminium and closed by a damped top panel connected to ground.
 
-Inside, the D/A conversion and analogue output stages are kept apart from everything else on a fully shielded module, joined to the rest of the machine by ribbon cable. For the Mark II four-channel version, Weiss specifies a signal-to-noise ratio better than 128dB. Having gone to such lengths to leave the signal undisturbed, the company then invites the owner to interfere with it, using a room equaliser, tone controls, a de-esser and a volume control that is meant to replace the preamplifier.
+Inside, the D/A conversion and analogue output stages are kept apart from everything else on a fully shielded module, joined to the rest of the machine by ribbon cable. For the Mark II four-channel version, Weiss specifies a signal-to-noise ratio better than 128dB. It costs from $9,850, and it is for the listener who hears faults in the room or in the recordings and would rather mend them than complain. Having gone to such lengths to leave the signal undisturbed, the company then invites the owner to interfere with it, using a room equaliser, tone controls, a de-esser and a volume control that is meant to replace the preamplifier.
 
 ## The Price of Quiet
 
@@ -54,7 +56,7 @@ The DAC502 is a network renderer as well as a converter, and it accepts a wide r
 
 That includes DSD. A listener who prizes an unbroken one-bit path from file to output will not find it here, and Daniel Weiss has said so openly. Nor does a 384kHz file reach the chip at its original rate. Weiss prefers to run the converter section at one fixed speed, timed by an internal low-jitter clock, in order to minimise jitter and distortion. A CD rip, a 96kHz studio file and a DSD transfer therefore all meet the output stage on the same terms.
 
-![Network playback in view: the display reads UPnP, -21.3 dB and 88.2 kHz above the track text](../../assets/photos/fade-weiss-dac502-2.webp)
+![Network playback in view: the display reads UPnP, -21.3 dB and 88.2 kHz above the track text](../../assets/photos/fade-weiss-dac502-display.webp)
 
 *Network playback in view: the display reads UPnP, -21.3 dB and 88.2 kHz above the track text. Photo: soundstageaustralia.com.*
 
@@ -80,7 +82,7 @@ The front panel presents the second difficulty. Its display sets out source, lev
 
 The remote is harder to defend. It measures 4.5 by 16.6 by 2.1cm, and one forum critic has dismissed it as a two-dollar remote for a ten-thousand-dollar converter. The jibe is blunt, but it lands. From the sofa, the remote is the only part of the DAC502 anyone touches, and 10mm of aluminium across the room is little consolation for a handset that feels cheap.
 
-![The working side: IEC mains inlet, AES/EBU, S/PDIF and optical inputs, two USB ports, Ethernet, XLR and RCA analogue outputs, and a small XLR at far right](../../assets/photos/fade-weiss-dac502-3.webp)
+![The working side: IEC mains inlet, AES/EBU, S/PDIF and optical inputs, two USB ports, Ethernet, XLR and RCA analogue outputs, and a small XLR at far right](../../assets/photos/cut-weiss-dac502-back.webp)
 
 *The working side: IEC mains inlet, AES/EBU, S/PDIF and optical inputs, two USB ports, Ethernet, XLR and RCA analogue outputs, and a small XLR at far right. Photo: whathifi.com.*
 

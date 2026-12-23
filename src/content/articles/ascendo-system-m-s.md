@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Ascendo System M-S"
 dek: "A modular loudspeaker whose tweeter slides on a rail until the timing suits your chair."
-summary: "Somebody has to push the tweeter. On the Ascendo System M-S it lives in a heavy stainless-steel cylinder that slides forward or backward by hand, and until the owner has chosen a chair and moved that cylinder to suit it, the speaker's central promise is still pending."
+summary: "A German three-module speaker with a tweeter you slide by hand until the timing suits your chair. $36,000 a pair in 2006, $45,000 a year later. What the switches do, which amplifiers owners chose, and what to check on a used pair."
 date: "2026-08-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$36,000 / pair, 2006"
+price: "$36,000 / pair, US, CES 2006"
 priceUsd: 36000
 type: "Floorstanding Speaker"
-pros: ["Alignment can be set for the listener", "Works with valves and transistors"]
-cons: ["An owner can also get it wrong", "Too heavy to move on a whim"]
+pros: ["Alignment can be set for the listener", "Neutral and even, one reviewer judged", "Works with valves and transistors"]
+cons: ["An owner can also get it wrong", "About 120 kg each, plus filled stands", "Accounts of the bass drivers disagree"]
 pull: "Valves and transistors have both found a place here, so the choice of type remains open."
-sources: [{"label": "ascendo.de: unternehmens geschichte", "url": "http://ascendo.de/unternehmens-geschichte.html"}, {"label": "Stereophile: ascendos system mmmmm", "url": "https://www.stereophile.com/content/ascendos-system-mmmmm"}, {"label": "Stereo Times: from the archives ascendo system m loudspeaker", "url": "https://stereotimes.com/post/from-the-archives-ascendo-system-m-loudspeaker/"}, {"label": "SoundStage!", "url": "https://www.soundstageultra.com/opinion/20070901.htm"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/9067"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/ubglub/posts?page=2"}, {"label": "ultraaudio.com", "url": "http://ultraaudio.com/features/2007_09_01.htm"}, {"label": "SoundStage!", "url": "https://www.soundstagenetwork.com/ultra/index.php?view=article&id=330:magico-avalon-wilson-ascendo&catid=32"}]
-image: {"src": "../../assets/photos/fade-ascendo-system-m-s-1.webp", "alt": "Gloss black throughout: the main cabinet with its large woofer and horn-style tweeter opening, a smaller black speaker alongside.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-ascendo-system-m-s-1.webp", "alt": "Gloss black throughout: the main cabinet with its large woofer and horn-style tweeter opening, a smaller black speaker alongside.", "fit": "cover", "tone": "graphite"}
+specs: [["Type", "Three modules, ribbon tweeter, bandpass bass"], ["Crossover", "about 90 Hz between bass and midrange"], ["Bass", "below 30 Hz, claimed"], ["Sensitivity", "91 dB"], ["Impedance", "8 ohms nominal, 4 ohms minimum"], ["Power handling", "600 W"], ["Weight", "120 kg each"], ["Price in 2007", "$45,000 / pair"]]
+specSource: "Ascendo and Stereophile"
+sources: [{"label": "Ascendo: company history", "url": "http://ascendo.de/unternehmens-geschichte.html"}, {"label": "Stereophile: Ascendo's System M", "url": "https://www.stereophile.com/content/ascendos-system-mmmmm"}, {"label": "Stereo Times: Ascendo System M review", "url": "https://stereotimes.com/post/from-the-archives-ascendo-system-m-loudspeaker/"}, {"label": "SoundStage! Ultra: opinion (September 2007)", "url": "https://www.soundstageultra.com/opinion/20070901.htm"}, {"label": "Audiogon: owner's Ascendo system", "url": "https://www.audiogon.com/systems/9067"}, {"label": "Ultra Audio: feature (September 2007)", "url": "http://ultraaudio.com/features/2007_09_01.htm"}, {"label": "SoundStage! Network: Magico, Avalon, Wilson, Ascendo", "url": "https://www.soundstagenetwork.com/ultra/index.php?view=article&id=330:magico-avalon-wilson-ascendo&catid=32"}]
+image: {"src": "../../assets/photos/fade-ascendo-system-m-s-corner.webp", "alt": "The System M-S in gloss black, seen from the side: stacked cabinets with the steel cylinder of the tweeter lying behind the upper one", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
+thumb: {"src": "../../assets/photos/fade-ascendo-system-m-s-corner.webp", "alt": "The System M-S in gloss black, seen from the side: stacked cabinets with the steel cylinder of the tweeter lying behind the upper one", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
-Somebody has to push the tweeter. On the Ascendo System M-S it lives in a heavy stainless-steel cylinder that slides forward or backward by hand, and until the owner has chosen a chair and moved that cylinder to suit it, the speaker's central promise is still pending.
+Somebody has to push the tweeter. On the Ascendo System M-S it lives in a heavy stainless-steel cylinder that slides forward or backward by hand, and until the owner has chosen a chair and moved that cylinder to suit it, the speaker's central promise is still pending. The pair cost $36,000 in 2006, and it belongs with someone who enjoys adjusting a system and has a room that stays the same.
 
 The promise is time alignment. It explains the separate enclosures, the unusual bass loading and the crossover. It also comes with a condition that few loudspeakers state so openly: the sound from top and bottom arrives together at one seat, at one distance, and the factory cannot know which.
 
@@ -58,9 +60,9 @@ If the loading behaves as intended, the result should be easy to identify. A plu
 
 <!-- cut -->
 
-The physical layout is harder to pin down. One description has the woofer mounted internally, with only a front port visible. Another puts an 11-inch bass driver on the outside and an 8.25-inch driver within. The photographs here add their own variation: one shows a woofer with a copper-coloured dust cap and a second driver lower down, another a single such woofer with a bass port beneath it. A third-generation MK3 had appeared by 2014, but which arrangement belongs to which version is unclear, so anyone considering a used pair should establish exactly what is inside it before relying on a description found elsewhere.
+The physical layout is harder to pin down. One description has the woofer mounted internally, with only a front port visible. Another puts an 11-inch bass driver on the outside and an 8.25-inch driver within. The photographs here add their own variation: one shows a woofer with a copper-coloured dust cap and a second driver lower down, another a single such woofer with a bass port beneath it. The model was revised more than once: Ascendo's own history lists a System M5 in 2013, and a MK3 is mentioned by 2014. Which arrangement belongs to which version is unclear, so anyone considering a used pair should establish exactly what is inside it before relying on a description found elsewhere.
 
-![The upper tower's rectangular horn-style opening above a lower cabinet carrying a copper-capped woofer and a second driver.](../../assets/photos/fade-ascendo-system-m-s-2.webp)
+![The upper tower's rectangular horn-style opening above a lower cabinet carrying a copper-capped woofer and a second driver.](../../assets/photos/fade-ascendo-system-m-s-towers.webp)
 
 *The upper tower's rectangular horn-style opening above a lower cabinet carrying a copper-capped woofer and a second driver. Photo: audiog.com.*
 
@@ -84,9 +86,9 @@ The cost is mass. The listed weight is 120 kg per speaker; one owner reports app
 
 Do the positioning before the sand goes in.
 
-![A copper dust cap marks the single woofer, with a bass port below and a smaller unit on top of the gloss black cabinet.](../../assets/photos/fade-ascendo-system-m-s-3.webp)
+![A close view of the bass cabinet: a large woofer with a copper-coloured dust cap above a round port](../../assets/photos/fade-ascendo-system-m-s-woofer.webp)
 
-*A copper dust cap marks the single woofer, with a bass port below and a smaller unit on top of the gloss black cabinet. Photo: audiog.com.*
+*The bass cabinet up close: one large woofer with a copper-coloured cap, and the port beneath it. Photo: audiog.com.*
 
 ## Who Finishes It
 

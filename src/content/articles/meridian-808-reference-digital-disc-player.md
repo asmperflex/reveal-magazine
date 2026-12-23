@@ -10,23 +10,25 @@ tier: "high"
 category: "digital"
 product: "Meridian 808 Reference Digital Disc Player"
 dek: "A disc player that reads twice before it speaks, and was signed by its makers."
-summary: "Robert Stuart and Allen Boothroyd signed this one by hand. The founders of Meridian put their names to a compact disc player in the way a painter marks the corner of a canvas: the work is finished, and its makers will answer for it."
+summary: "Meridian's 20th-anniversary CD player of 2004, signed by its two founders and priced at $12,995. It reads a disc like a computer, again and again until the data are right. Who should buy one now, and what to check first."
 date: "2026-08-23"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $13,000"
-priceUsd: 13000
+price: "$12,995 / US, Stereophile, 2004"
+priceUsd: 12995
 type: "CD Player"
-pros: ["Re-reads the disc when data is doubtful", "Careful clocking and isolated supplies"]
-cons: ["Composure may strike some as reserve", "One listener kept the price difference instead"]
+pros: ["Re-reads the disc when data is doubtful", "The most noticeable change yet, says one owner of a costly system", "Careful clocking and isolated supplies"]
+cons: ["Best suited to an all-Meridian system", "Composure may strike some as reserve", "Complex to repair, twenty years on"]
 pull: "The signed machine does not trust its own first impression."
-sources: [{"label": "Audiogon: meridian 808 mk ii signature referance cd player", "url": "https://www.audiogon.com/listings/meridian-808-mk-ii-signature-referance-cd-player"}, {"label": "AudioKarma: jumping ship", "url": "https://audiokarma.org/forums/threads/jumping-ship.95451/#post-968933"}, {"label": "adeogroup.it: meridian manuale utente 808v6", "url": "https://adeogroup.it/sites/default/files/prodotti_allegati_pubblici/meridian_manuale_utente_808v6.pdf"}, {"label": "manualmachine.com: user manual", "url": "https://manualmachine.com/meridianamerica/808i/667563-user-manual/"}]
-image: {"src": "../../assets/photos/fade-meridian-808-reference-digital-disc-player-1.webp", "alt": "From the wider Meridian Audio range, not the 808 Reference.", "fit": "cover", "tone": "graphite", "credit": "Meridian Audio"}
-thumb: {"src": "../../assets/photos/fade-meridian-808-reference-digital-disc-player-1.webp", "alt": "From the wider Meridian Audio range, not the 808 Reference.", "fit": "cover", "tone": "graphite"}
+specs: [["Disc drive", "CD/DVD-ROM, re-reads at higher speed"], ["Processing", "Upsampling to 24-bit/176.4 kHz"], ["Output", "2.3 V, balanced and unbalanced"], ["Output impedance", "47 ohms"], ["Dimensions", "480 × 175 × 411 mm"], ["808i price", "$14,850 with preamplifier (2004)"], ["808.2 price", "$15,995 (2008)"]]
+specSource: "Meridian and Stereophile"
+sources: [{"label": "Audiogon: 808 Mk II Signature Reference listing", "url": "https://www.audiogon.com/listings/meridian-808-mk-ii-signature-referance-cd-player"}, {"label": "AudioKarma: Meridian and McIntosh owners", "url": "https://audiokarma.org/forums/threads/jumping-ship.95451/"}, {"label": "Meridian: 808v6 owner's manual (PDF)", "url": "https://adeogroup.it/sites/default/files/prodotti_allegati_pubblici/meridian_manuale_utente_808v6.pdf"}, {"label": "Meridian America: 808i user manual", "url": "https://manualmachine.com/meridianamerica/808i/667563-user-manual/"}, {"label": "Stereophile: Meridian 808 (2004)", "url": "https://stereophile.com/content/meridian-808-disc-player"}, {"label": "The Absolute Sound: 808 Signature Reference review", "url": "https://www.theabsolutesound.com/articles/meridian-808-signature-reference-cd-player-1/"}]
+image: {"src": "../../assets/photos/cut-meridian-808-reference-digital-disc-player-player.webp", "alt": "The Meridian 808 Signature Reference in silver: rounded side cheeks, a green display and the Meridian name on the drawer below", "fit": "contain", "tone": "studio", "credit": "The Absolute Sound"}
+thumb: {"src": "../../assets/photos/cut-meridian-808-reference-digital-disc-player-player.webp", "alt": "The Meridian 808 Signature Reference in silver: rounded side cheeks, a green display and the Meridian name on the drawer below", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-Robert Stuart and Allen Boothroyd signed this one by hand. The founders of Meridian put their names to a compact disc player in the way a painter marks the corner of a canvas: the work is finished, and its makers will answer for it. The case that carries the gesture is non-magnetic metal and glass, in black lacquer or satin silver. What can a disc player promise in so personal a voice?
+Robert Stuart and Allen Boothroyd signed this one by hand. The founders of Meridian put their names to a compact disc player in the way a painter marks the corner of a canvas: the work is finished, and its makers will answer for it. The case that carries the gesture is non-magnetic metal and glass, in black lacquer or satin silver. It cost $12,995 in America in 2004, and it was meant for people with a wall of compact discs and no wish to replace them. What can a disc player promise in so personal a voice?
 
 Part of the answer is a computer part. Inside sits a CD/DVD-ROM drive with a triple-beam laser and several speeds at its disposal. It normally turns at CD speed, but when a reading is in doubt it can go back at a faster rate, several times over, and the recovered data is buffered in full before the music proceeds. The signed machine does not trust its own first impression.
 
@@ -49,6 +51,10 @@ Read the interior as a floor plan. The motherboard is the corridor, and off it s
 Computers are noisy neighbours, and analogue stages are light sleepers. Meridian therefore uses multilayer circuit boards, many of them six-layer, in pursuit of low noise and low jitter. The resistors are individually selected, and the capacitors are chosen for audio use.
 
 Between the drive and the converters lie three buffers, two of them used as FIFOs: first in, first out. Think of them as waiting rooms. Data enters at whatever pace the drive and its re-reading habits impose, then leaves under the command of a high-stability clock, fully re-clocked. The timing of the output need not inherit the timing of the mechanism.
+
+![A disc in the open tray of a Meridian 808.2 under violet light, the display reading 44K1 16Bit](../../assets/photos/fade-meridian-808-reference-digital-disc-player-tray.webp)
+
+*The tray of the later 808.2, open under coloured light. The display names what it has found on the disc. Photo: Stereophile.*
 
 Meridian puts the resulting jitter at about 90 picoseconds and says its spectrum is held below 0.1 Hz. Jitter is uncertainty about when each sample is converted. If what remains is small and confined to very slow drift, as the company describes, it is less likely to smudge the instant at which a hammer meets a string, or the faint reflections from the walls that tell a listener where the piano stood.
 
@@ -88,7 +94,7 @@ The 808i widens the role. With six unbalanced analogue inputs, three coaxial dig
 
 Configuration deserves patience. There are setup menus, a Meridian Configuration Application and Comms controllers to be assigned. The manual warns that selecting a standard Type clears any configuration changes already made. It is a small sentence that will seem very large to the owner who has just finished setting up his inputs and then presses the wrong thing.
 
-Money sharpens the argument. Forum members have put the price at roughly $13,000, and one compared it with a McIntosh MCD201 at about $3,300. He would take the McIntosh and keep the difference, some $9,700. No circuit diagram can dismiss that reasoning. Nor can the reasoning overrule the man who made the opposite trade, from that very McIntosh, and heard a bigger change than any his system had yet given him.
+Money sharpens the argument. Stereophile listed the 808 at $12,995 and the 808i at $14,850 in 2004; the later 808.2 and 808i.2 were $15,995 and $16,995. One forum member compared the first figure with a McIntosh MCD201 at about $3,300. He would take the McIntosh and keep the difference, some $9,700. No circuit diagram can dismiss that reasoning. Nor can the reasoning overrule the man who made the opposite trade, from that very McIntosh, and heard a bigger change than any his system had yet given him.
 
 Reliability is the less comfortable subject. One account, relayed second-hand, has a dealer dropping the Meridian line after constant product failures, particularly among its digital processors, and reporting very high out-of-the-box failure rates for the company's CD and DVD players. Another says an earlier distributor left for similar reasons. Several listeners have declared themselves wary of complex British electronics, and one said he would never touch the brand.
 
