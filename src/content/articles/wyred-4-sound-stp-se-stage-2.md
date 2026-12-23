@@ -9,26 +9,28 @@ next: "price"
 tier: "high"
 category: "amplification"
 product: "Wyred 4 Sound STP-SE Stage 2"
-dek: "He heard a blacker background and better focus, precisely what lower noise and higher separation ought to produce."
-summary: "For most of its volume range, the Wyred 4 Sound STP-SE Stage 2 declines to amplify anything. A signal entering the balanced inputs meets a discrete buffer, then a relay-switched ladder of resistors that trims it in half-decibel steps, then a second discrete buffer that sends it on towards the power amplifier."
+dek: "Below step 64 it adds no gain at all. Stage 2 charges a good deal more for doing nothing, more quietly."
+summary: "Wyred 4 Sound’s STP-SE Stage 2 is a buffered passive preamplifier until step 64, then an active one. What the upgrade changes, what 6moons and owners heard, and who should save the money."
 date: "2026-11-11"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,999 / US, standard version"
-priceUsd: 1999
+price: "$3,549 / Stage 2, US, 6moons"
+specSource: "Figures from Wyred 4 Sound. For official information, consult the maker."
+specs: [["Input impedance", "60.4 kΩ"], ["Output impedance", "50 Ω passive, 78 Ω active"], ["Gain", "none to step 63, 6 dB from step 64"], ["Noise", "under 6 µV passive, under 18 µV active, A-weighted"], ["THD+N", "below 0.003% at 2 V"], ["Dimensions", "17 × 4 × 13 in"], ["Weight", "22 lb"]]
+priceUsd: 3549
 type: "Preamplifier"
 pros: ["Blacker background and better focus, one listener reports", "The upgrade is clearly worthwhile in a revealing system, says an owner"]
 cons: ["Volume steps change its behaviour at one point", "Will not rescue a lean system"]
 pull: "He did not say warmer or prettier, which makes the claim easier to believe."
-sources: [{"label": "wyred4sound.com: stp se upgrades", "url": "https://wyred4sound.com/products/stp-se-upgrades"}, {"label": "wyred4sound.com", "url": "https://wyred4sound.com/pages/faqs"}, {"label": "6moons", "url": "http://6moons.com/audioreviews2/wyred5/4.html"}, {"label": "6moons", "url": "http://6moons.com/audioreviews2/wyred5/2.html"}, {"label": "6moons", "url": "https://6moons.com/audioreviews2/wyred5/1.html"}, {"label": "Audiogon: wyred 4 sound stp se stage 2 solid state", "url": "https://www.audiogon.com/listings/lis9idbj-wyred-4-sound-stp-se-stage-2-solid-state"}, {"label": "What's Best Forum: what to upgrade next", "url": "https://www.whatsbestforum.com/threads/what-to-upgrade-next.30420/#post-641197"}, {"label": "Audiogon: anyone heard the wyred 4 sound stp se upgrades", "url": "https://forum.audiogon.com/discussions/anyone-heard-the-wyred-4-sound-stp-se-upgrades/post?postid=680296#680296"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/141857-nord-acoustics-verst%C3%A4rker-erfahrungen/&postID=1853445#post1853445"}, {"label": "TMR Audio: wyred 4 sound stp se stage 2 upgrade 3750 msrp preamplifier", "url": "https://tmraudio.com/products/wyred-4-sound-stp-se-stage-2-upgrade-3750-msrp-preamplifier"}, {"label": "canuckaudiomart.com: wyred 4 sound stp se stage 2 black", "url": "https://www.canuckaudiomart.com/details/650388147-wyred-4-sound-stp-se-stage-2-black/"}]
-image: {"src": "../../assets/photos/fade-wyred-4-sound-stp-se-stage-2-1.webp", "alt": "Two channels of balanced XLR and gold RCA connections share the black rear panel with the power switch, DC trigger and AC inlet", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-wyred-4-sound-stp-se-stage-2-1.webp", "alt": "Two channels of balanced XLR and gold RCA connections share the black rear panel with the power switch, DC trigger and AC inlet", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Wyred 4 Sound: STP-SE upgrades", "url": "https://wyred4sound.com/products/stp-se-upgrades"}, {"label": "Wyred 4 Sound: questions and answers", "url": "https://wyred4sound.com/pages/faqs"}, {"label": "6moons: STP-SE II, page 4", "url": "http://6moons.com/audioreviews2/wyred5/4.html"}, {"label": "6moons: STP-SE II, page 2", "url": "http://6moons.com/audioreviews2/wyred5/2.html"}, {"label": "6moons: STP-SE II, page 1", "url": "https://6moons.com/audioreviews2/wyred5/1.html"}, {"label": "Audiogon: a used STP-SE Stage 2", "url": "https://www.audiogon.com/listings/lis9idbj-wyred-4-sound-stp-se-stage-2-solid-state"}, {"label": "What’s Best Forum: what to upgrade next", "url": "https://www.whatsbestforum.com/threads/what-to-upgrade-next.30420/"}, {"label": "Audiogon: the STP-SE upgrades", "url": "https://forum.audiogon.com/discussions/anyone-heard-the-wyred-4-sound-stp-se-upgrades/post?postid=680296"}, {"label": "Analog Forum (Germany): Nord Acoustics amplifiers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/141857-nord-acoustics-verst%C3%A4rker-erfahrungen/&postID=1853445"}, {"label": "TMR Audio: STP-SE Stage 2", "url": "https://tmraudio.com/products/wyred-4-sound-stp-se-stage-2-upgrade-3750-msrp-preamplifier"}, {"label": "Canuck Audio Mart: STP-SE Stage 2", "url": "https://www.canuckaudiomart.com/details/650388147-wyred-4-sound-stp-se-stage-2-black/"}]
+image: {"src": "../../assets/photos/cut-wyred-4-sound-stp-se-rear.webp", "alt": "The rear panel of an STP-SE Stage 2, mirrored left and right, with balanced XLR and gold RCA sockets for each channel, a DC trigger and a mains inlet", "fit": "contain", "tone": "studio", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/cut-wyred-4-sound-stp-se-rear.webp", "alt": "The rear panel of an STP-SE Stage 2, mirrored left and right, with balanced XLR and gold RCA sockets for each channel, a DC trigger and a mains inlet", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 For most of its volume range, the Wyred 4 Sound STP-SE Stage 2 declines to amplify anything. A signal entering the balanced inputs meets a discrete buffer, then a relay-switched ladder of resistors that trims it in half-decibel steps, then a second discrete buffer that sends it on towards the power amplifier. At step 63 it leaves at the voltage with which it arrived. Below that, it leaves smaller. No gain.
 
-This would be unremarkable if it were cheap. The standard STP-SE was listed at $1,999, while the factory Stage 2 version, reviewed around 2016, is quoted at between $3,549 and $3,749 depending on the source. The buyer is therefore asked for a premium of at least three quarters of the original price, for a machine whose chief accomplishment is still to leave the signal alone, only now with more expensive parts and, the maker assures us, considerably less noise. Quieter than what, audibly?
+This would be unremarkable if it were cheap. The standard STP-SE was listed at $1,999, while the factory Stage 2 version, reviewed around 2016, is quoted at between $3,549 and $3,749 depending on the source. An owner of the plain version can have the full Stage 2 work done for $1,950, or $1,350 if Stage 1 is already in place. The buyer of a new one is therefore asked for a premium of at least three quarters of the original price, for a machine whose chief accomplishment is still to leave the signal alone, only now with more expensive parts and, the maker assures us, considerably less noise. Quieter than what, audibly?
 
 ## The Threshold
 

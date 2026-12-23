@@ -9,24 +9,26 @@ next: "feature"
 tier: "high"
 category: "amplification"
 product: "Audion Silver Night 300B"
-dek: "Few watts, a single triode and a volume knob. How far they go depends on what is asked of them."
-summary: "A fast prime lens, shot wide open, is a seductive thing. One plane is sharp: an eyelash, a thread, the rim of a glass."
+dek: "A single 300B a side, a solid-silver signal path and about eight watts. What that will drive, what it will not, and what owners of old ones have had to mend."
+summary: "Audion’s Silver Night has lived through six versions since the late 1980s. How far eight watts go, how the Special Edition measured against a Wavac, and what to check on a used one."
 date: "2026-11-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,700 / basic model, one owner's figure"
-priceUsd: 2700
+price: "$6,699 / Special Edition, copper, US, Dagogo, 2015"
+specSource: "Figures from Audion. For official information, consult the maker."
+specs: [["Version", "Special Edition stereo"], ["Output", "8 W per channel, Class A, no feedback"], ["Valves", "2 × 300B, 2 × 6H23N"], ["Bandwidth", "8 Hz to 35 kHz, within 3 dB"], ["Noise", "below −88 dB"], ["Weight", "14 kg"], ["Consumption", "158 W"]]
+priceUsd: 6699
 type: "Integrated Amplifier"
-pros: ["Gave up nothing to a Coincident Frankenstein, one owner says", "Later version has wider bandwidth and less noise"]
+pros: ["Midrange comparable to a Wavac EC-300B at about a sixth of the price, one reviewer found", "The Special Edition has wider bandwidth and less noise than the Mk1"]
 cons: ["Reaches its limit with speakers that ask for more power", "Called pricey by one owner"]
 pull: "The objectors mean that the loudest moments should arrive with the same shape as the quiet ones."
-sources: [{"label": "audion.co.uk", "url": "https://www.audion.co.uk/poweramps/Silver%20Night%20300b%20Mk1.html"}, {"label": "audion.co.uk", "url": "https://www.audion.co.uk/poweramps/Silver%20Night%20300b%20special%20edition.html"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/hifi2003/sunday/"}, {"label": "Dagogo: audion silver night 300b special edition stereo amplifier review", "url": "https://www.dagogo.com/audion-silver-night-300b-special-edition-stereo-amplifier-review/"}, {"label": "AudioKarma: how much damage can a ps cap do if it goes", "url": "https://audiokarma.org/forums/threads/how-much-damage-can-a-ps-cap-do-if-it-goes.1084315/#post-17741119"}, {"label": "Naim Audio Community: how it looks not how it sounds", "url": "https://community.naimaudio.com/t/how-it-looks-not-how-it-sounds/925/455"}, {"label": "Audiogon: audion silver night duo tube", "url": "https://www.audiogon.com/listings/lisbd560-audion-silver-night-duo-tube?refsource=hifishark"}, {"label": "Audiogon: b set or el34 set", "url": "https://forum.audiogon.com/discussions/300b-set-or-el34-set"}, {"label": "review.u-audio.com.tw", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1737"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=5411"}]
-image: {"src": "../../assets/photos/fade-audion-silver-night-300b-1.webp", "alt": "Black fascia, a single large silver knob and two glass bulbs standing in the open, with a gold-finished neighbour at the left edge: the Silver Night 300B declares how little there is to adjust.", "fit": "cover", "tone": "graphite", "credit": "wieczorzanalogiem.pl"}
-thumb: {"src": "../../assets/photos/fade-audion-silver-night-300b-1.webp", "alt": "Black fascia, a single large silver knob and two glass bulbs standing in the open, with a gold-finished neighbour at the left edge: the Silver Night 300B declares how little there is to adjust.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audion: Silver Night 300B Mk1", "url": "https://www.audion.co.uk/poweramps/Silver%20Night%20300b%20Mk1.html"}, {"label": "Audion: Silver Night 300B Special Edition", "url": "https://www.audion.co.uk/poweramps/Silver%20Night%20300b%20special%20edition.html"}, {"label": "Enjoy the Music: hi-fi show, 2003", "url": "https://www.enjoythemusic.com/hifi2003/sunday/"}, {"label": "Dagogo: Silver Night 300B Special Edition (2015)", "url": "https://www.dagogo.com/audion-silver-night-300b-special-edition-stereo-amplifier-review/"}, {"label": "AudioKarma: a failing power supply capacitor", "url": "https://audiokarma.org/forums/threads/how-much-damage-can-a-ps-cap-do-if-it-goes.1084315/"}, {"label": "Naim Audio Community: how it looks", "url": "https://community.naimaudio.com/t/how-it-looks-not-how-it-sounds/925/455"}, {"label": "Audiogon: used Silver Night Duo", "url": "https://www.audiogon.com/listings/lisbd560-audion-silver-night-duo-tube"}, {"label": "Audiogon: 300B or EL34 single-ended", "url": "https://forum.audiogon.com/discussions/300b-set-or-el34-set"}, {"label": "U-Audio (Taiwan): review", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1737"}, {"label": "U-Audio (Taiwan): news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=5411"}]
+image: {"src": "../../assets/photos/cut-audion-silver-night-300b-se-front.webp", "alt": "The Silver Night Special Edition from the front: champagne faceplate with one large knob, two tall 300B valves and the model name engraved on the box behind them", "fit": "contain", "tone": "studio", "credit": "trueaudiophile.com"}
+thumb: {"src": "../../assets/photos/cut-audion-silver-night-300b-se-front.webp", "alt": "The Silver Night Special Edition from the front: champagne faceplate with one large knob, two tall 300B valves and the model name engraved on the box behind them", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-A fast prime lens, shot wide open, is a seductive thing. One plane is sharp: an eyelash, a thread, the rim of a glass. Everything before and behind it dissolves. The owner calls this character, and sometimes it is. Sometimes it is an alibi. A narrow field of focus can flatter a subject and excuse a limitation in the same frame, and the viewer is invited not to ask which. I have the same suspicion about low-powered triode amplifiers, and the accused today is the Audion Silver Night 300B.
+A fast prime lens, shot wide open, is a seductive thing. One plane is sharp: an eyelash, a thread, the rim of a glass. Everything before and behind it dissolves. The owner calls this character, and sometimes it is. Sometimes it is an alibi. A narrow field of focus can flatter a subject and excuse a limitation in the same frame, and the viewer is invited not to ask which. I have the same suspicion about low-powered triode amplifiers, and the accused today is the Audion Silver Night 300B. In 2015 Dagogo put the Special Edition at $6,699 with copper wiring and $7,834 with silver, a sum for someone who already owns efficient loudspeakers and means to keep them.
 
 The focal plane in this case can be located with some precision. It lies along the travel of an Alps Blue Velvet volume potentiometer, somewhere short of twelve o'clock, where a professional reviewer driving 91dB Tannoy Cheviots with the Special Edition found that a sound which had worked well at moderate levels began to soften and distort. A knob position is not a unit of measurement, of course. It moves with the output of the source, and the input here needs little more than 150mV for full power. The figure that fixes where the trouble starts is less negotiable: the efficiency of the loudspeaker, which Audion asks to be 89dB or better, and which a good many triode users would ask to be considerably higher.
 
@@ -52,11 +54,11 @@ The Reynaud Twins MkII are a harder exhibit to explain, being small stand-mounts
 
 Zu's Soul Supreme draws the words "gorgeous" and "powerful" from a man who was selling on Audiogon, which obliges one to discount a little, although he adds that Zu had itself used Audion at hi-fi shows. The Silver Night's sibling, the Golden Night, is likewise cited as a 300B amplifier that gives Zu speakers their tone with acceptable dynamics.
 
-More persuasive is the professional reviewer who set the Special Edition against the Wavac EC-300B and found the midrange comparable, in detail and in allure, at roughly one-sixth of the price. I concede that. I concede it specifically, because the same comparison records that the Wavac was faster and punchier, with greater scale and bloom, and those are precisely the qualities that lie outside a shallow plane of focus. An owner of the Coincident Frankenstein MkII, for his part, said the Audion gave up nothing to it, each having its own strengths. Parity in one man's system is not a law, but it is not nothing either.
+More persuasive is Jack Roberts of Dagogo, who set the Special Edition against the Wavac EC-300B and found the midrange comparable, in detail and in allure, at roughly one-sixth of the price. I concede that. I concede it specifically, because the same comparison records that the Wavac was faster and punchier, with greater scale and bloom, and those are precisely the qualities that lie outside a shallow plane of focus. An owner of the Coincident Frankenstein MkII, for his part, said the Audion gave up nothing to it, each having its own strengths. Parity in one man's system is not a law, but it is not nothing either.
 
-![The champagne-gold face of a later version of the Silver Night 300B, with its central control, Audion logo and two exposed valves: much of the testimony turns on how far that knob can travel.](../../assets/photos/fade-audion-silver-night-300b-2.webp)
+![A Silver Night in black, with a single silver knob, the Audion emblem and two glowing 300B valves above the casing](../../assets/photos/fade-audion-silver-night-300b-black.webp)
 
-*The champagne-gold face of a later version of the Silver Night 300B, with its central control, Audion logo and two exposed valves: much of the testimony turns on how far that knob can travel. Photo: trueaudiophile.com.*
+*The Silver Night in black. Much of the testimony turns on how far that one knob can travel. Photo: wieczorzanalogiem.pl.*
 
 ## Grinding the glass
 
@@ -76,11 +78,11 @@ Fast glass is also particular and expensive to repair, and the Silver Night's lo
 
 Tube rolling, the pastime that attracts many people to the 300B, has its own casualty list. Owners speak very well of Shuguang Black Bottles and TJ mesh-plate types, and one upgraded to 1975 Reflektor 6N23Ps in the preamplifier positions. But a MkII owner who fitted the TJ mesh plates found that the stock plate voltage was roughly double what they would tolerate, damaged a pair within six months and ended by modifying the amplifier internally. Another MkII owner, puzzled by very low volume and a distorted midrange, traced both to EL86 valves fitted where ECL86s belonged. Check the plate dissipation and the voltage, then check the type number, letter by letter.
 
-Ordinary replacement costs money as well, and 300Bs are a dearer habit than EL34s. The warranty runs for two years on the amplifier and six months on the tubes. As for the purchase itself, one owner calls it pricey, quoting $2,700 for the basic model, $500 more for the integrated and $1,000 more for the upgraded version, and adds that examples rarely surface used. Those are an owner's figures, so ask a dealer for current ones. Audion's aim was to bring triode sound into the home at an accessible price, and set beside a Wavac the case can be made. Set beside a household budget, "accessible" is a relative term.
+Ordinary replacement costs money as well, and 300Bs are a dearer habit than EL34s. The warranty runs for two years on the amplifier and six months on the tubes. As for the purchase itself, one owner calls it pricey, quoting $2,700 for the basic model, $500 more for the integrated and $1,000 more for the upgraded version, and adds that examples rarely surface used. Those are one owner's figures from an earlier day, well below what Dagogo printed for the Special Edition in 2015, so ask a dealer for current ones. Audion's aim was to bring triode sound into the home at an accessible price, and set beside a Wavac the case can be made. Set beside a household budget, "accessible" is a relative term.
 
-![A later version in silver, with tall valves, one large knob, four toggle switches and a remote control to hand: there is more to operate here, and the choice of loudspeaker still comes first.](../../assets/photos/fade-audion-silver-night-300b-3.webp)
+![The integrated Special Edition in silver, with two tall valves, a volume knob, a row of toggle switches and a remote control beside it](../../assets/photos/fade-audion-silver-night-300b-integrated.webp)
 
-*A later version in silver, with tall valves, one large knob, four toggle switches and a remote control to hand: there is more to operate here, and the choice of loudspeaker still comes first. Photo: trueaudiophile.com.*
+*The integrated form of the Special Edition, with input switches and a remote control. There is more to operate here, and the choice of loudspeaker still comes first. Photo: trueaudiophile.com.*
 
 ## The middle distance
 

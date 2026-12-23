@@ -10,29 +10,31 @@ tier: "high"
 category: "cables"
 product: "Acoustic Revive RTP-6 Absolute"
 dek: "No filter in series, no surge protection, no switch from afar. The minerals sit beside the current and not in its way."
-summary: "The Acoustic Revive RTP-6 Absolute has expectations of your house. It expects sound plaster, a well-fitted socket, and a circuit that has not been lent out to half the kitchen."
+summary: "Acoustic Revive’s RTP-6 Absolute is a $3,975 passive mains distributor milled from solid duralumin. What is inside it, what it will not do for you, and what listeners report, for and against."
 date: "2026-11-16"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,975 / US"
+price: "$3,975 / US, Positive Feedback"
+specSource: "Figures from Acoustic Revive and Positive Feedback. For official information, consult Acoustic Revive."
+specs: [["Outlets", "six Furutech GTX-D NCF"], ["Inlet", "Furutech NCF, C14"], ["Conductor", "PC-TripleC, 2.8 × 2.4 mm oval"], ["Chassis", "milled from one block of A2017 duralumin"], ["Dimensions", "140 × 233 × 70 mm"], ["Weight", "about 4.2 kg"]]
 priceUsd: 3975
-type: "Power Conditioner"
+type: "Passive mains distributor"
 pros: ["No limit placed on current", "Vibration control under the chassis"]
 cons: ["No surge protection, regulation or remote switching", "A sceptic says conditioners of this kind take the life out of music"]
 pull: "If you refuse to filter in series, anything to be done about noise must be done from the sidelines."
-sources: [{"label": "acousticrevive.jp", "url": "https://acousticrevive.jp/xoops/modules/newbb/viewtopic.php?viewmode=flat&order=ASC&topic_id=4719&forum=12&move=next&topic_time=1524084710"}, {"label": "Positive Feedback: todays fresh catch the latest ac power supply wonders from acoustic revive part", "url": "https://jeffsplace.positive-feedback.com/todays-fresh-catch-the-latest-ac-power-supply-wonders-from-acoustic-revive-part-1-the-rpt-6-absolute/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-1537&lang=en"}, {"label": "Audiogon: acoustic revive", "url": "https://www.audiogon.com/bluebook/brands/acoustic-revive"}, {"label": "Audiogon: new walker velocitor", "url": "https://forum.audiogon.com/discussions/new-walker-velocitor"}, {"label": "What's Best Forum: lampizator dsd dac", "url": "https://www.whatsbestforum.com/threads/lampizator-dsd-dac.14676/page-33"}, {"label": "Audiogon: reaching the top and stoping", "url": "https://forum.audiogon.com/discussions/reaching-the-top-and-stoping/post?postid=954555#954555"}, {"label": "phileweb.com", "url": "https://www.phileweb.com/ec/index.php?c=70&n=298&o=1&r=20"}, {"label": "audiounion.jp", "url": "https://www.audiounion.jp/ct/products/buy/A12/A12B/130/page/1/product.maker.name/"}]
-image: {"src": "../../assets/photos/fade-acoustic-revive-rtp-6-absolute-1.webp", "alt": "Six white outlets in two orderly rows: the front face in brushed aluminium, screw heads on view and a red glow beneath.", "fit": "cover", "tone": "graphite", "credit": "jeffsplace.positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-acoustic-revive-rtp-6-absolute-1.webp", "alt": "Six white outlets in two orderly rows: the front face in brushed aluminium, screw heads on view and a red glow beneath.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Acoustic Revive: the maker’s forum (Japan)", "url": "https://acousticrevive.jp/xoops/modules/newbb/viewtopic.php?viewmode=flat&order=ASC&topic_id=4719&forum=12&move=next&topic_time=1524084710"}, {"label": "Positive Feedback: the RTP-6 Absolute", "url": "https://jeffsplace.positive-feedback.com/todays-fresh-catch-the-latest-ac-power-supply-wonders-from-acoustic-revive-part-1-the-rpt-6-absolute/"}, {"label": "High Fidelity (Poland): the RTP line and its Final version", "url": "https://highfidelity.pl/@main-1537&lang=en"}, {"label": "Audiogon: Acoustic Revive models", "url": "https://www.audiogon.com/bluebook/brands/acoustic-revive"}, {"label": "Audiogon: new Walker Velocitor", "url": "https://forum.audiogon.com/discussions/new-walker-velocitor"}, {"label": "What’s Best Forum: Lampizator DSD DAC", "url": "https://www.whatsbestforum.com/threads/lampizator-dsd-dac.14676/page-33"}, {"label": "Audiogon: reaching the top and stopping", "url": "https://forum.audiogon.com/discussions/reaching-the-top-and-stoping/post?postid=954555"}, {"label": "Phile Web (Japan)", "url": "https://www.phileweb.com/ec/index.php?c=70&n=298&o=1&r=20"}, {"label": "Audio Union (Japan): used listings", "url": "https://www.audiounion.jp/ct/products/buy/A12/A12B/130/page/1/product.maker.name/"}]
+image: {"src": "../../assets/photos/cut-acoustic-revive-rtp-6-front.webp", "alt": "The RTP-6 Absolute face on: a brushed aluminium plate with six white Furutech outlets in two rows and the model name engraved at the upper left", "fit": "contain", "tone": "studio", "credit": "jeffsplace.positive-feedback.com"}
+thumb: {"src": "../../assets/photos/cut-acoustic-revive-rtp-6-front.webp", "alt": "The RTP-6 Absolute face on: a brushed aluminium plate with six white Furutech outlets in two rows and the model name engraved at the upper left", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-The Acoustic Revive RTP-6 Absolute has expectations of your house. It expects sound plaster, a well-fitted socket, and a circuit that has not been lent out to half the kitchen. It would like the mains to turn up this evening at much the same voltage as this morning, without spikes when the weather turns theatrical, and without the stray DC offset that sets a transformer grumbling. The supply ought, in short, to be so uneventful that nobody in the household has ever had cause to think about it. All of this the house must provide. The strip will not regulate voltage, protect against surges or switch anything by remote control.
+The Acoustic Revive RTP-6 Absolute has expectations of your house. It expects sound plaster, a well-fitted socket, and a circuit that has not been lent out to half the kitchen. It costs $3,975 in the United States, and it is meant for an owner whose mains is already sound and whose complaint is noise. It would like the mains to turn up this evening at much the same voltage as this morning, without spikes when the weather turns theatrical, and without the stray DC offset that sets a transformer grumbling. The supply ought, in short, to be so uneventful that nobody in the household has ever had cause to think about it. All of this the house must provide. The strip will not regulate voltage, protect against surges or switch anything by remote control.
 
 It is a passive distributor with six outlets and one inlet, and it arrives rather as a distinguished house guest arrives: beautifully turned out, carrying a box of minerals, asking very little in the way of conversation and taking it entirely for granted that the plumbing works.
 
 ## Terms of Residence
 
-The RTP-6 Absolute is the fifth generation of Acoustic Revive's RTP line, introduced around 2014 to 2015. It sits above the Ultimate version that preceded it and below the Final that followed, which gives the word "Absolute" a somewhat provisional air. Its job is to gather up to six components, power amplifiers included, and feed them from a single point without active circuitry, coils or transformers.
+The RTP-6 Absolute is the fifth generation of Acoustic Revive's RTP line, introduced in the middle of the last decade. It sits above the Ultimate version that preceded it and below the Final that followed, which gives the word "Absolute" a somewhat provisional air. Its job is to gather up to six components, power amplifiers included, and feed them from a single point without active circuitry, coils or transformers.
 
 That last clause is the whole bargain. A conditioner that places something in series with the supply can set out to alter what passes through it. This one declines to stand in the way, and therefore also declines to intervene. There is no voltage stabilisation and no DC blocking. A household with a sagging supply will have a sagging supply in a very handsome enclosure. One that suffers surges must find its protection elsewhere, and an owner who likes to wake the system from the sofa will be getting up.
 
@@ -52,9 +54,9 @@ The figures for mass call for a moment's patience. The duralumin block is given 
 
 Inside go the minerals: green carborundum, natural quartz powder and tourmaline. The last is Lithia tourmaline of jewel quality, chosen over the industrial black kind. Here is the gemstone of our headline, ground to powder and shut inside an opaque box, which is a very discreet way to own jewellery. Its stated purpose is practical. The minerals are there to absorb electromagnetic noise and static, doing their work beside the current path instead of in it. Whatever one makes of the choice of stones, the position follows from the premise. If you refuse to filter in series, anything to be done about noise must be done from the sidelines.
 
-![A brushed silver corner on red cloth, with a round, metal-rimmed black fitting wearing a six-pointed star.](../../assets/photos/fade-acoustic-revive-rtp-6-absolute-2.webp)
+![One of the metal-rimmed feet, with a black insert marked with a six-pointed star, at the corner of the brushed casing on red cloth](../../assets/photos/fade-acoustic-revive-rtp-6-foot.webp)
 
-*A brushed silver corner on red cloth, with a round, metal-rimmed black fitting wearing a six-pointed star. Photo: jeffsplace.positive-feedback.com.*
+*One of the feet, with its dark insert showing, at a corner of the casing. Photo: jeffsplace.positive-feedback.com.*
 
 Vibration receives the same earnest attention. The height-adjustable brass feet are hollowed out and fitted with inserts of fo.Q damping material, intended to turn mechanical energy into a small quantity of heat, and a quartz tuning disc joins the effort. Beneath the feet lies a vibration-control sheet developed by Professor Masao Sumita at the Tokyo Institute of Technology. It is not every mains accessory that has a professor under its foot.
 
@@ -66,9 +68,9 @@ The design philosophy can be put in a sentence: deal with noise, static and vibr
 
 Those are intentions, and should be read as such, but each has a mechanism attached. Less noise on the supply is meant to leave the tail of a piano note audible for longer before it sinks from hearing. The absence of coils and transformers is meant to let an amplifier take what it needs at the instant it needs it, so that a loud passage stays properly larger than the quiet one before it. Whether a given system obliges is a question for that system and that wall.
 
-![Two rows of three in grey, with a pair of outlets declaring their lineage: GTX-D NCF, lettered in blue.](../../assets/photos/fade-acoustic-revive-rtp-6-absolute-3.webp)
+![Six outlets in two rows, the lower three lettered GTX-D NCF in blue and the upper three embossed Furutech](../../assets/photos/fade-acoustic-revive-rtp-6-outlets.webp)
 
-*Two rows of three in grey, with a pair of outlets declaring their lineage: GTX-D NCF, lettered in blue. Photo: jeffsplace.positive-feedback.com.*
+*Three duplex outlets, each declaring its lineage: Furutech above, GTX-D NCF below. Photo: jeffsplace.positive-feedback.com.*
 
 The outlets are six Furutech GTX-D NCF units, developed jointly with Acoustic Revive. NCF stands for Nano Crystal Formula, the material used in their bodies. The electrodes are pure copper, cryogenically treated, silver-plated and then rhodium-plated, and they are held by stainless-steel springs. The C14 IEC inlet is a custom Furutech NCF part, its pure-copper electrode given the same cold treatment and the same two metals. That is a great deal of metallurgy for the brief passage of electricity from one piece of metal to another. Yet those junctions are where a passive distributor does much of its business, and where a loose or indifferent contact would be its own source of trouble.
 
@@ -90,7 +92,7 @@ A more pointed report comes from a listener who compared an Acoustic Revive powe
 
 ## The Bill, Presented Politely
 
-In the United States the price is $3,975. In Japan the figure is given as ¥280,000 before tax, while one dealer lists ¥363,000. One forum user wishes the RTP strips cost less, and a review calls the American price lofty, which is the sort of word one uses when one has been brought up well.
+Against that American $3,975, in Japan the figure is given as ¥280,000 before tax, while one dealer lists ¥363,000. One forum user wishes the RTP strips cost less, and a review calls the American price lofty, which is the sort of word one uses when one has been brought up well.
 
 For that sum there is a day on the mill, a quantity of carefully plated copper, powdered stones and a professor's sheet. Whether this is a fair exchange depends on which problem you have. If your supply is steady and your complaint is noise, the proposition is coherent, and a trial at home on your own circuit is the way to test it. If your lights dip when the neighbours cook, the money is wanted elsewhere first.
 

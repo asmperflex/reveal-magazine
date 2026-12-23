@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Ascend Acoustics Sierra-2EX"
 dek: "A ribbon tweeter, a rear port and a price that leaves room for an amplifier."
-summary: "The strip is ten millimetres wide. It is pure aluminium, slight enough to call foil, and it sits where one might expect a dome."
+summary: "Ascend’s Sierra-2EX puts a RAAL ribbon and a SEAS Excel woofer in a bamboo box for $1,748 a pair. What the V2 changed, how it measures, and how owners place and drive it."
 date: "2026-11-16"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,748 / pair"
+price: "$1,748 / pair, US, direct from Ascend"
+specSource: "Figures from Ascend Acoustics. For official information, consult the maker."
+specs: [["Drivers", "10 mm RAAL ribbon, 6 in SEAS Excel woofer"], ["Response", "51 Hz to 27 kHz, ±3 dB, anechoic"], ["Sensitivity", "85 dB anechoic, 88 dB in room"], ["Impedance", "8 ohms nominal"], ["Dimensions", "14.25 × 7.5 × 10.5 in"], ["Weight", "20 lb each"]]
 priceUsd: 1748
-type: "Bookshelf Speaker"
+type: "Standmount loudspeaker"
 pros: ["Ribbon tweeter with low strain and distortion", "Compact two-way for modest money"]
 cons: ["Some owners with subwoofers call the change from the earlier version subtle", "An aftermarket crossover \"upgrade\" was reviewed as a downgrade"]
 pull: "Less low-frequency energy reaches the strip, so it works less hard, handles more power and distorts less."
-sources: [{"label": "ascendacoustics.com: sierra series pairs", "url": "https://www.ascendacoustics.com/collections/sierra-series-pairs/products/sierra-2ex-v2-pair?variant=40390917849142"}, {"label": "ascendacoustics.com", "url": "https://forum.ascendacoustics.com/showthread.php?7401-Introducing-the-Sierra-2EX!!!&s=c2815b693cbc3c9649a2c67d36a8eb27&p=65748&mode=threaded"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/gr-research-speaker-upgrade-review-sierra-2ex-v2.71144/page-5"}, {"label": "Steve Hoffman Music Forums: ascend acoustics new speaker sierra 2ex", "url": "https://forums.stevehoffman.tv/threads/ascend-acoustics-new-speaker-sierra-2ex.904748/page-3#navigation"}, {"label": "AudioKarma: bookshelf size vintage speakers to use with hdtv", "url": "https://audiokarma.org/forums/threads/bookshelf-size-vintage-speakers-to-use-with-hdtv.1109882/page-2#post-18417769"}, {"label": "Audiogon: if it ain t broke don t fix it", "url": "https://forum.audiogon.com/discussions/if-it-ain-t-broke-don-t-fix-it/#masthead"}, {"label": "TMR Audio: ascend acoustics sierra 2ex v2 bookshelf speakers", "url": "https://tmraudio.com/products/ascend-acoustics-sierra-2ex-v2-bookshelf-speakers"}, {"label": "shop.app: sierra 2ex v2 center", "url": "https://shop.app/products/6865823531062/sierra-2ex-v2-center?variantId=40428387631158"}]
-image: {"src": "../../assets/photos/fade-ascend-acoustics-sierra-2ex-1.webp", "alt": "A later version of the Sierra-2EX, angled to show its bamboo veneer, the ribbon-style tweeter panel and the single cone woofer with its copper centre.", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-ascend-acoustics-sierra-2ex-1.webp", "alt": "A later version of the Sierra-2EX, angled to show its bamboo veneer, the ribbon-style tweeter panel and the single cone woofer with its copper centre.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Ascend Acoustics: Sierra-2EX V2", "url": "https://www.ascendacoustics.com/collections/sierra-series-pairs/products/sierra-2ex-v2-pair?variant=40390917849142"}, {"label": "Ascend Acoustics forum: introducing the Sierra-2EX", "url": "https://forum.ascendacoustics.com/showthread.php?7401-Introducing-the-Sierra-2EX!!!&s=c2815b693cbc3c9649a2c67d36a8eb27&p=65748&mode=threaded"}, {"label": "Audio Science Review: GR Research upgrade for the Sierra-2EX V2", "url": "https://www.audiosciencereview.com/forum/index.php?threads/gr-research-speaker-upgrade-review-sierra-2ex-v2.71144/page-5"}, {"label": "Steve Hoffman Music Forums: Sierra-2EX", "url": "https://forums.stevehoffman.tv/threads/ascend-acoustics-new-speaker-sierra-2ex.904748/page-3#navigation"}, {"label": "AudioKarma: bookshelf speakers for a television", "url": "https://audiokarma.org/forums/threads/bookshelf-size-vintage-speakers-to-use-with-hdtv.1109882/page-2"}, {"label": "Audiogon: if it ain’t broke, don’t fix it", "url": "https://forum.audiogon.com/discussions/if-it-ain-t-broke-don-t-fix-it/"}, {"label": "TMR Audio: Sierra-2EX V2 listing", "url": "https://tmraudio.com/products/ascend-acoustics-sierra-2ex-v2-bookshelf-speakers"}, {"label": "Ascend Acoustics: Sierra-2EX V2 centre", "url": "https://shop.app/products/6865823531062/sierra-2ex-v2-center?variantId=40428387631158"}]
+image: {"src": "../../assets/photos/cut-ascend-sierra-2ex-natural.webp", "alt": "A Sierra-2EX in natural bamboo, turned to show the side panel, the round-plated ribbon tweeter and the six-inch woofer with its copper phase plug", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-ascend-sierra-2ex-natural.webp", "alt": "A Sierra-2EX in natural bamboo, turned to show the side panel, the round-plated ribbon tweeter and the six-inch woofer with its copper phase plug", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -64,9 +66,9 @@ Ascend publishes full 360-degree Klippel data conforming to CTA-2034, and states
 
 Outside measurement has been kind to the drawing. Independent results on the V2 sit close to the factory's own. Third-party analysis yields preference scores, a model's estimate of how listeners would rate a speaker, of about 5.4 to 5.9 unaided. Equalisation raises these to roughly 6.7 to 6.9, and a subwoofer to between 7.5 and 8.6. One analysis reaches 8.7 with both. The larger gain comes from the subwoofer, which suggests that low bass is the principal thing this small box lacks. The same scrutiny records a slight rise above about 7 kHz and a small dip near the crossover. Anyone who already finds bright recordings tiring should note the first.
 
-![A pair of a later version of the Sierra-2EX in gloss black, each with a slot tweeter on a round faceplate above a large woofer with a copper centre cap.](../../assets/photos/fade-ascend-acoustics-sierra-2ex-2.webp)
+![A pair of Sierra-2EX loudspeakers in black, one with its grille on, the other showing the ribbon and the woofer with its copper phase plug](../../assets/photos/cut-ascend-sierra-2ex-black.webp)
 
-*A pair of a later version of the Sierra-2EX in gloss black, each with a slot tweeter on a round faceplate above a large woofer with a copper centre cap. Photo: Ascend Acoustics.*
+*A black pair, one with its magnetic grille in place. Photo: Ascend Acoustics.*
 
 The bass is more contested. One owner found the 2EX very punchy but not very deep, owing largely to a bump between 70 and 90 Hz, and judged the upper bass too warm. That owner wanted flatter, lower response. Kick drum and electric bass are where such a rise would make itself known, thickening the thump of the beater while leaving the lowest notes no louder than before.
 

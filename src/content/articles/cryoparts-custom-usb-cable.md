@@ -10,23 +10,25 @@ tier: "high"
 category: "cables"
 product: "CryoParts Custom USB Cable"
 dek: "One ordinary USB cable, frozen, shielded and wrapped, then set against the same cable left alone."
-summary: "The most dangerous rival to the CryoParts Custom Cable cost nothing, came in the box with something else, and was, underneath, much the same cable. In late 2008 a professional reviewer put the two in the same system, one treated and wrapped, the other exactly as supplied."
+summary: "CryoParts took a generic USB cable, froze it, shielded it and wrapped it. In 2008 a reviewer compared it with the same cable untreated and with two dearer rivals, and the result was awkward for everyone."
 date: "2026-11-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$69.95 / 6 ft, US, 2008"
+price: "$69.95 / 6 ft, US, Positive Feedback, 2008"
+specSource: "Figures from Positive Feedback, 2008. For official information, consult the maker."
+specs: [["Base", "generic USB cable, cryogenically treated"], ["Shielding", "two added layers, one of carbon fibre"], ["Ends", "EMI/RFI suppression fabric (ERS)"], ["Length reviewed", "6 ft"]]
 priceUsd: 69.95
 type: "USB Cable"
 pros: ["Bold and colourful in a second system", "The least expensive of the three cables compared"]
 cons: ["Edgy and bright in the first system, where an untreated cable did better", "The reviewer could not recommend it"]
 pull: "Tonal balance can be negotiated: a dark cable may suit a lean system, a bright one may wake up a dull one, and many listeners have spent happy years trading one tilt against another."
-sources: [{"label": "Positive Feedback", "url": "https://positive-feedback.com/Issue40/usb.htm"}, {"label": "Head-Fi: sneak p review the tale of the two twags", "url": "https://www.head-fi.org/threads/sneak-p-review-%E2%80%9Cthe-tale-of-the-two-twags%E2%80%9D.501848/"}, {"label": "Head-Fi: balanced hd800 impressions", "url": "https://www.head-fi.org/threads/balanced-hd800-impressions.429474/page-12"}, {"label": "Head-Fi: the past present and future", "url": "https://www.head-fi.org/threads/the-past-present-and-future.575540/#top"}, {"label": "head-case.org", "url": "https://www.head-case.org/forums/profile/436-bhjazz/content/page/20/?all_activity=1"}, {"label": "headfonia.com: the sennheiser trio hd580 hd600 hd650", "url": "https://www.headfonia.com/the-sennheiser-trio-hd580-hd600-hd650/2/"}]
-image: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable-1.webp", "alt": "Decorative illustration for the CryoParts Custom Cable article", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable-1.webp", "alt": "Decorative illustration for the CryoParts Custom Cable article", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: three USB cables (issue 40, 2008)", "url": "https://positive-feedback.com/Issue40/usb.htm"}, {"label": "Head-Fi: a tale of two cables", "url": "https://www.head-fi.org/threads/sneak-p-review-%E2%80%9Cthe-tale-of-the-two-twags%E2%80%9D.501848/"}, {"label": "Head-Fi: balanced HD800 impressions", "url": "https://www.head-fi.org/threads/balanced-hd800-impressions.429474/page-12"}, {"label": "Head-Fi: the past, present and future", "url": "https://www.head-fi.org/threads/the-past-present-and-future.575540/"}]
+image: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable.webp", "alt": "The CryoParts Custom USB Cable coiled on a wooden table: black braid with white sleeves printed with the maker’s name at both plugs, and two small insets of the connectors", "fit": "cover", "tone": "graphite", "credit": "Positive Feedback"}
+thumb: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable.webp", "alt": "The CryoParts Custom USB Cable coiled on a wooden table: black braid with white sleeves printed with the maker’s name at both plugs, and two small insets of the connectors", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
-The most dangerous rival to the CryoParts Custom Cable cost nothing, came in the box with something else, and was, underneath, much the same cable. In late 2008 a professional reviewer put the two in the same system, one treated and wrapped, the other exactly as supplied. He preferred the one nobody had touched.
+The most dangerous rival to the CryoParts Custom Cable cost nothing, came in the box with something else, and was, underneath, much the same cable. In late 2008 Jeff Day of Positive Feedback put the two in the same system, one treated and wrapped, the other exactly as supplied. He preferred the one nobody had touched.
 
 That result deserves more thought than a poor review of a $69.95 accessory usually gets. The CryoParts was the least expensive of three high-performance USB cables covered in that November/December review, each priced at a six-foot length. Above it sat two models from Locus Design Group: the Polestar at $249 and the Axis at $549. CryoParts set out to improve an ordinary cable by working on it from the outside. The idea is reasonable, and it is also open to an embarrassingly direct test.
 
@@ -39,8 +41,6 @@ Of the four steps, the freezing is the hardest to connect with sound. Cryogenic 
 The shielding rests on firmer ground. Inside a USB cable a pair of data conductors runs alongside power and ground, and a computer is an electrically noisy thing to be tied to. A conductive layer around those wires can reduce the interference that gets in, or out. Carbon fibre conducts, though far less readily than copper, and how well any shield works depends on how completely it covers the cable and how it is connected at the ends.
 
 The ERS fabric goes where a cable maker might reasonably worry most. Terminations are where a shield is likeliest to be interrupted, and where the cable comes closest to the circuits it serves. Damping interference at those points is a coherent aim.
-
-*A decorative illustration, not a photograph of the cable. CryoParts' own recipe is cryogenic treatment, two shields and ERS fabric over a generic USB base.*
 
 What could any of this change? USB audio travels as data, and a competent cable of ordinary length will normally deliver that data correctly. If two such cables sound different, the likelier suspects lie to one side of the bits themselves: electrical noise carried into the converter along with the signal, or some disturbance to the timing of the conversion. Shields and suppression fabric are aimed at the first of these. CryoParts' choices therefore follow a recognisable line of reasoning, but no measurements support the finished cable, and a buyer has only listening reports to go on.
 

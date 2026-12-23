@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Legacy Audio Focus SE"
 dek: "A large American floorstander whose drivers only come together at a distance, and whose bass takes orders from the room."
-summary: "The most important part of the Legacy Audio Focus SE is a chair, and Legacy does not supply it. It stands about three metres from the baffles, in a room with a floor, a ceiling and walls that answer back."
+summary: "Legacy’s Focus SE is voiced for a chair about three metres away, and its two 12-inch woofers take orders from the room. How it measures, which amplifiers suit it, and what owners traded for it."
 date: "2026-11-12"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$8,750 / pair, US, earlier reviews"
-priceUsd: 8750
-type: "Floorstanding Speaker"
+price: "$17,500 / pair, US, from Legacy"
+specSource: "Figures from Legacy Audio. For official information, consult Legacy Audio."
+specs: [["Design", "four-way, six drivers, twin rear ports"], ["Response", "18 Hz to 30 kHz, ±2 dB"], ["Sensitivity", "95.4 dB for 2.83 V, in room"], ["Impedance", "4 ohms nominal"], ["Height", "56.4 in"], ["Weight", "136 lb each"]]
+priceUsd: 17500
+type: "Floorstanding loudspeaker"
 pros: ["Clearer and more detailed than the speakers one owner sold for it", "Easy to drive, by a reviewer's volume control"]
 cons: ["Bass can overwhelm an unsuitable room", "Presence region judged slightly forward"]
 pull: "The warranty cannot extend to the site, which is the one component of this design the buyer must bring."
-sources: [{"label": "legacyaudio.com: focus se", "url": "https://legacyaudio.com/product/focus-se/"}, {"label": "legacyaudio.com", "url": "https://legacyaudio.com/faq/"}, {"label": "Secrets of Home Theater and High Fidelity: legacy focus se floor standing speakers", "url": "https://hometheaterhifi.com/reviews/speaker/floor-standing/legacy-focus-se-floor-standing-speakers/"}, {"label": "Stereophile: legacy ayon", "url": "https://stereophile.com/content/legacy-ayon?qt-related_posts=0"}, {"label": "The Absolute Sound: legacy focus se loudspeaker tas 215", "url": "https://test.theabsolutesound.com/articles/legacy-focus-se-loudspeaker-tas-215/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/harden90/posts"}, {"label": "Audiogon: full range legacy audio focus se 2013 12 30 speakers 37067 franklin tn", "url": "https://www.audiogon.com/listings/full-range-legacy-audio-focus-se-2013-12-30-speakers-37067-franklin-tn"}, {"label": "What's Best Forum: klipschorns lascalas or legacy focus se", "url": "https://www.whatsbestforum.com/threads/klipschorns-lascalas-or-legacy-focus-se.41390/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=5470&sid=04d2d6fc53d353720e413110ef7ee1f5&start=45"}, {"label": "TMR Audio: legacy audio focus se floorstanding speakers pair", "url": "https://tmraudio.com/products/legacy-audio-focus-se-floorstanding-speakers-pair?sku=1745newLGCY-WA&srsltid=AfmBOorIXbk8S2WBvN02Sn7D_9ehYRSCRptV1FytyLRRv4jjR9ElnPhmWKA"}, {"label": "audioholics.com: legacy audio focus se loudspeakers", "url": "https://www.audioholics.com/tower-speaker-reviews/legacy-audio-focus-se-loudspeakers"}]
-image: {"src": "../../assets/photos/fade-legacy-focus-se-1.webp", "alt": "The elevation: burl veneer around black driver faces, with the air motion transformer section between two midrange units and a pair of woofers.", "fit": "cover", "tone": "graphite", "credit": "destinationhifi.com"}
-thumb: {"src": "../../assets/photos/fade-legacy-focus-se-1.webp", "alt": "The elevation: burl veneer around black driver faces, with the air motion transformer section between two midrange units and a pair of woofers.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Legacy Audio: Focus SE", "url": "https://legacyaudio.com/product/focus-se/"}, {"label": "Legacy Audio: questions and answers", "url": "https://legacyaudio.com/faq/"}, {"label": "Secrets of Home Theater: Legacy Focus SE", "url": "https://hometheaterhifi.com/reviews/speaker/floor-standing/legacy-focus-se-floor-standing-speakers/"}, {"label": "Stereophile: Legacy and Ayon at a show", "url": "https://stereophile.com/content/legacy-ayon"}, {"label": "The Absolute Sound: Legacy Focus SE (issue 215)", "url": "https://test.theabsolutesound.com/articles/legacy-focus-se-loudspeaker-tas-215/"}, {"label": "Audiogon: a used Focus SE, 2013", "url": "https://www.audiogon.com/listings/full-range-legacy-audio-focus-se-2013-12-30-speakers-37067-franklin-tn"}, {"label": "What’s Best Forum: Klipsch or Legacy Focus SE", "url": "https://www.whatsbestforum.com/threads/klipschorns-lascalas-or-legacy-focus-se.41390/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=5470&start=45"}, {"label": "TMR Audio: Focus SE", "url": "https://tmraudio.com/products/legacy-audio-focus-se-floorstanding-speakers-pair"}, {"label": "Audioholics: Legacy Focus SE (2013)", "url": "https://www.audioholics.com/tower-speaker-reviews/legacy-audio-focus-se-loudspeakers"}]
+image: {"src": "../../assets/photos/cut-legacy-focus-se-burl.webp", "alt": "The Focus SE from the front in pale burl veneer: two midrange drivers around the air motion section, with two large woofers below", "fit": "contain", "tone": "studio", "credit": "destinationhifi.com"}
+thumb: {"src": "../../assets/photos/cut-legacy-focus-se-burl.webp", "alt": "The Focus SE from the front in pale burl veneer: two midrange drivers around the air motion section, with two large woofers below", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
-The most important part of the Legacy Audio Focus SE is a chair, and Legacy does not supply it. It stands about three metres from the baffles, in a room with a floor, a ceiling and walls that answer back. Move the chair and the drawing changes.
+The most important part of the Legacy Audio Focus SE is a chair, and Legacy does not supply it. It stands about three metres from the baffles, in a room with a floor, a ceiling and walls that answer back. Move the chair and the drawing changes. Legacy now asks $17,500 a pair in standard finishes, which makes this a speaker for someone with a large room and the freedom to choose where to sit in it.
 
 Architects know this kind of design. Some buildings are composed as freestanding objects, complete on the model table and indifferent to slope or neighbour. Others are drawn from one fixed place, where a wall leans because the eye needs it to and proportions that look odd in plan resolve into sense. The second kind is a wager. It can be lost.
 
@@ -34,15 +36,15 @@ The Focus SE places that wager in its name, which stands for Field Optimized Con
 
 ## The elevation
 
-Read the baffle as a façade. It rises 55 inches on a footprint 14 inches by 15⅜, a tall, narrow frontage that has to house two 12-inch woofers, two 7-inch midrange drivers and two air motion transformers without looking like a shop's stock shelf. The answer is symmetry. The midranges bracket the high-frequency section, so that part of the speaker reads as a single composition around a central axis, while the woofers supply the mass.
+Read the baffle as a façade. It rises 56.4 inches by Legacy's current sheet, on a footprint 14 inches by 15⅜, a tall, narrow frontage that has to house two 12-inch woofers, two 7-inch midrange drivers and two air motion transformers without looking like a shop's stock shelf. The answer is symmetry. The midranges bracket the high-frequency section, so that part of the speaker reads as a single composition around a central axis, while the woofers supply the mass.
 
-The symmetry earns its keep. The midrange units are spaced to cancel the floor bounce at seated height, the early reflection that arrives a fraction behind the direct sound and can hollow out the weight of a male voice or a cello. Their cast frames carry composite cones of silver and graphite, reinforced with Rohacell, a rigid foam that adds stiffness for very little weight. Each has a neodymium slug under its phase plug. The purpose of such a cone is to stop when the signal does, so that a singer's consonant ends before the vowel begins and a viola keeps its grain.
+The symmetry earns its keep. The midrange units are spaced to cancel the floor bounce at seated height, the early reflection that arrives a fraction behind the direct sound and can hollow out the weight of a male voice or a cello. Their cast frames carried composite cones of silver and graphite in the version reviewers heard, reinforced with Rohacell, a rigid foam that adds stiffness for very little weight; Legacy now describes the cones as graphene-filled carbon fibre. Each has a neodymium slug under its phase plug. The purpose of such a cone is to stop when the signal does, so that a singer's consonant ends before the vowel begins and a viola keeps its grain.
 
 Above 2.8 kHz a 4-inch air motion transformer takes over, and above 8 kHz it hands on to a 1-inch supertweeter. The AMT's folded diaphragm squeezes air out of its pleats, moving a good deal of it with very little travel. Dudleston wanted a top end that could keep company with large woofers and give a mastering engineer fine detail, without the hardness that some ribbon hybrids acquire. Silver wire, including Kimber braid, serves the high frequencies, and Solen metallised polypropylene capacitors act as bypasses in the crossover. Drivers are matched to within ±0.25 dB. Each network is tuned by hand.
 
-![Section detail: gold-coloured elements in silver-framed openings, set in a black brushed-metal faceplate that carries the words Air Motion and Legacy.](../../assets/photos/fade-legacy-focus-se-3.webp)
+![Section detail: gold-coloured elements in silver-framed openings, set in a black brushed-metal faceplate that carries the words Air Motion and Legacy.](../../assets/photos/fade-legacy-focus-se-air-motion.webp)
 
-*Section detail: gold-coloured elements in silver-framed openings, set in a black brushed-metal faceplate that carries the words Air Motion and Legacy. Photo: hometheaterhifi.com.*
+*The two air motion transformers, the larger one taking over above 2.8 kHz and the small one above 8 kHz. Photo: hometheaterhifi.com.*
 
 The rest of the elevation concerns what should not be heard. The baffle edges are sculpted to soften diffraction, the secondary radiation that a sharp corner throws into the wavefront and that smears the outline of an image. Sidewalls, top and bottom are non-parallel, denying standing waves a pair of facing surfaces to settle between. Internal sub-enclosures wall off the upper drivers from the pressure behind the woofers, so a bass drum has less chance to modulate the voice above it. The panels are MDF, 1⅛ to 1½ inches thick, and the speaker is built in the United States.
 
@@ -52,7 +54,7 @@ Legacy's official response figure is 18 Hz to 30 kHz, ±2 dB. *The Absolute Soun
 
 ## The foundations
 
-![Front and rear elevations in walnut veneer: drivers on one face, two ports and the binding posts on the other.](../../assets/photos/fade-legacy-focus-se-2.webp)
+![Front and rear elevations in walnut veneer: drivers on one face, two ports and the binding posts on the other.](../../assets/photos/fade-legacy-focus-se-walnut.webp)
 
 *Front and rear elevations in walnut veneer: drivers on one face, two ports and the binding posts on the other. Photo: nowlistenhere.net.*
 
@@ -90,7 +92,7 @@ Close up, the drawing has some weak joints. The grilles rely on plastic pegs and
 
 That day deserves thought of its own. Legacy states 136 pounds per speaker and 188 shipping. Reviewers have cited 138 and 195, one dealer 125, and the carton measures 62 by 22 by 22 inches. Whichever scale you believe, bring a second person, and preferably a third. A used listing puts freight at $600 to $750.
 
-Price has moved too: earlier reviews recorded roughly $8,750 to $9,650 a pair, while current listings show $15,000 to $18,000. A buyer consulting an old verdict on value should note which price it was weighing.
+Price has moved too: earlier reviews recorded roughly $8,750 to $9,650 a pair, while Legacy's own page now runs from $17,500 to $21,250 according to finish. A buyer consulting an old verdict on value should note which price it was weighing.
 
 Owners and forum listeners have compared addresses. One sold a pair of Focal Aria 948s after hearing the Focus SE, describing the gain in clarity and detail as night and day. Another judged it only marginally better than the Tekton Moabs he already owned, while still calling it an excellent all-rounder for the price. Against Klipsch, one listener contrasted a live outdoor concert, with its jump, and the Legacy's better staging and deeper imaging. A claim that the Focus SE distorts more than Klipsch horns remains an opinion, offered without measurements. A listener who had heard Revel's Salon IIs was unimpressed by them at their price and thought the Legacy wonderful at its own.
 
