@@ -10,17 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Genelec 8351A"
 dek: "Three visible drivers appear to be one, and two woofers hide behind the front."
-summary: "The Genelec 8351A has two bass drivers and shows you neither. Face it squarely and there is one coaxial eye in the middle of a smoothly sculpted front, with none of the usual column of cones stacked beneath."
+summary: "Genelec's 8351A hides its two woofers so that the whole front can steer the sound. What the waveguide gains, where the bass runs out, and whether a used pair makes sense now the 8351B exists."
 date: "2026-09-05"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Active Studio Monitor"
+price: "$8,598 / pair, US, Sound on Sound"
+priceUsd: 8598
+specs: [["Drivers", "19 mm dome in 120 mm cone, two hidden woofers"], ["Amplifiers", "150 W + 120 W + 90 W"], ["Response", "38 Hz to 20 kHz, ±1.5 dB"], ["Dimensions", "433 × 286 × 278 mm"], ["Weight", "19 kg"], ["Status", "replaced by the 8351B"]]
+specSource: "Figures from Genelec. For official information, consult the maker."
+type: "Active three-way studio monitor"
 pros: ["Coaxial drivers with even dispersion", "Automatic room calibration"]
 cons: ["Bright or tiring to some listeners", "Volume cannot be read directly without the network"]
 pull: "The hidden pair are the Acoustically Concealed Woofers, and the sculpted front is the Directivity Control Waveguide."
-sources: [{"label": "genelec.com: previous models", "url": "https://www.genelec.com/previous-models/8351a?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_lifecycle=0&p_p_state=maximized&p_p_state=maximized&p_p_state=normal&p_p_state_rcv=1?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&print&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j"}, {"label": "private.genelec.com: previous models", "url": "https://private.genelec.com/en/web/site/previous-models/8351a?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print"}, {"label": "genelec.com: genelec 8351a smart active monitors employed by obie obrien", "url": "https://www.genelec.com/-/genelec-8351a-smart-active-monitors-employed-by-obie-obrien"}, {"label": "diyAudio: directivity control part 1 a survey of loudspeaker systems steve mowry", "url": "https://www.diyaudio.com/community/attachments/directivity-control-part-1_-a-survey-of-loudspeaker-systems-_-steve-mowry-compressed-ii-pdf.904542/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=105947"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/genelec-8350-vs-neumann-kh-310.19334/"}, {"label": "Audiogon: genelec 8351a goodies monitors", "url": "https://www.audiogon.com/listings/lisaa1a7-genelec-8351a-goodies-monitors"}, {"label": "genelecaudio.fr: previous models", "url": "https://www.genelecaudio.fr/previous-models/8351a?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print"}, {"label": "genelec.lat: previous models", "url": "https://www.genelec.lat/es/previous-models/8351a?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_lifecycle=0&p_p_state=normal&p_p_state_rcv=1?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_state=maximized&print"}]
-image: {"src": "../../assets/photos/fade-genelec-8351a-1.webp", "alt": "The public elevation: a single visible tweeter at the centre of a broad waveguide, a small green LED, and the maker's name below", "fit": "cover", "tone": "graphite", "credit": "Genelec"}
-thumb: {"src": "../../assets/photos/fade-genelec-8351a-1.webp", "alt": "The public elevation: a single visible tweeter at the centre of a broad waveguide, a small green LED, and the maker's name below", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Genelec: 8351A", "url": "https://www.genelec.com/previous-models/8351a?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&p_p_lifecycle=0&p_p_state=maximized&p_p_state=maximized&p_p_state=normal&p_p_state_rcv=1?p_p_id=productinfo_INSTANCE_V659WzGSdq1j&print&print?p_p_id=productinfo_INSTANCE_V659WzGSdq1j"}, {"label": "Genelec: Obie O'Brien and the 8351A", "url": "https://www.genelec.com/-/genelec-8351a-smart-active-monitors-employed-by-obie-obrien"}, {"label": "diyAudio: directivity control survey (PDF)", "url": "https://www.diyaudio.com/community/attachments/directivity-control-part-1_-a-survey-of-loudspeaker-systems-_-steve-mowry-compressed-ii-pdf.904542/"}, {"label": "Aktives Hören (Germany): 8351A", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=105947"}, {"label": "Audio Science Review: Genelec 8350 against Neumann KH 310", "url": "https://www.audiosciencereview.com/forum/index.php?threads/genelec-8350-vs-neumann-kh-310.19334/"}, {"label": "Audiogon: 8351A listing", "url": "https://www.audiogon.com/listings/lisaa1a7-genelec-8351a-goodies-monitors"}, {"label": "Sound on Sound: Genelec 8351A", "url": "https://www.soundonsound.com/reviews/genelec-8351a"}]
+image: {"src": "../../assets/photos/cut-genelec-8351a-black.webp", "alt": "The 8351A in dark grey: one small driver at the centre of a smooth, curved front, with narrow slots at top and bottom", "fit": "contain", "tone": "studio", "credit": "Genelec"}
+thumb: {"src": "../../assets/photos/cut-genelec-8351a-black.webp", "alt": "The 8351A in dark grey: one small driver at the centre of a smooth, curved front, with narrow slots at top and bottom", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -28,7 +32,7 @@ The Genelec 8351A has two bass drivers and shows you neither. Face it squarely a
 
 There is a kind of modern building that works the same way. The columns which hold it up have retreated indoors, and the outer wall, relieved of any duty to carry weight, runs across the front as a single uninterrupted surface. Visitors are invited to enjoy the calm of it and not to ask where the load has gone. Nobody is being deceived, since the structure still exists. It has merely been asked to work out of sight, in whatever space the architect could spare.
 
-Genelec's reward for the same bargain is a front that can serve as one continuous acoustic surface, shaping what the visible drivers send into the room. The load, however, must still be carried.
+*Sound on Sound* gave the price as $8,598 a pair, or £4,498 in Britain, for people who work close to their loudspeakers and trust measurement. Genelec's reward for the same bargain is a front that can serve as one continuous acoustic surface, shaping what the visible drivers send into the room. The load, however, must still be carried.
 
 ## The Uninterrupted Elevation
 
@@ -42,15 +46,15 @@ The KEF LS50 makes a useful neighbour for comparison. It is a passive two-way, a
 
 Not everyone has warmed to the elevation. The single central aperture has earned it the description "cyclops", and the overall form has drawn comparison with a gummy bear. Architects will recognise the experience.
 
-![The same elevation in white, where the black waveguide and its small dome make the cyclops comparison rather easier to understand](../../assets/photos/fade-genelec-8351a-2.webp)
+![The 8351A in white, its black coaxial driver standing out in the middle](../../assets/photos/cut-genelec-8351a-white.webp)
 
-*The same elevation in white, where the black waveguide and its small dome make the cyclops comparison rather easier to understand. Photo: Genelec.*
+*In white, where the source of the cyclops comparison is easier to see. Photo: Genelec.*
 
 <!-- cut -->
 
 ## What the Structure Will Bear
 
-The official figures are handsome. Response is quoted as 38 Hz to 20 kHz within 1.5 dB either way, with the points 6 dB down at 32 Hz and 35 kHz. Self-generated noise is given as no more than 5 dB SPL, A-weighted, at 1 m. Peak output is stated as at least 121 dB, and the conditions deserve to be read in full: a pair, on a console, at 1 m, with music. Short-term maximum is put at 111 dB or more.
+The official figures are handsome, and *Sound on Sound*'s reviewer could not think of a fault. Response is quoted as 38 Hz to 20 kHz within 1.5 dB either way, with the points 6 dB down at 32 Hz and 35 kHz. Self-generated noise is given as no more than 5 dB SPL, A-weighted, at 1 m. Peak output is stated as at least 121 dB, and the conditions deserve to be read in full: a pair, on a console, at 1 m, with music. Short-term maximum is put at 111 dB or more.
 
 Measurements published by Sound & Recording ask a narrower and sterner question: how loud will the speaker play before distortion reaches 3 per cent? At 300 Hz the answer is about 98 dB. At 50 Hz it is about 82 dB. These are not the same test as the official peak figures, and subtracting one from the other would be poor arithmetic. A pair playing music and a distortion limit at a single frequency describe different things. Still, a buyer who sees 121 dB and assumes it applies from top to bottom has been reading the brochure with too much goodwill.
 
@@ -74,9 +78,9 @@ On the matter of the view, opinion divides. One listener found the sweet spot ra
 
 Services enter at the back. There are analogue XLR and AES/EBU digital inputs, an AES/EBU output, and two RJ45 ports for GLM. The analogue input presents a load of 10 kOhm, worth checking against the output of any valve preamplifier before connection. Consumption is no more than 20 watts at idle and 290 at full output.
 
-![The service entrance: switches, connectors and label on the dark grey rear panel, beneath a large round opening](../../assets/photos/fade-genelec-8351a-3.webp)
+![The rear of the 8351A: a large reflex port above a panel of switches and connectors](../../assets/photos/cut-genelec-8351a-rear.webp)
 
-*The service entrance: switches, connectors and label on the dark grey rear panel, beneath a large round opening. Photo: Genelec.*
+*The rear, with the reflex port above the inputs. Photo: Genelec.*
 
 The tenants have wired the place in various ways. One runs jRiver on a MacBook into a Mutec 1.2 converter and thence by AES/EBU, with volume set in GLM, and reports noticeably more resolution, tighter bass and greater spaciousness than through an analogue route. Another is entirely satisfied with Tidal sent through an Airport Express and Toslink into an AFIS converter, then to AES/EBU. Analogue has its residents as well. A Cambridge 851N is said to work very well, and an AMC CVT1030 valve preamplifier has its admirer. One household has even added a pair of 8320s for four-channel surround, fed from an Oppo 105. High-frequency latency is 4.9 ms with Extended Phase Linearity off, a detail of more interest to those monitoring a live performance than to those playing records.
 

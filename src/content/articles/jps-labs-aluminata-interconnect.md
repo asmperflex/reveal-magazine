@@ -10,23 +10,25 @@ tier: "high"
 category: "cables"
 product: "JPS Labs Aluminata Interconnect"
 dek: "A modest ambition, expressed with a great deal of aluminium."
-summary: "A castle keep is mostly wall. The rooms are small and the windows are an afterthought, and visitors admire the masonry because there is little else to admire."
+summary: "JPS Labs packs its Aluminata interconnect in seven and a half millimetres of granulated aluminium. What the wall is meant to keep out, what it weighs, and how it fared against Nordost, Stealth and Wireworld."
 date: "2026-09-09"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$2,999 / 1 m pair, 2007"
-priceUsd: 2999
-type: "Interconnect Cable"
+price: "$5,999 / 1 m RCA pair, Aluminata 2, US"
+priceUsd: 5999
+specs: [["Conductors", "four solid 15 AWG, Alumiloy"], ["Insulation", "Kapton"], ["Shield", "granulated aluminium, about 7.5 mm"], ["Connectors", "WBT RCA or JPS XLR"], ["Weight", "about 2.5 lb per 1 m pair"]]
+specSource: "Figures from JPS Labs and Stereophile. For official information, consult the maker."
+type: "Interconnect"
 pros: ["Very smooth, with full overtones", "Heavy shielding against interference"]
 cons: ["Thick and stiff", "Cost is a frequent complaint"]
 pull: "Read closely, that is praise for notes that keep their overtones and then stop when they should."
-sources: [{"label": "jpslabs.com: jps labs aluminata rca interconnect cable", "url": "https://jpslabs.com/products/jps-labs-aluminata-rca-interconnect-cable?pr_prod_strat=e5_desc&pr_rec_id=ce097e1c1&pr_rec_pid=1614548795466&pr_ref_pid=1614548369482&pr_seq=uniform"}, {"label": "jpslabs.com: aluminata series", "url": "https://jpslabs.com/pages/aluminata-series"}, {"label": "Stereophile: jps labs aluminata interconnect speaker cable ac cord", "url": "https://stereophile.com/content/jps-labs-aluminata-interconnect-speaker-cable-ac-cord"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/publications/hi-fi-plus/issues/68/"}, {"label": "Stereophile: jps labs aluminata interconnect speaker cable ac cord page 2", "url": "https://stereophile.com/content/jps-labs-aluminata-interconnect-speaker-cable-ac-cord-page-2"}, {"label": "Audiogon: jps labs aluminata digital rca digital", "url": "https://www.audiogon.com/listings/lisaj2cd-jps-labs-aluminata-digital-rca-digital"}, {"label": "What's Best Forum: jps labs aluminata cables", "url": "https://www.whatsbestforum.com/threads/jps-labs-aluminata-cables.30499/#post-644451"}, {"label": "Audiogon: jps aluminata v stage iii concepts magnus prime", "url": "https://forum.audiogon.com/discussions/jps-aluminata-v-stage-iii-concepts-magnus-prime/by_member?username=dradjazz"}, {"label": "Audiogon: jps labs aluminata 8 meter rca s pair interconnects", "url": "https://www.audiogon.com/listings/lisb38cc-jps-labs-aluminata-8-meter-rca-s-pair-interconnects"}, {"label": "contrado-audio.nl: jps labs aluminata highend audio interconnects rca", "url": "https://www.contrado-audio.nl/product/jps-labs-aluminata-highend-audio-interconnects-rca/"}, {"label": "ag-forum.herokuapp.com: jps aluminata v stage iii concepts magnus prime", "url": "https://ag-forum.herokuapp.com/discussions/jps-aluminata-v-stage-iii-concepts-magnus-prime?sort_order=desc"}]
-image: {"src": "../../assets/photos/fade-jps-labs-aluminata-interconnect-1.webp", "alt": "The keep and its paperwork: a pair of black-sleeved RCA interconnects with blue plug bodies, attended by a silver box and certificate.", "fit": "cover", "tone": "graphite", "credit": "contrado-audio.nl"}
-thumb: {"src": "../../assets/photos/fade-jps-labs-aluminata-interconnect-1.webp", "alt": "The keep and its paperwork: a pair of black-sleeved RCA interconnects with blue plug bodies, attended by a silver box and certificate.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "JPS Labs: Aluminata 2 RCA interconnect", "url": "https://jpslabs.com/products/jps-labs-aluminata-rca-interconnect-cable"}, {"label": "JPS Labs: Aluminata series", "url": "https://jpslabs.com/pages/aluminata-series"}, {"label": "Stereophile: JPS Labs Aluminata cables (2007)", "url": "https://stereophile.com/content/jps-labs-aluminata-interconnect-speaker-cable-ac-cord"}, {"label": "Hi-Fi+: issue 68", "url": "https://hifiplus.com/publications/hi-fi-plus/issues/68/"}, {"label": "Stereophile: JPS Labs Aluminata cables, page 2", "url": "https://stereophile.com/content/jps-labs-aluminata-interconnect-speaker-cable-ac-cord-page-2"}, {"label": "Audiogon: Aluminata digital cable listing", "url": "https://www.audiogon.com/listings/lisaj2cd-jps-labs-aluminata-digital-rca-digital"}, {"label": "What's Best Forum: JPS Labs Aluminata cables", "url": "https://www.whatsbestforum.com/threads/jps-labs-aluminata-cables.30499/"}, {"label": "Audiogon: Aluminata against Stage III Magnus Prime", "url": "https://forum.audiogon.com/discussions/jps-aluminata-v-stage-iii-concepts-magnus-prime"}, {"label": "Audiogon: eight-metre Aluminata listing", "url": "https://www.audiogon.com/listings/lisb38cc-jps-labs-aluminata-8-meter-rca-s-pair-interconnects"}, {"label": "Contrado Audio (Netherlands): Aluminata RCA", "url": "https://www.contrado-audio.nl/product/jps-labs-aluminata-highend-audio-interconnects-rca/"}]
+image: {"src": "../../assets/photos/fade-jps-aluminata-pair.webp", "alt": "A pair of black-sleeved Aluminata interconnects with blue plug bodies, coiled beside their silver box and certificate", "fit": "cover", "tone": "graphite", "credit": "contrado-audio.nl"}
+thumb: {"src": "../../assets/photos/fade-jps-aluminata-pair.webp", "alt": "A pair of black-sleeved Aluminata interconnects with blue plug bodies, coiled beside their silver box and certificate", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
-A castle keep is mostly wall. The rooms are small and the windows are an afterthought, and visitors admire the masonry because there is little else to admire. The JPS Labs Aluminata interconnect, flagship of the company's cable range, is built on much the same plan.
+A castle keep is mostly wall. The rooms are small and the windows are an afterthought, and visitors admire the masonry because there is little else to admire. The JPS Labs Aluminata interconnect, flagship of the company's cable range, is built on much the same plan. A one-metre pair of the current version is $5,999, and the likely buyer is somebody whose equipment lives among radio transmitters, dimmers or neighbours.
 
 ## The Wall and the Room
 
@@ -56,9 +58,9 @@ JPS also claims an anti-resonant construction, intended to suppress microphony i
 
 <!-- cut -->
 
-![Where the wall ends: two RCA plugs with gold-coloured pins, chrome and black barrels, and blue anodised sleeves bearing the Aluminata name.](../../assets/photos/fade-jps-labs-aluminata-interconnect-2.webp)
+![Two RCA plugs with gold pins, chrome and black barrels and blue sleeves printed with the Aluminata name](../../assets/photos/fade-jps-aluminata-plugs.webp)
 
-*Where the wall ends: two RCA plugs with gold-coloured pins, chrome and black barrels, and blue anodised sleeves bearing the Aluminata name. Photo: contrado-audio.nl.*
+*Where the wall ends: the plugs, with their blue sleeves and direction arrows. Photo: contrado-audio.nl.*
 
 At the gates, the single-ended version wears WBT's premium RCA plugs, with a gold-plated split centre pin and a gold-plated leaf-locking ground. The balanced version uses JPS Labs' own premium XLR connectors, with gold-plated pins in a dark metallic shell. Crimped joints are made and remade several times during assembly, and the only solder used is lead-free. The cables are assembled by hand in the United States and carry serial numbers and a certificate of authenticity.
 
@@ -76,7 +78,7 @@ Leverage is the other hazard. One forum member with a demonstration pair reporte
 
 Lengths of one, two, six and eight metres appear in listings. The thought of an eight-metre pair is best entertained sitting down.
 
-Price has grown along with the lineage. In 2007 Stereophile listed the Aluminata interconnect at $2,999 for a one-metre pair, with $600 for each additional half metre. The official figure for an Aluminata 2 RCA pair runs from $5,299 to $11,999, and the numeral in the name is a warning against assuming that the older review and the newer price describe an identical article. Stereophile's writer, having assessed a full set of cables totalling $40,193, praised what it did and called spending that sum unreasonable. Both halves of that verdict deserve to be kept. Forum contributors raise the cost often, along with the scarcity of used examples that might soften it.
+Price has grown along with the lineage. In 2007 Stereophile listed the Aluminata interconnect at $2,999 for a one-metre pair, with $600 for each additional half metre. The maker now lists the Aluminata 2 RCA pair at $5,999 for one metre, within a range from $5,299 at 0.75 m to $11,999 at three metres, and the numeral in the name is a warning against assuming that the older review and the newer price describe an identical article. Stereophile's writer, having assessed a full set of cables totalling $40,193, praised what it did and called spending that sum unreasonable. Both halves of that verdict deserve to be kept. Forum contributors raise the cost often, along with the scarcity of used examples that might soften it.
 
 ## Subtly Outstanding
 
@@ -86,15 +88,15 @@ The most emphatic report comes from Stereophile, which set the Aluminata against
 
 He also found that even the most careful listening detected no change in the cables over the review period. Those who expect a new cable to spend some weeks finding itself will have to manage their disappointment.
 
-One forum user, dradjazz, whose system included an Allnic 3000, preferred JPS interconnects, speaker cables and digital links to everything else he had tried there, Synergistic Research, Transparent and Nordost among them. He described bass with its harmonics intact and no overhang, no loss of detail, and an excellent midrange free of the typical glare. Read closely, that is praise for notes that keep their overtones and then stop when they should. The glare is the more suggestive remark. Radio-frequency noise that reaches an input stage can be turned into audible hash, and hash tends to be heard as hardness on voices and brass. A thick shield might plausibly spare a system some of that, but his verdict covers several kinds of cable working together, and the interconnect cannot claim all the credit.
+One forum user, whose system included an Allnic 3000, preferred JPS interconnects, speaker cables and digital links to everything else he had tried there, Synergistic Research, Transparent and Nordost among them. He described bass with its harmonics intact and no overhang, no loss of detail, and an excellent midrange free of the typical glare. Read closely, that is praise for notes that keep their overtones and then stop when they should. The glare is the more suggestive remark. Radio-frequency noise that reaches an input stage can be turned into audible hash, and hash tends to be heard as hardness on voices and brass. A thick shield might plausibly spare a system some of that, but his verdict covers several kinds of cable working together, and the interconnect cannot claim all the credit.
 
-Another, RnRmf, ran the full set of power, speaker, RCA and XLR cables and found the result "a bit tipped up" through loudspeakers of limited range. He moved on to Wireworld Platinum Eclipse 7 and Furutech power cables for a balance he enjoyed more, and judged AudioQuest's Dragon/WEL interconnects superior, at a significantly higher price. A speaker that offers little at the bottom has less with which to counterweight the top, so the company this cable keeps matters. One man heard full bass and another a raised treble. Their systems differed, and neither was listening to the interconnect alone.
+Another ran the full set of power, speaker, RCA and XLR cables and found the result "a bit tipped up" through loudspeakers of limited range. He moved on to Wireworld Platinum Eclipse 7 and Furutech power cables for a balance he enjoyed more, and judged AudioQuest's Dragon/WEL interconnects superior, at a significantly higher price. A speaker that offers little at the bottom has less with which to counterweight the top, so the company this cable keeps matters. One man heard full bass and another a raised treble. Their systems differed, and neither was listening to the interconnect alone.
 
 Others call the sound very smooth. One prospective buyer observed that this might not be a compliment, and he has a point. Smoothness is welcome when it means that a violin has lost its electronic grit, and less so if the bite of the bow has gone with it.
 
 Against the better-known rivals, the reports are measured. One listener who compared the Aluminata with Valhalla, Stealth's Indra and High Fidelity's CT-1E found it subtly outstanding rather than spectacular, which may be the most fitting thing one could say of a cable meant to add nothing. In a discussion of Audio Research equipment, a contributor credited the JPS Superconductor 2 and Aluminata with the most open sound in his system, and found that the JPS interconnects worked better for him than Valhalla had. Another preferred an Aluminata phono cable to Nordost's Valhalla. A less tidy verdict came from a listener trying the RCA version, who declared it not in the same league as Audience's Front Row and called the Front Row "super colored". Which league sits higher is left as an exercise, although the adjective offers a clue.
 
-Some have furnished whole wings. A user known as shakti runs Aluminata Reference cables from phono stage to preamplifier, from DAC to preamplifier and from transport to DAC, with other JPS models alongside.
+Some have furnished whole wings. One collector runs Aluminata Reference cables from phono stage to preamplifier, from DAC to preamplifier and from transport to DAC, with other JPS models alongside.
 
 Those who like the architecture but not the invoice have been pointed towards the company's Superconductor 3, described as very close in character for less money, if not quite as revealing. One owner who paired SC 3 interconnects with Aluminata speaker cables found the JPS combination noticeably better than Audience SX, with tighter bass, slightly greater transparency and a more relaxed manner.
 

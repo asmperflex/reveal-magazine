@@ -10,25 +10,27 @@ tier: "high"
 category: "digital"
 product: "PS Audio DirectStream DAC"
 dek: "A converter that kept changing by download, long after it was sold."
-summary: "The PS Audio DirectStream DAC is an unfinished product. It was left that way on purpose."
+summary: "PS Audio's DirectStream turns every signal into DSD with hand-written code, and free updates changed its sound for years. What the measurements show, why reviews need a date, and what to ask of a used one."
 date: "2026-09-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$5,995 / 2014"
+price: "$5,995 / US, Stereophile, 2014"
 priceUsd: 5995
-type: "Reference DAC"
+specs: [["Conversion", "DSD on a programmable chip"], ["Inputs", "PCM to 352.8 kHz, DSD64 and DSD128"], ["Output", "2.81 V or 1.41 V, balanced"], ["Response", "20 Hz to 20 kHz, ±0.25 dB"], ["Dimensions", "17 × 4 × 14 in"], ["Status", "replaced by the MK2 in 2023"]]
+specSource: "Figures from PS Audio, as printed in Stereophile, 2014. For official information, consult the maker."
+type: "Digital-to-analogue converter"
 pros: ["Detailed and three-dimensional", "Free updates changed the sound for years"]
 cons: ["No gapless playback through the Bridge", "Cheap remote for the price"]
 pull: "Other comparisons refuse to line up into a simple warm-to-cool scale."
-sources: [{"label": "psaudio.com: DirectStream DAC MK2 Owners Manual Rev E", "url": "https://www.psaudio.com/cdn/shop/files/DirectStream_DAC_MK2_Owners_Manual_Rev_E.pdf?v=9789988248846969605"}, {"label": "Stereophile: ps audio perfectwave directstream da processor measurements", "url": "https://stereophile.com/content/ps-audio-perfectwave-directstream-da-processor-measurements"}, {"label": "The Absolute Sound: ps audio announces directstream dac", "url": "https://test.theabsolutesound.com/articles/ps-audio-announces-directstream-dac/"}, {"label": "Secrets of Home Theater and High Fidelity: ps audio perfectwave directstream dac review", "url": "https://hometheaterhifi.com/reviews/dac/ps-audio-perfectwave-directstream-dac-review/"}, {"label": "Audiogon: eversolo t8 i2s into ps directstream mk1 information de emphasis", "url": "https://forum.audiogon.com/discussions/eversolo-t8-i2s-into-ps-directstream-mk1-information-de-emphasis"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=87686&sid=b7ca3699f8948aa9f8c1604b2f9d28f5#p87686"}, {"label": "AudioKarma: embarking on an adventure to use analog media for digital recording and playback", "url": "https://audiokarma.org/forums/threads/embarking-on-an-adventure-to-use-analog-media-for-digital-recording-and-playback.897302/page-3"}, {"label": "Head-Fi: ps audio direct stream dsd dac", "url": "https://www.head-fi.org/threads/ps-audio-direct-stream-dsd-dac.707568/page-17"}, {"label": "archive.org: Hi Fi Plus July 2015 UK djvu.txt", "url": "https://archive.org/stream/Hi-Fi_Plus_July_2015_UK/Hi-Fi_Plus_July_2015_UK_djvu.txt"}, {"label": "TMR Audio: ps audio directstream dac mk2", "url": "https://tmraudio.com/products/ps-audio-directstream-dac-mk2"}]
-image: {"src": "../../assets/photos/fade-ps-audio-directstream-dac-1.webp", "alt": "A later version of the DirectStream DAC in silver, with a black top edge, a slot-shaped display window and a round control knob accompanied by arrow buttons.", "fit": "cover", "tone": "graphite", "credit": "PS Audio"}
-thumb: {"src": "../../assets/photos/fade-ps-audio-directstream-dac-1.webp", "alt": "A later version of the DirectStream DAC in silver, with a black top edge, a slot-shaped display window and a round control knob accompanied by arrow buttons.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "PS Audio: DirectStream DAC MK2 manual (PDF)", "url": "https://www.psaudio.com/cdn/shop/files/DirectStream_DAC_MK2_Owners_Manual_Rev_E.pdf?v=9789988248846969605"}, {"label": "Stereophile: DirectStream measurements", "url": "https://stereophile.com/content/ps-audio-perfectwave-directstream-da-processor-measurements"}, {"label": "The Absolute Sound: DirectStream announced", "url": "https://test.theabsolutesound.com/articles/ps-audio-announces-directstream-dac/"}, {"label": "Secrets of Home Theater and High Fidelity: DirectStream review", "url": "https://hometheaterhifi.com/reviews/dac/ps-audio-perfectwave-directstream-dac-review/"}, {"label": "Audiogon: Eversolo T8 into a DirectStream", "url": "https://forum.audiogon.com/discussions/eversolo-t8-i2s-into-ps-directstream-mk1-information-de-emphasis"}, {"label": "Aktives Hören (Germany): DirectStream", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=87686&sid=b7ca3699f8948aa9f8c1604b2f9d28f5#p87686"}, {"label": "AudioKarma: analogue tape and digital recording", "url": "https://audiokarma.org/forums/threads/embarking-on-an-adventure-to-use-analog-media-for-digital-recording-and-playback.897302/page-3"}, {"label": "Head-Fi: DirectStream DSD DAC", "url": "https://www.head-fi.org/threads/ps-audio-direct-stream-dsd-dac.707568/page-17"}, {"label": "Hi-Fi+: July 2015 issue", "url": "https://archive.org/stream/Hi-Fi_Plus_July_2015_UK/Hi-Fi_Plus_July_2015_UK_djvu.txt"}, {"label": "TMR Audio: DirectStream DAC MK2", "url": "https://tmraudio.com/products/ps-audio-directstream-dac-mk2"}, {"label": "Stereophile: PS Audio PerfectWave DirectStream review", "url": "https://www.stereophile.com/content/ps-audio-perfectwave-directstream-da-processor"}]
+image: {"src": "../../assets/photos/melt-ps-audio-directstream-front.webp", "alt": "The original DirectStream in silver under a gloss black top, with a colour touch screen at the right of the front panel", "fit": "contain", "tone": "studio", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/melt-ps-audio-directstream-front.webp", "alt": "The original DirectStream in silver under a gloss black top, with a colour touch screen at the right of the front panel", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
 The PS Audio DirectStream DAC is an unfinished product.
 
-It was left that way on purpose. The hardware that appeared in 2014 at $5,995, replacing the PerfectWave DAC, was built so that its behaviour could be rewritten after it had left the factory, with new firmware offered free. It stayed in the catalogue until 2022. The component that matters most is the code Ted Smith wrote by hand; the enclosure is where that code lives. Any opinion of the DirectStream therefore carries a date, because a judgement formed under one version of the firmware may describe a machine that another owner, running a later one, would only partly recognise.
+It was left that way on purpose. The hardware that appeared in 2014 at $5,995, for a listener who wanted a converter that could be improved without being replaced, replacing the PerfectWave DAC, was built so that its behaviour could be rewritten after it had left the factory, with new firmware offered free. It stayed in the catalogue until 2022. The component that matters most is the code Ted Smith wrote by hand; the enclosure is where that code lives. Any opinion of the DirectStream therefore carries a date, because a judgement formed under one version of the firmware may describe a machine that another owner, running a later one, would only partly recognise.
 
 ## Code Where the Chip Should Be
 
@@ -62,9 +64,9 @@ This matters because PS Audio strongly recommends using the variable outputs to 
 
 The manufacturer's wider prescription includes its PerfectWave AC cords, a P12, P15 or P20 Power Plant, and its PerfectWave SACD Transport connected over I²S. These are the house pairings, and should be read as such.
 
-![A later version of the DirectStream DAC in black: blue logo to the left, small display and round control knob to the right, four feet beneath.](../../assets/photos/fade-ps-audio-directstream-dac-2.webp)
+![The rear of the original DirectStream: balanced and single-ended outputs, six digital inputs and a slot for the network card](../../assets/photos/fade-ps-audio-directstream-rear.webp)
 
-*A later version of the DirectStream DAC in black: blue logo to the left, small display and round control knob to the right, four feet beneath. Photo: PS Audio.*
+*The rear of the original, with two I²S sockets and the slot for the Bridge. Photo: stereophile.com.*
 
 ## A Sound With Versions
 
@@ -88,9 +90,9 @@ The original's optional Bridge II network card can bring Spotify, Tidal and Qobu
 
 Firmware can address behaviour. It cannot make a handset feel expensive or grow a new connector.
 
-![A later version of the model in black metal: logo plate, display window and round knob on the front panel, with the feet visible below.](../../assets/photos/fade-ps-audio-directstream-dac-3.webp)
+![The DirectStream DAC MK2 in silver, with a narrow display and a round control pad in place of the touch screen](../../assets/photos/cut-ps-audio-directstream-mk2-silver.webp)
 
-*A later version of the model in black metal: logo plate, display window and round knob on the front panel, with the feet visible below. Photo: PS Audio.*
+*The MK2, which gave up the touch screen for a narrow display and a round control pad. Photo: PS Audio.*
 
 ## What Code Could Not Supply
 

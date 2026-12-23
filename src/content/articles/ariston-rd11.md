@@ -10,24 +10,26 @@ tier: "high"
 category: "analogue"
 product: "Ariston RD11"
 dek: "A sprung deck in a teak plinth, remembered for the company it kept."
-summary: "Lift it with both hands, because thirteen kilograms will not be taken casually, and the weight arrives in instalments. First comes the plinth, real wood, teak as a rule, its edges where the fingers naturally go."
+summary: "The Ariston RD11 came before the Linn LP12 and shares most of its bones. What the two have in common, which parts swap across, and what half a century does to springs, bearings and motors."
 date: "2026-09-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£200–350 / used"
+price: "£200–350 / used, UK"
+specs: [["Drive", "belt, 24-pole synchronous motor"], ["Speeds", "33⅓ and 45 rpm"], ["Platter", "two-piece, 3.2 kg"], ["Suspension", "three coil springs"], ["Wow and flutter", "0.06%, as claimed"], ["Weight", "about 13 kg"]]
+specSource: "Figures from Ariston literature as reported by owners and archives."
 type: "Turntable"
-pros: ["Smooth and free of rumble", "An early form of a famous design"]
-cons: ["Not every later part fits", "Motor pulley can wobble"]
+pros: ["Smooth and quiet, with an easy, expansive sound", "Accepts many arms and several Linn parts"]
+cons: ["Not every later part fits", "Springs, bearing and motor pulley need care"]
 pull: "Yet not every part drops straight in, and the failures are instructive."
-sources: [{"label": "AudioKarma: ariston rd11 opinions", "url": "https://audiokarma.org/forums/threads/ariston-rd11-opinions.541936/#post-7079930"}, {"label": "Naim Audio Community: linn 50th anniversary lp12", "url": "https://community.naimaudio.com/t/linn-50th-anniversary-lp12/29826/256"}, {"label": "Audiogon: ariston rd11", "url": "https://forum.audiogon.com/discussions/ariston-rd11/by_member?username=twl"}, {"label": "diyAudio: hello from the uk", "url": "https://www.diyaudio.com/community/threads/hello-from-the-uk.422197/#post-7892628"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/ariston/rd11/"}, {"label": "referenceaudio.se: begagnad ariston rd11 sme 3009 ii improved", "url": "https://www.referenceaudio.se/produkt/begagnad-ariston-rd11-sme-3009-ii-improved"}]
-image: {"src": "../../assets/photos/fade-ariston-rd11-1.webp", "alt": "Wood veneer, a black felt mat, a brushed aluminium platter rim and a black headshell arm, with the power switch waiting at lower left: the Ariston RD11 as an object to be used.", "fit": "cover", "tone": "graphite", "credit": "stereonomono.blogspot.com"}
-thumb: {"src": "../../assets/photos/fade-ariston-rd11-1.webp", "alt": "Wood veneer, a black felt mat, a brushed aluminium platter rim and a black headshell arm, with the power switch waiting at lower left: the Ariston RD11 as an object to be used.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: RD11 opinions", "url": "https://audiokarma.org/forums/threads/ariston-rd11-opinions.541936/"}, {"label": "Naim Audio Community: Linn's 50th anniversary LP12", "url": "https://community.naimaudio.com/t/linn-50th-anniversary-lp12/29826/256"}, {"label": "Audiogon: Ariston RD11", "url": "https://forum.audiogon.com/discussions/ariston-rd11"}, {"label": "diyAudio: an owner's RD11", "url": "https://www.diyaudio.com/community/threads/hello-from-the-uk.422197/"}, {"label": "Vintage Technology Archive: Ariston RD11", "url": "https://vintagetechnologyarchive.com/audio/ariston/rd11/"}, {"label": "Reference Audio (Sweden): used RD11 with SME 3009", "url": "https://www.referenceaudio.se/produkt/begagnad-ariston-rd11-sme-3009-ii-improved"}, {"label": "zStereo (UK): Ariston RD11", "url": "https://zstereo.co.uk/2014/01/02/ariston-rd11-1971/"}]
+image: {"src": "../../assets/photos/fade-ariston-rd11-front.webp", "alt": "An Ariston RD11 in a wooden plinth, with a black mat, a polished platter rim and the maker's name on the black armboard", "fit": "cover", "tone": "graphite", "credit": "stereonomono.blogspot.com"}
+thumb: {"src": "../../assets/photos/fade-ariston-rd11-front.webp", "alt": "An Ariston RD11 in a wooden plinth, with a black mat, a polished platter rim and the maker's name on the black armboard", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
 Lift it with both hands, because thirteen kilograms will not be taken casually, and the weight arrives in instalments. First comes the plinth, real wood, teak as a rule, its edges where the fingers naturally go. A fraction later something inside declines to move at the same moment. That is the steel subchassis, riding on three coil springs and carrying the bearing, the arm and a two-piece platter of 3.2 kilograms, all of which sways, settles and sways once more while you are still deciding where to put your feet. Above it sits a clear perspex lid, detachable, on friction hinges, very possibly marked with the fine scratches acrylic collects over decades of being dusted by people who meant well. Nothing about the thing is showy. It is heavy where it has a reason to be, loose where it was designed to be loose, and it asks to be set down level.
 
-What, exactly, is one holding? A turntable, certainly, with its own maker's name on it. But some objects are remembered chiefly for what came after them, and this one is usually explained by way of the Linn.
+What, exactly, is one holding? A turntable, certainly, with its own maker's name on it, and one that a patient buyer can still find in Britain for £200 to £350. But some objects are remembered chiefly for what came after them, and this one is usually explained by way of the Linn.
 
 ## A Toy Gyroscope
 
@@ -51,11 +53,11 @@ Early RD11s and the first Sondek LP12s are widely regarded as essentially the sa
 
 Nor did the RD11 arrive from nowhere. Its sprung subchassis was inspired by the Thorens TD150, and the logic is easily followed: float platter and arm together, and whatever movement reaches them reaches both at once, leaving the stylus to follow only the groove. The RD11 compares favourably with that ancestor in most tellings. Still, the ancestry complicates any simple tale of an original and a copy. Perhaps all we mean by "original" is that at a certain moment a particular set of choices was gathered into one object for the first time: this bearing, this suspension, this motor, this weight of platter, in a wooden frame.
 
-The design went on to a long life under another badge. The Ariston remained where it was, fixed at the moment of gathering. A figure of £685 appears against it in the 1979 Hi-Fi Year Book, some years after production of the model had ended, so it is safer to treat that as a listing than as the price on the first day. Either way, it was aimed at the upper tier of British hi-fi, and few can have bought one on a whim.
+The design went on to a long life under another badge. The Ariston remained where it was, fixed at the moment of gathering. A figure of £685 appears against it in the 1979 Hi-Fi Year Book, some years after production of the model had ended, so it is safer to treat that as a listing than as the price on the first day. One man who says he bought the first unit offered for sale, in 1972, remembers £73. Either way, it was aimed at the upper tier of British hi-fi, and few can have bought one on a whim.
 
-![A wood-framed Ariston with a dark grey mat and chrome arm. Look closely at the dark plinth panel: the lettering reads RD80, a reminder to check the badge as well as the silhouette.](../../assets/photos/fade-ariston-rd11-2.webp)
+![A later Ariston RD80 turntable in a wooden plinth, with a dark mat and a chrome arm](../../assets/photos/fade-ariston-rd80.webp)
 
-*A wood-framed Ariston with a dark grey mat and chrome arm. Look closely at the dark plinth panel: the lettering reads RD80, a reminder to check the badge as well as the silhouette. Photo: lencoheaven.net.*
+*Not an RD11 but the later RD80, whose plinth panel gives it away. Check the badge as well as the silhouette. Photo: lencoheaven.net.*
 
 ## Almost Interchangeable
 

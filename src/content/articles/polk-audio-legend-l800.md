@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Polk Audio Legend L800"
 dek: "A loudspeaker that cancels the wrong channel at each ear, if the amplifier allows it."
-summary: "In the carton with the Legend L800 is a 12-foot cable that most loudspeakers would have no use for. It runs from one tower to the other and forms part of the circuit."
+summary: "Polk's Legend L800 cancels the sound of each speaker at the wrong ear, provided the amplifier has a common ground and the listener sits dead centre. The electronics it accepts and what used buyers must check."
 date: "2026-09-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$5,998 / pair"
+price: "$5,998 / pair, US, when new"
 priceUsd: 5998
-type: "Floorstanding Speaker"
+specs: [["Drivers", "two tweeters, two midranges, two 10 in woofers"], ["Response", "32 Hz to 38 kHz, −3 dB"], ["Sensitivity", "87 dB, 1 W, 1 m"], ["Impedance", "2.8 to 4 ohms"], ["Dimensions", "48.6 × 17.94 × 17.38 in"], ["Weight", "118 lb each"]]
+specSource: "Figures from Polk Audio. For official information, consult the maker."
+type: "Floorstanding loudspeaker"
 pros: ["Very wide stage from the right seat", "No need for a costly amplifier"]
 cons: ["Works only on the centre line", "Some amplifiers are not compatible"]
 pull: "SDA-Pro requires the listener to sit precisely on the centreline."
-sources: [{"label": "polkaudio.com: legend series", "url": "https://www.polkaudio.com/en-us/category/legend-series/?clickId=1101lyrBx7HV&clickref=1101lyrBx7HV&utm_campaign=305950"}, {"label": "polkaudio.com: polk legend l800 do you need true right and left", "url": "https://forum.polkaudio.com/discussion/202582/polk-legend-l800-do-you-need-true-right-and-left"}, {"label": "polkaudio.com", "url": "https://forum.polkaudio.com/discussion/comment/2795787/#Comment_2795787"}, {"label": "Secrets of Home Theater and High Fidelity: polk audio legend l800 floor standing loudspeaker review", "url": "https://hometheaterhifi.com/reviews/speaker/floor-standing/polk-audio-legend-l800-floor-standing-loudspeaker-review/#respond"}, {"label": "The Absolute Sound: polk audio introduces new flagship speaker line", "url": "https://test.theabsolutesound.com/articles/polk-audio-introduces-new-flagship-speaker-line/"}, {"label": "Secrets of Home Theater and High Fidelity: polk legend l800 loudspeaker with sda pro technology preview", "url": "https://hometheaterhifi.com/news/product-previews/polk-legend-l800-loudspeaker-with-sda-pro-technology-preview/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/polk-legend-l800-tower-measurements.22196/page-4"}, {"label": "Audiogon: polk legend l800 at rmaf", "url": "https://forum.audiogon.com/discussions/polk-legend-l800-at-rmaf?sort_order=asc"}, {"label": "AudioKarma: new polk legend l800 the return of sda", "url": "https://audiokarma.org/forums/threads/new-polk-legend-l800-the-return-of-sda.883101/page-5#post-13231110"}, {"label": "What's Best Forum: all new polk audio legend l800 speakers with sda the closest to a live", "url": "https://www.whatsbestforum.com/threads/all-new-polk-audio-legend-l800-speakers-with-sda-the-closest-to-a-live-performance.28970/#post-597729"}, {"label": "sfcc-prod-polk.masimoconsumer.com: legend l800 right", "url": "https://sfcc-prod-polk.masimoconsumer.com/en/product/home-speakers/floor-standing/legend-l800-right/125059.html?dwvar_125059_color=Black"}, {"label": "sfcc-prod-polk.soundunited.com: legend l800 left", "url": "https://sfcc-prod-polk.soundunited.com/en-us/product/archive/legend-l800-left/125058.html?dwvar_125058_color=Black"}]
-image: {"src": "../../assets/photos/fade-polk-audio-legend-l800-1.webp", "alt": "Two gloss black Legend L800 towers on black bases, each with a pair of large woofers. The cancellation circuit needs both.", "fit": "cover", "tone": "graphite", "credit": "hometheaterhifi.com"}
-thumb: {"src": "../../assets/photos/fade-polk-audio-legend-l800-1.webp", "alt": "Two gloss black Legend L800 towers on black bases, each with a pair of large woofers. The cancellation circuit needs both.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Polk Audio: Legend series", "url": "https://www.polkaudio.com/en-us/category/legend-series/?clickId=1101lyrBx7HV&clickref=1101lyrBx7HV"}, {"label": "Polk Audio forum: do you need a true left and right?", "url": "https://forum.polkaudio.com/discussion/202582/polk-legend-l800-do-you-need-true-right-and-left"}, {"label": "Polk Audio forum: L800 discussion", "url": "https://forum.polkaudio.com/discussion/comment/2795787/#Comment_2795787"}, {"label": "Secrets of Home Theater and High Fidelity: L800 review", "url": "https://hometheaterhifi.com/reviews/speaker/floor-standing/polk-audio-legend-l800-floor-standing-loudspeaker-review/"}, {"label": "The Absolute Sound: Polk's flagship line", "url": "https://test.theabsolutesound.com/articles/polk-audio-introduces-new-flagship-speaker-line/"}, {"label": "Secrets of Home Theater and High Fidelity: L800 preview", "url": "https://hometheaterhifi.com/news/product-previews/polk-legend-l800-loudspeaker-with-sda-pro-technology-preview/"}, {"label": "Audio Science Review: L800 measurements", "url": "https://www.audiosciencereview.com/forum/index.php?threads/polk-legend-l800-tower-measurements.22196/page-4"}, {"label": "Audiogon: L800 at Rocky Mountain Audio Fest", "url": "https://forum.audiogon.com/discussions/polk-legend-l800-at-rmaf"}, {"label": "AudioKarma: the return of SDA", "url": "https://audiokarma.org/forums/threads/new-polk-legend-l800-the-return-of-sda.883101/page-5"}, {"label": "What's Best Forum: Legend L800", "url": "https://www.whatsbestforum.com/threads/all-new-polk-audio-legend-l800-speakers-with-sda-the-closest-to-a-live-performance.28970/"}, {"label": "Polk Audio: L800, right", "url": "https://sfcc-prod-polk.masimoconsumer.com/en/product/home-speakers/floor-standing/legend-l800-right/125059.html?dwvar_125059_color=Black"}, {"label": "Polk Audio: L800, left", "url": "https://sfcc-prod-polk.soundunited.com/en-us/product/archive/legend-l800-left/125058.html?dwvar_125058_color=Black"}]
+image: {"src": "../../assets/photos/cut-polk-l800-pair.webp", "alt": "Two Legend L800 towers in black, each with an angled double baffle of midranges and tweeters above two large woofers", "fit": "contain", "tone": "studio", "credit": "hometheaterhifi.com"}
+thumb: {"src": "../../assets/photos/cut-polk-l800-pair.webp", "alt": "Two Legend L800 towers in black, each with an angled double baffle of midranges and tweeters above two large woofers", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -58,9 +60,9 @@ What the listener is meant to notice is a change in where sounds can sit. With c
 
 Each cabinet contains two 1-inch Pinnacle Ring Radiator tweeters, two 5.25-inch Turbine Cone midrange drivers and two 10-inch woofers. The crossover is three-way, with transitions at 370 Hz and 2,800 Hz. The midrange is sealed, while the bass enclosure is vented through a Power Port, which fires downward into a waveguide with a smoothed flare. Rigid bracing and internal enclosures are there to control vibration and standing waves.
 
-![Grille removed: two upper tweeters, two midrange drivers and two woofers in a gloss black cabinet on a black plinth.](../../assets/photos/fade-polk-audio-legend-l800-2.webp)
+![One L800 without its grille, showing the two angled arrays at the top and two ten-inch woofers](../../assets/photos/cut-polk-l800-single.webp)
 
-*Grille removed: two upper tweeters, two midrange drivers and two woofers in a gloss black cabinet on a black plinth. Photo: sfcc-prod-polk.soundunited.com.*
+*One cabinet without its grille. The two arrays at the top face in different directions. Photo: Polk Audio.*
 
 Low frequencies are where the cabinet's bulk pays its rent. Polk quotes a total response of 24 Hz to 50 kHz, with minus 3 dB points at 32 Hz and 38 kHz; HomeTheaterHiFi gives 25 Hz to 50 kHz. In the reviewer's room the response stayed within plus 4 dB from 63 Hz to 10 kHz, and sound power extended below 20 Hz. That last figure belongs to one room as much as to the speaker, and another will rewrite it. Even so, Polk's receiver setting is "Large", which leaves the bottom octaves to the woofers instead of passing them to a subwoofer.
 
@@ -82,9 +84,9 @@ An older complaint deserves a hearing. A contributor to the WBF forum recalled t
 
 Advice on placement is contradictory, and instructive for that reason. One owner set his pair 7 feet apart on the long wall, with 8 inches behind them, and was satisfied. Another correspondent insists on at least 3 feet from the front wall, at which point, he says, the bass cleans up and the depth of the stage increases greatly. He also wants wider spacing than the older SDA models needed. The first owner, for his part, felt that 3 feet was necessary in a different room. Polk's manual specifies 6 to 8 feet between speakers for a seat 10 to 12 feet away, and at least 3 feet to each side wall.
 
-![The matte black top panel with its four hex-head screws, and a woofer and tweeter seen with the grille removed.](../../assets/photos/fade-polk-audio-legend-l800-3.webp)
+![A height module seen from above, with one midrange and one tweeter set in a sloping black recess](../../assets/photos/fade-polk-l900-module.webp)
 
-*The matte black top panel with its four hex-head screws, and a woofer and tweeter seen with the grille removed. Photo: sfcc-prod-polk.soundunited.com.*
+*The optional L900 height module, seen from above. It sits on top of the tower and fires at the ceiling. Photo: Polk Audio.*
 
 The manual is the place to start. Fix the chair on the centreline, then move the speakers in relation to the wall behind them, listening first to whether bass notes stop cleanly and then to how far back the stage extends. Fit the supplied rubber covers over the carpet spikes if the floor is bare. A room that cannot offer symmetry, side clearance and a central seat will be a poor host, whatever the amplifier.
 

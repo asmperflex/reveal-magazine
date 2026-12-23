@@ -10,23 +10,25 @@ tier: "high"
 category: "amplification"
 product: "VTL TL-7.5 Series III"
 dek: "A preamplifier with two small tubes and twelve regulated supplies to keep them comfortable."
-summary: "The VTL TL-7.5 Series III uses two vacuum tubes. Both are 12AU7s."
+summary: "VTL's TL-7.5 Series III gives two small valves twelve regulated supplies, a second chassis and a transistor output that will drive almost anything. What changed in 2010, and why it may not sound like a valve preamplifier."
 date: "2026-09-03"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$26,500"
-priceUsd: 26500
-type: "Tube Preamplifier"
+price: "$20,000 / US, at launch, 2010; later $26,500"
+priceUsd: 20000
+specs: [["Valves", "two 12AU7"], ["Output impedance", "25 ohms"], ["Gain", "19.2 dB balanced, 13.2 dB single-ended"], ["Volume", "95 steps over 70 dB"], ["Response", "1 Hz to 100 kHz, +0/−1 dB"], ["Weight", "70 lb in two chassis"]]
+specSource: "Figures from VTL. For official information, consult the maker."
+type: "Hybrid line preamplifier"
 pros: ["Textured bass with weight", "Works with valve or transistor amplifiers"]
 cons: ["Two large chassis", "Most of its price is in the supplies"]
 pull: "How much silicon and steel does tube linearity require?"
-sources: [{"label": "vtl.com: VTL Siegfried Series II The Audio Beat", "url": "https://vtl.com/wp-content/uploads/2014/06/VTL_Siegfried_Series_II_The_Audio_Beat.pdf"}, {"label": "Audiogon: vtl tl 7 5 iii reference line preamplifier excellent tube", "url": "https://www.audiogon.com/listings/lisbdje7-vtl-tl-7-5-iii-reference-line-preamplifier-excellent-tube"}, {"label": "Audiogon: vtl tl 7 5 series iii tube", "url": "https://www.audiogon.com/listings/lisb88ij-vtl-tl-7-5-series-iii-tube"}, {"label": "Audiogon: tube vtl tl7 5 series iii reference preamplifier 2017 08 16 preamplifiers", "url": "https://www.audiogon.com/listings/tube-vtl-tl7-5-series-iii-reference-preamplifier-2017-08-16-preamplifiers"}, {"label": "soundglory.com: vtl tl7 5 series iii preamplifier", "url": "https://soundglory.com/en/product/vtl-tl7-5-series-iii-preamplifier/"}, {"label": "limar.hu: vtl tl 7 5 series iii reference csoves eloerosito", "url": "https://limar.hu/termek/erositok/eloerositok/vtl-tl-7-5-series-iii-reference-csoves-eloerosito/"}]
-image: {"src": "../../assets/photos/fade-vtl-tl-7-5-series-iii-1.webp", "alt": "Two boxes, one preamplifier: the brushed-silver pair, its blue display reading 00, with the matching remote at right.", "fit": "cover", "tone": "graphite", "credit": "theaudiobeat.com"}
-thumb: {"src": "../../assets/photos/fade-vtl-tl-7-5-series-iii-1.webp", "alt": "Two boxes, one preamplifier: the brushed-silver pair, its blue display reading 00, with the matching remote at right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "VTL: The Audio Beat on the Siegfried Series II (PDF)", "url": "https://vtl.com/wp-content/uploads/2014/06/VTL_Siegfried_Series_II_The_Audio_Beat.pdf"}, {"label": "Audiogon: TL-7.5 III listing", "url": "https://www.audiogon.com/listings/lisbdje7-vtl-tl-7-5-iii-reference-line-preamplifier-excellent-tube"}, {"label": "Audiogon: TL-7.5 Series III listing", "url": "https://www.audiogon.com/listings/lisb88ij-vtl-tl-7-5-series-iii-tube"}, {"label": "Audiogon: TL-7.5 Series III listing (2017)", "url": "https://www.audiogon.com/listings/tube-vtl-tl7-5-series-iii-reference-preamplifier-2017-08-16-preamplifiers"}, {"label": "Sound Glory: TL-7.5 Series III", "url": "https://soundglory.com/en/product/vtl-tl7-5-series-iii-preamplifier/"}, {"label": "Limar (Hungary): TL-7.5 Series III", "url": "https://limar.hu/termek/erositok/eloerositok/vtl-tl-7-5-series-iii-reference-csoves-eloerosito/"}, {"label": "The Audio Beat: VTL TL-7.5 Series III (2013)", "url": "https://theaudiobeat.com/equipment/vtl_tl75iii.htm"}, {"label": "Stereophile: VTL's Big Launch (2010)", "url": "https://www.stereophile.com/content/vtls-big-launch"}]
+image: {"src": "../../assets/photos/fade-vtl-tl-7-5-front.webp", "alt": "The two silver chassis of the TL-7.5 Series III stacked, the upper one with a blue display reading 00, and a remote control beside them", "fit": "cover", "tone": "graphite", "credit": "theaudiobeat.com"}
+thumb: {"src": "../../assets/photos/fade-vtl-tl-7-5-front.webp", "alt": "The two silver chassis of the TL-7.5 Series III stacked, the upper one with a blue display reading 00, and a remote control beside them", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-The VTL TL-7.5 Series III uses two vacuum tubes. Both are 12AU7s. This is VTL's top preamplifier, it fills two chassis, and the number is still two. Around that pair the company arranges twelve independent, fully regulated power supplies, a low-noise processor, a current-sourced shunt regulator, a high-current FET gain stage, a FET output stage and a 95-step attenuator switched by ruthenium relays. Add Mundorf signal capacitors with bypasses, Teflon bypass capacitors in the supply, four programmable triggers, bidirectional RS-232, and enough steel and non-magnetic metalwork to bring the unpacked pair to 70 pounds.
+The VTL TL-7.5 Series III uses two vacuum tubes. Both are 12AU7s. This is VTL's top preamplifier, launched at $20,000 for owners of large systems. It fills two chassis, and the number is still two. Around that pair the company arranges twelve independent, fully regulated power supplies, a low-noise processor, a current-sourced shunt regulator, a high-current FET gain stage, a FET output stage and a 95-step attenuator switched by ruthenium relays. Add Mundorf signal capacitors with bypasses, Teflon bypass capacitors in the supply, four programmable triggers, bidirectional RS-232, and enough steel and non-magnetic metalwork to bring the unpacked pair to 70 pounds.
 
 The lopsidedness is deliberate. VTL wants the voltage linearity of a tube and the current capability of solid state, and it hands out the work accordingly: glass for voltage, silicon for current. Everything else exists to feed those devices, control them and keep interference away from them. How much silicon and steel does tube linearity require? On this evidence, quite a lot.
 
@@ -80,9 +82,9 @@ The output capacitors are 30µF, a value VTL credits with better bass control. T
 
 All this has a domestic consequence. Because the output impedance is so low, the turntable can sit far from the loudspeakers, with the long run made at line level between preamplifier and power amplifiers. Vinyl and acoustic feedback have a long and unhappy history, and a few metres of floor between stylus and woofer can only help. Reviewers also note that the unit is equally suited to solid-state and tube power amplifiers.
 
-![Round the back: mains inlet and power switch on the upper unit, gold RCA and XLR sockets on the lower, and a multi-pin connector on each.](../../assets/photos/fade-vtl-tl-7-5-series-iii-2.webp)
+![The rear of both chassis: a mains inlet above, rows of gold RCA and XLR sockets below, and a large connector on each](../../assets/photos/fade-vtl-tl-7-5-rear.webp)
 
-*Round the back: mains inlet and power switch on the upper unit, gold RCA and XLR sockets on the lower, and a multi-pin connector on each. Photo: choicehifi.com.*
+*The rear. Mains and control live in the upper chassis, the music in the lower one. Photo: choicehifi.com.*
 
 Level is set by a single, fully balanced differential attenuator: 95 steps over a 70dB range, made from discrete resistors and instrumentation-grade ruthenium relays. That averages about three-quarters of a decibel per step, fine enough to settle most arguments over whether a string quartet is a shade too loud. The resistors set the ratio; the relays only choose among them.
 
@@ -92,7 +94,7 @@ That balanced figure is generous for a modern system, and one reviewer cautions 
 
 ## In Company
 
-One professional reviewer, with several preamplifiers on hand, found the TL-7.5 III the best match for VTL's own Siegfried Series II monoblocks. He reported tonal consistency, bass with greater texture and weight, and transients that were swifter and more defined. The amplifiers, he said, seemed more themselves.
+One professional reviewer, with several preamplifiers on hand, found the TL-7.5 III the best match for VTL's own Siegfried Series II monoblocks. He reported tonal consistency, bass with greater texture and weight, and transients that were swifter and more defined. The amplifiers, he said, seemed more themselves. *The Audio Beat* went further in 2013 and called it the finest line stage its reviewer had heard, valve or transistor.
 
 The engineering offers plausible routes to each observation: a low source impedance at the amplifier's input, generous output capacitors for the low end, a buffer with current in hand. Plausible is as far as it goes. A listening result does not say which part caused it.
 
@@ -108,7 +110,7 @@ The comparison with Audio Research's Reference Anniversary is subtler. There, th
 
 VTL's stated aim is a linestage as transparent and neutral as it knows how to make. The corollary is a fair caveat from the review side: a listener who buys tubes for warmth and richness may not find them here. The 12AU7s are not employed as seasoning. If a system is lean and its owner hopes the preamplifier will put flesh on a cello or take the glare off a trumpet, this is probably the wrong tool. If sources and amplifiers already strike the right balance, a linestage that adds little is exactly what the money is for.
 
-And there is a good deal of money. The US list price cited by a dealer is $26,500. It buys two chassis, each 17.5 inches square, the Control Unit 4 inches high and the Audio Unit 6. Unpacked, they weigh 32 and 38 pounds (14.50 and 17.24kg) respectively; packed in two boxes, the total is 90 pounds (40.82kg), so recruit a friend for delivery day. Power consumption is 150W, a noticeable appetite for a component that drives no loudspeaker.
+And there is a good deal of money. VTL launched the Series III at $20,000 in 2010, and the US list price later cited by a dealer is $26,500. It buys two chassis, each 17.5 inches square, the Control Unit 4 inches high and the Audio Unit 6. Unpacked, they weigh 32 and 38 pounds (14.50 and 17.24kg) respectively; packed in two boxes, the total is 90 pounds (40.82kg), so recruit a friend for delivery day. Power consumption is 150W, a noticeable appetite for a component that drives no loudspeaker.
 
 Connections are plentiful. Four pairs of inputs accept balanced XLR or RCA, and four more are single-ended RCA. There are two pairs of balanced outputs, two single-ended, and two buffered tape outs. A processor loop can be assigned to any of the eight inputs, input offsets are programmable, padded inputs are selectable, and the tape monitor serves two loops. The B+ and filament supplies start softly, a courtesy to the tubes. The remote is machined aluminium.
 
