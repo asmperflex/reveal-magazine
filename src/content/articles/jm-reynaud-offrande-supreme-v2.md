@@ -10,21 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "JM Reynaud Offrande Supreme V2"
 dek: "A small woofer, an unusual cabinet and a bass note that ought not to fit."
-summary: "The figure is 29 Hz, and it sits in Devialet's SAM processing data beside the name of the J.M. Reynaud Offrande Supreme V2, a loudspeaker whose bass driver measures six and a half inches."
+summary: "The Offrande Supreme V2 is a French standmount that claims 29 Hz from a six-and-a-half-inch cone and bonds its baffle from strips of beech. Its maker aimed at neutral, and its owners keep saying warm."
 date: "2026-09-17"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Floorstanding Speaker"
+price: "$6,995 / pair with stands, US"
+priceUsd: 6995
+type: "Two-way standmount"
+specs: [["Woofer", "6.5-inch composite cone"], ["Tweeter", "Double ribbon"], ["Sensitivity", "91 dB"], ["Impedance", "8 Ω, 6 Ω minimum"], ["Baffle", "28 mm of beech strips"]]
+specSource: "Figures from JM Reynaud and Positive Feedback. For official information, consult JM Reynaud."
 pros: ["Deep bass from a modest cone", "Friendly to valve amplifiers"]
 cons: ["Warm where its maker says neutral", "Claimed extension is hard to verify"]
 pull: "It is therefore a little awkward that the words which follow the speaker about are \"warm\" and \"woody\"."
-sources: [{"label": "Audiogon: integrated amp choice for jmr offrande supreme v2", "url": "https://forum.audiogon.com/discussions/integrated-amp-choice-for-jmr-offrande-supreme-v2/post?postid=1634935#1634935"}, {"label": "What's Best Forum: any love for purifi", "url": "https://www.whatsbestforum.com/threads/any-love-for-purifi.32530/#post-707506"}, {"label": "Hifisentralen (Norway): jean marie reynaud", "url": "https://www.hifisentralen.no/forumet/threads/jean-marie-reynaud.11424/"}, {"label": "Audiogon: jmr offrande supreme v2 vs gma calypso", "url": "https://forum.audiogon.com/discussions/jmr-offrande-supreme-v2-vs-gma-calypso"}, {"label": "devialet.com: expert pro sam ready speakers", "url": "https://www.devialet.com/ja-jp/expert-pro-sam-ready-speakers/jm-reynaud/offrande-supreme-v2/"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=6175"}]
-image: {"src": "../../assets/photos/fade-jm-reynaud-offrande-supreme-v2-1.webp", "alt": "Light natural wood and chamfered front corners, with the slot port below, where the energy from the back of the woofer finally sees daylight.", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-jm-reynaud-offrande-supreme-v2-1.webp", "alt": "Light natural wood and chamfered front corners, with the slot port below, where the energy from the back of the woofer finally sees daylight.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: integrated amplifier for the Offrande Supreme V2", "url": "https://forum.audiogon.com/discussions/integrated-amp-choice-for-jmr-offrande-supreme-v2/post?postid=1634935#1634935"}, {"label": "What’s Best Forum: any love for Purifi?", "url": "https://www.whatsbestforum.com/threads/any-love-for-purifi.32530/#post-707506"}, {"label": "Hifisentralen (Norway): Jean-Marie Reynaud", "url": "https://www.hifisentralen.no/forumet/threads/jean-marie-reynaud.11424/"}, {"label": "Audiogon: Offrande Supreme V2 against GMA Calypso", "url": "https://forum.audiogon.com/discussions/jmr-offrande-supreme-v2-vs-gma-calypso"}, {"label": "Devialet: SAM data for the Offrande Supreme V2", "url": "https://www.devialet.com/ja-jp/expert-pro-sam-ready-speakers/jm-reynaud/offrande-supreme-v2/"}, {"label": "U-Audio (Taiwan): JM Reynaud news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=6175"}, {"label": "Positive Feedback: JM Reynaud Offrande Supreme (issue 48)", "url": "https://positive-feedback.com/Issue48/jmreynaud.htm"}]
+image: {"src": "../../assets/photos/cut-jmr-offrande-front.webp", "alt": "JM Reynaud Offrande Supreme in light wood, with chamfered corners and a slot port below the woofer", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-jmr-offrande-front.webp", "alt": "JM Reynaud Offrande Supreme in light wood, with chamfered corners and a slot port below the woofer", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-The figure is 29 Hz, and it sits in Devialet's SAM processing data beside the name of the J.M. Reynaud Offrande Supreme V2, a loudspeaker whose bass driver measures six and a half inches. One's first instinct is to assume that somebody has typed it into the wrong row. Numbers of that order usually belong to larger cones, or to larger claims, and a clerk with a long list of models and a short lunch break might easily transpose a line. It seems only polite to query it before repeating it to anyone who owns a ruler.
+The figure is 29 Hz, and it sits in Devialet's SAM processing data beside the name of the J.M. Reynaud Offrande Supreme V2, a loudspeaker whose bass driver measures six and a half inches. One's first instinct is to assume that somebody has typed it into the wrong row. Numbers of that order usually belong to larger cones, or to larger claims, and a clerk with a long list of models and a short lunch break might easily transpose a line. It seems only polite to query it before repeating it to anyone who owns a ruler. The speaker is a standmount that was sold in America at $6,995 a pair, stands included, and its natural buyer owns a modest valve amplifier and a sceptical turn of mind.
 
 The clerk, it appears, may be excused. Behind the cone, the cabinet employs a loading system of Reynaud's own, which takes the energy leaving the rear of the driver, passes it through progressive damping, and releases what is wanted through a port on the front. The small woofer therefore has help. Devialet then lists a second figure, 18 Hz, for the speaker once SAM processing has been applied, and here the other eyebrow is entitled to join the first. That number describes what one company's amplifier correction does with the speaker. Owners of other amplifiers should put it out of their minds.
 
@@ -54,9 +58,9 @@ Whether this counts as a fault depends on what one wants from neutrality. A pane
 
 On the matter of attractiveness, one listener disliked the appearance of the speakers, and the JMR wood finishes in particular. There is no engineering answer to this.
 
-![A pair in reddish cherry veneer on matching stands with brass-tipped feet, one showing its drivers, the other keeping its black oval grille on.](../../assets/photos/fade-jm-reynaud-offrande-supreme-v2-2.webp)
+![A pair of Offrandes in cherry veneer on matching stands, one with its black oval grille on](../../assets/photos/cut-jmr-offrande-cherry.webp)
 
-*A pair in reddish cherry veneer on matching stands with brass-tipped feet, one showing its drivers, the other keeping its black oval grille on. Photo: hifi-guide.com.*
+*The Offrande in cherry on its matching stands. Photo: hifi-guide.com.*
 
 ## The Ribbon Without a Wall
 
@@ -72,9 +76,9 @@ Another owner observed that the speakers are not forgiving of poor recordings, a
 
 There is some comfort from closer to home. One owner, comparing the Offrande Supreme V2 with JMR's own Trentes, placed them in the same family but found the Offrande more effective with an orchestra, and less edgy in the upper register. So the treble that struck one person as biting struck another as the calmer of two relations. Families are like that.
 
-![The pair in light wood on matching wooden stands against an ochre backdrop. The tweeter visible on the left has the look of a dome, not the ribbon described here, so anyone buying used should confirm which is fitted.](../../assets/photos/fade-jm-reynaud-offrande-supreme-v2-3.webp)
+![A pair of light wood Offrandes on wooden stands against an ochre wall](../../assets/photos/fade-jmr-offrande-ochre.webp)
 
-*The pair in light wood on matching wooden stands against an ochre backdrop. The tweeter visible on the left has the look of a dome, not the ribbon described here, so anyone buying used should confirm which is fitted. Photo: hifitest.de.*
+*The Offrande on its wooden stands. Check which tweeter is fitted to a used pair, since the line went through several versions. Photo: hifitest.de.*
 
 ## What It Asks of an Amplifier, and of Patience
 

@@ -6,29 +6,31 @@ kind: "review"
 layout: "classic"
 ending: "debate"
 next: "index"
-tier: "high"
+tier: "ultra"
 category: "digital"
 product: "Nagra HD DAC X"
-dek: "Valves invite the word \"warm\", and owners argue about it. The digital half is quieter."
-summary: "About five per cent, by Nagra's own account. The rest of the HD DAC X is power supply, transformers, valves and the metalwork needed to keep them quiet: a curious way to apportion a digital converter, and the most interesting thing about it."
+dek: "Valves invite the word “warm”, and owners argue about it. The digital half is quieter."
+summary: "By Nagra’s own account only about five per cent of its two-box flagship is digital. The rest is supplies, transformers and valves, and that is where owners hear the money."
 date: "2026-09-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$64,500–65,000"
+price: "$64,500 / US, 2019"
 priceUsd: 64500
-type: "Reference DAC"
+type: "Two-box valve-output DAC"
+specs: [["Conversion", "All inputs to DSD 256"], ["Output", "1.5 V, valve stage"], ["Response", "5 Hz – 40 kHz (+0/−1 dB)"], ["Noise", "−128 dBr at 1 kHz"], ["Supplies", "37 regulated"], ["Weight", "13.5 kg + 16.5 kg"]]
+specSource: "Figures from Nagra. For official information, consult Nagra."
 pros: ["Battery-quiet supply without batteries", "Valve output with a natural character"]
 cons: ["Long running-in needed", "Wrong XLR wiring can do damage"]
 pull: "The name describes the aim: a battery's quiet, without a battery."
-sources: [{"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=7903"}, {"label": "Stereophile: ces discoveries continue", "url": "https://stereophile.com/content/ces-discoveries-continue"}, {"label": "What's Best Forum: nagra hd dac x", "url": "https://www.whatsbestforum.com/threads/nagra-hd-dac-x.41385/#post-1079355"}, {"label": "Audiogon: nagra hd dac x digital converter pre owned da converters", "url": "https://www.audiogon.com/listings/lisbaicf-nagra-hd-dac-x-digital-converter-pre-owned-da-converters"}, {"label": "Steve Hoffman Music Forums: from the audiophile division of swiss nagra the new for 2019 tube dac and", "url": "https://forums.stevehoffman.tv/threads/from-the-audiophile-division-of-swiss-nagra-the-new-for-2019-tube-dac-and-classic-psu-in-the-house.852845/"}, {"label": "Head-Fi", "url": "https://www.head-fi.org/members/surgeto.490246/"}, {"label": "nagraaudio.com", "url": "https://www.nagraaudio.com/product/hd-dac-x/"}, {"label": "ten.absolutesounds.com: product result", "url": "https://ten.absolutesounds.com/product_result.php?productid=2535"}]
-image: {"src": "../../assets/photos/fade-nagra-hd-dac-x-1.webp", "alt": "A brushed-silver front with an orange modulometer, two black display windows and a rotary selector, above the separate power supply on its silver stand.", "fit": "cover", "tone": "graphite", "credit": "nagraaudio.com"}
-thumb: {"src": "../../assets/photos/fade-nagra-hd-dac-x-1.webp", "alt": "A brushed-silver front with an orange modulometer, two black display windows and a rotary selector, above the separate power supply on its silver stand.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Mono and Stereo: Nagra HD DAC X", "url": "https://www.monoandstereo.com/?p=7903"}, {"label": "Stereophile: CES discoveries continue (2019)", "url": "https://stereophile.com/content/ces-discoveries-continue"}, {"label": "What’s Best Forum: Nagra HD DAC X", "url": "https://www.whatsbestforum.com/threads/nagra-hd-dac-x.41385/#post-1079355"}, {"label": "Audiogon: used HD DAC X listing", "url": "https://www.audiogon.com/listings/lisbaicf-nagra-hd-dac-x-digital-converter-pre-owned-da-converters"}, {"label": "Steve Hoffman Music Forums: Nagra Tube DAC and Classic PSU", "url": "https://forums.stevehoffman.tv/threads/from-the-audiophile-division-of-swiss-nagra-the-new-for-2019-tube-dac-and-classic-psu-in-the-house.852845/"}, {"label": "Nagra: HD DAC X", "url": "https://www.nagraaudio.com/product/hd-dac-x/"}, {"label": "Absolute Sounds Ten: Nagra HD DAC X", "url": "https://ten.absolutesounds.com/product_result.php?productid=2535"}, {"label": "The Absolute Sound: RMAF 2018, digital", "url": "https://www.theabsolutesound.com/articles/rmaf-2018-digital"}, {"label": "The Audio Beat: Nagra at CES 2019", "url": "https://www.theaudiobeat.com/ces2019/ces2019_nagra.htm"}]
+image: {"src": "../../assets/photos/fade-nagra-hd-dac-x-front.webp", "alt": "The Nagra HD DAC X with its orange modulometer, above its separate power supply", "fit": "cover", "tone": "graphite", "credit": "nagraaudio.com"}
+thumb: {"src": "../../assets/photos/fade-nagra-hd-dac-x-front.webp", "alt": "The Nagra HD DAC X with its orange modulometer, above its separate power supply", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
 About five per cent, by Nagra's own account. The rest of the HD DAC X is power supply, transformers, valves and the metalwork needed to keep them quiet: a curious way to apportion a digital converter, and the most interesting thing about it.
 
-The two-box flagship appeared around 2019 at Rocky Mountain Audio Fest, priced at $64,500 to $65,000 and placed above the company's HD DAC and Tube DAC. It drew on lessons from the HD PREAMP and was designed without a cost ceiling. It also came from a firm that made its name with portable recorders, machines in which every circuit had to earn its volume and weight. Here Nagra set out to escape those limits. Given all that room, it handed almost none of it to the part that makes a DAC a DAC.
+The two-box flagship appeared at Rocky Mountain Audio Fest in October 2018 and at CES the following January, priced at $64,500 and aimed at the owner who has already settled the rest of the system. It was placed above the company's HD DAC and Tube DAC. It drew on lessons from the HD PREAMP and was designed without a cost ceiling. It also came from a firm that made its name with portable recorders, machines in which every circuit had to earn its volume and weight. Here Nagra set out to escape those limits. Given all that room, it handed almost none of it to the part that makes a DAC a DAC.
 
 ## The Small Five Per Cent
 
@@ -58,9 +60,9 @@ For the main digital supply, Nagra states noise of 0.4 to 0.8 microvolts rms fro
 
 Owners' descriptions point the same way. Those who have moved up from the Tube DAC call the HD DAC X quieter, more neutral and more resolving, and a very large step forward, although the older machine is remembered as sweeter in the highs. One listener offers a drier summary: a dual-mono Tube DAC with the supercapacitor supply as standard. That need not be an insult. If it is broadly right, Nagra took an architecture it already understood and spent the money on power and on keeping two channels out of each other's way.
 
-![At the rear, the red-ringed multipin power socket shares the panel with RCA and XLR outputs, a USB port and a reset button.](../../assets/photos/fade-nagra-hd-dac-x-2.webp)
+![Rear of the HD DAC X: red-ringed power socket, RCA and XLR outputs and USB port](../../assets/photos/fade-nagra-hd-dac-x-right.webp)
 
-*At the rear, the red-ringed multipin power socket shares the panel with RCA and XLR outputs, a USB port and a reset button. Photo: nagraaudio.com.*
+*The rear, with the red-ringed socket that brings in the separate supply. Photo: nagraaudio.com.*
 
 That separation can be measured. Crosstalk is quoted as better than 110 dB at 1 kHz and better than 100 dB at 20 kHz. Inter-channel phase error is below 0.05 degrees at 1 kHz, 0.3 degrees at 20 kHz and 0.5 degrees at 50 kHz. Figures like these help a singer placed left of centre to stay there, from the lowest note to the sibilants. They cannot predict how far behind her the band will seem to stand.
 
@@ -82,9 +84,9 @@ The XLR socket is not a truly balanced output. Because the transformers unbalanc
 
 Level is the second consequence. The official output is 1.5 volts rms, with an output impedance below 200 ohms. One owner maintains that 1.5 volts is the peak at 0 dBFS, and recommends setting a Nagra preamplifier's input sensitivity to 2 volts to avoid clipping and background hiss. His reading and the published specification do not agree, which makes it a fair question for a dealer. The setting itself costs nothing to try.
 
-![Ringed sockets and small switches: S/PDIF 1 on BNC, the yellow-ringed S/PDIF 2, ground lifts, XLR output and the red-ringed supply inlet.](../../assets/photos/fade-nagra-hd-dac-x-3.webp)
+![Rear sockets of the HD DAC X: S/PDIF inputs, ground lifts and XLR output](../../assets/photos/fade-nagra-hd-dac-x-left.webp)
 
-*Ringed sockets and small switches: S/PDIF 1 on BNC, the yellow-ringed S/PDIF 2, ground lifts, XLR output and the red-ringed supply inlet. Photo: nagraaudio.com.*
+*Digital inputs, ground lifts and the XLR output that is not truly balanced without optional transformers. Photo: nagraaudio.com.*
 
 ## Warm, or Merely Even?
 

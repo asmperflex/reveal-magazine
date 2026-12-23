@@ -9,18 +9,21 @@ next: "feature"
 tier: "high"
 category: "amplification"
 product: "Quicksilver Audio Silver Mono"
-dek: "Simple valve monoblocks that owners bias themselves, once they decide which figure to believe."
-summary: "One owner has lived with a VTL ST-85, the older 60-watt Quicksilver Silver Mono and the Quicksilver V-4. Beside the Quicksilvers, he says, the VTL was muddy."
+dek: "Plain valve monoblocks that owners bias themselves, once they decide which figure to believe."
+summary: "The Silver Mono is a hand-wired pair of KT88 amplifiers from 1991, still sought second-hand. Its owners disagree about its sound, and about the number to which its bias should be set."
 date: "2026-09-19"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Monoblock Power Amplifier"
+price: "$4,945 / pair, for the current Silver 88"
+type: "Push-pull valve monoblocks"
+specs: [["Power", "90 W per channel"], ["Output tubes", "Two KT88 per amplifier"], ["Other tubes", "12AX7, 12BH7, GZ34"], ["Speaker taps", "1, 4 and 8 Ω"], ["Introduced", "1991"]]
+specSource: "Figures from owners and dealers. For official information, consult Quicksilver Audio."
 pros: ["Full midrange with a gentle top", "Easy to maintain at home"]
 cons: ["List and manual give different bias figures", "Less transparent than VTL to one listener"]
 pull: "Routine setting is a job for the owner, not the service bench."
-sources: [{"label": "Steve Hoffman Music Forums: quicksilver audio", "url": "https://forums.stevehoffman.tv/threads/quicksilver-audio.1217631/"}, {"label": "Audiogon: vtl st 85 vs quicksilver silver sixty", "url": "https://forum.audiogon.com/discussions/vtl-st-85-vs-quicksilver-silver-sixty?sort_order=desc"}, {"label": "Audiogon: quicksilver audio silver 88 mono tube power amplifier pair 22871 tube", "url": "https://www.audiogon.com/listings/lisa00ji-quicksilver-audio-silver-88-mono-tube-power-amplifier-pair-22871-tube"}, {"label": "AudioKarma: quicksilver amplifiers", "url": "https://audiokarma.org/forums/threads/quicksilver-amplifiers.221199/page-2#post-5237318"}, {"label": "hifiverse.io: brand quicksilver audio", "url": "https://www.hifiverse.io/fr/brands/brand-quicksilver-audio"}, {"label": "stereobuyers.com: stereo equipment and components we buy", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/quicksilver-audio/"}]
-image: {"src": "../../assets/photos/fade-quicksilver-audio-silver-mono-1.webp", "alt": "From the wider Quicksilver Audio range, not the Silver Mono.", "fit": "cover", "tone": "graphite", "credit": "audiophileshop.com.au"}
-thumb: {"src": "../../assets/photos/fade-quicksilver-audio-silver-mono-1.webp", "alt": "From the wider Quicksilver Audio range, not the Silver Mono.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Steve Hoffman Music Forums: Quicksilver Audio", "url": "https://forums.stevehoffman.tv/threads/quicksilver-audio.1217631/"}, {"label": "Audiogon: VTL ST-85 against Quicksilver Silver Sixty", "url": "https://forum.audiogon.com/discussions/vtl-st-85-vs-quicksilver-silver-sixty?sort_order=desc"}, {"label": "Audiogon: used Silver 88 listing", "url": "https://www.audiogon.com/listings/lisa00ji-quicksilver-audio-silver-88-mono-tube-power-amplifier-pair-22871-tube"}, {"label": "AudioKarma: Quicksilver amplifiers", "url": "https://audiokarma.org/forums/threads/quicksilver-amplifiers.221199/page-2#post-5237318"}, {"label": "HiFiVerse: Quicksilver Audio", "url": "https://www.hifiverse.io/fr/brands/brand-quicksilver-audio"}, {"label": "StereoBuyers: Quicksilver Audio models", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/quicksilver-audio/"}, {"label": "LP Gear: Quicksilver Silver 88 specifications and price", "url": "https://www.lpgear.com/product/QUICKSILVERSIL88.html"}]
+image: {"src": "../../assets/photos/fade-quicksilver-kt88-pair.webp", "alt": "A pair of Quicksilver KT88 monoblocks, a related model and not the Silver Mono itself", "fit": "cover", "tone": "graphite", "credit": "audiophileshop.com.au"}
+thumb: {"src": "../../assets/photos/fade-quicksilver-kt88-pair.webp", "alt": "A pair of Quicksilver KT88 monoblocks, a related model and not the Silver Mono itself", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -28,7 +31,7 @@ One owner has lived with a VTL ST-85, the older 60-watt Quicksilver Silver Mono 
 
 A quieter disagreement exists on paper. Quicksilver's published bias list gives 80 milliamps for Silver Mono amplifiers running KT88 output tubes. One owner, citing his manual, gives 90 milliamps per amp. The gap is 10 milliamps, or 12.5 percent of the lower figure, and it has nothing to do with taste, room or loudspeaker. It concerns a screw on top of the chassis and the number an owner should reach by turning it.
 
-The Silver Mono is a hand-wired, push-pull monoblock of deliberately plain construction, introduced in 1991 and still popular on the secondhand market. A buyer might expect such a thing to arrive with its questions settled. Who, then, is right about an amplifier this simple?
+The Silver Mono is a hand-wired, push-pull monoblock of deliberately plain construction, introduced in 1991 and still popular on the secondhand market. We found no reliable figure for its original price. Its successor in the current range, the 80-watt Silver 88, is listed by LP Gear at $4,945 a pair, and that is the sum a used pair has to be weighed against by anyone who wants KT88 power without a circuit board. A buyer might expect such a thing to arrive with its questions settled. Who, then, is right about an amplifier this simple?
 
 ## Two Figures for One Screw
 
@@ -54,7 +57,7 @@ Wiring is point to point, by hand. Components and leads are joined directly, wit
 
 The transformers are custom-built, and here plainness ends. In a push-pull tube amplifier the output transformer matches the high impedance of the tubes to the low impedance of a loudspeaker, and it has a large say in what happens at the frequency extremes. The rolled-off treble one listener heard from a Silver 60 is the sort of trait in which a transformer may have a hand. It remains his report, though, and it concerns the smaller model.
 
-There are speaker taps for 4, 8 and 1 ohm. The last is an uncommon provision, and it gives the owner another transformer ratio to try with a very low-impedance load. It should not be read as a license to drive anything. Quicksilver amplifiers are intended for speakers of efficient to moderate sensitivity, and that is the more useful guidance. At the other end of the chain, we have no gain or input-sensitivity figure to offer, so anyone planning to use a passive or low-output preamplifier should ask the maker first.
+There are speaker taps for 4, 8 and 1 ohm. The last is an uncommon provision, and it gives the owner another transformer ratio to try with a very low-impedance load. It should not be read as a license to drive anything. Quicksilver amplifiers are intended for speakers of efficient to moderate sensitivity, and that is the more useful guidance. At the other end of the chain, we have no gain or input-sensitivity figure for this model. The Silver 88 is quoted at 1 volt into 100 kilohms, which is an easy match, but anyone planning to use a passive or low-output preamplifier should ask the maker first.
 
 Two loudspeaker pairings suggest the range of use. One owner of KEF 107s runs them from the 4-ohm taps. Another reports good results with Tannoy Ardens. Neither account can promise the same result in a different room, but both make the point that the tap is a decision, to be made by listening as well as by reading the speaker's label.
 

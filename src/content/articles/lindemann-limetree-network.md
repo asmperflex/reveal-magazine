@@ -10,24 +10,27 @@ tier: "high"
 category: "digital"
 product: "Lindemann Limetree Network"
 dek: "A small streamer that can turn everything it receives into DSD."
-summary: "Send Lindemann's Limetree Network a 24-bit recording and, if you ask it to, it will throw away 23 of the bits. With the conversion switched on, whatever file arrives, be it a CD rip at 16 bits and 44.1 kHz or a high-resolution transfer at many times that rate, passes into a re-sampler and is recalculated as a stream of single bits running at DSD256."
+summary: "The Limetree Network is a streamer and converter the size of a paperback. Its party piece is to recalculate every file as a one-bit stream, and its omissions are as carefully chosen as its parts."
 date: "2026-09-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€895"
-type: "Network Streamer"
+price: "€895 / about $1,005, 2019"
+priceUsd: 1005
+type: "Streamer with built-in DAC"
+specs: [["Converters", "Two AK4452, dual mono"], ["Re-sampler", "AK4137, up to DSD256"], ["PCM", "To 384 kHz / 24-bit"], ["Output", "2.0 V, 100 Ω"], ["Size", "107 × 40 × 107 mm"], ["Weight", "300 g"]]
+specSource: "Figures from Lindemann and Enjoy the Music. For official information, consult Lindemann."
 pros: ["Better than a typical Raspberry Pi player, in review", "Solid once connected"]
 cons: ["First setup can be stubborn", "Cannot feed another converter"]
 pull: "Lindemann's stated aim is a more analogue, transparent sound."
-sources: [{"label": "lindemann-audio.de", "url": "https://lindemann-audio.de/en/index.php/detail/018d835ab94f708d9aee7ff355262b81"}, {"label": "Enjoy the Music: Lindemann Audio Limetree Digital Network Player Review", "url": "https://enjoythemusic.com/magazine/equipment/0719/Lindemann_Audio_Limetree_Digital_Network_Player_Review.htm"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/whatsaftumch/posts"}, {"label": "Naim Audio Community: limetree bridge with nd555", "url": "https://community.naimaudio.com/t/limetree-bridge-with-nd555/38109/637"}, {"label": "Naim Audio Community: limetree bridge with nd555", "url": "https://community.naimaudio.com/t/limetree-bridge-with-nd555/38109/630"}, {"label": "Naim Audio Community: lindemann limetree network mk2", "url": "https://community.naimaudio.com/t/lindemann-limetree-network-mk2/37355/3"}, {"label": "lowbeats.de: test lindemann limetree network top streamer fuer 900 euro", "url": "https://www.lowbeats.de/test-lindemann-limetree-network-top-streamer-fuer-900-euro/2/"}, {"label": "ihodomi.com: lindemann limetree network", "url": "https://ihodomi.com/en/categories/multimedia/lindemann-limetree-network.html"}]
-image: {"src": "../../assets/photos/fade-lindemann-limetree-network-1.webp", "alt": "The bit and the switch: a later version of the Limetree Network, with its red toggle, its on, SR and DSD indicators and two round black ports on the front panel", "fit": "cover", "tone": "graphite", "credit": "Lindemann"}
-thumb: {"src": "../../assets/photos/fade-lindemann-limetree-network-1.webp", "alt": "The bit and the switch: a later version of the Limetree Network, with its red toggle, its on, SR and DSD indicators and two round black ports on the front panel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Lindemann: Limetree Network II", "url": "https://lindemann-audio.de/en/index.php/detail/018d835ab94f708d9aee7ff355262b81"}, {"label": "Enjoy the Music: Limetree Network review (July 2019)", "url": "https://enjoythemusic.com/magazine/equipment/0719/Lindemann_Audio_Limetree_Digital_Network_Player_Review.htm"}, {"label": "Naim Audio Community: Limetree Bridge with an ND555", "url": "https://community.naimaudio.com/t/limetree-bridge-with-nd555/38109/637"}, {"label": "Naim Audio Community: Limetree Network Mk 2", "url": "https://community.naimaudio.com/t/lindemann-limetree-network-mk2/37355/3"}, {"label": "LowBeats (Germany): Limetree Network test", "url": "https://www.lowbeats.de/test-lindemann-limetree-network-top-streamer-fuer-900-euro/2/"}, {"label": "iHodomi: Limetree Network", "url": "https://ihodomi.com/en/categories/multimedia/lindemann-limetree-network.html"}]
+image: {"src": "../../assets/photos/cut-lindemann-limetree-front.webp", "alt": "Lindemann Limetree Network, a small silver box with a red toggle and a leaf engraved on its lid", "fit": "contain", "tone": "studio", "credit": "Lindemann"}
+thumb: {"src": "../../assets/photos/cut-lindemann-limetree-front.webp", "alt": "Lindemann Limetree Network, a small silver box with a red toggle and a leaf engraved on its lid", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 Send Lindemann's Limetree Network a 24-bit recording and, if you ask it to, it will throw away 23 of the bits. With the conversion switched on, whatever file arrives, be it a CD rip at 16 bits and 44.1 kHz or a high-resolution transfer at many times that rate, passes into a re-sampler and is recalculated as a stream of single bits running at DSD256. For material in the 44.1 kHz family, that means some 11.3 million yes-or-no decisions per second in each channel. Only then does the music reach the pair of converter chips that will turn it into voltage.
 
-By that point the chips have less to do. They act as filters, one serving the left channel and one the right. Nobody is obliged to use them this way: bit-perfect PCM remains a setting away.
+By that point the chips have less to do. They act as filters, one serving the left channel and one the right. Nobody is obliged to use them this way: bit-perfect PCM remains a setting away. At €895 the little box is addressed to someone who has a good stereo already and wants a streamer that will not embarrass it.
 
 ## The Arithmetic of One
 
@@ -39,7 +42,7 @@ In DSD mode the usual division of labour shifts. The heavy mathematics happens u
 
 The published numbers give that experiment a respectable footing. PCM is accepted to 384 kHz at 24 bits, although one review lists 32. DSD runs from 64 to 256. Dynamic range is given as above 120 dB. Total harmonic distortion plus noise appears as below 0.001% in the review and early specification, and below 0.003% on the official page for the later Network II, so the two should not be read as one measurement. The original's line output is 2.0 V at full scale, through stereo RCA sockets with a 100 ohm output impedance, low enough to drive ordinary preamplifier inputs and domestic cable lengths without strain.
 
-None of this says how the DSD mode sounds. It does suggest that the platform beneath is quiet enough for the choice to be an interesting one.
+None of this says how the DSD mode sounds, although the reviewer for Enjoy the Music preferred it. It does suggest that the platform beneath is quiet enough for the choice to be an interesting one.
 
 <!-- cut -->
 
@@ -53,9 +56,9 @@ Power receives the same attention. The supply is an external 5 V DC wall-wart of
 
 The draw is small: 0.1 W in standby and 3.5 W in operation, with a maximum of 11 to 12 W. So modest an appetite invites an obvious experiment, and owners have tried it. Some report better sound with an outboard linear supply such as a Farad, while others remain content with the stock adapter. Both positions are tenable. The regulators on board exist to make the unit less dependent on what feeds it, and a listener tempted by an upgrade would be wise to arrange a return period and compare blind, with a friend doing the plugging.
 
-![The working side: rear panel of a later version, with two RCA outputs, WPS button, WLAN antenna connector, USB and LAN ports and 5 V DC inlet](../../assets/photos/fade-lindemann-limetree-network-3.webp)
+![Rear of the Limetree Network with RCA outputs, WLAN aerial socket, USB, LAN and 5 V input](../../assets/photos/cut-lindemann-limetree-rear.webp)
 
-*The working side: rear panel of a later version, with two RCA outputs, WPS button, WLAN antenna connector, USB and LAN ports and 5 V DC inlet. Photo: Lindemann.*
+*The working side of a later version: outputs, aerial, USB, network and 5 V supply. Photo: Lindemann.*
 
 Around the back, the chassis is nearly all socket. Ethernet runs at 100 Mbit/s, ample for stereo files even at the highest rates accepted here. Dual-band Wi-Fi reaches 802.11ac, Bluetooth 4.2 carries A2DP, and there is a USB 2.0 host port. TIDAL, Qobuz, Spotify Connect, Deezer, HighResAudio, internet radio and podcasts are provided for, playback is gapless, and the unit is Roon Ready.
 
@@ -69,9 +72,9 @@ A physical remote also went. On the original, control belongs to the app. Owners
 
 Volume, too, is set in the app, using the converter chips' internal control. At maximum that control is bypassed, which on paper gives a fixed line output for a system with its own preamplifier. One owner nonetheless could not find a way to defeat the app's volume stage, and it complicated life with his existing preamp. A prospective buyer in that position should ask a dealer to demonstrate the setting.
 
-![Leaf on the lid: a later version of the Limetree Network, seen with its black antenna at left, red power switch, green SR indicator and DSD indicator](../../assets/photos/fade-lindemann-limetree-network-2.webp)
+![The Limetree Network from above, its engraved leaf and black aerial in view](../../assets/photos/fade-lindemann-limetree-leaf.webp)
 
-*Leaf on the lid: a later version of the Limetree Network, seen with its black antenna at left, red power switch, green SR indicator and DSD indicator. Photo: Lindemann.*
+*A later version of the Limetree Network, with its aerial fitted. Photo: Lindemann.*
 
 A 3.5 mm socket serves headphones, with a recommended load of 16 to 200 ohms on the original. Owners of high-impedance studio models, some of which sit above that ceiling, should check before assuming a match.
 
@@ -87,9 +90,9 @@ A third account is more instructive. This owner first judged the bass lean besid
 
 Against Raspberry Pi streamers, a reviewer found the Limetree clearly better sounding than the typical example. Its separate converters per channel, local clock and filtered supply offer plausible reasons, though Pi builds vary too widely for one verdict to cover them all. Higher up, a reviewer judged that the Bridge could not match a Melco N10, while performing brilliantly for its price.
 
-![Ribbed flank and gold-coloured antenna connector: a later version of the Limetree Network in close view](../../assets/photos/fade-lindemann-limetree-network-4.webp)
+![Close view of the ribbed side and gold-coloured aerial connector](../../assets/photos/fade-lindemann-limetree-antenna.webp)
 
-*Ribbed flank and gold-coloured antenna connector: a later version of the Limetree Network in close view. Photo: Lindemann.*
+*The ribbed flank and the aerial connector of a later version. Photo: Lindemann.*
 
 The Naim comparisons turn on character, and since they centre on the Bridge they say more about the family than about this model. One owner heard the Limetree as more open and bigger in scale than the NDS, yet possibly more "Hi-Fi", where the Naim was darker and more of a piece. Those are two different priorities. A lighter, more spacious balance can reveal the width of a recorded hall; a darker one can give voices and lower strings more weight, and ask less of the listener over a long evening. Another owner, running the Bridge into a Marantz SA12SE's converter, found the result softer and warmer than the ND555's DAC. With the Bridge, the downstream converter shares authorship of the sound.
 

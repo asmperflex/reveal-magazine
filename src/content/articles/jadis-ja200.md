@@ -10,23 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Jadis JA200"
 dek: "Twenty output tubes for two channels, each asked to do rather little."
-summary: "Name something you want from a power amplifier, and somebody will name one that does it better than the Jadis JA200. Set it against the VTL Siegfried II, as one forum member did, and the Jadis system comes away sounding less dynamic and less extended, though still impressive."
+summary: "Rivals beat the JA200 on power, extension and grip, and its admirers grant the point. They stay for the tone, and for the four chassis and twenty output tubes Jadis thought necessary to get it."
 date: "2026-09-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$18,990 / pair, 1994"
-priceUsd: 18990
-type: "Monoblock Power Amplifier"
+price: "$33,900 / pair, Mk II, US, 2017"
+priceUsd: 33900
+type: "Class A valve monoblocks"
+specs: [["Power", "160 W; Mk II 170 W at 3% THD"], ["Output tubes", "Ten per channel"], ["Bias", "Automatic"], ["Response", "20 Hz – 30 kHz (−3 dB)"], ["Draw", "500 VA per channel"], ["Unit size", "300 × 290 × 680 mm"]]
+specSource: "Figures from Jadis and Stereophile. For official information, consult Jadis."
 pros: ["Preferred to the larger JA500 by one owner", "Works each tube gently"]
 cons: ["Twenty output tubes to feed", "Heat and size"]
 pull: "Which brings us back to the owner who knew the JA500, with all its extra power, and preferred the JA200."
-sources: [{"label": "Stereophile: tube power amp reviews 0", "url": "https://stereophile.com/category/tube-power-amp-reviews-0?page=3"}, {"label": "Stereophile: jadis ja200 mkii monoblock power amplifier specifications", "url": "https://stereophile.com/content/jadis-ja200-mkii-monoblock-power-amplifier-specifications"}, {"label": "Stereophile: jasons day one continues one step closer oz", "url": "https://www.stereophile.com/content/jasons-day-one-continues-one-step-closer-oz?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "What's Best Forum: jadis ja 200 mk ii amplifiers", "url": "https://www.whatsbestforum.com/threads/jadis-ja-200-mk-ii-amplifiers.24238/page-10"}, {"label": "Audiogon: jadis ja 200 220 240 volts free shipping worldwide tube", "url": "https://www.audiogon.com/listings/lis8igdh-jadis-ja-200-220-240-volts-free-shipping-worldwide-tube"}, {"label": "Audiogon: tube fuses on jadis ja200 amps", "url": "https://forum.audiogon.com/discussions/tube-fuses-on-jadis-ja200-amps/by_member?username=42659"}, {"label": "Steve Hoffman Music Forums: jadis amp preamp integrated or others appreciation thread", "url": "https://forums.stevehoffman.tv/threads/jadis-amp-preamp-integrated-or-others-appreciation-thread.1155195/"}, {"label": "jadis-electronics.com: jadis ja200", "url": "https://jadis-electronics.com/jadis-ja200/"}, {"label": "sorishop.com: board view", "url": "https://www.sorishop.com/board/special/board_view.html?no=15&s_field=memo&s_key=Quad&page=1"}]
-image: {"src": "../../assets/photos/fade-jadis-ja200-2.webp", "alt": "A later version of the JA200 in its full four-unit formation on polished chrome bases, with gold Jadis plates on the two black cases and the valves standing in the open air", "fit": "cover", "tone": "graphite", "credit": "audioconnection.com.au"}
-thumb: {"src": "../../assets/photos/fade-jadis-ja200-2.webp", "alt": "A later version of the JA200 in its full four-unit formation on polished chrome bases, with gold Jadis plates on the two black cases and the valves standing in the open air", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: tube power amplifier reviews", "url": "https://stereophile.com/category/tube-power-amp-reviews-0?page=3"}, {"label": "Stereophile: Jadis JA200 Mk II specifications (2017)", "url": "https://stereophile.com/content/jadis-ja200-mkii-monoblock-power-amplifier-specifications"}, {"label": "Stereophile: AXPONA 2017 show report", "url": "https://www.stereophile.com/content/jasons-day-one-continues-one-step-closer-oz?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "What’s Best Forum: Jadis JA200 Mk II amplifiers", "url": "https://www.whatsbestforum.com/threads/jadis-ja-200-mk-ii-amplifiers.24238/page-10"}, {"label": "Audiogon: used JA200 listing", "url": "https://www.audiogon.com/listings/lis8igdh-jadis-ja-200-220-240-volts-free-shipping-worldwide-tube"}, {"label": "Audiogon: tube fuses on the JA200", "url": "https://forum.audiogon.com/discussions/tube-fuses-on-jadis-ja200-amps"}, {"label": "Steve Hoffman Music Forums: Jadis appreciation thread", "url": "https://forums.stevehoffman.tv/threads/jadis-amp-preamp-integrated-or-others-appreciation-thread.1155195/"}, {"label": "Jadis: JA200", "url": "https://jadis-electronics.com/jadis-ja200/"}, {"label": "Sorishop (Korea): JA200 discussion", "url": "https://www.sorishop.com/board/special/board_view.html?no=15&s_field=memo&s_key=Quad&page=1"}, {"label": "Stereophile: Jadis JA200 Mk II measurements", "url": "https://www.stereophile.com/content/jadis-ja200-mkii-monoblock-power-amplifier-measurements"}]
+image: {"src": "../../assets/photos/fade-jadis-ja200-four.webp", "alt": "The Jadis JA200 as four chassis on polished steel bases, with gold plates, chrome transformers and blue capacitors", "fit": "cover", "tone": "graphite", "credit": "audioconnection.com.au"}
+thumb: {"src": "../../assets/photos/fade-jadis-ja200-four.webp", "alt": "The Jadis JA200 as four chassis on polished steel bases, with gold plates, chrome transformers and blue capacitors", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
-Name something you want from a power amplifier, and somebody will name one that does it better than the Jadis JA200.
+Name something you want from a power amplifier, and somebody will name one that does it better than the Jadis JA200. This is a pair of valve monoblocks that costs $33,900 in its Mk II form, and it is meant for the listener who has heard the alternatives and still wants the tone.
 
 Set it against the VTL Siegfried II, as one forum member did, and the Jadis system comes away sounding less dynamic and less extended, though still impressive. Put it next to its own bigger sibling, the JA500, and there is no argument about which has more power, or which you would rather have in front of an inefficient loudspeaker. Hand it a pair of Harbeths or Stirlings and at least one owner will tell you that a Music Reference RM-200 drove them slightly better. These are fair points. The people who like the Jadis tend to grant them without much of a struggle and then carry on liking it, which is the part that interests me.
 
@@ -60,13 +62,13 @@ Automatic bias spares the owner from setting twenty output tubes by hand, which 
 
 ## What 2016 Left Alone
 
-The original JA200 dates to the late 1980s, and in 1994 a pair cost $18,990. When the Mk.II arrived in 2016 the price was $33,900, and a reader might reasonably expect that the difference had bought a new amplifier. It had bought a careful revision. The power transformer and the cathode circuit were changed so that the amplifier could accept KT150 output tubes, where the original had used KT88s. The output transformer and the basic circuit stayed as they were.
+The original JA200 dates to the late 1980s, and in 1993 a pair cost $18,990. When the Mk.II arrived in 2016 the price was $33,900, and a reader might reasonably expect that the difference had bought a new amplifier. It had bought a careful revision. The power transformer and the cathode circuit were changed so that the amplifier could accept KT150 output tubes, where the original had used KT88s. The output transformer and the basic circuit stayed as they were.
 
 In a valve amplifier the output transformer has an enormous say in what reaches the loudspeaker, both at the extremes of the band and in the load the tubes see. Leaving it untouched reads to me as confidence that the character people were buying did not need correcting. Tube options across the model's versions include the 6CA7, KT88, KT120 and KT150. The official sensitivity also moved, from 1.2 volts on the original to 910 millivolts on the Mk.II, so the newer amplifier asks a little less of the preamplifier to reach its output.
 
-![Two amplifier units from a later version of the JA200, showing chrome chassis, blue capacitors, gold front plates, black transformer covers and exposed valves](../../assets/photos/fade-jadis-ja200-1.webp)
+![Two JA200 chassis side by side, with exposed valves, blue capacitors and black transformer covers](../../assets/photos/cut-jadis-ja200-channel.webp)
 
-*Two amplifier units from a later version of the JA200, showing chrome chassis, blue capacitors, gold front plates, black transformer covers and exposed valves. Photo: dongthanh-hoaphuc.vn.*
+*One channel is two chassis: the amplifier, and the supply that feeds it. Photo: dongthanh-hoaphuc.vn.*
 
 The coupling capacitors are a murkier matter. One dealer reported that the Mk.II units used for a published review had Teflon types, specially made in France for Jadis's 25th anniversary, and that he had ordered his own pair with them fitted at the factory. A buyer should confirm what is inside any particular pair. These parts sit directly in the signal's path between stages, so they are a reasonable place to spend money, but they come with homework. One forum member put the break-in period at perhaps 600 hours, while also saying that he was against leaving valve gear running all day long. At two hours an evening, that is ten months. Patience is included at no extra charge.
 
@@ -75,6 +77,8 @@ Not everyone wants the circuit's continuity continued. Some critics find the sou
 ## The Terms of Ownership
 
 The first term concerns output taps. The JA200 leaves the factory set for loads of 4 to 8 ohms, and it can be adjusted internally anywhere from 1 to 16. This is useful flexibility and also a fine opportunity to get things wrong. When one reviewer used the amplifiers with Wilson Alexia speakers on the 1-ohm setting, forum members objected that this was inappropriate and that the 6 or 8 ohm taps sound better with that loudspeaker. A speaker's nominal or minimum impedance does not by itself tell you which setting will sound best, and the choice changes how the output tubes are loaded, with consequences for power, distortion and tonal balance. Anyone who buys a used pair should find out how it is set before forming an opinion about it.
+
+Stereophile’s bench gave the objectors some ammunition. Its Mk II pair turned out to be strapped for 1 ohm, and at one per cent distortion it delivered only 39 watts into 8 ohms, 70 into 4 and just under 100 into 2. Those figures describe the strapping as much as the amplifier. The magazine also found high-frequency intermodulation no better than on the original it had measured in 1993.
 
 The second term is the preamplifier. One forum member considers a good one a must with Jadis, and was blunt that feeding these amplifiers straight from a DAC's regulated output could not end with good sound. That is one man's view, but the high input impedance does not refute it. An easy load says nothing about the gain, drive or tonal character of the thing feeding it.
 
