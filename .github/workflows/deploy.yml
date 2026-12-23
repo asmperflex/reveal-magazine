@@ -126,6 +126,16 @@ jobs:
           code=; for i in 1 2 3 4 5 6; do
             code=$(curl -s -o /dev/null -w '%{http_code}' https://vi.reveal-magazine.pages.dev/legal/); [ "$code" = 301 ] && break; sleep 10; done
           echo "https://vi.reveal-magazine.pages.dev/legal/ -> $code (expect 301 to English)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Real letter to our own mailbox (only when the commit message says [test letter])
+        if: env.MAIL_ON == 'true' && contains(github.event.head_commit.message, '[test letter]')
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          code=$(curl -s -o answer.json -w '%{http_code}' -X POST -H 'Origin: https://reveal-magazine.pages.dev' -H 'Content-Type: application/json' -d "{\"slug\":\"dartzeel-nhb-468\",\"email\":\"$SMTP_USER\"}" https://reveal-magazine.pages.dev/api/pdf)
+          echo "::notice title=Test letter::$code $(head -c 300 answer.json)"
+          rows=$(npx --yes wrangler@4 d1 execute reveal-readers --remote --json --command "SELECT (SELECT COUNT(*) FROM readers WHERE email = '$SMTP_USER') AS saved, (SELECT COUNT(*) FROM sends WHERE slug = 'dartzeel-nhb-468') AS sent" | jq -c '.[0].results[0]')
+          echo "::notice title=Address book::$rows"
+          [ "$code" = 200 ] && [ "$(jq .saved <<<"$rows")" = 1 ]
       - name: Tag this release
         run: |
           TAG="release-$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d-%H%M)"
