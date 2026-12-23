@@ -23,8 +23,8 @@ pros: ["Stays in Class A across its full rating into 8 ohms", "Holds a low-imped
 cons: ["Heats the room; owners discuss air conditioning", "700 watts from the wall for each amplifier, even with no music", "A trace of grain in the treble, one reviewer found"]
 pull: "Joining two bloodlines has not stopped listeners from preferring one parent."
 sources: [{"label": "Dagogo: Pass Labs XA200.5 review (2013)", "url": "https://www.dagogo.com/pass-labs-xa200-5-monoblock-amplifiers-review/"}, {"label": "Audiogon: Classé 350 vs Pass Labs X600.5", "url": "https://forum.audiogon.com/discussions/classe-350-vs-pass-labs-x600-5/"}, {"label": "Audiogon: amplifiers in the class of the Pass XA.5 series", "url": "https://forum.audiogon.com/discussions/amps-in-the-same-class-as-pass-xa-5-series/"}, {"label": "Pass Labs: X.5 and XA.5 series brochure", "url": "https://www.wilbert.nl/images/stories/virtuemart/product/pass/passreview/brochure%20X5_XA5-series.pdf"}, {"label": "Pass Labs: XA200.5 owner’s manual", "url": "https://www.manualslib.com/manual/709477/Pass-Laboratories-Xa200-5.html?page=3#manual"}, {"label": "Pass Labs: XA.5 specifications", "url": "https://www.passlabs.com/wp-content/uploads/2020/01/xa.5_specs_0.pdf"}]
-image: {"src": "../../assets/photos/cut-pass-labs-rear.webp", "alt": "Rear panel of a smaller Pass Labs mono amplifier with two pairs of speaker terminals, two handles and black heatsinks at the sides", "fit": "contain", "tone": "studio", "credit": "Pass Labs"}
-thumb: {"src": "../../assets/photos/cut-pass-labs-rear.webp", "alt": "Rear panel of a smaller Pass Labs mono amplifier with two pairs of speaker terminals, two handles and black heatsinks at the sides", "fit": "contain", "tone": "studio"}
+image: {"src": "../../assets/photos/cut-pass-labs-xa200-5-front.webp", "alt": "The Pass Labs XA200.5 from the front: a thick silver faceplate with an oval recess and a round meter marked Pass XA200.5, black heatsinks rising behind it", "fit": "contain", "tone": "studio", "credit": "Pass Labs"}
+thumb: {"src": "../../assets/photos/cut-pass-labs-xa200-5-front.webp", "alt": "The Pass Labs XA200.5 from the front: a thick silver faceplate with an oval recess and a round meter marked Pass XA200.5, black heatsinks rising behind it", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -54,13 +54,17 @@ At the input, the X.5 generation replaced differential MOSFETs with low-noise JF
 
 ## What was left out
 
-The output stage uses large quantities of matched complementary power MOSFETs as followers, which supply current without adding voltage gain. The photograph above shows the family back panel on a smaller chassis; the XA200.5 is taller. Two bias schemes operate here. A single-ended Class A source looks after low-wattage listening, while heavy push-pull Class A bias covers a large portion of the rated power. The first is the Aleph's clearest bequest, and it applies where a reverb tail fades or a singer drops to a murmur.
+The output stage uses large quantities of matched complementary power MOSFETs as followers, which supply current without adding voltage gain. Two bias schemes operate here. A single-ended Class A source looks after low-wattage listening, while heavy push-pull Class A bias covers a large portion of the rated power. The first is the Aleph's clearest bequest, and it applies where a reverb tail fades or a singer drops to a murmur.
 
 Equally telling is what has been left out. There is no high-frequency compensation, no output coil and no Zobel network. Stability rests on simple gain stages and minimal feedback. Frequency response is listed from 1.5 Hz to 100 kHz, though without a stated tolerance, and the slew rate is 50 volts per microsecond.
 
 Listeners describe the XA.5 voicing as warm yet more detailed, and the XA200.5 as more liquid, resolved and transparent than the X.5 amplifiers. It is tempting to credit the constant bias and the short signal path. They are plausible causes, but no single specification proves the link.
 
 ## Current in reserve
+
+![The back of the XA200.5: two pairs of speaker terminals, balanced and unbalanced inputs, two white handles and heatsinks down both sides](../../assets/photos/cut-pass-labs-xa200-5-rear.webp)
+
+*The back panel, with doubled speaker terminals and a pair of handles that the weight makes necessary. Photo: Pass Labs.*
 
 If the wattage looks modest for the size of the box, the current does not. The XA.5 amplifiers have more than five times the output current capacity of the corresponding XA models. The brochure translates that into more than 25 times the power into very low impedance loads, since power rises with the square of current. The XA200.5's maxima are 58 volts and 48 amperes, and its 200 watts into 8 ohms double to 400 into 4.
 
