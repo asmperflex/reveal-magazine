@@ -14,21 +14,21 @@ summary: "A watchmaker with a calibre that keeps good time will seat it in a new
 date: "2026-08-16"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$347"
+price: "$347 / US; about €225 in Europe, 2010"
 priceUsd: 347
 type: "Headphone Amplifier"
 pros: ["Drives AKG 701 and HD595 without trouble", "Volume control can be configured two ways"]
 cons: ["Cannot be used as an amplifier alone", "Power supply hum with one passive preamp"]
 pull: "A separate web review reported that the AKG 701 and Sennheiser HD595 worked without problems."
-sources: [{"label": "Head-Fi: review firestone audio amps cute beyond and fubar iii", "url": "https://www.head-fi.org/threads/review-firestone-audio-amps-cute-beyond-and-fubar-iii.334293/page-4"}, {"label": "AudioKarma: list of dacs under 450", "url": "https://audiokarma.org/forums/threads/list-of-dacs-under-450.275123/page-10#post-17981630"}, {"label": "Audiogon: loud hum with fubar dac nht pvc", "url": "https://forum.audiogon.com/discussions/loud-hum-with-fubar-dac-nht-pvc?sort_order=asc"}, {"label": "Head-Fi: firestone audio fubar 2 usb dac", "url": "https://www.head-fi.org/tags/firestone-audio-fubar-2-usb-dac/"}, {"label": "svethardware.cz: firestone audio fubar iv usb dac externi dac za bura", "url": "https://svethardware.cz/article/firestone-audio-fubar-iv-usb-dac-externi-dac-za-bura?chapter=2#article-header"}, {"label": "hifitest.de: firestone audio fubar iv plus firestone audio mass 4104", "url": "https://www.hifitest.de/test/da-wandler/firestone-audio-fubar-iv-plus-firestone-audio-mass-4104"}]
-image: {"src": "../../assets/photos/fade-firestone-audio-fubar-iv-2.webp", "alt": "A later version of the model, with finned silver flanks, a patterned black graphic on top, a brushed metal volume knob and a quarter-inch headphone socket. The new case is easy to see; the movement takes longer to examine.", "fit": "cover", "tone": "graphite", "credit": "8thstreet.com"}
-thumb: {"src": "../../assets/photos/fade-firestone-audio-fubar-iv-2.webp", "alt": "A later version of the model, with finned silver flanks, a patterned black graphic on top, a brushed metal volume knob and a quarter-inch headphone socket. The new case is easy to see; the movement takes longer to examine.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Head-Fi: review firestone audio amps cute beyond and fubar iii", "url": "https://www.head-fi.org/threads/review-firestone-audio-amps-cute-beyond-and-fubar-iii.334293/page-4"}, {"label": "AudioKarma: list of dacs under 450", "url": "https://audiokarma.org/forums/threads/list-of-dacs-under-450.275123/page-10#post-17981630"}, {"label": "Audiogon: loud hum with fubar dac nht pvc", "url": "https://forum.audiogon.com/discussions/loud-hum-with-fubar-dac-nht-pvc?sort_order=asc"}, {"label": "svethardware.cz: firestone audio fubar iv usb dac externi dac za bura", "url": "https://svethardware.cz/article/firestone-audio-fubar-iv-usb-dac-externi-dac-za-bura?chapter=2#article-header"}, {"label": "hifitest.de: firestone audio fubar iv plus firestone audio mass 4104", "url": "https://www.hifitest.de/test/da-wandler/firestone-audio-fubar-iv-plus-firestone-audio-mass-4104"}, {"label": "What Hi-Fi? forums: Fubar IV owners' thread (2010)", "url": "https://forums.whathifi.com/threads/fubar-iv.41060/page-2"}]
+image: {"src": "../../assets/photos/cut-firestone-audio-fubar-iv-2.webp", "alt": "The Fubar IV with finned silver flanks, a patterned black graphic on its lid, a metal volume knob and a quarter-inch headphone socket", "fit": "contain", "tone": "studio", "credit": "8thstreet.com"}
+thumb: {"src": "../../assets/photos/cut-firestone-audio-fubar-iv-2.webp", "alt": "The Fubar IV with finned silver flanks, a patterned black graphic on its lid, a metal volume knob and a quarter-inch headphone socket", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
 A watchmaker with a calibre that keeps good time will seat it in a new case, add a complication or two, and call the result the next reference. Nothing about the practice is dishonest, but the buyer is entitled to ask how much of the price pays for the movement and how much for everything around it.
 
-Firestone Audio's Fubar IV invites exactly that question. Successor to the Fubar III, it is a compact desktop DAC and headphone amplifier at $347, drawing the company's Cute Curve amplifier and Fubar II DAC into one small aluminium chassis. To the III's arrangement it adds two complications, an optical input and a coaxial one. And according to an owner who compared the two generations, the amplifier section, the part that actually drives your headphones, was carried over unchanged.
+Firestone Audio's Fubar IV invites exactly that question. Successor to the Fubar III, it is a compact desktop DAC and headphone amplifier at $347 in the United States and about €225 in Europe in 2010, drawing the company's Cute Curve amplifier and Fubar II DAC into one small aluminium chassis. To the III's arrangement it adds two complications, an optical input and a coaxial one. And according to an owner who compared the two generations, the amplifier section, the part that actually drives your headphones, was carried over unchanged.
 
 The dial has more on it, then. Whether the wearer can hear the difference is another matter.
 
@@ -36,13 +36,15 @@ The dial has more on it, then. Whether the wearer can hear the difference is ano
 
 The prosecution has witnesses. The owner who identified the unchanged amplifier also doubted that a better DAC and extra inputs justified the higher price, and called the difference in sound quality questionable. Another went further and judged the move from the III pointless on sonic grounds. Two verdicts do not make a jury. They are awkward all the same, because they address the one comparison that matters most to an upgrader.
 
-A third complaint concerns the converter, which one user considered somewhat dated beside portable players with dual DACs. That charge needs care, since two chips are in circulation under very similar names. The Fubar IV is reported to use a Texas Instruments PCM1754. The later Fubar IV Plus uses a Cirrus Logic CS4344. Anyone buying second-hand should establish which variant is on the table before arguing about silicon, and should know that the photographs here show the later version.
+A third complaint concerns the converter, which one user considered somewhat dated beside portable players with dual DACs. That charge needs care, since two chips are in circulation under very similar names. The Fubar IV is reported to use a Texas Instruments PCM1754. The later Fubar IV Plus uses a Cirrus Logic CS4344. Anyone buying second-hand should establish which variant is on the table before arguing about silicon, and should know that only the first photograph here shows the plain Fubar IV, in its patterned lid; the other two show the Plus.
 
 The defence can point to the back panel. For a listener with a CD transport, an older DVD player or anything else that speaks S/PDIF, the two added sockets are the difference between a box that connects and one that does not. Firestone's aim was modest and practical: a small, affordable device that could make a PC or an elderly disc player acceptable to a discerning ear. That is a different test from the one an upgrader sets. A product can pass the first and fail the second without contradiction.
 
 There is a small habit to learn with those inputs. Selection is automatic, and USB takes the highest priority. An owner who keeps a computer and a disc player connected together should expect the computer to have first claim.
 
 Nor was the Fubar ever the sole candidate for the desk. One shopper named the StyleAudio CARAT-TOPAZ as a direct competitor. With rivals that close, a familiar amplifier in a new shell had to earn its place.
+
+<!-- cut -->
 
 ## Someone Else's Bench
 
@@ -57,17 +59,10 @@ On the digital side, a TI DIR9001 receives the optical and coaxial signals at up
 Then come the figures, all from a single published set of measurements:
 
 | Signal path | Noise | Dynamic range | THD | Crosstalk |
-
-<!-- cut -->
-
 |---|---|---|---|---|
-
 | S/PDIF to RCA | -95.4 dB | 95.1 dB | 0.0032% | -95.8 dB |
-
 | USB to RCA | -93.8 dB | 93.3 dB | 0.0035% | -93.5 dB |
-
 | S/PDIF to headphone | -94.0 dB | 94.0 dB | 0.0032% | -80.6 dB |
-
 | USB to headphone | -90.4 dB | 90.4 dB | 0.0038% | -80.7 dB |
 
 These are respectable numbers, and they show a pattern. S/PDIF leads USB on noise and dynamic range in both positions, by less than 2 dB at the line output and by 3.6 dB at the headphone socket. That is a measured case for using the new inputs, though a small one. A few decibels of difference in a noise floor some 90 dB down is unlikely to announce itself over an ordinary recording, and the distortion results are close enough to call even.
@@ -76,9 +71,9 @@ The wider gap is in channel separation. Moving from line output to headphone soc
 
 The output has also been described as flat and well-behaved, which fits the character of the other results. The Fubar IV emerges as a competent instrument. What an upgrader cannot get from this table is proof of progress, because no equivalent results for the III sit beside it.
 
-![A later version of the model, the Fubar IV Plus, in a four-box stack with a silver MASS preamp reading -42.0 on its green display and two Supplier power supplies. Complications have a way of multiplying.](../../assets/photos/fade-firestone-audio-fubar-iv-1.webp)
+![The later Fubar IV Plus, in a four-box stack with a silver MASS preamp reading -42.0 on its green display and two Supplier power supplies. Complications have a way of multiplying.](../../assets/photos/cut-firestone-audio-fubar-iv-1.webp)
 
-*A later version of the model, the Fubar IV Plus, in a four-box stack with a silver MASS preamp reading -42.0 on its green display and two Supplier power supplies. Complications have a way of multiplying. Photo: hifitest.de.*
+*The later Fubar IV Plus, in a four-box stack with a silver MASS preamp reading -42.0 on its green display and two Supplier power supplies. Complications have a way of multiplying. Photo: hifitest.de.*
 
 ## Large Dials Only
 
@@ -110,9 +105,9 @@ The sceptic must cross-examine. Three things separate that system from a stock F
 
 What the episode does establish is limited and worthwhile. An owner pursued a treble they liked better without discarding the box. For a tinkerer, that has a value the price tag does not show. For someone who wants to plug in and leave the screws alone, it is worth very little.
 
-![A later version of the model, with a black front panel, single headphone socket, large metal volume knob and a logo on its silver lid. Some of the choices it offers are not visible from the front.](../../assets/photos/fade-firestone-audio-fubar-iv-3.webp)
+![The later Fubar IV Plus, with a black front panel, single headphone socket, large metal volume knob and a logo on its silver lid. Some of the choices it offers are not visible from the front.](../../assets/photos/cut-firestone-audio-fubar-iv-3.webp)
 
-*A later version of the model, with a black front panel, single headphone socket, large metal volume knob and a logo on its silver lid. Some of the choices it offers are not visible from the front. Photo: amazon.com.tr.*
+*The later Fubar IV Plus, with a black front panel, single headphone socket, large metal volume knob and a logo on its silver lid. Some of the choices it offers are not visible from the front. Photo: amazon.com.tr.*
 
 ## The Verdict, and One Late Exhibit
 

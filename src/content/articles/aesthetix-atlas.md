@@ -14,13 +14,15 @@ summary: "One vacuum tube per channel supplies all the voltage gain in the Aesth
 date: "2026-08-14"
 updated: "2026-12-23"
 readMinutes: 9
+priceUsd: 12000
+price: "$12,000 / US, stereo version, The Absolute Sound, 2024"
 type: "Hybrid Power Amplifier"
 pros: ["Good control of the bass", "Strong value beside dearer rivals"]
 cons: ["A fault in the valve affects everything after it", "One listener preferred Pass with SoundLabs"]
 pull: "An owner cited better control of the bass."
-sources: [{"label": "aesthetix.net", "url": "https://www.aesthetix.net/atlas.php?aac_mobile=yes"}, {"label": "aesthetix.net", "url": "https://www.aesthetix.net/eclipse.php"}, {"label": "aesthetix.net", "url": "https://www.aesthetix.net/index.php"}, {"label": "Hi-Fi+: aesthetix janus preamplifier and atlas power amplifier", "url": "https://hifiplus.com/articles/aesthetix-janus-preamplifier-and-atlas-power-amplifier/"}, {"label": "The Absolute Sound", "url": "https://test.theabsolutesound.com/tag/aesthetix/"}, {"label": "Stereophile: aesthetix atlas power amplifier", "url": "https://www.stereophile.com/content/aesthetix-atlas-power-amplifier"}, {"label": "Audiogon: aesthetix atlas monoblocks tube", "url": "https://www.audiogon.com/listings/lis8egh3-aesthetix-atlas-monoblocks-tube"}, {"label": "What's Best Forum: aesthetix atlas amplifier", "url": "https://www.whatsbestforum.com/threads/aesthetix-atlas-amplifier.8295/#post-143537"}, {"label": "Audiogon: my personal amp shootout on vandersteen quatros", "url": "https://forum.audiogon.com/discussions/my-personal-amp-shootout-on-vandersteen-quatros/by_member?username=decooney"}, {"label": "Audiogon: tube stereo black face gorgeous excellent condition 2017 11 19 amplifiers", "url": "https://www.audiogon.com/listings/tube-stereo-black-face-gorgeous-excellent-condition-2017-11-19-amplifiers"}, {"label": "aesthetixaudio.com", "url": "http://aesthetixaudio.com/saturn.php"}, {"label": "intek-hifi.si: Aesthetix Atlas Stereo TAS en", "url": "https://intek-hifi.si/en/Aesthetix-Atlas-Stereo-TAS-en"}]
-image: {"src": "../../assets/photos/fade-aesthetix-atlas-1.webp", "alt": "The black-faced Atlas, its polished aluminium side trim framing a blue segmented display and three buttons beneath perforated top vents", "fit": "cover", "tone": "graphite", "credit": "Aesthetix"}
-thumb: {"src": "../../assets/photos/fade-aesthetix-atlas-1.webp", "alt": "The black-faced Atlas, its polished aluminium side trim framing a blue segmented display and three buttons beneath perforated top vents", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "aesthetix.net", "url": "https://www.aesthetix.net/atlas.php?aac_mobile=yes"}, {"label": "aesthetix.net", "url": "https://www.aesthetix.net/eclipse.php"}, {"label": "Hi-Fi+: aesthetix janus preamplifier and atlas power amplifier", "url": "https://hifiplus.com/articles/aesthetix-janus-preamplifier-and-atlas-power-amplifier/"}, {"label": "Stereophile: aesthetix atlas power amplifier", "url": "https://www.stereophile.com/content/aesthetix-atlas-power-amplifier"}, {"label": "Audiogon: aesthetix atlas monoblocks tube", "url": "https://www.audiogon.com/listings/lis8egh3-aesthetix-atlas-monoblocks-tube"}, {"label": "What's Best Forum: aesthetix atlas amplifier", "url": "https://www.whatsbestforum.com/threads/aesthetix-atlas-amplifier.8295/#post-143537"}, {"label": "Audiogon: my personal amp shootout on vandersteen quatros", "url": "https://forum.audiogon.com/discussions/my-personal-amp-shootout-on-vandersteen-quatros"}, {"label": "intek-hifi.si: Aesthetix Atlas Stereo TAS en", "url": "https://intek-hifi.si/en/Aesthetix-Atlas-Stereo-TAS-en"}, {"label": "The Absolute Sound: Atlas stereo, Buyer's Guide 2024", "url": "https://www.theabsolutesound.com/articles/high-end-audio-buyers-guide-2024-aesthetix-atlas-stereo/"}, {"label": "The Absolute Sound: Atlas Eclipse monoblocks", "url": "https://www.theabsolutesound.com/articles/aesthetix-atlas-eclipse-power-amplifier/"}]
+image: {"src": "../../assets/photos/fade-aesthetix-atlas-2.webp", "alt": "The black-faced Atlas Eclipse, with polished aluminium side trim, a blue segmented display and perforated top vents", "fit": "cover", "tone": "graphite", "credit": "Aesthetix"}
+thumb: {"src": "../../assets/photos/fade-aesthetix-atlas-2.webp", "alt": "The black-faced Atlas Eclipse, with polished aluminium side trim, a blue segmented display and perforated top vents", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -37,6 +39,8 @@ By 2007 the quarrel between tube and transistor was old enough that neither part
 Aesthetix entered this argument with its first power amplifier. The Atlas joined the company's Saturn Series with a plain ambition: to combine the harmonic accuracy and soundstage layering of tubes with the grip, power and load tolerance of transistors. Global feedback was left out in the interest of harmonic integrity, air and coherence.
 
 The model came in two bodies and three grades. The stereo amplifier could be had in Standard, Signature or Eclipse form, the monoblock as Signature or Eclipse only. Nor was the first choice final, since the factory could upgrade an existing unit to either of the higher specifications.
+
+Prices have climbed with the years. Stereophile reviewed the stereo Atlas at $8,000; The Absolute Sound's 2024 guide gives $12,000, and the magazine puts a pair of Eclipse monoblocks at $28,000.
 
 The stereo version was rated at 200 watts per channel into 8 ohms and 400 into 4. That exact doubling describes an amplifier that expects to hold its output voltage when the load is halved. The mono was officially rated at 300 watts into 8 ohms and 550 into 4, just short of the same feat, although some dealer listings gave the second figure as 600. Bandwidth at full power was quoted as 4 Hz to 150 kHz, signal-to-noise ratio as 120 dB, and distortion at full power as under 1 per cent. That last number is a loose one by the standards of high-feedback designs, and an honest companion to the decision to do without correction.
 
@@ -60,10 +64,6 @@ The power supply used two transformers and three chokes. A dedicated high-curren
 
 The transformers sat beneath a stainless-steel cover intended to shield the circuits from their magnetic fields. The chassis was all aluminium, built as a cage within a cage. One reviewer nevertheless found that the amplifier gave its best with aftermarket footers or damping. At 70 pounds it is no pleasure to lift twice, so the experiment is best made on the day of installation.
 
-![A later version of the Atlas, in black with polished silver side trim, perforated top vents, a blue segment display and three front buttons](../../assets/photos/fade-aesthetix-atlas-2.webp)
-
-*A later version of the Atlas, in black with polished silver side trim, perforated top vents, a blue segment display and three front buttons. Photo: Aesthetix.*
-
 The burden of upkeep was light: two tubes in the stereo amplifier, one per channel. One enthusiast's rule of thumb gives small-signal tubes about 3,000 hours, which is more than four years at two hours a day. An owner of an Atlas and its companion Calypso preamplifier reported that replacement did not come round very often. There was at least one less happy account, of input-tube trouble in the sample submitted to *Stereophile*. A circuit that places all its voltage gain in one envelope depends on the health of that envelope, and a spare pair in the drawer is cheap insurance.
 
 ## The Crossover in the Power Amplifier
@@ -74,9 +74,9 @@ The reason was domestic. A loudspeaker with powered woofers, or a system with su
 
 Its slope needs understanding. A first-order filter shifts phase less than a steeper one, but it lets go slowly. Set to 80 Hz, it would still pass a 40 Hz bass note at only about 7 dB below full level, so the main speakers and the subwoofer share a broad stretch of the double bass's range. Sixteen settings help in finding the join. Patience with placement and level does the rest.
 
-![The silver-faced Atlas against a dark ground, with black top vents, small round control knobs and a blue numeric display reading 50](../../assets/photos/fade-aesthetix-atlas-3.webp)
+![The Atlas Eclipse in silver against a dark ground, with black top vents, small round control knobs and a blue numeric display reading 50](../../assets/photos/fade-aesthetix-atlas-3.webp)
 
-*The silver-faced Atlas against a dark ground, with black top vents, small round control knobs and a blue numeric display reading 50. Photo: Aesthetix.*
+*The Atlas Eclipse in silver against a dark ground, with black top vents, small round control knobs and a blue numeric display reading 50. Photo: Aesthetix.*
 
 Vandersteen owners were the natural constituency. The Quatro and the Treo CT were both discussed as good partners, and one owner praised the filter precisely because it spared Vandersteen users an external crossover. Focal was another recurring ally, with the Scala Utopia V2 and the Maestro figuring in favourable reports from shows. Within the house, the Atlas was paired with the Calypso, Janus and Metis preamplifiers.
 

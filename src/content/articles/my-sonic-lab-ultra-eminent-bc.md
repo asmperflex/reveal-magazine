@@ -14,13 +14,13 @@ summary: "The Ultra Eminent BC has so little wire in its coil that many phono st
 date: "2026-08-16"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$4,500–6,000"
-priceUsd: 4500
+price: "$5,000 / US, Audiocubes, 2026"
+priceUsd: 5000
 type: "Phono Cartridge"
 pros: ["Neutral and dynamic beside an Ortofon A90", "Not cold, weak or harsh"]
 cons: ["Needs a transformer or a very capable phono stage", "May seem lean in the bass in some systems"]
 pull: "Against the Ortofon A90, one owner preferred the Ultra Eminent BC for neutrality, faithfulness and dynamic contrast."
-sources: [{"label": "What's Best Forum: my sonic lab", "url": "https://www.whatsbestforum.com/threads/my-sonic-lab.28482/#post-615706"}, {"label": "Audiogon: lyra etna sl vs transfiguration proteus koetsu urushi", "url": "https://forum.audiogon.com/discussions/lyra-etna-sl-vs-transfiguration-proteus-koetsu-urushi/by_member?username=tonyptony"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/816?by_user=ajay555#22242"}, {"label": "diyAudio: dc coupling for mc cartridges how much error voltage before coil damaging", "url": "https://www.diyaudio.com/community/threads/dc-coupling-for-mc-cartridges-how-much-error-voltage-before-coil-damaging.155371/"}, {"label": "anamightysound.com: my sonic lab ultra eminent bc", "url": "https://www.anamightysound.com/products/my-sonic-lab-ultra-eminent-bc"}, {"label": "content.suono.it: my sonic lab pickups matsudaira s quest for the impossible", "url": "https://content.suono.it/en/my-sonic-lab-pickups-matsudaira-s-quest-for-the-impossible/"}]
+sources: [{"label": "What's Best Forum: my sonic lab", "url": "https://www.whatsbestforum.com/threads/my-sonic-lab.28482/#post-615706"}, {"label": "Audiogon: lyra etna sl vs transfiguration proteus koetsu urushi", "url": "https://forum.audiogon.com/discussions/lyra-etna-sl-vs-transfiguration-proteus-koetsu-urushi"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/816"}, {"label": "anamightysound.com: my sonic lab ultra eminent bc", "url": "https://www.anamightysound.com/products/my-sonic-lab-ultra-eminent-bc"}, {"label": "content.suono.it: my sonic lab pickups matsudaira s quest for the impossible", "url": "https://content.suono.it/en/my-sonic-lab-pickups-matsudaira-s-quest-for-the-impossible/"}, {"label": "Audiocubes: Ultra Eminent BC, price and specifications", "url": "https://audiocubes.com/products/my-sonic-lab-ultra-eminent-bc-mc-cartridge"}]
 image: {"src": "../../assets/photos/fade-my-sonic-lab-ultra-eminent-bc-1.webp", "alt": "The Ultra Eminent BC in its wooden case: a chrome-finished body with gold-coloured mounting screws and pins, seated on a gold-tone insert.", "fit": "cover", "tone": "graphite", "credit": "u-audio.com"}
 thumb: {"src": "../../assets/photos/fade-my-sonic-lab-ultra-eminent-bc-1.webp", "alt": "The Ultra Eminent BC in its wooden case: a chrome-finished body with gold-coloured mounting screws and pins, seated on a gold-tone insert.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
@@ -32,7 +32,7 @@ Structural engineers know the bargain. A long, shallow roof looks effortless fro
 
 ## Fewer Turns
 
-Yoshio Matsudaira launched My Sonic Lab in 2003. The Ultra Eminent BC heads the company's Eminent line and has been described as the model in which his thinking is fully worked out, the point at which the marque acquires its identity. It was later rebadged "Ex" for export markets. Prices have run from roughly $4,500 to $6,000 depending on region, and in Italy in 2009 it was listed at €7,540.
+Yoshio Matsudaira launched My Sonic Lab in 2003. The Ultra Eminent BC heads the company's Eminent line and has been described as the model in which his thinking is fully worked out, the point at which the marque acquires its identity. It was later rebadged "Ex" for export markets. One American dealer lists it at $5,000; elsewhere prices have run from roughly $4,500 to $6,000, and in Italy in 2009 it stood at €7,540.
 
 The problem it addresses is as old as the moving coil itself. Output depends on the flux in which the coil works, the number of turns, the active length of each turn and the velocity imposed by the groove. A designer who wants more voltage can add turns, but turns add wire, wire adds moving mass, and resistance climbs with length. Remove them, and the signal sinks toward the noise of the electronics that follow.
 
@@ -50,11 +50,11 @@ The stylus is more surprising. It is a bonded semi-elliptical tip, described els
 
 A two-piece silicon damper controls the movement of the coil and its former. Around the generator sits a body of 100 per cent titanium. The pins are rhodium-plated to prevent oxidation, a sensible precaution when the source resistance is so low that a poor contact could rival it.
 
-![The chrome-finished body on a black ring base, with two metal pins at the front and a black stylus cover on top.](../../assets/photos/fade-my-sonic-lab-ultra-eminent-bc-2.webp)
+![The chrome-finished body on a black ring base, with two metal pins at the front and a black stylus cover on top.](../../assets/photos/cut-my-sonic-lab-ultra-eminent-bc-2.webp)
 
 *The chrome-finished body on a black ring base, with two metal pins at the front and a black stylus cover on top. Photo: shop.urarakaaudio.com.*
 
-Compliance is medium, which suits most modern tonearms, and 2.0 g is the recommended starting point for tracking force. We have no confirmed figure for the cartridge's weight, so ask the dealer for one before calculating arm resonance, then check the result with a test record. The question matters most to anyone with an unusual arm. One owner of a linear tracker was looking for low compliance and a mass below 10 g; the first of those requirements already points him elsewhere.
+Dynamic compliance is given as 10 µm/mN, which suits most medium-mass tonearms, and the cartridge weighs 9.5 g. The recommended tracking force runs from 1.9 to 2.2 g, with 2.0 g the sensible place to start. Calculate the arm resonance from those figures, then check the result with a test record. The question matters most to anyone with an unusual arm. One owner of a linear tracker was looking for low compliance and a mass below 10 g; the second requirement is met, by half a gram.
 
 Handling deserves the same care as set-up. Another owner broke the cantilever after barely 50 hours, by accident and through no fault of the design. Stiffness is a virtue in the groove and no protection at all against a sleeve or a cuff.
 
@@ -66,7 +66,7 @@ Begin with gain. The recommendation starts at about 22 dB ahead of a standard 40
 
 The 0.3 mV itself carries a small question mark. The official figure is quoted at 5 cm/s, but one forum contributor suggests it may have been measured at 3.54 cm/s. If so, the equivalent at 5 cm/s would be about 0.42 mV, some 3 dB higher. The difference is worth remembering when comparing output with rivals, or when a stage offers gain only in coarse steps. The impedance, and the difficulty it creates, would remain exactly as they are.
 
-Loading is recommended from about 6 ohms upward, ten times the coil's own impedance. Readers may come across a suggestion of 250 to 350 ohms, but that was offered for a different My Sonic Lab model and should not be carried across to this one.
+Loading is recommended anywhere from 6 to 800 ohms, the lower limit being ten times the coil's own impedance, and one dealer suggests starting at about 400.
 
 The maker's own answer is the Stage 1030 step-up transformer, with 26 dB of gain. A ratio of roughly twenty to one turns 0.3 mV into about 6 mV. Treated as an ideal transformer feeding a conventional 47 kΩ input, it would show the coil a load of around 118 ohms, far above the 6-ohm starting point. The transformer therefore does not impose heavy loading. Its value lies in being intended for sources of this kind, so that the coil's tiny signal reaches the next stage without being squandered in unsuitable windings.
 
@@ -80,9 +80,9 @@ The second route abandons voltage step-up and treats the cartridge as the curren
 
 There may be a third way. One user suggests that the EMT JPA-66 phono preamplifier could give good results without an external transformer. That is a reason to arrange a demonstration, though not yet a reason to skip one.
 
-![An Ultra Eminent with a rose-gold body and engraved lettering, its coloured leads running to a purple headshell and its stylus resting on a black record.](../../assets/photos/fade-my-sonic-lab-ultra-eminent-bc-3.webp)
+![The Ultra Eminent BC on a record, its engraved body reflecting warm light, its coloured leads running to a purple headshell and its stylus resting on a black record.](../../assets/photos/fade-my-sonic-lab-ultra-eminent-bc-3.webp)
 
-*An Ultra Eminent with a rose-gold body and engraved lettering, its coloured leads running to a purple headshell and its stylus resting on a black record. Photo: anamightysound.com.*
+*At work on a record: the polished body has picked up the colour of the room, and its coloured leads running to a purple headshell and its stylus resting on a black record. Photo: anamightysound.com.*
 
 The surroundings matter too. One user found the cartridge extremely sensitive to slight changes in temperature, humidity and phono cable, and heard substantial differences from one tonearm to another. It is a single account, but parts of it are easy to credit. Damping materials can change their behaviour with temperature. With a 0.6-ohm source, a few tenths of an ohm in leads and contacts is no longer trivial, particularly into a current-drive input. Each arm, meanwhile, brings its own effective mass to the cartridge's suspension.
 

@@ -14,19 +14,21 @@ summary: "Press two magnets together, north to north, and your fingers meet a re
 date: "2026-08-09"
 updated: "2026-12-23"
 readMinutes: 9
+priceUsd: 999
+price: "$999 / US, Destiny Audio, shipping included; about RMB 4,900 in China"
 type: "Turntable"
 pros: ["Magnetic support takes load off the bearing", "Separate motor supply"]
 cons: ["Motor and belt still decide the speed", "Arm alignment needs checking"]
 pull: "Take weight off that contact area and one source of low-frequency noise has less to work with."
-sources: [{"label": "taobao.com", "url": "https://www.taobao.com/list/product/amari.htm?spm=a21wu.10013406.taglist-selector&pvids=168732981-9507519&sort=default"}, {"label": "usersmanualguide.com: amari acoustics", "url": "https://usersmanualguide.com/amari-acoustics/turntable/lp-10mk/user-manual/1adwa"}]
-image: {"src": "../../assets/photos/fade-amari-acoustics-lp-10mk-1.webp", "alt": "The LP-10MK in light wood, with silver platter, black tonearm, clear acrylic dust cover and a black rear connector panel with red and white terminals.", "fit": "cover", "tone": "graphite", "credit": "destiny-audio.com"}
-thumb: {"src": "../../assets/photos/fade-amari-acoustics-lp-10mk-1.webp", "alt": "The LP-10MK in light wood, with silver platter, black tonearm, clear acrylic dust cover and a black rear connector panel with red and white terminals.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "taobao.com", "url": "https://www.taobao.com/list/product/amari.htm"}, {"label": "usersmanualguide.com: amari acoustics", "url": "https://usersmanualguide.com/amari-acoustics/turntable/lp-10mk/user-manual/1adwa"}, {"label": "Destiny Audio: Amari LP-10MK, specifications and price", "url": "https://destiny-audio.com/products/amari-hanss-acoustic-lp1mk"}]
+image: {"src": "../../assets/photos/cut-amari-acoustics-lp-10mk-3.webp", "alt": "The LP-10MK in light wood: black felt mat on a brushed aluminium platter, silver tonearm with a green-tipped cartridge, and the model plate on the plinth", "fit": "contain", "tone": "studio", "credit": "soundwe.co.nz"}
+thumb: {"src": "../../assets/photos/cut-amari-acoustics-lp-10mk-3.webp", "alt": "The LP-10MK in light wood: black felt mat on a brushed aluminium platter, silver tonearm with a green-tipped cartridge, and the model plate on the plinth", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
 Press two magnets together, north to north, and your fingers meet a resistance that has no surface. It is springy, slightly slippery, and strongest just before contact. Most of us discovered it as children and then forgot about it.
 
-The Amari Acoustics LP-10MK puts that push to work beneath a spinning record. Its full-aluminium platter is listed as magnetically suspended, and the deck comes with a phono stage and a moving-magnet cartridge. Chinese retail listings place it at RMB 4,880 to 4,980, or about HKD 5,600 to 5,700. That is below the listed LP-11, LP-16s, LP-18s and LP-22s, and below the dual-motor LP-32s and LP-62s.
+The Amari Acoustics LP-10MK puts that push to work beneath a spinning record. Its full-aluminium platter is listed as magnetically suspended, and the deck comes with a phono stage and a moving-magnet cartridge. Chinese retail listings place it at RMB 4,880 to 4,980, or about HKD 5,600 to 5,700, and an exporter asks $999 with shipping to the United States. That is below the listed LP-11, LP-16s, LP-18s and LP-22s, and below the dual-motor LP-32s and LP-62s.
 
 ## Levitation on the Lowest Step
 
@@ -46,7 +48,7 @@ Aluminium suits the job. It is non-ferrous, so magnets do not attract it as they
 
 It also has a voice. Strike a bare aluminium disc and it may ring, which is why the mat deserves more attention than it usually receives. The product photographs show a black mat, in one case felt, between metal and vinyl. A soft layer gives the record a more forgiving seat and helps to keep the platter's own resonance from reaching the groove. Felt has a familiar vice, too. It can cling to a statically charged record and rise with it, so lift the disc slowly and keep a hand near the mat.
 
-![Reddish-brown wood beneath a polished platter with black mat and red ring; the tonearm sits at right, under a clear acrylic cover, and four black feet support the plinth.](../../assets/photos/fade-amari-acoustics-lp-10mk-2.webp)
+![Reddish-brown wood beneath a polished platter with black mat and red ring; the tonearm sits at right, under a clear acrylic cover, and four black feet support the plinth.](../../assets/photos/melt-amari-acoustics-lp-10mk-2.webp)
 
 *Reddish-brown wood beneath a polished platter with black mat and red ring; the tonearm sits at right, under a clear acrylic cover, and four black feet support the plinth. Photo: destiny-audio.com.*
 
@@ -61,6 +63,10 @@ Placement matters as well. A magnetic support behaves like a spring, and springs
 ## Two Voltages, Two Duties
 
 The most persuasive piece of thinking in the LP-10MK may be the one least likely to feature in a photograph. The manual describes two separate power inputs: AC12V for the motor and AC17V for the phono amplifier.
+
+![The LP-10MK from behind under its clear cover: the phono stage's RCA sockets, MC/MM switch and 17-volt inlet hang below the plinth, with the motor supply inlet apart from them](../../assets/photos/melt-amari-acoustics-lp-10mk-1.webp)
+
+*From behind: the phono stage with its own AC17V inlet on the left, the motor's separate inlet on the right. Photo: destiny-audio.com.*
 
 These are awkward neighbours. A motor turns current into rotation, and can put electrical noise back onto its supply as it does so. A moving-magnet phono stage handles a signal of only a few millivolts. It must amplify that signal greatly while applying RIAA equalisation, restoring the bass that was reduced and lowering the treble that was raised when the record was cut. The bass restoration is the vulnerable part, since mains hum sits squarely in the region being lifted.
 
@@ -84,10 +90,6 @@ Begin with zenith, the angle of the cartridge as seen from above. A pivoted arm 
 
 Those screws need restraint. The manual warns that over-tightening can damage the cartridge. Tighten them alternately, in small turns, and stop once the body no longer shifts.
 
-![A green-tipped cartridge and silver tonearm beside the black felt mat and brushed platter rim, with the LP10MK plate on the light wood plinth.](../../assets/photos/fade-amari-acoustics-lp-10mk-3.webp)
-
-*A green-tipped cartridge and silver tonearm beside the black felt mat and brushed platter rim, with the LP10MK plate on the light wood plinth. Photo: soundwe.co.nz.*
-
 Next comes tracking force, set with the sliding counterweight. The recommended figure for the standard AT-95E is 2.0 g. Too little, and the stylus may lose its grip when the groove becomes crowded: brass turns to gravel, and a soprano's loudest note splinters at the edges. Too much, and the cantilever's suspension is pushed away from its intended working position. An inexpensive stylus gauge will settle the matter in seconds. Check it at the height of the record surface, since a reading taken well above or below can mislead.
 
 Last is vertical tracking angle, or VTA, governed by an adjustable screw. Put a record of ordinary thickness on the mat you intend to use, lower the stylus, and view the arm from the side. Parallel to the record is the sensible starting point. Note that position, then move in small steps, returning to the same minute of the same record each time. If cymbals seem to detach themselves from the kit and hiss, or if the upper bass turns thick, try a change in height. After any significant move, check the tracking force again, because one setting can disturb the other.
@@ -98,7 +100,7 @@ The AT-95E is a sympathetic partner for this apprenticeship. It is a moving-magn
 
 ## Before You Buy
 
-This assessment rests on the retail listings and the manual, and a prudent buyer should put several questions to the seller. Neither rumble nor speed-stability figures have been published, so the benefit of the magnetic support remains a sound engineering intention awaiting proof. Ask, too, for the dimensions, the weight, the clearance needed to raise the cover, and whether the arm offers anti-skating adjustment. Since the photographs show lighter and reddish-brown wood and more than one tonearm finish, confirm exactly which version will be in the carton.
+This assessment rests on the retail listings and the manual, and a prudent buyer should put several questions to the seller. Neither rumble nor speed-stability figures have been published, so the benefit of the magnetic support remains a sound engineering intention awaiting proof. One exporter lists the deck at 435 by 330 by 170 mm and 10 kg, of which the platter is 2.6 kg, with a 9-inch arm of 239.3 mm effective length; speed is changed between 33 and 45 rpm by moving the belt on its pulley. Ask, too, about the clearance needed to raise the cover, and whether the arm offers anti-skating adjustment. Since the photographs show lighter and reddish-brown wood and more than one tonearm finish, confirm exactly which version will be in the carton.
 
 Those answers matter most to the buyer who chooses by specification, and that buyer should have them before paying. Someone else may be better placed to enjoy the LP-10MK now: a person with an ordinary integrated amplifier, a growing shelf of records, and enough curiosity to spend an evening moving a counterweight by fractions.
 

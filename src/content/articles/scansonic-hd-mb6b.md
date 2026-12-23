@@ -14,14 +14,15 @@ summary: "No 12-inch woofer would fit on the front of this loudspeaker. The baff
 date: "2026-08-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €10,000 / pair"
+priceUsd: 11000
+price: "£8,999 / pair, UK, Hi-Fi News; about €10,000 in Germany"
 type: "Floorstanding Speaker"
 pros: ["Coherent driver array", "Slim cabinet for its cone area"]
-cons: ["Bass can thicken near a wall", "Role of the inner woofers is unclear"]
+cons: ["Bass can thicken near a wall", "Measured well below its 90 dB rating, with 3-ohm dips"]
 pull: "There are six dynamic drivers, each a 5.25-inch (133 mm) unit with a carbon-fibre cone."
-sources: [{"label": "Audiogon: perhaps an arc gain matching problem", "url": "https://forum.audiogon.com/discussions/perhaps-an-arc-gain-matching-problem"}, {"label": "fairaudio.de: scansonic hd daenische lautsprecher mit raidho genen", "url": "https://www.fairaudio.de/news/scansonic-hd-daenische-lautsprecher-mit-raidho-genen/"}, {"label": "audiohum.com: floorstanding speakers", "url": "https://www.audiohum.com/gb/loudspeakers/floorstanding-speakers/scansonic-hd-mb6b#/19-colour-black"}, {"label": "av-connection.com", "url": "https://www.av-connection.com/?PNo=SCS-MB6B-WH"}, {"label": "soundquo.com: scansonic hd mb6b", "url": "https://www.soundquo.com/producto/scansonic-hd-mb6b/#quick-view"}, {"label": "moataudio.ee", "url": "https://moataudio.ee/en/108-mb-seeria#"}, {"label": "sydneyhifimonavale.com.au: scansonic hd", "url": "https://sydneyhifimonavale.com.au/collections/scansonic-hd?page=2"}]
-image: {"src": "../../assets/photos/fade-scansonic-hd-mb6b-1.webp", "alt": "Six drivers in a single column on each cabinet: the MB6B pair in black, standing on silver feet, presents its arithmetic in plain view.", "fit": "cover", "tone": "graphite", "credit": "audiohum.com"}
-thumb: {"src": "../../assets/photos/fade-scansonic-hd-mb6b-1.webp", "alt": "Six drivers in a single column on each cabinet: the MB6B pair in black, standing on silver feet, presents its arithmetic in plain view.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: perhaps an arc gain matching problem", "url": "https://forum.audiogon.com/discussions/perhaps-an-arc-gain-matching-problem"}, {"label": "fairaudio.de: scansonic hd daenische lautsprecher mit raidho genen", "url": "https://www.fairaudio.de/news/scansonic-hd-daenische-lautsprecher-mit-raidho-genen/"}, {"label": "audiohum.com: floorstanding speakers", "url": "https://www.audiohum.com/gb/loudspeakers/floorstanding-speakers/scansonic-hd-mb6b"}, {"label": "av-connection.com", "url": "https://www.av-connection.com/?PNo=SCS-MB6B-WH"}, {"label": "soundquo.com: scansonic hd mb6b", "url": "https://www.soundquo.com/producto/scansonic-hd-mb6b/"}, {"label": "moataudio.ee", "url": "https://moataudio.ee/en/108-mb-seeria"}, {"label": "Hi-Fi News: Scansonic MB6 B review", "url": "https://www.hifinews.com/content/scansonic-mb6-b-loudspeaker"}, {"label": "Hi-Fi News: Scansonic MB6 B lab report", "url": "https://www.hifinews.com/node/131649"}]
+image: {"src": "../../assets/photos/cut-scansonic-hd-mb6b-1.webp", "alt": "Six drivers in a single column on each cabinet: the MB6B pair in black, standing on silver feet, presents its arithmetic in plain view.", "fit": "contain", "tone": "studio", "credit": "audiohum.com"}
+thumb: {"src": "../../assets/photos/cut-scansonic-hd-mb6b-1.webp", "alt": "Six drivers in a single column on each cabinet: the MB6B pair in black, standing on silver feet, presents its arithmetic in plain view.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -31,7 +32,7 @@ The question underneath is older than this loudspeaker. Can several small driver
 
 ## The Arithmetic of Area
 
-Begin with the numbers. There are six dynamic drivers, each a 5.25-inch (133 mm) unit with a carbon-fibre cone. Treat each, generously, as a circle of its full nominal diameter and you arrive at roughly 139 square centimetres apiece, or about 833 for all six. A nominal 12-inch circle comes to about 730. Real pistons are smaller than their frames, so the exercise indicates proportion and nothing finer. Still, on that basis the six clear the bar.
+Begin with the numbers. There are six dynamic drivers, each a 5.25-inch (133 mm) unit with a carbon-fibre cone. Treat each, generously, as a circle of its full nominal diameter and you arrive at roughly 139 square centimetres apiece, or about 833 for all six. A nominal 12-inch circle comes to about 730. Real pistons are smaller than their frames, so the exercise indicates proportion and nothing finer. Still, on that basis the six clear the bar. *Hi-Fi News* gives the working cones as just under 11.5 cm across, which makes about 620 square centimetres for the six, and a real 12-inch cone, measured the same way, comes to a little over 500.
 
 Four of them do not. The MB6B's complement is two midrange drivers and four woofers, and four circles of 133 mm sum to some 556 square centimetres, about three quarters of the 12-inch figure. The claim therefore leans on how far down the inner pair continue to contribute. With crossover points at 250 Hz and 2600 Hz, and drivers that take on progressively lower frequencies the further they sit from the centre, there is room for interpretation. A sceptic notes the gap and files it. Area alone would not settle the matter in any case, because output in the bottom octave depends on how far a cone can travel as much as on how wide it is.
 
@@ -77,7 +78,7 @@ The rounded edges address a different fault. Sharp corners re-radiate sound a fr
 
 ## What the Amplifier Sees
 
-The electrical figures are accommodating, with a qualification. Sensitivity is specified at 90 dB, and the recommendation is for high-quality amplification of more than 50 watts. The manufacturer gives impedance as greater than 4 ohms, while one dealer lists 4 ohms nominal. Prudence suggests an amplifier at ease with a 4-ohm load, and valve users should try the appropriate output tap. Bi-wiring and bi-amping are not among the listed options, so plan on one good amplifier rather than two. A break-in period of roughly 100 hours has been suggested, which is a reason to postpone verdicts on a new pair.
+The electrical figures are accommodating on paper. Sensitivity is specified at 90 dB, and the recommendation is for high-quality amplification of more than 50 watts. The manufacturer gives impedance as greater than 4 ohms, while one dealer lists 4 ohms nominal. The *Hi-Fi News* laboratory was less generous than either: it measured 84.1 dB at 1 kHz, or 86.3 dB averaged across the band, with impedance falling to about 3 ohms at 25 Hz and again at 89 Hz, and advised a heavyweight solid-state amplifier. Fifty watts is therefore a bare beginning. Prudence suggests an amplifier at ease with a load below 4 ohms, and valve users should try the appropriate output tap. Bi-wiring and bi-amping are not among the listed options, so plan on one good amplifier rather than two. A break-in period of roughly 100 hours has been suggested, which is a reason to postpone verdicts on a new pair.
 
 The most instructive evidence on partnering comes from one owner, and it should be weighed as the testimony of one system in one room. He drove the MB6B with an Audio Research LS-16 GNSC preamplifier and VT-130SE power amplifier, having replaced a pair of Monitor Audio Gold 300s, and found that CD and reel-to-reel sounded much better through the new speakers.
 

@@ -14,15 +14,15 @@ summary: "Begin with the floor, because this loudspeaker breathes through it. Th
 date: "2026-08-13"
 updated: "2026-12-23"
 readMinutes: 10
-price: "about $10,000 / pair"
-priceUsd: 10000
+price: "$15,700 / pair, US, Zu Audio, 2026; about $10,000 at launch"
+priceUsd: 15700
 type: "Floorstanding Speaker"
 pros: ["Direct connection to the full-range driver", "Smoother than earlier versions, one reviewer says"]
 cons: ["Forward on bright recordings for some", "Needs space and careful floor height"]
 pull: "A reviewer replied that the new driver and enclosure had solved it, with smoother results."
-sources: [{"label": "zuaudio.com", "url": "https://www.zuaudio.com/loudspeakers/p/druid-6"}, {"label": "zuaudio.com: denver rmaf 2018 report", "url": "https://www.zuaudio.com/theblog/2018/10/11/denver-rmaf-2018-report"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/LAAS_2017/part3b.htm"}, {"label": "6moons", "url": "https://www.6moons.com/audioreviews2/zu3/5.html"}, {"label": "6moons", "url": "http://www.6moons.com/audioreviews2/zu3/2.html"}, {"label": "What's Best Forum: sean casey shows new zu audio druid mk vi in california", "url": "https://www.whatsbestforum.com/threads/sean-casey-shows-new-zu-audio-druid-mk-vi-in-california.26050/"}, {"label": "What's Best Forum: sean casey shows new zu audio druid mk vi in california", "url": "https://www.whatsbestforum.com/threads/sean-casey-shows-new-zu-audio-druid-mk-vi-in-california.26050/page-3"}, {"label": "What's Best Forum: sean casey shows new zu audio druid mk vi in california", "url": "https://www.whatsbestforum.com/threads/sean-casey-shows-new-zu-audio-druid-mk-vi-in-california.26050/page-2"}, {"label": "stereo.ru: zu audio druid mk vi", "url": "https://stereo.ru/news/zu-audio-druid-mk-vi"}, {"label": "sztereomagazin.hu", "url": "https://www.sztereomagazin.hu/tag/hangsugarzo/page/14/"}]
-image: {"src": "../../assets/photos/fade-zu-audio-druid-mk-vi-1.webp", "alt": "Two cream high-gloss Druid Mk.VI floorstanders, each with a large black cone above a small metal-trimmed tweeter", "fit": "cover", "tone": "graphite", "credit": "6moons.com"}
-thumb: {"src": "../../assets/photos/fade-zu-audio-druid-mk-vi-1.webp", "alt": "Two cream high-gloss Druid Mk.VI floorstanders, each with a large black cone above a small metal-trimmed tweeter", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "zuaudio.com", "url": "https://www.zuaudio.com/loudspeakers/p/druid-6"}, {"label": "zuaudio.com: denver rmaf 2018 report", "url": "https://www.zuaudio.com/theblog/2018/10/11/denver-rmaf-2018-report"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/LAAS_2017/part3b.htm"}, {"label": "6moons", "url": "https://www.6moons.com/audioreviews2/zu3/5.html"}, {"label": "6moons", "url": "http://www.6moons.com/audioreviews2/zu3/2.html"}, {"label": "What's Best Forum: sean casey shows new zu audio druid mk vi in california", "url": "https://www.whatsbestforum.com/threads/sean-casey-shows-new-zu-audio-druid-mk-vi-in-california.26050/"}, {"label": "stereo.ru: zu audio druid mk vi", "url": "https://stereo.ru/news/zu-audio-druid-mk-vi"}, {"label": "sztereomagazin.hu", "url": "https://www.sztereomagazin.hu/tag/hangsugarzo/page/14/"}]
+image: {"src": "../../assets/photos/fade-zu-audio-druid-mk-vi-1.webp", "alt": "Druid Mk.VI floorstanders in cream high gloss at a private demonstration, each with a large black cone above a small metal-trimmed tweeter", "fit": "cover", "tone": "graphite", "credit": "6moons.com"}
+thumb: {"src": "../../assets/photos/fade-zu-audio-druid-mk-vi-1.webp", "alt": "Druid Mk.VI floorstanders in cream high gloss at a private demonstration, each with a large black cone above a small metal-trimmed tweeter", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -52,11 +52,11 @@ The enclosure is a wood-cored, fibre-reinforced composite of birch, maple, carbo
 
 <!-- cut -->
 
-![Dark grey matte Druid Mk.VI cabinets on aluminium plinths, showing the front, rear terminal plate, side profile and a close view of the two drivers](../../assets/photos/fade-zu-audio-druid-mk-vi-3.webp)
+![Dark grey matte Druid Mk.VI cabinets on aluminium plinths, showing the front, rear terminal plate, side profile and a close view of the two drivers](../../assets/photos/melt-zu-audio-druid-mk-vi-3.webp)
 
 *Dark grey matte Druid Mk.VI cabinets on aluminium plinths, showing the front, rear terminal plate, side profile and a close view of the two drivers. Photo: 6moons.com.*
 
-Leaving the widebander unfiltered also preserves its efficiency, since no correction has to be paid for in lost output. The official sensitivity is 101 dB for one watt at one metre. A comparison in 6moons, however, cited about 96 dB, and those five decibels are worth pausing over, because they represent roughly a threefold difference in the power needed for the same loudness. Anyone planning on a very small amplifier should budget for the lower number. Power handling is given as 200 watts, and the internal wiring is Zu's Event Mk.II.
+Leaving the widebander unfiltered also preserves its efficiency, since no correction has to be paid for in lost output. The official sensitivity is 101 dB for one watt at one metre, into a nominal 16 ohms. A comparison in 6moons, however, cited about 96 dB, and those five decibels are worth pausing over, because they represent roughly a threefold difference in the power needed for the same loudness. Anyone planning on a very small amplifier should budget for the lower number. Power handling is given as 200 watts, and the internal wiring is Zu's Event Mk.II.
 
 The same decision has a cost. One reviewer observed that the big cone beams progressively as it climbs into the low treble, and that small deviations in amplitude survive because nothing has been applied to smooth them. In practice the upper range narrows as it rises, so toe-in and seating position alter the tonal balance. A listener on the axis of the cone and a companion at the end of the sofa may hear two different trumpets, one with its bite intact and one with the bell turned away.
 
@@ -74,9 +74,9 @@ Roughness was another complaint about earlier models, raised by one long-term ow
 
 One professional review complicates the story. It found the Mk.VI heavier above 4 kHz, with less sheen and less of the fizz that rides on overtones, and held that a subwoofer was needed at the far end to equal that lower-treble weight. This is a different thing from simple brightness. A violin voiced this way would show more wood and less rosin; a ride cymbal would sound thicker, its stick more evident than its wash. Some will hear that as substance, and others will miss the air.
 
-A commentator writing as GK likened the Mk.V to a Mustang and the Mk.VI to a Shelby GT500. It is a neat comparison, and an even-handed one, since plenty of sensible people prefer to drive the Mustang.
+One commentator likened the Mk.V to a Mustang and the Mk.VI to a Shelby GT500. It is a neat comparison, and an even-handed one, since plenty of sensible people prefer to drive the Mustang.
 
-They would also save money. Cited prices for a new pair include $9,999, $10,000 and $10,500. A used-market listing gives $12,500 as an average, and a second-hand pair in upgraded trim carried an original list price of $15,700, so trim level needs checking before any two figures are compared. The surcharge over the Mk.V was a recurring sore point: one reviewer thought the price a drawback for many, and 6moons noted that current Mk.V owners might decline to pay the difference. Those who bought the older speaker for its mellowness have a second reason to stay put.
+They would also save money. The Mk.VI arrived at about $10,000 a pair, with $9,999 and $10,500 also cited, and Zu, which now calls it the Druid 6, asks $15,700 for a matched pair. The surcharge over the Mk.V was a recurring sore point: one reviewer thought the price a drawback for many, and 6moons noted that current Mk.V owners might decline to pay the difference. Those who bought the older speaker for its mellowness have a second reason to stay put.
 
 ![A pair of white Druid Mk.VI loudspeakers with silver-rimmed tweeters, flanking a white amplifier at centre stage](../../assets/photos/fade-zu-audio-druid-mk-vi-2.webp)
 

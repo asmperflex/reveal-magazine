@@ -9,19 +9,20 @@ next: "house"
 tier: "ultra"
 category: "amplification"
 product: "Kondo Ongaku"
-dek: "Eighteen watts of single-ended silver, and a legend that owners still compare unit by unit."
+dek: "Rated at 27 watts and measured by one owner at 18: single-ended silver, and a legend that owners still compare unit by unit."
 summary: "Four metres from a pair of 89dB loudspeakers, an owner of the first Ongaku could still hear the amplifier. He did not mean the music."
 date: "2026-08-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €140,000 / Germany"
+priceUsd: 150000
+price: "€129,000 / Spain, dealer list with VAT, 2026"
 type: "Integrated Amplifier"
 pros: ["Rich reward with very efficient speakers", "Its own owners compare it at length"]
 cons: ["Modest power ceiling", "Some call it overpriced"]
 pull: "One owner's rule is that the higher the loudspeaker's efficiency, the more of the amplifier's advantages one hears."
-sources: [{"label": "Stereophile: audio note uk tomei kensei power amplifier two audio notes", "url": "https://www.stereophile.com/content/audio-note-uk-tomei-kensei-power-amplifier-two-audio-notes"}, {"label": "Enjoy the Music: sound practices", "url": "https://enjoythemusic.com/magazine/sound_practices/2/ongaku.htm"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=5002"}, {"label": "What's Best Forum: kondo audio note ongaku japan", "url": "https://www.whatsbestforum.com/threads/kondo-audio-note-ongaku-japan.40796/#post-1051449"}, {"label": "Audiogon: tube audio note japan kondo ongaku demo 2014 08 29 amplifiers 10010 new york ny", "url": "https://www.audiogon.com/listings/tube-audio-note-japan-kondo-ongaku-demo-2014-08-29-amplifiers-10010-new-york-ny"}, {"label": "diyAudio: audionote japan kondo ongaku can i clone to diy", "url": "https://www.diyaudio.com/community/threads/audionote-japan-kondo-ongaku-can-i-clone-to-diy.97893/page-4"}, {"label": "Steve Hoffman Music Forums: strictly for fans of audio note uk all things audio note uk part three", "url": "https://forums.stevehoffman.tv/threads/strictly-for-fans-of-audio-note-uk-all-things-audio-note-uk-part-three.1202627/"}, {"label": "ongakuaudio.com: ve chung toi", "url": "https://ongakuaudio.com/ve-chung-toi/"}, {"label": "stereo.vn: vietnam high end show 2026 ongaku audio ra mat odeon audio cung he thong kondo", "url": "https://stereo.vn/tin-tuc/su-kien/vietnam-high-end-show-2026-ongaku-audio-ra-mat-odeon-audio-cung-he-thong-kondo-dau-bang-12648.html?amp=1"}]
-image: {"src": "../../assets/photos/fade-kondo-ongaku-1.webp", "alt": "The Ongaku's silver fascia and knobs, with exposed glass valves, black transformer covers and copper chassis", "fit": "cover", "tone": "graphite", "credit": "audiohum.com"}
-thumb: {"src": "../../assets/photos/fade-kondo-ongaku-1.webp", "alt": "The Ongaku's silver fascia and knobs, with exposed glass valves, black transformer covers and copper chassis", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: audio note uk tomei kensei power amplifier two audio notes", "url": "https://www.stereophile.com/content/audio-note-uk-tomei-kensei-power-amplifier-two-audio-notes"}, {"label": "Enjoy the Music: sound practices", "url": "https://enjoythemusic.com/magazine/sound_practices/2/ongaku.htm"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=5002"}, {"label": "What's Best Forum: kondo audio note ongaku japan", "url": "https://www.whatsbestforum.com/threads/kondo-audio-note-ongaku-japan.40796/#post-1051449"}, {"label": "Audiogon: tube audio note japan kondo ongaku demo 2014 08 29 amplifiers 10010 new york ny", "url": "https://www.audiogon.com/listings/tube-audio-note-japan-kondo-ongaku-demo-2014-08-29-amplifiers-10010-new-york-ny"}, {"label": "diyAudio: audionote japan kondo ongaku can i clone to diy", "url": "https://www.diyaudio.com/community/threads/audionote-japan-kondo-ongaku-can-i-clone-to-diy.97893/page-4"}, {"label": "Steve Hoffman Music Forums: strictly for fans of audio note uk all things audio note uk part three", "url": "https://forums.stevehoffman.tv/threads/strictly-for-fans-of-audio-note-uk-all-things-audio-note-uk-part-three.1202627/"}, {"label": "Audiohum (Spain): Kondo Ongaku, price and specifications", "url": "https://www.audiohum.com/gb/hi-fi/amplifiers/integrated-amplifiers/kondo-audio-note-ongaku"}]
+image: {"src": "../../assets/photos/cut-kondo-ongaku-1.webp", "alt": "The Ongaku's silver fascia and knobs, with exposed glass valves, black transformer covers and copper chassis", "fit": "contain", "tone": "studio", "credit": "audiohum.com"}
+thumb: {"src": "../../assets/photos/cut-kondo-ongaku-1.webp", "alt": "The Ongaku's silver fascia and knobs, with exposed glass valves, black transformer covers and copper chassis", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -53,7 +54,7 @@ The output transformers are hand-wound in pure silver, in multiple layers and co
 
 The dealer sheet states a response of 8Hz to 21kHz, +0 and −3dB, measured at one watt. The lower limit is generous for a single-ended design, though one watt says little about how the bass holds up near full output. The upper limit is modest beside many transistor amplifiers. The same sheet gives input impedance as 100 kilohms and noise as less than 1mV.
 
-Power has its own department. There are two power transformers, one main and one for filaments and rectifiers, which with the two output transformers makes four. High voltage is rectified by a full-wave bridge of four 5AR4 valves, listed also as GZ34, with their sections paralleled. The amplifier draws 330 watts.
+Power has its own department. There are two power transformers, one main and one for filaments and rectifiers, which with the two output transformers makes four. High voltage is rectified by a full-wave bridge of four 5AR4 valves, listed also as GZ34, with their sections paralleled. Power draw is given as 270 watts by one dealer and 330 by another.
 
 It measures 284mm wide, 240mm high and 550mm deep, protrusions excluded. The side panels are pure copper, the under-chassis and fascia aluminium. Left and right channels are laid out as twin monaural circuits to limit interference between them. The deep, narrow case reads like a specimen drawer arranged in pairs.
 
@@ -83,6 +84,6 @@ Age and provenance bring practical cautions. A twenty-year-old unit needed its v
 
 Within Kondo's own range the Ongaku has rivals. When five listeners compared it with the Kagura at one owner's home, three preferred the Kagura and two the Ongaku, which was described as more transparent but with less body. The more powerful Gakuon strikes one owner as inferior, too full in the midbass and somewhat rolled off. The newer 212 monoblocks, with multiple interstage transformers, have been called "way better" and much more powerful. A Kondo preamp and power amplifier are also said to sound better, at roughly three times the cost. Outside the family, the EAR V12's 60 watts per channel permits a far wider choice of loudspeakers.
 
-The Ongaku's own price needs a strong stomach. Stereophile called the original shockingly expensive. One owner says prices have since risen roughly tenfold, current German pricing is cited at around €140,000, and some forum members call it overpriced. The Heritage is expected to cost about 15 per cent more. It is described as 15 per cent larger, with a redesigned output transformer and a different preamp tube, and those who heard the Vienna preview found it more transparent than the current model.
+The Ongaku's own price needs a strong stomach. Stereophile called the original shockingly expensive. One owner says prices have since risen roughly tenfold, a Spanish dealer lists it at €129,000 with tax, German pricing is cited at around €140,000, and some forum members call it overpriced. The Heritage is expected to cost about 15 per cent more. It is described as 15 per cent larger, with a redesigned output transformer and a different preamp tube, and those who heard the Vienna preview found it more transparent than the current model.
 
 For that money, Kondo governed the metal, the insulation, the windings and the path between them. He could not govern the chair. Someone still has to decide how far it stands from the loudspeakers, and whether a faint noise at the end of an adagio is a fault or a price. The answer may change with the hour, or with the record. The last stage of this circuit is a room, and it was never on the schematic.
