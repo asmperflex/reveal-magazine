@@ -14,14 +14,15 @@ summary: "Silver has a reputation to live down. Mention it to a certain kind of 
 date: "2026-06-28"
 updated: "2026-12-23"
 readMinutes: 10
-price: "£1,700 / SE MkII"
+price: "£1,700 / SE MkII, UK dealer, 2026"
+priceUsd: 2250
 type: "Interconnect Cable"
 pros: ["Warm and smooth", "Free of glare"]
 cons: ["Smaller, more distant stage in one comparison", "Wind instruments slightly dull"]
 pull: "He found the Ecosse warmer and smoother."
-sources: [{"label": "ecossecables.co.uk: ecosse legend", "url": "http://ecossecables.co.uk/images/pdf/ecosse-legend.pdf"}, {"label": "ecossecables.co.uk: ecosse us2 ultima", "url": "https://www.ecossecables.co.uk/images/pdf/ecosse-us2-ultima.pdf"}, {"label": "parmentersound.com: ecosse legend interconnect cable", "url": "https://www.parmentersound.com/ecosse-legend-interconnect-cable"}, {"label": "analogueseduction.net: ecosse the legend mkii se interconnects", "url": "https://www.analogueseduction.net/ecosse-reference/ecosse-the-legend-mkii-se-interconnects.html"}]
-image: {"src": "../../assets/photos/fade-ecosse-the-legend-1.webp", "alt": "A later version of The Legend: black-jacketed RCA leads with dark metal plugs and red rings, resting on wood beside a blue box with a silver label.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-ecosse-the-legend-1.webp", "alt": "A later version of The Legend: black-jacketed RCA leads with dark metal plugs and red rings, resting on wood beside a blue box with a silver label.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Ecosse: The Legend (PDF)", "url": "http://ecossecables.co.uk/images/pdf/ecosse-legend.pdf"}, {"label": "Ecosse: US2 Ultima (PDF)", "url": "https://www.ecossecables.co.uk/images/pdf/ecosse-us2-ultima.pdf"}, {"label": "Stone Audio: The Legend SE MkII", "url": "https://www.stoneaudio.co.uk/products/ecosse-the-legend-se-mkii"}, {"label": "Parmenter Sound: Ecosse Legend", "url": "https://www.parmentersound.com/ecosse-legend-interconnect-cable"}, {"label": "Analogue Seduction: The Legend MkII SE", "url": "https://www.analogueseduction.net/ecosse-reference/ecosse-the-legend-mkii-se-interconnects.html"}]
+image: {"src": "../../assets/photos/fade-ecosse-the-legend-coil.webp", "alt": "A coiled pair of black Ecosse Legend interconnects with dark RCA plugs lying on the maker's blue box", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
+thumb: {"src": "../../assets/photos/fade-ecosse-the-legend-coil.webp", "alt": "A coiled pair of black Ecosse Legend interconnects with dark RCA plugs lying on the maker's blue box", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -57,7 +58,7 @@ Cut through the MkII's 11.5mm diameter, in imagination at least, and nearly ever
 
 The plugs reveal a sensible piece of pragmatism. The conductor is silver, but the contacts and pins are copper beneath a silver plating. "Silver interconnect" therefore describes the long run between the plugs, not every point the signal touches, and Ecosse is open about it.
 
-As an argument the build hangs together. Each part answers a named disturbance, and nothing in the list is presented as adding a tonal character. On paper, then, this ought to be a cable without a flavour. Whether the disturbances it fights are large enough to hear over the 0.8m or 1m lengths offered is a question that only listening can settle, and the listeners have been rather consistent.
+As an argument the build hangs together. Each part answers a named disturbance, and nothing in the list is presented as adding a tonal character. On paper, then, this ought to be a cable without a flavour. Whether the disturbances it fights are large enough to hear over the 0.5m, 0.8m or 1m lengths offered is a question that only listening can settle, and the listeners have been rather consistent.
 
 <!-- cut -->
 
@@ -66,23 +67,14 @@ As an argument the build hangs together. Each part answers a named disturbance, 
 These are individual reports, made in different rooms with different equipment. They are best read as descriptions of what happened there, not as verdicts on what must happen elsewhere. Set beside the maker's intentions, they make an instructive pattern.
 
 | What was reported | Aim it bears on | How it sits with that aim |
-
 |---|---|---|
-
 | Smooth, warm and non-fatiguing; useful for tuning a system with a pronounced digital character | Purity | Welcomed |
-
 | Particularly strong on orchestral strings and concertos, with impressive blending of sections | Freedom from smearing | Welcomed |
-
 | Too gentle and lacking force with a CD player and EAR valve amplifier | Speed | Prompted a search for something else |
-
 | Restrained high-frequency extension; ample bass that does not reach deep | Brilliance | Falls short |
-
 | Polite and unhurried; symphonic climaxes lack explosive force | Speed | Falls short |
-
 | Wind instruments somewhat dull, lacking brilliance | Brilliance | Runs contrary |
-
 | Analytical resolution slightly lacking, according to a former owner | Clarity | Falls short |
-
 | A "flavour" cable with average density and a smaller, more distant soundstage than the Acapella Lamusika | Clarity | Runs contrary |
 
 Ecosse aimed for speed, clarity and brilliance. Its customers came back with warm, smooth, gentle and polite.
@@ -109,9 +101,9 @@ The same owner's word "flavour" cuts deepest of all. It places the character in 
 
 There is substantial praise to set against this. Hi-Fi News gave the original its annual award and judged The Legend perversely good value against high-end interconnects costing twice as much. An official Chinese-language introduction goes further, claiming its advantages become apparent against rivals costing over ¥10,000, though that is the seller's voice and should be weighed as such. None of this contradicts the owners. A reviewer may prefer a smooth cable, reward it, and mean by "agreeable" exactly what another listener means by "polite".
 
-![A later version of The Legend: a pair of black RCA leads with silver-coloured plugs, lying on wood beside a blue box.](../../assets/photos/fade-ecosse-the-legend-2.webp)
+![Dark metal RCA plugs in front of a blue box whose silver label reads The Legend SE MKII Monocrystal Interconnect](../../assets/photos/fade-ecosse-the-legend-plugs.webp)
 
-*A later version of The Legend: a pair of black RCA leads with silver-coloured plugs, lying on wood beside a blue box. Photo: audiog.com.*
+*One easy check: the label on the end of the box names the version, here the SE MkII. Photo: audiog.com.*
 
 ## The other cable
 
@@ -121,7 +113,7 @@ It is also a phrase worth reading slowly. It does not promise that the pair is q
 
 So the partner should be treated as an experiment and not a remedy. If The Legend already sounds too gentle in your system, buying more cable to correct it is an expensive guess. Borrow both, try the interconnect with and without its companion, and take along music that exposes the reported weaknesses as well as the strengths: a string concerto, certainly, but also a wind serenade and something with a proper orchestral climax.
 
-One practical check comes before any of this. Forum members have been confused over whether the units on sale were SE or SE MkII. The MkII is identified by its Teflon dielectric and Vibrakill jacket, both of which lie beneath the outer sheath, where a glance will not find them. Ask the seller to confirm the version in writing. The distinction matters for reputation too, since the Editor's Choice award belongs to the original and not to its successor. Stoneaudio lists the SE MkII at £1,700 including VAT, a sum that entitles the buyer to a precise answer.
+One practical check comes before any of this. Forum members have been confused over whether the units on sale were SE or SE MkII. The MkII is identified by its Teflon dielectric and Vibrakill jacket, both of which lie beneath the outer sheath, where a glance will not find them. Ask the seller to confirm the version in writing. The distinction matters for reputation too, since the Editor's Choice award belongs to the original and not to its successor. Stone Audio lists the SE MkII at £1,700 including VAT, a sum that entitles the buyer to a precise answer.
 
 ## Whose gentleness?
 

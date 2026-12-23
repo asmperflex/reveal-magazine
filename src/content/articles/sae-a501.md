@@ -14,15 +14,15 @@ summary: "Two hundred and fifty watts per channel, and what came out was a whisp
 date: "2026-06-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,050 / when new"
+price: "$1,050 / US, when new; DM 2,980 / Germany"
 priceUsd: 1050
 type: "Power Amplifier"
 pros: ["Compared well with dearer amplifiers, one owner says", "No fan to disturb the room"]
 cons: ["Age calls for a technician", "Fuses and inputs can puzzle new owners"]
 pull: "The input puzzle leads naturally to the matter of partners."
-sources: [{"label": "Audiogon: brands that died", "url": "https://forum.audiogon.com/discussions/brands-that-died"}, {"label": "AudioKarma: infinity kappa 9 with sae power and thorens 126 tt", "url": "https://audiokarma.org/forums/threads/infinity-kappa-9-with-sae-power-and-thorens-126-tt.248950/#post-2998960"}, {"label": "AudioKarma", "url": "https://audiokarma.org/forums/tags/sae/"}, {"label": "polkaudio.com", "url": "https://forum.polkaudio.com/discussion/comment/1460391/#Comment_1460391"}, {"label": "melius.club: sae scientific audio electronics storia del marchio e sue elettroniche iconiche", "url": "https://melius.club/topic/7217-sae-scientific-audio-electronics-storia-del-marchio-e-sue-elettroniche-iconiche/page/3/"}]
-image: {"src": "../../assets/photos/fade-sae-a501-1.webp", "alt": "Rear view of a model from the wider SAE range, not the A501.", "fit": "cover", "tone": "graphite", "credit": "scientificaudioelectronics.com"}
-thumb: {"src": "../../assets/photos/fade-sae-a501-1.webp", "alt": "Rear view of a model from the wider SAE range, not the A501.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hifi-Wiki: SAE A501", "url": "https://hifi-wiki.com/index.php/SAE_A501"}, {"label": "SkyFi Audio: SAE A501 data and photographs", "url": "https://skyfiaudio.com/products/sae-a501-dual-high-resolution-vintage-power-amplifier-250w-x-2"}, {"label": "Audiogon: brands that died", "url": "https://forum.audiogon.com/discussions/brands-that-died"}, {"label": "AudioKarma: Kappa 9 with SAE power", "url": "https://audiokarma.org/forums/threads/infinity-kappa-9-with-sae-power-and-thorens-126-tt.248950/"}, {"label": "AudioKarma: SAE threads", "url": "https://audiokarma.org/forums/tags/sae/"}, {"label": "Polk Audio forum: SAE A501", "url": "https://forum.polkaudio.com/discussion/comment/1460391/"}, {"label": "Melius Club (Italy): history of SAE", "url": "https://melius.club/topic/7217-sae-scientific-audio-electronics-storia-del-marchio-e-sue-elettroniche-iconiche/page/3/"}]
+image: {"src": "../../assets/photos/fade-sae-a501-front.webp", "alt": "The SAE A501 from the front: black panel, heavy angled handles, a power display fanned with thin red lines and two square switches", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
+thumb: {"src": "../../assets/photos/fade-sae-a501-front.webp", "alt": "The SAE A501 from the front: black panel, heavy angled handles, a power display fanned with thin red lines and two square switches", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -44,7 +44,11 @@ The rest of the series followed a related line of thought. The preamplifier and 
 
 The output rating explains the tension in the design. Two hundred and fifty watts per channel is a large figure for a product pitched at the home. SAE was proposing a powerful amplifier that had been asked to behave indoors.
 
-One forum contributor puts the new list price at US$1,050. That made the A501 a considered purchase, and the rack-mount face suggests a maker that saw no reason to disguise it as furniture. The black panel makes no overture to the décor. One may admire that. One may also notice that "home-friendly" here refers chiefly to the ears.
+![A close view of the A501 power level display, marked in decibels and in watts up to 250 for channels a and b](../../assets/photos/fade-sae-a501-meters.webp)
+
+*The power display counts to 250 watts, at 8 ohms, for each channel. Photo: skyfiaudio.com.*
+
+One forum contributor puts the new list price at US$1,050. That made the A501 a considered purchase, and the rack-mount face suggests a maker that saw no reason to disguise it as furniture. The black panel, with thick handles and a ladder of red lines running to the power display, makes no overture to the décor. One may admire that. One may also notice that "home-friendly" here refers chiefly to the ears.
 
 SAE itself occupied an odd position. One enthusiast calls the brand a sleeper, somewhat overlooked in the late 1970s and early 1980s. A former SAE dealer describes the equipment as a definite step up from the mainstream. Both remarks can be true. A product can sit above the common run and still fail to become a household name.
 
@@ -60,11 +64,15 @@ Another owner's difficulty was more abrupt: a blown fuse, and uncertainty over h
 
 The input puzzle leads naturally to the matter of partners. One enthusiast is emphatic that an SAE power amplifier requires a preamplifier with what he or she calls SAE synergy, and that finding the right match is critical. The word is vague, but the experience behind it is familiar. Change what sits in front of a power amplifier and the volume control may suddenly do all its work in the first few degrees of travel, or run out of travel altogether.
 
+![The A501 at an angle, with rack-mount holes in the front panel and a slotted, ventilated top](../../assets/photos/fade-sae-a501-three-quarter.webp)
+
+*Rack holes in front, open grille above: with no fan, the heat has to leave by itself. Photo: skyfiaudio.com.*
+
 The rule is less restrictive than it first sounds. The same argument for synergy comes attached to an ADCOM GFP-1A, which is no relation of SAE's. Its owner calls the pairing "Supper High End Sound Quality," spelling included, in a room measuring 13 x 22 x 9. That is a verdict on one preamplifier, one amplifier and one room. Still, it shows that a partner from outside the family can satisfy even a believer in the doctrine.
 
 Another system keeps the electronics in-house, with an SAE P101 preamplifier, a Thorens 126 MkII turntable as the source and Infinity Kappa 9 loudspeakers at the far end. A third uses a Cerwin Vega PR-1. Three owners, then, have put three different preamplifiers in front of this power amplifier.
 
-A buyer hoping to settle the matter on paper will be frustrated. We have found no input sensitivity for the A501, nor the load impedance at which its 250 watts were rated, so the prudent course is to try the intended preamplifier and loudspeakers with the actual amplifier before paying for it.
+On paper the explanation may be simple. A dealer's data give an input sensitivity of 2.24 volts for the full 250 watts into 8 ohms, which is a good deal to ask of a modest source or a passive control. The same data set the minimum load at 4 ohms and the damping factor at 60. The prudent course is still to try the intended preamplifier and loudspeakers with the actual amplifier before paying for it.
 
 This is where the domestic claim weakens most. A household appliance ought not to require local knowledge. The A501, on its owners' evidence, rewards it.
 

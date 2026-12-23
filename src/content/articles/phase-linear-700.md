@@ -14,15 +14,15 @@ summary: "Lift it. It comes up."
 date: "2026-06-27"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$749 / 1971"
+price: "$749 / US, 1971"
 priceUsd: 749
 type: "Power Amplifier"
 pros: ["Great power for its price and time", "Reworked examples are well liked"]
 cons: ["Failure can damage loudspeakers", "Cold and sharp, one critic says"]
 pull: "The order of priorities was clear enough."
-sources: [{"label": "The Absolute Sound: tas legacy phase linear 700 power amplifier", "url": "https://www.theabsolutesound.com/articles/tas-legacy-phase-linear-700-power-amplifier/"}, {"label": "AudioKarma: phase linear 700 and trepidation", "url": "https://audiokarma.org/forums/threads/phase-linear-700-and-trepidation.615328/page-2#post-8136082"}, {"label": "Audiogon: phase linear 700 400 series ii", "url": "https://forum.audiogon.com/discussions/phase-linear-700-400-series-ii"}, {"label": "diyAudio: phase linear 700 question", "url": "https://www.diyaudio.com/community/threads/phase-linear-700-question.142073/"}, {"label": "Audiogon: phase linear phase linear 700 power amplifier solid state", "url": "https://www.audiogon.com/listings/lisb6ifj-phase-linear-phase-linear-700-power-amplifier-solid-state"}, {"label": "EN.m.wikipedia.org: Phase linear", "url": "https://EN.m.wikipedia.org/wiki/Phase_linear"}, {"label": "vintagetechnologyarchive.com: phase linear", "url": "https://vintagetechnologyarchive.com/audio/phase-linear/700-b/"}]
-image: {"src": "../../assets/photos/fade-phase-linear-700-1.webp", "alt": "A later version of the Phase Linear 700, with a brushed silver front panel, two meters, power and display switches, and input sensitivity knobs.", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
-thumb: {"src": "../../assets/photos/fade-phase-linear-700-1.webp", "alt": "A later version of the Phase Linear 700, with a brushed silver front panel, two meters, power and display switches, and input sensitivity knobs.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: TAS Legacy, Phase Linear 700", "url": "https://www.theabsolutesound.com/articles/tas-legacy-phase-linear-700-power-amplifier/"}, {"label": "Audio, February 1972: Bob Carver's 700-watt amplifier design", "url": "https://gammaelectronics.xyz/audio_02-1972_amp.html"}, {"label": "Hifi-Wiki: Phase Linear Model 700", "url": "https://hifi-wiki.com/index.php/Phase_Linear_Model_700"}, {"label": "AudioKarma: Phase Linear 700 and trepidation", "url": "https://audiokarma.org/forums/threads/phase-linear-700-and-trepidation.615328/page-2"}, {"label": "Audiogon: Phase Linear 700 and 400 Series II", "url": "https://forum.audiogon.com/discussions/phase-linear-700-400-series-ii"}, {"label": "diyAudio: Phase Linear 700 question", "url": "https://www.diyaudio.com/community/threads/phase-linear-700-question.142073/"}, {"label": "Audiogon: Phase Linear 700 listing", "url": "https://www.audiogon.com/listings/lisb6ifj-phase-linear-phase-linear-700-power-amplifier-solid-state"}, {"label": "Wikipedia: Phase Linear", "url": "https://en.wikipedia.org/wiki/Phase_Linear"}, {"label": "Vintage Technology Archive: Phase Linear 700B", "url": "https://vintagetechnologyarchive.com/audio/phase-linear/700-b/"}]
+image: {"src": "../../assets/photos/fade-phase-linear-700-front.webp", "alt": "An early Phase Linear 700: brushed aluminium front with two lit VU meters and two level knobs gathered toward the right", "fit": "cover", "tone": "graphite", "credit": "audiogon.com listing"}
+thumb: {"src": "../../assets/photos/fade-phase-linear-700-front.webp", "alt": "An early Phase Linear 700: brushed aluminium front with two lit VU meters and two level knobs gathered toward the right", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -75,6 +75,10 @@ The amplifier also likes to have the last word. Both the 700 and 700B can send a
 ## What It Asks of You Now
 
 The name on the front covers more than one amplifier. The 700B and the Series II brought more output devices and larger heat sinks, which answers some of the early complaints directly, and later Series II production changed to a fully complementary output stage. The service limit for DC offset tightened to less than +10 mV for the Series II. Late Series I and Series II units also gained dual-primary transformers, where earlier ones were configured for the country they were shipped to, something to check carefully on an imported example.
+
+![The front of the later Model 700 Series Two, with sloping dark display windows either side of a brushed centre panel](../../assets/photos/fade-phase-linear-700-series-two.webp)
+
+*The later Series Two, with more output devices and a tidier face. Photo: skyfiaudio.com.*
 
 The 700B's advertising claimed at least 350 watts RMS per channel into 8 ohms, a response from 1 Hz to 20 kHz at rated output, no more than 0.25 percent total harmonic distortion, and hum and noise better than 100 dB below 350 watts. Those are the maker's figures for the revised model. They should not be pinned retrospectively on the original, still less on a fifty-year-old specimen that has not been on a bench.
 

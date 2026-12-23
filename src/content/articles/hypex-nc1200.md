@@ -9,30 +9,32 @@ next: "feature"
 tier: "high"
 category: "amplification"
 product: "Hypex NC1200"
-dek: "A Dutch amplifier module sold only on condition that the finished product be expensive."
-summary: "NCORE used to be rationed. The builder at a kitchen table could have the NC400."
+dek: "A Dutch amplifier module once sold only on condition that the finished product be expensive."
+summary: "NCORE used to be rationed: the NC1200 went only to makers who agreed to charge a high price. A finished monoblock now starts at €1,190, and the question is what the casework adds."
 date: "2026-07-04"
 updated: "2026-12-23"
 readMinutes: 9
+price: "From €1,190 / one finished monoblock, before VAT, Apollon, 2026"
+priceUsd: 1400
 type: "Power Amplifier Module"
 pros: ["A strong basis for a neutral amplifier", "Tone can be tuned around it"]
 cons: ["Never better than the case and supply it gets", "Listeners do not agree about its character"]
 pull: "Someone hoping for a rounder, warmer tone can experiment with the preamplifier or, where one is fitted, the op-amp socket."
-sources: [{"label": "hypex.nl: amplifier families", "url": "https://www.hypex.nl/products/amplifier-families/ncore-family/nc1200-oem"}, {"label": "hypex.nl: amplifier families", "url": "https://www.hypex.nl/products/amplifier-families/ncore-family/#content-after-target-019c7138615371e3b81b7b3dd475bf15"}, {"label": "hypex.nl: smps family", "url": "https://www.hypex.nl/products/smps-family/smps1200a700"}, {"label": "Hi-Fi News: mbl noble line n11n15 preamp monoblock power amps jrgen reis", "url": "https://www.hifinews.com/content/mbl-noble-line-n11n15-preamp-monoblock-power-amps-j%C3%BCrgen-reis"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/nord2/2/"}, {"label": "High Fidelity (Poland): trinnov audio na ise 2016", "url": "https://highfidelity.pl/news/trinnov-audio-na-ise-2016/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/hypex-nc1200-quality-of-the-implementations.7918/page-15"}, {"label": "Audiogon: class d amplification", "url": "https://forum.audiogon.com/discussions/class-d-amplification/by_member?username=kofibaffour"}, {"label": "AudioKarma: acousticimagery atsah review class d hypex ncore nc1200", "url": "https://audiokarma.org/forums/threads/acousticimagery-atsah-review-class-d-hypex-ncore-nc1200.524893/#post-6843076"}, {"label": "Naim Audio Community: system pics 2025", "url": "https://community.naimaudio.com/t/system-pics-2025/38348/4191"}, {"label": "apollonaudio.com: apollon nc1200 slm monoblock amplifier", "url": "https://apollonaudio.com/product/apollon-nc1200-slm-monoblock-amplifier/"}, {"label": "StereoNET: hypex ncore nc1200", "url": "https://radar.stereonet.com/listing/193159-hypex-ncore-nc1200"}]
-image: {"src": "../../assets/photos/fade-hypex-nc1200-1.webp", "alt": "The board at the centre of the argument: green laminate, black and silver electrolytics, red film capacitors and a yellow-wound transformer on a metal base plate", "fit": "cover", "tone": "graphite", "credit": "Hypex"}
-thumb: {"src": "../../assets/photos/fade-hypex-nc1200-1.webp", "alt": "The board at the centre of the argument: green laminate, black and silver electrolytics, red film capacitors and a yellow-wound transformer on a metal base plate", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hypex: NC1200 datasheet (PDF)", "url": "https://www.hypex.nl/media/70/b3/e3/1646058647/NC1200_datasheet_R10.pdf"}, {"label": "Hypex: NC1200 OEM", "url": "https://www.hypex.nl/products/amplifier-families/ncore-family/nc1200-oem"}, {"label": "Hypex: SMPS1200A700 supply", "url": "https://www.hypex.nl/products/smps-family/smps1200a700"}, {"label": "6moons: Nord amplifiers", "url": "https://6moons.com/audioreview_articles/nord2/2/"}, {"label": "Audio Science Review: NC1200 implementations", "url": "https://www.audiosciencereview.com/forum/index.php?threads/hypex-nc1200-quality-of-the-implementations.7918/page-15"}, {"label": "AudioKarma: Acoustic Imagery ATSAH review", "url": "https://audiokarma.org/forums/threads/acousticimagery-atsah-review-class-d-hypex-ncore-nc1200.524893/"}, {"label": "Audiogon: class D amplification", "url": "https://forum.audiogon.com/discussions/class-d-amplification"}, {"label": "Naim Audio Community: system pictures 2025", "url": "https://community.naimaudio.com/t/system-pics-2025/38348/4191"}, {"label": "Apollon Audio: NC1200 SLM monoblock", "url": "https://apollonaudio.com/product/apollon-nc1200-slm-monoblock-amplifier/"}]
+image: {"src": "../../assets/photos/cut-hypex-nc1200-front.webp", "alt": "The NC1200 board on its base plate: green laminate with the NCORE logo, black electrolytic capacitors, red film capacitors and a yellow-wound inductor", "fit": "contain", "tone": "studio", "credit": "Hypex"}
+thumb: {"src": "../../assets/photos/cut-hypex-nc1200-front.webp", "alt": "The NC1200 board on its base plate: green laminate with the NCORE logo, black electrolytic capacitors, red film capacitors and a yellow-wound inductor", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 NCORE used to be rationed. The builder at a kitchen table could have the NC400. He could not have the NC1200. That board went to selected manufacturers, and it came with terms. One account puts the minimum price at £6,500, with some amplifiers costing upwards of £10,000. Another describes a requirement that monoblocks sell for at least $9,000. The accounts differ in currency and detail, but they agree that there was a floor.
 
-The policy later changed, and a wider circle of manufacturers gained access at lower price points, so that a circuit board once obliged to live in an expensive house began to turn up in far plainer ones. Its designer, Bruno Putzeys, went on to Purifi and the Eigentakt circuit, which has been described as a step up in both measured and sonic performance. The NC1200 remained what it had been: a single-channel amplifier module built around a control loop designed to care very little about what is connected to it. Buyers were left with a question that the price floor had made easy to postpone. Once the board is common property, what exactly does the casework add?
+The policy later changed, and a wider circle of manufacturers gained access at lower price points, so that a circuit board once obliged to live in an expensive house began to turn up in far plainer ones. Apollon's finished monoblock starts at €1,190 before tax in 2026. Its designer, Bruno Putzeys, went on to Purifi and the Eigentakt circuit, which has been described as a step up in both measured and sonic performance. The NC1200 remained what it had been: a single-channel amplifier module built around a control loop designed to care very little about what is connected to it. Buyers were left with a question that the price floor had made easy to postpone. Once the board is common property, what exactly does the casework add?
 
 ## Feedback Taken at the Terminals
 
 Start with where the circuit looks. The NC1200 is a Class D design using a non-hysteresis, fifth-order, self-oscillating control loop, and that loop takes its feedback at the loudspeaker output. A switching amplifier needs an output filter to keep its carrier away from the speaker, and a filter left outside the loop interacts with whatever impedance is hung on it. The treble then depends partly on the loudspeaker. By closing the loop after that point, NCORE asks the amplifier to correct what actually arrives at its output, filter included.
 
-The published figures describe the result in dry terms. Frequency response runs from DC to 50 kHz, +0/−3 dB, into all loads, with a power bandwidth of 20 Hz to 35 kHz. Output impedance is 2 milliohms at most below 1 kHz and 3 milliohms at most below 20 kHz. Against a nominal 8-ohm load, the lower-frequency figure implies a damping factor of at least 4,000 at the module's output, before cable and connectors take their share. Output noise is 20 microvolts. Distortion is given as 0.001% from 20 Hz to 20 kHz, but at 1 watt, which describes quiet listening better than it describes a loud climax.
+The published figures describe the result in dry terms. Frequency response runs from DC to 50 kHz, +0/−3 dB, into all loads, with a power bandwidth of 20 Hz to 35 kHz. Output impedance is 2 milliohms at most below 1 kHz and 3 milliohms at most below 20 kHz. Against a nominal 8-ohm load, the lower-frequency figure implies a damping factor of at least 4,000 at the module's output, before cable and connectors take their share. Output noise is 20 microvolts with the standard input buffer and 7 without it. Distortion is given as 0.001% at 1 watt, and 0.004% from 20 Hz to 20 kHz into 4 ohms at anything below half the rated power. The ratings themselves are taken at 1%.
 
 For the climax, look at the current. The module is rated at 400 watts into 8 ohms, 700 into 4 and 1,200 into 2. Bridged, the figures are 1,400 watts into 8 ohms and 2,400 into 4. One forum post gives slightly lower numbers with the SMPS1200 supply, at 350 watts into 8 ohms and 650 into 4, with the 2-ohm figure unchanged. Another cites a little under 1,100 watts into 2 ohms at 1% distortion and calls that plenty for most loudspeakers. A stray figure of 620 watts into 8 ohms has also circulated in these discussions. It belongs to an ICEpower module and should be left there.
 
@@ -46,9 +48,9 @@ The same reasoning runs through comparisons with ICEpower-based amplifiers from 
 
 The NC1200 has a differential input, which helps reject noise picked up on the way from the preamplifier, and an op-amp input stage. This is where it parts company with its DIY relative. The NC400 has a discrete input; the more powerful NC1200 does not. Hypex was reported to contend that the NC1200 nevertheless sounds and performs better. One forum member turned the question around and wondered whether the NC400's discrete stage really sounds worse, given that it measures better. Neither position settles the matter, and both are worth remembering whenever "discrete" is offered as a synonym for "superior."
 
-![A closer reading of the board: a black toroid-style inductor, a red trimmer and white connectors above the metal base plate](../../assets/photos/fade-hypex-nc1200-2.webp)
+![The NC1200 from the other side, a block of tall electrolytic capacitors in the foreground and the large inductor behind](../../assets/photos/cut-hypex-nc1200-back.webp)
 
-*A closer reading of the board: a black toroid-style inductor, a red trimmer and white connectors above the metal base plate. Photo: Hypex.*
+*The storage end of the board: tall capacitors in ranks, the output inductor behind. Photo: Hypex.*
 
 It is at the input that commercial amplifiers built on this module begin to differ in earnest. Merrill Audio's Veritas and the Acoustic Imagery ATSAH, both early arrivals, used the stock buffer. Apollon offers custom buffer boards carrying either the Sonic Imagery 990 PRO or the Sparkos Labs SS2590 op-amp, fed by Sparkos regulators, with a DIP8 socket that lets an owner exchange one op-amp for another. Its listed gain is 28 dB. VTV sells NC1200 monoblocks with the stock stage or a Weiss discrete alternative. Mola Mola, at a far higher price, puts a proprietary discrete input stage ahead of the same module.
 
@@ -62,9 +64,9 @@ The casework adds, then, an input stage, a supply, a thermal path, connectors an
 
 Class D has a reputation for running cool, and the module's idle figures seem to support it: 15 watts typical, 17 at most. Under the lid the story is warmer. The NC1200 and its switch-mode supplies are repeatedly described as running hot, and many commercial chassis, VTV's and Apollon's among them, use the bottom of the case as the heatsink in place of finned heatsinks. One forum member measured around 65 °C at the case without hard use, and warned of internal temperatures beyond Hypex's recommendations. That is one report, not a survey, but it is reason enough to give these amplifiers open air above and below, and to ask a builder what temperature the module reaches inside the box.
 
-![Aluminium beneath, components above: the base plate that carries the board, with red film capacitors and a black inductor in view](../../assets/photos/fade-hypex-nc1200-3.webp)
+![The NC1200 seen past its white and black multi-pin connectors and two small upright cards](../../assets/photos/cut-hypex-nc1200-side.webp)
 
-*Aluminium beneath, components above: the base plate that carries the board, with red film capacitors and a black inductor in view. Photo: Hypex.*
+*Aluminium beneath, components above. The two small upright cards stand by the input. Photo: Hypex.*
 
 Another forum member observed that the NC1200 is not fundamentally more efficient than the NC500, and will get hotter because it delivers more current. A compact case therefore has real work to do. Apollon's NC1200 SLM measures 230 × 352 × 80 mm, or 104 mm tall with its feet, and weighs 7 kg. Those feet earn their 24 mm if they let air pass under a floor plate that doubles as a radiator.
 
@@ -82,9 +84,9 @@ Another listener came away impressed when setting the NC1200 against Coda S-100 
 
 Against its closest relatives, the choices are clearer. An Apollon representative, who has products to sell, states that the NC1200 offers a higher damping factor and much more power than Purifi's 1ET400A and controls larger loudspeakers better, while Purifi achieves slightly lower harmonic distortion. The Hypex NC2K is described as sonically close to the NC1200 with far more in reserve: 2,000 watts into 2 ohms, for those who can name a use for it. Among Class AB designs, the Parasound JC1+ has been measured at 1,200 watts into 2 ohms, the same figure as the NC1200's rating.
 
-![Stored charge in ranks: eight large black electrolytic capacitors beside a toroidal transformer, white multi-pin connectors and red film capacitors](../../assets/photos/fade-hypex-nc1200-4.webp)
+![The NC1200 from above, with fourteen or so round capacitors at one end, white power connectors and a taped inductor in the middle](../../assets/photos/cut-hypex-nc1200-top.webp)
 
-*Stored charge in ranks: eight large black electrolytic capacitors beside a toroidal transformer, white multi-pin connectors and red film capacitors. Photo: Hypex.*
+*From above: storage at one end, signal at the other, power connectors between. Photo: Hypex.*
 
 The natural customer has a loudspeaker that asks for current. In one discussion of the KEF Blade 1 Meta, with its 3.3-ohm minimum, in a large room, a forum member pointed to the ratings of Apollon's PNC 1200. The arithmetic is encouraging. A module specified down to 2 ohms is not at the edge of its ratings at 3.3, and its very low output impedance means the speaker's impedance curve should barely imprint itself on the frequency response. Whether the pairing pleases is for the room and the listener to decide.
 

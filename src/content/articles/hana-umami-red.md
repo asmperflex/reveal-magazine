@@ -14,15 +14,15 @@ summary: "One owner set the Hana Umami Red against a modified Denon DL-103 costi
 date: "2026-07-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,950"
+price: "$3,950 / US, maker's list, 2026"
 priceUsd: 3950
 type: "Phono Cartridge"
 pros: ["Warm, rich in the midrange and detailed", "Easy figures for a good phono stage"]
 cons: ["No revelation beside a modified DL-103", "One arm left it less commanding"]
 pull: "These are workable figures for a low-output moving coil, asking for a quiet, competent phono stage rather than a heroic one."
-sources: [{"label": "hanacartridges.com: hana umami red", "url": "https://www.hanacartridges.com/products/hana-umami-red"}, {"label": "The Absolute Sound: hana umami red phono cartridge", "url": "https://www.theabsolutesound.com/articles/hana-umami-red-phono-cartridge/"}, {"label": "Hi-Fi+: hana umami red moving coil cartridge", "url": "https://hifiplus.com/articles/hana-umami-red-moving-coil-cartridge/"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=254"}, {"label": "Audiogon: hana umami red review", "url": "https://forum.audiogon.com/discussions/hana-umami-red-review"}, {"label": "Steve Hoffman Music Forums: hana unami blue or red", "url": "https://forums.stevehoffman.tv/threads/hana-unami-blue-or-red.1235533/#navigation"}, {"label": "What's Best Forum: hana umami red", "url": "https://www.whatsbestforum.com/threads/hana-umami-red.40553/#post-1064029"}, {"label": "Audiogon: hana umami red mc bnib cartridges", "url": "https://www.audiogon.com/listings/lisbja2h-hana-umami-red-mc-bnib-cartridges"}, {"label": "mister-hifi.nl: pickup elementen", "url": "https://mister-hifi.nl/en/product/platenspelers/pickup-elementen/hana-umami-red/"}, {"label": "rapalloav.co.nz: hana umami red moving coil cartridge", "url": "https://www.rapalloav.co.nz/product/hana-umami-red-moving-coil-cartridge/?pao_key=6d928d78356d5e5d4c164a1a048b2bb8&pao_edit=1"}]
-image: {"src": "../../assets/photos/fade-hana-umami-red-1.webp", "alt": "The Umami Red from the front: deep red gloss, the logo in gold, and the stylus just visible at the lower edge", "fit": "cover", "tone": "graphite", "credit": "Hana"}
-thumb: {"src": "../../assets/photos/fade-hana-umami-red-1.webp", "alt": "The Umami Red from the front: deep red gloss, the logo in gold, and the stylus just visible at the lower edge", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hana: Umami Red", "url": "https://www.hanacartridges.com/products/hana-umami-red"}, {"label": "The Absolute Sound: Hana Umami Red", "url": "https://www.theabsolutesound.com/articles/hana-umami-red-phono-cartridge/"}, {"label": "Hi-Fi+: Hana Umami Red", "url": "https://hifiplus.com/articles/hana-umami-red-moving-coil-cartridge/"}, {"label": "Mono and Stereo: Hana Umami Red", "url": "https://www.monoandstereo.com/?p=254"}, {"label": "Audiogon: Hana Umami Red owners' thread", "url": "https://forum.audiogon.com/discussions/hana-umami-red-review"}, {"label": "Steve Hoffman Music Forums: Umami Blue or Red", "url": "https://forums.stevehoffman.tv/threads/hana-unami-blue-or-red.1235533/"}, {"label": "What's Best Forum: Hana Umami Red", "url": "https://www.whatsbestforum.com/threads/hana-umami-red.40553/"}, {"label": "Mister Hifi: Hana Umami Red specifications", "url": "https://mister-hifi.nl/en/product/platenspelers/pickup-elementen/hana-umami-red/"}]
+image: {"src": "../../assets/photos/cut-hana-umami-red-side.webp", "alt": "The Umami Red from the side: deep red lacquer over the sculpted body, the Hana name in gold, gold pins at the back", "fit": "contain", "tone": "studio", "credit": "Hana"}
+thumb: {"src": "../../assets/photos/cut-hana-umami-red-side.webp", "alt": "The Umami Red from the side: deep red lacquer over the sculpted body, the Hana name in gold, gold pins at the back", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -38,15 +38,15 @@ Masao Okada-san, the designer, set out to apply that idea of synergy to a cartri
 
 The body makes the clearest case for engineering. Hana calls it the Auricle, because its form takes after the outer ear, and machines it from A7075 Duralumin, an aluminium alloy used here to hold an open-air generator rigidly while damping resonance. A generator that reads minute movements needs a stable reference: if the structure around it moves too, that motion becomes, in some measure, part of the signal. The shell's job is therefore plain, even if its success cannot be read from its shape.
 
-The ebony inlay on the front fascia and the Urushi lacquer are harder to classify. The finish is built in layers: a black undercoat, a coat carrying red-pigmented silver powder, the logo in gold powder, and polished lacquer. It is certainly decoration, and handsome decoration. Wood and lacquer may also have some small influence on how the body rings, but I would not pretend that the colour has a sound.
+The ebony inlay on the front fascia and the Urushi lacquer are harder to classify. The finish is built in layers: a black undercoat, a coat carrying red-pigmented silver powder, the logo in gold powder, and polished lacquer. It is certainly decoration, and handsome decoration. Wood and lacquer may also have some small influence on how the body rings, but nobody should pretend that the colour has a sound.
 
 Inside, the choices are more legible. A samarium-cobalt magnet supplies the field for a square-plate permalloy armature, wound by hand with high-purity copper wire 30 microns thick. The result is an output of 0.4mV from a coil of 6 ohms, with the channels balanced to within 0.5dB at 1kHz. These are workable figures for a low-output moving coil, asking for a quiet, competent phono stage rather than a heroic one. The front yoke, rear yoke, pole piece and 24-karat gold-plated terminal pins also undergo a cryogenic treatment that Hana terms cold annealing. It belongs to the recipe, though no listener can taste it separately.
 
 So is synergy engineering or metaphor? Perhaps it is a description of method. Excel Sound makes all the major parts in-house and assembles them by hand, and a designer with magnet, armature, coil and housing under one roof can attend to their interaction in a perfectly literal sense. Whether the interaction tastes good is a judgement that belongs to the person listening.
 
-![Metallic red and gold lettering against a floral backdrop, with the wood panel along the side and the cantilever exposed at the front](../../assets/photos/fade-hana-umami-red-2.webp)
+![The Umami Red at three-quarter angle, metallic red with an ebony front and the cantilever exposed](../../assets/photos/cut-hana-umami-red-corner.webp)
 
-*Metallic red and gold lettering against a floral backdrop, with the wood panel along the side and the cantilever exposed at the front. Photo: Hana.*
+*Red-pigmented silver powder under lacquer, with the ebony panel at the front. Photo: Hana.*
 
 <!-- cut -->
 
@@ -64,9 +64,9 @@ Other comparisons lean in the Hana's favour. Set against the Zyx Ultimate Airy, 
 
 Those impressions of speed are at least consistent with a stiff cantilever and a rigidly held generator. The relaxed tonal balance that others describe is a reminder that stiffness in one component does not dictate the character of the whole.
 
-![Gold kanji on the black top panel, with the red body and gold-toned cantilever assembly below](../../assets/photos/fade-hana-umami-red-3.webp)
+![The Umami Red from the front, a gold kanji on its black panel and the generator open below](../../assets/photos/fade-hana-umami-red-under.webp)
 
-*Gold kanji on the black top panel, with the red body and gold-toned cantilever assembly below. Photo: Hana.*
+*The gold character on the fascia is Hana, a flower. The generator hangs open beneath it. Photo: Hana.*
 
 ## The Patience It Asks
 
@@ -83,10 +83,6 @@ Arms can be less accommodating. On a VPI HW-40 with its gimballed arm, installat
 The SME V, for its part, was found less visceral and less commanding than either the Graham or the Basis Vector IV. That should not be read as a sentence upon SME. An owner running an SME 309 on a Nottingham Spacedeck, with a Hagerman Trumpet MC stage, a Cayin A300B integrated amplifier and Omega loudspeakers, described the combination as highly musical.
 
 The happier pairings elsewhere are varied enough to resist a formula. A Basis Audio 2800 Signature with Vector 4 arm and all-valve amplification gave satisfying warmth, midrange and detail. A Kuzma 4PT9 on an Acoustic Signature Hurricane Neo proved a quiet match, and a Bergmann Galder feeding a system with TAD CE1 loudspeakers brought out the cartridge's speed and rhythm. With a Technics SL-1200G and a custom Löfgren A template, one owner achieved 35dB of channel separation and 0.1 per cent distortion on test records, against a factory separation figure of 30dB at 1kHz. That is one sample in one setup, and a good argument for taking pains.
-
-![Gold pins at the rear, gold lettering on the flank and a fine stylus beneath the metallic red finish](../../assets/photos/fade-hana-umami-red-4.webp)
-
-*Gold pins at the rear, gold lettering on the flank and a fine stylus beneath the metallic red finish. Photo: Hana.*
 
 ## Who Should Leave It Alone
 

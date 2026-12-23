@@ -10,18 +10,19 @@ tier: "high"
 category: "loudspeakers"
 product: "Gradient Revolution"
 dek: "A Finnish loudspeaker designed for ordinary rooms, with a bill for the amplifier."
-summary: "Wanted, for a permanent position in a domestic setting: one power amplifier, preferably solid-state, able to deliver more than 100 watts per channel, with a firm hand at the bottom of the range and an output impedance low enough that it does not alter its opinion of the music whenever the load alters its opinion of the amplifier. Candidates should know that owners return repeatedly to that three-figure wattage."
+summary: "A Finnish floorstander, $3,999 a pair in 1995, that cares little about the walls behind it and a great deal about the amplifier in front."
 date: "2026-07-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€4,200 / R-5"
+price: "$3,999 / pair, US, Stereophile, 1995; R-5 edition €4,200"
+priceUsd: 3999
 type: "Floorstanding Speaker"
 pros: ["Tolerant of the room", "Dipole bass excites it less"]
 cons: ["Low sensitivity needs power", "Can seem distant at first"]
 pull: "Below 200Hz, two 300mm long-throw woofers work on an open baffle."
-sources: [{"label": "gradient.fi", "url": "https://gradient.fi/en/index.php?controller=attachment&id_attachment=28?controller=attachment&id_attachment=28"}, {"label": "gradient.fi", "url": "https://gradient.fi/fi/index.php?controller=attachment&id_attachment=58"}, {"label": "Stereophile: gradient revolution loudspeaker john atkinson march 1997", "url": "https://www.stereophile.com/content/gradient-revolution-loudspeaker-john-atkinson-march-1997?qt-related_posts=0#qt-related_posts"}, {"label": "The Absolute Sound: gradient revolution active loudspeaker", "url": "https://test.theabsolutesound.com/articles/gradient-revolution-active-loudspeaker/"}, {"label": "6moons: revolution 3", "url": "http://6moons.com/audioreviews/gradient/revolution_3.html"}, {"label": "Audiogon: anyone own the gradient revolution s", "url": "https://forum.audiogon.com/discussions/anyone-own-the-gradient-revolution-s?sort_order=desc"}, {"label": "What's Best Forum: arc with gradient revolution", "url": "https://www.whatsbestforum.com/threads/arc-with-gradient-revolution.32571/"}, {"label": "Audiogon: full range gradient revolution 2016 06 19 speakers 90024 los angeles ca", "url": "https://www.audiogon.com/listings/full-range-gradient-revolution-2016-06-19-speakers-90024-los-angeles-ca"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/revolution-gradient-revolutions.10331/page-2#post-310567"}, {"label": "hxosplus.gr: gradient r 5 revolution", "url": "https://hxosplus.gr/hxos/gradient-r-5-revolution/"}, {"label": "hifihuone.fi: GRADIENT REVOLUTION brochure", "url": "http://www.hifihuone.fi/wp-content/uploads/2015/04/GRADIENT-REVOLUTION-brochure.pdf"}]
-image: {"src": "../../assets/photos/fade-gradient-revolution-1.webp", "alt": "The spherical-head form associated with the later R-5 edition: white head units with black mesh domes above black cylindrical bass cabinets, on fine spiked feet", "fit": "cover", "tone": "graphite", "credit": "Gradient"}
-thumb: {"src": "../../assets/photos/fade-gradient-revolution-1.webp", "alt": "The spherical-head form associated with the later R-5 edition: white head units with black mesh domes above black cylindrical bass cabinets, on fine spiked feet", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Gradient Revolution, follow-up (1997)", "url": "https://www.stereophile.com/content/gradient-revolution-loudspeaker-john-atkinson-march-1997"}, {"label": "Stereophile: Gradient Revolution specifications", "url": "https://www.stereophile.com/content/gradient-revolution-loudspeaker-specifications"}, {"label": "The Absolute Sound: Gradient Revolution Active", "url": "https://www.theabsolutesound.com/articles/gradient-revolution-active-loudspeaker/"}, {"label": "6moons: Gradient Revolution", "url": "https://6moons.com/audioreviews/gradient/revolution.html"}, {"label": "Audiogon: Gradient Revolution owners", "url": "https://forum.audiogon.com/discussions/anyone-own-the-gradient-revolution-s"}, {"label": "What's Best Forum: ARC with Gradient Revolution", "url": "https://www.whatsbestforum.com/threads/arc-with-gradient-revolution.32571/"}, {"label": "Audio Science Review: Gradient Revolution", "url": "https://www.audiosciencereview.com/forum/index.php?threads/revolution-gradient-revolutions.10331/page-2"}, {"label": "Hxos Plus (Greece): Gradient R-5", "url": "https://hxosplus.gr/hxos/gradient-r-5-revolution/"}, {"label": "Gradient: Revolution brochure (PDF)", "url": "http://www.hifihuone.fi/wp-content/uploads/2015/04/GRADIENT-REVOLUTION-brochure.pdf"}]
+image: {"src": "../../assets/photos/cut-gradient-revolution-original.webp", "alt": "The original Gradient Revolution: a tall black cloth-covered loudspeaker with a tapered top section and the Gradient name at the foot", "fit": "contain", "tone": "studio", "credit": "exclusiveaudio.gr"}
+thumb: {"src": "../../assets/photos/cut-gradient-revolution-original.webp", "alt": "The original Gradient Revolution: a tall black cloth-covered loudspeaker with a tapered top section and the Gradient name at the foot", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -31,7 +32,7 @@ In fairness, it does offer something in return. It cares remarkably little about
 
 ## A Speaker That Declines to Argue with the Wall
 
-The Revolution appeared in 1993 and collected serious attention from *Stereophile* and *The Absolute Sound* over the following years. Salmi wanted a loudspeaker as independent of its acoustic surroundings as he could make it. His method was to take two ideas usually sold separately and bolt them together: the bass behaviour of a large panel, and the compact point source of a small monitor for everything above it.
+The Revolution appeared in 1993, cost $3,999 a pair in the United States in 1995 and $4,995 when 6moons reviewed it some years later, and collected serious attention from *Stereophile* and *The Absolute Sound* over the following years. Salmi wanted a loudspeaker as independent of its acoustic surroundings as he could make it. His method was to take two ideas usually sold separately and bolt them together: the bass behaviour of a large panel, and the compact point source of a small monitor for everything above it.
 
 Below 200Hz, two 300mm long-throw woofers work on an open baffle. With no box to contain the rear wave, they radiate as a dipole, in a figure of eight, with front and back in opposite phase and relatively little output to the sides. A dipole puts less energy into the room than an omnidirectional source and excites fewer of its resonant modes. The hoped-for consequence is a bass line whose notes stop when the player stops them, without the one-note overhang that a rectangular room is so eager to contribute.
 
@@ -47,7 +48,7 @@ One owner's view is that only the Quad 63 and its descendants exercise a similar
 
 ## Eighty-Seven, or Thereabouts
 
-The official brochure gives sensitivity as 87dB for 2.83V at one metre. *Stereophile* measured 81.7dB, B-weighted. Dick Olsher estimated 82dB per watt. A Greek listing for the later R-5 states 88dB, which shows an admirable refusal to be discouraged.
+The official brochure gives sensitivity as 87dB for 2.83V at one metre, and the figure printed in *Stereophile* was 86dB. *Stereophile* measured 81.7dB, B-weighted. Dick Olsher estimated 82dB per watt. A Greek listing for the later R-5 states 88dB, which shows an admirable refusal to be discouraged.
 
 The gap between 87 and 81.7 is 5.3dB. In amplifier terms that is a factor of nearly three and a half, so the 50 watts at the bottom of the brochure's recommended range might find itself doing the work of about 15. The brochure's upper figure, 250 watts, begins to look like the more candid end. John Atkinson judged the Revolution about as sensitive as his BBC LS3/5A, a miniature that nobody has ever accused of being easy to drive loud. At an unchanged volume setting it was also significantly quieter than B&W's Silver Signature and the Epos ES 12.
 
@@ -57,9 +58,9 @@ The story has a mitigating chapter. Salmi attributed the dip in the original rev
 
 On frequency response the bench was kinder. The brochure claims 50Hz to 20kHz within 2dB, and 6dB down at 30Hz. *Stereophile*'s in-room measurement held within ±1.3dB from 32Hz to 10kHz, with the 6dB-down point at 17Hz. A room lends its own support at the bottom, so the two sets of figures may not be strictly like for like. Still, brochures are seldom found to have been modest, and one should allow this one its moment.
 
-![The tall, dark-cabinet form, with its angled upper section and the Gradient name set low on the front](../../assets/photos/fade-gradient-revolution-2.webp)
+![A pair of Gradient R-5 loudspeakers with white spherical heads on black cylindrical bass cabinets](../../assets/photos/cut-gradient-revolution-r5.webp)
 
-*The tall, dark-cabinet form, with its angled upper section and the Gradient name set low on the front. Photo: exclusiveaudio.gr.*
+*The later R-5: the same idea in a sphere and a cylinder. Photo: Gradient.*
 
 ## The Dissenters
 

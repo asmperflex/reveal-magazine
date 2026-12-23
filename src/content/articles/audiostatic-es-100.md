@@ -20,9 +20,9 @@ type: "Electrostatic Floorstanding Speaker"
 pros: ["A true rival to Quad and MartinLogan in its day", "Very little current needed over most of its range"]
 cons: ["Lean, with a narrow seat", "Some hear a plastic-like treble"]
 pull: "Its natural rivals were the Quad electrostatics and MartinLogan's panels."
-sources: [{"label": "Stereophile: audiostatic es 100 loudspeaker measurements", "url": "https://stereophile.com/content/audiostatic-es-100-loudspeaker-measurements"}, {"label": "Stereophile: audiostatic es 100 loudspeaker specifications", "url": "https://stereophile.com/content/audiostatic-es-100-loudspeaker-specifications"}, {"label": "Stereophile: audiostatic es 100 loudspeaker page 3", "url": "https://stereophile.com/content/audiostatic-es-100-loudspeaker-page-3"}, {"label": "diyAudio: help audiostatic es 100", "url": "https://www.diyaudio.com/community/threads/help-audiostatic-es-100.130554/"}, {"label": "Audiogon: audiostatic es 100 2 and sw 100 bass panels 2 planars", "url": "https://www.audiogon.com/listings/lisbd40g-audiostatic-es-100-2-and-sw-100-bass-panels-2-planars"}, {"label": "Hifisentralen (Norway): martin logan", "url": "https://www.hifisentralen.no/forumet/threads/martin-logan.5538/page-3"}, {"label": "AudioKarma: should i buy audio static es100 electrostatic speakers for 1500", "url": "https://audiokarma.org/forums/threads/should-i-buy-audio-static-es100-electrostatic-speakers-for-1500.699851/#post-9374719"}, {"label": "diskidee.be: haat of liefde", "url": "https://www.diskidee.be/2004/05/14/haat-of-liefde/4985/#comment-25027"}, {"label": "canuckaudiomart.com: made in holland audiostatic es100 electrostatic speakers amazing sound", "url": "https://www.canuckaudiomart.com/details/74147-made_in_holland_audiostatic_es100_electrostatic_speakers_amazing_sound/"}]
-image: {"src": "../../assets/photos/fade-audiostatic-es-100-1.webp", "alt": "A tall, narrow pair in black: vertical wire-like grilles crossed by silver bars, with speaker cables running to the base boxes", "fit": "cover", "tone": "graphite", "credit": "whoppah.com"}
-thumb: {"src": "../../assets/photos/fade-audiostatic-es-100-1.webp", "alt": "A tall, narrow pair in black: vertical wire-like grilles crossed by silver bars, with speaker cables running to the base boxes", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Audiostatic ES-100 review", "url": "https://stereophile.com/content/audiostatic-es-100-loudspeaker"}, {"label": "Stereophile: ES-100 measurements", "url": "https://stereophile.com/content/audiostatic-es-100-loudspeaker-measurements"}, {"label": "Stereophile: ES-100 specifications", "url": "https://stereophile.com/content/audiostatic-es-100-loudspeaker-specifications"}, {"label": "diyAudio: help with the ES-100", "url": "https://www.diyaudio.com/community/threads/help-audiostatic-es-100.130554/"}, {"label": "Audiogon: ES-100 with SW-100 bass panels", "url": "https://www.audiogon.com/listings/lisbd40g-audiostatic-es-100-2-and-sw-100-bass-panels-2-planars"}, {"label": "Hifisentralen (Norway): MartinLogan thread", "url": "https://www.hifisentralen.no/forumet/threads/martin-logan.5538/page-3"}, {"label": "AudioKarma: should I buy the ES-100", "url": "https://audiokarma.org/forums/threads/should-i-buy-audio-static-es100-electrostatic-speakers-for-1500.699851/"}, {"label": "Diskidee (Belgium): love or hate", "url": "https://www.diskidee.be/2004/05/14/haat-of-liefde/4985/"}, {"label": "Canuck Audio Mart: ES-100 listing", "url": "https://www.canuckaudiomart.com/details/74147-made_in_holland_audiostatic_es100_electrostatic_speakers_amazing_sound/"}]
+image: {"src": "../../assets/photos/fade-audiostatic-es-100-label.webp", "alt": "The rear label of an ES 100, reading full range electrostatic loudspeaker, with a high-voltage warning and two gold binding posts", "fit": "cover", "tone": "graphite", "credit": "classicaudio.fi"}
+thumb: {"src": "../../assets/photos/fade-audiostatic-es-100-label.webp", "alt": "The rear label of an ES 100, reading full range electrostatic loudspeaker, with a high-voltage warning and two gold binding posts", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -50,9 +50,9 @@ That matters when choosing an amplifier. By simple arithmetic, 90dB at one metre
 
 Output-transformerless valve amplifiers have an obvious appeal here, since they prefer high impedances. The Hi-Fi article proposed a Futterman or another OTL for the ES-100's tall, peaky curve, and one owner bought a white pair to use with a Croft Series 3R OTL. Another drove ES-100 and SW-100 panels, in a custom mount, with Virtual Image StereoBloc Twenty Forty monoblocks rated at 36 watts per channel. That is below the recommended range. It may satisfy a listener of moderate habits, but it is a thin allowance for orchestral climaxes in a large room.
 
-![The rear label reads "full range electrostatic loudspeaker" and carries a warning; two gold binding posts take the amplifier leads](../../assets/photos/fade-audiostatic-es-100-2.webp)
+![Two tall, narrow black ES-100 panels in a workshop, their fine vertical wires crossed by silver bars](../../assets/photos/fade-audiostatic-es-100-pair.webp)
 
-*The rear label reads "full range electrostatic loudspeaker" and carries a warning; two gold binding posts take the amplifier leads. Photo: classicaudio.fi.*
+*The pair entire: tall, narrow, and open at the back. Photo: whoppah.com.*
 
 <!-- cut -->
 
@@ -84,9 +84,9 @@ A conventional subwoofer is the other route. One owner ranked an ES100 DCI with 
 
 Rivals sharpen the question. The MartinLogan Aerius also sounded lean, but it sold for $1,000 less and was considered the ES-100's stiffest competition. MartinLogans in general have been credited with more "wholeness". In one discussion of used ES-100s, a contributor said he would rather spend $1,500 on a refurbished MartinLogan EM-ESL with a warranty, citing its very good bass. The Hi-Fi article took the opposite view, calling the ES-100 a "sleeper" that the audio press had missed and claiming it beat any MartinLogan or Sound Lab. The bottom two octaves make that difficult to accept whole.
 
-![Pale circuit board with the Audio Static logo, printed traces, soldered wiring and two brass binding posts, one marked red](../../assets/photos/fade-audiostatic-es-100-3.webp)
+![An open base with a pale circuit board marked Audio Static, red high-voltage leads and two binding posts](../../assets/photos/fade-audiostatic-es-100-board.webp)
 
-*Pale circuit board with the Audio Static logo, printed traces, soldered wiring and two brass binding posts, one marked red. Photo: diyaudio.com.*
+*Behind the panel: the input board, the transformers and the leads that carry the bias. Photo: diyaudio.com.*
 
 ## Before Money Changes Hands
 

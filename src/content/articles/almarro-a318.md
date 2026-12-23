@@ -14,13 +14,15 @@ summary: "The most revealing part of Almarro's A318 is a handover. A 6SL7 takes 
 date: "2026-07-01"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,850 / A318B, US, 2006; A318A $1,500 in 2004"
+priceUsd: 1850
 type: "Integrated Amplifier"
 pros: ["Better bass control than its type suggests", "Excellent with Zu Druids"]
 cons: ["Too soft for one listener", "Not enough for some Tannoys"]
 pull: "A professional review duly credited the feedback with better bass control and better dynamics on demanding loads."
-sources: [{"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/hifi2005/saturday/"}, {"label": "AudioKarma: 6c33c b dual triode", "url": "https://audiokarma.org/forums/threads/6c33c-b-dual-triode.38130/"}, {"label": "Audiogon: leben cs600 or almarro a318 for tannoy td12", "url": "https://forum.audiogon.com/discussions/leben-cs600-or-almarro-a318-for-tannoy-td12/post?highlight=audiomat%2Bopera&postid=792958#792958"}, {"label": "AudioKarma: obscure japanese domestic market equipment", "url": "https://audiokarma.org/forums/threads/obscure-japanese-domestic-market-equipment.656067/#post-8737584"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/discussions/6sn7-or-6sl7/by_member?username=enobenetto"}, {"label": "StereoNET: fs almarro a318 a set integrated amp", "url": "https://www.stereonet.com/forums/topic/370820-fs-almarro-a318-a-set-integrated-amp/#comment-4984711"}, {"label": "ag-forum.herokuapp.com: leben cs600 or almarro a318 for tannoy td12", "url": "https://ag-forum.herokuapp.com/discussions/leben-cs600-or-almarro-a318-for-tannoy-td12/by_member?username=mcmanus"}]
-image: {"src": "../../assets/photos/fade-almarro-a318-1.webp", "alt": "Two large output valves and two small ones on a black top plate, framed by light cherry with finger-jointed corners", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
-thumb: {"src": "../../assets/photos/fade-almarro-a318-1.webp", "alt": "Two large output valves and two small ones on a black top plate, framed by light cherry with finger-jointed corners", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Positive Feedback: Almarro A318B review", "url": "https://positive-feedback.com/Issue24/almarro_318B.htm"}, {"label": "6moons: Almarro 318B review", "url": "https://6moons.com/audioreviews/almarro5/318.html"}, {"label": "Enjoy the Music: Almarro A318A review", "url": "https://enjoythemusic.com/magazine/equipment/0204/almarroa318a.htm"}, {"label": "Enjoy the Music: show report 2005", "url": "https://www.enjoythemusic.com/hifi2005/saturday/"}, {"label": "AudioKarma: 6C33C-B valves", "url": "https://audiokarma.org/forums/threads/6c33c-b-dual-triode.38130/"}, {"label": "Audiogon: Leben CS600 or Almarro A318 for Tannoy", "url": "https://forum.audiogon.com/discussions/leben-cs600-or-almarro-a318-for-tannoy-td12"}, {"label": "AudioKarma: Japanese domestic equipment", "url": "https://audiokarma.org/forums/threads/obscure-japanese-domestic-market-equipment.656067/"}, {"label": "StereoNET: Almarro A318A listing", "url": "https://www.stereonet.com/forums/topic/370820-fs-almarro-a318-a-set-integrated-amp/"}]
+image: {"src": "../../assets/photos/fade-almarro-a318-front.webp", "alt": "The Almarro A318: two very large output valves and two small ones on a black top plate, framed in light wood with finger-jointed corners", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
+thumb: {"src": "../../assets/photos/fade-almarro-a318-front.webp", "alt": "The Almarro A318: two very large output valves and two small ones on a black top plate, framed in light wood with finger-jointed corners", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -50,7 +52,7 @@ The more useful question, then, is what Almarro did about the joint.
 
 The A318A leaves it exposed. With no negative feedback, the amplifier's behaviour is set by its valves, its transformers and the way they are loaded. Nothing compares the output with the input and corrects the difference. For a certain school this is the whole point of a single-ended triode, and the choice has an honest logic: what the circuit does, you hear.
 
-The A318B returns about 5 dB. This is a small dose. In broad terms, feedback of that order trades some gain for lower distortion and a lower output impedance, and the second of these matters greatly at the loudspeaker terminals. It helps an amplifier check the motion of a woofer once the note has ended, and it makes the frequency balance less dependent on the speaker's impedance curve. A professional review duly credited the feedback with better bass control and better dynamics on demanding loads.
+The A318B returns 5.4 dB, by the figure *6moons* published. This is a small dose, enough for a damping factor of about 8. In broad terms, feedback of that order trades some gain for lower distortion and a lower output impedance, and the second of these matters greatly at the loudspeaker terminals. It helps an amplifier check the motion of a woofer once the note has ended, and it makes the frequency balance less dependent on the speaker's impedance curve. A professional review duly credited the feedback with better bass control and better dynamics on demanding loads.
 
 Read as design, the 5 dB looks like a measured correction. It leaves the three-stage idea intact and tightens what was loose. It cannot make the 6SN7 a bigger valve, nor add a watt to the output stage. A modest amount of feedback can discipline a circuit within its limits; the limits stay roughly where they were.
 
@@ -62,7 +64,7 @@ Two loudspeaker pairings show the circuit in friendlier company. An owner of the
 
 ## Eighteen Watts, Budgeted
 
-Almarro, a Japanese maker, was active in the mid-2000s and aimed the A318 at buyers watching their spending. The amplifier collected Enjoy the Music's "Budget Beater" award, and one forum member has described it, alongside the A205, as probably the company's most recognisable product. At 18 kg it is a solid object without being an ordeal to place.
+Almarro, a Japanese maker, was active in the mid-2000s and aimed the A318 at buyers watching their spending. The amplifier collected Enjoy the Music's "Budget Beater" award, and one forum member has described it, alongside the A205, as probably the company's most recognisable product. The zero-feedback A318A cost $1,500 in 2004 and the A318B $1,850 in 2006. The first is listed at 15 kg and the second at 43 lb, or 19.5 kg: solid objects, without being an ordeal to place.
 
 The brief was to offer single-ended triode tone at a modest price, with enough power and current to widen the choice of loudspeakers, and to do so quietly, with refinement in place of overt colour. The last clause deserves attention. A low-powered triode amplifier can easily be voiced to advertise itself, with a swollen midband and a soft glow that flatters for an evening and tires by the end of the month. The intention here was more reserved.
 
@@ -78,9 +80,9 @@ One member, however, reported that even the Leben lacked the power for the Tanno
 
 ## What the Owner Adjusts
 
-![A black rotary switch with chrome shaft on a light wood panel, with wiring, tagged solder terminals and blue capacitors in the open chassis](../../assets/photos/fade-almarro-a318-2.webp)
+![A black rotary switch with a chrome shaft lying on the amplifier's wooden front, with wiring and blue capacitors in the open chassis behind](../../assets/photos/fade-almarro-a318-switch.webp)
 
-*A black rotary switch with chrome shaft on a light wood panel, with wiring, tagged solder terminals and blue capacitors in the open chassis. Photo: diyaudio.com.*
+*The switch out of its hole and the chassis open: an A318 on somebody's bench. Photo: diyaudio.com.*
 
 A made object should be judged partly by what it asks of its user. The A318 asks for involvement. Bias is user-adjustable, and the accounts of living with that adjustment do not agree.
 

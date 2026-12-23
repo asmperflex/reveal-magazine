@@ -14,15 +14,15 @@ summary: "It sounded, one listener said, as though the loudspeaker had \"put on 
 date: "2026-06-26"
 updated: "2026-12-23"
 readMinutes: 8
-price: "about $90,000 / pair"
-priceUsd: 90000
+price: "$211,800 / pair, US, Audioholics, 2026; about $85,000 in 2015"
+priceUsd: 211800
 type: "Floorstanding Speaker"
 pros: ["Articulate bass and deep soundstage", "Directivity controlled to low frequencies"]
 cons: ["Boomy in some demonstrations", "Large, costly and full of electronics"]
 pull: "The difference is one of reach: the Beolab 90 extends its controlled directivity lower in frequency."
-sources: [{"label": "What's Best Forum", "url": "https://www.whatsbestforum.com/threads/b-o-beolab-90.18641/page-2"}, {"label": "diyAudio: beolab 90 variable directivity speakers", "url": "https://www.diyaudio.com/community/threads/beolab-90-variable-directivity-speakers.298482/page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/kals-beolab-review-is-out.1057/page-6#post-28475"}, {"label": "Hifisentralen (Norway): venner af bang olufsen", "url": "https://www.hifisentralen.no/forumet/threads/venner-af-bang-olufsen.19088/page-3#post-2491029"}, {"label": "bangolufsenauckland.nz", "url": "https://bangolufsenauckland.nz/products/beolab-90"}, {"label": "luxussound.hu: beolab 90 active speaker", "url": "https://www.luxussound.hu/en/200-beolab-90-active-speaker.html"}]
-image: {"src": "../../assets/photos/fade-bang-olufsen-beolab-90-90.webp", "alt": "Two cabinets, faceted black above dark bronze lower panels. The argument concerns what happens between a pair like this and the walls.", "fit": "cover", "tone": "graphite", "credit": "luxussound.hu"}
-thumb: {"src": "../../assets/photos/fade-bang-olufsen-beolab-90-90.webp", "alt": "Two cabinets, faceted black above dark bronze lower panels. The argument concerns what happens between a pair like this and the walls.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audioholics: Beolab 90 Titan Edition", "url": "https://www.audioholics.com/tower-speaker-reviews/bang-olufsen-beolab-90-titan"}, {"label": "What's Best Forum: B&O Beolab 90", "url": "https://www.whatsbestforum.com/threads/b-o-beolab-90.18641/page-2"}, {"label": "diyAudio: Beolab 90 variable directivity", "url": "https://www.diyaudio.com/community/threads/beolab-90-variable-directivity-speakers.298482/page-2"}, {"label": "Audio Science Review: a Beolab 90 review discussed", "url": "https://www.audiosciencereview.com/forum/index.php?threads/kals-beolab-review-is-out.1057/page-6"}, {"label": "Hifisentralen (Norway): friends of Bang & Olufsen", "url": "https://www.hifisentralen.no/forumet/threads/venner-af-bang-olufsen.19088/page-3"}, {"label": "Bang & Olufsen Auckland: Beolab 90", "url": "https://bangolufsenauckland.nz/products/beolab-90"}, {"label": "Luxus Sound (Hungary): Beolab 90", "url": "https://www.luxussound.hu/en/200-beolab-90-active-speaker.html"}]
+image: {"src": "../../assets/photos/cut-bang-olufsen-beolab-90-pair.webp", "alt": "A pair of Beolab 90s from the front, black fabric diamonds edged in metal over dark bronze bases", "fit": "contain", "tone": "studio", "credit": "luxussound.hu"}
+thumb: {"src": "../../assets/photos/cut-bang-olufsen-beolab-90-pair.webp", "alt": "A pair of Beolab 90s from the front, black fabric diamonds edged in metal over dark bronze bases", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -52,6 +52,10 @@ B&O's central claim is that the on-axis response remains unchanged through about
 
 Achieving that takes drivers aimed in several directions and independent command of each. There are 18 per loudspeaker, all from Scan-Speak: seven 1-inch Illuminator tweeters, seven 4.5-inch Illuminator midrange units and the four woofers.
 
+![Two Beolab 90s facing each other across a dark stage, black faceted fabric above pale wooden bases](../../assets/photos/fade-bang-olufsen-beolab-90-stage.webp)
+
+*Drivers sit behind every face, not only the one toward the chair. Photo: Bang & Olufsen.*
+
 The tweeters and midranges are driven by fourteen of B&O's own ICEpower AM300-X modules, rated at 300 watts apiece. Add the four Heliox units and the sum is 4,200 watts plus 4,000, or 8,200 watts per side, all of it class D. As a guide to ordinary listening the total says very little. What matters is the number of channels, since a driver with its own amplifier can be given its own signal, and that is the precondition for steering sound. The manufacturer quotes a maximum of 126 dB SPL per pair at 1 metre, with a bass capability of 118 dB SPL per pair.
 
 The quoted frequency response runs from below 12 Hz to above 43,000 Hz. It comes without a decibel tolerance, so buyers should read it as a statement of reach and leave questions of tonal balance to a proper audition.
@@ -74,6 +78,10 @@ Omni sends sound all round. The reviewer who stayed in Narrow called it "party m
 
 Beam Direction Control is a separate matter. It selects among five acoustic fronts, so the loudspeaker can be told to face a different part of the room without being moved. Given the mass, this is considerate.
 
+![One Beolab 90 at an angle on a dark floor, its faceted body tapering above a curved wooden base](../../assets/photos/fade-bang-olufsen-beolab-90-oak.webp)
+
+*Nearly three-quarters of a metre wide and deep, on a curved wooden base. Photo: Bang & Olufsen.*
+
 Discussion of the measurements raises two reservations. The first is a default response curve that is not flat. Voicing a loudspeaker is a legitimate choice, and every designer who departs from flat has a reason for it. It is also a candidate source for that impression of cosmetics. A sceptical buyer should ask to hear the speaker with its voicing adjusted, on a familiar recording, before deciding whether the character belongs to the hardware or to the curve.
 
 The second is a relatively poor impulse response, attributed to DSP latency. The explanation seems incomplete. A pure delay moves an impulse later without altering its shape; filtering that shifts some frequencies in time more than others can change the shape itself. The distinction matters at the listening seat. The first merely starts the music a moment late, while the second could, if severe enough, loosen the timing between the strike of a drum and its body.
@@ -90,6 +98,6 @@ The horn enthusiasts were cooler. Set beside designs such as the JBL M2, the Beo
 
 A comparison with Devialet turned on the quality and agility of the bass, but the telling comment lay elsewhere: one member missed a sense of believability on acoustic recordings. This is the sternest of the criticisms. Listeners carry their own memory of wood, string and breath, formed with no loudspeaker involved, and they consult it without being asked. Tidier radiation does not automatically satisfy it.
 
-Money sharpens every one of these objections. The price has been put at roughly €70,000, £55,000 or $90,000, depending on market and period. One critic found the whole arrangement too complicated and questioned the value of paying for so many drivers and so much electronics, preferring fewer parts of higher quality. The counter-argument is that the sum also covers amplification and conversion, which a passive rival leaves on the bill. The counter to that is that the owner never gets to choose them.
+Money sharpens every one of these objections. In its early years the price was put at roughly €70,000, £55,000 or $85,000 to $90,000 a pair, depending on the market. *Audioholics* gives $211,800 for a pair in the United States in 2026. One critic found the whole arrangement too complicated and questioned the value of paying for so many drivers and so much electronics, preferring fewer parts of higher quality. The counter-argument is that the sum also covers amplification and conversion, which a passive rival leaves on the bill. The counter to that is that the owner never gets to choose them.
 
 The most awkward challenge came as a question. After a reviewer had dwelt on the Beolab 90's imaging, a forum member asked whether it was really special compared with a good monitor and subwoofer system, well set up in an acoustically tuned room. The honest reply may depend less on the loudspeaker than on the household. Such a system asks its owner to alter the room. The Beolab 90 offers to leave the room alone and alter the sound instead, and those who heard make-up were perhaps noticing which of the two had been asked to change.

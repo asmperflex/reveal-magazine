@@ -9,32 +9,32 @@ next: "price"
 tier: "high"
 category: "cables"
 product: "Isoclean PT-3030G"
-dek: "A seventy-pound isolation transformer meant for one component at a time."
+dek: "A seventy-pound isolation transformer, about $3,500 new, meant for one component at a time."
 summary: "Stray light in a darkroom does its worst damage to the palest parts of a print. The blacks survive."
 date: "2026-07-08"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$2,500–3,500"
-priceUsd: 2500
+price: "$3,500 each / US, version III, Dagogo, 2008; version II listed at $2,700"
+priceUsd: 3500
 type: "Isolation Transformer"
 pros: ["Lower noise without a leaner balance", "Copper housing of high quality"]
-cons: ["One is needed for each component", "A soft start is wise"]
+cons: ["The maker recommends two for each component", "No filtering figures are published"]
 pull: "The quiet need not be paid for with a leaner balance."
-sources: [{"label": "6moons: isoclean 2", "url": "http://www.6moons.com/audioreviews/isoclean/isoclean_2.html"}, {"label": "Dagogo: rmaf coverage 4", "url": "https://www.dagogo.com/2008-rmaf-coverage-4/"}, {"label": "6moons", "url": "http://www.6moons.com/audioreviews/isoclean/isoclean.html"}, {"label": "Audiogon: is the exemplar 3910 clearly superior to the 2900", "url": "https://forum.audiogon.com/discussions/is-the-exemplar-3910-clearly-superior-to-the-2900?sort_order=desc"}, {"label": "Audiogon: isoclean power pt 3030g ii ac power line conditioner 78272 ac conditioners", "url": "https://www.audiogon.com/listings/lisbf0fd-isoclean-power-pt-3030g-ii-ac-power-line-conditioner-78272-ac-conditioners"}, {"label": "Steve Hoffman Music Forums: i use amazing sound application linestage power conditioners by jim weil new", "url": "https://forums.stevehoffman.tv/threads/i-use-amazing-sound-application-linestage-power-conditioners-by-jim-weil-new-model-2-24-post-160.662385/page-3#navigation"}, {"label": "Hifisentralen (Norway): high end nettfilter til monoblokker trenger rd", "url": "https://www.hifisentralen.no/forumet/threads/high-end-nettfilter-til-monoblokker-trenger-r%C3%A5d.11391/#post-242119"}, {"label": "sound.zol.com.cn", "url": "https://sound.zol.com.cn/72/724245.html"}]
-image: {"src": "../../assets/photos/fade-isoclean-pt-3030g-1.webp", "alt": "Two copper-finished PT-3030G enclosures with silver top plates, their fronts carrying printed label panels and red and green START and READY switches", "fit": "cover", "tone": "graphite", "credit": "aria-audio.com"}
-thumb: {"src": "../../assets/photos/fade-isoclean-pt-3030g-1.webp", "alt": "Two copper-finished PT-3030G enclosures with silver top plates, their fronts carrying printed label panels and red and green START and READY switches", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "6moons: Isoclean Power review", "url": "https://6moons.com/audioreviews/isoclean/isoclean.html"}, {"label": "6moons: Isoclean Power review, page 2", "url": "https://6moons.com/audioreviews/isoclean/isoclean_2.html"}, {"label": "Dagogo: Rocky Mountain Audio Fest 2008", "url": "https://www.dagogo.com/2008-rmaf-coverage-4/"}, {"label": "TMR Audio: used PT-3030G II, with original price", "url": "https://tmraudio.com/products/isoclean-power-pt-3030g-ii-ac-power-line-conditioner"}, {"label": "Audiogon: Exemplar 3910 discussion", "url": "https://forum.audiogon.com/discussions/is-the-exemplar-3910-clearly-superior-to-the-2900"}, {"label": "Hifisentralen (Norway): mains filters for monoblocks", "url": "https://www.hifisentralen.no/forumet/threads/high-end-nettfilter-til-monoblokker-trenger-r%C3%A5d.11391/"}]
+image: {"src": "../../assets/photos/cut-isoclean-pt-3030g-pair.webp", "alt": "Two copper-clad PT-3030G transformers with silver top plates, each with a red START and a green READY switch", "fit": "contain", "tone": "studio", "credit": "aria-audio.com"}
+thumb: {"src": "../../assets/photos/cut-isoclean-pt-3030g-pair.webp", "alt": "Two copper-clad PT-3030G transformers with silver top plates, each with a red START and a green READY switch", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 Stray light in a darkroom does its worst damage to the palest parts of a print. The blacks survive. The highlights, where a cloud or a white sleeve is described by the faintest deposit of silver, turn a uniform grey, and no extra time in the developer will bring them back.
 
-Mains electricity brings its own stray light. Switching supplies, motors, dimmers and the digital circuits inside our own equipment can all leave residue on the line, and whatever reaches a component's power supply has a chance to fog the quietest parts of a recording. Isoclean's PT-3030G answers with a sealed room built around a single component: a large isolation transformer placed between that component and the wall. The aim is to lower the noise floor dramatically without constricting the flow of power or thinning tonal colour.
+Mains electricity brings its own stray light. Switching supplies, motors, dimmers and the digital circuits inside our own equipment can all leave residue on the line, and whatever reaches a component's power supply has a chance to fog the quietest parts of a recording. Isoclean's PT-3030G answers with a sealed room built around a single component: a large isolation transformer placed between that component and the wall. The aim is to lower the noise floor without constricting the flow of power or thinning tonal colour. The third version was shown at $3,500 each in the United States in 2008, which makes this a purchase for someone whose components already deserve it.
 
 ## The Light-Tight Box
 
 Begin with the object, because there is a great deal of it. The PT-3030G is a 3kVA, or 3,000-watt, toroidal isolation transformer weighing approximately 70 pounds, about 32 kilograms. It occupies the same solid copper housing as Isoclean's 60A3 power bar, assembled from polished plates an eighth of an inch thick, a little over three millimetres.
 
-The working principle is old and sound. In an isolation transformer, energy crosses from primary to secondary through a magnetic field in the core, so the component downstream has no direct conductive path to the wall on its power conductors. This is the light trap, and like most light traps it leaks a little: some high-frequency interference can still couple across the capacitance between windings. Buyers should know that Isoclean's attenuation figures are not available to us, so the case for the PT-3030G rests on its construction and on what listeners have reported.
+The working principle is old and sound. In an isolation transformer, energy crosses from primary to secondary through a magnetic field in the core, so the component downstream has no direct conductive path to the wall on its power conductors. This is the light trap, and like most light traps it leaks a little: some high-frequency interference can still couple across the capacitance between windings. Isoclean keeps its filtering figures to itself, as reviewers have found when they asked, so the case for the PT-3030G rests on its construction and on what listeners have reported.
 
 The toroidal form is a considered choice with a familiar trade. A ring core is efficient and tends to leak little magnetic field into its surroundings, which is welcome beside sensitive electronics. Toroids can also be intolerant of DC offset on the mains, which may set them humming. Check the local supply before blaming the box.
 
@@ -54,15 +54,15 @@ Two photographers sharing a darkroom live at each other's mercy: when one opens 
 
 Noise on a power line does not arrive only from the street. A CD transport or converter generates high-frequency hash of its own, and a shared conditioner can leave neighbours within reach of one another. Give each component its own secondary winding and that sideways route becomes much harder to travel. The transformer supplies the separation; the bar adds filtering on the far side of it.
 
-![Polished copper-coloured chassis carrying two black transformer modules, with blue and white leads, metal standoffs and the word IN engraved on the panel](../../assets/photos/fade-isoclean-pt-3030g-2.webp)
+![A polished copper chassis carrying two black filter modules, with blue and white leads and the word IN engraved on the panel](../../assets/photos/fade-isoclean-pt-3030g-inside.webp)
 
-*Polished copper-coloured chassis carrying two black transformer modules, with blue and white leads, metal standoffs and the word IN engraved on the panel. Photo: aria-audio.com.*
+*Isoclean's copper metalwork from the inside: two filter modules on a polished plate. Photo: aria-audio.com.*
 
 The model has had time to evolve. It drew review attention in the mid-2000s, including from 6moons and Dagogo, and has passed through II, III and IV iterations. Anyone shopping on the used market should establish which one is on offer and which cables are attached, since both affect what is being bought.
 
-Now the arithmetic, which is less romantic. A single PT-3030G has been priced at roughly $2,500 to $3,500, depending on version and cables. Certain hard-wired cable options can carry it well past $5,000. The full recommended arrangement can exceed $10,000 for one component.
+Now the arithmetic, which is less romantic. A dealer gives $2,700 as the original price of version II, and version III was shown at $3,500 at the 2008 Rocky Mountain Audio Fest. The choice of hard-wired cable can carry one well past $5,000, by the 6moons account. The full recommended arrangement can exceed $10,000 for one component.
 
-Carry that across a modest system of transport, converter and preamplifier. Two transformers apiece means six boxes and about 420 pounds of hardware before anyone has counted a power bar. At the usual single-unit prices, the six come to between $15,000 and $21,000. The doctrine followed to the letter can pass $30,000. None of it amplifies, converts or reproduces anything.
+Carry that across a modest system of transport, converter and preamplifier. Two transformers apiece means six boxes and about 420 pounds of hardware before anyone has counted a power bar. At those prices, the six come to between $16,200 and $21,000. With the dearest cables the doctrine can pass $30,000. None of it amplifies, converts or reproduces anything.
 
 It is an odd way to pursue less. To take something away from the mains, the owner must bring in more core, more copper, more cable, and find the floor to stand it on. One reviewer, while acknowledging the performance benefits, found it difficult to recommend power conditioning at this expense. That hesitation is reasonable, and the reports of what the transformer does for the sound should be read with the invoice in view.
 

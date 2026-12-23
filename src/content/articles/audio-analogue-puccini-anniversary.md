@@ -14,14 +14,15 @@ summary: "Audio Analogue began its best-known amplifier's second life by taking 
 date: "2026-07-07"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€3,990"
+price: "€3,990 / Europe, incl. VAT, 2018; £3,495 UK, 2017"
+priceUsd: 5850
 type: "Integrated Amplifier"
 pros: ["Warm, quick and transparent", "Drives Olympica II with ease"]
 cons: ["Low damping factor", "No ordinary display"]
 pull: "The published review speaks of warmth joined to speed, transparency and dynamic impact."
-sources: [{"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=12620"}, {"label": "Audiogon: audio analogue puccini anniversary solid state", "url": "https://www.audiogon.com/listings/lisbf4bd-audio-analogue-puccini-anniversary-solid-state"}, {"label": "Audiogon: integrated amp with ht bypass for focal electra 1008 be", "url": "https://forum.audiogon.com/discussions/integrated-amp-with-ht-bypass-for-focal-electra-1008-be/post?postid=1528960"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-43283.html?s=35b19fb6be199a8c4e49b0a42cc3a9d4"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43337-harbeth-spendor-co-thread/&postID=2071754#post2071754"}, {"label": "audio-analogue.ru", "url": "https://audio-analogue.ru/products/puccini.html"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=19892"}]
-image: {"src": "../../assets/photos/fade-audio-analogue-puccini-anniversary-1.webp", "alt": "A black-finished Puccini Anniversary with its top open: circuit boards, red-capped components and the large toroidal transformer behind the central volume knob.", "fit": "cover", "tone": "graphite", "credit": "Audio Analogue"}
-thumb: {"src": "../../assets/photos/fade-audio-analogue-puccini-anniversary-1.webp", "alt": "A black-finished Puccini Anniversary with its top open: circuit boards, red-capped components and the large toroidal transformer behind the central volume knob.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Mono and Stereo: Puccini Anniversary review (2018)", "url": "https://www.monoandstereo.com/audio-analogue-puccini-anniversary-integrated-amplifier-review/"}, {"label": "HiFi Critic: Puccini Anniversary review (2017, PDF)", "url": "https://www.hifilink.fr/wp-content/uploads/2020/10/AA-Puccini-Anniversary-HiFiCritic-1707.pdf"}, {"label": "6moons: Puccini Anniversary", "url": "https://6moons.com/audioreview_articles/audio-analogue-pucchini-anniversary-edition/"}, {"label": "Audiogon: amplifiers for the Focal Electra 1008 Be", "url": "https://forum.audiogon.com/discussions/integrated-amp-with-ht-bypass-for-focal-electra-1008-be"}, {"label": "The Art of Sound: Audio Analogue thread", "url": "https://theartofsound.net/forum/archive/index.php/t-43283.html"}, {"label": "Analog Forum (Germany): Harbeth and Spendor thread", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43337-harbeth-spendor-co-thread/"}]
+image: {"src": "../../assets/photos/fade-audio-analogue-puccini-anniversary-open.webp", "alt": "A black Puccini Anniversary with its lid off, red capacitors and a large white-topped toroidal transformer behind the round volume knob", "fit": "cover", "tone": "graphite", "credit": "Audio Analogue"}
+thumb: {"src": "../../assets/photos/fade-audio-analogue-puccini-anniversary-open.webp", "alt": "A black Puccini Anniversary with its lid off, red capacitors and a large white-topped toroidal transformer behind the round volume knob", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -37,7 +38,7 @@ The first Audio Analogue product was an integrated amplifier called Puccini, int
 
 Its partner was Airtech Laboratories, and the brief had two parts: to build the best Puccini yet, and to set a new direction for the brand. The second was the riskier. Anniversary models usually look backward; this one was meant to show how Audio Analogue would design from then on, with the old name as the thread of continuity.
 
-The official European retail price was €3,990 including VAT, and a US figure of $5,850 has been cited. Above it in the range sits the Maestro Anniversary, at roughly twice the money, which a US distributor has been bold enough to set against separates costing $20,000. That is a seller's claim and should be weighed as one. The Puccini's task was narrower: one box, with enough current to serve real loudspeakers.
+The official European retail price was €3,990 including VAT, Britain paid £3,495, and a US figure of $5,850 has been cited. Above it in the range sits the Maestro Anniversary, at roughly twice the money, which a US distributor has been bold enough to set against separates costing $20,000. That is a seller's claim and should be weighed as one. The Puccini's task was narrower: one box, with enough current to serve real loudspeakers.
 
 The box is a heavy metal chassis, 445 mm wide, 390 mm deep and 120 mm high, fronted by 14 mm of solid aluminium and offered in natural aluminium or satin black. The maker gives its weight as 15.5 kg; a published review says 18 kg, with identical dimensions. Anyone planning a shelf should allow for the higher figure.
 
@@ -53,9 +54,9 @@ A DC servo watches the operating point. It works between DC and 0.02 Hz, and its
 
 Supply rejection, deprived of the loop's help, gets hardware instead. The amplifier is dual-mono throughout, with a 700 VA toroidal transformer, and every amplifier stage occupies its own board. Six pairs of ON Semiconductor power transistors form the output section, three pairs to a channel, so that the current demand is shared. The capacitors include polypropylene types chosen for audio use.
 
-![Seen from above with the lid removed: red film capacitors and blue electrolytics, the toroidal transformer at the centre and heatsinks at either flank.](../../assets/photos/fade-audio-analogue-puccini-anniversary-2.webp)
+![The inside from above: a black board marked Puccini Anniversary, red film capacitors, the toroidal transformer and heatsinks at the sides](../../assets/photos/fade-audio-analogue-puccini-anniversary-boards.webp)
 
-*Seen from above with the lid removed: red film capacitors and blue electrolytics, the toroidal transformer at the centre and heatsinks at either flank. Photo: homemedialimited.co.uk.*
+*Two of everything but the transformer. The board carries the names of the amplifier and of Airtech. Photo: homemedialimited.co.uk.*
 
 The published figures suggest that the approach kept noise in check. It is quoted at 30 µV from 0 Hz to 80 kHz and 10 µV A-weighted. The maker claims a signal-to-noise ratio of 110 dB; a published review gives 100 dB from 20 Hz to 20 kHz and 104 dB A-weighted. Bandwidth is stated as 80 kHz at the −3 dB point with the volume at 0 dB attenuation, and the review puts slew rate at 20 V/µs.
 
@@ -65,9 +66,9 @@ The bill arrives most visibly in damping factor, the ratio between a loudspeaker
 
 Distortion tells a similar story. At 50 W into 8 Ω, total harmonic distortion is given as about 0.3 per cent, rising to 0.8 per cent at 20 kHz. A heavily corrected transistor amplifier can post far smaller numbers. Here there is no overall loop to suppress the residue.
 
-Current was not surrendered. The official ratings, at 1 per cent THD+N, are 80 W into 8 Ω, 160 W into 4 Ω and 300 W into 2 Ω. The review measured 83.65 W, 159.01 W and 288.24 W respectively at 1 kHz. The step from 8 to 4 Ω is very nearly a doubling; the step to 2 Ω falls a little short of a second one. The big transformer and the three output pairs per side have something to show for themselves.
+Current was not surrendered. The official ratings, at 1 per cent THD+N, are 80 W into 8 Ω, 160 W into 4 Ω and 300 W into 2 Ω. The specification printed with one review gives 83.65 W, 159.01 W and 288.24 W at 1 kHz. The step from 8 to 4 Ω is very nearly a doubling; the step to 2 Ω falls a little short of a second one. The big transformer and the three output pairs per side have something to show for themselves.
 
-Plentiful current with moderate damping may help to explain the character that listeners describe. One calls the amplifier valve-like, large and rich in its presentation, alert to small changes in level, and better timed than an amplifier with a higher damping factor. The published review speaks of warmth joined to speed, transparency and dynamic impact. The electrical reasoning is straightforward: a higher output resistance lets the loudspeaker's impedance curve exert a little more influence on frequency response, and leaves the woofer slightly more to its own devices. With one speaker that may be heard as body and ease; with another, as softness in the bass.
+Plentiful current with moderate damping may help to explain the character that listeners describe. One calls the amplifier valve-like, large and rich in its presentation, alert to small changes in level, and better timed than an amplifier with a higher damping factor. The published review speaks of warmth joined to speed, transparency and dynamic impact. *HiFi Critic*, which recommended the amplifier in 2017, heard detail and a wide stage, and thought the bass of one track short of its full weight. The electrical reasoning is straightforward: a higher output resistance lets the loudspeaker's impedance curve exert a little more influence on frequency response, and leaves the woofer slightly more to its own devices. With one speaker that may be heard as body and ease; with another, as softness in the bass.
 
 Not everyone hears only the good side. One listener, after a demonstration, wanted slightly more bass weight and a touch more sparkle at the top, though he thought he could live happily with what he heard. Another describes the balance as slightly dark, while insisting it is not dull and keeps plenty of detail. Both remarks are good reasons to try the amplifier with one's own loudspeakers before deciding.
 
@@ -79,9 +80,9 @@ The most instructive account concerns the Focal Electra 1008 Be. A buyer asked h
 
 Volume is handled with more thought than the single large knob implies. It turns an encoder, which commands four high-precision Analog Devices digital potentiometers, two for each channel, in keeping with the dual-mono plan. Four selectable gain curves let the owner suit the control to the sensitivity of the speakers, a feature one Norwegian dealer has been keen to point out. Input sensitivity is another matter on which the sources differ: the maker gives 490 mV RMS for nominal output into 8 Ω, the review 370 mV RMS for 70 W.
 
-![The silver-finished front panel: a large central knob, a row of small indicator lights to the left, a pattern of dots to the right, and the amplifier raised on its feet.](../../assets/photos/fade-audio-analogue-puccini-anniversary-3.webp)
+![The silver Puccini Anniversary with a large central knob, small indicator lights at the left and a row of dots at the right](../../assets/photos/cut-audio-analogue-puccini-anniversary-silver.webp)
 
-*The silver-finished front panel: a large central knob, a row of small indicator lights to the left, a pattern of dots to the right, and the amplifier raised on its feet. Photo: Audio Analogue.*
+*One knob and two rows of small lights stand in for a display. Photo: Audio Analogue.*
 
 The inputs are switched by signal relays, and one of them is an XLR. White LEDs offer two levels of brightness or can be turned off altogether. There is no conventional display to read, an absence one admirer says he loves. A later version added home-theatre bypass through firmware, along with a machined metal remote; anyone shopping second-hand should know that earlier units lack the bypass. Standby consumption is 0.7 W.
 

@@ -14,15 +14,15 @@ summary: "Most loudspeakers come with a warning about the wall behind them. The 
 date: "2026-06-30"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,500–4,600 / pair"
-priceUsd: 4500
+price: "$4,000 / pair, US, Stereophile, 1993; later $4,500–4,600"
+priceUsd: 4000
 type: "Floorstanding Speaker"
 pros: ["Deep bass without a subwoofer", "Transparent, its admirers say"]
 cons: ["Not for small rooms", "A Vienna Acoustics had better bass control"]
 pull: "On the strength of this reach the 3.3 has been described as needing no subwoofer, provided it is properly placed."
-sources: [{"label": "Head-Fi: calling all vintage speaker owners", "url": "https://www.head-fi.org/threads/calling-all-vintage-speaker-owners.552257/page-69"}, {"label": "AudioKarma: any acoustic suspension and mtm options", "url": "https://audiokarma.org/forums/threads/any-acoustic-suspension-and-mtm-options.1050408/#post-16884592"}, {"label": "Audiogon: help with nht 3 3 s", "url": "https://forum.audiogon.com/discussions/help-with-nht-3-3-s/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/new-revel-performa4-arcam-radia-speaker-line-up-with-anechoic-eq.69366/page-12"}, {"label": "AudioAsylum.com", "url": "https://www.AudioAsylum.com/cgi/t.mpl?f=speakers&m=38327"}, {"label": "stereobuyers.com: stereo equipment and components we buy", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/now-hear-this-nht/"}]
-image: {"src": "../../assets/photos/fade-nht-3-3-1.webp", "alt": "Two NHT 3.3 floorstanders in a room: the left shows its drivers on a brushed silver front panel, while the right presents as a dark cabinet", "fit": "cover", "tone": "graphite", "credit": "community.classicspeakerpages.net"}
-thumb: {"src": "../../assets/photos/fade-nht-3-3-1.webp", "alt": "Two NHT 3.3 floorstanders in a room: the left shows its drivers on a brushed silver front panel, while the right presents as a dark cabinet", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: NHT 3.3 review (1993)", "url": "https://www.stereophile.com/content/nht-33-loudspeaker"}, {"label": "Stereophile: NHT 3.3 specifications", "url": "https://www.stereophile.com/content/nht-33-loudspeaker-specifications"}, {"label": "Stereophile: NHT 3.3 measurements", "url": "https://stereophile.com/content/nht-33-loudspeaker-measurements"}, {"label": "Head-Fi: vintage speaker owners", "url": "https://www.head-fi.org/threads/calling-all-vintage-speaker-owners.552257/page-69"}, {"label": "AudioKarma: acoustic suspension options", "url": "https://audiokarma.org/forums/threads/any-acoustic-suspension-and-mtm-options.1050408/"}, {"label": "Audiogon: help with NHT 3.3s", "url": "https://forum.audiogon.com/discussions/help-with-nht-3-3-s/"}, {"label": "Audio Asylum: NHT 3.3", "url": "https://www.AudioAsylum.com/cgi/t.mpl?f=speakers&m=38327"}, {"label": "Stereo Buyers: NHT models", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/now-hear-this-nht/"}]
+image: {"src": "../../assets/photos/cut-nht-3-3-studio.webp", "alt": "The NHT 3.3 pair in black: a narrow angled front, a very deep cabinet and the woofer low on its inner side", "fit": "contain", "tone": "studio", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/cut-nht-3-3-studio.webp", "alt": "The NHT 3.3 pair in black: a narrow angled front, a very deep cabinet and the woofer low on its inner side", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -56,7 +56,7 @@ NHT recommends between 30 and 300 watts per channel, and here the owners divide,
 
 Separate pairs of gold-plated five-way binding posts serve the woofer and the mid and high sections, permitting bi-wiring or bi-amplification. Owners who have given the bass its own amplifier, some of them using NHT's SA-3, report firmer control and livelier dynamics. Among solid-state partners, Aragon has a particular standing, since owners remember its amplification from the original *Stereophile* review. Threshold, Bryston, Krell, Classé, Mark Levinson, Jeff Rowland, Parasound's A21 and the McCormack DNA-1 also have their advocates.
 
-All of this was offered at roughly $4,500 to $4,600 a pair, by a company that had kept, informally, to a range of $75 to $1,000 per speaker. The money bought depth, mass and four separate chambers. The buyer was left to supply the floor space, and a wall fit for the purpose.
+All of this cost $4,000 a pair when *Stereophile* reviewed it in 1993, and roughly $4,500 to $4,600 later, by a company that had kept, informally, to a range of $75 to $1,000 per speaker. The money bought depth, mass and four separate chambers. The buyer was left to supply the floor space, and a wall fit for the purpose.
 
 ## Bass without flattery
 
@@ -64,9 +64,9 @@ The official figures give 23 Hz to 26 kHz within 2 dB, in-room at one meter, wid
 
 The distortion figures are candid. At 87 dB, distortion stays below 0.4 percent from 35 Hz to 20 kHz and below 2.5 percent from 20 to 35 Hz. At 97 dB, the limits are 1.1 percent from 45 Hz upward and 6 percent from 20 to 45 Hz. The bottom octave, then, is really there, and it grows less pure as it is pushed, as one would expect of a single sealed twelve-inch driver asked to move a great deal of air. On the strength of this reach the 3.3 has been described as needing no subwoofer, provided it is properly placed.
 
-![A black NHT tower with dark grille and badge, photographed beside a black subwoofer whose cone is in view](../../assets/photos/fade-nht-3-3-2.webp)
+![Two NHT 3.3s in a room with purple walls: one shows its drivers on a brushed metal front and the woofer on its side, the other wears its grille](../../assets/photos/fade-nht-3-3-pair.webp)
 
-*A black NHT tower with dark grille and badge, photographed beside a black subwoofer whose cone is in view. Photo: liquidaudio.com.au.*
+*Seven inches wide, thirty-one deep, and at home against the wall. Photo: community.classicspeakerpages.net.*
 
 Some owners find the bass accurate yet wanting in "slam," with no subwoofer-like extension on recordings that contain no deep notes. I am inclined to read this as the design keeping its word. A sealed system rolls off gradually, and where it is not tuned to swell the upper bass it returns roughly what was put on the record. A kick drum recorded dry will stay dry. Listeners accustomed to the swelling may hear its absence as a loss.
 
