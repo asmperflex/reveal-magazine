@@ -10,19 +10,21 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Wilson Audio WAMM Master Chronosonic"
 dek: "Each driver can be moved by a hair's breadth, and the seat is part of the design."
-summary: "Change the amplifier, leave the driver modules where they are, and the alignment on which this $685,000 loudspeaker rests is quietly out of true. What sort of flagship can be unsettled by its owner changing amplifiers?"
+summary: "Wilson's WAMM Master Chronosonic lets an installer move each driver in steps of microseconds, for one chair and one amplifier. The case against that idea, the case for it, and the load it presents."
 date: "2026-09-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$685,000 / pair"
+price: "$685,000 / pair, US, at launch in 2017"
 priceUsd: 685000
-type: "Floorstanding Speaker"
+specs: [["Response", "20 Hz to 33 kHz, ±2 dB"], ["Sensitivity", "93.5 dB at 1 kHz"], ["Impedance", "3 ohms, minimum 1.77 at 310 Hz"], ["Height", "214 cm without spikes"], ["Weight", "408 kg per channel"], ["Production", "70 pairs"]]
+specSource: "Figures from Wilson Audio. For official information, consult the maker."
+type: "Floorstanding loudspeaker"
 pros: ["Vast dynamic swings without strain", "Exact time alignment to the seat"]
 cons: ["Demanding of amplifiers", "Alignment serves one listening place"]
 pull: "It also reported large dynamic swings delivered without strain and no sense of the port choking."
-sources: [{"label": "wilsonaudio.com: wamm master chronosonic", "url": "https://www.wilsonaudio.com/products/wamm/wamm-master-chronosonic/specs"}, {"label": "wilsonaudio.com: wamm press release", "url": "https://wilsonaudio.com/pdf/press-releases/wamm-press-release.pdf"}, {"label": "wilsonaudio.com: wilson audio full line vol 6", "url": "https://wilsonaudio.com/pdf/brochures/wilson-audio-full-line-vol-6.pdf"}, {"label": "Stereophile: wilson audios ultimate loudspeaker wamm master chronosonic", "url": "https://www.stereophile.com/content/wilson-audios-ultimate-loudspeaker-wamm-master-chronosonic"}, {"label": "The Absolute Sound: first listen to the new wilson audio modular monitor wamm", "url": "https://www.theabsolutesound.com/articles/first-listen-to-the-new-wilson-audio-modular-monitor-wamm/"}, {"label": "Hi-Fi+: wilson audio wamm master chronosonic loudspeaker", "url": "https://hifiplus.com/articles/wilson-audio-wamm-master-chronosonic-loudspeaker/?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "What's Best Forum: chronosonic xvx", "url": "https://www.whatsbestforum.com/threads/chronosonic-xvx.28704/page-2#post-591922"}, {"label": "Audiogon: wilson s chronosonic xvx loudspeaker over 3 4 of a million us dollars", "url": "https://forum.audiogon.com/discussions/wilson-s-chronosonic-xvx-loudspeaker-over-3-4-of-a-million-us-dollars?sort_order=asc"}, {"label": "AudioKarma: why im not an audiophile", "url": "https://audiokarma.org/forums/threads/why-im-not-an-audiophile.1094602/#post-17999646"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/140742-die-teuersten-lautsprecher/&postID=1831583#post1831583"}, {"label": "wilsonaudio.co: wamm master chronosonic", "url": "http://wilsonaudio.co/products/wamm-mc/wamm-master-chronosonic"}, {"label": "ten.absolutesounds.com: product result", "url": "https://ten.absolutesounds.com/product_result.php?productid=2125"}]
-image: {"src": "../../assets/photos/fade-wilson-audio-wamm-master-chronosonic-1.webp", "alt": "Pearl silver-grey, in a bright room: the stacked driver modules on the WAMM's upper side are the parts that put its timing within reach of a hand.", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
-thumb: {"src": "../../assets/photos/fade-wilson-audio-wamm-master-chronosonic-1.webp", "alt": "Pearl silver-grey, in a bright room: the stacked driver modules on the WAMM's upper side are the parts that put its timing within reach of a hand.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Wilson Audio: WAMM Master Chronosonic", "url": "https://www.wilsonaudio.com/products/wamm/wamm-master-chronosonic/specs"}, {"label": "Wilson Audio: WAMM press release (PDF)", "url": "https://wilsonaudio.com/pdf/press-releases/wamm-press-release.pdf"}, {"label": "Wilson Audio: full-line brochure (PDF)", "url": "https://wilsonaudio.com/pdf/brochures/wilson-audio-full-line-vol-6.pdf"}, {"label": "Stereophile: Wilson Audio's ultimate loudspeaker", "url": "https://www.stereophile.com/content/wilson-audios-ultimate-loudspeaker-wamm-master-chronosonic"}, {"label": "The Absolute Sound: first listen to the WAMM", "url": "https://www.theabsolutesound.com/articles/first-listen-to-the-new-wilson-audio-modular-monitor-wamm/"}, {"label": "Hi-Fi+: WAMM Master Chronosonic", "url": "https://hifiplus.com/articles/wilson-audio-wamm-master-chronosonic-loudspeaker/"}, {"label": "What's Best Forum: Chronosonic XVX", "url": "https://www.whatsbestforum.com/threads/chronosonic-xvx.28704/page-2"}, {"label": "Audiogon: Wilson's Chronosonic XVX", "url": "https://forum.audiogon.com/discussions/wilson-s-chronosonic-xvx-loudspeaker-over-3-4-of-a-million-us-dollars"}, {"label": "AudioKarma: why I'm not an audiophile", "url": "https://audiokarma.org/forums/threads/why-im-not-an-audiophile.1094602/"}, {"label": "Analog Forum (Germany): the most expensive loudspeakers", "url": "https://www.analog-forum.de/wbboard/index.php?thread/140742-die-teuersten-lautsprecher/&postID=1831583#post1831583"}, {"label": "Wilson Audio: product page", "url": "http://wilsonaudio.co/products/wamm-mc/wamm-master-chronosonic"}, {"label": "Absolute Sounds (UK): WAMM Master Chronosonic", "url": "https://ten.absolutesounds.com/product_result.php?productid=2125"}]
+image: {"src": "../../assets/photos/fade-wilson-wamm-modules.webp", "alt": "Two driver modules of the WAMM on their metal shelves, one with a midrange cone and one with the silk-dome tweeter, beside the curved silver spine", "fit": "cover", "tone": "graphite", "credit": "Wilson Audio"}
+thumb: {"src": "../../assets/photos/fade-wilson-wamm-modules.webp", "alt": "Two driver modules of the WAMM on their metal shelves, one with a midrange cone and one with the silk-dome tweeter, beside the curved silver spine", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -66,9 +68,9 @@ The bass invites the same question. A modern engineer confronted with room modes
 
 The enclosures follow the same habit of dividing the problem. X-Material is used throughout, with S-Material baffles on the midrange modules. The tweeter and rear-firing housings are sealed, the midrange modules vent from the bottom, and the woofers have their port. Internal wiring is by Transparent, with twist ratios chosen for each driver. The wooden baffle is angled 6.5 degrees toward the upper array.
 
-![Close to the curved silver-grey stack, a black dome and its ring mark the tweeter at the centre of the group.](../../assets/photos/fade-wilson-audio-wamm-master-chronosonic-3.webp)
+![A WAMM Master Chronosonic seen from the side: five separate modules stacked against a curved spine above a tall bass cabinet with a slot port](../../assets/photos/cut-wilson-wamm-tower.webp)
 
-*Close to the curved silver-grey stack, a black dome and its ring mark the tweeter at the centre of the group. Photo: Wilson Audio.*
+*The tower from the side, each module set at its own distance from the chair. Photo: Wilson Audio.*
 
 The rear-firing module is optimised for typical domestic ceiling heights, a reminder that the designer was thinking about rooms in which people live, even if few of those people could contemplate the invoice.
 
@@ -88,9 +90,9 @@ That is a plausible account, not a proof. Comparisons among Wilson's large model
 
 *Stereophile* found its organ and low-bass reproduction far better than that of even the largest competitors. The session used two WAMM Master Subsonic subwoofers and two subwoofer controllers in a room of 3600 cubic feet. Those boxes matter. Each Subsonic carries three 12-inch dual-spider woofers in a front-ported cabinet, weighs 233.6 kilograms, and is specified from 10 to 150 Hz, +0/−3 dB, as a room average. The ActivXO analogue active crossover, included with the WAMM, is its intended partner. An organ pedal judged under those conditions is evidence about a system, not about the main towers alone.
 
-![Finished in blue: three drivers in a black front baffle, two round ports between them, the whole raised on small feet.](../../assets/photos/fade-wilson-audio-wamm-master-chronosonic-2.webp)
+![The WAMM Master Subsonic in blue: three twelve-inch woofers and two round ports in a tall cabinet](../../assets/photos/cut-wilson-wamm-subsonic.webp)
 
-*Finished in blue: three drivers in a black front baffle, two round ports between them, the whole raised on small feet. Photo: Wilson Audio.*
+*The Master Subsonic, the matching subwoofer, with its three woofers and two ports. Photo: Wilson Audio.*
 
 And the amplifiers? Here the impedance charge receives its practical answer. *Hi-Fi+* calls the D'Agostino Relentless monoblocks the WAMM's natural partner and says most owners use them. A demonstration in Wilson's listening room used D'Agostino's Momentum M-400s. A forum member reports another with Relentless and Momentum monoblocks, a D'Agostino preamplifier, a dCS Vivaldi One source and the Subsonics. Wilson's own chain has included a Basis Inspiration turntable with Lyra Etna SL cartridge, ARC Ref Phono 2, dCS Vivaldi transport and DAC, VTL 7.5 Series III preamplifier and Transparent Opus Gen 5 cabling. The field is narrow, then, but it holds both transistors and valves.
 

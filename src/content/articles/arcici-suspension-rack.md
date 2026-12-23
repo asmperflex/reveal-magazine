@@ -1,6 +1,6 @@
 ---
-title: "Arcici's Suspension Rack Works Rather Better When Loaded"
-seoTitle: "Arcici Suspension Rack review: owners' reports"
+title: "Arcici's Suspense Rack Works Rather Better When Loaded"
+seoTitle: "Arcici Suspense Rack review: owners' reports and price"
 brand: "arcici"
 kind: "review"
 layout: "ledger"
@@ -8,27 +8,31 @@ ending: "checklist"
 next: "feature"
 tier: "high"
 category: "rooms"
-product: "Arcici Suspension Rack"
+product: "Arcici Suspense Rack"
 dek: "A rack that hangs from springs and only relaxes once it is loaded."
-summary: "An empty Arcici Suspension Rack is an unfinished one. Every part may be in place, from the three inner tubes in their wooden tray to the top shelf above them and the spring-steel rods hanging from its plate, and still the thing is waiting."
+summary: "Arcici's Suspense Rack floats a stack of slung acrylic shelves on bicycle inner tubes. How the weight tunes it, which turntables it suits, and what a used buyer should count before paying."
 date: "2026-09-10"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Equipment Rack"
-pros: ["Works by air and gravity, with no electronics", "Suits heavy decks without suspension"]
-cons: ["Each shelf has to be tuned", "A separate stand is advised for some turntables"]
+price: "$2,090 / US, when new, StereoTimes"
+priceUsd: 2090
+specs: [["Isolation", "three inner tubes under the top plate"], ["Resonance", "about 6 to 8 Hz, loaded"], ["Shelves", "one on top, four slung in acrylic"], ["Height", "about 5 ft with a component on top"]]
+specSource: "Figures from StereoTimes, Stereophile and owners; the maker no longer trades in the rack."
+type: "Equipment rack"
+pros: ["Works by air and gravity, with no electronics", "Suits heavy decks without a suspension of their own"]
+cons: ["Each shelf has to be levelled and the air topped up weekly", "One reviewer needed four days to build and finish it"]
 pull: "Are there heavy components to put on it, preferably ones that gain from isolation?"
-sources: [{"label": "What's Best Forum: evs oppo bdp 105 mods ground enhancers black discus mounting tweaks", "url": "https://www.whatsbestforum.com/threads/evs-oppo-bdp-105-mods-ground-enhancers-black-discus-mounting-tweaks.15644/"}, {"label": "Audiogon: looking for high quality equipment rack", "url": "https://forum.audiogon.com/discussions/looking-for-high-quality-equipment-rack/post?highlight=grand%2Bprix%2Baudio&postid=1143236#1143236"}, {"label": "Audiogon: amp stands do they work", "url": "https://forum.audiogon.com/discussions/amp-stands-do-they-work/post?postid=1157710#1157710"}, {"label": "Audiogon: turntable stand steel aluminum shelves of 2", "url": "https://forum.audiogon.com/discussions/turntable-stand-steel-aluminum-shelves-of-2?sort_order=desc"}, {"label": "Audiogon: silent running vr under tube vs solid state amp", "url": "http://forum.audiogonstaging.com/discussions/silent-running-vr-under-tube-vs-solid-state-amp/post?postid=733917#733917"}, {"label": "Audio Asylum", "url": "https://www.audioasylum.com/audio/general/messages/36/362564.html"}]
-image: {"src": "../../assets/photos/fade-arcici-suspension-rack-1.webp", "alt": "From the wider Arcici range, not the Suspension Rack", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
-thumb: {"src": "../../assets/photos/fade-arcici-suspension-rack-1.webp", "alt": "From the wider Arcici range, not the Suspension Rack", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What's Best Forum: isolation and mounting tweaks", "url": "https://www.whatsbestforum.com/threads/evs-oppo-bdp-105-mods-ground-enhancers-black-discus-mounting-tweaks.15644/"}, {"label": "Audiogon: looking for a high-quality equipment rack", "url": "https://forum.audiogon.com/discussions/looking-for-high-quality-equipment-rack/post?postid=1143236#1143236"}, {"label": "Audiogon: do amplifier stands work?", "url": "https://forum.audiogon.com/discussions/amp-stands-do-they-work/post?postid=1157710#1157710"}, {"label": "Audiogon: turntable stand, steel or aluminium", "url": "https://forum.audiogon.com/discussions/turntable-stand-steel-aluminum-shelves-of-2"}, {"label": "Audiogon: Silent Running under valve and solid-state amplifiers", "url": "http://forum.audiogonstaging.com/discussions/silent-running-vr-under-tube-vs-solid-state-amp/post?postid=733917#733917"}, {"label": "Audio Asylum: the Arcici rack", "url": "https://www.audioasylum.com/audio/general/messages/36/362564.html"}, {"label": "StereoTimes: The Arcici Suspense Rack", "url": "https://stereotimes.com/post/the-arcici-suspense-rack/"}]
+image: {"src": "../../assets/photos/fade-arcici-rack-loaded.webp", "alt": "An Arcici rack at work between a pair of loudspeakers: black corner posts, wood trim, clear acrylic shelves slung one below another and a turntable on the top plate", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/fade-arcici-rack-loaded.webp", "alt": "An Arcici rack at work between a pair of loudspeakers: black corner posts, wood trim, clear acrylic shelves slung one below another and a turntable on the top plate", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
-An empty Arcici Suspension Rack is an unfinished one. Every part may be in place, from the three inner tubes in their wooden tray to the top shelf above them and the spring-steel rods hanging from its plate, and still the thing is waiting.
+An empty Arcici Suspense Rack is an unfinished one. Every part may be in place, from the three inner tubes in their wooden tray to the top shelf above them and the spring-steel rods hanging from its plate, and still the thing is waiting.
 
 What it lacks is weight. Only when the top plate, the hanging shelves and the components on all of them have gathered into one considerable mass, pressing down on the air beneath that plate, does the vertical resonance fall to somewhere around 6 to 8 Hz. Then the structure begins the work for which it was drawn.
 
-The ideal partner for the top platform is equally specific: a turntable with no suspension of its own, and preferably a heavy one. It brings mass and borrows compliance.
+The ideal partner for the top platform is equally specific: a turntable with no suspension of its own, and preferably a heavy one. It brings mass and borrows compliance. The rack cost $2,090 when *StereoTimes* reviewed it, and it makes most sense to an owner with exactly that sort of deck and a lively floor.
 
 ## Ballast as Component
 
@@ -54,7 +58,7 @@ Below the air lies the more unusual half of the design. Up to four further shelv
 
 Each is a sheet of acrylic, notched at its corners to clear the rods. Its underside rests on gaskets of Navcom foam, which sit in turn on sliding speed nuts that can be adjusted and locked. The nuts set the height of a shelf and allow it to be levelled. The foam puts a yielding layer between each shelf and the rods it shares with its neighbours, so that vibration in one has no hard path to the next.
 
-The arrangement asks a little patience of its assembler. Four corners per shelf must agree, and a rack holding four shelves offers sixteen opportunities for disagreement. The reward is freedom of spacing: a tall chassis and a shallow one need not be given identical rooms.
+The arrangement asks a little patience of its assembler. Four corners per shelf must agree, and a rack holding four shelves offers sixteen opportunities for disagreement. *StereoTimes* took about four days over the job, two of them spent refinishing wood that had arrived in an unlovely red stain. The reward is freedom of spacing: a tall chassis and a shallow one need not be given identical rooms.
 
 The hanging mass also answers a problem common to soft platforms. Put a heavy object high on a cushion and it becomes eager to lean, because its centre of gravity sits well above the springs and every nudge finds a lever. The Arcici inverts the case. With shelves and equipment suspended beneath the top plate, the centre of gravity of the loaded assembly can sit below the level at which it is supported. Stability follows from the same fact that makes a plumb bob settle.
 
@@ -74,7 +78,7 @@ A suspensionless design with a heavy plinth presents the happiest case. A cartri
 
 The second caution is electrical. The reviewer advised against placing large amplifiers on the same stand as low-level source gear, because their power supplies would then sit close to circuits handling very small signals. A phono stage applies a great deal of gain, and hum induced ahead of that gain is amplified along with the music. A tall rack invites the eye to fill every level. The wiser hand leaves the power amplifiers elsewhere.
 
-One owner divided a system along just this line. Tuner, streamer and modified disc player lived on the rack, which this owner called the Arcici Suspense, while the amplifiers had a Minus K platform to themselves. Each kind of equipment was given its own foundation, and the big transformers stayed away from the small signals.
+One owner divided a system along just this line. Tuner, streamer and modified disc player lived on the rack, while the amplifiers had a Minus K platform to themselves. Each kind of equipment was given its own foundation, and the big transformers stayed away from the small signals.
 
 There remains the vibration that begins on the shelves themselves. Transformers hum mechanically. Disc transports spin. The reviewer observed that the rack contains internally generated vibration well, and in this context containment is a mixed blessing. The springs that bar the floor's disturbances also cut the structure off from the floor as a place to discharge its own. Some users may therefore want supplemental platforms between components and shelves. The rack deals with the building. It does not promise to referee the neighbours.
 
@@ -88,7 +92,7 @@ As to appearance, one owner called the looks functional rather than attractive. 
 
 Its reputation rests largely on cost and capacity. Arcici offered it as a cheaper alternative to platforms such as the Vibraplane and the Minus K, with the further attraction of accommodating several components in one column. One owner judged its performance fairly comparable with the Minus K and the active version of the Vibraplane, at less expense for a multi-component system. That is a listener's assessment, made without matched measurements, but it explains why the rack was still being discussed as a used bargain years after it left production.
 
-Other testimony is more qualified. A dealer who carried both this rack and the Polycrystal reportedly rated the Arcici the better. Another owner tried it among several isolation products before settling on SRA platforms, and added the useful observation that results depend on the component being treated. A prospective buyer once weighed it against the Sistrum, the Grand Prix Audio Lemans, the Mapleshade Samson and the Immedia E&T Spider, a shortlist on which few designs can have had less in common with a bicycle shop.
+Other testimony is more qualified. A dealer who carried both this rack and the Polycrystal reportedly rated the Arcici the better. The *StereoTimes* reviewer, coming from a cheaper rack already fitted with cones and pads, heard only a small improvement, and thought the Arcici worth its price mainly under components of the first rank. Another owner tried it among several isolation products before settling on SRA platforms, and added the useful observation that results depend on the component being treated. A prospective buyer once weighed it against the Sistrum, the Grand Prix Audio Lemans, the Mapleshade Samson and the Immedia E&T Spider, a shortlist on which few designs can have had less in common with a bicycle shop.
 
 For the used buyer, the questions are practical. Will the room accept a column about five feet high once loaded? Are there heavy components to put on it, preferably ones that gain from isolation? Is there a place elsewhere for the amplifiers? Will somebody attend to the air each week? Four affirmative answers describe a promising home. Ask the seller, too, for the footprint and for the weight the rack has been carrying, as neither a dimensioned drawing nor a maximum load can be quoted here.
 
