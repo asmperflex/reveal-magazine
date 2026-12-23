@@ -9,24 +9,26 @@ next: "index"
 tier: "high"
 category: "amplification"
 product: "Beard Audio P1000"
-dek: "The same account says that production reached a single unit, and that the design was not reliable enough for a second."
-summary: "Mr Beard would not talk about the P1000. That, at least, is how one forum account has it, relaying the word of Chris Found: there was ill feeling, and the man whose name was on the amplifier refused to discuss it."
+dek: "Twelve output valves, one example built, and a designer who would not discuss it."
+summary: "The rarest Beard: a stereo valve amplifier that, by one forum account, was built once and never sold. This is a piece for restorers and the curious, since there is no market price."
 date: "2026-11-22"
 updated: "2026-12-23"
 readMinutes: 8
 type: "Tube Power Amplifier"
-pros: ["About 100 watts per channel into 8 ohms after restoration, by one repairer's figure", "A one-off, by the forum account"]
-cons: ["Said to be not reliable enough for a second to be built", "The surviving unit is reported to need a new power transformer"]
+pros: ["About 100 watts a channel into 8 ohms after repair, by the repairer’s figure", "Triode-connected output stage, twelve valves strong", "By one account the only one made"]
+cons: ["Said to be too unreliable for a second to be built", "Runs very hot, and its owner says it needs a new power transformer", "No complete circuit drawing has come to light"]
 pull: "Mr Beard was entitled to his silence, and the amplifier has honoured it rather well."
-sources: [{"label": "diyAudio: bias tip for beard p1000", "url": "https://www.diyaudio.com/community/threads/bias-tip-for-beard-p1000.339467/"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?30271-beard-feedback&s=5ebf1de4a6e011ba5409d1fd150f0cc8&p=519179#post519179"}, {"label": "World Radio History: magazine archive: Hi Fi News 1990 02 IDX 21", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Hi-Fi-News-UK/IDX/90s/Hi-Fi-News-1990-02-IDX-21.pdf"}, {"label": "homecinema-fr.com", "url": "https://www.homecinema-fr.com/forum/feed.php?f=1030&t=29753553"}]
-image: {"src": "../../assets/photos/fade-beard-audio-p1000-1.webp", "alt": "From the wider Beard Audio range, not the P1000", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-beard-audio-p1000-1.webp", "alt": "From the wider Beard Audio range, not the P1000", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: bias tip for beard p1000", "url": "https://www.diyaudio.com/community/threads/bias-tip-for-beard-p1000.339467/"}, {"label": "The Art of Sound: Beard feedback", "url": "https://theartofsound.net/forum/showthread.php?30271-beard-feedback&p=519179#post519179"}, {"label": "Hi-Fi News, February 1990", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Hi-Fi-News-UK/IDX/90s/Hi-Fi-News-1990-02-IDX-21.pdf"}, {"label": "homecinema-fr.com: Beard thread", "url": "https://www.homecinema-fr.com/forum/feed.php?f=1030&t=29753553"}]
+image: {"src": "../../assets/photos/cut-beard-audio-p1000-sibling.webp", "alt": "A Beard P100 valve amplifier with a black front, gold lettering and heavy handles; it is the smaller sibling of the P1000", "fit": "contain", "tone": "studio", "credit": "springair.de (shows the P100)"}
+thumb: {"src": "../../assets/photos/cut-beard-audio-p1000-sibling.webp", "alt": "A Beard P100 valve amplifier with a black front, gold lettering and heavy handles; it is the smaller sibling of the P1000", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
 Mr Beard would not talk about the P1000. That, at least, is how one forum account has it, relaying the word of Chris Found: there was ill feeling, and the man whose name was on the amplifier refused to discuss it. The same account says that production reached a single unit, and that the design was not reliable enough for a second.
 
 An amplifier with that history might be expected to vanish. This one has left behind a magazine picture, a handful of forum exchanges and an unusually candid repair story, most of it written by people bent over the circuit with a meter, noting what they found and asking one another what it meant. The surviving unit has an owner. He says it needs a new power transformer.
+
+There is no list price to report. The only sum on record is about £250, which one owner says he paid for serial number 0001, around 2011, with its transformer, smoothing capacitors, valves and base plate all missing. It is a machine for a restorer, or for anyone who enjoys a mystery.
 
 ## Shortly to Be Superseded
 

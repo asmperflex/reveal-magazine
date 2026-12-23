@@ -9,26 +9,26 @@ next: "price"
 tier: "high"
 category: "amplification"
 product: "Halcro dm68"
-dek: "His stated aim was a solid-state amplifier that would supersede the valve kind."
-summary: "Before the music, the floor. A pair of dm68s puts 114 kg on it, divided between two towers that each stand 790 mm tall on a 400 mm square plan."
+dek: "A physicist who builds metal detectors sets out to make a transistor amplifier that supersedes the valve."
+summary: "A pair of Australian towers at about $38,000, built to add nothing: 225 watts, distortion counted in parts per million, and a sound that some call cold and others go looking for twice."
 date: "2026-11-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$37,990 / published review"
+price: "$37,990 / US, Enjoy the Music, 2003"
 priceUsd: 37990
 type: "Power Amplifier"
-pros: ["Runs from almost any mains supply", "Praised for transparency and consistent dynamics"]
-cons: ["Adds no warmth, and does not flatter a poor source", "One listener preferred the harmonics of a Pass amplifier"]
+pros: ["Detail and transparency praised in the press and by owners", "225 watts into 8 ohms, with plenty of current in reserve", "Runs from any mains between 85 and 270 volts"]
+cons: ["Krell went further in bass timing and control, says Enjoy the Music", "Some listeners find it cold or clinical", "Repair needs a specialist: settle who will do it first"]
 pull: "A threadbare source stays threadbare, and sounds no more musical here than through any other half-decent amplifier."
-sources: [{"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com//magazine/equipment/0703/halcrodm10dm68.htm"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/theexpo2002/wednesday/"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/theexpo2004/thursday/"}, {"label": "Audiogon: halcro amplifiers dm 68 monoblock power amplifiers pair solid state", "url": "https://www.audiogon.com/listings/lisbjh4a-halcro-amplifiers-dm-68-monoblock-power-amplifiers-pair-solid-state"}, {"label": "Audiogon: halcro dm68 or pass xa 200 5", "url": "https://forum.audiogon.com/discussions/halcro-dm68-or-pass-xa-200-5/post?postid=813371"}, {"label": "What's Best Forum: halcro 30 10 opinions please", "url": "https://www.whatsbestforum.com/threads/halcro-30-10-opinions-please.11455/#top"}, {"label": "AudioKarma: what amplifier and preamp would you buy", "url": "https://audiokarma.org/forums/threads/what-amplifier-and-preamp-would-you-buy.288408/#post-3547407"}, {"label": "halcro.com: DM68 January Issue of MJ", "url": "http://halcro.com/wp-content/uploads/2015/10/DM68_January_Issue_of_MJ_.pdf"}, {"label": "audiotechnique.com: single post", "url": "https://www.audiotechnique.com/single-post/halcro25"}]
-image: {"src": "../../assets/photos/fade-halcro-dm68-1.webp", "alt": "Plan for two: the silver dm68 towers on their wooden base supports, the gold strip between the panels bearing the maker's name and model.", "fit": "cover", "tone": "graphite", "credit": "hifido.co.jp"}
-thumb: {"src": "../../assets/photos/fade-halcro-dm68-1.webp", "alt": "Plan for two: the silver dm68 towers on their wooden base supports, the gold strip between the panels bearing the maker's name and model.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: Halcro dm10 and dm68 review (2003)", "url": "https://www.enjoythemusic.com//magazine/equipment/0703/halcrodm10dm68.htm"}, {"label": "Enjoy the Music: T.H.E. Expo 2002", "url": "https://enjoythemusic.com/theexpo2002/wednesday/"}, {"label": "Enjoy the Music: T.H.E. Expo 2004", "url": "https://enjoythemusic.com/theexpo2004/thursday/"}, {"label": "Audiogon: listing for a used pair", "url": "https://www.audiogon.com/listings/lisbjh4a-halcro-amplifiers-dm-68-monoblock-power-amplifiers-pair-solid-state"}, {"label": "Audiogon: halcro dm68 or pass xa 200 5", "url": "https://forum.audiogon.com/discussions/halcro-dm68-or-pass-xa-200-5"}, {"label": "What's Best Forum: halcro 30 10 opinions please", "url": "https://www.whatsbestforum.com/threads/halcro-30-10-opinions-please.11455/"}, {"label": "AudioKarma: what amplifier and preamp would you buy", "url": "https://audiokarma.org/forums/threads/what-amplifier-and-preamp-would-you-buy.288408/#post-3547407"}, {"label": "MJ (Japan): Halcro DM68", "url": "http://halcro.com/wp-content/uploads/2015/10/DM68_January_Issue_of_MJ_.pdf"}, {"label": "Audiotechnique (Hong Kong): Halcro", "url": "https://www.audiotechnique.com/single-post/halcro25"}]
+image: {"src": "../../assets/photos/cut-halcro-dm68-towers.webp", "alt": "Two silver Halcro dm68 towers on wooden feet, with a gold strip between the panels bearing the name", "fit": "contain", "tone": "studio", "credit": "hifido.co.jp"}
+thumb: {"src": "../../assets/photos/cut-halcro-dm68-towers.webp", "alt": "Two silver Halcro dm68 towers on wooden feet, with a gold strip between the panels bearing the name", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 Before the music, the floor. A pair of dm68s puts 114 kg on it, divided between two towers that each stand 790 mm tall on a 400 mm square plan. The mains is less of a worry, since anything from 85 to 270 VAC will do and there is no selector to set. Household habits may need more negotiation. The power switch works by air pump and the status indicators by optical fibre, sparing the amplifier electrical wiring that could radiate noise, and one owner advises leaving the pair running for a few days before anyone passes judgement.
 
-The room must also supply honest recordings. This amplifier will not repair the other kind.
+The room must also supply honest recordings. This amplifier will not repair the other kind. It was listed at $37,990 in *Enjoy the Music* in 2003, and it is meant for the listener who wants to hear what is on the disc, flattering or otherwise.
 
 **A warning about dimensions.** One published review gives 16 x 31 x 16 inches and labels the order width, depth, height, which would lay the amplifier on its back. A forum listing gives 31.1 inches as the height, and the dealer's metric figures agree with it, as do the photographs. The weight is less disputed: 125 lb in the review, 125.7 lb from the dealer. Measure the doorway anyway.
 
@@ -66,9 +66,9 @@ Slew rate is quoted at 100 V/µs at low signal and 65 V/µs at peak output. It i
 
 On either figure, the direct input is a demanding load. One volt across 450 ohms draws about 2.2 milliamperes; across 100 kohms it draws a hundredth of one. A preamplifier must be comfortable supplying that current before the shorter path can be called an improvement. Ask the seller about gain as well, because we have found no published figure for it, nor for sensitivity or frequency response.
 
-![Service side: the grey cabinet with curved side panels, and the black rear panel carrying knobs, XLR and RCA sockets, gold binding posts and a gold plate.](../../assets/photos/fade-halcro-dm68-2.webp)
+![The back of a Halcro dm68: a grey cabinet between curved sides, with a black panel of sockets and gold binding posts](../../assets/photos/fade-halcro-dm68-back.webp)
 
-*Service side: the grey cabinet with curved side panels, and the black rear panel carrying knobs, XLR and RCA sockets, gold binding posts and a gold plate. Photo: audioexcellence.ca.*
+*The working side. The direct input, the reviewer’s favourite, is among these sockets. Photo: audioexcellence.ca.*
 
 ## 3. What the Truth Costs
 
@@ -98,7 +98,7 @@ Scale appears to suit it. The owner of a pair of **JBL K2 S9500s** in a 40 m² r
 
 With the **ML 32 preamplifier**, one listener counted the system among the clearest and most transparent of his experience, while a forum report of the same pairing calls the bass by far the most explosive its author had heard. This sits awkwardly beside "dry" and "less disciplined than Krell", but the descriptions may not concern the same quality. The force with which a bass drum arrives is one thing; how promptly the note stops is another, and the room has a say in both.
 
-Halcro's own **dm10 preamplifier** resolves the question of inputs. A reviewer who tried the various connections between the two found the direct input the clear winner. That route skips the dm68's buffer, leaving one stage fewer in the chain, and the dm10 is evidently content with the load. The combination was also praised for transparency and for dynamics that stayed consistent. Among **digital sources**, one owner uses a dCS Scarlatti front end, and a sales listing has offered dCS Verdi, Purcell and Elgar+ units together with a pair of dm68s.
+Halcro's own **dm10 preamplifier** resolves the question of inputs. A reviewer who tried the various connections between the two found the direct input the clear winner. That route skips the dm68's buffer, leaving one stage fewer in the chain, and the dm10 is evidently content with the load. The combination was also praised for transparency and for dynamics that stayed consistent, though the same review scored it lower for value than for sound. Among **digital sources**, one owner uses a dCS Scarlatti front end, and a sales listing has offered dCS Verdi, Purcell and Elgar+ units together with a pair of dm68s.
 
 Whatever the partners, allow time. One owner found that the sound changed and opened up after a couple of days of use, so an audition on delivery afternoon would be unfair to everyone involved.
 
