@@ -9,26 +9,26 @@ next: "price"
 tier: "high"
 category: "digital"
 product: "Innuos ZENith Next-Gen"
-dek: "The source is the start of the chain, and whatever noise or timing error leaves it is amplified downstream."
-summary: "Hi-fi+ called it a draw. The contest was between the ZENith Next-Gen and the STATEMENT Next-Gen, the flagship Innuos places above it, and the verdict needs its small print."
+dek: "A server with a blank face, an empty bay and a power supply borrowed from the flagship. The rest is up to the buyer."
+summary: "Hi-Fi+ called it a draw. The contest was between the ZENith Next-Gen and the STATEMENT Next-Gen, the flagship Innuos places above it, and the verdict needs its small print."
 date: "2026-11-07"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$24,100 / £16,400 / €17,300, starting price"
+price: "$24,100 / £16,400, €17,300; no storage or output board"
 priceUsd: 24100
 type: "Network Streamer"
-pros: ["Vibration-damped transformer and pSLC drive for low interference", "Hi-Fi+ winner for servers under £15,000 in 2026"]
-cons: ["Sold without storage or output boards", "One Mk3 owner heard little change in the sound"]
+pros: ["Power supply descended from the STATEMENT flagship", "Storage to 16TB, half of it fitted from outside", "Three output boards to suit the DAC"]
+cons: ["Storage and output board cost extra", "No CD slot", "One Mk3 owner heard little change in the sound"]
 pull: "The external slot is the quietly practical decision here: a growing library need not mean opening the case."
-sources: [{"label": "innuos.com: zen next gen series", "url": "https://innuos.com/zen-next-gen-series/"}, {"label": "innuos.com: zen series", "url": "https://innuos.com/zen-series/"}, {"label": "innuos.com: zenith ng", "url": "https://innuos.com/zenith-ng/?utm_source=Fairaudio_April_2026&utm_medium=Static_Banner_ZENith_Next_Gen_200x150&utm_campaign=Fairaudio_April_2026_Static_Banner_ZENith_Next_Gen_200x150&bcl=78c2ecbc"}, {"label": "Stereophile: innuos audio video show warsaw 2026", "url": "https://stereophile.com/content/innuos-audio-video-show-warsaw-2026"}, {"label": "The Absolute Sound: innuos debuts the new zenith next gen full stack in warsaw", "url": "https://www.theabsolutesound.com/articles/innuos-debuts-the-new-zenith-next-gen-full-stack-in-warsaw/"}, {"label": "Hi-Fi+: awards server under 15k", "url": "https://test.hifiplus.com/articles/2026-awards-server-under-15k/#product_2"}, {"label": "Naim Audio Community: innuos stream 3 nds or 333 555dr", "url": "https://community.naimaudio.com/t/innuos-stream-3-nds-or-333-555dr/41938/37"}, {"label": "What's Best Forum: innuos stream series", "url": "https://www.whatsbestforum.com/threads/innuos-stream-series.40642/#post-1045530"}, {"label": "Audiogon: innuos zen next gen vs pulsar for streaming", "url": "https://forum.audiogon.com/discussions/innuos-zen-next-gen-vs-pulsar-for-streaming"}, {"label": "Naim Audio Community: innuos mk2 zenith vs mk3 zen", "url": "https://community.naimaudio.com/t/innuos-mk2-zenith-vs-mk3-zen/38413/12"}, {"label": "The Absolute Sound: innuos zenith next gen music server", "url": "https://theabsolutesound.substack.com/p/innuos-zenith-next-gen-music-server"}, {"label": "av.watch.impress.co.jp", "url": "https://av.watch.impress.co.jp/docs/news/2097489.html"}]
-image: {"src": "../../assets/photos/fade-innuos-zenith-next-gen-1.webp", "alt": "A black fascia, a small logo at lower left, and a gold triangle on the faceted lid: the front of the ZENith Next-Gen offers little else to read.", "fit": "cover", "tone": "graphite", "credit": "Innuos"}
-thumb: {"src": "../../assets/photos/fade-innuos-zenith-next-gen-1.webp", "alt": "A black fascia, a small logo at lower left, and a gold triangle on the faceted lid: the front of the ZENith Next-Gen offers little else to read.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Innuos: ZEN Next-Gen series", "url": "https://innuos.com/zen-next-gen-series/"}, {"label": "Innuos: ZEN series", "url": "https://innuos.com/zen-series/"}, {"label": "Innuos: ZENith Next-Gen specification and prices", "url": "https://innuos.com/zenith-ng/"}, {"label": "Stereophile: Innuos at Audio Video Show Warsaw", "url": "https://stereophile.com/content/innuos-audio-video-show-warsaw-2026"}, {"label": "The Absolute Sound: Next-Gen full stack in Warsaw", "url": "https://www.theabsolutesound.com/articles/innuos-debuts-the-new-zenith-next-gen-full-stack-in-warsaw/"}, {"label": "Hi-Fi+: 2026 awards, server under £15,000", "url": "https://test.hifiplus.com/articles/2026-awards-server-under-15k/#product_2"}, {"label": "Naim Audio Community: Innuos Stream 3, NDS or 333", "url": "https://community.naimaudio.com/t/innuos-stream-3-nds-or-333-555dr/41938/37"}, {"label": "What's Best Forum: Innuos STREAM series", "url": "https://www.whatsbestforum.com/threads/innuos-stream-series.40642/#post-1045530"}, {"label": "Audiogon: ZEN Next-Gen vs Pulsar for streaming", "url": "https://forum.audiogon.com/discussions/innuos-zen-next-gen-vs-pulsar-for-streaming"}, {"label": "Naim Audio Community: Mk2 ZENith vs Mk3 ZEN", "url": "https://community.naimaudio.com/t/innuos-mk2-zenith-vs-mk3-zen/38413/12"}, {"label": "The Absolute Sound: ZENith Next-Gen music server", "url": "https://theabsolutesound.substack.com/p/innuos-zenith-next-gen-music-server"}, {"label": "AV Watch (Japan): Innuos news", "url": "https://av.watch.impress.co.jp/docs/news/2097489.html"}]
+image: {"src": "../../assets/photos/cut-innuos-zenith-next-gen-1.webp", "alt": "The black Innuos ZENith Next-Gen from the front, with a faceted fascia and a small gold triangle on the lid", "fit": "contain", "tone": "studio", "credit": "Innuos"}
+thumb: {"src": "../../assets/photos/cut-innuos-zenith-next-gen-1.webp", "alt": "The black Innuos ZENith Next-Gen from the front, with a faceted fascia and a small gold triangle on the lid", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-Hi-fi+ called it a draw. The contest was between the ZENith Next-Gen and the STATEMENT Next-Gen, the flagship Innuos places above it, and the verdict needs its small print. The magazine found the ZENith faster and slightly quieter, the STATEMENT more fluid and larger in stage, and suggested that many buyers would actively choose the junior machine. An owner who came to it from the older ZENith Mk3 told a flatter story: very little improvement in the sound, though Roon ran better.
+Hi-Fi+ called it a draw. The contest was between the ZENith Next-Gen and the STATEMENT Next-Gen, the flagship Innuos places above it, and the verdict needs its small print. The magazine found the ZENith faster and slightly quieter, the STATEMENT more fluid and larger in stage, and suggested that many buyers would actively choose the junior machine. An owner who came to it from the older ZENith Mk3 told a flatter story: very little improvement in the sound, though Roon ran better.
 
-Between those two opinions sits a price. It starts at €17,300, £16,400 or $24,100, and it buys a unit with no music storage and no digital output board. It also buys a front panel with nothing on it but a small logo, low on the left, where a Mk3 owner might look for the CD slot.
+Between those two opinions sits a price. It starts at €17,300, £16,400 or $24,100, and it buys a unit with no music storage and no digital output board. The buyer in view already owns a good converter and a library of files or a streaming account. It also buys a front panel with nothing on it but a small logo, low on the left, where a Mk3 owner might look for the CD slot.
 
 ## The Missing Slot
 
@@ -40,7 +40,7 @@ The resemblance to its predecessor misleads. Stereophile described the Mk3 and t
 
 Some regard the lost slot as a step backwards, and they have a case. Ripping now takes an external USB optical drive and an installed SSD, neither of which the starting price includes. Someone with a wall of unripped discs inherits a second object, a cable and a chore. Someone whose library already lives in files, or on Qobuz and TIDAL, gives up nothing. The design bets on which of those two people is buying, and it does not hedge.
 
-![Seen whole against white, the angular seams across the matte lid do the visual work on a chassis specified in 10mm aluminium.](../../assets/photos/fade-innuos-zenith-next-gen-3.webp)
+![Seen whole against white, the angular seams across the matte lid do the visual work on a chassis specified in 10mm aluminium.](../../assets/photos/cut-innuos-zenith-next-gen-3.webp)
 
 *Seen whole against white, the angular seams across the matte lid do the visual work on a chassis specified in 10mm aluminium. Photo: Innuos.*
 
@@ -60,7 +60,7 @@ Storage follows the same logic. Innuos calls its scheme XSM, the Expandable Stor
 
 What the box does all day is also left to its owner. It can be configured as server, as streamer or as both. It will run as a Roon Core or endpoint, act as an HQPlayer NAA endpoint and host AssetUPnP. Qobuz, TIDAL, Deezer, HighResAudio and IDAGIO are supported, as are Spotify Connect, TIDAL Connect, Qobuz Connect and internet radio. Two bridged Gigabit Ethernet ports handle the network side.
 
-The argument for all this is that owners pay only for the storage and output format they need, and can change their minds as the system changes. The argument against is arithmetic. With a starting figure this high, and the drives and boards still to come, "pay for what you need" sounds different from the way it would at a quarter of the sum. Stereophile quoted $20,700 for the unit as equipped, which is less than the $24,100 now given as the bare starting price. The two figures cannot both describe today's order form, so ask a dealer for a written total with your board and drives listed.
+The argument for all this is that owners pay only for the storage and output format they need, and can change their minds as the system changes. The argument against is arithmetic. With a starting figure this high, and the drives and boards still to come, "pay for what you need" sounds different from the way it would at a quarter of the sum. Stereophile quoted $20,700 for the unit as equipped, which is less than the $24,100 now given as the bare starting price. The two figures cannot both describe today's order form, so ask a dealer for a written total with your board and drives listed. Innuos's own list helps: $960 for the SPDIF board, $1,950 for PhoenixUSB, $2,400 for PhoenixI2S, and from $1,100 for a 2TB drive.
 
 ![One silver, one black, each on its own black pedestal: the faceted lid reads differently as the finish changes.](../../assets/photos/fade-innuos-zenith-next-gen-4.webp)
 
@@ -78,17 +78,17 @@ That operating system has a drive to itself: an industrial-grade pSLC SSD, indep
 
 The thinking behind all of it is consistent. The source is the start of the chain, and whatever noise or timing error leaves it is amplified downstream. Innuos names three targets: power noise, vibration and firmware. One can question how much of each survives the journey into a well-designed DAC, but one cannot call the spending unfocused.
 
-The clearest test of that spending is the ZEN Next-Gen, the model below. Hi-fi+ found the ZENith "a lot better" and advised buyers who can stretch to go straight to it instead of planning to upgrade later. The usual explanation, from Innuos and reviewers alike, is the ARC6 supply, the eight-core i7 and the pSLC system drive.
+The clearest test of that spending is the ZEN Next-Gen, the model below. Hi-Fi+ found the ZENith "a lot better" and advised buyers who can stretch to go straight to it instead of planning to upgrade later. The usual explanation, from Innuos and reviewers alike, is the ARC6 supply, the eight-core i7 and the pSLC system drive.
 
 Fairaudio was more specific about tone. It heard a slight lift in the lower midrange of the ZEN Next-Gen, the region that gives a cello or a baritone its bulk, and no such lift in the ZENith. It called the dearer machine neutral, and possibly a touch less full-bodied in the bass than the Antipodes model used for comparison. A listener who likes some extra weight low down should hear both before assuming the Innuos will supply it.
 
-![Stacked three high in grey, faceted fronts aligned and a gold triangle on the top unit, the design language holds up in repetition.](../../assets/photos/fade-innuos-zenith-next-gen-2.webp)
+![Stacked three high in grey, faceted fronts aligned and a gold triangle on the top unit, the design language holds up in repetition.](../../assets/photos/cut-innuos-zenith-next-gen-2.webp)
 
 *Stacked three high in grey, faceted fronts aligned and a gold triangle on the top unit, the design language holds up in repetition. Photo: Innuos.*
 
 ## The Draw, Re-examined
 
-The critics have been generous. Hi-fi+ named the ZENith Next-Gen its 2026 winner for servers under £15,000, ahead of the Euphony Summus and HzProject HzCORE, both Highly Commended. The £16,400 starting price sits above that category's ceiling, which is another reason to confirm current figures. Stereophile lists the machine among its 2026 Recommended Components. Hi-Fi Knights placed it as high on the performance ladder as the STATEMENT Next-Gen while asking for less shelf.
+The critics have been generous. Hi-Fi+ named the ZENith Next-Gen its 2026 winner for servers under £15,000, ahead of the Euphony Summus and HzProject HzCORE, both Highly Commended. The £16,400 starting price sits above that category's ceiling, which is another reason to confirm current figures. Stereophile lists the machine among its 2026 Recommended Components. Hi-Fi Knights placed it as high on the performance ladder as the STATEMENT Next-Gen while asking for less shelf.
 
 The owners form a less unanimous jury. One moved from an Innuos Pulsar and reported a definite gain in presence and detail without fatigue, though short of night and day, and valued having the server inside instead of in a separate box. Another thought the ZENith sounded much better than the Mk3 when running Roon, and credited the more powerful processor. Set beside them the Mk3 owner from our opening, who noticed the better Roon performance but heard little change in the sound.
 

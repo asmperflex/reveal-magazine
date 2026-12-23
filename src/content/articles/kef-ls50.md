@@ -9,7 +9,7 @@ next: "feature"
 tier: "high"
 category: "loudspeakers"
 product: "KEF LS50"
-dek: "A small loudspeaker with a familiar label, and an appetite for amplifier power that the label does not mention."
+dek: "A small loudspeaker with a familiar 8-ohm label, and an appetite for current that the label does not mention."
 summary: "One pair of binding posts. One port, elliptical, offset, flared at both ends."
 date: "2026-11-07"
 updated: "2026-12-23"
@@ -17,12 +17,12 @@ readMinutes: 9
 price: "$1,499.99 / pair, US, 2012"
 priceUsd: 1499.99
 type: "Bookshelf Speaker"
-pros: ["Uni-Q driver and shaped baffle control dispersion", "A compact size with a long record among owners"]
-cons: ["Asks for a strong amplifier", "One owner called the original a major disappointment"]
+pros: ["Very clean decay and even dispersion on the test bench", "More neutral than the LS3/5a it descends from", "One central source for treble and midrange"]
+cons: ["Little output under 40 Hz", "Load falls to about 4 ohms, so it needs a firm amplifier", "One owner called it a major disappointment"]
 pull: "It also explains why an orchestral peak can ask for reserves that a quiet evening never touches."
-sources: [{"label": "au.kef.com", "url": "https://au.kef.com/collections/ls50?utm_campaign=KEF_NP_LOCAL_NA_NA_OTHER_EN_NA_NA_LS50CollectionLaunch_SOL_1014_NA&shpxid=29ae968a-e16a-42d4-acd9-65ff88724549#ResultsList"}, {"label": "us.kef.com: ls50 new finishes moss green sand", "url": "https://us.kef.com/blogs/news/ls50-new-finishes-moss-green-sand"}, {"label": "Stereophile: kef ls50 anniversary model loudspeaker", "url": "https://www.stereophile.com/content/kef-ls50-anniversary-model-loudspeaker"}, {"label": "Stereophile: kef ls50 anniversary model loudspeaker measurements", "url": "https://stereophile.com/content/kef-ls50-anniversary-model-loudspeaker-measurements"}, {"label": "Stereophile: kef ls50 anniversary model loudspeaker page 2", "url": "https://stereophile.com/content/kef-ls50-anniversary-model-loudspeaker-page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/crossover-bandpass-for-ls50-bass-stands-and-ht-syn.65657/page-2#post-2401241"}, {"label": "Naim Audio Community: kef ls50 meta w a sub vs r3 meta", "url": "https://community.naimaudio.com/t/kef-ls50-meta-w-a-sub-vs-r3-meta/40480"}, {"label": "Audiogon: seeking advice to improve my audio system 1000 budget", "url": "https://forum.audiogon.com/discussions/seeking-advice-to-improve-my-audio-system-1000-budget?sort_order=desc"}, {"label": "diyAudio: kef ls50 meta separate mid bass", "url": "https://www.diyaudio.com/community/threads/kef-ls50-meta-separate-mid-bass.435544/"}, {"label": "store.kef.cn", "url": "https://store.kef.cn/collections/ls50?shpxid=f8ad0f52-5918-4af6-b837-35376603c924"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/kef/ls50/"}]
-image: {"src": "../../assets/photos/fade-kef-ls50-1.webp", "alt": "The coaxial face, shown here on the later LS50 Meta: copper-coloured tweeter domes set in dark surrounds, within dark blue-grey cabinets", "fit": "cover", "tone": "graphite", "credit": "vintagetechnologyarchive.com"}
-thumb: {"src": "../../assets/photos/fade-kef-ls50-1.webp", "alt": "The coaxial face, shown here on the later LS50 Meta: copper-coloured tweeter domes set in dark surrounds, within dark blue-grey cabinets", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "KEF Australia: LS50 collection", "url": "https://au.kef.com/collections/ls50?utm_campaign=KEF_NP_LOCAL_NA_NA_OTHER_EN_NA_NA_LS50CollectionLaunch_SOL_1014_NA&shpxid=29ae968a-e16a-42d4-acd9-65ff88724549#ResultsList"}, {"label": "KEF: LS50 new finishes", "url": "https://us.kef.com/blogs/news/ls50-new-finishes-moss-green-sand"}, {"label": "Stereophile: LS50 Anniversary Model review", "url": "https://www.stereophile.com/content/kef-ls50-anniversary-model-loudspeaker"}, {"label": "Stereophile: LS50 measurements", "url": "https://stereophile.com/content/kef-ls50-anniversary-model-loudspeaker-measurements"}, {"label": "Stereophile: LS50 review, page 2", "url": "https://stereophile.com/content/kef-ls50-anniversary-model-loudspeaker-page-2"}, {"label": "Audio Science Review: crossover for LS50 and bass stands", "url": "https://www.audiosciencereview.com/forum/index.php?threads/crossover-bandpass-for-ls50-bass-stands-and-ht-syn.65657/page-2#post-2401241"}, {"label": "Naim Audio Community: LS50 Meta with a subwoofer vs R3 Meta", "url": "https://community.naimaudio.com/t/kef-ls50-meta-w-a-sub-vs-r3-meta/40480"}, {"label": "Audiogon: advice to improve my system", "url": "https://forum.audiogon.com/discussions/seeking-advice-to-improve-my-audio-system-1000-budget?sort_order=desc"}, {"label": "diyAudio: LS50 Meta with a separate mid-bass", "url": "https://www.diyaudio.com/community/threads/kef-ls50-meta-separate-mid-bass.435544/"}, {"label": "KEF China: LS50 collection", "url": "https://store.kef.cn/collections/ls50?shpxid=f8ad0f52-5918-4af6-b837-35376603c924"}, {"label": "Vintage Technology Archive: KEF LS50", "url": "https://vintagetechnologyarchive.com/audio/kef/ls50/"}, {"label": "Stereophile: LS50 specifications", "url": "https://www.stereophile.com/content/kef-ls50-anniversary-model-loudspeaker-specifications"}]
+image: {"src": "../../assets/photos/fade-kef-ls50-1.webp", "alt": "Close view of the KEF LS50 driver, copper-coloured cone around a finned tweeter guide, with LS50 and 50th Anniversary Model on the ring", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/fade-kef-ls50-1.webp", "alt": "Close view of the KEF LS50 driver, copper-coloured cone around a finned tweeter guide, with LS50 and 50th Anniversary Model on the ring", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -32,7 +32,7 @@ Photographs tend to leave this side out, yet each of those features opens onto a
 
 ## The Solved Face
 
-Turn the cabinet around and the questions have mostly been answered. KEF introduced the LS50 in 2012, at US$1499.99 a pair, as its 50th Anniversary Model. The stated aim was an "engineer's loudspeaker", its design settled by engineering parameters and sonic performance ahead of marketing requirements, and the tools were finite element analysis, boundary element analysis and computational fluid dynamics.
+Turn the cabinet around and the questions have mostly been answered. KEF introduced the LS50 in 2012, at $1,499.99 a pair, as its 50th Anniversary Model. It was offered to people with small rooms who wanted a monitor's manners and could live without deep bass. The stated aim was an "engineer's loudspeaker", its design settled by engineering parameters and sonic performance ahead of marketing requirements, and the tools were finite element analysis, boundary element analysis and computational fluid dynamics.
 
 The driver is KEF's Uni-Q coaxial array. A 1-inch aluminium-dome tweeter sits on the central pole-piece of a 5.25-inch woofer with an aluminium-magnesium alloy cone, and the woofer works below 2.2 kHz. Because the tweeter occupies the woofer's acoustic centre, the two ranges leave from a common axis. A listener who rises a few inches in the chair is spared much of the shifting path-length difference that a vertically stacked pair of drivers must manage, which bears directly on how firmly a centred voice can hold its place and timbre.
 
@@ -60,9 +60,9 @@ Something was conceded. The LS3/5a's sealed box gave more apparent low-bass exte
 
 The alignment explains much of this. The LS50 is reflex-loaded, with the port tuned to 52 Hz. A sealed box rolls away gently below its resonance, while a reflex system falls more steeply below port tuning. Stereophile duly found very little audible output under 40 Hz, so the lowest organ pedals and the deepest synthesised foundations are suggested by their harmonics more than delivered at full weight.
 
-![A domestic setting of the kind the concept was moved into, pictured with the later LS50 Meta in white on black stands, near a turntable and records](../../assets/photos/fade-kef-ls50-2.webp)
+![A pair of KEF LS50s on black stands in front of taller KEF floorstanders in a curtained show room](../../assets/photos/fade-kef-ls50-2.webp)
 
-*A domestic setting of the kind the concept was moved into, pictured with the later LS50 Meta in white on black stands, near a turntable and records. Photo: KEF.*
+*The LS50 pair on stands at a 2012 show, in front of larger KEF floorstanders. Photo: Stereophile.*
 
 Sensitivity moved in the right direction. Stereophile measured 84.5 dB for 2.83 V at one metre, close to the specified 85 dB. That is a little lower than average but 2 dB above the LS3/5a, so the descendant needs less voltage than its forebear for a given level, while still needing more than many of its neighbours on a dealer's shelf.
 
@@ -82,19 +82,19 @@ The advice in circulation is not quite unanimous. One owners' forum post quotes 
 
 Output impedance is the less advertised half of the problem. It forms a voltage divider with the speaker. Take an amplifier with 1 ohm at its output: the level falls by about 1.9 dB where the load is 4 ohms, but by only about 0.5 dB at a hypothetical 16-ohm point elsewhere on the curve. The amplifier's response begins to trace the speaker's impedance. With a tube design of this kind the likely penalty is a lean mid-bass, the cello losing some of its body while the registers around it hold their ground.
 
-One owner of the original LS50 has called it "bordering unusable" and a major disappointment. The verdict arrives without a diagnosis. A speaker with this impedance curve and this sensitivity can plainly be mismatched, and a thin or strained result from the wrong partner is one possible explanation. So are the room, the placement and the simple possibility that its restrained low bass was not what he wanted.
+One owner of the original LS50 has called it "bordering unusable" and a major disappointment. The verdict arrives without a diagnosis. A speaker with this impedance curve and this sensitivity can plainly be mismatched, and a thin or strained result from the wrong partner is one possible explanation. So are the room, the placement and the simple possibility that its restrained low bass was not what that owner wanted.
 
 ## Current or Damping?
 
 The case for current has plenty of witnesses. Owners have used a NAD 375BEE, and a Parasound integrated rated at 165 W per channel. A Musical Fidelity M6si has been suggested, as has an Adcom GFA-555. One owner describes the speaker as a challenging load that requires some current, and others doubt that an integrated such as the Hegel H95 is enough, a caution best treated as a prompt to check behaviour into 4 ohms, since it is opinion and not a measured finding against that amplifier.
 
-A dissenting owner tells a different story. He reports success with a restored Dynakit Stereo 35, a tube design, and with a Pass DIY Sony VFET amplifier of 15 W per channel, using an Audio Research LS7 line stage. The usual condition attached to such pairings is low output impedance and good damping. They make sense when one remembers that moderate listening in a modest room may call on only a few watts, at which point control of the load matters more than a large number printed in a specification.
+A dissenting owner tells a different story, and reports success with a restored Dynakit Stereo 35, a tube design, and with a Pass DIY Sony VFET amplifier of 15 W per channel, using an Audio Research LS7 line stage. The usual condition attached to such pairings is low output impedance and good damping. They make sense when one remembers that moderate listening in a modest room may call on only a few watts, at which point control of the load matters more than a large number printed in a specification.
 
 The two camps are answering different questions. Current capability governs what happens when the music is loud and the impedance is low. Output impedance governs tonal balance at every level, including a whisper. A powerful amplifier with poor damping can still tilt the response, while a small one with good damping can keep the balance intact until the moment it runs out.
 
-![The later LS50 Meta, white with copper-coloured drive units, beside its open carton and accessory bag; choosing the amplifier is left to you](../../assets/photos/fade-kef-ls50-3.webp)
+![Cutaway drawing of the KEF LS50 cabinet with cross-braces, port tube and crossover board](../../assets/photos/fade-kef-ls50-3.webp)
 
-*The later LS50 Meta, white with copper-coloured drive units, beside its open carton and accessory bag; choosing the amplifier is left to you. Photo: vintagetechnologyarchive.com.*
+*The cabinet cut open: cross-braces, port and crossover board behind the curved baffle. Photo: Stereophile.*
 
 Some owners work on the other side of the problem. One approach under discussion for the original LS50 uses the parametric equaliser in a WiiM Amp Ultra, with REW software and a UMIK microphone, to apply a high-pass filter and manage the bass. A reflex port stops restraining the cone below its tuning frequency, so relieving the 5.25-inch woofer of the lowest octave curbs excursion where it is least productive, and should help keep the midrange clean at higher levels. The same concern with safe output and distortion has surfaced among owners considering bass stands.
 

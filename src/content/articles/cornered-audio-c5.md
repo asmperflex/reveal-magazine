@@ -1,6 +1,6 @@
 ---
 title: "The Speaker That Will Not Stand: Cornered Audio C5"
-seoTitle: "Cornered Audio C5 review: owners' reports"
+seoTitle: "Cornered Audio C5 review: owners' reports and price"
 brand: "cornered-audio"
 kind: "review"
 layout: "noir"
@@ -9,24 +9,26 @@ next: "cards"
 tier: "high"
 category: "loudspeakers"
 product: "Cornered Audio C5"
-dek: "Two rear faces follow the two walls of a corner, so that no wedge of air is left behind the box."
+dek: "Two rear faces follow the two walls of a corner. Put it there and it holds its own; put it on a stand and the bass goes missing."
 summary: "Put the Cornered Audio C5 on a pair of stands and it will let you down. Reviewers who tried it, giving the speaker the free air any compact monitor would be grateful for, heard an unnaturally light sound with weakened bass."
 date: "2026-11-05"
 updated: "2026-12-23"
 readMinutes: 9
+price: "€799 / each, German dealer"
+priceUsd: 930
 type: "Loudspeaker"
-pros: ["Fits a corner or a wall with no wasted space", "Slim, tidy and consistent"]
-cons: ["Limits show when it is asked for scale", "Compression at high level is left unstated"]
+pros: ["Fits a corner with no bracket and no dead space", "Wide 120-degree spread and an easy 8-ohm load", "Holds its own against ordinary compact speakers, one German test found"]
+cons: ["Sounds thin on stands or away from walls", "Wants true right-angled corners", "Deep bass needs a subwoofer"]
 pull: "The designer's stated problem was the corner itself."
-sources: [{"label": "cornered.dk: Datasheet C5 print", "url": "http://cornered.dk/speak2me/wp-content/uploads/2016/11/Datasheet_C5_print.pdf"}, {"label": "cornered.dk: speakers for meeting rooms", "url": "http://cornered.dk/speak2me/products/speakers-for-meeting-rooms/#details"}, {"label": "cornered.dk: french what hi fi just tested the c5 in both stereo and home cinema", "url": "http://cornered.dk/speak2me/news/french-what-hi-fi-just-tested-the-c5-in-both-stereo-and-home-cinema-applications-giving-it-very-high-marks/"}, {"label": "cornered-audio.com", "url": "https://www.cornered-audio.com/team/c5"}, {"label": "richersounds.com: cornered audio c5 black 1", "url": "https://www.richersounds.com/cornered-audio-c5-black-1/"}, {"label": "audio.com.pl: Cornered Audio C3 C4 C5 C6", "url": "https://audio.com.pl/files/dxz/2289-Cornered_Audio_C3_C4_C5_C6.pdf"}, {"label": "auditorium.de: cornered audio c5 cornered speakers for 90 degree corner mounting black", "url": "https://www.auditorium.de/en/speakers/speakers/built-in-speakers/cornered-audio-c5-cornered-speakers-for-90-degree-corner-mounting-black"}, {"label": "hifikit.se", "url": "https://www.hifikit.se/hogtalare/vagghogtalare/c5.html"}, {"label": "hifitest.de: cornered audio c5 5315", "url": "https://www.hifitest.de/test/lautsprecher-stereo/cornered-audio-c5-5315"}]
-image: {"src": "../../assets/photos/fade-cornered-audio-c5-1.webp", "alt": "The accused, front exposed: one tweeter, two cone units in a black baffle, and red and black terminals between them", "fit": "cover", "tone": "graphite", "credit": "playbackcustom.com"}
-thumb: {"src": "../../assets/photos/fade-cornered-audio-c5-1.webp", "alt": "The accused, front exposed: one tweeter, two cone units in a black baffle, and red and black terminals between them", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Cornered Audio: C5 datasheet", "url": "http://cornered.dk/speak2me/wp-content/uploads/2016/11/Datasheet_C5_print.pdf"}, {"label": "Cornered Audio: speakers for meeting rooms", "url": "http://cornered.dk/speak2me/products/speakers-for-meeting-rooms/#details"}, {"label": "Cornered Audio: What Hi-Fi France tests the C5", "url": "http://cornered.dk/speak2me/news/french-what-hi-fi-just-tested-the-c5-in-both-stereo-and-home-cinema-applications-giving-it-very-high-marks/"}, {"label": "Cornered Audio: C5 product page", "url": "https://www.cornered-audio.com/team/c5"}, {"label": "Richer Sounds: C5 in black", "url": "https://www.richersounds.com/cornered-audio-c5-black-1/"}, {"label": "Audio (Poland): C3, C4, C5 and C6 test", "url": "https://audio.com.pl/files/dxz/2289-Cornered_Audio_C3_C4_C5_C6.pdf"}, {"label": "auditorium.de: C5 listing and price", "url": "https://www.auditorium.de/en/speakers/speakers/built-in-speakers/cornered-audio-c5-cornered-speakers-for-90-degree-corner-mounting-black"}, {"label": "HiFi-kit (Sweden): C5", "url": "https://www.hifikit.se/hogtalare/vagghogtalare/c5.html"}, {"label": "HiFi Test (Germany): C5 review", "url": "https://www.hifitest.de/test/lautsprecher-stereo/cornered-audio-c5-5315"}]
+image: {"src": "../../assets/photos/cut-cornered-audio-c5-1.webp", "alt": "The Cornered Audio C5 in white without its grille: a tweeter, two cones and red and black terminals between them", "fit": "contain", "tone": "studio", "credit": "Playback Custom"}
+thumb: {"src": "../../assets/photos/cut-cornered-audio-c5-1.webp", "alt": "The Cornered Audio C5 in white without its grille: a tweeter, two cones and red and black terminals between them", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
 Put the Cornered Audio C5 on a pair of stands and it will let you down. Reviewers who tried it, giving the speaker the free air any compact monitor would be grateful for, heard an unnaturally light sound with weakened bass. The larger C6 fared no better, and its treble stood out more sharply still. A loudspeaker intended to fill medium and large rooms had declined to do anything of the kind.
 
-One could call this a defect and close the file. Yet a defect is a failure to do what was intended, and it is far from clear that anyone at Cornered Audio intended this loudspeaker ever to see a stand. The C5 is the original model in the company's C-series, a compact enclosure made for the corner of a room and suggested for lounges, cafés and conference rooms as readily as for stereo or cinema at home.
+One could call this a defect and close the file. Yet a defect is a failure to do what was intended, and it is far from clear that anyone at Cornered Audio intended this loudspeaker ever to see a stand. The C5 is the original model in the company's C-series, a compact enclosure made for the corner of a room and suggested for lounges, cafés and conference rooms as readily as for stereo or cinema at home. It is sold singly: one German dealer lists it at €799 each.
 
 That description will not calm the serious listener. The corner is where low frequencies gather and thicken, and where most placement advice tells us not to go. It is also where a manufacturer might send a small box in the hope that two walls will do the work its own cone cannot, while a sympathetic buyer, pleased to have some floor back, agrees not to ask too many questions. Suspicion is reasonable. So is the question of whether we are looking at a weakness or a decision.
 
@@ -56,7 +58,7 @@ Installation hardware is where thought often runs out in a product of this kind.
 
 ![A cream-white angled enclosure with a pale grey front, mounted against a white wall above a black surface](../../assets/photos/fade-cornered-audio-c5-3.webp)
 
-*A cream-white angled enclosure with a pale grey front, mounted against a white wall above a black surface. Photo: concertoaudio.com.*
+*A cream-white angled enclosure with a pale grey front, mounted against a white wall above a black surface. Photo: Concerto Audio.*
 
 Does the build support the claim? It supports the claim that this was designed as a corner loudspeaker from the start. That is narrower than the claim that it works, and more interesting than I had expected to have to grant.
 
@@ -76,7 +78,7 @@ One should not expect from this a promise of exact stereo placement. That depend
 
 ![Two black enclosures mounted on white walls, keeping company with framed prints, a black chair and a dark floor](../../assets/photos/fade-cornered-audio-c5-2.webp)
 
-*Two black enclosures mounted on white walls, keeping company with framed prints, a black chair and a dark floor. Photo: hifitest.de.*
+*Two black enclosures mounted on white walls, keeping company with framed prints, a black chair and a dark floor. Photo: HiFi Test.*
 
 And here I must begin, with some reluctance, to give ground. One German verdict was that, extreme volume and very deep bass excepted, the C5 holds its own against conventional compact speakers. The exceptions are real, and they are the ones the specification would lead us to expect. What remains after subtracting them is most of what most people play at home. A speaker that gives up the floor, the stand and the bracket, and can still be compared with ordinary monitors, has answered the first charge. The dependence does buy something.
 

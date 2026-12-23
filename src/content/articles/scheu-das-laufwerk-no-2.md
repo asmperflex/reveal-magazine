@@ -9,19 +9,20 @@ next: "index"
 tier: "high"
 category: "analogue"
 product: "Scheu Analog Das Laufwerk No.2"
-dek: "A string that stretches less than rubber leaves less elastic give between motor and platter, so the two are more directly coupled."
+dek: "A heavy, unsprung turntable that swapped a chamber of lead for layers of acrylic, steel and bronze, with room for three arms."
 summary: "Das Laufwerk No.1 bought its stability with a chamber full of lead shot, and paid for it in bulk. Its successor threw the chamber out."
 date: "2026-11-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€4,850 / basic turntable, STEREO, 2009"
+price: "€4,850 / without arm, STEREO, 2009"
+priceUsd: 6700
 type: "Turntable"
-pros: ["Wide, tall stage and an open midrange in one comparison", "Motor pod can be exchanged"]
-cons: ["Original motor pod is its weak point, say several owners", "Lean to some listeners"]
+pros: ["Wide, tall stage and an open, grain-free midrange", "Up to three arms around one platter", "Separate motor can be upgraded later"]
+cons: ["Original motor pod is the weak point, say several owners", "Less deep bass than a Kuzma Stabi Reference", "Arm, support and motor add to the bill"]
 pull: "A weakness that can be lifted off the shelf and exchanged is a different thing from a weakness built into the chassis."
-sources: [{"label": "scheu-analog.de: product page", "url": "https://www.scheu-analog.de/product-page/no2"}, {"label": "scheu-analog.de: vorfhrgert laufwerk no2 in transparent", "url": "https://www.scheu-analog.de/product-page/vorf%C3%BChrger%C3%A4t-laufwerk-no2-in-transparent"}, {"label": "scheu-analog.de: presse laufwerk2 stereo 2009 05 de", "url": "http://www.scheu-analog.de/wp-content/uploads/presse/presse_laufwerk2_stereo_2009_05_de.pdf"}, {"label": "Audiogon: scheu analog das laufwerk no 2 slate demo mint turntables", "url": "https://www.audiogon.com/listings/lis9j85d-scheu-analog-das-laufwerk-no-2-slate-demo-mint-turntables"}, {"label": "AudioKarma: what turntable under 5k", "url": "https://audiokarma.org/forums/threads/what-turntable-under-5k.960429/page-2#post-14802140"}, {"label": "What's Best Forum: a consolidation of analog gear thought experiment", "url": "https://www.whatsbestforum.com/threads/a-consolidation-of-analog-gear-thought-experiment.38136/#post-939346"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/22270-tw-raven-vs-scheu-das-laufwerk/&postID=251016#post251016"}, {"label": "hifishow.ru: podrobnyy obzor tekhnologiy i modelnogo ryada proizvoditelya scheu analog", "url": "https://hifishow.ru/visitors/press/news/podrobnyy-obzor-tekhnologiy-i-modelnogo-ryada-proizvoditelya-scheu-analog-opublikoval-portal-stereo-/"}, {"label": "stereo.ru: rrfdh vinilovye proigryvateli scheu analog svyazannye mononityu", "url": "https://stereo.ru/p/rrfdh-vinilovye-proigryvateli-scheu-analog-svyazannye-mononityu"}]
-image: {"src": "../../assets/photos/fade-scheu-das-laufwerk-no-2-1.webp", "alt": "The No.2 with black plinth, frosted translucent platter, separate cylindrical motor unit and chrome-finished tonearm base", "fit": "cover", "tone": "graphite", "credit": "tnt-audio.com"}
-thumb: {"src": "../../assets/photos/fade-scheu-das-laufwerk-no-2-1.webp", "alt": "The No.2 with black plinth, frosted translucent platter, separate cylindrical motor unit and chrome-finished tonearm base", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Scheu Analog: No.2 product page", "url": "https://www.scheu-analog.de/product-page/no2"}, {"label": "Scheu Analog: demonstration No.2 in clear acrylic", "url": "https://www.scheu-analog.de/product-page/vorf%C3%BChrger%C3%A4t-laufwerk-no2-in-transparent"}, {"label": "STEREO, May 2009: No.2 test (PDF)", "url": "http://www.scheu-analog.de/wp-content/uploads/presse/presse_laufwerk2_stereo_2009_05_de.pdf"}, {"label": "Audiogon: a slate No.2 for sale", "url": "https://www.audiogon.com/listings/lis9j85d-scheu-analog-das-laufwerk-no-2-slate-demo-mint-turntables"}, {"label": "AudioKarma: what turntable under $5,000?", "url": "https://audiokarma.org/forums/threads/what-turntable-under-5k.960429/page-2#post-14802140"}, {"label": "What's Best Forum: consolidating analogue gear", "url": "https://www.whatsbestforum.com/threads/a-consolidation-of-analog-gear-thought-experiment.38136/#post-939346"}, {"label": "Analog Forum (Germany): TW Raven vs Scheu Das Laufwerk", "url": "https://www.analog-forum.de/wbboard/index.php?thread/22270-tw-raven-vs-scheu-das-laufwerk/&postID=251016#post251016"}, {"label": "Hi-Fi Show (Russia): the Scheu range", "url": "https://hifishow.ru/visitors/press/news/podrobnyy-obzor-tekhnologiy-i-modelnogo-ryada-proizvoditelya-scheu-analog-opublikoval-portal-stereo-/"}, {"label": "Stereo.ru: Scheu turntables and the string drive", "url": "https://stereo.ru/p/rrfdh-vinilovye-proigryvateli-scheu-analog-svyazannye-mononityu"}, {"label": "TNT-Audio: No.2 review, February 2007", "url": "https://www.tnt-audio.com/sorgenti/scheu_n2a_e.html"}]
+image: {"src": "../../assets/photos/fade-scheu-das-laufwerk-no-2-1.webp", "alt": "The Scheu No.2 with black plinth, thick frosted platter, separate round motor and a silver arm on a clear base", "fit": "cover", "tone": "graphite", "credit": "TNT-Audio"}
+thumb: {"src": "../../assets/photos/fade-scheu-das-laufwerk-no-2-1.webp", "alt": "The Scheu No.2 with black plinth, thick frosted platter, separate round motor and a silver arm on a clear base", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -29,7 +30,7 @@ Das Laufwerk No.1 bought its stability with a chamber full of lead shot, and pai
 
 That was a riskier decision than it sounds. The belief that what is heavy will be still, and that what is still will let the stylus get on with its work, has served turntable designers well. It leaves a question behind, though. Must mass be piled up in one place, or can some of its duties be handed to the order in which one material meets another?
 
-Scheu Analog's Das Laufwerk No.2 is an answer to that question. It was developed under Ulla Scheu after the death of the company's founder, Thomas Scheu, and it sits above both the Premier and the No.1 in the range. It keeps the inherited name and sets aside the inherited ballast. One need not be sentimental about succession to find this interesting: a design was carried forward by taking something out of it.
+Scheu Analog's Das Laufwerk No.2 is an answer to that question. It was developed under Ulla Scheu after the death of the company's founder, Thomas Scheu, and it sits above both the Premier and the No.1 in the range. STEREO listed it at €4,850 in 2009 without an arm, for a buyer who likes to choose the arm, the motor and the support one by one. It keeps the inherited name and sets aside the inherited ballast. One need not be sentimental about succession to find this interesting: a design was carried forward by taking something out of it.
 
 ## The Chamber Removed
 
@@ -55,7 +56,7 @@ The bearing is inverted, with a ceramic ball at the thrust point. Where a conven
 
 ![Two arms, one gold-toned and one black, flank the frosted white platter, with the black cylindrical motor housing at the left](../../assets/photos/fade-scheu-das-laufwerk-no-2-2.webp)
 
-*Two arms, one gold-toned and one black, flank the frosted white platter, with the black cylindrical motor housing at the left. Photo: hifiaudio.com.ua.*
+*Two arms, one gold-toned and one black, flank the frosted white platter, with the black cylindrical motor housing at the left. Photo: Hi-Fi Audio (Ukraine).*
 
 The motor lives outside all this, in its own pod of solid machined aluminium, black anodised or highly polished. It is an electronically commutated DC type, identified by the German magazine STEREO as a Pabst. Two speeds are provided, each with its own fine adjustment. Power may cross the gap by flat belt, round belt or nylon string, and the manufacturer prefers the string.
 
@@ -65,7 +66,7 @@ A plausible mechanism is easy to propose. A string that stretches less than rubb
 
 ![Detail of a brushed aluminium platter with gold-coloured hub, six screws and steel spindle above a gloss-black plinth, with a clear acrylic arm base at the right; the standard platter is acrylic](../../assets/photos/fade-scheu-das-laufwerk-no-2-3.webp)
 
-*Detail of a brushed aluminium platter with gold-coloured hub, six screws and steel spindle above a gloss-black plinth, with a clear acrylic arm base at the right; the standard platter is acrylic. Photo: tnt-audio.com.*
+*Detail of a brushed aluminium platter with gold-coloured hub, six screws and steel spindle above a gloss-black plinth, with a clear acrylic arm base at the right; the standard platter is acrylic. Photo: TNT-Audio.*
 
 ## The Question Moves Outboard
 
@@ -75,7 +76,7 @@ Because the motor stands alone, it can be replaced without disturbing anything e
 
 The bass belongs to the same discussion. Some listeners call it lean, or at least not extremely deep, and one owner traces the slimness to the drive concept itself. The complaint takes clearer shape in a comparison published by TNT in February 2007, which set the No.2 beside the Kuzma Stabi Reference with the same arm and cartridge.
 
-The Kuzma reached lower. Its soundstage also extended further back, though the picture as a whole was smaller. The Scheu threw a wider and taller stage, sounded the more engaged of the two, and had the more open midrange, without grain.
+The Kuzma reached lower. Its soundstage also extended further back, though the picture as a whole was smaller. The Scheu threw a wider and taller stage, sounded the more engaged of the two, and had the more open midrange, without grain. The reviewer owned the Kuzma and still preferred it; friends in the same room preferred the Scheu.
 
 Those findings read like a portrait of two temperaments. Grain, where it exists, is a fine roughness laid over everything alike, over a bowed string and a singer's breath, until the two share a texture that belongs to neither. Its absence lets them differ. It is tempting to credit the layered plinth and the high-set bearing for some of that, but a comparison of whole turntables cannot apportion praise among their parts. Nor can it apportion blame. For the shallower bass the drive is a suspect, and an owner has named it, but a suspect is all it is.
 
@@ -101,4 +102,4 @@ And one participant, having considered the best turntables, found the difference
 
 That last thought is the uncomfortable one, because the No.2 is so generous with things to set. Arms, strings, motors and supports each offer a way to be right and several ways to be slightly wrong. The buyer who will suit it best is the one who regards that as an invitation, and who has kept something back for the motor and the arm.
 
-So where did the mass go? Some of it stayed, in the platter and in the layers of the plinth. Some of it, if the man with the concrete is to be believed, simply moved downstairs. The rest was exchanged for something no scale will register: the patience of the person kneeling beside the turntable, adjusting a spike by a fraction of a turn, and then sitting down to listen again.
+So where did the mass go? Some of it stayed, in the platter and in the layers of the plinth. Some of it, if the owner with the concrete is to be believed, simply moved downstairs. The rest was exchanged for something no scale will register: the patience of the person kneeling beside the turntable, adjusting a spike by a fraction of a turn, and then sitting down to listen again.

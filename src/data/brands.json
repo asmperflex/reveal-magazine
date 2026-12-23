@@ -937,51 +937,71 @@
   "id": "marantz",
   "name": "Marantz",
   "origin": "Japan",
-  "dek": "Japanese audio brand founded in New York in 1953.",
+  "dek": "A New York name from 1953, now Japanese, known for gold faceplates and a warm house sound.",
   "tier": "high",
-  "creed": "First in Reveal: the Marantz Model 10.",
-  "philosophy": "Reveal's first piece on this house looks at the Marantz Model 10.",
-  "hallmarks": []
+  "creed": "Warmth, with the measurements to match.",
+  "philosophy": "Saul Marantz began by building a preamplifier for himself in New York. The company later moved to Japan, where its amplifiers and players are engineered. The Model 10 still borrows its round window from the Model 9 valve amplifier of 1960.",
+  "hallmarks": [
+   "Porthole display",
+   "HDAM amplifier modules",
+   "Shirakawa factory, Japan"
+  ]
  },
  {
   "id": "ryan-speakers",
   "name": "Ryan Speakers",
   "origin": "California, USA",
-  "dek": "American loudspeaker maker.",
+  "dek": "A Californian maker of quiet, heavily built loudspeakers with drivers of its own design.",
   "tier": "high",
-  "creed": "First in Reveal: the Ryan Speakers S610.",
-  "philosophy": "Reveal's first piece on this house looks at the Ryan Speakers S610.",
-  "hallmarks": []
+  "creed": "Silence the box first.",
+  "philosophy": "Ryan spends its budget on cabinet walls and in-house drivers, tuned with Klippel analysis and laser vibrometry. The Tempus is the flagship; the S-Series brings the same thinking to ordinary rooms.",
+  "hallmarks": [
+   "Constrained-layer cabinets",
+   "In-house drivers",
+   "Beryllium domes"
+  ]
  },
  {
   "id": "mytek",
   "name": "Mytek Digital",
   "origin": "New York, USA",
-  "dek": "Maker of digital converters with studio roots.",
+  "dek": "New York converters with studio roots, built to do several jobs from one box.",
   "tier": "high",
-  "creed": "First in Reveal: the Mytek Digital Manhattan II.",
-  "philosophy": "Reveal's first piece on this house looks at the Mytek Digital Manhattan II.",
-  "hallmarks": []
+  "creed": "One box, many jobs.",
+  "philosophy": "Mytek came to home audio from professional converters. Its Brooklyn and Manhattan models combine DAC, analogue preamplifier and headphone amplifier, with optional cards for phono and network.",
+  "hallmarks": [
+   "Studio-derived converters",
+   "Analogue volume control",
+   "Optional phono and network cards"
+  ]
  },
  {
   "id": "kef",
   "name": "KEF",
   "origin": "Maidstone, United Kingdom",
-  "dek": "British loudspeaker maker founded in 1961.",
+  "dek": "British loudspeakers since 1961, known for the coaxial Uni-Q driver.",
   "tier": "high",
-  "creed": "First in Reveal: the KEF LS50.",
-  "philosophy": "Reveal's first piece on this house looks at the KEF LS50.",
-  "hallmarks": []
+  "creed": "One point for the whole voice.",
+  "philosophy": "Founded by Raymond Cooke in Kent, KEF supplied the drivers of the BBC's LS3/5a and went on to put the tweeter in the middle of the woofer. Uni-Q now runs from the small LS50 to the largest models.",
+  "hallmarks": [
+   "Uni-Q coaxial driver",
+   "LS3/5a heritage",
+   "Computer-modelled cabinets"
+  ]
  },
  {
   "id": "scheu",
   "name": "Scheu Analog",
   "origin": "Berlin, Germany",
-  "dek": "German maker of turntables with acrylic platters.",
+  "dek": "German turntables with thick acrylic platters, separate motors and room for several arms.",
   "tier": "high",
-  "creed": "First in Reveal: the Scheu Analog Das Laufwerk No.2.",
-  "philosophy": "Reveal's first piece on this house looks at the Scheu Analog Das Laufwerk No.2.",
-  "hallmarks": []
+  "creed": "Mass, kept simple.",
+  "philosophy": "Thomas Scheu made his name with heavy acrylic platters and turntables that owners could build up in stages. Ulla Scheu has carried the company on, and the No.2 dates from that period.",
+  "hallmarks": [
+   "80 mm acrylic platters",
+   "String drive",
+   "Inverted ceramic bearings"
+  ]
  },
  {
   "id": "rotel",
@@ -1404,31 +1424,43 @@
   "id": "innuos",
   "name": "Innuos",
   "origin": "Portugal",
-  "dek": "Portuguese maker of music servers and streamers.",
+  "dek": "Portuguese music servers and streamers built around quiet power supplies and in-house software.",
   "tier": "high",
-  "creed": "First in Reveal: the Innuos ZENith Next-Gen.",
-  "philosophy": "Reveal's first piece on this house looks at the Innuos ZENith Next-Gen.",
-  "hallmarks": []
+  "creed": "Quiet at the source.",
+  "philosophy": "Innuos treats the server as the first link of the chain: clean power, low vibration, and its own Sense software. The range runs from the PULSE and STREAM machines to the STATEMENT Next-Gen.",
+  "hallmarks": [
+   "ARC6 power supplies",
+   "Sense operating system",
+   "Swappable output boards"
+  ]
  },
  {
   "id": "mirage",
   "name": "Mirage",
   "origin": "Canada",
-  "dek": "Canadian loudspeaker maker.",
+  "dek": "Canadian loudspeakers that fire forwards and backwards to fill the room as a concert hall does.",
   "tier": "high",
-  "creed": "First in Reveal: the Mirage M-1.",
-  "philosophy": "Reveal's first piece on this house looks at the Mirage M-1.",
-  "hallmarks": []
+  "creed": "Let the room join in.",
+  "philosophy": "Mirage, made by Audio Products International in Ontario, built its name on the bipolar M-1 of 1987. Matching drivers front and rear were meant to copy the mix of direct and reflected sound heard in a hall.",
+  "hallmarks": [
+   "Bipolar towers",
+   "Wide, even dispersion",
+   "Built in Scarborough, Ontario"
+  ]
  },
  {
   "id": "cornered-audio",
   "name": "Cornered Audio",
   "origin": "Denmark",
-  "dek": "Danish loudspeaker maker.",
+  "dek": "Danish loudspeakers with a triangular cabinet made for the corner of a room.",
   "tier": "high",
-  "creed": "First in Reveal: the Cornered Audio C5.",
-  "philosophy": "Reveal's first piece on this house looks at the Cornered Audio C5.",
-  "hallmarks": []
+  "creed": "Made for the corner.",
+  "philosophy": "Cornered Audio shapes and tunes its speakers for the place most designs avoid. Two rear faces meet the two walls, and the bass is held back so that the corner can supply the rest.",
+  "hallmarks": [
+   "Triangular aluminium cabinets",
+   "Hidden wall mounts",
+   "Voiced for corner placement"
+  ]
  },
  {
   "id": "bassocontinuo",
