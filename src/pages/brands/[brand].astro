@@ -17,7 +17,7 @@ const groups = Object.entries(CATS).map(([k, c]) => ({ k, c, list: arts.filter((
     <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href="/brands/">{tr('Brands')}</a> / {b.data.name}</div>
     <div class="bhead rise">
       <span class="kick">{tr('The house of')}</span>
-      <h1>{b.data.name}</h1>
+      <h1 style="overflow-wrap:anywhere">{b.data.name}</h1>
       <p class="meta" style="margin:14px 0 0">{b.data.origin}{b.data.founded && ` · ${tr('Founded')} ${b.data.founded}`}</p>
       <p class="dek" style="max-width:40ch;margin:18px auto 0">{b.data.dek}</p>
     </div>
