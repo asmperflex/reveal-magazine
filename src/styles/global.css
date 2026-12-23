@@ -730,36 +730,34 @@ aside dd{overflow-wrap:anywhere}
 .lay-noir .hero-stage.boxed{background:#111113}
 /* head to head: the page closes on counsel, on the tables, or on the traits */
 .duel{display:flex;flex-direction:column}.duel.end-tables .d-tables,.duel.end-traits .d-traits{order:1}
+/* Asking for an address: one slim line, never a block */
+.mailform .line{display:flex;align-items:center;max-width:360px;border-bottom:1px solid var(--ink)}
+.mailform .line:focus-within{border-color:var(--rose);box-shadow:0 1px 0 var(--rose)}
+.mailform input[type=email]{flex:1;height:44px;padding:0;border:0;border-radius:0;background:none;color:var(--ink);font:16px var(--sans)}
+.mailform input[type=email]:focus{outline:0}.mailform input::placeholder{color:var(--mute);opacity:1}
+.mailform input:-webkit-autofill{-webkit-text-fill-color:var(--ink);transition:background-color 99999s}
+.mailform .go{flex:none;height:44px;padding:0 0 0 16px;border:0;background:none;color:var(--rose);font:700 15px var(--sans);cursor:pointer}
+.mailform .go:hover{color:var(--ink)}
+.mailform .tick,.pdfcopy .swap{font-size:13px;color:var(--mute)}
+.mailform .tick{display:flex;gap:18px;margin:4px 0 0}.mailform .tick a{color:inherit;padding-block:8px}
+.mailform .tick label{display:flex;align-items:center;gap:8px;padding-block:8px;cursor:pointer}.mailform .tick input{width:15px;height:15px;margin:0;accent-color:var(--rose)}
+.trap{position:absolute;left:-9999px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:is(.mailform,.pdfcopy) .msg{margin:0;font-size:14px;color:var(--mute)}:is(.mailform,.pdfcopy) .msg:empty{display:none}:is(.mailform,.pdfcopy) .msg.bad{color:#8c2f26}
+:is(.mailform,.pdfcopy) button[disabled]{opacity:.5;cursor:default}
 /* PDF copy, at the end of every piece */
-.pdfcopy{display:grid;grid-template-columns:clamp(104px,15vw,150px) minmax(0,1fr);gap:clamp(20px,3.4vw,40px);align-items:center;margin:48px 0;padding-block:clamp(26px,3.4vw,38px);border-block:1px solid var(--ink)}
-.pdfcopy>img{width:100%;height:auto;display:block;background:var(--night);box-shadow:0 14px 26px -10px rgba(30,22,14,.5);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.pdfcopy:hover>img{transform:translateY(-4px)}
-.pdfcopy h2{font-size:clamp(26px,2.8vw,36px)!important;margin:0 0 6px!important}
-:is(.pdfcopy,.gate) p{margin:0;font-size:15.5px;line-height:1.5}:is(.pdfcopy,.gate) .lead{color:var(--mute);margin-bottom:18px}
-.mailform .btn[disabled]{opacity:.55;cursor:default;transform:none}
-.mailform .msg{font-size:14.5px;margin-top:12px}.mailform .msg:empty{display:none}.mailform .msg.bad{color:#8c2f26;font-weight:700}
-.pdfcopy .swap{background:none;border:0;padding:10px 0;font:14px var(--sans);color:var(--mute);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.mailform .fine{font-size:13px;color:var(--mute);margin-top:14px;max-width:56ch}
-.mailform .lb{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
-.mailform input[type=email]{width:100%;max-width:420px;min-height:50px;padding:0 16px;font:16px var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--ink);border-radius:2px}
-.mailform input[type=email]:focus{outline:2px solid var(--rose);outline-offset:2px}
-.mailform .tick{display:grid;grid-template-columns:22px 1fr;gap:10px;margin:16px 0 18px;font-size:14px;line-height:1.5;max-width:56ch;cursor:pointer}
-.mailform .tick input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--rose)}
-.mailform .trap{position:absolute;left:-9999px}
-@media(max-width:560px){.pdfcopy{align-items:start;grid-template-columns:92px minmax(0,1fr)}.pdfcopy:has(.fields:not([hidden])){grid-template-columns:1fr}.pdfcopy:has(.fields:not([hidden]))>img{display:none}}
-.mailpage .btn{margin:6px 10px 6px 0}.mailpage [role=status]{margin-top:18px;font-size:18px}
-/* The reading gate: the text after the cut fades, softens and is gone; the invitation stands where it ends. */
+.pdfcopy{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin:28px 0 0}.pdfcopy form{flex:0 1 360px}.pdfcopy form:not([hidden])~.msg{flex-basis:100%}
+.ask-pdf{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:700 15px var(--sans);cursor:pointer}.ask-pdf:hover{color:var(--rose)}
+.pdfcopy .swap{min-height:44px;padding:0;border:0;background:none;font-family:var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+/* The reading gate: the text after the cut fades, softens and is gone; one line stands where it ends. */
 .gate{display:none}
-.gated .gate{display:block;position:relative;max-width:640px;margin:20px 0 76px}
-.gated .gate h2{font:600 clamp(32px,3.6vw,46px)/1.08 var(--display)!important;letter-spacing:-.01em!important;text-transform:none!important;margin:0 0 12px!important;border:0!important;padding:0!important}
-.gated .gate h2{text-align:left!important}.gated .gate h2::before,.gated .gate h2::after{content:none!important}
-.gate .lead{font-size:17px!important;line-height:1.6!important;max-width:54ch}
-.gated .held{user-select:none;-webkit-user-select:none;pointer-events:none}
-.gated .held~:not(.gate){display:none}
-.gated .held{position:relative;max-height:480px;overflow:hidden;-webkit-mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000);mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000)}
+.gated .gate{display:block;margin:4px 0 64px}
+.gate .lead{margin:0 0 2px;font-size:16px;color:var(--ink)}
+.gated .held{position:relative;max-height:380px;overflow:hidden;user-select:none;-webkit-user-select:none;pointer-events:none;-webkit-mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000);mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000)}
 .gated .held::after{content:"";position:absolute;inset:50% 0 0;backdrop-filter:blur(2.5px);-webkit-backdrop-filter:blur(2.5px);-webkit-mask:linear-gradient(#0000,#000 70%);mask:linear-gradient(#0000,#000 70%)}
-.gated .duel .gate{max-width:var(--w);margin-inline:auto;padding-inline:max(4.5vw,16px)}.duel .gate .mailform,.duel .gate .lead{max-width:640px}
+.gated .held~:not(.gate){display:none}
+.gated .duel .gate{width:100%;max-width:var(--w);margin-inline:auto;padding-inline:max(4.5vw,16px)}
 .lay-folio .gate{column-span:all}
 .held:focus{outline:0}
 @media(prefers-reduced-motion:no-preference){.opened .held,.opened .held~*{animation:unseal 1.1s cubic-bezier(.2,.6,.2,1) both}}
 @keyframes unseal{from{opacity:0}}
+.mailpage .btn{margin:6px 10px 6px 0}.mailpage [role=status]{margin-top:18px;font-size:18px}

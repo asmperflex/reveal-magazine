@@ -66,7 +66,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
       {d.sample && <p class="sample" style="margin-top:20px">{tr('Sample values for layout review.')}</p>}
     </div>
   </section>}
-  <Gate minutes={d.readMinutes} whole>
+  <Gate whole>
   <section class="band stone d-tables">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Specifications')}</span><h2>{tr('The numbers, side by side')}</h2></div></div>
@@ -122,7 +122,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
               <ol>{d.tiers.map((t, i) => <li><span class="tn">{['I', 'II', 'III', 'IV'][i]}</span><div><h3>{t.name}</h3><b class="band-p">{t.band}</b><p><em>{tr('Examples.')}</em> {t.examples}</p><p><em>{tr('What the money buys.')}</em> {t.gains}</p>{t.slugs.length > 0 && <p class="tl">{t.slugs.filter((x) => tierLinks[x]).map((x) => <a href={tierLinks[x].href}>{tierLinks[x].title}</a>)}</p>}</div></li>)}</ol>
               <p class="cite">{tr('Ref. price bands in US dollars, for reference only; they vary by market.')}</p>
             </div>)}
-          <Gate minutes={d.readMinutes}><Content /></Gate>
+          <Gate><Content /></Gate>
           {houses.length > 0 && (
             <div class="houses">
               <h2 id="houses">{tr('The houses in this piece')}</h2>

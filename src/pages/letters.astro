@@ -6,8 +6,8 @@ import Base from '../layouts/Base.astro';
 <Base title="Your Reveal letters" description="Confirm, leave or erase: your choices about letters from Reveal." noindex>
   <section><div class="wrap rise legalpage mailpage" style="padding-block:64px;min-height:56vh">
     <span class="kick">Reveal</span>
-    <div id="join" hidden><h1>Confirm the Reveal letter</h1><p>New pieces, and occasional offers from Reveal and its partners, sent to this mailbox. You can leave with one press, from any letter.</p><button class="btn" data-do="confirm">Yes, send me the letter</button></div>
-    <div id="part" hidden><h1>Your Reveal letters</h1><p>Stop the letter and keep your address for PDF copies only, or erase the address from our records altogether.</p><button class="btn" data-do="leave">Unsubscribe</button><button class="btn ghost" data-do="erase">Erase my address</button></div>
+    <div id="join" hidden><h1>News from Reveal</h1><p>News and occasional offers from Reveal and its partners, sent to this mailbox. You can leave with one press, from any letter.</p><button class="btn" data-do="confirm">Confirm</button></div>
+    <div id="part" hidden><h1>Your Reveal letters</h1><p>Stop our news and offers and keep your address for PDF copies only, or erase the address from our records altogether.</p><button class="btn" data-do="leave">Unsubscribe</button><button class="btn ghost" data-do="erase">Erase my address</button></div>
     <div id="none"><h1>Your Reveal letters</h1><p>Please open this page from the link at the foot of any letter from Reveal, so that we know which address to look after.</p></div>
     <p role="status"></p>
     <p><a href="/">Return to the magazine</a></p>
@@ -16,7 +16,7 @@ import Base from '../layouts/Base.astro';
 <script>
   const t = location.hash.slice(1), $ = (s: string) => document.querySelector<HTMLElement>(s)!;
   if (/^[0-9a-f]{48}$/.test(t)) { $('#none').hidden = true; $(location.search === '?confirm' ? '#join' : '#part').hidden = false; }
-  const DONE: Record<string, string> = { confirm: 'Thank you. The Reveal letter will come to this mailbox.', leave: 'Done. You will receive no more letters from us. PDF copies still reach you whenever you ask for one.', erase: 'Done. Your address has been erased from our records.' };
+  const DONE: Record<string, string> = { confirm: 'Thank you. News from Reveal will come to this mailbox.', leave: 'Done. You will receive no more letters from us. PDF copies still reach you whenever you ask for one.', erase: 'Done. Your address has been erased from our records.' };
   document.querySelectorAll<HTMLButtonElement>('[data-do]').forEach((b) => b.addEventListener('click', async () => {
     const out = $('[role=status]'), all = document.querySelectorAll<HTMLButtonElement>('[data-do]'), action = b.dataset.do!;
     all.forEach((x) => (x.disabled = true)); out.textContent = 'One moment…';

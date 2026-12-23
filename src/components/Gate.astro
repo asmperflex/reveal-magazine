@@ -1,39 +1,32 @@
 ---
 // The reading gate. A new reader sees about a third of a piece; the lines after it fade until they cannot be read, and an address opens
 // everything, here and in every piece after it. The whole text stays in the page (search engines read it; without JavaScript nothing is hidden).
-//   <Gate minutes={6}><Content /></Gate>   splits the text at its cut mark, or after about a third of the words when a piece has no mark
-//   <Gate minutes={6} whole>…</Gate>       everything inside is held back (comparisons: the tables and the counsel)
+//   <Gate><Content /></Gate>   splits the text at its cut mark, or after about a third of the words when a piece has no mark
+//   <Gate whole>…</Gate>       everything inside is held back (comparisons: the tables and the counsel)
 // Active only with REVEAL_MAIL=1. Layouts/Base puts the class "gated" on <html> before the first paint, unless the reader is known.
 import { splitThird } from '../lib-gate';
 import MailFields from './MailFields.astro';
-interface Props { minutes: number; whole?: boolean }
-const { minutes, whole = false } = Astro.props;
+interface Props { whole?: boolean }
+const { whole = false } = Astro.props;
 const on = process.env.REVEAL_MAIL === '1';
 const html = await Astro.slots.render('default');
 const [free, held] = whole ? ['', html] : splitThird(html);
-const left = Math.max(1, Math.round(minutes * 0.68));
-const count = ['', 'one more minute', 'two more minutes', 'three more minutes', 'four more minutes', 'five more minutes', 'six more minutes', 'seven more minutes', 'eight more minutes', 'nine more minutes', 'ten more minutes'][left] ?? `${left} more minutes`;
 ---
 {!on ? <Fragment set:html={html} /> : <>
   <Fragment set:html={free} />
   <div class:list={['held', whole && 'whole']} set:html={held} />
   {held && (
-    <section class="gate" aria-labelledby="gate-h">
-      <h2 id="gate-h">Do stay for the rest</h2>
-      <p class="lead">There {left === 1 ? 'is' : 'are'} {count} to this piece. Leave us your email address and it opens at once, along with everything else in the magazine. It is free, and we will remember you next time.</p>
-      <form class="mailform" novalidate>
-        <div class="fields"><MailFields id="gate-email" send="go" /></div>
-        <button class="btn" type="submit">Continue reading</button>
-        <p class="msg" id="gate-email-msg" role="status"></p>
-        <p class="fine">No password, nothing to pay. We write for promotion only if you tick the box. <a href="/privacy/">Privacy</a></p>
-      </form>
-    </section>)}
+    <form class="gate mailform" novalidate>
+      <p class="lead">Read on with your email.</p>
+      <MailFields id="gate-email" send="go" button="Continue" />
+      <p class="msg" id="gate-email-msg" role="status"></p>
+    </form>)}
 </>}
 <script>
   import { known, send } from '../scripts/mail';
-  const root = document.documentElement, gate = document.querySelector<HTMLElement>('.gate'), held = document.querySelector<HTMLElement>('.held');
+  const root = document.documentElement, gate = document.querySelector<HTMLFormElement>('.gate'), held = document.querySelector<HTMLElement>('.held');
   if (gate && held && root.classList.contains('gated')) {
-    const form = gate.querySelector('form')!, email = gate.querySelector<HTMLInputElement>('[name=email]')!, go = gate.querySelector<HTMLButtonElement>('.btn')!, msg = gate.querySelector<HTMLElement>('.msg')!;
+    const email = gate.querySelector<HTMLInputElement>('[name=email]')!, go = gate.querySelector<HTMLButtonElement>('.go')!, msg = gate.querySelector<HTMLElement>('.msg')!;
     const say = (t: string, bad = false) => { msg.textContent = t; msg.classList.toggle('bad', bad); email.setAttribute('aria-invalid', String(bad)); };
     held.inert = true;
     const open = () => {
@@ -48,11 +41,11 @@ const count = ['', 'one more minute', 'two more minutes', 'three more minutes', 
     });
     addEventListener('pageshow', () => { if (known() && root.classList.contains('gated')) open(); }); // back from another piece, opened meanwhile
     email.addEventListener('input', () => say(''));
-    form.addEventListener('submit', async (ev) => {
+    gate.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       if (!email.checkValidity()) { say('Please check the email address.', true); return email.focus(); }
       go.disabled = true; say('One moment…');
-      const a = await send('/api/join', { page: location.pathname }, form.querySelector<HTMLElement>('.fields')!);
+      const a = await send('/api/join', { page: location.pathname }, gate);
       go.disabled = false;
       if (a.ok || a.status >= 429) open(); // our own trouble is never the reader's: the piece opens all the same
       else say(a.error!, true);

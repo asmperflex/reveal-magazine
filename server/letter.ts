@@ -12,8 +12,8 @@ const p = (html: string) => `<p style="margin:0 0 18px;font:400 16px/26px ${SANS
 const manageUrl = (c: Common) => `${c.origin}/letters/#${c.token}`, confirmUrl = (c: Common) => `${c.origin}/letters/?confirm#${c.token}`;
 const reply = (c: Common) => (c.replies ? ' If there is a component you would like us to consider next, simply reply to this letter.' : '');
 
-const ASK = 'You asked to receive the Reveal letter: new pieces, and occasional offers from Reveal and its partners. Please confirm that this mailbox is yours. If you do nothing, no Reveal letter will be sent.';
-const confirmBox = (c: Common) => `<tr><td class="pad" style="padding:0 44px 26px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#e9e2d8"><tr><td style="padding:24px 26px 16px"><div style="font:600 20px/26px ${SERIF};color:#121214;padding-bottom:8px">One last step for the Reveal letter</div><p style="margin:0 0 16px;font:400 14px/22px ${SANS};color:#45433f">${ASK}</p>${button(confirmUrl(c), 'Confirm my subscription', true)}</td></tr></table></td></tr>`;
+const ASK = 'You also asked for news and occasional offers from Reveal and its partners. Please confirm, or simply ignore this line and none will come.';
+const confirmLine = (c: Common) => `<tr><td class="pad" style="padding:0 44px 18px"><p style="margin:0;font:400 14px/22px ${SANS};color:#5a564f">${ASK} <a href="${esc(confirmUrl(c))}" style="font-weight:700;color:#94544c">Confirm</a></p></td></tr>`;
 
 // The frame every letter shares: masthead, greeting, closing, footer.
 function frame(c: Common, m: { subject: string; preview: string; opening: string; middle: string; closing: string; why: string; text: string }): Mail {
@@ -72,7 +72,7 @@ export function pdfLetter(c: Common & { piece: Piece; pdf: string; confirm: bool
 <td class="tx" valign="top" style="padding:24px 0"><div style="font:700 12px/18px ${SANS};color:#94544c">${esc(piece.kind)}, ${esc(piece.category)}</div>
 <div style="font:600 25px/29px ${SERIF};color:#121214;padding:8px 0 10px">${esc(piece.title)}</div>
 <div style="font:400 14px/22px ${SANS};color:#5a564f;padding-bottom:18px">${esc(piece.dek)}</div>
-${button(pdf, 'Open the PDF', true)}${button(online, 'Read it online', false)}</td></tr></table></td></tr>${c.confirm ? confirmBox(c) : ''}`,
+${button(pdf, 'Open the PDF', true)}${button(online, 'Read it online', false)}</td></tr></table></td></tr>${c.confirm ? confirmLine(c) : ''}`,
     closing: `We hope it is good company for a quiet evening and a favourite recording.${reply(c)}`,
     why: 'to request a PDF copy. If that was not you, no action is needed. The download link works for 30 days.',
     text: `${opening(`"${piece.title}"`)}
@@ -83,22 +83,20 @@ ${piece.dek}
 Open the PDF: ${pdf}
 Read it online: ${online}${c.confirm ? `
 
-One last step for the Reveal letter
 ${ASK}
 Confirm: ${confirmUrl(c)}` : ''}`,
   });
 }
 
 export function joinLetter(c: Common & { page: string }): Mail {
-  const opening = 'Thank you for joining us. Every piece in Reveal is now open to you in the browser where you left this address, and at the end of each one you will find a PDF copy to keep.';
+  const opening = 'Thank you for joining us. You asked for news and occasional offers from Reveal and its partners. Please confirm that this mailbox is yours; if you do nothing, none will come.';
   return frame(c, {
-    subject: 'Please confirm the Reveal letter', preview: 'One press, and the Reveal letter comes to this mailbox.', opening, middle: confirmBox(c),
+    subject: 'Please confirm: news from Reveal', preview: 'One press to confirm.', opening,
+    middle: `<tr><td class="pad" style="padding:0 44px 18px">${button(confirmUrl(c), 'Confirm', true)}</td></tr>`,
     closing: `We are glad of your company.${reply(c)}`,
-    why: 'to receive the Reveal letter. If that was not you, no action is needed.',
+    why: 'to receive news from Reveal. If that was not you, no action is needed.',
     text: `${opening}
 
-One last step for the Reveal letter
-${ASK}
 Confirm: ${confirmUrl(c)}
 Return to your piece: ${c.origin}${c.page}`,
   });
