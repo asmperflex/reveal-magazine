@@ -17,8 +17,8 @@ const [free, held] = whole ? ['', html] : splitThird(html);
   <div class:list={['held', whole && 'whole']} set:html={held} />
   {held && (
     <form class="gate mailform" novalidate>
-      <p class="lead">Read on with your email.</p>
-      <MailFields id="gate-email" send="go" button="Continue" offers />
+      <p class="lead">We invite you to continue reading.</p>
+      <MailFields id="gate-email" send="go" button="Complimentary Access" offers />
       <p class="msg" id="gate-email-msg" role="status"></p>
     </form>)}
 </>}

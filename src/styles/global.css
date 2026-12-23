@@ -836,8 +836,8 @@ aside dd{overflow-wrap:anywhere}
 /* Asking for an address: one slim line, never a block */
 .mailform .line{display:flex;align-items:center;max-width:360px;border-bottom:1px solid var(--ink)}
 .mailform .line:focus-within{border-color:var(--rose);box-shadow:0 1px 0 var(--rose)}
-.mailform input[type=email]{flex:1;height:44px;padding:0;border:0;border-radius:0;background:none;color:var(--ink);font:16px var(--sans)}
-.mailform input[type=email]:focus{outline:0}.mailform input::placeholder{color:var(--mute);opacity:1}
+.mailform input[type=email]{flex:1;min-width:0;height:44px;padding:0;border:0;border-radius:0;background:none;color:var(--ink);font:16px var(--sans)}
+.mailform input[type=email]:focus{outline:0}.mailform input::placeholder{color:color-mix(in srgb,var(--mute) 78%,transparent);opacity:1}
 .mailform input:-webkit-autofill{-webkit-text-fill-color:var(--ink);transition:background-color 99999s}
 .mailform .go{flex:none;height:44px;padding:0 0 0 16px;border:0;background:none;color:var(--rose);font:700 15px var(--sans);cursor:pointer}
 .mailform .go:hover{color:var(--ink)}
@@ -854,7 +854,9 @@ aside dd{overflow-wrap:anywhere}
 /* The reading gate: the text after the cut fades, softens and is gone; one line stands where it ends. */
 .gate{display:none}
 .gated .gate{display:block;margin:4px 0 64px}
-.gate .lead{margin:0 0 2px;font-size:16px;color:var(--ink)}
+.gate .lead{margin:0 0 4px;font:italic 20px/1.35 var(--display);color:var(--ink)}
+.gate .line{max-width:440px}.gate .go{white-space:nowrap}
+@media(max-width:359px){.gate .line{flex-wrap:wrap}.gate input[type=email]{flex-basis:100%}.gate .go{padding-left:0}}
 .gated .held{position:relative;max-height:380px;overflow:hidden;user-select:none;-webkit-user-select:none;pointer-events:none;-webkit-mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000);mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000)}
 .gated .held::after{content:"";position:absolute;inset:50% 0 0;backdrop-filter:blur(2.5px);-webkit-backdrop-filter:blur(2.5px);-webkit-mask:linear-gradient(#0000,#000 70%);mask:linear-gradient(#0000,#000 70%)}
 .gated .held~:not(.gate){display:none}
