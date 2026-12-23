@@ -10,23 +10,23 @@ tier: "high"
 category: "digital"
 product: "Abbingdon Music Research DP-777"
 dek: "An old multibit chip, a new one, and a relay that tells you which is at work."
-summary: "Begin at the power amplifier, because the Abbingdon Music Research DP-777 has already made plans for it. This D/A converter sets its own level, through a 71-step resistively matrixed network that AMR calls the Analogue Volume Control, and there is no digital attenuation anywhere behind it."
+summary: "AMR's DP-777 is a $4,995 valve converter and preamplifier that sends CD-rate files to one chip and high-resolution files to another. Listeners hear ease and a natural midrange; some call it too polite. It suits a digital library of mostly CDs and an amplifier with no strong opinions."
 date: "2026-10-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,995"
+price: "$4,995 / US, Stereophile"
 priceUsd: 4995
 type: "Reference DAC"
-pros: ["Fluid, natural midrange", "Valve output with no op-amps"]
-cons: ["Stock valves drew criticism", "One unit needed repair from new"]
+pros: ["Fluid, natural midrange", "Valve output stage with no op-amps", "Its own volume control can drive a power amplifier"]
+cons: ["High output impedance, rising sharply in the bass", "The stock valves drew criticism", "Some owners report firmware trouble and repairs"]
 pull: "There are no op-amps and no solid-state devices in the analogue section."
-sources: [{"label": "Stereophile: abbingdon music research dp 777 da processor", "url": "https://www.stereophile.com/content/abbingdon-music-research-dp-777-da-processor"}, {"label": "Stereophile: abbingdon music research dp 777 da processor specifications", "url": "https://stereophile.com/content/abbingdon-music-research-dp-777-da-processor-specifications"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?slideshowtimer=off&page=1229"}, {"label": "Hifisentralen (Norway): amr abbingdon music research", "url": "https://www.hifisentralen.no/forumet/threads/amr-abbingdon-music-research.79870/page-3#post-3539762"}, {"label": "Audiogon: amr dpp 777 dac tubes", "url": "https://forum.audiogon.com/discussions/amr-dpp-777-dac-tubes/by_member?username=fsonicsmith"}, {"label": "Head-Fi: abbingdon music research dp 777 thread", "url": "https://www.head-fi.org/threads/abbingdon-music-research-dp-777-thread.681706/page-5"}, {"label": "Audiogon: da converters abbingdon music research dp 777 2018 01 05 digital", "url": "https://www.audiogon.com/listings/da-converters-abbingdon-music-research-dp-777-2018-01-05-digital"}, {"label": "usedprice.com: yamaha electronics usa", "url": "https://www.usedprice.com/items/audio/amr-audio/yamaha-electronics-usa/dp777-716022.html?ob=model_asc&c=2#results"}, {"label": "englishsound.com.ua", "url": "https://englishsound.com.ua/cat/360/3042.html"}]
-image: {"src": "../../assets/photos/fade-abbingdon-music-research-dp-777-3.webp", "alt": "The fascia says \"Digital Processor\"; the volume control inside hints at the preamplifier sharing the address.", "fit": "cover", "tone": "graphite", "credit": "audio-at-home.com"}
-thumb: {"src": "../../assets/photos/fade-abbingdon-music-research-dp-777-3.webp", "alt": "The fascia says \"Digital Processor\"; the volume control inside hints at the preamplifier sharing the address.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: DP-777 review", "url": "https://www.stereophile.com/content/abbingdon-music-research-dp-777-da-processor"}, {"label": "Stereophile: DP-777 specifications", "url": "https://stereophile.com/content/abbingdon-music-research-dp-777-da-processor-specifications"}, {"label": "Hifisentralen (Norway): AMR thread", "url": "https://www.hifisentralen.no/forumet/threads/amr-abbingdon-music-research.79870/page-3#post-3539762"}, {"label": "Audiogon: DP-777 tubes", "url": "https://forum.audiogon.com/discussions/amr-dpp-777-dac-tubes"}, {"label": "Head-Fi: DP-777 thread", "url": "https://www.head-fi.org/threads/abbingdon-music-research-dp-777-thread.681706/page-5"}, {"label": "Audiogon: DP-777, listing", "url": "https://www.audiogon.com/listings/da-converters-abbingdon-music-research-dp-777-2018-01-05-digital"}, {"label": "UsedPrice: DP-777", "url": "https://www.usedprice.com/items/audio/amr-audio/yamaha-electronics-usa/dp777-716022.html"}, {"label": "English Sound (Ukraine): DP-777", "url": "https://englishsound.com.ua/cat/360/3042.html"}]
+image: {"src": "../../assets/photos/fade-abbingdon-music-research-dp-777-shelf.webp", "alt": "The fascia says \"Digital Processor\"; the volume control inside hints at the preamplifier sharing the address.", "fit": "cover", "tone": "graphite", "credit": "audio-at-home.com"}
+thumb: {"src": "../../assets/photos/fade-abbingdon-music-research-dp-777-shelf.webp", "alt": "The fascia says \"Digital Processor\"; the volume control inside hints at the preamplifier sharing the address.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-Begin at the power amplifier, because the Abbingdon Music Research DP-777 has already made plans for it. This D/A converter sets its own level, through a 71-step resistively matrixed network that AMR calls the Analogue Volume Control, and there is no digital attenuation anywhere behind it. Whatever comes next can accept that decision or overrule it with a gain stage and a potentiometer of its own. AMR notes that partnering the DP-777 with its AM-77 or AM-777 in Power Amplifier mode makes the signal path shorter. The remark is modest, but it amounts to a design brief: here is the front half of a system, and someone must supply the back.
+Begin at the power amplifier, because the Abbingdon Music Research DP-777 has already made plans for it. This D/A converter sets its own level, through a 71-step resistively matrixed network that AMR calls the Analogue Volume Control, and there is no digital attenuation anywhere behind it. Whatever comes next can accept that decision or overrule it with a gain stage and a potentiometer of its own. AMR notes that partnering the DP-777 with its AM-77 or AM-777 in Power Amplifier mode makes the signal path shorter. The remark is modest, but it amounts to a design brief: here is the front half of a system, and someone must supply the back. At $4,995, it was aimed at the listener who owns far more CDs than high-resolution files.
 
 One owner supplied it with an Audio Note P2 SE Signature, and reported that the pairing worked brilliantly.
 
@@ -44,9 +44,9 @@ Timing falls to what the company calls Zero-Jitter Mode, in which a high-capacit
 
 Acquiring a digital signal has an audible side, however. A relay clicks when the DP-777 locks on. Owners notice it particularly when changing sources or skipping between tracks on Spotify, and one has found that the first second of a track can go missing. For a song that starts cold on a voice, that second matters. A Squeezebox Touch running Roon, by contrast, has been reported to work with no relay clicks at all, so the source evidently has a say. Anyone whose evenings consist of hopping from song to song should try their own before committing. Anyone who plays albums through may meet the relay far less often.
 
-![A later version of the DP-777: five copper-ringed knobs, and a blue display announcing Zero Jitter.](../../assets/photos/fade-abbingdon-music-research-dp-777-1.webp)
+![The DP-777: five copper-ringed knobs, and a blue display announcing Zero Jitter](../../assets/photos/cut-abbingdon-music-research-dp-777-front.webp)
 
-*A later version of the DP-777: five copper-ringed knobs, and a blue display announcing Zero Jitter. Photo: Abbingdon Music Research (AMR).*
+*The DP-777: five copper-ringed knobs, and a blue display announcing Zero Jitter. Photo: Abbingdon Music Research (AMR).*
 
 <!-- cut -->
 
@@ -66,25 +66,25 @@ The numbers deserve to be read without euphemism. AMR specifies 20Hz to 20kHz wi
 
 Two line-level RCA inputs sit alongside the digital ones, which comprise two S/PDIF connections on coaxial or TosLink, two more on XLR or BNC, and the USB port. There is one output on RCA and one on XLR. The XLR output is single-ended, something to know before planning a balanced system around it.
 
-![A later version of the DP-777 from behind, with XLR and RCA outputs, BNC among the digital inputs, USB and an IEC mains socket.](../../assets/photos/fade-abbingdon-music-research-dp-777-2.webp)
+![The Signature Edition from behind, with XLR and RCA outputs, BNC among the digital inputs, USB and an IEC mains socket](../../assets/photos/fade-abbingdon-music-research-dp-777-rear.webp)
 
-*A later version of the DP-777 from behind, with XLR and RCA outputs, BNC among the digital inputs, USB and an IEC mains socket. Photo: 6moons.com.*
+*The Signature Edition from behind, with XLR and RCA outputs, BNC among the digital inputs, USB and an IEC mains socket. Photo: 6moons.com.*
 
 The line stage offers those analogue inputs zero voltage gain. A healthy line-level source loses nothing it needs. A phono stage with modest output will find no help here, and the volume control may run out of steps before the listener has enough level.
 
 One owner has nonetheless used the DP-777 as a preamplifier precisely for what it adds, placing it after DACs based on the Sabre 9018 chip. The reported gains were a more fluid, natural midrange and a stronger sense of stage. AMR's own converters play no part in that signal, which makes the analogue circuitry the obvious place to look for an explanation. It also suggests that much of what people recognise as the DP-777's voice belongs to its valves rather than its chips.
 
-Loads appear less troublesome than one might fear. A Cyrus power amplifier with a low input impedance has been reported to work without issue, though AMR does not publish an output impedance, so anyone with a similarly demanding amplifier should test the combination first. A Burson Timekeeper with KEF LS50s has been named as a compatible pairing, and one owner recalls with affection a chain that ran to Electrocompaniet AW180s and Spendor SP100r2 loudspeakers. The owner of the Audio Note P2 SE Signature also used the DP-777 as a preamplifier into an Audio Note P3 Tonmeister. Two different amplifiers, then, and the same converter setting the level for both.
+Loads appear less troublesome than one might fear. A Cyrus power amplifier with a low input impedance has been reported to work without issue, though *Stereophile* measured an output impedance of 245 ohms through the midrange and treble, rising to about 3,000 ohms at 20Hz. Into a low input impedance that will thin the bass, so anyone with a similarly demanding amplifier should test the combination first. A Burson Timekeeper with KEF LS50s has been named as a compatible pairing, and one owner recalls with affection a chain that ran to Electrocompaniet AW180s and Spendor SP100r2 loudspeakers. The owner of the Audio Note P2 SE Signature also used the DP-777 as a preamplifier into an Audio Note P3 Tonmeister. Two different amplifiers, then, and the same converter setting the level for both.
 
 Integration with other preamplification can be fussier. Feeding the bypass input of a Teac AI-3000 by RCA, one owner heard a click in a single channel when switching inputs. It was absent when the Teac was connected as an integrated amplifier, by RCA or XLR.
 
-There are sterner accounts. An owner who relied on the volume and Volume+ preamp control described much firmware trouble, along with electronic-component problems. He kept the unit until 2016, when a change of home after a divorce led him to sell his system. Another received a DP-777 with a right-channel imbalance straight from the box, and it needed repair. Two stories do not establish a rate of failure, but they do argue for hearing each channel, and working the volume control through its full range, before money changes hands. This applies doubly to a used example.
+There are sterner accounts. An owner who relied on the volume and Volume+ preamp control described much firmware trouble, along with electronic-component problems. He kept the unit until 2016. Another received a DP-777 with a right-channel imbalance straight from the box, and it needed repair. Two stories do not establish a rate of failure, but they do argue for hearing each channel, and working the volume control through its full range, before money changes hands. This applies doubly to a used example.
 
 A smaller irritation follows any power cut. The unit switches itself on when the mains returns, even if it had been in standby, and so trades a draw of under 1W for one of up to 60W while nobody is listening. The owner who reported it was annoyed, and one sees why.
 
 ## Polite, Veiled or at Ease
 
-The case against the DP-777's sound is consistent enough to take seriously. A second-hand account holds that the original model with the Quad Core Upgrade was apparently a touch too polite, short of some dynamics and of extension at both frequency extremes beside rivals at the price. One owner heard it as slightly veiled or recessed. The published response is down by no more than half a decibel at the edges of the audible band, so the specification alone does not explain the complaint. These may be two reactions to one trait. What one listener hears as ease, another hears as a singer who has taken a step back from the microphone.
+The case against the DP-777's sound is consistent enough to take seriously. A second-hand account holds that the original model with the Quad Core Upgrade was apparently a touch too polite, short of some dynamics and of extension at both frequency extremes beside rivals at the price. One owner heard it as slightly veiled or recessed. The published response is down by no more than half a decibel at the edges of the audible band, so the specification alone does not explain the complaint. *Stereophile*'s test adds a caution for anyone comparing the two chips: the high-resolution mode plays 1.2dB louder. These may be two reactions to one trait. What one listener hears as ease, another hears as a singer who has taken a step back from the microphone.
 
 The Special Edition upgrade appears to speak to some of this. It has been described as smoother, with better-defined bass and more midrange bandwidth, and as sounding less compressed than the standard version. A Signature Edition also exists. Prospective buyers should establish exactly which they are being offered, since SE availability and pricing differed confusingly between regions, and some owners were unsure whether a given upgrade was official or a distributor's modification.
 
@@ -92,6 +92,6 @@ Valves invite their own argument. One owner considered the stock tubes poor and 
 
 Comparisons sharpen the character. PS Audio's DirectStream DAC has been described as very clean and resolving, but of a different temperament from the AMR's non-oversampling, multibit-and-valve approach. The Aqua La Scala MKII has been judged broadly comparable in overall refinement, with the AMR holding the practical advantage of its preamplifier. One owner placed even the standard DP-777 above a long roster of converters in the same system, including the Theta Va, the Yggdrasil and the Holo L3.
 
-And there is the listener with a GS-X MkII headphone amplifier and HD800 headphones, who set the DP-777 against the MSB Analog DAC and preferred the AMR. It is one preference in one chain, but it matters here, because that chain contains no Audio Note amplifier and no loudspeakers at all. So the DP-777 does not depend on one particular partner. What it seems to need is a partner without strong opinions of its own.
+And there is the listener with a GS-X MkII headphone amplifier and HD800 headphones, who set the DP-777 against the MSB Analogue DAC and preferred the AMR. It is one preference in one chain, but it matters here, because that chain contains no Audio Note amplifier and no loudspeakers at all. So the DP-777 does not depend on one particular partner. What it seems to need is a partner without strong opinions of its own.
 
 That is an awkward thing to ask of an amplifier, and an honest thing for a converter to require. AMR built a machine that gives each kind of file its own chip, puts a valve on guard at the digital door, prints a distortion figure others would bury, and then hands everything to a stranger. The click of the relay marks the moment it recognises what it has been given. Whether the amplifier on the other end of the cable will do the same is left to you.

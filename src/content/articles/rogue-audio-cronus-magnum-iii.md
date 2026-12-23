@@ -10,25 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Rogue Audio Cronus Magnum III"
 dek: "An investigation that stopped at the parts list would be a brochure, and the awkward evidence is considerable."
-summary: "Somewhere there is always a dearer amplifier in the sentence. The Rogue Audio Cronus Magnum III seems unable to get through an assessment without being stood beside something else."
+summary: "The Rogue Cronus Magnum III is a 100-watt valve integrated built in Pennsylvania, with a phono stage and headphone output, for $3,495. The Absolute Sound called it a superb value. It suits a vinyl listener who wants one box and does not mind lifting its lid."
 date: "2026-09-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,495"
+price: "$3,495 / US, Rogue Audio"
 priceUsd: 3495
 type: "Tube Integrated Amplifier"
-pros: ["Musically engaging and a superb value", "Good bass control and depth"]
-cons: ["Hum reported with the phono stage", "Large panels may want more power"]
-pull: "He nonetheless found it musically engaging and a superb value."
-sources: [{"label": "rogueaudio.com: Products Cronus Magnum", "url": "https://rogueaudio.com/Products_Cronus_Magnum.htm"}, {"label": "rogueaudio.com: The Magnum Series", "url": "http://www.rogueaudio.com/The_Magnum_Series.htm"}, {"label": "rogueaudio.com", "url": "https://rogueaudio.com/New.htm#newstop"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/0526/"}, {"label": "The Absolute Sound: rogue audio cronus magnum iii integrated amplifier", "url": "https://test.theabsolutesound.com/articles/rogue-audio-cronus-magnum-iii-integrated-amplifier/"}, {"label": "The Absolute Sound", "url": "https://staging.theabsolutesound.com/tag/rogers/"}, {"label": "Audiogon: rogue audio cronus magnum iii 2", "url": "https://forum.audiogon.com/discussions/rogue-audio-cronus-magnum-iii-2/#masthead"}, {"label": "AudioKarma: a few options wattage and integrated or power amp with volume controlled dac pre", "url": "https://audiokarma.org/forums/threads/a-few-options-wattage-and-integrated-or-power-amp-with-volume-controlled-dac-pre.1091427/#post-17919166"}, {"label": "Audiogon: rogue audio cronus magnum iii tube integrated amplifier open box demo tube", "url": "https://www.audiogon.com/listings/lisbfj37-rogue-audio-cronus-magnum-iii-tube-integrated-amplifier-open-box-demo-tube?refsource=hifishark"}, {"label": "Audiogon: thoughts on adding phonostage 2", "url": "https://forum.audiogon.com/discussions/thoughts-on-adding-phonostage-2"}, {"label": "TMR Audio: rogue audio cronus magnum iii tube integrated amplifier mm mc phono 1", "url": "https://tmraudio.com/products/rogue-audio-cronus-magnum-iii-tube-integrated-amplifier-mm-mc-phono-1"}, {"label": "store.acousticsounds.com", "url": "https://store.acousticsounds.com/d/140892"}]
-image: {"src": "../../assets/photos/fade-rogue-audio-cronus-magnum-iii-1.webp", "alt": "The exhibit as presented: a brushed silver faceplate, a black chassis, and four glass valves in plain view behind the input selector, balance and volume controls.", "fit": "cover", "tone": "graphite", "credit": "Rogue Audio"}
-thumb: {"src": "../../assets/photos/fade-rogue-audio-cronus-magnum-iii-1.webp", "alt": "The exhibit as presented: a brushed silver faceplate, a black chassis, and four glass valves in plain view behind the input selector, balance and volume controls.", "fit": "cover", "tone": "graphite"}
+pros: ["Musically engaging and a superb value, says The Absolute Sound", "Good bass depth and control for a valve amplifier", "Switches between ultralinear and triode while playing"]
+cons: ["Some owners hear hum from the phono stage", "Changing speaker taps means opening the case", "Large panels may want more power"]
+pull: "The claim deserves to be treated as testimony, which is to say heard politely and then checked."
+sources: [{"label": "Rogue Audio: Cronus Magnum III", "url": "https://rogueaudio.com/Products_Cronus_Magnum.htm"}, {"label": "Rogue Audio: the Magnum series", "url": "http://www.rogueaudio.com/The_Magnum_Series.htm"}, {"label": "Rogue Audio: news", "url": "https://rogueaudio.com/New.htm"}, {"label": "Enjoy the Music: May 2026 reviews", "url": "https://enjoythemusic.com/magazine/equipment/0526/"}, {"label": "The Absolute Sound: Cronus Magnum III review", "url": "https://www.theabsolutesound.com/articles/rogue-audio-cronus-magnum-iii-integrated-amplifier/"}, {"label": "Audiogon: Cronus Magnum III owners", "url": "https://forum.audiogon.com/discussions/rogue-audio-cronus-magnum-iii-2/"}, {"label": "AudioKarma: integrated or power amplifier?", "url": "https://audiokarma.org/forums/threads/a-few-options-wattage-and-integrated-or-power-amp-with-volume-controlled-dac-pre.1091427/#post-17919166"}, {"label": "Audiogon: Cronus Magnum III, listing", "url": "https://www.audiogon.com/listings/lisbfj37-rogue-audio-cronus-magnum-iii-tube-integrated-amplifier-open-box-demo-tube"}, {"label": "Audiogon: adding a phono stage", "url": "https://forum.audiogon.com/discussions/thoughts-on-adding-phonostage-2"}, {"label": "TMR Audio: Cronus Magnum III", "url": "https://tmraudio.com/products/rogue-audio-cronus-magnum-iii-tube-integrated-amplifier-mm-mc-phono-1"}, {"label": "Acoustic Sounds: Cronus Magnum III", "url": "https://store.acousticsounds.com/d/140892"}]
+image: {"src": "../../assets/photos/cut-rogue-audio-cronus-magnum-iii-silver.webp", "alt": "The exhibit as presented: a brushed silver faceplate, a black chassis, and four glass valves in plain view behind the input selector, balance and volume controls.", "fit": "contain", "tone": "studio", "credit": "Rogue Audio"}
+thumb: {"src": "../../assets/photos/cut-rogue-audio-cronus-magnum-iii-silver.webp", "alt": "The exhibit as presented: a brushed silver faceplate, a black chassis, and four glass valves in plain view behind the input selector, balance and volume controls.", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
 Somewhere there is always a dearer amplifier in the sentence. The Rogue Audio Cronus Magnum III seems unable to get through an assessment without being stood beside something else. A reviewer for *The Absolute Sound* measured it against his far pricier Sutherland and VTL equipment. One enthusiast invoked a $50,000 Audio Research stack after the Rogue had driven a pair of very large Magnepans. Another weighed it against PrimaLuna's integrateds, and a third, having bought a Cronus for a friend and later a Hegel H120 for himself, wished he had kept to the first idea. Comparisons are cheap.
 
-The maker's own comparison is the boldest of them: that this all-tube integrated amplifier, hand-built in the United States and listed at $3,495, outperforms integrated amplifiers costing many times more. That is a large thing to say about a 55-pound box with a volume knob, since "outperforms" names no test, "integrated amps" names no defendant, and "many times" leaves the arithmetic to the imagination. The claim deserves to be treated as testimony, which is to say heard politely and then checked.
+The maker's own comparison is the boldest of them: that this all-tube integrated amplifier, hand-built in the United States and listed at $3,495, outperforms integrated amplifiers costing many times more. That is a large thing to say about a 55-pound box with a volume knob, since "outperforms" names no test, "integrated amps" names no defendant, and "many times" leaves the arithmetic to the imagination. The claim deserves to be treated as testimony, which is to say heard politely and then checked. The likely buyer owns a turntable, wants valves, and would like to stop at one box.
 
 ## The Witnesses
 
@@ -54,7 +54,7 @@ The official bandwidth is 5Hz to 30kHz, within 1dB, although a retailer listing 
 
 The headphone output, rated at 2 watts, uses MOSFET buffers able to source high current and is described as a simplified single-ended version of Rogue's separate RH-5 headphone amplifier. Buffered variable and fixed outputs are also fitted, with subwoofers and biamping in mind.
 
-![Under the lid: green circuit boards, two black transformers, four large output tubes, the round milliampere meter used for biasing, and gold-plated binding posts.](../../assets/photos/fade-rogue-audio-cronus-magnum-iii-4.webp)
+![Under the lid: green circuit boards, two black transformers, four large output tubes, the round milliampere meter used for biasing, and gold-plated binding posts](../../assets/photos/melt-rogue-audio-cronus-magnum-iii-inside.webp)
 
 *Under the lid: green circuit boards, two black transformers, four large output tubes, the round milliampere meter used for biasing, and gold-plated binding posts. Photo: Rogue Audio.*
 
@@ -66,13 +66,13 @@ The economies are just as easy to find. Moving between the 4-ohm and 8-ohm trans
 
 An investigation that stopped at the parts list would be a brochure, and the awkward evidence is considerable.
 
-Begin with the output tubes. The amplifier was originally specified with four KT120s, but the war in Ukraine disrupted supply, and from March 2023 the KT88 became standard. One adviser warned a prospective buyer against taking the amplifier in its KT88 form; another disagreed and praised the KT88. Rogue's 100-watt figure is not accompanied by a separate rating for the newer tubes, so a buyer with demanding speakers should ask the dealer which complement it describes. Those hoping to settle the matter with EL34s are out of luck, since the amplifier cannot use them, a restriction at least one owner holds against it.
+Begin with the output tubes. The amplifier was originally specified with four KT120s, but the war in Ukraine disrupted supply, and from March 2023 the KT88 became standard. One adviser warned a prospective buyer against taking the amplifier in its KT88 form; another disagreed and praised the KT88. Rogue's own page now lists 100 watts a channel with four KT88s, so the rating did not change with the tubes. A buyer looking at an older example should still ask which set is fitted. Those hoping to settle the matter with EL34s are out of luck, since the amplifier cannot use them, a restriction at least one owner holds against it.
 
 The phono stage attracts the most serious complaints. One owner reported unacceptable hum from every turntable he connected to it. Another heard hum through a subwoofer at high volume whenever the amplifier was set to phono. The *Absolute Sound* reviewer, who had no quarrel with the product's value, found the stage sensitive to radio transmission towers and in need of careful placement and cable dressing. A circuit with 60dB of gain has, necessarily, a great deal of amplification waiting for whatever finds its way in. The trouble is not universal, but it recurs, and a buyer who lives near a mast should arrange a trial at home before committing.
 
 Valves bring their own mischief. One owner with crackling in the left channel found that wiggling the left 12AX7 aggravated it, and obtained temporary relief by swapping 12AX7s. Another reported shrieking, and was told to suspect either a bad tube or a nearby Wi-Fi router. A spare small-signal valve or two would be a sensible early purchase.
 
-![The knobs read Phono, CD, Aux 1, Aux 2, Balance and Volume, with the four power tubes and their smaller preamp companions exposed behind them.](../../assets/photos/fade-rogue-audio-cronus-magnum-iii-2.webp)
+![The knobs read Phono, CD, Aux 1, Aux 2, Balance and Volume, with the four power tubes and their smaller preamp companions exposed behind them](../../assets/photos/cut-rogue-audio-cronus-magnum-iii-black.webp)
 
 *The knobs read Phono, CD, Aux 1, Aux 2, Balance and Volume, with the four power tubes and their smaller preamp companions exposed behind them. Photo: Rogue Audio.*
 
@@ -90,7 +90,7 @@ The load comes first. The *Absolute Sound* reviewer used Magnepan 1.7i speakers,
 
 Elsewhere the pairings are happier. A ProAc D20R owner praised the bass control and a stage with three-dimensional depth. A Cronus Dark drives Klipsch Cornwall IVs to its owner's satisfaction, and another runs Magnepan 3.7i panels with subwoofers. A user of Omega CAM monitors counts the ability to connect two SVS subs as a reason to buy, and a long-term owner of Gallo 3.1s remains content. These are different loads with different demands. Such reports are not measurements, but they suggest an amplifier that is comfortable with a fair range of speakers, and most comfortable when a subwoofer or a sensitive design spares it the heaviest work.
 
-![The working side: transformer covers and four output tubes above gold binding posts, RCA inputs and outputs, and the inlet for the detachable power cord.](../../assets/photos/fade-rogue-audio-cronus-magnum-iii-3.webp)
+![The working side: transformer covers and four output tubes above gold binding posts, RCA inputs and outputs, and the inlet for the detachable power cord](../../assets/photos/cut-rogue-audio-cronus-magnum-iii-rear.webp)
 
 *The working side: transformer covers and four output tubes above gold binding posts, RCA inputs and outputs, and the inlet for the detachable power cord. Photo: Rogue Audio.*
 

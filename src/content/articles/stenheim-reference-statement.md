@@ -10,24 +10,25 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Stenheim Reference Statement"
 dek: "A tower system whose upper sections turn toward the listener by remote control."
-summary: "\"The 4 tower one never sounds right,\" wrote one audiophile of Stenheim's Reference Statement. It is the kind of sentence that closes a subject."
+summary: "Stenheim's Reference Statement is four towers, some 1,200 kilograms and roughly $500,000 with its crossovers, by a 2015 show report. The upper sections turn towards the listener by remote control. It is for a very large room and an owner ready to be part of the design."
 date: "2026-10-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "HK$6,330,295 / dealer listing"
+price: "about $500,000 / four-tower system with crossovers, US, Part-Time Audiophile, 2015"
+priceUsd: 500000
 type: "Floorstanding Speaker"
-pros: ["Upper section can be aimed by remote", "Praised for energy balance and imaging"]
-cons: ["A very large, very heavy installation", "Hard to judge from a show"]
+pros: ["The upper arrays can be aimed from the listening seat", "96dB for 2.83 volts, with a published 4-ohm minimum", "Praised at private hearings for balance and imaging"]
+cons: ["About 1,200kg of cabinets, plus crossovers and amplifiers", "Show verdicts are split, and one listener says it never sounds right", "Prices quoted by different dealers are far apart"]
 pull: "Do not buy this system on the strength of a show, and do not reject it on the strength of one."
-sources: [{"label": "stenheim.com: reference statement audiophile magazine private listening", "url": "https://www.stenheim.com/press-review/2020/12/10/reference-statement-audiophile-magazine-private-listening"}, {"label": "stenheim.com: warranty registration", "url": "https://www.stenheim.com/warranty-registration"}, {"label": "What's Best Forum: anyone understand design approach of stenheim what are they doing differently", "url": "https://www.whatsbestforum.com/threads/anyone-understand-design-approach-of-stenheim-what-are-they-doing-differently-from-magico-yg-wilson-etc-to-have-high-sensitivity.34033/page-6#post-767386"}, {"label": "Naim Audio Community: munich show 2024", "url": "https://community.naimaudio.com/t/munich-show-2024/34738/472"}, {"label": "What's Best Forum: vivid giya g3", "url": "https://www.whatsbestforum.com/threads/vivid-giya-g3.18980/page-3"}, {"label": "What's Best Forum: high end munich  la perfect sense stockholm", "url": "https://www.whatsbestforum.com/threads/high-end-munich-%C3%A1-la-perfect-sense-stockholm.17550/page-2"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/review/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mzt9&bmode=view&idx=163036054&t=board"}, {"label": "audioht.co.kr", "url": "https://audioht.co.kr/news/articleView.html?idxno=19205"}]
-image: {"src": "../../assets/photos/fade-stenheim-reference-statement-1.webp", "alt": "Four towers in two mirrored pairs, dark grey cabinets fronted in gold and standing on gold spikes", "fit": "cover", "tone": "graphite", "credit": "Stenheim"}
-thumb: {"src": "../../assets/photos/fade-stenheim-reference-statement-1.webp", "alt": "Four towers in two mirrored pairs, dark grey cabinets fronted in gold and standing on gold spikes", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stenheim: Audiophile Magazine's private listening (2020)", "url": "https://www.stenheim.com/press-review/2020/12/10/reference-statement-audiophile-magazine-private-listening"}, {"label": "Stenheim: warranty registration", "url": "https://www.stenheim.com/warranty-registration"}, {"label": "What's Best Forum: Stenheim's design approach", "url": "https://www.whatsbestforum.com/threads/anyone-understand-design-approach-of-stenheim-what-are-they-doing-differently-from-magico-yg-wilson-etc-to-have-high-sensitivity.34033/page-6#post-767386"}, {"label": "Naim Audio Community: Munich 2024 show thread", "url": "https://community.naimaudio.com/t/munich-show-2024/34738/472"}, {"label": "What's Best Forum: Vivid Giya G3 thread", "url": "https://www.whatsbestforum.com/threads/vivid-giya-g3.18980/page-3"}, {"label": "What's Best Forum: High End Munich reports", "url": "https://www.whatsbestforum.com/threads/high-end-munich-%C3%A1-la-perfect-sense-stockholm.17550/page-2"}, {"label": "HiFi Club (Korea): Stenheim article", "url": "https://www.hificlub.co.kr/review/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mzt9&bmode=view&idx=163036054&t=board"}, {"label": "AudioHT (Korea): Stenheim news", "url": "https://audioht.co.kr/news/articleView.html?idxno=19205"}, {"label": "Part-Time Audiophile: a visit with the Reference Statement (2015)", "url": "https://parttimeaudiophile.com/2015/11/27/a-visit-with-the-stenheim-reference-statement/"}, {"label": "Stenheim: Reference Statement specifications", "url": "https://stenheim.squarespace.com/statement"}]
+image: {"src": "../../assets/photos/fade-stenheim-reference-statement-drivers.webp", "alt": "Beside a dark grey woofer tower, the gold front panel of an upper array with its midrange driver, tweeter and lower driver", "fit": "cover", "tone": "graphite", "credit": "Stenheim"}
+thumb: {"src": "../../assets/photos/fade-stenheim-reference-statement-drivers.webp", "alt": "Beside a dark grey woofer tower, the gold front panel of an upper array with its midrange driver, tweeter and lower driver", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
 "The 4 tower one never sounds right," wrote one audiophile of Stenheim's Reference Statement.
 
-It is the kind of sentence that closes a subject. Its author, though, left the door ajar in the same breath: if a thing sounds good at Munich it is good, he allowed, and if it does not, one cannot say until it has been heard properly. The verdict, then, rests on a condition, and the condition concerns the room at least as much as the loudspeaker. Four towers carried into an exhibition for a few days and carried out again may never have been offered the circumstances in which anyone could say what they are. Or they may have.
+It is the kind of sentence that closes a subject. Its author, though, left the door ajar in the same breath: if a thing sounds good at Munich it is good, he allowed, and if it does not, one cannot say until it has been heard properly. The verdict, then, rests on a condition, and the condition concerns the room at least as much as the loudspeaker. Four towers carried into an exhibition for a few days and carried out again may never have been offered the circumstances in which anyone could say what they are. Or they may have. The system in question cost about $500,000 with its crossovers when it was shown in 2015, and it is meant for the kind of room most of us only visit.
 
 What could "right" mean for an object that, once set upon its floor, is going to remain there? The usual rituals of judgement are closed to anyone who does not command a crew: the shuffling forward and back, the few degrees of rotation, the afternoon spent discovering that the left channel wants to be a hand's width further from its wall. It would have to mean something decided in advance.
 
@@ -47,7 +48,7 @@ A small loudspeaker forgives a bad first guess. This one preserves it.
 
 And yet something still turns. The upper section of each main tower is a full d'Appolito array, with midrange drivers placed symmetrically above and below a central tweeter. The virtue of the geometry is that the acoustic centre stays at one height as the signal passes between them, so that a voice does not appear to climb or sink as it moves through its register. The price is that the listener's ears and the array's vertical axis need to be on reasonably good terms. Across the pair there are four neodymium midrange units of 16.5 centimetres, two neodymium tweeters and two ribbon supertweeters, the last reaching toward the top of that published range, far above anything a human ear will report directly.
 
-![The gold front panel of the upper array: two midrange drivers about a central tweeter, a small black cylinder, and woofers at top and bottom](../../assets/photos/fade-stenheim-reference-statement-3.webp)
+![The gold front panel of the upper array: two midrange drivers about a central tweeter, a small black cylinder, and woofers at top and bottom](../../assets/photos/fade-stenheim-reference-statement-array.webp)
 
 *The gold front panel of the upper array: two midrange drivers about a central tweeter, a small black cylinder, and woofers at top and bottom. Photo: Stenheim.*
 
@@ -67,13 +68,13 @@ The division is a sensible one. At low frequencies the passive components needed
 
 So the owner may decide how much weight lies beneath a double bass, how far down the system is permitted to go in a room that might not survive all of it, and how quickly the top recedes when a bright recording meets a hard ceiling. The owner may also decide these things badly.
 
-![Dark grey cabinet and large woofer at left, and beside it a gold front panel carrying midrange driver, tweeter and a lower driver](../../assets/photos/fade-stenheim-reference-statement-2.webp)
+![The two bass towers, dark grey with gold trim and gold spikes](../../assets/photos/cut-stenheim-reference-statement-towers.webp)
 
-*Dark grey cabinet and large woofer at left, and beside it a gold front panel carrying midrange driver, tweeter and a lower driver. Photo: Stenheim.*
+*The two bass towers, dark grey with gold trim and gold spikes. Photo: Stenheim.*
 
 All this freedom has to be amplified. The system accepts two stereo or four mono amplifiers for the main towers, with two further mono amplifiers for the sub towers, which can themselves be tri-wired and tri-amped. Stenheim's specification also lists two sets of three monoblocks, rated at 1,200 watts each, with the sub towers, whereas one Korean demonstration drove those towers from external mbl amplifiers. A buyer should have the contract state which arrangement is being supplied, model by model and cable by cable. Power handling is given as 3,600 watts for a sub tower, 1,400 for the bass section and either 250 or 300 for the midrange and treble, depending on the listing, with a system total above 10,000.
 
-Against these numbers stands another: a sensitivity of 96 decibels for 2.83 volts at one metre, which appears to promise that very little power will be needed. The promise wants reading with care. The nominal impedance is four ohms, and 2.83 volts into four ohms is two watts, so the figure referred to a single watt is nearer 93 decibels. The minimum impedance is not published, and anyone hoping to use valve amplifiers should ask for it before choosing them. One sceptic has argued that Stenheim is not truly a high-efficiency marque and resembles other box loudspeakers in that respect. The arithmetic gives that view some footing, though 93 decibels remains a comfortable figure.
+Against these numbers stands another: a sensitivity of 96 decibels for 2.83 volts at one metre, which appears to promise that very little power will be needed. The promise wants reading with care. The nominal impedance is four ohms, and 2.83 volts into four ohms is two watts, so the figure referred to a single watt is nearer 93 decibels. Stenheim gives four ohms as the minimum too, so there is no hidden dip, though valve amplifiers should be used from their 4-ohm taps. One sceptic has argued that Stenheim is not truly a high-efficiency marque and resembles other box loudspeakers in that respect. The arithmetic gives that view some footing, though 93 decibels remains a comfortable figure.
 
 There are accounts of the brand's loudspeakers, not necessarily this one, playing fairly loudly from Absolare amplification working at a tenth of its rated power, and sounding well with a 200-watt Absolare hybrid integrated built around the 845 triode. The house is also said to voice with darTZeel and Nagra. This is encouraging about the temperament of the family. It says little about how six channels will behave together in one particular room.
 
@@ -87,7 +88,7 @@ In Korea a dealer assembled an mbl N31 as source, a Metronome cAQWO 2 converter,
 
 The witnesses do not agree, and there is no reason to make them. One Korean reviewer likened the active, multi-amplified scheme to a Swiss version of the B&W Nautilus. Another listener, comparing Stenheim's loudspeakers directly with the Tune Audio Anima horns, preferred the horns, and granted that the Stenheims were "good, for a cone speaker." Horn partisans will understand the remark at once, since it turns on the immediacy that horn loading can give and that direct-radiating cones, however numerous, approach by other means. Others have set the marque beside Magico, YG Acoustics and Wilson Audio, and noted its higher sensitivity and its greater hospitality to valves.
 
-As to money, a figure of around 200,000 Swiss francs has been quoted for the set with crossovers, while a dealer listing shows HK$6,330,295. The two are far enough apart that only a current written quotation, itemising crossovers, stands and any amplifiers, deserves to be believed. The warranty extends to five years on registration.
+As to money, *Part-Time Audiophile* reported about $500,000 for the four towers with crossovers in 2015. A Hong Kong dealer lists HK$6,330,295, near $814,000. The figure of 200,000 that circulates on forums seems to belong to the two-tower Reference Ultime. The gaps are wide enough that only a current written quotation, itemising crossovers, stands and any amplifiers, deserves to be believed. The warranty extends to five years on registration.
 
 ## Before the Riggers Leave
 

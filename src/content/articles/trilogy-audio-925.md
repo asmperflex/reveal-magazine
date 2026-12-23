@@ -10,24 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Trilogy Audio 925"
 dek: "For more than a decade listeners have been saying what the 925 lacks, and the specification has not moved."
-summary: "The Trilogy 925 is a soft amplifier. A rival sounds more resolved."
+summary: "The Trilogy 925 is a 135-watt British integrated that costs £18,500 and sounds relaxed, full and lovely through the midrange. Bass drive is its weak point. It is for sensitive or single-driver loudspeakers, and for listeners who play music for hours."
 date: "2026-09-27"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£18,500"
+price: "£18,500 / UK, HiFi Lounge"
+priceUsd: 24700
 type: "Integrated Amplifier"
-pros: ["Beautiful midrange", "Preferred to Nagra by one owner"]
-cons: ["Bass drive and attack are its weak points", "Needs half an hour to warm up"]
+pros: ["A beautiful midrange and deep stage", "Fully balanced, with no global feedback", "Preferred to a Nagra by one owner"]
+cons: ["Bass drive and attack are its weak points", "Awkward menus and complex set-up", "The price has doubled since 2015"]
 pull: "A lazy verdict would call this a tuning error: somebody voiced the thing too gently and has been too stubborn to fix it."
-sources: [{"label": "trilogyaudio.com", "url": "https://www.trilogyaudio.com/soundbites"}, {"label": "trilogyaudio.com", "url": "https://www.trilogyaudio.com/welcome-1"}, {"label": "Hi-Fi+: trilogy audio systems 925 integrated amplifier", "url": "https://hifiplus.com/articles/trilogy-audio-systems-925-integrated-amplifier/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-547&lang=en"}, {"label": "the-ear.net: trilogy 925 peerless soundstaging", "url": "https://the-ear.net/review-hardware/trilogy-925-peerless-soundstaging/"}, {"label": "Audiogon: trilogy 925 integrated amplifier solid state", "url": "https://www.audiogon.com/listings/lisai4cj-trilogy-925-integrated-amplifier-solid-state"}, {"label": "What's Best Forum: soulution 331 integrated", "url": "https://www.whatsbestforum.com/threads/soulution-331-integrated.41105/#post-1105436"}, {"label": "Naim Audio Community: your hi fi plans for 2025", "url": "https://community.naimaudio.com/t/your-hi-fi-plans-for-2025/37940/410"}, {"label": "Audiogon: cube audio nenuphar single driver speaker 10 inch tqwt enclosure", "url": "https://forum.audiogon.com/discussions/cube-audio-nenuphar-single-driver-speaker-10-inch-tqwt-enclosure?page=3"}, {"label": "archive.org: Hi Fi November 2015 djvu.txt", "url": "https://archive.org/stream/Hi-Fi_November_2015/Hi-Fi__November_2015_djvu.txt"}, {"label": "hdavchina.com", "url": "https://www.hdavchina.com/show.php?contentid=45824"}]
-image: {"src": "../../assets/photos/fade-trilogy-audio-925-1.webp", "alt": "The accused, face on: ribbed flanks, a round silver volume knob and a red readout resting at -60dB", "fit": "cover", "tone": "graphite", "credit": "the-ear.net"}
-thumb: {"src": "../../assets/photos/fade-trilogy-audio-925-1.webp", "alt": "The accused, face on: ribbed flanks, a round silver volume knob and a red readout resting at -60dB", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Trilogy Audio: press comments", "url": "https://www.trilogyaudio.com/soundbites"}, {"label": "Trilogy Audio: home page", "url": "https://www.trilogyaudio.com/welcome-1"}, {"label": "Hi-Fi+: Trilogy 925 review", "url": "https://hifiplus.com/articles/trilogy-audio-systems-925-integrated-amplifier/"}, {"label": "High Fidelity (Poland): Trilogy 925 review", "url": "https://highfidelity.pl/@main-547&lang=en"}, {"label": "The Ear: Trilogy 925 review", "url": "https://the-ear.net/review-hardware/trilogy-925-peerless-soundstaging/"}, {"label": "Audiogon: Trilogy 925, listing", "url": "https://www.audiogon.com/listings/lisai4cj-trilogy-925-integrated-amplifier-solid-state"}, {"label": "What's Best Forum: Soulution 331", "url": "https://www.whatsbestforum.com/threads/soulution-331-integrated.41105/#post-1105436"}, {"label": "Naim Audio Community: hi-fi plans for 2025", "url": "https://community.naimaudio.com/t/your-hi-fi-plans-for-2025/37940/410"}, {"label": "Audiogon: Cube Audio Nenuphar thread", "url": "https://forum.audiogon.com/discussions/cube-audio-nenuphar-single-driver-speaker-10-inch-tqwt-enclosure?page=3"}, {"label": "Hi-Fi News, November 2015 (scan)", "url": "https://archive.org/stream/Hi-Fi_November_2015/Hi-Fi__November_2015_djvu.txt"}, {"label": "HD AV China: Trilogy 925", "url": "https://www.hdavchina.com/show.php?contentid=45824"}]
+image: {"src": "../../assets/photos/fade-trilogy-audio-925-front.webp", "alt": "The accused, face on: ribbed flanks, a round silver volume knob and a red readout resting at -60dB", "fit": "cover", "tone": "graphite", "credit": "the-ear.net"}
+thumb: {"src": "../../assets/photos/fade-trilogy-audio-925-front.webp", "alt": "The accused, face on: ribbed flanks, a round silver volume knob and a red readout resting at -60dB", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
 The Trilogy 925 is a soft amplifier. A rival sounds more resolved. Others push the music along harder. At least one owner stopped using his and went looking for better bass and transients. These witnesses are not fools, and when listeners with different loudspeakers and different points of comparison keep returning to words such as relaxed, full and soft, a sensible person writes the word down and underlines it.
 
-There is one complication. Trilogy launched the 925, its first integrated amplifier, in 2013, and its specification has not changed in more than a decade, while the British price has gone from £8,995 in a 2015 review to £18,500 in a later one. A manufacturer may raise a price for many reasons. Leaving a reported weakness in place for that long, at roughly double the money, calls for an explanation.
+There is one complication. Trilogy launched the 925, its first integrated amplifier, in 2013, and its specification has not changed in more than a decade, while the British price has gone from £8,995 in a 2015 review to £18,500 in a later one. A manufacturer may raise a price for many reasons. Leaving a reported weakness in place for that long, at roughly double the money, calls for an explanation. The buyer it suits values ease over grip.
 
 ## The Case Against
 
@@ -57,7 +58,7 @@ He declined to tie either signal phase to ground. The amplifier is fully balance
 
 He declined, too, to use valves for flavour. Each channel has a pair of Russian 6N6П double triodes working in pure Class A, servo-controlled for symmetry and fed from Trilogy's own discrete high-tension shunt regulator, which holds the supply steady by diverting surplus current. The valves were chosen for linearity. Anyone hoping to convict this amplifier of adding a warm "valve sound" on purpose will have to argue with the designer's stated intent, though intent and result can differ.
 
-![The name in red lights; the refusals are all behind the faceplate](../../assets/photos/fade-trilogy-audio-925-2.webp)
+![The name in red lights; the refusals are all behind the faceplate](../../assets/photos/fade-trilogy-audio-925-dark.webp)
 
 *The name in red lights; the refusals are all behind the faceplate. Photo: Trilogy Audio.*
 
@@ -85,7 +86,7 @@ An owner of Verity Audio's Sarastro preferred the Trilogy to his Nagra amplifier
 
 Other partnerships are suggestive rather than decisive. A Chinese review used the 925 to drive Magnepan's 30.7 planars, with a Soulnote S3 SACD player as source. Harbeth's M30.1 and Graham Audio's LS5/9 have been recommended as partners, with sources from CEC or Lumin, or turntables from Kuzma or Funk. A turntable will need its own phono stage, since the amplifier has none, and there are no digital inputs or headphone output either.
 
-![Four red-trimmed shelves, silver hardware and a pair of dark red floorstanders: an amplifier is only ever judged in company](../../assets/photos/fade-trilogy-audio-925-3.webp)
+![Four red-trimmed shelves, silver hardware and a pair of dark red floorstanders: an amplifier is only ever judged in company](../../assets/photos/fade-trilogy-audio-925-system.webp)
 
 *Four red-trimmed shelves, silver hardware and a pair of dark red floorstanders: an amplifier is only ever judged in company. Photo: the-ear.net.*
 
@@ -97,7 +98,7 @@ I am persuaded, with reservations, that the softness is no accident awaiting rep
 
 The first reservation is power. A one-box design has only so much room for a supply and so much capacity to shed heat, and Poulson accepted that ceiling in exchange for an amplifier that could be used every day. The rating is 135W per channel into 8 ohms. (One 2015 review gives 125W in its text and 135W in its own specification box; later sources agree on the higher figure.) The ceiling may matter with very large-scale music played loud on difficult speakers, which is where a limit has been reported.
 
-The second concerns daily use, where the 925 is anything but relaxed. It runs warm. The front-panel menus are awkward and initial setup is complex, though the reward includes input naming, per-input sensitivity trim, a seven-day power-on timer, phase inversion and a PIN lock. A used example needs an unlock code, and finding it has not always been easy, so ask the seller before money changes hands. New units carry a three-year warranty. They also come with a small plastic remote, and one reviewer considered the optional PRC handset almost essential. At this price, the good one should be in the box.
+The second concerns daily use, where the 925 is anything but relaxed. It runs warm. The front-panel menus are awkward and initial setup is complex, though the reward includes input naming, per-input sensitivity trim, a seven-day power-on timer, phase inversion and a PIN lock. A used example needs a release code, and finding it has not always been easy, so ask the seller before money changes hands. New units carry a three-year warranty. They also come with a small plastic remote, and one reviewer considered the optional PRC handset almost essential. At this price, the good one should be in the box.
 
 The third concerns Trilogy's own alternative. The later 903 and 993 pre and power amplifiers, derived from the 925 and rated at 125W per channel into 8 ohms, are single-ended. Splitting the boxes did not carry everything across, and buyers who assume that two must improve on one should look at the topology first.
 

@@ -10,23 +10,23 @@ tier: "high"
 category: "cables"
 product: "DH Labs Silver Sonic T-14"
 dek: "A firm selling wire by the foot cannot know which ten feet will go to whom."
-summary: "Begin at the bend. Behind an equipment rack, where a run of D.H."
+summary: "DH Labs' Silver Sonic T-14 is a slim silver-plated speaker cable that cost $4.25 a foot in 1998. Owners of plain systems praise its clean bass and clarity. Those with bright loudspeakers often moved on to something softer."
 date: "2026-10-03"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$4.25 / foot, 1998"
+price: "$4.25 / foot, US, The Parts Connection catalogue, 1998"
 priceUsd: 4.25
 type: "Speaker Cable"
-pros: ["Good value for a first system", "Cleaner bass and a more natural midrange, by several accounts"]
-cons: ["Bright with some loudspeakers", "Can sound lean"]
-pull: "Another listener recommended the T-14 as good value for a first system, paired with D.H."
-sources: [{"label": "diyAudio: dh labs t 14 silver sonic speaker wire cables", "url": "https://www.diyaudio.com/community/threads/dh-labs-t-14-silver-sonic-speaker-wire-cables.135830/#post-1701922"}, {"label": "Audiogon: dh labs silver sonic t 14 speaker cable", "url": "https://forum.audiogon.com/discussions/dh-labs-silver-sonic-t-14-speaker-cable?sort_order=asc"}, {"label": "Audiogon: dh labs silver sonic t 14 speaker", "url": "https://www.audiogon.com/listings/lis92g80-dh-labs-silver-sonic-t-14-speaker"}, {"label": "Hifisentralen (Norway): kabel kapasitans og terminering", "url": "https://www.hifisentralen.no/forumet/threads/kabel-kapasitans-og-terminering.73171/#post-1777151"}, {"label": "archive.org: catalog The Parts Connection Catalog Volume 4 cat4lite djvu.txt", "url": "https://archive.org/stream/19980715CatalogThePartsConnectionCatalogVolume4Cat4lite/19980715_catalog_The_Parts_Connection_Catalog_-_Volume_4_cat4lite_djvu.txt"}, {"label": "tradera.com:443: silver sonik t 14 speaker cable 11 1meter", "url": "https://www.tradera.com:443/en/item/170617/660397441/silver-sonik-t-14-speaker-cable-11-1meter"}, {"label": "TNT-Audio: silversonic t14 e", "url": "https://www.tnt-audio.com///accessories/silversonic-t14_e.html"}, {"label": "upscaleaudio.com", "url": "https://upscaleaudio.com/products/dh-labs-t-14?pr_prod_strat=e5_desc&pr_rec_id=2c6ab2490&pr_rec_pid=6560769541&pr_ref_pid=6560756613&pr_request_id=223933de-36ba-4581-8523-d09fe47481ef-1796380911&pr_seq=uniform"}, {"label": "dedicatedaudio.com: dh labs t 14 speaker cables pair", "url": "https://www.dedicatedaudio.com/products/dh-labs-t-14-speaker-cables-pair?utm_medium=shop_web"}, {"label": "audioarte.nl", "url": "https://www.audioarte.nl/node/152"}]
-image: {"src": "../../assets/photos/fade-dh-labs-silver-sonic-t-14-14.webp", "alt": "A spool of Silver Sonic T-14, its label announcing a High Performance Speaker Cable: the form in which the by-the-foot buyer met it.", "fit": "cover", "tone": "graphite", "credit": "audiohobby.eu"}
-thumb: {"src": "../../assets/photos/fade-dh-labs-silver-sonic-t-14-14.webp", "alt": "A spool of Silver Sonic T-14, its label announcing a High Performance Speaker Cable: the form in which the by-the-foot buyer met it.", "fit": "cover", "tone": "graphite"}
+pros: ["Good value for a first system", "Cleaner bass and a more natural midrange, by several accounts", "Sold by the foot, or finished with plugs"]
+cons: ["Bright with some loudspeakers", "Can sound lean beside its larger brothers", "Holds a crease if bent hard"]
+pull: "Most of us say we want to hear what is on the recording."
+sources: [{"label": "diyAudio: DH Labs T-14 thread", "url": "https://www.diyaudio.com/community/threads/dh-labs-t-14-silver-sonic-speaker-wire-cables.135830/#post-1701922"}, {"label": "Audiogon: Silver Sonic T-14 speaker cable", "url": "https://forum.audiogon.com/discussions/dh-labs-silver-sonic-t-14-speaker-cable"}, {"label": "Audiogon: T-14, listing", "url": "https://www.audiogon.com/listings/lis92g80-dh-labs-silver-sonic-t-14-speaker"}, {"label": "Hifisentralen (Norway): cable capacitance", "url": "https://www.hifisentralen.no/forumet/threads/kabel-kapasitans-og-terminering.73171/#post-1777151"}, {"label": "The Parts Connection: 1998 catalogue (scan)", "url": "https://archive.org/stream/19980715CatalogThePartsConnectionCatalogVolume4Cat4lite/19980715_catalog_The_Parts_Connection_Catalog_-_Volume_4_cat4lite_djvu.txt"}, {"label": "Tradera (Sweden): T-14, listing", "url": "https://www.tradera.com:443/en/item/170617/660397441/silver-sonik-t-14-speaker-cable-11-1meter"}, {"label": "TNT-Audio: Silver Sonic T-14 review (2000)", "url": "https://www.tnt-audio.com///accessories/silversonic-t14_e.html"}, {"label": "Upscale Audio: T-14", "url": "https://upscaleaudio.com/products/dh-labs-t-14"}, {"label": "Dedicated Audio: T-14 pairs", "url": "https://www.dedicatedaudio.com/products/dh-labs-t-14-speaker-cables-pair"}, {"label": "Audio Arte (Netherlands): DH Labs", "url": "https://www.audioarte.nl/node/152"}]
+image: {"src": "../../assets/photos/cut-dh-labs-silver-sonic-t-14-reel.webp", "alt": "A spool of Silver Sonic T-14, the form in which the by-the-foot buyer met it", "fit": "contain", "tone": "studio", "credit": "audiohobby.eu"}
+thumb: {"src": "../../assets/photos/cut-dh-labs-silver-sonic-t-14-reel.webp", "alt": "A spool of Silver Sonic T-14, the form in which the by-the-foot buyer met it", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-Begin at the bend. Behind an equipment rack, where a run of D.H. Labs Silver Sonic T-14 has been made to turn harder than it cared to between binding post and skirting board, the navy-blue PVC jacket holds a crease. Pull out the rack, lay the cable flat, work a patient thumb back and forth across the mark, and it stays. One owner with McIntosh amplification found the T-14 a touch stiff at first and said it relaxed with time. A sharp fold is less forgiving.
+Begin at the bend. Behind an equipment rack, where a run of D.H. Labs Silver Sonic T-14 has been made to turn harder than it cared to between binding post and skirting board, the navy-blue PVC jacket holds a crease. Pull out the rack, lay the cable flat, work a patient thumb back and forth across the mark, and it stays. One owner with McIntosh amplification found the T-14 a touch stiff at first and said it relaxed with time. A sharp fold is less forgiving. It cost $4.25 a foot in 1998, and it was bought by people putting together their first serious system.
 
 Work inward from that crease and the trouble deepens. Under the jacket lies a spiral wrap, drawn under tension to hold everything in its place, then the fillers chosen to damp vibration, then the DuPont PTFE that insulates each conductor. At last come the 14-gauge bundles of high-purity oxygen-free copper, every strand wearing its own thin coat of silver. That is where the real worry sits. A bend severe enough to kink the assembly may also damage the plating, out of sight, beneath layers put there to protect it.
 
@@ -51,6 +51,10 @@ The jacket measures 7.4 mm across. Navy in the literature, it reads as black in 
 ## What the Plating Was For
 
 The construction reads as an argument, made in a particular order.
+
+![Two coiled lengths with stripped ends, one marked in red to keep the polarity straight](../../assets/photos/fade-dh-labs-silver-sonic-t-14-coils.webp)
+
+*Two coiled lengths with stripped ends, one marked in red to keep the polarity straight. Photo: recordmarthifi.com.*
 
 Copper first. The T-14 uses stranded oxygen-free copper, described in some sources as Continuous Crystal. Silver second, applied to each strand individually, so that it runs all the way through the bundle instead of merely dressing the outside. PTFE third. Then the fillers and the tensioned wrap, to keep the geometry where the designer put it and to damp what might otherwise move.
 

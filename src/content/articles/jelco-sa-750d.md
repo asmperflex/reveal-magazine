@@ -1,6 +1,6 @@
 ---
 title: "After the Rega: Jelco SA-750D"
-seoTitle: "Jelco SA-750D review: owners' reports"
+seoTitle: "Jelco SA-750D review: owners' reports and price"
 brand: "jelco"
 kind: "review"
 layout: "split"
@@ -10,21 +10,23 @@ tier: "high"
 category: "analogue"
 product: "Jelco SA-750D"
 dek: "Long the default arm on other makers' decks, and seldom anybody's first love."
-summary: "Start with the Rega RB300, because Jelco owners always end up there. When the Rega fell out of favour as the arm to bolt onto somebody else's turntable, makers still needed something to put in its place."
+summary: "The Jelco SA-750D was the arm other turntable makers fitted when they stopped fitting Regas. It cost £375 in Britain in 2009 and is now found second-hand. It suits an owner who enjoys adjustment, and who will check one set screw with care."
 date: "2026-10-05"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£375 / UK, Hi-Fi World, 2009"
+priceUsd: 540
 type: "Tonearm"
-pros: ["Rewards careful adjustment", "Fits decks from modest to exotic"]
-cons: ["One reviewer never warmed to the sound", "A reviewer's findings on it were mixed"]
+pros: ["Fuller bass and a bigger stage than a Rega RB250 or RB300, say owners", "Height, tracking force and azimuth all adjust easily", "Praised by Hi-Fi World as controlled and musical"]
+cons: ["A single set screw can tip the pillar off vertical", "Effective mass is disputed: 13.48g on paper, 20g or more by other reports", "Korf Audio found colouration and reduced dynamics beside dearer arms"]
 pull: "But it does suggest what people value here: an arm that rewards adjustment, where the Rega offers less to adjust."
-sources: [{"label": "Audiogon: jelco sa 750d with ttw vta mount tonearms", "url": "https://www.audiogon.com/listings/lis8f2ib-jelco-sa-750d-with-ttw-vta-mount-tonearms"}, {"label": "AudioKarma: the official technics sl 1200 owners club", "url": "https://audiokarma.org/forums/threads/the-official-technics-sl-1200-owners-club.227910/page-104#post-6259625"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?50102-Weighted-pivot-Questions&s=399c4b0b6a5a169f50043d73e71a6dc6&goto=nextoldest"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/102139-geht-das-jelco-tonarm-am-clearaudio-spieler/&postID=1280391#post1280391"}, {"label": "korfaudio.com", "url": "https://korfaudio.com/blog45"}, {"label": "d2dve11u4nyc18.cloudfront.net: jelco sa 750d cartridges", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/jelco-sa-750d-cartridges?sort_order=asc"}]
-image: {"src": "../../assets/photos/fade-jelco-sa-750d-1.webp", "alt": "The Jelco SA-750D: a chrome armtube running straight before it curves, a grey base and counterweight, and a cartridge fitted to its grey headshell", "fit": "cover", "tone": "graphite", "credit": "liquidaudio.com.au"}
-thumb: {"src": "../../assets/photos/fade-jelco-sa-750d-1.webp", "alt": "The Jelco SA-750D: a chrome armtube running straight before it curves, a grey base and counterweight, and a cartridge fitted to its grey headshell", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: SA-750D with TTW mount, listing", "url": "https://www.audiogon.com/listings/lis8f2ib-jelco-sa-750d-with-ttw-vta-mount-tonearms"}, {"label": "AudioKarma: Technics SL-1200 owners' club", "url": "https://audiokarma.org/forums/threads/the-official-technics-sl-1200-owners-club.227910/page-104#post-6259625"}, {"label": "The Art of Sound: weighted pivot questions", "url": "https://theartofsound.net/forum/showthread.php?50102-Weighted-pivot-Questions&goto=nextoldest"}, {"label": "Analog Forum (Germany): Jelco arm on a Clearaudio", "url": "https://www.analog-forum.de/wbboard/index.php?thread/102139-geht-das-jelco-tonarm-am-clearaudio-spieler/&postID=1280391#post1280391"}, {"label": "Korf Audio: SA-750D measured", "url": "https://korfaudio.com/blog45"}, {"label": "Audiogon: cartridges for the SA-750D", "url": "https://forum.audiogon.com/discussions/jelco-sa-750d-cartridges"}, {"label": "Hi-Fi World: Jelco SA-750D review (2009, PDF)", "url": "https://mcru.co.uk/wp-content/uploads/2011/05/jelco-sa-750d-review-hfw-feb-09.pdf"}]
+image: {"src": "../../assets/photos/cut-jelco-sa-750d-arm.webp", "alt": "The Jelco SA-750D: a chrome armtube running straight before it curves, a grey base and counterweight, and a cartridge fitted to its grey headshell", "fit": "contain", "tone": "studio", "credit": "liquidaudio.com.au"}
+thumb: {"src": "../../assets/photos/cut-jelco-sa-750d-arm.webp", "alt": "The Jelco SA-750D: a chrome armtube running straight before it curves, a grey base and counterweight, and a cartridge fitted to its grey headshell", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
-Start with the Rega RB300, because Jelco owners always end up there. When the Rega fell out of favour as the arm to bolt onto somebody else's turntable, makers still needed something to put in its place. Very often they chose a Jelco.
+Start with the Rega RB300, because Jelco owners always end up there. When the Rega fell out of favour as the arm to bolt onto somebody else's turntable, makers still needed something to put in its place. Very often they chose a Jelco. The SA-750D cost £375 in 2009, and it is for the owner who would sooner adjust an arm than admire it.
 
 Those who have lived with both tend to describe the change in similar terms. The Jelco sounds bolder and bigger than an RB250 or RB300, they say, with a wider soundstage, a fuller midbass and more weight behind each bass note, and it strikes them as the better built and more adaptable of the pair. The owner of an NAS Interspace Jr. is among those who have made the swap. Yet the preference does not run all one way. Some listeners stay with the Rega for high-energy cartridges, and Korf Audio, having looked closely at the Jelco, returned a split verdict: the headshell is better than Rega's, the bearings are less advanced, and for a high-energy cartridge he would still choose an RB300.
 
@@ -44,7 +46,7 @@ The central idea came from JVC. In the UA-7045, JVC placed all the bearings in o
 
 Jelco expresses the quality of the bearings as a "sensitivity" of 40 milligrams, meaning the force needed at the stylus to deflect the arm, horizontally or vertically. Korf Audio translates this into a starting torque of about 0.00008 newton-metres, or 80 micronewton-metres, and regards it as fairly typical of standard small ball bearings. Nothing exotic is hiding in the yoke, then. What Korf did find was precision: the bearings were almost as quiet as the preloaded knife-edge of an SAEC WE-308L, which is respectable company for conventional ball races to keep.
 
-![The black counterweight with its numbered scale, and a numbered dial at the base, set against grey metalwork and a chrome armtube](../../assets/photos/fade-jelco-sa-750d-2.webp)
+![The black counterweight with its numbered scale, and a numbered dial at the base, set against grey metalwork and a chrome armtube](../../assets/photos/fade-jelco-sa-750d-pillar.webp)
 
 *The black counterweight with its numbered scale, and a numbered dial at the base, set against grey metalwork and a chrome armtube. Photo: liquidaudio.com.au.*
 
@@ -52,7 +54,7 @@ Jelco expresses the quality of the bearings as a "sensitivity" of 40 milligrams,
 
 With an Audio-Technica AT7V fitted, Korf's measurements placed the Jelco more or less in the same league as the SAEC, although the main resonance of the SAEC, with its longer, thinner armtube, sat a good deal higher. His other findings were less even. He judged the Jelco less rigid than its competitors, and noted colourations and reduced dynamics beside both the SAEC and a Mørch DP-6. Against the Mørch he considered it outclassed in counterweight arrangement, bearings and headshell, and he credited those three things with the Mørch's greater transparency and naturalness.
 
-There is a plausible mechanism behind this. When an armtube or its joints flex, some of the energy arriving from the stylus comes back to the cartridge as movement that was never in the groove. The generator cannot tell the difference. Added to the signal, that movement can thicken a tone or blur the step between a quiet passage and a loud one, though a single set of comparisons cannot prove that this is what happens here. One reviewer was blunter and said he never warmed to the Jelco sound at all.
+There is a plausible mechanism behind this. When an armtube or its joints flex, some of the energy arriving from the stylus comes back to the cartridge as movement that was never in the groove. The generator cannot tell the difference. Added to the signal, that movement can thicken a tone or blur the step between a quiet passage and a loud one, though a single set of comparisons cannot prove that this is what happens here. One reviewer was blunter and said he never warmed to the Jelco sound at all. *Hi-Fi World* went the other way in 2009. It called the arm controlled and musical, and gave the Rega only a slight edge in bass dynamics.
 
 Korf's overall reading is kinder than those sentences might suggest. Good bearings and a capable headshell, he holds, compensate for the limited stiffness, and the arm is well built and a pleasure to hold, install and use.
 
@@ -86,7 +88,7 @@ One listener's comparison between a Technics with the Jelco and a Linn LP12 carr
 
 The collar is where affection is tested. One set screw holds the arm pillar, and tightening it can tip the pillar off vertical. The arm then sweeps across the record on a tilted axis. Azimuth changes as it goes, and accurate alignment with an arc protractor becomes impossible. Since azimuth governs how evenly the stylus sits against the two groove walls, the likely costs are in channel separation and in how firmly a centred voice stays centred.
 
-![A bolt on the grey metal housing, a dark knob numbered from 0 to 3 and a black lever, seen close above the platter](../../assets/photos/fade-jelco-sa-750d-3.webp)
+![A bolt on the grey metal housing, a dark knob numbered from 0 to 3 and a black lever, seen close above the platter](../../assets/photos/fade-jelco-sa-750d-dial.webp)
 
 *A bolt on the grey metal housing, a dark knob numbered from 0 to 3 and a black lever, seen close above the platter. Photo: liquidaudio.com.au.*
 
@@ -99,15 +101,10 @@ Smaller irritations gather around the same few square inches. The arm rest is lo
 Geometry calls for attention as well. Jelco publishes these figures:
 
 | Dimension | Value |
-
 |---|---|
-
 | Effective length | 229 mm |
-
 | Pivot-to-spindle distance | 214 mm |
-
 | Overhang | 15 mm |
-
 | Offset angle | 22 degrees |
 
 Vinylengine quotes null radii of 59.1 and 112.5 mm. One enthusiast works back from those nulls to Baerwald alignment using IEC record radii, while others find that the arm matches neither Löfgren A or B nor Stevenson exactly. As Baerwald is the other name commonly given to Löfgren A, the two readings do not sit comfortably together. The sensible answer is to use a protractor drawn for the arm's own figures, or to accept that a different alignment may leave the cartridge slightly askew in its headshell.

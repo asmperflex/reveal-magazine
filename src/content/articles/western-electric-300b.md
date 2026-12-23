@@ -10,19 +10,19 @@ tier: "high"
 category: "amplification"
 product: "Western Electric 300B"
 dek: "A famous valve in production once more, and listeners comparing the print with the negative."
-summary: "The metal at the heart of a new Western Electric 300B comes from a melt poured in Chicago in 1963. The glass around it was evacuated in Georgia, by turbomolecular pumps, sometime after October 2020."
+summary: "Western Electric makes the 300B again in Georgia, from original drawings, at $1,499 for a matched pair. Listeners describe a clean, finely detailed midrange; a few pairs have failed early. It is for the owner of a single-ended amplifier and sensitive loudspeakers."
 date: "2026-09-25"
 updated: "2026-12-23"
 readMinutes: 9
-price: "from $599"
-priceUsd: 599
+price: "$1,499 / matched pair, US, Stereophile"
+priceUsd: 1499
 type: "Vacuum Tube"
-pros: ["Clean midrange with fine detail", "Made in the United States again"]
-cons: ["A faulty tube appeared in one pair", "Little power to spend"]
-pull: "In an Elekit TU-8600S, the same substitution produced a midrange of laboratory cleanliness, with finer detail exposed."
-sources: [{"label": "Stereophile: gramophone dreams 51 feliks audio arioso amplifier western electric 300b tube", "url": "https://stereophile.com/content/gramophone-dreams-51-feliks-audio-arioso-amplifier-western-electric-300b-tube-page-2"}, {"label": "The Absolute Sound: western electric 91e integrated amplifier and 300b tube", "url": "https://www.theabsolutesound.com/articles/western-electric-91e-integrated-amplifier-and-300b-tube/"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/magazine/equipment/1199/sv300b.htm"}, {"label": "Audiogon: we300b new vs old hum levels", "url": "https://forum.audiogon.com/discussions/we300b-new-vs-old-hum-levels?sort_order=asc"}, {"label": "Head-Fi: western electric 300b b stock tubes", "url": "https://www.head-fi.org/threads/western-electric-300b-b-stock-tubes.977690/#post-18809212"}, {"label": "AudioKarma: b tube source recommendations", "url": "https://audiokarma.org/forums/threads/300b-tube-source-recommendations.1077851/#footer"}, {"label": "diyAudio: gassy we 300b", "url": "https://www.diyaudio.com/community/threads/gassy-we-300b.184117/"}, {"label": "westernelectric.com", "url": "https://www.westernelectric.com/300b?_hsmi=114919575"}, {"label": "vintagetechnologyarchive.com: western electric", "url": "https://vintagetechnologyarchive.com/audio/western-electric/300b/"}]
-image: {"src": "../../assets/photos/fade-western-electric-300b-1.webp", "alt": "A clear-glass 300B with its black base and yellow printing, shown in a white, blue-lined box beside its test certificate and booklet.", "fit": "cover", "tone": "graphite", "credit": "wooaudio.com"}
-thumb: {"src": "../../assets/photos/fade-western-electric-300b-1.webp", "alt": "A clear-glass 300B with its black base and yellow printing, shown in a white, blue-lined box beside its test certificate and booklet.", "fit": "cover", "tone": "graphite"}
+pros: ["Clean midrange with fine detail", "Rated for 40,000 hours, with a five-year warranty if registered", "Made to the original specification"]
+cons: ["Several owners report faulty tubes", "Costs many times a JJ", "Little power, so loudspeakers must be sensitive"]
+pull: "The specification can be checked against curves."
+sources: [{"label": "Stereophile: Feliks Arioso and the Western Electric 300B", "url": "https://stereophile.com/content/gramophone-dreams-51-feliks-audio-arioso-amplifier-western-electric-300b-tube-page-2"}, {"label": "The Absolute Sound: Western Electric 91E and 300B", "url": "https://www.theabsolutesound.com/articles/western-electric-91e-integrated-amplifier-and-300b-tube/"}, {"label": "Enjoy the Music: SV300B review (1999)", "url": "https://enjoythemusic.com/magazine/equipment/1199/sv300b.htm"}, {"label": "Audiogon: new and old 300B hum levels", "url": "https://forum.audiogon.com/discussions/we300b-new-vs-old-hum-levels"}, {"label": "Head-Fi: Western Electric B-stock tubes", "url": "https://www.head-fi.org/threads/western-electric-300b-b-stock-tubes.977690/#post-18809212"}, {"label": "AudioKarma: where to buy a 300B", "url": "https://audiokarma.org/forums/threads/300b-tube-source-recommendations.1077851/"}, {"label": "diyAudio: gassy WE 300B", "url": "https://www.diyaudio.com/community/threads/gassy-we-300b.184117/"}, {"label": "Western Electric: 300B", "url": "https://www.westernelectric.com/300b"}, {"label": "Vintage Technology Archive: Western Electric 300B", "url": "https://vintagetechnologyarchive.com/audio/western-electric/300b/"}]
+image: {"src": "../../assets/photos/fade-western-electric-300b-box.webp", "alt": "A clear-glass 300B with its black base and yellow printing, shown in a white, blue-lined box beside its test certificate and booklet.", "fit": "cover", "tone": "graphite", "credit": "wooaudio.com"}
+thumb: {"src": "../../assets/photos/fade-western-electric-300b-box.webp", "alt": "A clear-glass 300B with its black base and yellow printing, shown in a white, blue-lined box beside its test certificate and booklet.", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -30,7 +30,7 @@ The metal at the heart of a new Western Electric 300B comes from a melt poured i
 
 Photographers have a vocabulary for it. A vintage print is made close to the time of the exposure, with the paper and chemistry of its period. A later print may be struck from the very same negative, by a more careful hand with cleaner water and steadier temperatures, and still be a different object. Archivists do not call such a print false. They note when it was made, where and on what, then hang the two under the same lamp.
 
-The 300B's negative is a 1938 specification, preserved in original tooling, some of it dating to 1943, and in that cathode core material from the Hawthorne Works. Its present darkroom is at Rossville. Western Electric's stated aim is to reproduce the original tube to original specifications while applying modern manufacturing standards. The specification can be checked against curves. Whether it yields the same picture is another question.
+The 300B's negative is a 1938 specification, preserved in original tooling, some of it dating to 1943, and in that cathode core material from the Hawthorne Works. Its present darkroom is at Rossville. Western Electric's stated aim is to reproduce the original tube to original specifications while applying modern manufacturing standards. The specification can be checked against curves. Whether it yields the same picture is another question. A matched pair costs about $1,499, and it is bought by people who already own the amplifier.
 
 ## The Plate, 1938
 
@@ -56,7 +56,7 @@ The rated average life is 40,000 hours within published limits. The standard war
 
 Some owners have begun to test that arithmetic. Four reissue tubes in a pair of parallel single-ended monoblocks still sounded excellent to their owner after more than three years and about 7,500 hours. That is under a fifth of the rated figure, but it is real use. Another owner reports that two sets of new tubes run silently in an Air Tight ATM-300, no small matter for a design whose cathode is also its heater.
 
-![The 300B at rest on a clear acrylic block, the gold lettering on its black base and its pins in plain view.](../../assets/photos/fade-western-electric-300b-2.webp)
+![The 300B at rest on a clear acrylic block, the gold lettering on its black base and its pins in plain view](../../assets/photos/melt-western-electric-300b-block.webp)
 
 *The 300B at rest on a clear acrylic block, the gold lettering on its black base and its pins in plain view. Photo: wooaudio.com.*
 

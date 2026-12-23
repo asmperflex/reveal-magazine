@@ -1,6 +1,6 @@
 ---
 title: "Half of It Lives Elsewhere"
-seoTitle: "Klimo Merlino Gold Plus review: owners' reports"
+seoTitle: "Klimo Merlino Gold Plus review: owners' reports and price"
 brand: "klimo"
 kind: "review"
 layout: "essay"
@@ -10,21 +10,23 @@ tier: "high"
 category: "amplification"
 product: "Klimo Merlino Gold Plus"
 dek: "A valve preamplifier with its power supply in another box, and more output than it needs."
-summary: "Peer down through the plexiglass lid of the Klimo Merlino Gold Plus and the first impression is of how little has to happen in there. Two E88CC valves, the double triodes also known as 6922, stand among a tidy arrangement of parts."
+summary: "The Klimo Merlino Gold Plus is a two-valve line preamplifier whose large power supply, Thor, lives in a second box. Used sets have been offered at about €3,300. It suits modest-output sources and a listener who likes valve tone without the haze."
 date: "2026-09-28"
 updated: "2026-12-23"
 readMinutes: 9
+price: "€3,300 / used, with Thor supply, Italy"
+priceUsd: 3850
 type: "Preamplifier"
-pros: ["Sweet, detailed and richly textured", "Very quiet in one report"]
-cons: ["Occupies two shelves", "High output can be more than a system needs"]
-pull: "Giving each service its own winding helps to keep one from troubling another."
-sources: [{"label": "Stereophile: woo audio m recordings and black cat cable", "url": "https://stereophile.com/content/woo-audio-m%e2%80%a2-recordings-and-black-cat-cable"}, {"label": "6moons: merlin 4", "url": "http://www.6moons.com/audioreviews/klimo/merlin_4.html"}, {"label": "avmagazine.it: pre a valvole", "url": "https://www.avmagazine.it/forum/threads/pre-a-valvole.146658/"}, {"label": "audiog.com", "url": "https://www.audiog.com/en/item.aspx?item=21150"}]
-image: {"src": "../../assets/photos/fade-klimo-merlino-gold-plus-1.webp", "alt": "A later version of the Merlino Gold Plus: black fascia, three large knobs with chrome-tipped rims, and the valves on view through a clear acrylic cover", "fit": "cover", "tone": "graphite", "credit": "akustiktune.at"}
-thumb: {"src": "../../assets/photos/fade-klimo-merlino-gold-plus-1.webp", "alt": "A later version of the Merlino Gold Plus: black fascia, three large knobs with chrome-tipped rims, and the valves on view through a clear acrylic cover", "fit": "cover", "tone": "graphite"}
+pros: ["Sweet, detailed and richly textured, by one show report", "No global feedback and a very short signal path", "Very quiet, according to one owner"]
+cons: ["Needs two shelves", "High gain can be too much for modern sources", "Uses up prized old valves quickly"]
+pull: "The two valves in the signal circuit were judged sufficient."
+sources: [{"label": "Stereophile: show report with Klimo and Soundsmith", "url": "https://stereophile.com/content/woo-audio-m%e2%80%a2-recordings-and-black-cat-cable"}, {"label": "6moons: Klimo Merlino Gold Plus review (2002)", "url": "http://www.6moons.com/audioreviews/klimo/merlin_4.html"}, {"label": "AV Magazine (Italy): valve preamplifiers", "url": "https://www.avmagazine.it/forum/threads/pre-a-valvole.146658/"}, {"label": "AudioG: Merlino Gold Plus and Thor", "url": "https://www.audiog.com/en/item.aspx?item=21150"}]
+image: {"src": "../../assets/photos/fade-klimo-merlino-gold-plus-front.webp", "alt": "The Merlino Gold's black fascia, three large knobs with chrome-tipped rims, and the valves under a clear acrylic cover", "fit": "cover", "tone": "graphite", "credit": "akustiktune.at"}
+thumb: {"src": "../../assets/photos/fade-klimo-merlino-gold-plus-front.webp", "alt": "The Merlino Gold's black fascia, three large knobs with chrome-tipped rims, and the valves under a clear acrylic cover", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
-Peer down through the plexiglass lid of the Klimo Merlino Gold Plus and the first impression is of how little has to happen in there. Two E88CC valves, the double triodes also known as 6922, stand among a tidy arrangement of parts. Some of the connections are wired point to point, running directly from one terminal to the next, and none of them appears to be in a mood to wander. The signal arrives at an RCA socket, attends to its business over a very short route, and leaves by another. A visitor hoping for crowded boards and ranks of glassware will have to look politely elsewhere. The layout is that of a workshop that has decided what a line stage needs and then stopped, which is rarer than it sounds and, one suspects, harder to sell.
+Peer down through the plexiglass lid of the Klimo Merlino Gold Plus and the first impression is of how little has to happen in there. Two E88CC valves, the double triodes also known as 6922, stand among a tidy arrangement of parts. Some of the connections are wired point to point, running directly from one terminal to the next, and none of them appears to be in a mood to wander. The signal arrives at an RCA socket, attends to its business over a very short route, and leaves by another. A visitor hoping for crowded boards and ranks of glassware will have to look politely elsewhere. The layout is that of a workshop that has decided what a line stage needs and then stopped, which is rarer than it sounds and, one suspects, harder to sell. A used set with its power supply has been offered in Italy at about €3,300, and its natural owner has quiet sources and two free shelves.
 
 Follow the supply lead out of this chassis and you arrive at a second box, of much the same size, called Thor. Here live the things the first box has declined to house. There is a substantial toroidal transformer. A 6CA4 rectifier, better known on this side of the Atlantic as the EZ81, keeps company with a pair of 12AT7WC valves bearing the JAN Philips mark. Four filter capacitors made specially for Klimo complete the household. So the preamplifier that looked so spare a moment ago turns out to occupy two places on the shelf and to employ five valves, only two of which ever meet the music. It is an economical circuit with an expansive habit of needing room.
 
@@ -38,7 +40,7 @@ Putting all this in its own enclosure buys two things. The first is space, for a
 
 The aim of the exercise is less noise and, with it, the survival of small things: the last second of a piano note after the pedal lifts, the faint echo that tells you how far away the back wall was. Those are what a noisy supply buries first, because they are scarcely louder than the noise itself. Whether one needs a second box to rescue them is a fair question. Klimo's answer is evidently yes, and it has spent the metalwork to say so.
 
-![Lids open: the preamplifier's gold circuit board, valves and controls at left, the supply's transformer and valves at right](../../assets/photos/fade-klimo-merlino-gold-plus-2.webp)
+![Lids open: the preamplifier's gold circuit board, valves and controls at left, the supply's transformer and valves at right](../../assets/photos/fade-klimo-merlino-gold-plus-thor.webp)
 
 *Lids open: the preamplifier's gold circuit board, valves and controls at left, the supply's transformer and valves at right. Photo: audiog.com.*
 

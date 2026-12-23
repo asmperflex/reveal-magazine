@@ -10,24 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Tannoy Westminster Royal GR"
 dek: "A very large horn cabinet, a paper cone with additions, and two controls for the room."
-summary: "Paper pulp holds eggs, filters coffee and pads the corners of parcels. It is wet fibre, pressed and dried: cheap, light, and inclined to soak up some of the energy put into it."
+summary: "The Tannoy Westminster Royal GR is a 140-kilogram horn cabinet built around one 15-inch driver, at about £55,000 a pair. Its 99dB sensitivity lets even 8 watts go a long way. It is for a very large room and a love of scale over measured flatness."
 date: "2026-09-30"
 updated: "2026-12-23"
 readMinutes: 9
 price: "£55,000 / pair, UK press, 2026"
+priceUsd: 73000
 type: "Floorstanding Speaker"
-pros: ["Massive stage with a live feeling", "Two controls to suit the room"]
-cons: ["Very large cabinets", "Needs a room of matching size"]
+pros: ["Vast stage and a live feeling, say owners", "99dB sensitivity welcomes small valve amplifiers", "Two five-position controls to suit the room"]
+cons: ["Nearly a metre wide and about 140kg each", "Some prefer the older SE with a supertweeter", "A sceptic hears the horn as coloured"]
 pull: "Where carpets and heavy curtains have swallowed the top octaves, a lifted slope may restore the tail of a ride cymbal."
-sources: [{"label": "tannoy.com", "url": "https://tannoy.com/ja/products/0304-AAV"}, {"label": "tannoy.com", "url": "https://www.tannoy.com/id/products/0304-AAV"}, {"label": "Hi-Fi+: tannoy marks centenary with exclusive limited editions more to be announced at", "url": "https://test.hifiplus.com/articles/tannoy-marks-centenary-with-exclusive-limited-editions-more-to-be-announced-at-high-end/"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/articles/page/17/?products=2731"}, {"label": "Audiogon: tannoy westminster gr or se", "url": "https://forum.audiogon.com/discussions/tannoy-westminster-gr-or-se?sort_order=asc"}, {"label": "What's Best Forum: recent content", "url": "https://whatsbestforum.com/members/rvisinta.3636/recent-content"}, {"label": "Audiogon: full range tannoy westminster gr 2017 08 16 speakers", "url": "https://www.audiogon.com/listings/full-range-tannoy-westminster-gr-2017-08-16-speakers?refsource=hifishark&__cf_chl_rt_tk=eGK4tsNQzf.qSJkt9Qf1al3ZqTW.5zzwNpuWGQvXzBM-1780620385-1.0.1.1-ZR4lKIVP5W5EGFagB.ol97Rf6C9Ek5hzcfNIxBndNNQ"}, {"label": "AudioKarma: what are you listening to right now and more", "url": "https://audiokarma.org/forums/threads/what-are-you-listening-to-right-now-and-more.278564/page-5373#post-10981496"}, {"label": "cbinsights.com", "url": "https://www.cbinsights.com/company/tannoy"}, {"label": "content.suono.it: tannoy turns 100", "url": "http://content.suono.it/en/tannoy-turns-100/"}]
-image: {"src": "../../assets/photos/fade-tannoy-westminster-royal-gr-1.webp", "alt": "Walnut and burr walnut around a dark mesh grille, with a small brass badge at upper right.", "fit": "cover", "tone": "graphite", "credit": "Tannoy"}
-thumb: {"src": "../../assets/photos/fade-tannoy-westminster-royal-gr-1.webp", "alt": "Walnut and burr walnut around a dark mesh grille, with a small brass badge at upper right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Tannoy (Japan): Westminster Royal GR", "url": "https://tannoy.com/ja/products/0304-AAV"}, {"label": "Tannoy: Westminster Royal GR", "url": "https://www.tannoy.com/id/products/0304-AAV"}, {"label": "Hi-Fi+: Tannoy's centenary editions", "url": "https://hifiplus.com/articles/tannoy-marks-centenary-with-exclusive-limited-editions-more-to-be-announced-at-high-end/"}, {"label": "Audiogon: Westminster GR or SE", "url": "https://forum.audiogon.com/discussions/tannoy-westminster-gr-or-se"}, {"label": "Audiogon: Westminster GR, listing (2017)", "url": "https://www.audiogon.com/listings/full-range-tannoy-westminster-gr-2017-08-16-speakers"}, {"label": "AudioKarma: what are you listening to", "url": "https://audiokarma.org/forums/threads/what-are-you-listening-to-right-now-and-more.278564/page-5373#post-10981496"}, {"label": "Suono (Italy): Tannoy turns 100", "url": "http://content.suono.it/en/tannoy-turns-100/"}]
+image: {"src": "../../assets/photos/cut-tannoy-westminster-royal-gr-front.webp", "alt": "Walnut and burr walnut around a dark mesh grille, with a small brass badge at upper right.", "fit": "contain", "tone": "studio", "credit": "Tannoy"}
+thumb: {"src": "../../assets/photos/cut-tannoy-westminster-royal-gr-front.webp", "alt": "Walnut and burr walnut around a dark mesh grille, with a small brass badge at upper right.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 Paper pulp holds eggs, filters coffee and pads the corners of parcels. It is wet fibre, pressed and dried: cheap, light, and inclined to soak up some of the energy put into it. Form it into a cone 380 mm across, give it a coil and a magnet, and it can also carry most of an orchestra.
 
-The Tannoy Westminster Royal GR, flagship of the Prestige Gold Reference series and first shown in Munich in 2013, is built around such a cone, though the paper has company. Further fibres have been added to improve its ratio of stiffness to weight. That change in the recipe troubled at least one prospective listener, who prefers cones to be paper and had read that the newcomers were synthetic. The unease deserves a proper hearing, because everything else in this very large loudspeaker (the metal dome at the cone's centre, the folded horn behind it, the controls on its baffle) depends on what that one diaphragm can do.
+The Tannoy Westminster Royal GR, flagship of the Prestige Gold Reference series and first shown in Munich in 2013, is built around such a cone, though the paper has company. Further fibres have been added to improve its ratio of stiffness to weight. That change in the recipe troubled at least one prospective listener, who prefers cones to be paper and had read that the newcomers were synthetic. The unease deserves a proper hearing, because everything else in this very large loudspeaker (the metal dome at the cone's centre, the folded horn behind it, the controls on its baffle) depends on what that one diaphragm can do. The price is about £55,000 a pair, and it is meant for a buyer with a large room and no wish to hide the loudspeakers in it.
 
 ## The Adulterated Sheet
 
@@ -47,7 +48,7 @@ The high-frequency unit is a compression driver with a 52 mm dome of aluminium-m
 
 Here the geometry matters more than the metallurgy. With the dome on the cone's axis, both halves of the spectrum leave from one place on the baffle. Shift in your chair, or stand up, and you do not move closer to a woofer and further from a tweeter, as you would with drivers mounted apart. The remaining offset, along the depth of the driver, is the business of a time-compensated crossover. The likely reward is an oboe that keeps its seat in the orchestra as its line climbs, with no vertical gap opening between the fundamental and its overtones.
 
-![The Dual Concentric driver in its horn-loaded opening: black cone, orange centre cap, dark mesh side panels and a brass plate below.](../../assets/photos/fade-tannoy-westminster-royal-gr-3.webp)
+![The Dual Concentric driver in its horn-loaded opening: black cone, orange centre cap, dark mesh side panels and a brass plate below](../../assets/photos/cut-tannoy-westminster-royal-gr-open.webp)
 
 *The Dual Concentric driver in its horn-loaded opening: black cone, orange centre cap, dark mesh side panels and a brass plate below. Photo: Tannoy.*
 
@@ -69,13 +70,9 @@ Official bandwidth runs from 18 Hz to 27 kHz, measured at the generous limit of 
 
 The enclosure holds 530 litres. It is made from high-density birch plywood, extensively braced using Tannoy's Differential Materials Technology, and finished in oiled walnut veneer with burr walnut inlays and gold-anodised aluminium trims. The bracing matters especially in a rear horn, whose walls are subject to real acoustic pressure. A panel that moves in sympathy adds its own late contribution to the note; the stiffer the wall, the more a plucked double bass can end when the player's hand ends it.
 
-![Seen at three-quarters, the burr walnut panels frame a dark perforated grille.](../../assets/photos/fade-tannoy-westminster-royal-gr-2.webp)
-
-*Seen at three-quarters, the burr walnut panels frame a dark perforated grille. Photo: Tannoy.*
-
 Not everyone is persuaded. A sceptic on Audio Science Review calls the sound "original" and inaccurate, and describes the object as more furniture than loudspeaker. The joke has a serious core. A bass horn of this kind is a long and complicated pipe with a mouth of finite size, and such structures can produce an uneven response. The official bandwidth figure marks the two ends of the line without saying how straight it runs between them, so a buyer who prizes measured flatness should ask to see a full response curve.
 
-Admirers talk about scale. The owner who made the B&W comparison also had Paradigm's Persona 9H, a $35,000 loudspeaker. He sold the Personas and kept the Westminsters, citing superior dynamics, a massive soundstage and a "live" feeling. The mechanism is plausible enough. An orchestral crescendo asks for little power and little cone travel at this sensitivity, so the swing from a solo clarinet to full brass can be made with amplifier and driver both well inside their limits. Another enthusiast, bonzo75 of What's Best Forum, holds that the GR competes on sound with much more expensive loudspeakers.
+Admirers talk about scale. The owner who made the B&W comparison also had Paradigm's Persona 9H, a $35,000 loudspeaker. He sold the Personas and kept the Westminsters, citing superior dynamics, a massive soundstage and a "live" feeling. The mechanism is plausible enough. An orchestral crescendo asks for little power and little cone travel at this sensitivity, so the swing from a solo clarinet to full brass can be made with amplifier and driver both well inside their limits. Another enthusiast, on What's Best Forum, holds that the GR competes on sound with much more expensive loudspeakers.
 
 The bass attracts a more particular qualification. One forum member argues that the GR's faster, tighter low end is mainly noticeable with solid-state amplification rather than valves. That fits the electrical picture: an amplifier with high output impedance exerts less control over a woofer around resonance than a typical transistor design does. A valve amplifier may still be the right choice, but it could conceal part of what separates the GR from its predecessor.
 
@@ -83,7 +80,7 @@ The bass attracts a more particular qualification. One forum member argues that 
 
 Behind the detachable grille are two controls, each with five positions. ENERGY is a shelf, adjusting the band from 1.0 kHz to 27 kHz by up to 3 dB either way. ROLL OFF alters the slope from 5 kHz upward, from a rise of 2 dB per octave to a fall of 6 dB per octave. In a hard, bare room, lowering the shelf could let violins keep their wood as well as their edge. Where carpets and heavy curtains have swallowed the top octaves, a lifted slope may restore the tail of a ride cymbal.
 
-For some, that is not enough. One owner, hddg, runs Tannoy's Prestige Supertweeters with Benchmark AHB2 monoblocks and calls the addition an absolute must. The same critic who tied the GR's bass to transistors goes further, maintaining that the older SE with a supertweeter is still the better loudspeaker. Anyone tempted by either view should hear the GR first without help, its controls set for the room, and then decide whether anything is missing.
+For some, that is not enough. One owner runs Tannoy's Prestige Supertweeters with Benchmark AHB2 monoblocks and calls the addition an absolute must. The same critic who tied the GR's bass to transistors goes further, maintaining that the older SE with a supertweeter is still the better loudspeaker. Anyone tempted by either view should hear the GR first without help, its controls set for the room, and then decide whether anything is missing.
 
 The room itself is less adjustable. One owner's measures 8 m by 7 m, with a ceiling of 2.74 m; another anticipates a dedicated space 8 m wide, 10 m long and 5 m high. The lover of paper cones has 31 by 20 by 11 feet, an Audio Note Ongaku UK amplifier, and a diet of symphonic music and jazz.
 
@@ -91,7 +88,7 @@ Amplifier choice is unusually broad. Tannoy recommends 20 to 350 watts RMS, whil
 
 Connections are low on the back, where five 24-carat gold 4 mm posts allow single-wiring, bi-wiring or bi-amplification. Four carry the music. The fifth is a ground, provided to reduce radio-frequency interference.
 
-![The rear view: a brass plate near the top, the black terminal panel with its gold binding posts low down, and the plinth beneath.](../../assets/photos/fade-tannoy-westminster-royal-gr-4.webp)
+![The rear view: a brass plate near the top, the black terminal panel with its gold binding posts low down, and the plinth beneath](../../assets/photos/cut-tannoy-westminster-royal-gr-rear.webp)
 
 *The rear view: a brass plate near the top, the black terminal panel with its gold binding posts low down, and the plinth beneath. Photo: Tannoy.*
 

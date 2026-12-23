@@ -10,19 +10,19 @@ tier: "high"
 category: "analogue"
 product: "Graham Engineering Phantom Elite"
 dek: "A unipivot with magnets to steady it, and one listener who still felt it move."
-summary: "The arm is on the deck, the cartridge is in, and the vertical tracking angle is finally where you want it. You reach for the next job, then remember the screw."
+summary: "The Graham Phantom Elite is a unipivot tonearm steadied by magnets, and adjustable to a fine degree. It lists from $14,800 in the United States. Reviewers praise its texture and detail. It is for a top turntable and an owner who enjoys careful set-up."
 date: "2026-09-22"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$12,000–13,500"
-priceUsd: 12000
+price: "$14,800–15,850 / US, Stereophile, 2023"
+priceUsd: 14800
 type: "Tonearm"
-pros: ["Fine texture and detail", "Adjustable with great precision"]
-cons: ["Less weight than an SAT in one comparison", "The armwand choice affects the result"]
-pull: "Juries, however, are not asked to convict or acquit on the opening speech."
-sources: [{"label": "Stereophile: recommended components turntables tonearms cartridges etc", "url": "https://stereophile.com/content/2016-recommended-components-turntables-tonearms-cartridges-etc"}, {"label": "The Absolute Sound: air force 1 turntable and graham phantom elite tonearm", "url": "https://www.theabsolutesound.com/articles/air-force-1-turntable-and-graham-phantom-elite-tonearm/"}, {"label": "Stereophile: analog corner 294 techdas air force one premium turntable graham engineering", "url": "http://stereophile.com/content/analog-corner-294-techdas-air-force-one-premium-turntable-graham-engineering-elite-0"}, {"label": "Audiogon: graham engineering phantom elite tonearm 12 new tonearms", "url": "https://www.audiogon.com/listings/lisadh5c-graham-engineering-phantom-elite-tonearm-12-new-tonearms"}, {"label": "Audiogon: what s a good upgrade from a manley steelhead", "url": "https://forum.audiogon.com/discussions/what-s-a-good-upgrade-from-a-manley-steelhead/post?postid=2535506#2535506"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=e4590678165bae1ea8bc2ad00e8dae27&t=65199&pp=50"}, {"label": "What's Best Forum: graham phantom iii elite", "url": "https://www.whatsbestforum.com/threads/graham-phantom-iii-elite.15660/page-2#post-554292"}, {"label": "lounge64.gr: graham engineering phantom elite", "url": "https://lounge64.gr/product/graham-engineering-phantom-elite/#main"}, {"label": "audioemotion.co.uk: grah eng phantelit", "url": "https://audioemotion.co.uk/products/grah-eng-phantelit#MainContent"}]
-image: {"src": "../../assets/photos/fade-graham-engineering-phantom-elite-1.webp", "alt": "The accused, at rest: silver and black hardware, a black armtube, and a silver headshell carrying its cartridge and coloured leads.", "fit": "cover", "tone": "graphite", "credit": "Graham Engineering"}
-thumb: {"src": "../../assets/photos/fade-graham-engineering-phantom-elite-1.webp", "alt": "The accused, at rest: silver and black hardware, a black armtube, and a silver headshell carrying its cartridge and coloured leads.", "fit": "cover", "tone": "graphite"}
+pros: ["Fine texture and detail", "Azimuth and height adjust with great precision", "Armwands can be changed for different cartridges"]
+cons: ["Less weight than an SAT arm in one comparison", "The choice of armwand changes the sound", "The height lock must be tightened after every change"]
+pull: "Small irritations of this kind still have a way of raising a larger suspicion, particularly about a unipivot."
+sources: [{"label": "Stereophile: Recommended Components 2016, tonearms", "url": "https://stereophile.com/content/2016-recommended-components-turntables-tonearms-cartridges-etc"}, {"label": "The Absolute Sound: TechDAS Air Force One and Phantom Elite", "url": "https://www.theabsolutesound.com/articles/air-force-1-turntable-and-graham-phantom-elite-tonearm/"}, {"label": "Stereophile: Analog Corner 294", "url": "https://stereophile.com/content/analog-corner-294-techdas-air-force-one-premium-turntable-graham-engineering-elite-0"}, {"label": "Audiogon: Phantom Elite 12-inch, listing", "url": "https://www.audiogon.com/listings/lisadh5c-graham-engineering-phantom-elite-tonearm-12-new-tonearms"}, {"label": "Audiogon: upgrading from a Manley Steelhead", "url": "https://forum.audiogon.com/discussions/what-s-a-good-upgrade-from-a-manley-steelhead/post?postid=2535506#2535506"}, {"label": "The Art of Sound: Phantom Elite thread", "url": "https://theartofsound.net/forum/printthread.php?t=65199&pp=50"}, {"label": "What's Best Forum: Graham Phantom III and Elite", "url": "https://www.whatsbestforum.com/threads/graham-phantom-iii-elite.15660/page-2#post-554292"}, {"label": "Lounge 64 (Greece): Phantom Elite", "url": "https://lounge64.gr/product/graham-engineering-phantom-elite/"}, {"label": "Audio Emotion (UK): Phantom Elite", "url": "https://audioemotion.co.uk/products/grah-eng-phantelit"}]
+image: {"src": "../../assets/photos/fade-graham-engineering-phantom-elite-arm.webp", "alt": "The accused, at rest: silver and black hardware, a black armtube, and a silver headshell carrying its cartridge and coloured leads.", "fit": "cover", "tone": "graphite", "credit": "Graham Engineering"}
+thumb: {"src": "../../assets/photos/fade-graham-engineering-phantom-elite-arm.webp", "alt": "The accused, at rest: silver and black hardware, a black armtube, and a silver headshell carrying its cartridge and coloured leads.", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -30,7 +30,7 @@ The arm is on the deck, the cartridge is in, and the vertical tracking angle is 
 
 Neither snag is grave. The first is a habit to learn, as one user has duly noted. The second comes from the family history: an owner of the earlier Phantom Supreme found a 70g additional weight too much for a heavy Koetsu and was sent a 36g one instead. Small irritations of this kind still have a way of raising a larger suspicion, particularly about a unipivot. An arm that balances on a single point is free to move in directions a gimballed arm is not. Roll is the one that worries people, because roll is azimuth, and azimuth governs how squarely the stylus sits in the groove.
 
-Graham's own ancestry does little to settle the nerves. The earlier 1.5 and 1.5tc have been remembered, without much affection for the trait, as wobbly. The Phantom Elite, Graham Engineering's current top arm, answers with Magneglide, a patented magnetic system intended to steady the pivot. Does it?
+Graham's own ancestry does little to settle the nerves. The earlier 1.5 and 1.5tc have been remembered, without much affection for the trait, as wobbly. The Phantom Elite, Graham Engineering's current top arm, answers with Magneglide, a patented magnetic system intended to steady the pivot. Does it? At $14,800 or more, for buyers who already own a very good turntable, the question is a fair one.
 
 ## The Charge Sheet
 
@@ -40,7 +40,7 @@ Designers have answered in different ways. The Durand Telos uses a side azimuth 
 
 The Phantom line reads as a series of rebuttals. There was the B-44, then the II, the II Supreme and the III, each a further pass at the same argument. The Elite sits above all of them. One owner of the old Graham 2.2 moved up to a B-44 on a Basis Audio Debut Gold Vacuum turntable and then began planning the step to the Elite. Somebody living with the revisions, at least, has found them persuasive.
 
-The price sharpens the question. Reviews give $12,000 to $13,500, depending on armwand length. A British dealer listed £16,500 in 2023, while one private reckoning put the standard 12-inch version at around £12,300 before an arm cable, so the sterling figure wants checking at the point of sale. A Canadian dealer has asked CAD 27,170 for the 12-inch with SME-style mount. Prospective buyers have called this fantasy-level money. At that level they are entitled to cross-examine.
+The price sharpens the question. Early reviews gave $12,000 to $13,500, depending on armwand length; *Stereophile* listed $14,800 to $15,850 in 2023. A British dealer listed £16,500 in 2023, while one private reckoning put the standard 12-inch version at around £12,300 before an arm cable, so the sterling figure wants checking at the point of sale. A Canadian dealer has asked CAD 27,170 for the 12-inch with SME-style mount. Prospective buyers have called this fantasy-level money. At that level they are entitled to cross-examine.
 
 ## The Defence, in Metal
 
@@ -58,7 +58,7 @@ The armwand is removable, made of damped titanium, and thicker and more rigid th
 
 Inside, the Litz-based wiring has been updated, with a claimed dielectric absorption factor approaching 1. The wording is curious, since 1 is more familiar as the dielectric constant of a vacuum, and a buyer who cares about the distinction might ask what exactly is being stated. The intent is clear enough: insulation that interferes as little as possible with a very small signal.
 
-![A side view lays out the defence exhibits: black tube, silver fittings, cartridge at one end and silver counterweight at the other, over a silver base.](../../assets/photos/fade-graham-engineering-phantom-elite-2.webp)
+![A side view lays out the defence exhibits: black tube, silver fittings, cartridge at one end and silver counterweight at the other, over a silver base](../../assets/photos/fade-graham-engineering-phantom-elite-profile.webp)
 
 *A side view lays out the defence exhibits: black tube, silver fittings, cartridge at one end and silver counterweight at the other, over a silver base. Photo: Graham Engineering.*
 
@@ -70,17 +70,17 @@ As a piece of reasoning, the defence hangs together. Each part has a stated job,
 
 The most pointed testimony comes from a listener who set the Elite against a TW 10.5 arm using the same pickup. He heard some impurities in the Elite's bass and treble, and suspected the stability of the bearing. The TW was cleaner. This is one comparison by one person, and set-up differences between two arms are notoriously hard to eliminate. It still cannot be waved away, because it strikes at the exact point Magneglide is supposed to defend. Anyone auditioning the Elite would do well to play held organ pedals and exposed violins, and to do so after watching the alignment and VTA being checked.
 
-The second witness is kinder, though not unreservedly. A Stereophile reviewer found that the Elite had good texture but not the same degree of weight as the SAT arm. In a second Stereophile assessment, the SAT's bottom-end extension, drive and definition remained unchallenged, though the Elite cost 75 per cent less. So the concession has two halves. If the last measure of low-frequency weight is what you are buying an arm for, the Elite has been judged second. If what you want from the low registers is grain and surface, the rasp of a bow on a cello's bottom string, that was not the complaint, and the saving is very large.
+The second witness is kinder, though not unreservedly. A *Stereophile* reviewer found that the Elite had good texture but not the same degree of weight as the SAT arm. In a second *Stereophile* assessment, the SAT's bottom-end extension, drive and definition remained unchallenged, though the Elite cost 75 per cent less. So the concession has two halves. If the last measure of low-frequency weight is what you are buying an arm for, the Elite has been judged second. If what you want from the low registers is grain and surface, the rasp of a bow on a cello's bottom string, that was not the complaint, and the saving is very large.
 
-The Kuzma 4Point is often brought into these discussions, and here the evidence needs careful handling. A Stereophile reviewer found that it matched the Phantom II Supreme for detail retrieval and neutrality while offering greater speed and coherence. That was the II Supreme. It tells us nothing firm about the Elite, whose pivot, wand and wiring have been revised, and it should not be quoted as if it did.
+The Kuzma 4Point is often brought into these discussions, and here the evidence needs careful handling. A *Stereophile* reviewer found that it matched the Phantom II Supreme for detail retrieval and neutrality while offering greater speed and coherence. That was the II Supreme. It tells us nothing firm about the Elite, whose pivot, wand and wiring have been revised, and it should not be quoted as if it did.
 
-The armwand invites a more awkward question. TechDAS manufactures an optional titanium wand for the Elite, at roughly $4,000. A Stereophile reviewer, comparing it with the standard wand using an Ortofon Anna D, found considerable sonic differences between them. In one sense that is encouraging: change the tube and the change can be heard, so the pivot is not smothering it. But it complicates the idea of an arm with no signature. Two wands that sound considerably different cannot both be silent partners. Hear both before spending the extra.
+The armwand invites a more awkward question. TechDAS manufactures an optional titanium wand for the Elite, at roughly $4,000. A *Stereophile* reviewer, comparing it with the standard wand using an Ortofon Anna D, found considerable sonic differences between them. In one sense that is encouraging: change the tube and the change can be heard, so the pivot is not smothering it. But it complicates the idea of an arm with no signature. Two wands that sound considerably different cannot both be silent partners. Hear both before spending the extra.
 
 Other accounts turn on the choice of cartridge. One reviewer used an Ortofon Windfeld as a neutral pickup, a reasonable way to keep the cartridge from doing the arm's talking for it. With a more modest choice, the Cartridge Man Music Master LE, a user reported that the arm still drew out detail and pace. The same two virtues were credited to a 12-inch Elite on a borrowed Audio Grail 301, in an RJC Audio/Bob Cusworth resin-composite plinth and with an LFD Silver Scorpion phono cable. That arm had been rewired in Platinum, so its testimony covers a modified specimen.
 
 Both reports fit what a low-friction, well-damped pivot ought to allow: faint signals left intact, and rhythm uncluttered by energy arriving late. Neither isolates the arm from the rest of the chain.
 
-![Phantom and Elite lettering, with a spirit level on the arm pillar: get both arm and deck level before passing judgement on either.](../../assets/photos/fade-graham-engineering-phantom-elite-3.webp)
+![Phantom and Elite lettering, with a spirit level on the arm pillar: get both arm and deck level before passing judgement on either](../../assets/photos/fade-graham-engineering-phantom-elite-pivot.webp)
 
 *Phantom and Elite lettering, with a spirit level on the arm pillar: get both arm and deck level before passing judgement on either. Photo: Graham Engineering.*
 
@@ -88,7 +88,7 @@ Both reports fit what a low-friction, well-damped pivot ought to allow: faint si
 
 The weight of testimony leans the Elite's way. One owner places it far above any previous Graham arm. Another enthusiast ranks it higher than the Phantom III and everything before it. The manufacturer calls it a big step forward, which manufacturers tend to do, but in this case the parts list shows where the step is supposed to have been taken.
 
-The company it keeps is also informative. TechDAS recommends the Elite for its Air Force One Premium, a combination one reviewer praised for black backgrounds and transient precision, and a Stereophile reviewer has used it with the Air Force Two. The Air Force 3 Premium has drawn warm words with the Phantom III, though that is a neighbour's reference and not the Elite's own. An AXPONA 2024 demonstration put the Elite on a VPI Avenger Direct with a DS Audio 003 cartridge and DS Audio Grand Master equaliser, and one owner runs it on an American Sound AS-2000 with Nordost Odin wiring and tonearm cable. These are serious decks, chosen by people with alternatives.
+The company it keeps is also informative. TechDAS recommends the Elite for its Air Force One Premium, a combination one reviewer praised for black backgrounds and transient precision, and a *Stereophile* reviewer has used it with the Air Force Two. The Air Force 3 Premium has drawn warm words with the Phantom III, though that is a neighbour's reference and not the Elite's own. An AXPONA 2024 demonstration put the Elite on a VPI Avenger Direct with a DS Audio 003 cartridge and DS Audio Grand Master equaliser, and one owner runs it on an American Sound AS-2000 with Nordost Odin wiring and tonearm cable. These are serious decks, chosen by people with alternatives.
 
 Still, good company is a character reference, and the bearing question has been answered more by design logic and contented owners than by demonstration. The unipivot has been argued most of the way out of its habit. I would stop short of saying all the way.
 

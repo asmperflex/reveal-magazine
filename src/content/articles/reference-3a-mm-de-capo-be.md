@@ -10,31 +10,31 @@ tier: "high"
 category: "loudspeakers"
 product: "Reference 3A MM de Capo BE"
 dek: "No crossover on the woofer, and a beryllium tweeter that has to fit in around it."
-summary: "Follow the signal into a Reference 3A MM de Capo BE and you reach the woofer sooner than expected. There is a WBT terminal, a run of single-crystal copper, and then the voice coil."
+summary: "The Reference 3A MM de Capo BE runs its woofer with no crossover at all and adds a beryllium tweeter above. It cost $3,290 a pair in 2014. It is for the owner of a good valve amplifier who wants the shortest path from amplifier to cone."
 date: "2026-10-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,290 / pair"
+price: "$3,290 / pair, US, SoundStage!, 2014"
 priceUsd: 3290
 type: "Bookshelf Speaker"
-pros: ["Direct link from amplifier to woofer", "Works with modest valve power"]
-cons: ["Appearance divides owners", "Sensitivity rating is contested"]
+pros: ["The woofer connects straight to the amplifier", "An easy load that suits modest valve amplifiers", "Each pair is made as a true left and right"]
+cons: ["The claimed 92dB is disputed: one measurement says about 87dB", "The Nextel finish divides owners and is hard to clean", "No network to hide a driver's faults"]
 pull: "A fault that a network might have buried must now be prevented at the source."
-sources: [{"label": "Enjoy the Music: Reference 3A MM de Capo BE", "url": "https://www.enjoythemusic.com/magazine/equipment/0918/Blue_Note_Award_2018/Reference_3A_MM_de_Capo_BE.htm"}, {"label": "Audiogon: reference 3a mm de capo be bookshelf speakers gray 68440 monitors", "url": "https://www.audiogon.com/listings/lisbb91g-reference-3a-mm-de-capo-be-bookshelf-speakers-gray-68440-monitors?refsource=hifishark"}, {"label": "What's Best Forum: review reference 3a mm de capo be monitors", "url": "https://www.whatsbestforum.com/threads/review-reference-3a-mm-de-capo-be-monitors.20786/#post-695405"}, {"label": "Audiogon: reference 3a or mark daniel or", "url": "https://forum.audiogon.com/discussions/reference-3a-or-mark-daniel-or/#masthead"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/150948-3a-reference/"}, {"label": "headphoneclub.com", "url": "http://www.headphoneclub.com/forum.php?mod=viewthread&action=printable&tid=368662"}, {"label": "audioshark.org: my reference 3a mm de capo be speaker review", "url": "https://www.audioshark.org/threads/my-reference-3a-mm-de-capo-be-speaker-review.3886/#post-50552"}]
-image: {"src": "../../assets/photos/fade-reference-3a-mm-de-capo-be-1.webp", "alt": "A later version of the MM de Capo BE in glossy red wood, its dome tweeter set above the woven-cone woofer and brass screws visible on the front.", "fit": "cover", "tone": "graphite", "credit": "Reference 3A"}
-thumb: {"src": "../../assets/photos/fade-reference-3a-mm-de-capo-be-1.webp", "alt": "A later version of the MM de Capo BE in glossy red wood, its dome tweeter set above the woven-cone woofer and brass screws visible on the front.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: Blue Note award (2018)", "url": "https://www.enjoythemusic.com/magazine/equipment/0918/Blue_Note_Award_2018/Reference_3A_MM_de_Capo_BE.htm"}, {"label": "Audiogon: MM de Capo BE, listing", "url": "https://www.audiogon.com/listings/lisbb91g-reference-3a-mm-de-capo-be-bookshelf-speakers-gray-68440-monitors"}, {"label": "What's Best Forum: MM de Capo BE review thread", "url": "https://www.whatsbestforum.com/threads/review-reference-3a-mm-de-capo-be-monitors.20786/#post-695405"}, {"label": "Audiogon: Reference 3A or Mark & Daniel?", "url": "https://forum.audiogon.com/discussions/reference-3a-or-mark-daniel-or/"}, {"label": "Analog Forum (Germany): Reference 3A", "url": "https://www.analog-forum.de/wbboard/index.php?thread/150948-3a-reference/"}, {"label": "Headphoneclub (China): forum thread", "url": "http://www.headphoneclub.com/forum.php?mod=viewthread&action=printable&tid=368662"}, {"label": "AudioShark: an owner's review", "url": "https://www.audioshark.org/threads/my-reference-3a-mm-de-capo-be-speaker-review.3886/#post-50552"}]
+image: {"src": "../../assets/photos/cut-reference-3a-mm-de-capo-be-front.webp", "alt": "The MM de Capo BE II in glossy red wood, its dome tweeter set above the woven-cone woofer", "fit": "contain", "tone": "studio", "credit": "Reference 3A"}
+thumb: {"src": "../../assets/photos/cut-reference-3a-mm-de-capo-be-front.webp", "alt": "The MM de Capo BE II in glossy red wood, its dome tweeter set above the woven-cone woofer", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-Follow the signal into a Reference 3A MM de Capo BE and you reach the woofer sooner than expected. There is a WBT terminal, a run of single-crystal copper, and then the voice coil. The coil of wire that would normally stand guard, turning the treble away before it reaches the big cone, has been left out.
+Follow the signal into a Reference 3A MM de Capo BE and you reach the woofer sooner than expected. There is a WBT terminal, a run of single-crystal copper, and then the voice coil. The coil of wire that would normally stand guard, turning the treble away before it reaches the big cone, has been left out. The pair cost $3,290 when *SoundStage!* reviewed it in 2014, and it was built for people with good valve amplifiers and small rooms.
 
 Much of the rest of the speaker reads as a response to that omission. The front baffle slopes to bring the two drivers into step. A device called the Surreal Acoustic Lens sits on the cone to calm the air around it, and a matte Nextel coating is there to quiet the cabinet's surface. The tweeter keeps a single capacitor for its own protection. Each measure answers a specific complaint, and owners have argued for years over which of them earn their place.
 
 ## The Missing Part
 
-The MM de Capo has a 30-year lineage, and the BE is the version with a beryllium tweeter, priced in review at $3,290. It is a two-way, rear-ported stand-mount measuring 15 inches high, 11 wide and 13 deep (38 × 28 × 33 cm). Quoted weights run from 27 to 29 lb per speaker, or about 13 kg, so a pair can be carried upstairs without recruiting a neighbor.
+The MM de Capo has a 30-year lineage, and the BE is the version with a beryllium tweeter, priced in review at $3,290. It is a two-way, rear-ported stand-mount measuring 15 inches high, 11 wide and 13 deep (38 × 28 × 33 cm). Quoted weights run from 27 to 29 lb per speaker, or about 13 kg, so a pair can be carried upstairs without recruiting a neighbour.
 
-The mid-woofer is built by hand around a woven carbon-fiber cone. One owner calls it a 7-inch driver and one reviewer an 8-inch. It connects directly to the amplifier, with no low-pass filter of any kind, so its upper limit is set by its own mechanical and acoustic behavior.
+The mid-woofer is built by hand around a woven carbon-fibre cone. One owner calls it a 7-inch driver and one reviewer an 8-inch. It connects directly to the amplifier, with no low-pass filter of any kind, so its upper limit is set by its own mechanical and acoustic behaviour.
 
 Everything else follows from this decision. A conventional low-pass does two jobs: it divides the spectrum, and it hides what the woofer does above the division, including the untidy region where a cone stops moving as one piece. Remove the filter and the first job passes to the driver, while the second goes undone. A fault that a network might have buried must now be prevented at the source. That is our reading of the topology, not the maker's statement, but it would explain why so much attention has gone to the cone and its surroundings.
 
@@ -42,7 +42,7 @@ The tweeter is protected by one high-pass capacitor, which one owner identifies 
 
 Reference 3A claims phase coherence, and two physical choices bear on it. The sloping baffle offsets the tweeter relative to the woofer for time alignment. The filtering is confined to one reactive part, which avoids the phase rotation that accumulates in steeper, multi-element networks. Both choices point in the right direction, though neither proves the claim by itself.
 
-The speakers are also made as a dedicated left and right, with the tweeters off-center in mirror image. An asymmetrical position staggers the distances from the dome to the cabinet's two side edges, so that reflections from those edges do not all arrive together. One owner sets the pair up with the tweeters to the outside.
+The speakers are also made as a dedicated left and right, with the tweeters off-centre in mirror image. An asymmetrical position staggers the distances from the dome to the cabinet's two side edges, so that reflections from those edges do not all arrive together. One owner sets the pair up with the tweeters to the outside.
 
 <!-- cut -->
 
@@ -52,9 +52,9 @@ Owners notice the coating first, and not always kindly. Reference 3A holds a pat
 
 Not every cabinet looks alike. The photographs here show a later version of the model in glossy reddish-brown wood, a very different object to live with. Confirm which finish, and which iteration, is on offer.
 
-![A later version of the model with its dark grey cloth grille in place and glossy reddish-brown veneer on the sides and top.](../../assets/photos/fade-reference-3a-mm-de-capo-be-2.webp)
+![The BE II with its dark grey grille in place and a glossy reddish-brown veneer](../../assets/photos/cut-reference-3a-mm-de-capo-be-grille.webp)
 
-*A later version of the model with its dark grey cloth grille in place and glossy reddish-brown veneer on the sides and top. Photo: Reference 3A.*
+*The BE II with its dark grey grille in place and a glossy reddish-brown veneer. Photo: Reference 3A.*
 
 The Surreal Acoustic Lens attracts the same complaints about looks. Its stated purpose is to reduce distortion caused by air vortices at the cone, an idea that at least addresses the right driver, since this one has no filter to mask its errors. Anyone unmoved by the explanation can fit the grille.
 
@@ -72,9 +72,9 @@ The manufacturer rates sensitivity at 92 dB/W/m. A SoundStage measurement cited 
 
 Those five decibels matter. They amount to a factor of about 3.2 in amplifier power for the same level, and they weigh most heavily on exactly the buyer this speaker tends to attract: the one with a small valve amplifier and a hopeful expression.
 
-Some arithmetic helps, for one speaker at one meter, ignoring room gain and compression. Four watts adds 6 dB to the one-watt figure, giving 98 dB on the maker's rating and 93 dB on the cited measurement. Fifteen watts adds nearly 12 dB, for about 104 against 99. Listening distance takes some of that away, and a second speaker and the room give some back. In a small room at moderate levels, either set of numbers may do. In a large one, with orchestral peaks to clear, the lower figure is the safer basis for a decision.
+Some arithmetic helps, for one speaker at one metre, ignoring room gain and compression. Four watts adds 6 dB to the one-watt figure, giving 98 dB on the maker's rating and 93 dB on the cited measurement. Fifteen watts adds nearly 12 dB, for about 104 against 99. Listening distance takes some of that away, and a second speaker and the room give some back. In a small room at moderate levels, either set of numbers may do. In a large one, with orchestral peaks to clear, the lower figure is the safer basis for a decision.
 
-The impedance is kinder. It is nominally 8 ohms, and the cited measurement puts the minimum at around 6. That is a mild load, so a single-ended triode will not have to contend with a deep dip on top of whatever the true sensitivity proves to be. At the other end, rated power handling is 150 watts RMS.
+The impedance is kinder. It is nominally 8 ohms, and the cited measurement puts the minimum at around 6. That is a mild load, so a single-ended triode will not have to contend with a deep dip on top of whatever the true sensitivity proves to be. At the other end, rated power handling is 150 watts RMS, though the plate on the later BE II says 120. *Stereophile* once measured the earlier MM de Capo i at about 91dB, which leaves the argument open.
 
 Owners have certainly tested the lower limit. One uses a 4-watt Decware single-ended pentode, another a 15-watt-per-channel push-pull triode. Several run 300B amplifiers, including an Audio Space, and there are reports of an 845 triode and a Coincident Frankenstein. Others have gone a different way, with a Music Reference RM-9 mkII, an NAD 275 BEE with its 165 BEE preamplifier, or Pass ACA Class A monoblocks. One owner rates the Pass 30.8 best of all. A reviewer used a McIntosh MA6600 integrated, and one demonstration was run from a Rega Elicit.
 
@@ -88,9 +88,9 @@ Another critic calls the measured frequency response ragged. The published speci
 
 Where the speaker wins people over is in the space it draws between and behind the cabinets. One owner places the pair 6 feet from the front wall for depth and imaging. Another, in a small room, finds 12 inches from the rear and 30 inches from the sides sufficient. As a rule the design prefers a few feet of air behind it, since the port faces that way. Reference 3A recommends aiming the speakers straight ahead at its suggested listening distance, while its manual allows that closer seats may need some toe-in. One owner who listens at short range settled on a slight angle.
 
-![The rear of a later version: black panel, round port opening, and a silver plate carrying two pairs of binding posts.](../../assets/photos/fade-reference-3a-mm-de-capo-be-3.webp)
+![The rear of the BE II: a round port and a silver plate with two pairs of binding posts](../../assets/photos/cut-reference-3a-mm-de-capo-be-back.webp)
 
-*The rear of a later version: black panel, round port opening, and a silver plate carrying two pairs of binding posts. Photo: Reference 3A.*
+*The rear of the BE II: a round port and a silver plate with two pairs of binding posts. Photo: Reference 3A.*
 
 One owner who moved to AZ Adagios for a larger space grants the newcomers slightly more presence, yet still credits the de Capos with a huge stage and the ability to resolve detail without turning clinical. The drawing offers plausible reasons: mirrored tweeters to stagger the edge reflections, a sloped baffle for arrival time, and very little filtering to disturb the relation between the drivers. The room, of course, will have its say.
 
@@ -104,4 +104,4 @@ The praise thins out toward the bottom. One owner finds that rock needs a subwoo
 
 So the bargain is an odd one. Reference 3A took out the part that most designers rely on to keep a woofer civil, then spent its effort on the consequences, some of them in plain view and not much loved. The listeners who stayed describe firm images, rich harmonics and a speaker that will sing for a small amplifier. Those who left, or never came, point to the graph, the bass and the finish. Both camps are describing the same decision.
 
-Reference 3A has continued to work on those consequences. The 40th Anniversary Edition adds constrained-layer carbon-fiber panels at the sides and top, a dense contoured rear panel and upgraded wiring. It also gains a brass tension rod, fitted inside the cabinet, where for once nobody can complain about how it looks.
+Reference 3A has continued to work on those consequences. The 40th Anniversary Edition adds constrained-layer carbon-fibre panels at the sides and top, a dense contoured rear panel and upgraded wiring. It also gains a brass tension rod, fitted inside the cabinet, where for once nobody can complain about how it looks.

@@ -1,6 +1,6 @@
 ---
 title: "The Dynavox TPR-2 Wants a Short Cable"
-seoTitle: "Dynavox TPR-2 review: owners' reports"
+seoTitle: "Dynavox TPR-2 review: owners' reports and price"
 brand: "dynavox"
 kind: "review"
 layout: "poster"
@@ -10,21 +10,23 @@ tier: "high"
 category: "amplification"
 product: "Dynavox TPR-2"
 dek: "A small valve stage that earns its keep in small systems, and not much beyond."
-summary: "The room is small, and so are the speakers. They are driven by a T-amp, or some other modest Class D box, through cables short enough to coil in one hand."
+summary: "The Dynavox TPR-2 is a one-valve preamplifier and phono stage that sells new for €189 in Germany. It adds warmth and, in some samples, hum. It makes sense in a small, lean system with short cables, and not much beyond."
 date: "2026-10-04"
 updated: "2026-12-23"
 readMinutes: 10
+price: "€189 / Germany, Musikhaus Kirstein, 2026"
+priceUsd: 220
 type: "Tube Preamplifier"
-pros: ["Warm, agreeable tone", "Better than a built-in phono stage to one owner"]
-cons: ["Hum is a common charge", "Weak into long cables and active speakers"]
+pros: ["Warm, agreeable tone in a lean system", "Better than a built-in phono stage, to one owner", "Cheap to try another valve"]
+cons: ["Hum is the most common complaint", "High output impedance: weak into long cables and active speakers", "The stock valve is widely called shrill"]
 pull: "In a lean little system with a bright cartridge, some added body may be welcome."
-sources: [{"label": "dynavox-audio.de", "url": "https://dynavox-audio.de/index.php?id=113"}, {"label": "dynavox-audio.de", "url": "https://dynavox-audio.de/index.php?id=116"}, {"label": "dynavox-audio.de", "url": "https://www.dynavox-audio.de/impressum.html"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43509-dynavox-tpr-2-phonopreamp-eure-erfahrungen-meinung/&postID=2060519#post2060519"}, {"label": "AudioKarma: dynavox tpr 2 phono preamp any opinions", "url": "https://audiokarma.org/forums/threads/dynavox-tpr-2-phono-preamp-any-opinions.327489/#post-4086789"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=239759&sid=1b3d126cca48a4dac0a7b58f10816e93#p239759"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43509-dynavox-tpr-2-phonopreamp-eure-erfahrungen-meinung/&postID=825114#post825114"}, {"label": "audiophonics.fr: dynavox tpr 2 tube preamplifier with phono input mc mm black 3223", "url": "https://www.audiophonics.fr/en/products-reviews/dynavox-tpr-2-tube-preamplifier-with-phono-input-mc-mm-black-3223"}, {"label": "hifikit.se: skivspelare tillbehor", "url": "https://www.hifikit.se/skivspelare-tillbehor/riaa-forsteg/tpr-2.html"}]
-image: {"src": "../../assets/photos/fade-dynavox-tpr-2-1.webp", "alt": "The black version with its separate power supply, whose red ON/OFF switch sits apart from the audio controls.", "fit": "cover", "tone": "graphite", "credit": "eiaudio.de"}
-thumb: {"src": "../../assets/photos/fade-dynavox-tpr-2-1.webp", "alt": "The black version with its separate power supply, whose red ON/OFF switch sits apart from the audio controls.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dynavox: TPR-2 product page", "url": "https://dynavox-audio.de/index.php?id=113"}, {"label": "Dynavox: tube preamplifiers", "url": "https://dynavox-audio.de/index.php?id=116"}, {"label": "Analog Forum (Germany): TPR-2 owners' experiences", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43509-dynavox-tpr-2-phonopreamp-eure-erfahrungen-meinung/&postID=2060519#post2060519"}, {"label": "AudioKarma: any opinions on the TPR-2?", "url": "https://audiokarma.org/forums/threads/dynavox-tpr-2-phono-preamp-any-opinions.327489/#post-4086789"}, {"label": "Aktives Hören (Germany): TPR-2 with active speakers", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=239759#p239759"}, {"label": "Analog Forum (Germany): TPR-2 owners' experiences", "url": "https://www.analog-forum.de/wbboard/index.php?thread/43509-dynavox-tpr-2-phonopreamp-eure-erfahrungen-meinung/&postID=825114#post825114"}, {"label": "Audiophonics: TPR-2 customer reviews", "url": "https://www.audiophonics.fr/en/products-reviews/dynavox-tpr-2-tube-preamplifier-with-phono-input-mc-mm-black-3223"}, {"label": "Hifi Kit (Sweden): TPR-2", "url": "https://www.hifikit.se/skivspelare-tillbehor/riaa-forsteg/tpr-2.html"}]
+image: {"src": "../../assets/photos/cut-dynavox-tpr-2-silver.webp", "alt": "The silver TPR-2, its tube window lit red, beside the black external power unit", "fit": "contain", "tone": "studio", "credit": "aisouthpasadena.com"}
+thumb: {"src": "../../assets/photos/cut-dynavox-tpr-2-silver.webp", "alt": "The silver TPR-2, its tube window lit red, beside the black external power unit", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-The room is small, and so are the speakers. They are driven by a T-amp, or some other modest Class D box, through cables short enough to coil in one hand. A turntable sits within reach. The amplifier may have no phono input at all, or one that nobody boasts about, because most of the budget went on records. This is the room that seems to be waiting for the Dynavox TPR-2.
+The room is small, and so are the speakers. They are driven by a T-amp, or some other modest Class D box, through cables short enough to coil in one hand. A turntable sits within reach. The amplifier may have no phono input at all, or one that nobody brags about, because most of the budget went on records. This is the room that seems to be waiting for the Dynavox TPR-2. It costs €189 new in Germany, and it is for someone whose records matter more than their racks.
 
 A component that asks for circumstances as particular as these deserves some suspicion, the more so when its maker calls it a "Sound Converter" and explains that the point is to lend tube character to whatever source is connected. That is a candid description of colouration, offered as a feature. Behind a small glass window in the front panel stands a single 12AU7, and behind the 12AU7 sits a red LED, there to make sure the glow is not missed. A valve has a heater and produces a little orange light of its own. When a manufacturer decides that this is insufficient and supplies reinforcements, one is entitled to wonder how much of the product is circuit and how much is stagecraft.
 
@@ -58,7 +60,7 @@ The arithmetic is unforgiving. Suppose a cable has a capacitance of 100 pF per m
 
 That is a likely reason why one owner reported a lack of drive into active speakers or long runs. It also complicates a retailer's suggestion that the TPR-2 makes a handy volume control for studio monitors that lack one. It may well, with short leads and a high input impedance at the other end. Check both first. The official line response of 20 Hz to 20 kHz within ±0.2 dB is a tidy figure, and ten metres of the wrong cable would be enough to undo it.
 
-![Black brushed metal, four corner screws, two knobs and the tube window at the centre, with selector lights for LINE and MC/MM.](../../assets/photos/fade-dynavox-tpr-2-2.webp)
+![Black brushed metal, four corner screws, two knobs and the tube window at the centre, with selector lights for LINE and MC/MM](../../assets/photos/fade-dynavox-tpr-2-window.webp)
 
 *Black brushed metal, four corner screws, two knobs and the tube window at the centre, with selector lights for LINE and MC/MM. Photo: amazon.co.uk.*
 
@@ -78,9 +80,9 @@ Moving coil is in any case the weaker ground. One owner found the TPR-2 noisy th
 
 There is also a DIY constituency, for whom the TPR-2 is raw material. One owner used it purely for phono, with a home-built 6N3P-E tube preamplifier and SymAsym power amplifier. Another enthusiast went further, cloned it, and runs the clone with a Muses volume control and a Raytheon 12AU7, reporting excellent spaciousness and tone. That is encouraging evidence about the basic scheme. It says less about the box in the shop, whose potentiometer and valve are precisely the parts he did without.
 
-![The silver finish, its tube window lit red, beside the black external power unit with its red ON/OFF switch.](../../assets/photos/fade-dynavox-tpr-2-3.webp)
+![The black version with its separate power supply](../../assets/photos/cut-dynavox-tpr-2-black.webp)
 
-*The silver finish, its tube window lit red, beside the black external power unit with its red ON/OFF switch. Photo: aisouthpasadena.com.*
+*The black version with its separate power supply. Photo: eiaudio.de.*
 
 ## The Split Verdicts
 
