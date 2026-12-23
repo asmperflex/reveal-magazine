@@ -56,7 +56,7 @@ def visible(text):
 
 
 def unquoted(s):
-    return re.sub(r'[“"][^”"\n]{0,400}[”"]', ' ', s)
+    return re.sub(r'[“"][^”"\n]{0,400}[”"]', ' … ', s)  # a mark, or the words around a quotation would look doubled
 
 
 def check(path, names):

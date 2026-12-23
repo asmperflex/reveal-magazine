@@ -11,3 +11,4 @@ pr-body.md
 report.md
 __pycache__/
 gate-report.md
+.import/
