@@ -20,7 +20,7 @@ if (!local) {
     c.on('data', (d) => {
       if (!/^\d{3} .*\r\n$/m.test(String(d))) return;
       if (step === 0) c.write('EHLO reveal\r\n'); else if (step === 1) c.write(`AUTH PLAIN ${Buffer.from(`\0${e.SMTP_USER}\0${e.SMTP_PASSWORD.replace(/\s/g, '')}`).toString('base64')}\r\n`);
-      else { if (!String(d).startsWith('235')) stop(`${host} refused ${e.SMTP_USER}: check the address, and that SMTP_PASSWORD is an app password. (${String(d).trim().slice(0, 120)})`); c.end('QUIT\r\n'); ok(); }
+      else { if (!String(d).startsWith('235')) stop(`${host} refused ${e.SMTP_USER}: check the address, and that SMTP_PASSWORD is an app password. (${String(d).trim().slice(0, 120)})`); c.removeAllListeners('data'); c.removeAllListeners('error'); c.on('error', () => {}); c.setTimeout(0); c.resume(); c.end('QUIT\r\n'); ok(); } // signed in: its goodbye (221) is not an answer
       step++;
     });
   });
