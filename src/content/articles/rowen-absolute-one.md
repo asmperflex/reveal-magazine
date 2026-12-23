@@ -10,22 +10,22 @@ tier: "high"
 category: "amplification"
 product: "Rowen Absolute One"
 dek: "A Swiss amplifier that corrects for the cable and the loudspeaker before it can hear them."
-summary: "The primary fuses are rated 1 AT each: one ampere, time-lag. Behind them sit two toroidal transformers that one forum member considered conspicuously small."
+summary: "The Rowen Absolute One is a compact Swiss power amplifier with negative output impedance, CHF 6,490 each, usable in stereo or as a 240-watt mono. Owners hear openness and exactness, some a touch of brightness. It suits Swiss buyers with loudspeakers that dip low only for moments."
 date: "2026-07-30"
 updated: "2026-12-23"
 readMinutes: 9
-price: "CHF 6,490"
+price: "CHF 6,490 each"
 type: "Power Amplifier"
 pros: ["Clear edge to a guitar string, one listener says", "Runs cool"]
 cons: ["Brighter than one owner first allowed", "A former owner preferred early Pass"]
 pull: "One listener hears the edge of a guitar string more clearly."
-sources: [{"label": "What's Best Forum: kr kt150rk riccardo kron", "url": "https://www.whatsbestforum.com/threads/kr-kt150rk-riccardo-kron.27322/page-2#post-554031"}, {"label": "Audiogon: absolute top tier dac for standard res redbook cd", "url": "https://forum.audiogon.com/discussions/absolute-top-tier-dac-for-standard-res-redbook-cd?page=46&sort_order=desc"}, {"label": "What's Best Forum: need an amplifier that can make any speaker its bitch", "url": "https://www.whatsbestforum.com/threads/need-an-amplifier-that-can-make-any-speaker-its-bitch.18998/page-3#post-352891"}, {"label": "What's Best Forum: lampizator dac measurements", "url": "https://www.whatsbestforum.com/threads/lampizator-dac-measurements.18792/page-5"}, {"label": "emosound.ch: rowen absolute one", "url": "https://emosound.ch/rowen-absolute-one/"}, {"label": "hifi-forum.de: viewthread 108 7330", "url": "https://www.hifi-forum.de/viewthread-108-7330.html"}]
-image: {"src": "../../assets/photos/fade-rowen-absolute-one-2.webp", "alt": "Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right.", "fit": "cover", "tone": "graphite", "credit": "living.audio"}
-thumb: {"src": "../../assets/photos/fade-rowen-absolute-one-2.webp", "alt": "Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What's Best Forum: KR Audio and Riccardo Kron", "url": "https://www.whatsbestforum.com/threads/kr-kt150rk-riccardo-kron.27322/page-2"}, {"label": "Audiogon: DACs for CD playback", "url": "https://forum.audiogon.com/discussions/absolute-top-tier-dac-for-standard-res-redbook-cd?page=46&sort_order=desc"}, {"label": "What's Best Forum: amplifiers for difficult loudspeakers", "url": "https://www.whatsbestforum.com/threads/need-an-amplifier-that-can-make-any-speaker-its-bitch.18998/page-3"}, {"label": "What's Best Forum: DAC measurements", "url": "https://www.whatsbestforum.com/threads/lampizator-dac-measurements.18792/page-5"}, {"label": "Emosound (Switzerland): Rowen Absolute One", "url": "https://emosound.ch/rowen-absolute-one/"}, {"label": "hifi-forum.de: Rowen Absolute One", "url": "https://www.hifi-forum.de/viewthread-108-7330.html"}]
+image: {"src": "../../assets/photos/fade-rowen-absolute-one-inside.webp", "alt": "Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right.", "fit": "cover", "tone": "graphite", "credit": "living.audio"}
+thumb: {"src": "../../assets/photos/fade-rowen-absolute-one-inside.webp", "alt": "Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right.", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
-The primary fuses are rated 1 AT each: one ampere, time-lag. Behind them sit two toroidal transformers that one forum member considered conspicuously small. Rated consumption for the whole amplifier is 440 VA, roughly what a desktop computer might ask for on a busy afternoon.
+The primary fuses are rated 1 AT each: one ampere, time-lag. Behind them sit two toroidal transformers that one forum member considered conspicuously small. Rated consumption for the whole amplifier is 440 VA, roughly what a desktop computer might ask for on a busy afternoon. The price is CHF 6,490, and the buyer it wants is one with difficult loudspeakers and little shelf space.
 
 Now the other column of the ledger. An official dealer listing for the Rowen Absolute One, run as a balanced mono amplifier, gives 240 W RMS into 8 ohms and 3,500 W into 0.5 ohms. A second dealer quotes 420 W RMS into 4 ohms and 4,000 W of music power into 0.5 ohms. That last figure is about nine times the rated draw from the wall.
 
@@ -85,7 +85,7 @@ For a sensitive loudspeaker in a moderate room, 65 W may be ample. For an ineffi
 
 The dual-mono layout earns its keep in stereo. With a transformer for each side, a heavy demand on the left should not pull down the supply on the right. A piano's left hand can then lean on one channel without disturbing the singer who depends on both to stay centred.
 
-![From behind, two silver aluminium cases show the business end: XLR input, binding posts, mains inlet and switch.](../../assets/photos/fade-rowen-absolute-one-1.webp)
+![From behind, two silver aluminium cases show the business end: XLR input, binding posts, mains inlet and switch](../../assets/photos/fade-rowen-absolute-one-rear.webp)
 
 *From behind, two silver aluminium cases show the business end: XLR input, binding posts, mains inlet and switch. Photo: audiog.com.*
 

@@ -9,22 +9,24 @@ next: "cards"
 tier: "high"
 category: "loudspeakers"
 product: "Ambience Reference 1600"
-dek: "An Australian ribbon loudspeaker with a claimed sensitivity ribbons rarely reach."
-summary: "Sixty watts is a strange thing to offer a ribbon loudspeaker. Ask anyone who has lived with a big panel and you will hear about current, heat sinks and transformers that take two people to lift."
+dek: "An Australian ribbon hybrid with a sensitivity that ribbons rarely reach."
+summary: "The Ambience Reference 1600 is an Australian ribbon hybrid: a ribbon from 420 Hz upwards over two 180 mm SEAS woofers, about $16,000 when new in America. It suits owners of valve amplifiers from 25 watts up. The high sensitivity figure is real but flattered by a 4-ohm load."
 date: "2026-07-28"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$16,000 / US list, quoted by a seller"
+priceUsd: 16000
 type: "Floorstanding Speaker"
 pros: ["Very high stated sensitivity", "Slim columns keep sight lines open"]
 cons: ["Ribbon needs a powerful magnet", "Partner amplifiers have to be chosen with care"]
 pull: "Two columns take less of the wall than two screens, and they leave sight lines open."
-sources: [{"label": "What's Best Forum: what are you using for cables", "url": "https://www.whatsbestforum.com/threads/what-are-you-using-for-cables.109/page-2#post-4341"}, {"label": "Audiogon: review allnic audio l 10 000 otl ocl linestage preamplifier 2", "url": "https://forum.audiogon.com/discussions/review-allnic-audio-l-10-000-otl-ocl-linestage-preamplifier-2?sort_order=asc"}, {"label": "What's Best Forum: jackd201 almost done", "url": "https://www.whatsbestforum.com/threads/jackd201-almost-done.1740/page-6"}]
-image: {"src": "../../assets/photos/fade-ambience-reference-1600-3.webp", "alt": "A pair of Ambience Reference 1600 floorstanding speakers, tall, slim and black, each with a small oval badge at the top of the front panel.", "fit": "cover", "tone": "graphite", "credit": "emprades.com.au"}
-thumb: {"src": "../../assets/photos/fade-ambience-reference-1600-3.webp", "alt": "A pair of Ambience Reference 1600 floorstanding speakers, tall, slim and black, each with a small oval badge at the top of the front panel.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What's Best Forum: cables, with the Ambience owner's question", "url": "https://www.whatsbestforum.com/threads/what-are-you-using-for-cables.109/page-2"}, {"label": "Audiogon: Allnic L-10,000 review, with system list", "url": "https://forum.audiogon.com/discussions/review-allnic-audio-l-10-000-otl-ocl-linestage-preamplifier-2?sort_order=asc"}, {"label": "What's Best Forum: a system nearly finished", "url": "https://www.whatsbestforum.com/threads/jackd201-almost-done.1740/page-6"}, {"label": "Audiogon: Reference 1600, listing with specification", "url": "https://www.audiogon.com/listings/1443476"}, {"label": "StereoNET: Reference 1600, listing with specification", "url": "https://www.stereonet.com/forums/topic/302710-ambience-reference-1600-speakers-relist/"}, {"label": "Stereophile: Ambience from Australia", "url": "https://stereophile.com/content/ambience-australia"}, {"label": "SoundStage!: Ambience Super Slim 1800 review", "url": "https://soundstagenetwork.com/revequip/ambience_1800.htm"}]
+image: {"src": "../../assets/photos/cut-ambience-reference-1600-pair.webp", "alt": "A pair of Ambience Reference 1600 loudspeakers, tall, slim and dark, each with a small oval badge at the top and a bass box behind the column.", "fit": "contain", "tone": "studio", "credit": "emprades.com.au"}
+thumb: {"src": "../../assets/photos/cut-ambience-reference-1600-pair.webp", "alt": "A pair of Ambience Reference 1600 loudspeakers, tall, slim and dark, each with a small oval badge at the top and a bass box behind the column.", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-Sixty watts is a strange thing to offer a ribbon loudspeaker. Ask anyone who has lived with a big panel and you will hear about current, heat sinks and transformers that take two people to lift. Yet one owner of the Ambience Reference 1600 lists his floorstanding ribbons at 97 dB, in a system powered by 300B valves. If that figure is even roughly right, much of the usual advice about ribbons needs to be set aside before the first cable is connected.
+Sixty watts is a strange thing to offer a ribbon loudspeaker. Ask anyone who has lived with a big panel and you will hear about current, heat sinks and transformers that take two people to lift. Yet one owner of the Ambience Reference 1600 lists his floorstanding ribbons at 97 dB, in a system powered by 300B valves. If that figure is even roughly right, much of the usual advice about ribbons needs to be set aside before the first cable is connected. The speaker was no bargain when new, at about $16,000 a pair by one American seller's account, and it was made for people who love valves and will not give up panels.
 
 The advice was hard won. A ribbon is an elegant idea: a very light conductor hangs in a magnetic field, and the conductor itself moves the air. No voice coil has to push a separate cone. The difficulty is that a thin strip of metal offers little electrical resistance, and the magnets must act across a gap wide enough to hold it. Apogee's ribbons and the panels from Magnepan, known to everyone as Maggies, taught a generation of listeners to budget for the amplifier along with the speaker. Say "ribbon" in a dealer's showroom and the conversation soon turned to watts.
 
@@ -42,11 +44,11 @@ None of this makes neodymium a guarantee of good sound. It does make a figure in
 
 ## The Shape of the Thing
 
-The Reference 1600 is certainly slim. The cabinet is tall, narrow and dark, closer in outline to a conventional column than to the broad, room-dividing screens that many people picture when they hear the word "panel." A small badge sits near the top. On one example the screws in the front panel are plainly visible, giving the speaker a frank, workshop character. Some buyers will enjoy that candour; others will wish the fixings had been hidden.
+The Reference 1600 is certainly slim. Sellers' listings give each speaker as 1,605 mm tall, 228 mm wide and 432 mm deep, with a weight of 32.5 kg. The cabinet is tall, narrow and dark, closer in outline to a conventional column than to the broad, room-dividing screens that many people picture when they hear the word "panel." A small badge sits near the top. On one example the screws in the front panel are plainly visible, giving the speaker a frank, workshop character. Some buyers will enjoy that candour; others will wish the fixings had been hidden.
 
-![A tall, narrow Ambience Reference 1600 cabinet in dark grey, its front-panel screws in plain view, in a room with wooden furniture.](../../assets/photos/fade-ambience-reference-1600-1.webp)
+![The Reference 1600 from behind and to one side, its panel screws in plain view, in a room with wooden furniture](../../assets/photos/fade-ambience-reference-1600-side.webp)
 
-*A tall, narrow Ambience Reference 1600 cabinet in dark grey, its front-panel screws in plain view, in a room with wooden furniture. Photo: emprades.com.au.*
+*The Reference 1600 from behind and to one side, its panel screws in plain view, in a room with wooden furniture. Photo: emprades.com.au.*
 
 Its narrowness has a domestic advantage. Two columns take less of the wall than two screens, and they leave sight lines open. Flanking a teak desk, the pair reads as a set of dark uprights, and the furniture keeps its place as the centre of the room.
 
@@ -70,11 +72,11 @@ What about a smaller amplifier? Eight watts, a plausible output from a lone 300B
 
 ## The Question Sensitivity Cannot Answer
 
-Loudness is half the matter. The other half is load, and here a buyer has homework to do before committing to an amplifier. The 97 dB figure is an owner's, and it comes without an impedance curve, frequency range, power rating or cabinet dimensions to set beside it. Ask the seller for all four, and ask too how much of the range the ribbon itself covers.
+Loudness is half the matter. The other half is load, and here the published specification, repeated in two sellers' listings, fills the gap. Sensitivity is 96 dB at one metre for 2.83 volts, one decibel under the owner's figure. Nominal impedance is 4 ohms. The ribbon works from 420 Hz upwards, through a third-order crossover, and two 180 mm SEAS woofers in a rear-ported box take the bass. The maker suggests at least 10 watts, with 25 to 70 as the ideal.
 
-Impedance should come first on that list, especially for anyone tempted by valves. A single-ended triode amplifier usually has a higher output impedance than a solid-state one, so its frequency response bends to follow the speaker's impedance. Where the load rises, the output rises with it; where the load dips, the output sags. If the dip falls in the upper bass, a cello loses some of its body. If the peak falls in the presence region, a soprano steps forward and her consonants sharpen. The same speaker on a low-impedance solid-state amplifier might show neither effect.
+Impedance is the figure to dwell on, especially for anyone tempted by valves. A single-ended triode amplifier usually has a higher output impedance than a solid-state one, so its frequency response bends to follow the speaker's impedance. Where the load rises, the output rises with it; where the load dips, the output sags. If the dip falls in the upper bass, a cello loses some of its body. If the peak falls in the presence region, a soprano steps forward and her consonants sharpen. The same speaker on a low-impedance solid-state amplifier might show neither effect.
 
-Impedance also affects how the sensitivity number should be read. Some figures are quoted for one watt, others for 2.83 volts. Into eight ohms these amount to the same thing. Into four ohms, 2.83 volts delivers two watts, and the speaker appears 3 dB more sensitive than it would on the stricter basis. A 97 dB speaker measured the generous way would be a 94 dB speaker measured the other. That is still high for a ribbon, but it doubles the power required.
+Impedance also affects how the sensitivity number should be read. Some figures are quoted for one watt, others for 2.83 volts. Into eight ohms these amount to the same thing. Into four ohms, 2.83 volts delivers two watts, and the speaker appears 3 dB more sensitive than it would on the stricter basis. That is the case here: 96 dB the generous way is 93 dB for a single watt. It is still high for a ribbon, but it doubles the power required, and the sums above should be read with 3 or 4 dB taken off.
 
 The practical course is to audition with the amplifier you intend to use. If it has output taps for different loads, try each of them. Listen to a familiar voice first, then to a bass line that walks through its full range, and notice whether any notes swell or shrink. An uneven bass line may be the room's doing, so move the speakers before blaming the match.
 
@@ -82,13 +84,13 @@ The practical course is to audition with the amplifier you intend to use. If it 
 
 Among owners, talk of the Reference 1600 soon turns to other ribbons. One of them wondered whether Symo speaker cables, praised for their synergy with Maggie and Apogee speakers, might also suit the Ambience. It was a speculation, offered as one, and the instinct behind it is familiar. A cable that has served two members of a family seems worth trying on a third.
 
-![Two slim, matte black Ambience Reference 1600 floorstanders with small gold badges near the top, on either side of a teak desk and lamp.](../../assets/photos/fade-ambience-reference-1600-2.webp)
+![Two slim, matte black Reference 1600s with small gold badges near the top, on either side of a teak desk and lamp](../../assets/photos/fade-ambience-reference-1600-room.webp)
 
-*Two slim, matte black Ambience Reference 1600 floorstanders with small gold badges near the top, on either side of a teak desk and lamp. Photo: emprades.com.au.*
+*Two slim, matte black Reference 1600s with small gold badges near the top, on either side of a teak desk and lamp. Photo: emprades.com.au.*
 
 The family likeness should be handled with care, though. Cables act through resistance, inductance and capacitance, and the effect of each depends on what sits at either end. With a low-impedance speaker, a small amount of series resistance matters more, and inductance can shave the extreme treble. With an easier load, the same cable may do almost nothing audible. The Ambience shares a driver principle with those other designs, but its listed sensitivity already marks it as an unusual relative. Borrow the Symo cables if you can. Buy them only if the difference survives a second evening.
 
-Another owner, JackD201, had a different setting in mind. He said he would try the Reference 1600 ribbons in his bedroom, with Soulshines and A3.5s among the other candidates. A bedroom may sound like an odd destination for a tall floorstander, yet the idea has logic on its side. Rooms used late at night are rooms used quietly, where an amplifier spends its time on fractions of a watt. A sensitive speaker suits a small, good amplifier in such a space, and a narrow cabinet is easier to accommodate beside a bed than a screen would be.
+Another enthusiast had a different setting in mind, and said he would try the Reference 1600 ribbons in his bedroom, with Soulshines and A3.5s among the other candidates. A bedroom may sound like an odd destination for a tall floorstander, yet the idea has logic on its side. Rooms used late at night are rooms used quietly, where an amplifier spends its time on fractions of a watt. A sensitive speaker suits a small, good amplifier in such a space, and a narrow cabinet is easier to accommodate beside a bed than a screen would be.
 
 Proximity would be the challenge. Sit too near a tall speaker and the ear may start to pick out its parts instead of hearing them combined. Early reflections arrive sooner from close side walls, and they can blur the position of a singer between the speakers. Begin with the cabinets angled toward the pillow or chair, then turn them outward in small steps until the voice loses its focus, and go back one.
 

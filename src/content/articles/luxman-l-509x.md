@@ -20,19 +20,19 @@ type: "Integrated Amplifier"
 pros: ["Far more power than its rating on short peaks", "Preamplifier section admired in its own right"]
 cons: ["Volume display hard to read from a seat", "Build judged lighter than older Luxmans"]
 pull: "On dynamic signals it saw 183W into 8 ohms, 342W into 4 and 507W into 2, falling to 278W into a single ohm."
-sources: [{"label": "luxman.com", "url": "https://www.luxman.com/product/detail.php?id=26"}, {"label": "Stereophile", "url": "https://stereophile.com/?p=/discussion/746/attenuators/p1&page=147"}, {"label": "Hi-Fi News: luxman l 509x integrated amplifier lab report", "url": "https://www.hifinews.com/content/luxman-l-509x-integrated-amplifier-lab-report?qt-related_posts=1#qt-related_posts"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-3380&lang="}, {"label": "Audiogon: luxman l 509x solid state", "url": "https://www.audiogon.com/listings/lisbi7i9-luxman-l-509x-solid-state?refsource=hifishark"}, {"label": "Audiogon: luxman l 509x as a preamp", "url": "https://forum.audiogon.com/discussions/luxman-l-509x-as-a-preamp"}, {"label": "What's Best Forum: luxman l 509x integrated amp", "url": "https://www.whatsbestforum.com/threads/luxman-l-509x-integrated-amp.28507/#post-586217"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/luxman-l-509x.21244/page-5"}, {"label": "luxman.cz: novinky dl", "url": "http://www.luxman.cz/data/novinky-dl/l509x.pdf"}, {"label": "luxman.co.jp: premain hikaku", "url": "https://www.luxman.co.jp/special/img/premain_hikaku.pdf"}]
-image: {"src": "../../assets/photos/fade-luxman-l-509x-1.webp", "alt": "The dial and its subdials: two VU-style meters in a black window, with rotary selectors on brushed silver", "fit": "cover", "tone": "graphite", "credit": "Luxman"}
-thumb: {"src": "../../assets/photos/fade-luxman-l-509x-1.webp", "alt": "The dial and its subdials: two VU-style meters in a black window, with rotary selectors on brushed silver", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Luxman: L-509X", "url": "https://www.luxman.com/product/detail.php?id=26"}, {"label": "Stereophile forum: attenuators", "url": "https://stereophile.com/?p=/discussion/746/attenuators/p1&page=147"}, {"label": "Hi-Fi News: L-509X lab report", "url": "https://www.hifinews.com/content/luxman-l-509x-integrated-amplifier-lab-report?qt-related_posts=1"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-3380&lang="}, {"label": "Audiogon: L-509X listing", "url": "https://www.audiogon.com/listings/lisbi7i9-luxman-l-509x-solid-state"}, {"label": "Audiogon: L-509X as a preamplifier", "url": "https://forum.audiogon.com/discussions/luxman-l-509x-as-a-preamp"}, {"label": "What's Best Forum: L-509X", "url": "https://www.whatsbestforum.com/threads/luxman-l-509x-integrated-amp.28507/"}, {"label": "Audio Science Review: L-509X", "url": "https://www.audiosciencereview.com/forum/index.php?threads/luxman-l-509x.21244/page-5"}, {"label": "Luxman Czech Republic: L-509X (PDF)", "url": "http://www.luxman.cz/data/novinky-dl/l509x.pdf"}, {"label": "Luxman Japan: integrated amplifiers compared (PDF)", "url": "https://www.luxman.co.jp/special/img/premain_hikaku.pdf"}]
+image: {"src": "../../assets/photos/cut-luxman-l-509x-front.webp", "alt": "The Luxman L-509X from the front: two power meters in a black window, with rotary controls on brushed silver", "fit": "contain", "tone": "studio", "credit": "Luxman"}
+thumb: {"src": "../../assets/photos/cut-luxman-l-509x-front.webp", "alt": "The Luxman L-509X from the front: two power meters in a black window, with rotary controls on brushed silver", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
 On a watchmaker's bench, under a lamp that has seen better decades, lies a grand-complication movement. Its most difficult mechanism, the part that took longest to design and will take longest to service, sits entirely beneath a handsome dial, where two or three little subdials sweep about, collecting the compliments and telling the owner rather less than he imagines. Nobody photographs the clever bit.
 
-The Luxman L-509X is arranged in much the same manner. Its two power meters occupy a black window on a brushed silver face and do what subdials do, which is to move agreeably. Their readings have been observed to shift as the amplifier warms through, and nobody should mistake them for instruments of record. The complication lives behind the volume knob, in an 88-step computerised attenuator that Luxman calls the New LECUA1000. It gets no window at all.
+The Luxman L-509X is arranged in much the same manner. Its two power meters occupy a black window on a brushed silver face and do what subdials do, which is to move agreeably. Their readings have been observed to shift as the amplifier warms through, and nobody should mistake them for instruments of record. The complication lives behind the volume knob, in an 88-step computerised attenuator that Luxman calls the New LECUA1000. It gets no window at all. At $9,495 in 2017, the amplifier was meant for the buyer who has had enough of separates but has not lowered any expectations.
 
 ## The Complication Nobody Sees
 
-Luxman launched the L-509X in 2017 as its flagship integrated amplifier, at $9,495 in the United States and £8,500 in Britain. It sat above the L-507uX II and was pitched as separates in a single unit, an ambition the company had been nursing since the L-509fSE of 2002. The phrase too often describes a power amplifier with a volume control attached and a clear conscience. Here the preamplifier has been given real work to do.
+Luxman launched the L-509X in 2017 as its flagship integrated amplifier, with a British price of £8,500. It sat above the L-507uX II and was pitched as separates in a single unit, an ambition the company had been nursing since the L-509fSE of 2002. The phrase too often describes a power amplifier with a volume control attached and a clear conscience. Here the preamplifier has been given real work to do.
 
 Start with the attenuator. A conventional potentiometer drags a wiper along a resistive track, a perfectly honourable arrangement until the track ages or the two channels disagree about where they are at low settings. LECUA replaces the sweep with discrete steps under electronic control, and in this version it is integrated with the amplification circuit on a three-dimensional layout. The practical aim of such packaging is to shorten the route a small signal must travel while it is at its most vulnerable. A discrete buffer equivalent to the one in the C-900u, Luxman's separate preamplifier, has the unglamorous job of keeping one stage from being burdened by the next.
 
@@ -50,9 +50,9 @@ In one discussion about using the L-509X ahead of an Ayre VX-5 power amplifier, 
 
 A fine movement still needs something to drive it. The output section, a three-stage Darlington arrangement with four parallel push-pull pairs of bipolar transistors per channel, is similar to that of the M-700u power amplifier. Feeding it are a 600VA EI-core transformer and independent reservoir capacitors for left and right, four of 10,000µF apiece on each side, for 80,000µF in all.
 
-![The mainspring: large black electrolytic capacitors, green circuit board and heatsinked power devices inside the finned black chassis](../../assets/photos/fade-luxman-l-509x-3.webp)
+![The mainspring: an amplifier module on its finned heatsink, with four reservoir capacitors standing on the board](../../assets/photos/fade-luxman-l-509x-module.webp)
 
-*The mainspring: large black electrolytic capacitors, green circuit board and heatsinked power devices inside the finned black chassis. Photo: Luxman.*
+*The mainspring: an amplifier module on its finned heatsink, with four reservoir capacitors standing on the board. Photo: Luxman.*
 
 The rated output is 120W per channel into 8 ohms and 220W into 4, and here Luxman has been bashful. Hi-Fi News obtained 155W and 255W respectively at under 1% distortion. On dynamic signals it saw 183W into 8 ohms, 342W into 4 and 507W into 2, falling to 278W into a single ohm.
 
@@ -68,9 +68,9 @@ As for what all this sounds like, Stereophile praised the amplifier's ability to
 
 The Polish magazine High Fidelity, for its part, fed Line 1 from an Ayon Audio CD-35 HF Edition through an Acoustic Revive RCA-1.0 Absolute interconnect, with a Harmonix X-DC350M2R Improved-Version power cord. An outboard source is obligatory: the L-509X is resolutely analogue, with no DAC and no digital input, so the choice is yours and so is the blame.
 
-![Round the back: gold RCA line inputs, XLR balanced inputs, red and black speaker terminals and an IEC mains socket](../../assets/photos/fade-luxman-l-509x-2.webp)
+![Round the back: RCA line inputs, XLR balanced inputs, two sets of speaker terminals and an IEC mains socket](../../assets/photos/cut-luxman-l-509x-rear.webp)
 
-*Round the back: gold RCA line inputs, XLR balanced inputs, red and black speaker terminals and an IEC mains socket. Photo: Luxman.*
+*Round the back: RCA line inputs, XLR balanced inputs, two sets of speaker terminals and an IEC mains socket. Photo: Luxman.*
 
 Vinyl households fare better. The built-in phono stage accepts both moving-magnet and moving-coil cartridges, with rated sensitivities of 2.5mV into 47 kilohms and 0.3mV into 100 ohms, and may spare them a further box.
 

@@ -10,7 +10,7 @@ tier: "high"
 category: "analogue"
 product: "Koetsu Urushi"
 dek: "A lacquered Japanese moving coil that comes with beauty, warmth and very little paperwork."
-summary: "You are halfway through. The arm is of medium mass."
+summary: "The Koetsu Urushi is a hand-built Japanese moving-coil cartridge in lacquered rosewood, $4,000 between 1998 and 2006. It suits an owner with a heavy arm, a quiet phono stage and patience at the bench. The midrange is warm and full; quicker cartridges give more snap."
 date: "2026-07-26"
 updated: "2026-12-23"
 readMinutes: 9
@@ -20,13 +20,13 @@ type: "Phono Cartridge"
 pros: ["Warm and full in body", "Preferred to the Onyx by one owner"]
 cons: ["Slow, warm bass", "No official compliance figure"]
 pull: "Beside the Dynavector XV-1s, another listener found the Koetsu warmer and fuller in body."
-sources: [{"label": "Stereophile: koetsu urushi mc phono cartridge page 2", "url": "https://stereophile.com/content/koetsu-urushi-mc-phono-cartridge-page-2"}, {"label": "Hi-Fi News", "url": "https://hifinews.com/node/130819"}, {"label": "Stereophile: koetsu urushi mc phono cartridge robert j reina october 2001", "url": "https://stereophile.com/content/koetsu-urushi-mc-phono-cartridge-robert-j-reina-october-2001"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/discussions/koetsu-2/post?postid=1466699#1466699"}, {"label": "Naim Audio Community: aro and koetsu", "url": "https://community.naimaudio.com/t/aro-and-koetsu/41324/9"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/132081-shakti-vorstellung-koetsu-mc-tonabnehmer-im-vergleich/&postID=2689622#post2689622"}, {"label": "What's Best Forum: koetsu urushi tsugaru", "url": "https://www.whatsbestforum.com/threads/koetsu-urushi-tsugaru.37720/"}, {"label": "koetsuaudio.com", "url": "http://www.koetsuaudio.com/cartridges"}, {"label": "analogplanet.com: koetsu rosewood signature and urushi vermillion cartridges", "url": "https://www.analogplanet.com/content/koetsu-rosewood-signature-and-urushi-vermillion-cartridges"}]
-image: {"src": "../../assets/photos/fade-koetsu-urushi-1.webp", "alt": "A later version of the Urushi: gold-leaf texture, black calligraphy across a gold cover, and the stylus in view at the front", "fit": "cover", "tone": "graphite", "credit": "koetsuaudio.com"}
-thumb: {"src": "../../assets/photos/fade-koetsu-urushi-1.webp", "alt": "A later version of the Urushi: gold-leaf texture, black calligraphy across a gold cover, and the stylus in view at the front", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Koetsu Urushi review, page 2", "url": "https://stereophile.com/content/koetsu-urushi-mc-phono-cartridge-page-2"}, {"label": "Hi-Fi News: Koetsu Urushi", "url": "https://hifinews.com/node/130819"}, {"label": "Stereophile: Koetsu Urushi follow-up, October 2001", "url": "https://stereophile.com/content/koetsu-urushi-mc-phono-cartridge-robert-j-reina-october-2001"}, {"label": "Audiogon: Koetsu", "url": "https://forum.audiogon.com/discussions/koetsu-2/post?postid=1466699"}, {"label": "Naim Audio Community: Aro and Koetsu", "url": "https://community.naimaudio.com/t/aro-and-koetsu/41324/9"}, {"label": "Analog Forum (Germany): Koetsu cartridges compared", "url": "https://www.analog-forum.de/wbboard/index.php?thread/132081-shakti-vorstellung-koetsu-mc-tonabnehmer-im-vergleich/&postID=2689622"}, {"label": "What's Best Forum: Urushi Tsugaru", "url": "https://www.whatsbestforum.com/threads/koetsu-urushi-tsugaru.37720/"}, {"label": "Koetsu: cartridges", "url": "http://www.koetsuaudio.com/cartridges"}, {"label": "Analog Planet: Rosewood Signature and Urushi Vermillion", "url": "https://www.analogplanet.com/content/koetsu-rosewood-signature-and-urushi-vermillion-cartridges"}]
+image: {"src": "../../assets/photos/cut-koetsu-urushi-gold.webp", "alt": "A later version of the Urushi: gold-leaf texture, black calligraphy across a gold cover, and the stylus in view at the front", "fit": "contain", "tone": "studio", "credit": "koetsuaudio.com"}
+thumb: {"src": "../../assets/photos/cut-koetsu-urushi-gold.webp", "alt": "A later version of the Urushi: gold-leaf texture, black calligraphy across a gold cover, and the stylus in view at the front", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-You are halfway through. The arm is of medium mass. The pins have no colour coding, and there is no owner's manual. The body has no tapped holes, so there are nuts, and the nuts are loose, and one of them is now somewhere on the carpet. You find it. You connect the leads by deduction, set the tracking force and lower the stylus. The body sits very close to the record. You check again. It is still very close. The first side plays, and it is sluggish. The bass is warm and slow to get out of its chair. Images are vague. You look at the cartridge, which cost a great deal, and then at your own hands.
+You are halfway through. The arm is of medium mass. The pins have no colour coding, and there is no owner's manual. The body has no tapped holes, so there are nuts, and the nuts are loose, and one of them is now somewhere on the carpet. You find it. You connect the leads by deduction, set the tracking force and lower the stylus. The body sits very close to the record. You check again. It is still very close. The first side plays, and it is sluggish. The bass is warm and slow to get out of its chair. Images are vague. You look at the cartridge, which cost $4,000 or more, and then at your own hands. This one is for the listener who owns a heavy arm and enjoys an evening with a screwdriver.
 
 The scene is a composite, assembled from difficulties that owners and reviewers of the Koetsu Urushi have described, and it raises a fair question before anyone reaches for the packing box. Does the fault lie in the cartridge or in the person fitting it? The paperwork is little help. Yoshiaki Sugano, who built the Urushi by hand before his son Fumihiko did the same, took his ears as the final judge and was sparing with technical data. A buyer used to a friendly diagram is handed something closer to an open question, together with a very handsome lacquered body in which to keep it.
 
@@ -54,7 +54,7 @@ Those straight sides deserve a word of gratitude. When the instructions are abse
 
 Urushi itself is a lacquer that cures and hardens around the wood, and in doing so changes the way the body resonates. This matters because a moving coil's generator reads the movement of coil against magnet, and whatever energy lingers in the shell has a chance of being read along with the groove. A hardened skin over rosewood should store and release that energy differently from bare wood or from metal. Reviewers' accounts of a fuller lower midrange and a rounded, three-dimensional presentation are consistent with a body tuned by its materials. It would be rash to credit the lacquer with all of it, since coils, magnet and suspension have their own say.
 
-![Black lacquer, a gold-coloured top panel and silver pins, at rest in a pale wooden box with a dark lining](../../assets/photos/fade-koetsu-urushi-2.webp)
+![Black lacquer, a gold-coloured top panel and silver pins, at rest in a pale wooden box with a dark lining](../../assets/photos/melt-koetsu-urushi-box.webp)
 
 *Black lacquer, a gold-coloured top panel and silver pins, at rest in a pale wooden box with a dark lining. Photo: koetsuaudio.com.*
 
@@ -76,7 +76,7 @@ Underneath, the advice is a turntable with power and mass. A Garrard 401, a rest
 
 Now the ride height. The Urushi sits low, and an alarming view from the front is not in itself proof of a fault. It does mean that vertical tracking angle wants setting with patience, and checking again in later years, because a sagging suspension will alter it.
 
-![Gold flecks in black lacquer, black kanji on a gold top plate, and three of the pins that arrive without a colour code](../../assets/photos/fade-koetsu-urushi-3.webp)
+![Gold flecks in black lacquer, black kanji on a gold top plate, and three of the pins that arrive without a colour code](../../assets/photos/cut-koetsu-urushi-black.webp)
 
 *Gold flecks in black lacquer, black kanji on a gold top plate, and three of the pins that arrive without a colour code. Photo: koetsuaudio.com.*
 

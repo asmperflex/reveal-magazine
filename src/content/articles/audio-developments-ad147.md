@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Audio Developments AD147"
 dek: "A British location mixer whose carrying handle doubles as its stand."
-summary: "The handle has a second job. On the Audio Developments AD147 it is an integral part of the mixer, and it doubles as a stand."
+summary: "The AD147, sold as the Mercury, is a late-1990s British location mixer with eight input channels, four mixing busses and M-S matrixing, powered by ten C cells. It is long out of the catalogue, so it now suits recordists and home engineers willing to buy used. Its limiter is gentle and its preamps a little soft."
 date: "2026-08-04"
 updated: "2026-12-23"
 readMinutes: 9
@@ -18,19 +18,19 @@ type: "Portable Mixer"
 pros: ["Useful width and balance controls", "Gentler limiter to lower distortion"]
 cons: ["Not the choice for the last degree of purity", "Its features suit fieldwork more than the home"]
 pull: "The width control then helps you judge how much side signal the picture can comfortably carry."
-sources: [{"label": "audioservicescanada.com: prod mixers console ad147", "url": "http://www.audioservicescanada.com/prod_mixers_console_ad147.html"}, {"label": "dghivi.cn: products content 249243", "url": "http://www.dghivi.cn/products_content-249243.html"}, {"label": "gearspace.com", "url": "https://gearspace.com/board/showpost.php?p=573921&postcount=2"}, {"label": "manualzilla.com", "url": "https://manualzilla.com/doc/5670813/ad147?page=29"}, {"label": "jwsoundgroup.net", "url": "https://jwsoundgroup.net/index.php?/topic/4044-pico-mixer-direct-outs/"}, {"label": "local695.com: the way we were mixers past present part 3", "url": "https://www.local695.com/magazine/the-way-we-were-mixers-past-present-part-3/#genesis-sidebar-primary"}]
-image: {"src": "../../assets/photos/fade-audio-developments-ad147-1.webp", "alt": "From the wider Audio Developments range, not the AD147.", "fit": "cover", "tone": "graphite", "credit": "soniccircus.com"}
-thumb: {"src": "../../assets/photos/fade-audio-developments-ad147-1.webp", "alt": "From the wider Audio Developments range, not the AD147.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio Services Canada: AD147", "url": "http://www.audioservicescanada.com/prod_mixers_console_ad147.html"}, {"label": "dghivi.cn: AD147", "url": "http://www.dghivi.cn/products_content-249243.html"}, {"label": "Gearspace: recording with location mixers", "url": "https://gearspace.com/board/showpost.php?p=573921&postcount=2"}, {"label": "Manualzilla: AD147 manual", "url": "https://manualzilla.com/doc/5670813/ad147?page=29"}, {"label": "JW Sound: PICO mixer and direct outs", "url": "https://jwsoundgroup.net/index.php?/topic/4044-pico-mixer-direct-outs/"}, {"label": "Local 695: mixers past and present", "url": "https://www.local695.com/magazine/the-way-we-were-mixers-past-present-part-3/"}, {"label": "Adorama: AD147 specification", "url": "https://www.adorama.com/aud94147101.html"}]
+image: {"src": "../../assets/photos/cut-audio-developments-ad147-relative.webp", "alt": "Not the AD147 but a later relation, the Audio Developments AD256: eight channels, a carrying handle that serves as a stand, and the connectors along the top edge.", "fit": "contain", "tone": "studio", "credit": "soniccircus.com"}
+thumb: {"src": "../../assets/photos/cut-audio-developments-ad147-relative.webp", "alt": "Not the AD147 but a later relation, the Audio Developments AD256: eight channels, a carrying handle that serves as a stand, and the connectors along the top edge.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 The handle has a second job. On the Audio Developments AD147 it is an integral part of the mixer, and it doubles as a stand. From there the eye travels to the connectors, all gathered on one surface and arranged in line with the modules they serve. A microphone input belongs to the strip it sits with. So does the line input, which has a connector of its own, so both can stay plugged in. The main and auxiliary outputs, on XLRs, share that same face. Nothing has to be hunted for round the back.
 
-These look like decisions taken by people who had worked outdoors, or had listened closely to those who did. A location mixer is seldom granted a proper desk. It goes on a cart, a crate, a tailboard or a patch of floor, and then somebody needs to repatch it quickly while somebody else asks how long this will take. A handle that props up the chassis is one less thing to carry. Connectors on one face mean the cables leave in one direction. Neither feature will quicken anyone's pulse, but both are sharply missed on a machine that lacks them.
+These look like decisions taken by people who had worked outdoors, or had listened closely to those who did. A location mixer is seldom granted a proper desk. It goes on a cart, a crate, a tailboard or a patch of floor, and then somebody needs to repatch it quickly while somebody else asks how long this will take. A handle that props up the chassis is one less thing to carry. Connectors on one face mean the cables leave in one direction. Neither feature will quicken anyone's pulse, but both are sharply missed on a machine that lacks them. The AD147 is discontinued and no original price has come to light, so it belongs now to the patient second-hand buyer who records away from a studio.
 
 ## Mercury, After the PICO
 
-The AD147 arrived in the late 1990s, probably in 1997, under the model name Mercury. Its task was to succeed the PICO as a two-output mixer, and its intended owners were location film and television recordists, including those at the entry level. It belongs to the company's 140 series, alongside the AD146, AD148 and AD149.
+The AD147 arrived in the late 1990s, probably in 1997, under the model name Mercury. Its task was to succeed the PICO as a two-output mixer, and its intended owners were location film and television recordists, including those at the entry level. The usual form has eight input channels and two main outputs. It belongs to the company's 140 series, alongside the AD146, AD148 and AD149.
 
 Replacing a small, simple mixer is delicate work. Add too little and there is no reason to change. Add too much and you have built something else, which the faithful will regard with suspicion and the newcomer with a manual open on his knee. The brief here was to keep the PICO's simplicity and its effective equaliser, then add what the job had begun to demand: auxiliaries, M-S matrixing and four mixing busses.
 

@@ -10,7 +10,7 @@ tier: "high"
 category: "amplification"
 product: "Audio by Van Alstine FET Valve CFR Preamplifier"
 dek: "A plain hybrid preamplifier in which every stage has a regulator to itself."
-summary: "Quiet has to be supplied. It is easy to think of it as whatever remains once the hum and hash have been taken away, but a tube circuit has to be fed, and it passes on something of whatever it is fed with."
+summary: "The AVA FET Valve CFR is an American all-tube line preamplifier with a separate regulator for each stage, about $2,099 to $2,299. It suits practical listeners who want remote control, filters and a headphone socket more than fine looks. Very sensitive loudspeakers will need its low-gain mode."
 date: "2026-07-28"
 updated: "2026-12-23"
 readMinutes: 9
@@ -20,13 +20,13 @@ type: "Tube Preamplifier"
 pros: ["Crisp and dynamic, a seller says", "Separate regulation for each stage"]
 cons: ["Plain, dated looks", "A cheaper sibling tempts"]
 pull: "A seller's description, carried in pt.AUDIO's guide, calls the sound crisp and dynamic."
-sources: [{"label": "Audiogon: audio by van alstine fet valve cfr preamplifer tube", "url": "https://www.audiogon.com/listings/lisbhiea-audio-by-van-alstine-fet-valve-cfr-preamplifer-tube"}, {"label": "AudioKarma: seven new editors choice awards in march absolute sound", "url": "https://audiokarma.org/forums/threads/seven-new-editors-choice-awards-in-march-absolute-sound.857887/#post-13135083"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/patrickdowns/posts?page=15"}, {"label": "Audiogon: audio by van alstine fet valve cfr preamp tube", "url": "https://www.audiogon.com/listings/lisbc2j3-audio-by-van-alstine-fet-valve-cfr-preamp-tube?refsource=hifishark"}, {"label": "pt.audio: s best preamplifiers buyers guide", "url": "https://pt.audio/2026/12/13/2026s-best-preamplifiers-buyers-guide/"}, {"label": "usaudiomart.com: 44 tube preamplifiers", "url": "https://www.usaudiomart.com/classifieds/44-tube-preamplifiers/?filter=FOR%20SALE&price_max=3000&sortby=created_asc&page=2"}]
-image: {"src": "../../assets/photos/fade-audio-by-van-alstine-fet-valve-cfr-preamplifier-1.webp", "alt": "A broad silver face with two large knobs, a row of input buttons, small switches and a headphone socket, beneath a vented lid", "fit": "cover", "tone": "graphite", "credit": "Audio By Van Alstine (AVA)"}
-thumb: {"src": "../../assets/photos/fade-audio-by-van-alstine-fet-valve-cfr-preamplifier-1.webp", "alt": "A broad silver face with two large knobs, a row of input buttons, small switches and a headphone socket, beneath a vented lid", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: FET Valve CFR, listing", "url": "https://www.audiogon.com/listings/lisbhiea-audio-by-van-alstine-fet-valve-cfr-preamplifer-tube"}, {"label": "AudioKarma: Editors' Choice awards, 2019", "url": "https://audiokarma.org/forums/threads/seven-new-editors-choice-awards-in-march-absolute-sound.857887/"}, {"label": "Audiogon: FET Valve CFR, second listing", "url": "https://www.audiogon.com/listings/lisbc2j3-audio-by-van-alstine-fet-valve-cfr-preamp-tube?refsource=hifishark"}, {"label": "pt.AUDIO: preamplifier buyers' guide 2026", "url": "https://pt.audio/2026/12/13/2026s-best-preamplifiers-buyers-guide/"}, {"label": "US Audio Mart: tube preamplifiers", "url": "https://www.usaudiomart.com/classifieds/44-tube-preamplifiers/?filter=FOR%20SALE&price_max=3000&sortby=created_asc&page=2"}]
+image: {"src": "../../assets/photos/cut-audio-by-van-alstine-fet-valve-cfr-front.webp", "alt": "A broad silver face with two large knobs, a row of input buttons, small switches and a headphone socket, beneath a vented lid", "fit": "contain", "tone": "studio", "credit": "Audio By Van Alstine (AVA)"}
+thumb: {"src": "../../assets/photos/cut-audio-by-van-alstine-fet-valve-cfr-front.webp", "alt": "A broad silver face with two large knobs, a row of input buttons, small switches and a headphone socket, beneath a vented lid", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-Quiet has to be supplied. It is easy to think of it as whatever remains once the hum and hash have been taken away, but a tube circuit has to be fed, and it passes on something of whatever it is fed with. In the FET Valve CFR, Audio By Van Alstine provides six active high-voltage regulators, one for each tube section. The heaters and the headphone amplifier have separate regulated supplies. Behind them all is a custom shielded power transformer, and the main board is divided into multiple isolated ground planes that govern where the ground currents go.
+Quiet has to be supplied. It is easy to think of it as whatever remains once the hum and hash have been taken away, but a tube circuit has to be fed, and it passes on something of whatever it is fed with. For about $2,099 to $2,299, buyers of a sensible turn of mind are offered a preamplifier that begins there. In the FET Valve CFR, Audio By Van Alstine provides six active high-voltage regulators, one for each tube section. The heaters and the headphone amplifier have separate regulated supplies. Behind them all is a custom shielded power transformer, and the main board is divided into multiple isolated ground planes that govern where the ground currents go.
 
 The thinking is plain enough. AVA wants to get what people value in tubes through sound engineering, without leaning on boutique parts, and the first item of engineering is stability. Supply voltages should hold still. One part of the circuit should not be able to disturb another by way of the power they share. With that arranged, the tubes can get on with providing gain and driving what comes next, and the company credits the steady supply for the dynamic range and transparency it claims. It is a modest way to describe a flagship, and I find I rather like it.
 
@@ -44,7 +44,7 @@ The capacitors in the signal path are all polypropylene, a well-regarded and une
 
 What should a listener expect from all this? The first effect to listen for is an absence: less hum and hiss beneath a held piano note as it fades, so that the end of the note is set by the recording and the room. The second belongs to busy music. When a bass drum lands under a sustained voice, the drum's demand on its supply should have little chance to unsettle the voice. These are the aims of the circuit, and the power amplifier and loudspeakers will have their own say in how much of them survives.
 
-![Green circuit boards, glass valves, capacitors and a toroidal transformer laid out inside the black chassis](../../assets/photos/fade-audio-by-van-alstine-fet-valve-cfr-preamplifier-3.webp)
+![Green circuit boards, glass valves, capacitors and a toroidal transformer laid out inside the black chassis](../../assets/photos/melt-audio-by-van-alstine-fet-valve-cfr-inside.webp)
 
 *Green circuit boards, glass valves, capacitors and a toroidal transformer laid out inside the black chassis. Photo: Audio By Van Alstine (AVA).*
 
@@ -70,11 +70,11 @@ There was a time when choosing a tube preamplifier often meant agreeing to get u
 
 The rest of the list reads like the contents of a well-ordered kitchen. There are five remote-switchable inputs, two line outputs, a precision balance control, a choice of mono or stereo, high and low filters, and tape monitoring. Many expensive preamplifiers now leave several of these out, yet each is useful on some ordinary evening. Mono is kind to old single-channel records, since summing the channels cancels some of the groove noise that a stereo cartridge picks up. Balance rescues a lopsided transfer, or a room in which one speaker has a wall for company and the other has an open doorway. The filters are there for the record that rumbles or the one that hisses.
 
-![The black rear panel, with gold-plated RCA sockets for inputs, line outputs and tape out, and the mains inlet, fuse and power switch at the left](../../assets/photos/fade-audio-by-van-alstine-fet-valve-cfr-preamplifier-2.webp)
+![The black rear panel, with gold-plated RCA sockets for inputs, line outputs and tape out, and the mains inlet, fuse and power switch at the left](../../assets/photos/cut-audio-by-van-alstine-fet-valve-cfr-rear.webp)
 
 *The black rear panel, with gold-plated RCA sockets for inputs, line outputs and tape out, and the mains inlet, fuse and power switch at the left. Photo: Audio By Van Alstine (AVA).*
 
-Around the back, the RCA jacks are heavy-duty and gold plated, and the mains cord is removable. The two line outputs will suit anyone running a second amplifier or a powered subwoofer. The chassis, which AVA calls the SLR design, is seventeen inches wide and twelve deep, with a quarter-inch faceplate of double-anodized aluminum. Its shipping weight is a manageable seventeen pounds.
+Around the back, the RCA jacks are heavy-duty and gold plated, and the mains cord is removable. The two line outputs will suit anyone running a second amplifier or a powered subwoofer. The chassis, which AVA calls the SLR design, is seventeen inches wide and twelve deep, with a quarter-inch faceplate of double-anodized aluminium. Its shipping weight is a manageable seventeen pounds.
 
 The headphone amplifier is included in the price and needs no separate box. One seller thought it sounded fantastic. A seller has an interest in saying so, of course, but this is also the sort of feature that an owner comes to know well, late at night, when the loudspeakers are no longer welcome.
 
@@ -86,7 +86,7 @@ Recognition has come from outside as well. The Absolute Sound gave it an Editor'
 
 In its 2026 guide, pt.AUDIO lists the CFR in company that includes the Quad 33, the SPL Elector, the Pass Labs XP-12 and the Audio Research LS28SE, and calls it one of Frank Van Alstine's handmade flagship tube preamplifiers. The same publication also says, more than once, that the thing looks old-school, like something built in the 1980s.
 
-It is hard to argue. The front is a plain silver slab with two large knobs, a handful of small switches and a row of buttons. The layout can be understood at a glance, which is a virtue, and the whole has the air of a sensible appliance that has seen no reason to change its clothes. A buyer who wants a component that looks of its own decade on an open shelf has a real reason to shop elsewhere. A quarter-inch of anodized aluminum is a good specification, but a specification is not the same as a handsome face.
+It is hard to argue. The front is a plain silver slab with two large knobs, a handful of small switches and a row of buttons. The layout can be understood at a glance, which is a virtue, and the whole has the air of a sensible appliance that has seen no reason to change its clothes. A buyer who wants a component that looks of its own decade on an open shelf has a real reason to shop elsewhere. A quarter-inch of anodized aluminium is a good specification, but a specification is not the same as a handsome face.
 
 The second concession concerns the larger matter of volume. The CFR uses a conventional potentiometer where some preamplifiers have a resistor-ladder attenuator, which switches among fixed resistors and can hold the two channels in close agreement from step to step. A conventional control tends to be least even near the bottom of its travel. There a singer who belongs midway between the speakers may lean toward one of them, and drift back as the level comes up. One technically minded commenter has advised against using the CFR's settings close to minimum.
 
