@@ -18,7 +18,7 @@ type: "Integrated Amplifier"
 pros: ["Very musical with the right loudspeakers", "The maker still repairs it"]
 cons: ["No fuses in the signal path", "Hard to see which input is chosen"]
 pull: "Run the path forward and the logic is easier to admire."
-sources: [{"label": "einstein-audio.de: the amp", "url": "https://einstein-audio.de/the-amp/#slide-out-widget-area"}, {"label": "einstein-audio.de: the amp", "url": "https://einstein-audio.de/de/the-amp/"}, {"label": "einstein-audio.de", "url": "https://einstein-audio.de/de/chronik/#ajax-content-wrap"}, {"label": "Stereophile: einstein audio machina", "url": "https://stereophile.com/content/einstein-audio-machina"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-585&lang=en"}, {"label": "Dagogo: einstein audio the light in the dark amplifier review", "url": "https://www.dagogo.com/einstein-audio-the-light-in-the-dark-amplifier-review/2/"}, {"label": "diyAudio: c tmp einstein the amp ckt pdf", "url": "https://www.diyaudio.com/community/attachments/c_tmp_einstein-the-amp_ckt-pdf.879577/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/35410-herrsenkel/"}, {"label": "AudioKarma: einstein the amp bdw output replacements", "url": "https://audiokarma.org/forums/threads/einstein-the-amp-bdw-output-replacements.997666/#post-15649253"}, {"label": "Audiogon: best integrated amps under 9k", "url": "https://forum.audiogon.com/discussions/best-integrated-amps-under-9k/post?postid=1284764#1284764"}, {"label": "hfc.com.pl: ,einstein audio the amp ultimate", "url": "https://www.hfc.com.pl/test/2317,einstein-audio-the-amp-ultimate.html"}, {"label": "madegooddesigns.com: einstein audio brand guidelines", "url": "https://madegooddesigns.com/einstein-audio-brand-guidelines/"}]
+sources: [{"label": "einstein-audio.de: the amp", "url": "https://einstein-audio.de/the-amp/"}, {"label": "einstein-audio.de: the amp", "url": "https://einstein-audio.de/de/the-amp/"}, {"label": "einstein-audio.de", "url": "https://einstein-audio.de/de/chronik/"}, {"label": "Stereophile: einstein audio machina", "url": "https://stereophile.com/content/einstein-audio-machina"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-585&lang=en"}, {"label": "Dagogo: einstein audio the light in the dark amplifier review", "url": "https://www.dagogo.com/einstein-audio-the-light-in-the-dark-amplifier-review/2/"}, {"label": "diyAudio: c tmp einstein the amp ckt pdf", "url": "https://www.diyaudio.com/community/attachments/c_tmp_einstein-the-amp_ckt-pdf.879577/"}, {"label": "AudioKarma: einstein the amp bdw output replacements", "url": "https://audiokarma.org/forums/threads/einstein-the-amp-bdw-output-replacements.997666/#post-15649253"}, {"label": "Audiogon: best integrated amps under 9k", "url": "https://forum.audiogon.com/discussions/best-integrated-amps-under-9k/post?postid=1284764#1284764"}, {"label": "hfc.com.pl: ,einstein audio the amp ultimate", "url": "https://www.hfc.com.pl/test/2317,einstein-audio-the-amp-ultimate.html"}, {"label": "madegooddesigns.com: einstein audio brand guidelines", "url": "https://madegooddesigns.com/einstein-audio-brand-guidelines/"}]
 image: {"src": "../../assets/photos/fade-einstein-audio-the-amp-1.webp", "alt": "A later version of The Amp: black front panel with silver trim, two large knobs and a small blue display, with chrome-capped tubes standing behind", "fit": "cover", "tone": "graphite", "credit": "fidelity-online.de"}
 thumb: {"src": "../../assets/photos/fade-einstein-audio-the-amp-1.webp", "alt": "A later version of The Amp: black front panel with silver trim, two large knobs and a small blue display, with chrome-capped tubes standing behind", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
@@ -89,25 +89,15 @@ The MK108 also has a newly developed power supply, which Einstein says remains s
 The ratings need two columns, because the company and the Polish review were describing differently named versions.
 
 | | The Amp Ultimate MK108 (official) | The Amp Ultimate (Polish review) |
-
 |---|---|---|
-
 | Power, 8 ohms | 108 W | 90 W |
-
 | Power, 4 ohms | 150 W | 130 W |
-
 | Dynamic power | 200 W | – |
-
 | Signal-to-noise ratio | >100 dB | 97 dB |
-
 | THD at 1 kHz | <0.01% | <0.01% |
-
 | Damping factor | >250 | >250 (8 ohms) |
-
 | Channel separation | – | 85 dB or better |
-
 | Dimensions (W x H x D) | 43 x 17 x 41 cm | 43 x 17 x 41 cm |
-
 | Weight | 25 kg | 23 kg |
 
 They should not be averaged. Nor should anyone buy on the strength of the gap between 90 and 108 watts, which is less than 1 dB.

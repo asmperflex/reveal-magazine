@@ -20,9 +20,9 @@ type: "Floorstanding Speaker"
 pros: ["Continuous midrange, praised even by critics", "Deeper bass than a Magnepan for one reviewer"]
 cons: ["Amplifiers lose much of their power into it", "Wants a large room"]
 pull: "The complaint is really about proportion."
-sources: [{"label": "Audiogon: soundlab ultimate u 1px u790 electrostatic speakers with high gloss black", "url": "https://www.audiogon.com/listings/lisa5f1g-soundlab-ultimate-u-1px-u790-electrostatic-speakers-with-high-gloss-black-enamel-frames-planars"}, {"label": "AudioKarma: the source", "url": "https://audiokarma.org/forums/threads/the-source.719302/page-16#post-9783289"}, {"label": "Audiogon: sound lab vs magnepan 20 7", "url": "https://forum.audiogon.com/discussions/sound-lab-vs-magnepan-20-7?sort_order=asc"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-48#post-3984766"}, {"label": "soundlabspeakers.com: Dagogo Ultimate 545 Review 2018", "url": "https://www.soundlabspeakers.com/wp-content/uploads/2025/04/Dagogo-Ultimate-545-Review-2018.pdf"}, {"label": "soundlabspeakers.fr: Ultimate 545 Review 1", "url": "http://www.soundlabspeakers.fr/assets/files/Ultimate-545-Review-1.pdf"}]
-image: {"src": "../../assets/photos/fade-sound-lab-ultimate-u-1px-1.webp", "alt": "A Sound Lab panel seen from the front: from the wider range, not the Ultimate U-1PX", "fit": "cover", "tone": "graphite", "credit": "soundlabspeakers.com"}
-thumb: {"src": "../../assets/photos/fade-sound-lab-ultimate-u-1px-1.webp", "alt": "A Sound Lab panel seen from the front: from the wider range, not the Ultimate U-1PX", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: soundlab ultimate u 1px u790 electrostatic speakers with high gloss black", "url": "https://www.audiogon.com/listings/lisa5f1g-soundlab-ultimate-u-1px-u790-electrostatic-speakers-with-high-gloss-black-enamel-frames-planars"}, {"label": "AudioKarma: the source", "url": "https://audiokarma.org/forums/threads/the-source.719302/page-16#post-9783289"}, {"label": "Audiogon: sound lab vs magnepan 20 7", "url": "https://forum.audiogon.com/discussions/sound-lab-vs-magnepan-20-7"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-48#post-3984766"}, {"label": "soundlabspeakers.com: Dagogo Ultimate 545 Review 2018", "url": "https://www.soundlabspeakers.com/wp-content/uploads/2025/04/Dagogo-Ultimate-545-Review-2018.pdf"}, {"label": "soundlabspeakers.fr: Ultimate 545 Review 1", "url": "http://www.soundlabspeakers.fr/assets/files/Ultimate-545-Review-1.pdf"}]
+image: {"src": "../../assets/photos/cut-sound-lab-ultimate-u-1px-panel.webp", "alt": "One U-1PX seen square on: a single gently curved diaphragm behind pale cloth, in a dark steel frame", "fit": "contain", "tone": "graphite", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/cut-sound-lab-ultimate-u-1px-panel.webp", "alt": "One U-1PX seen square on: a single gently curved diaphragm behind pale cloth, in a dark steel frame", "fit": "contain", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -53,6 +53,10 @@ The claim has a severe critic. One poster holds that the U-1PX, which he puts at
 More weight is not by itself more stiffness, since the placement of material and the making of joints count as well. Still, 800 pounds is a fair reminder that Sound Lab's frame is a trade-off: heavy enough to be its maker's premium structure, light enough to be shipped to a customer. Judged against wood, it is a serious step. Judged against a builder with no freight bill, it is a moderate one.
 
 <!-- cut -->
+
+![A pair of U-1PX panels in black, taller than the windows between them, with the system on a low rack in the middle](../../assets/photos/fade-sound-lab-ultimate-u-1px-room.webp)
+
+*A pair of U-1PX panels in black, taller than the windows between them, with the system on a low rack in the middle. Photo: Audiogon listing.*
 
 ## One Surface, No Handover
 

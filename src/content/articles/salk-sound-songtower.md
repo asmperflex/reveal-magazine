@@ -14,13 +14,15 @@ summary: "Walk around to the back of a Salk SongTower and you will find a large,
 date: "2026-05-21"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,795 / pair, 2008"
+priceUsd: 1795
 type: "Floorstanding Speaker"
 pros: ["Easy to site in a small room", "Smooth ribbon treble"]
 cons: ["Bright recordings can sound harsh", "Sold direct, so hard to hear first"]
 pull: "Heavy damping tends to flatten those peaks; a lightly damped, vented line keeps more of their shape."
-sources: [{"label": "landing.salksound.com", "url": "https://landing.salksound.com/model.php?model=SongTower"}, {"label": "Enjoy the Music: stalk signature songtower", "url": "http://www.enjoythemusic.com/magazine/equipment/0408/stalk_signature_songtower.htm"}, {"label": "Dagogo: salk sound songtower speakers review", "url": "https://www.dagogo.com/salk-sound-songtower-speakers-review/"}, {"label": "Secrets of Home Theater and High Fidelity: show reports film festivals concerts", "url": "https://hometheaterhifi.com/features/show-reports-film-festivals-concerts/rocky-mountain-audio-fest-2016/"}, {"label": "Audiogon: salk sound songtower speakers full range", "url": "https://www.audiogon.com/listings/lisbhcgg-salk-sound-songtower-speakers-full-range"}, {"label": "hifivision.com: first ever salks songtower qwt in india", "url": "https://www.hifivision.com/threads/first-ever-salks-songtower-qwt-in-india.20374/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/oneinthepipe/posts"}, {"label": "AudioKarma: looking for new speakers try philharmonic audio", "url": "https://audiokarma.org/forums/threads/looking-for-new-speakers-try-philharmonic-audio.1010272/"}, {"label": "audioholics.com: tower speaker reviews", "url": "https://www.audioholics.com/tower-speaker-reviews/salk-songtower-qwt"}, {"label": "AudioAsylum.com", "url": "https://www.AudioAsylum.com/cgi/t.mpl?f=speakers&m=265122"}]
-image: {"src": "../../assets/photos/fade-salk-sound-songtower-1.webp", "alt": "The SongTower pair in wood veneer, its edges deepening to a dark burst", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-salk-sound-songtower-1.webp", "alt": "The SongTower pair in wood veneer, its edges deepening to a dark burst", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "landing.salksound.com", "url": "https://landing.salksound.com/model.php?model=SongTower"}, {"label": "Enjoy the Music: stalk signature songtower", "url": "http://www.enjoythemusic.com/magazine/equipment/0408/stalk_signature_songtower.htm"}, {"label": "Dagogo: salk sound songtower speakers review", "url": "https://www.dagogo.com/salk-sound-songtower-speakers-review/"}, {"label": "Secrets of Home Theater and High Fidelity: show reports film festivals concerts", "url": "https://hometheaterhifi.com/features/show-reports-film-festivals-concerts/rocky-mountain-audio-fest-2016/"}, {"label": "Audiogon: salk sound songtower speakers full range", "url": "https://www.audiogon.com/listings/lisbhcgg-salk-sound-songtower-speakers-full-range"}, {"label": "hifivision.com: first ever salks songtower qwt in india", "url": "https://www.hifivision.com/threads/first-ever-salks-songtower-qwt-in-india.20374/"}, {"label": "AudioKarma: looking for new speakers try philharmonic audio", "url": "https://audiokarma.org/forums/threads/looking-for-new-speakers-try-philharmonic-audio.1010272/"}, {"label": "audioholics.com: tower speaker reviews", "url": "https://www.audioholics.com/tower-speaker-reviews/salk-songtower-qwt"}, {"label": "AudioAsylum.com", "url": "https://www.AudioAsylum.com/cgi/t.mpl?f=speakers&m=265122"}]
+image: {"src": "../../assets/photos/cut-salk-sound-songtower-pair.webp", "alt": "A pair of SongTowers in figured veneer, each with a centre tweeter between two small woofers", "fit": "contain", "tone": "graphite", "credit": "dagogo.com"}
+thumb: {"src": "../../assets/photos/cut-salk-sound-songtower-pair.webp", "alt": "A pair of SongTowers in figured veneer, each with a centre tweeter between two small woofers", "fit": "contain", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -52,9 +54,9 @@ Dennis Murphy is credited with the phase-coherent crossover, built with air-core
 
 The MTM array places a midwoofer above and below the tweeter. Its vertical symmetry helps keep the apparent source centred at the tweeter's height, but a condition is attached. At 2.2 kHz a wavelength is about 15.6 centimetres, comparable with the spacing of drivers this size, so vertical interference lobes are to be expected. Sit with your ears near tweeter height; stand up, and the balance around the crossover may well shift.
 
-![A pair in figured, gloss-finished veneer, each with a centre dome tweeter between two woofers, standing on spiked black plinths](../../assets/photos/fade-salk-sound-songtower-2.webp)
+![The secret at the back: a large round port and a single pair of gold binding posts on each SongTower](../../assets/photos/fade-salk-sound-songtower-1.webp)
 
-*A pair in figured, gloss-finished veneer, each with a centre dome tweeter between two woofers, standing on spiked black plinths. Photo: dagogo.com.*
+*The secret at the back: a large round port and a single pair of gold binding posts on each SongTower. Photo: tmraudio.com.*
 
 Horizontally, the tweeter is offset on a front baffle with curved edges. A rounded edge softens the abrupt change that sends a delayed, secondary wave from the cabinet corner. The offset staggers the distances to the two sides, so whatever diffraction remains is less concentrated at one frequency. It also makes the speakers a handed pair, and owners are instructed to place them with the tweeters inward. Check this before judging the image. It takes a minute to correct and is easily overlooked.
 

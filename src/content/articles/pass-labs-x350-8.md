@@ -20,7 +20,7 @@ type: "Stereo Power Amplifier"
 pros: ["Firmer, more accurate bass", "More exact than the X350.5"]
 cons: ["A little less bloom in the midrange", "127 pounds, before the box"]
 pull: "Hold on to it, though, because the word accurate turns out to matter, and because it is not quite the same word as warm."
-sources: [{"label": "moon-audio.com: Pass Labs Product Brochure 2", "url": "https://www.moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure_2.pdf?v=850628679507091740"}, {"label": "moremusic.nl: PassLabs XP30 X350 8", "url": "https://www.moremusic.nl/reviews/passlabs/PassLabs-XP30-X350-8.pdf"}]
+sources: [{"label": "moon-audio.com: Pass Labs Product Brochure 2", "url": "https://www.moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure_2.pdf"}, {"label": "moremusic.nl: PassLabs XP30 X350 8", "url": "https://www.moremusic.nl/reviews/passlabs/PassLabs-XP30-X350-8.pdf"}, {"label": "Positive Feedback: Pass Labs X350.8 stereo amplifier and XP-30 preamplifier", "url": "https://positive-feedback.com/reviews/hardware-reviews/pass-labs-x350-8-stereo-amplifier-xp-30-preamplifier/"}, {"label": "passlabs.com: X350.8", "url": "https://www.passlabs.com/products/x350-8/"}]
 image: {"src": "../../assets/photos/fade-pass-labs-x350-8-1.webp", "alt": "The X350.8 from the front: brushed silver, a round blue-lit window bearing the Pass logo, and black finned heatsinks behind.", "fit": "cover", "tone": "graphite", "credit": "Pass Labs (Standard Series)"}
 thumb: {"src": "../../assets/photos/fade-pass-labs-x350-8-1.webp", "alt": "The X350.8 from the front: brushed silver, a round blue-lit window bearing the Pass logo, and black finned heatsinks behind.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
@@ -76,9 +76,9 @@ The reviewer concluded that any preamplifier with reasonable impedance specifica
 
 In practice, then, the bloom account need not be closed at the power amplifier. The owner who misses a little flesh may look to the stage ahead of it, where a preamplifier such as the Reference 6 has its own contribution to make. The owner who wants the line drawn cleanly from top to bottom may stay with solid state and have it so. An amplifier that lets two preamplifiers sound this distinct is showing you what you have put in front of it. That is a virtue, though it places the responsibility back with you.
 
-![Round the back: two pairs of binding posts, XLR inputs, the power switch and mains inlet, and a pair of grey handles you will be glad of.](../../assets/photos/fade-pass-labs-x350-8-3.webp)
+![Round the back: two pairs of binding posts, XLR inputs, the power switch and mains inlet, and a pair of grey handles you will be glad of](../../assets/photos/cut-pass-labs-x350-8-rear.webp)
 
-*Round the back: two pairs of binding posts, XLR inputs, the power switch and mains inlet, and a pair of grey handles you will be glad of. Photo: suncoastaudio.com.*
+*Round the back: two pairs of binding posts, XLR inputs, the power switch and mains inlet, and a pair of grey handles you will be glad of. Photo: Pass Labs.*
 
 ## Living With It
 

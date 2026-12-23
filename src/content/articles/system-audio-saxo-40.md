@@ -19,9 +19,9 @@ type: "Floorstanding Speaker"
 pros: ["Rhythm and coherence before all else", "Suits a flat"]
 cons: ["Limited vertical spread", "Bass is heard more than felt"]
 pull: "A Norwegian reviewer put the limit neatly: the bass is heard rather than felt."
-sources: [{"label": "system-audio.com: legacy items", "url": "https://system-audio.com/legacy-items/sa-saxo-40/"}, {"label": "system-audio.com: Manual saxo Vers 4 Eng", "url": "https://system-audio.com/wp-content/uploads/2020/06/Manual-saxo-Vers-4-Eng.pdf"}, {"label": "system-audio.com: SA saxo 40 1", "url": "https://system-audio.com/wp-content/uploads/2018/02/157-SA-saxo-40-1.pdf"}, {"label": "Hi-Fi News: system audio saxo 40 loudspeaker lab report", "url": "https://www.hifinews.com/content/system-audio-saxo-40-loudspeaker-lab-report?qt-related_posts=0#qt-related_posts"}, {"label": "Hi-Fi News: system audio saxo 40 loudspeaker space saving", "url": "https://www.hifinews.com/content/system-audio-saxo-40-loudspeaker-space-saving?qt-related_posts=1#qt-related_posts"}, {"label": "Hi-Fi News: system audio saxo 40 loudspeaker", "url": "https://www.hifinews.com/content/system-audio-saxo-40-loudspeaker"}, {"label": "Hifisentralen (Norway): tips til liten gulvstende gytaler", "url": "https://www.hifisentralen.no/forumet/threads/tips-til-liten-gulvst%C3%A5ende-g%C3%B8ytaler.100051/#post-3164842"}, {"label": "kronosav.com: system audio sa saxo 40 floorstanders", "url": "https://www.kronosav.com/collections/floorstanders/products/system-audio-sa-saxo-40-floorstanders"}, {"label": "lydogbilde.no: system audio saxo 40", "url": "https://www.lydogbilde.no/test/hoyttalere/system-audio-saxo-40"}]
-image: {"src": "../../assets/photos/fade-system-audio-saxo-40-1.webp", "alt": "Two views in white: a tweeter above two woofers at the front, a port and binding posts at the back", "fit": "cover", "tone": "graphite", "credit": "lydogbilde.no"}
-thumb: {"src": "../../assets/photos/fade-system-audio-saxo-40-1.webp", "alt": "Two views in white: a tweeter above two woofers at the front, a port and binding posts at the back", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "system-audio.com: legacy items", "url": "https://system-audio.com/legacy-items/sa-saxo-40/"}, {"label": "system-audio.com: Manual saxo Vers 4 Eng", "url": "https://system-audio.com/wp-content/uploads/2020/06/Manual-saxo-Vers-4-Eng.pdf"}, {"label": "system-audio.com: SA saxo 40 1", "url": "https://system-audio.com/wp-content/uploads/2018/02/157-SA-saxo-40-1.pdf"}, {"label": "Hi-Fi News: system audio saxo 40 loudspeaker lab report", "url": "https://www.hifinews.com/content/system-audio-saxo-40-loudspeaker-lab-report"}, {"label": "Hi-Fi News: system audio saxo 40 loudspeaker space saving", "url": "https://www.hifinews.com/content/system-audio-saxo-40-loudspeaker-space-saving"}, {"label": "Hi-Fi News: system audio saxo 40 loudspeaker", "url": "https://www.hifinews.com/content/system-audio-saxo-40-loudspeaker"}, {"label": "Hifisentralen (Norway): tips til liten gulvstende gytaler", "url": "https://www.hifisentralen.no/forumet/threads/tips-til-liten-gulvst%C3%A5ende-g%C3%B8ytaler.100051/#post-3164842"}, {"label": "kronosav.com: system audio sa saxo 40 floorstanders", "url": "https://www.kronosav.com/collections/floorstanders/products/system-audio-sa-saxo-40-floorstanders"}, {"label": "lydogbilde.no: system audio saxo 40", "url": "https://www.lydogbilde.no/test/hoyttalere/system-audio-saxo-40"}]
+image: {"src": "../../assets/photos/cut-system-audio-saxo-40-2.webp", "alt": "The black finish on its square base, drivers uncovered: one tweeter in its lens above two paper-coned bass/midrange units", "fit": "contain", "tone": "graphite", "credit": "kronosav.com"}
+thumb: {"src": "../../assets/photos/cut-system-audio-saxo-40-2.webp", "alt": "The black finish on its square base, drivers uncovered: one tweeter in its lens above two paper-coned bass/midrange units", "fit": "contain", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -47,9 +47,9 @@ Below the lens are two 140 mm woofers, the W1408 Saxo units, with coated paper c
 
 <!-- cut -->
 
-![The black finish on its square base, drivers uncovered: one tweeter in its lens above two paper-coned bass/midrange units](../../assets/photos/fade-system-audio-saxo-40-2.webp)
+![A white pair seen from the front: on each, one tweeter in its lens above two small woofers](../../assets/photos/fade-system-audio-saxo-40-1.webp)
 
-*The black finish on its square base, drivers uncovered: one tweeter in its lens above two paper-coned bass/midrange units. Photo: kronosav.com.*
+*A white pair seen from the front: on each, one tweeter in its lens above two small woofers. Photo: lydogbilde.no.*
 
 System Audio put rhythm, coherence and engagement ahead of the last degree of detail or the deepest bass. Its lens addresses the spread of treble around a room, but a listener's height still matters. A Polish reviewer found the vertical dispersion limited and advised against listening while standing. With two woofers stacked beneath a tweeter, the way their outputs combine changes as your ear moves up or down, so the advice is easy to credit. This is a speaker for people who sit.
 
@@ -70,6 +70,10 @@ A Norwegian reviewer put the limit neatly: the bass is heard rather than felt. Y
 Sensitivity tells a similar tale of paper and practice. The official 89 dB is quoted into half space, a condition that tends to give a kinder number than free-field measurement. Hi-Fi News arrived at 87.3 dB at 1 kHz, a mean of 86.6 dB, and an IEC figure of 84.8 dB. These remain workable numbers. They do not describe a speaker for parties that last until the neighbours knock, and the Polish critic of its upper bass warned that it will capitulate if driven brutally loud for long stretches.
 
 A Polish comparison with the KEF Q750 is instructive here. The KEF could play louder. The Saxo 40 came across as more interesting and expressive, and easier to place, though it finished slightly behind on overall score. That seems a fair portrait of the trade. A small active volume and two 5-inch cones buy a slender shape, and the bill arrives in depth and ultimate loudness.
+
+![Behind the white cabinet: a round port halfway up and a single pair of gold binding posts near the floor](../../assets/photos/fade-system-audio-saxo-40-rear.webp)
+
+*Behind the white cabinet: a round port halfway up and a single pair of gold binding posts near the floor. Photo: lydogbilde.no.*
 
 ## The Flat It Was Built For
 

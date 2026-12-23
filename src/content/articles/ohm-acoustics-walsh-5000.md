@@ -20,9 +20,9 @@ type: "Floorstanding Speaker"
 pros: ["Coherent from most seats", "Preferred to several costly rivals"]
 cons: ["Less exact in depth", "Plain appearance for the price"]
 pull: "Listeners who rank front-to-back image placement above breadth and coherence should compare carefully."
-sources: [{"label": "ohmspeaker.com: walsh tall", "url": "https://ohmspeaker.com/speakers/walsh-tall/#wt-3000"}, {"label": "ohmspeaker.com: walsh tall center", "url": "https://ohmspeaker.com/speakers/walsh-tall-center/#wct-micro"}, {"label": "ohmspeaker.com: walsh deep narrow center", "url": "https://ohmspeaker.com/speakers/walsh-deep-narrow-center/#wcd-5000"}, {"label": "AudioKarma: ohm acoustics walsh driver show n tell", "url": "https://audiokarma.org/forums/threads/ohm-acoustics-walsh-driver-show-n-tell.203157/#post-2392041"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/136632-welche-lautsprecher-nutzt-ihr/&postID=2630888#post2630888"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/10420?by_user=pdreher#93950"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/anlgsd/posts"}, {"label": "hometechnologyreview.com: ohm acoustics walsh tall 5000 floorstanding speaker reviewed", "url": "https://hometechnologyreview.com/ohm-acoustics-walsh-tall-5000-floorstanding-speaker-reviewed/"}, {"label": "manualslib.com: Ohm Acoustics Walsh 5000", "url": "https://www.manualslib.com/manual/2046851/Ohm-Acoustics-Walsh-5000.html"}]
-image: {"src": "../../assets/photos/fade-ohm-acoustics-walsh-5000-1.webp", "alt": "The perforated enclosure and its dark metal plate, with switches for room size, location and perspective in view", "fit": "cover", "tone": "graphite", "credit": "auctionninja.com"}
-thumb: {"src": "../../assets/photos/fade-ohm-acoustics-walsh-5000-1.webp", "alt": "The perforated enclosure and its dark metal plate, with switches for room size, location and perspective in view", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "ohmspeaker.com: walsh tall", "url": "https://ohmspeaker.com/speakers/walsh-tall/"}, {"label": "ohmspeaker.com: walsh tall center", "url": "https://ohmspeaker.com/speakers/walsh-tall-center/"}, {"label": "ohmspeaker.com: walsh deep narrow center", "url": "https://ohmspeaker.com/speakers/walsh-deep-narrow-center/"}, {"label": "AudioKarma: ohm acoustics walsh driver show n tell", "url": "https://audiokarma.org/forums/threads/ohm-acoustics-walsh-driver-show-n-tell.203157/#post-2392041"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/136632-welche-lautsprecher-nutzt-ihr/&postID=2630888#post2630888"}, {"label": "hometechnologyreview.com: ohm acoustics walsh tall 5000 floorstanding speaker reviewed", "url": "https://hometechnologyreview.com/ohm-acoustics-walsh-tall-5000-floorstanding-speaker-reviewed/"}, {"label": "manualslib.com: Ohm Acoustics Walsh 5000", "url": "https://www.manualslib.com/manual/2046851/Ohm-Acoustics-Walsh-5000.html"}]
+image: {"src": "../../assets/photos/cut-ohm-acoustics-walsh-5000-2.webp", "alt": "A cherry-toned column with a black fabric-covered top, and a separate black unit with a power socket standing before it", "fit": "contain", "tone": "graphite", "credit": "audible-emotions.de"}
+thumb: {"src": "../../assets/photos/cut-ohm-acoustics-walsh-5000-2.webp", "alt": "A cherry-toned column with a black fabric-covered top, and a separate black unit with a power socket standing before it", "fit": "contain", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -52,9 +52,9 @@ Now for what the owner must touch. Room Size acts at 80 Hz and below. Location c
 
 The bands tell you what Ohm expects to go wrong. The first two overlap between 60 and 80 Hz, and they divide a familiar problem into two questions: how much air the speaker must excite, and what the nearby boundaries are doing to the upper bass. Perspective is the broadest control. It takes in most of the range where voices and instruments establish their character, and it is the one associated with image depth, with how far back a singer seems to stand. Treble addresses detail at the top. Ohm's president calls room acoustics the single most important factor in sound quality, and the panel is that opinion turned into hardware.
 
-The stated room range is wide, from 800 to 8,500 cubic feet. The published bass figures need more care. The manual gives 26 to 20,000 Hz, and a review also puts the driver's reach at 26 Hz. Ohm's center-channel comparison table is a little more cautious, rating the 5000 series at 28 to 20,000 Hz, plus or minus 3 dB. That stated tolerance makes it the better number for comparing one speaker with another. Sensitivity differs slightly as well: 87 dB at 2.8 volts in the manual, 88 dB in the table for the Walsh 5000 center.
+The stated room range is wide, from 800 to 8,500 cubic feet. The published bass figures need more care. The manual gives 26 to 20,000 Hz, and a review also puts the driver's reach at 26 Hz. Ohm's centre-channel comparison table is a little more cautious, rating the 5000 series at 28 to 20,000 Hz, plus or minus 3 dB. That stated tolerance makes it the better number for comparing one speaker with another. Sensitivity differs slightly as well: 87 dB at 2.8 volts in the manual, 88 dB in the table for the Walsh 5000 centre.
 
-Switches do not replace placement. The manual asks for the pair to stand 6 to 12 feet apart, no farther from each other than from the listener, and no more than two feet from the front wall. That wall should reflect or disperse. Rotating the speakers outward raises the treble, and turning them inward lowers it, which gives the owner a second treble control, continuous where the rear one has three steps. One reviewer found that good results required careful placement and adjustment, and that fixed center and surround positions made such tuning difficult.
+Switches do not replace placement. The manual asks for the pair to stand 6 to 12 feet apart, no farther from each other than from the listener, and no more than two feet from the front wall. That wall should reflect or disperse. Rotating the speakers outward raises the treble, and turning them inward lowers it, which gives the owner a second treble control, continuous where the rear one has three steps. One reviewer found that good results required careful placement and adjustment, and that fixed centre and surround positions made such tuning difficult.
 
 The bottom end has its own geometry. The port faces down, and four two-inch supports hold the cabinet above its plinth to leave the air gap through which it works. The arrangement is tidy, but it brings the floor into the design. Floor interaction is something owners of bottom-ported Ohms have had to manage, though the problem is hardly unique to this maker.
 
@@ -68,9 +68,9 @@ One Audiogon system takes the matter further. Its owner mounts Walsh 5000 driver
 
 The 5000 is a square column, 13.25 inches on each side and 43 inches tall, standing on a plinth with a small shadow of air between the two. It is made by hand in the United States, and buyers can choose veneers and finishes. The weight of this version is not listed, so ask Ohm before planning a delivery up a staircase.
 
-![A cherry-toned column with a black fabric-covered top, and a separate black unit with green LED and power socket standing before it](../../assets/photos/fade-ohm-acoustics-walsh-5000-2.webp)
+![What hides under the cloth: the perforated can and its metal plate, with switches for room size, location and perspective](../../assets/photos/fade-ohm-acoustics-walsh-5000-1.webp)
 
-*A cherry-toned column with a black fabric-covered top, and a separate black unit with green LED and power socket standing before it. Photo: audible-emotions.de.*
+*What hides under the cloth: the perforated can and its metal plate, with switches for room size, location and perspective. Photo: auctionninja.com.*
 
 A reviewer complained that the appearance did not match the performance, especially beside more sculpted rivals. I understand the charge. A square section and a fabric-covered top offer the eye very little to follow. Yet the footprint is compact for a speaker rated to such low frequencies, and the form does not pretend that a curve is doing acoustic work. I would call the decision defensible and unambitious.
 
@@ -84,11 +84,11 @@ The driest measure comes from a reviewer's household. His wife remarked that the
 
 ## Who Should Leave It Alone
 
-Owners of small amplifiers should look elsewhere, or budget for a new one. The manual's warning about distorted power is specific, and a favorite low-wattage tube amplifier is a poor reason to test it.
+Owners of small amplifiers should look elsewhere, or budget for a new one. The manual's warning about distorted power is specific, and a favourite low-wattage tube amplifier is a poor reason to test it.
 
 Buyers who want a sculptor's profile will find a square column. A choice of veneer will not alter that.
 
-Listeners who rank front-to-back image placement above breadth and coherence should compare carefully. The Perspective switch gives them something to work with, but the AVS owner who raised the point favored Dynaudio and Salk by a small margin.
+Listeners who rank front-to-back image placement above breadth and coherence should compare carefully. The Perspective switch gives them something to work with, but the AVS owner who raised the point favoured Dynaudio and Salk by a small margin.
 
 Loyalists of the original Ohm F may also hesitate. One enthusiast who regards the 5000 generation as a stellar performer still holds that the F's single-driver coherence and soundstage have not been equaled in some respects. A buyer seeking that exact idea is being offered a later answer, with a supertweeter and a panel of switches.
 

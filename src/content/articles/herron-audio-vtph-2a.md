@@ -21,8 +21,8 @@ pros: ["Silent, with no audible hum", "Load is free to choose"]
 cons: ["Few alternative valves work well", "Hard to find now"]
 pull: "The plug asks more of the owner, and in return leaves the choice open to any suitable resistor."
 sources: [{"label": "herronaudio.com: HerronVTPH 2AReviewbyMichaelCatucci2018", "url": "http://herronaudio.com/images/Herron%20VTPH-2A%20Review%20by%20Michael%20Catucci%20%202018.pdf"}, {"label": "Positive Feedback: koetsu black goldline moving coil cartridge", "url": "https://positive-feedback.com/reviews/hardware-reviews/koetsu-black-goldline-moving-coil-cartridge/"}, {"label": "Audiogon: tube rolling herron audio phono preamp vtph 2a", "url": "https://forum.audiogon.com/discussions/tube-rolling-herron-audio-phono-preamp-vtph-2a"}, {"label": "Audiogon: herron audio vtph 2a tube", "url": "https://www.audiogon.com/listings/lis9eecj-herron-audio-vtph-2a-tube"}, {"label": "Naim Audio Community: superline vs competition", "url": "https://community.naimaudio.com/t/superline-vs-competition/18643/60"}, {"label": "AudioKarma: high gain opamp based preamp for low output mc cartridges", "url": "https://audiokarma.org/forums/threads/high-gain-opamp-based-preamp-for-low-output-mc-cartridges.879145/page-7#post-13007900"}, {"label": "TMR Audio: herron audio vtph 2a mm mc phono tube preamplifier", "url": "https://tmraudio.com/products/herron-audio-vtph-2a-mm-mc-phono-tube-preamplifier"}, {"label": "polkaudio.com: herron vtph 2a phonostage", "url": "https://forum.polkaudio.com/discussion/199440/herron-vtph-2a-phonostage"}]
-image: {"src": "../../assets/photos/fade-herron-audio-vtph-2a-1.webp", "alt": "The rear panel: power and polarity switches, MM and MC inputs, outputs and ground post, where every connection to the VTPH-2A is made", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-herron-audio-vtph-2a-1.webp", "alt": "The rear panel: power and polarity switches, MM and MC inputs, outputs and ground post, where every connection to the VTPH-2A is made", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-herron-audio-vtph-2a-front.webp", "alt": "The VTPH-2A from the front: a plain black panel, a script Herron logo and a slotted top cover", "fit": "contain", "tone": "graphite", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/cut-herron-audio-vtph-2a-front.webp", "alt": "The VTPH-2A from the front: a plain black panel, a script Herron logo and a slotted top cover", "fit": "contain", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -54,10 +54,6 @@ The stock tubes are Electro Harmonix types, inexpensive as tubes go and supplied
 
 <!-- cut -->
 
-![The black chassis, with its script Herron logo on the front panel, slotted top vents, perforated left side and rubber feet](../../assets/photos/fade-herron-audio-vtph-2a-2.webp)
-
-*The black chassis, with its script Herron logo on the front panel, slotted top vents, perforated left side and rubber feet. Photo: tmraudio.com.*
-
 The FET front end is part of the same thinking. A solid-state device at the MC input supplies gain where the signal is smallest, and gives the designer latitude in adapting to different cartridges. The valves that follow work on a signal already raised.
 
 It is also the point of dissent. One forum participant suggested that some users prefer to bypass the FET section altogether, running a step-up transformer into the MM input, and that others have called the MC side noisy. A different owner reported the unit silent, with no audible hum. Both accounts can be true. Cartridge output, downstream gain, speaker sensitivity and wiring all decide what reaches the ear. The circuit is also reported to be left ungrounded to its case, a detail to remember when arranging the earth connections around that rear post.
@@ -77,6 +73,10 @@ Official guidance is more cautious than its author's remark. Lowest distortion a
 Downstream arrangements vary accordingly. One owner fed a power amplifier directly and reported controlled, extended bass with neither hardness nor softness in the upper range, an outcome that sits comfortably with a 400-ohm source and an ample coupling capacitor. Another planned to interpose a Goldpoint SA1 passive attenuator of 25 kOhms before a Bryston 4B, a load that nominally clears the 20 kOhm line.
 
 A third voice advised a line stage with about 10 dB of gain, anywhere from 8 to 14 dB, warning that direct connection can leave little margin for softly cut records. That advice concerns voltage, which a passive device cannot add. Before going direct, check the amplifier's input sensitivity, the cartridge's output and the quietest pressing on the shelf. The last of these is usually the one that tells.
+
+![The rear panel: power and polarity switches, MM and MC inputs, outputs and ground post, where every connection to the VTPH-2A is made](../../assets/photos/cut-herron-audio-vtph-2a-rear.webp)
+
+*The rear panel: power and polarity switches, MM and MC inputs, outputs and ground post, where every connection to the VTPH-2A is made. Photo: tmraudio.com.*
 
 ## What the Bench and the Listeners Report
 

@@ -14,13 +14,15 @@ summary: "\"Boxy, slow, and old.\" That was one listener's verdict on the Spendo
 date: "2026-05-14"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$3,300 / pair, US, 1996"
+priceUsd: 3300
 type: "Bookshelf Speaker"
 pros: ["Easy company with ordinary recordings", "Better bass than Spendor's own 9/1"]
 cons: ["Less transparent than a Harbeth Monitor 40", "Needs power and space"]
 pull: "A speaker that presses less detail forward will also press fewer faults forward."
-sources: [{"label": "spendoraudio.com: haute fidelite magazine", "url": "https://spendoraudio.com/wp-content/uploads/haute_fidelite_magazine.pdf"}, {"label": "spendoraudio.com", "url": "http://spendoraudio.com/Images/Spendor%20SP200%20New%20product%20information.pdf"}, {"label": "The Absolute Sound: spendor sp100r loudspeakers", "url": "https://test.theabsolutesound.com/articles/spendor-sp100r-loudspeakers/"}, {"label": "Stereophile", "url": "https://stereophile.com/node?page=1454&slideshowtimer=4"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?page=1392"}, {"label": "Audiogon: spendor sp1 2e s vs sp100 s", "url": "https://forum.audiogon.com/discussions/spendor-sp1-2e-s-vs-sp100-s"}, {"label": "AudioKarma: amp considerations for spendor sp100s", "url": "https://audiokarma.org/forums/threads/amp-considerations-for-spendor-sp100s.735994/"}, {"label": "Audiogon: spendor sp100 full range", "url": "https://www.audiogon.com/listings/lisahe25-spendor-sp100-full-range"}, {"label": "Naim Audio Community: graham audio ls5 5 for veltliners closed thread considered impressions after", "url": "https://community.naimaudio.com/t/graham-audio-ls5-5-for-veltliners-closed-thread-considered-impressions-after-three-months-of-ownership/35312/2"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/spendor/sp100-s100/"}, {"label": "hificlub.co.kr: shop posts", "url": "https://www.hificlub.co.kr/shop-posts?bmode=view&idx=172624610&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board"}]
-image: {"src": "../../assets/photos/fade-spendor-sp100-1.webp", "alt": "Plain-fronted and dark-clothed: the SP100 above its black stand, with a small silver badge as its only ornament.", "fit": "cover", "tone": "graphite", "credit": "almaaudio.com"}
-thumb: {"src": "../../assets/photos/fade-spendor-sp100-1.webp", "alt": "Plain-fronted and dark-clothed: the SP100 above its black stand, with a small silver badge as its only ornament.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "spendoraudio.com: haute fidelite magazine", "url": "https://spendoraudio.com/wp-content/uploads/haute_fidelite_magazine.pdf"}, {"label": "spendoraudio.com", "url": "http://spendoraudio.com/Images/Spendor%20SP200%20New%20product%20information.pdf"}, {"label": "The Absolute Sound: spendor sp100r loudspeakers", "url": "https://test.theabsolutesound.com/articles/spendor-sp100r-loudspeakers/"}, {"label": "Stereophile", "url": "https://stereophile.com/node?page=1454&slideshowtimer=4"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?page=1392"}, {"label": "Audiogon: spendor sp1 2e s vs sp100 s", "url": "https://forum.audiogon.com/discussions/spendor-sp1-2e-s-vs-sp100-s"}, {"label": "AudioKarma: amp considerations for spendor sp100s", "url": "https://audiokarma.org/forums/threads/amp-considerations-for-spendor-sp100s.735994/"}, {"label": "Audiogon: spendor sp100 full range", "url": "https://www.audiogon.com/listings/lisahe25-spendor-sp100-full-range"}, {"label": "Naim Audio Community: graham audio ls5 5 for veltliners closed thread considered impressions after", "url": "https://community.naimaudio.com/t/graham-audio-ls5-5-for-veltliners-closed-thread-considered-impressions-after-three-months-of-ownership/35312/2"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/spendor/sp100-s100/"}, {"label": "hificlub.co.kr: shop posts", "url": "https://www.hificlub.co.kr/shop-posts?bmode=view&idx=172624610&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board"}, {"label": "Stereophile: Spendor Classic SP100R² loudspeaker", "url": "https://stereophile.com/content/spendor-classic-sp100r2-loudspeaker"}]
+image: {"src": "../../assets/photos/cut-spendor-sp100-r2.webp", "alt": "The later Classic SP100R², direct descendant of the SP100, with its grille off: a 12-inch woofer below the midrange driver and tweeter", "fit": "contain", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-spendor-sp100-r2.webp", "alt": "The later Classic SP100R², direct descendant of the SP100, with its grille off: a 12-inch woofer below the midrange driver and tweeter", "fit": "contain", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -30,7 +32,7 @@ There is little point in appointing a referee. Both were describing the same obj
 
 ## The Box as a Decision
 
-The lineage is short. Derek Hughes designed the S100 for Spendor in the late 1980s, and a few years later it became the SP100. It sat at the top of the company's Classic series as the large three-way monitor, bringing the BBC tradition of tonal neutrality, controlled dispersion and low coloration into the home with a fuller range than smaller monitors could offer. It stayed in production for well over a decade, with successive revisions along the way.
+The lineage is short. Derek Hughes designed the S100 for Spendor in the late 1980s, and a few years later it became the SP100. It sat at the top of the company's Classic series as the large three-way monitor, bringing the BBC tradition of tonal neutrality, controlled dispersion and low colouration into the home with a fuller range than smaller monitors could offer. It stayed in production for well over a decade, with successive revisions along the way.
 
 Start with the cabinet, because the disagreement starts there too. The usual way to silence an enclosure is to add stiffness and mass: thicker panels, heavier bracing, denser composites. Spendor kept the walls thin and damped them with a viscoelastic layer, at first bituminous felt and later a rubber compound. A thin panel does not pretend to be immovable. The drivers will excite it, and the design question is what happens to that energy next. The damping layer turns much of it into a small amount of heat, so that the wall has less to store and hand back late.
 
@@ -41,10 +43,6 @@ In a loudspeaker, that judgement is tested in the lower midrange, where a talkat
 Two ports load the bass. Deep and relatively small, they sit on either side of the high-frequency unit and are lined with foam to reduce turbulence, the source of the chuffing that narrow openings can produce when pushed. One professional review found the speaker remarkably tolerant of rooms, with decent extension to about 30 Hz. That figure includes the room's own help, and another room may be less generous.
 
 The form follows from the parts. A twelve-inch cone, a midrange unit, a tweeter and a pair of ports need a broad face and a good volume of air behind it. The box could have been disguised. Instead it was left looking like a box.
-
-![Black cloth, black frame and a discreet badge, seen against a grey-green rug: a broad face that does not try to look slim.](../../assets/photos/fade-spendor-sp100-2.webp)
-
-*Black cloth, black frame and a discreet badge, seen against a grey-green rug: a broad face that does not try to look slim. Photo: almaaudio.com.*
 
 <!-- cut -->
 
@@ -92,7 +90,7 @@ Inspect a used SP100 the way you would inspect an old chair: at the joints. Here
 
 *At the back, a wood-grain panel carries the SP100 label and serial number, with four gold binding posts, two collared red and two black. Photo: almaaudio.com.*
 
-Anyone matching an amplifier should know that we found no official Spendor figures for sensitivity, impedance or frequency response. A Korean dealer lists 89.5 dB, 8 ohms and 38Hz to 20kHz within ±3dB, along with 36.4 kg per cabinet and measurements of 370 by 700 by 430 mm, width by height by depth. Use those numbers to plan the delivery. Do not choose an amplifier on the strength of them.
+Anyone matching an amplifier should know that Spendor's own figures for the original SP100 are hard to find. For the later Classic SP100R², Stereophile printed 45 Hz to 20 kHz within ±3 dB, 89 dB and 8 ohms. For the SP100, a Korean dealer lists 89.5 dB, 8 ohms and 38Hz to 20kHz within ±3dB, along with 36.4 kg per cabinet and measurements of 370 by 700 by 430 mm, width by height by depth. Use those numbers to plan the delivery. Do not choose an amplifier on the strength of them.
 
 Budget for stands from the outset. Spendor's own open metal supports and Sound Anchors, in 16-inch or 17.5-inch heights, are the names that recur. Then give the speakers air. Owners have succeeded in rooms as small as 12 by 15 feet, but nearby boundaries can push the bass into overload, and one owner places the pair well out into the room and listens in the near field. Begin generously clear of the walls and move back only if the balance asks for it.
 
