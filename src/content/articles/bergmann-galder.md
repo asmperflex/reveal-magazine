@@ -9,20 +9,20 @@ next: "index"
 tier: "high"
 category: "analogue"
 product: "Bergmann Audio Galder"
-dek: "With the load on air, Bergmann says, mechanical bearing noise falls to an absolute minimum."
-summary: "You can change a record on Bergmann Audio's Galder without stopping it. Lift the centre clamp and the vacuum lets go; take one disc off, lay down the next, replace the clamp, and the new disc is pulled flat while 11.8 kg of aluminium goes on turning beneath your hands."
+dek: "A Danish turntable that carries its platter on air and holds the record down with a vacuum."
+summary: "The Galder floats an 11.8 kg platter on air and sucks the record flat, for $26,800 without an arm. It suits the owner with a solid floor and up to four tonearms in mind."
 date: "2026-11-21"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$26,800 / Stereophile"
+price: "$26,800 / US, no arm, Stereophile"
 priceUsd: 26800
 type: "Turntable"
-pros: ["Platter floats on air, away from bearing noise", "Air supply is separate and intended to be silent"]
-cons: ["Air-bearing arms punish poor levelling", "No blinking indicator to confirm speed lock"]
+pros: ["Outstanding speed stability in Stereophile’s test", "Bass control and extension above what the reviewer expected", "Room for as many as four tonearms"]
+cons: ["No suspension, so the support matters", "An air-bearing arm needs careful levelling and a patient hand", "One owner misses the last bit of weight in the lowest bass"]
 pull: "A held piano chord will do, or a struck bell left to ring; if the speed wavers, the note seems to lean, and its decay turns sour."
-sources: [{"label": "bergmannaudio.com: galder turntable bergmann audio", "url": "https://bergmannaudio.com/galder-turntable-bergmann-audio/"}, {"label": "bergmannaudio.com: record player", "url": "https://bergmannaudio.com/record-player/#top"}, {"label": "bergmannaudio.com: audio columnist august 2023", "url": "https://bergmannaudio.com/portfolio-item/audio-columnist-august-2023/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-857&lang=en"}, {"label": "Stereophile: analog corner 275 bergmann audio galder turntable odin tonearm", "url": "https://www.stereophile.com/content/analog-corner-275-bergmann-audio-galder-turntable-odin-tonearm?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "Enjoy the Music: Capital Audiofest 2024", "url": "https://enjoythemusic.com/Capital_Audiofest_2024/Becker/Part5/page6.htm"}, {"label": "Audiogon: bergmann galder turntables", "url": "https://www.audiogon.com/listings/lisbh2ia-bergmann-galder-turntables"}, {"label": "What's Best Forum: any bergmann galder owners here", "url": "https://www.whatsbestforum.com/threads/any-bergmann-galder-owners-here.30246/page-6#post-661180"}, {"label": "Audiogon: experience with linear tracking turntables", "url": "https://forum.audiogon.com/discussions/experience-with-linear-tracking-turntables?sort_order=asc"}, {"label": "Hifisentralen (Norway): bergmann spillernes venner", "url": "https://www.hifisentralen.no/forumet/threads/bergmann-spillernes-venner.89811/page-5"}, {"label": "hifireview.com.hk: bergmann audio galder odin", "url": "https://hifireview.com.hk/20240820/bergmann-audio-galder-odin/"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=9510"}]
-image: {"src": "../../assets/photos/fade-bergmann-galder-1.webp", "alt": "The Galder from the front: black plinth, silver platter, silver-capped feet, and an arm mounted on the block at the right", "fit": "cover", "tone": "graphite", "credit": "Bergmann Audio"}
-thumb: {"src": "../../assets/photos/fade-bergmann-galder-1.webp", "alt": "The Galder from the front: black plinth, silver platter, silver-capped feet, and an arm mounted on the block at the right", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Bergmann Audio: Galder turntable", "url": "https://bergmannaudio.com/galder-turntable-bergmann-audio/"}, {"label": "Bergmann Audio: turntable range", "url": "https://bergmannaudio.com/record-player/"}, {"label": "Bergmann Audio: Audio Columnist, August 2023", "url": "https://bergmannaudio.com/portfolio-item/audio-columnist-august-2023/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-857&lang=en"}, {"label": "Stereophile: Bergmann Galder and Odin", "url": "https://www.stereophile.com/content/analog-corner-275-bergmann-audio-galder-turntable-odin-tonearm"}, {"label": "Enjoy the Music: Capital Audiofest 2024", "url": "https://enjoythemusic.com/Capital_Audiofest_2024/Becker/Part5/page6.htm"}, {"label": "Audiogon: Galder listing", "url": "https://www.audiogon.com/listings/lisbh2ia-bergmann-galder-turntables"}, {"label": "What's Best Forum: any bergmann galder owners here", "url": "https://www.whatsbestforum.com/threads/any-bergmann-galder-owners-here.30246/page-6#post-661180"}, {"label": "Audiogon: experience with linear tracking turntables", "url": "https://forum.audiogon.com/discussions/experience-with-linear-tracking-turntables"}, {"label": "Hifisentralen (Norway): bergmann spillernes venner", "url": "https://www.hifisentralen.no/forumet/threads/bergmann-spillernes-venner.89811/page-5"}, {"label": "hifireview.com.hk (Hong Kong): Galder and Odin", "url": "https://hifireview.com.hk/20240820/bergmann-audio-galder-odin/"}, {"label": "U-Audio (Taiwan): Bergmann news", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=9510"}, {"label": "Stereophile: Bergmann Galder and Odin, page 2", "url": "https://www.stereophile.com/content/analog-corner-275-bergmann-audio-galder-turntable-odin-tonearm-page-2"}]
+image: {"src": "../../assets/photos/cut-bergmann-galder-front.webp", "alt": "A Bergmann Galder from the front: black plinth, silver platter, silver feet and a centre clamp", "fit": "contain", "tone": "graphite", "credit": "Bergmann Audio"}
+thumb: {"src": "../../assets/photos/cut-bergmann-galder-front.webp", "alt": "A Bergmann Galder from the front: black plinth, silver platter, silver feet and a centre clamp", "fit": "contain", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -32,6 +32,8 @@ Inside that box an oil-free pump does the work. An encapsulated reservoir smooth
 
 One gives air. The other takes it away.
 
+Stereophile listed the table at $26,800 without an arm. The likely buyer already owns a tonearm or two and has a floor that can be trusted.
+
 ## Pressure and Its Opposite
 
 The first pipe feeds the platter and, where one is fitted, an air-bearing tonearm. The second draws the record down onto a 3mm acrylic mat. A warp that would otherwise send the cartridge riding up and down once per revolution is flattened before the stylus meets it, which leaves the arm with less to correct and the tracking force with less reason to wander.
@@ -40,9 +42,9 @@ All of this is run from the motorbase. Press 33 or 45 and the air supply wakes; 
 
 The rear panel reads like a manifold. There is a ground terminal, an inlet for air and another for vacuum, an outlet for an air-bearing arm, and separate adjustment valves for platter and arm. Bergmann describes the supply as silent and intends it to share the listening room. One owner, who moved from a Vyger to a Bergmann Sindre, judged the Galder's vacuum hold-down superior to the Vyger's and preferred the Bergmann compressor for its smaller size and quiet running. Its looks divide opinion. One Galder owner dislikes the plain box and would like something fancier, closer to the turntable in its dimensions; another is happy with it, though he understands the wish for more pizzazz. At 465 x 225 x 235 mm (depth, width, height) and 18.2 kg, it needs a shelf or a patch of floor chosen in advance.
 
-![Where the air arrives: ground, vacuum, platter and tonearm connections across the Galder's rear panel](../../assets/photos/fade-bergmann-galder-2.webp)
+![The back of a Bergmann Galder with a black panel of blue air fittings and a power socket](../../assets/photos/cut-bergmann-galder-back.webp)
 
-*Where the air arrives: ground, vacuum, platter and tonearm connections across the Galder's rear panel. Photo: Bergmann Audio.*
+*Where the air arrives: separate fittings for platter, vacuum and arm. Photo: Bergmann Audio.*
 
 ## Four Arms, One of Them on Air
 
@@ -64,15 +66,15 @@ At the centre, a hardened steel spindle runs in a low-friction polymer bearing. 
 
 An air film should not be mistaken for a suspension, however. It separates the rotating platter from the plinth, and the plinth still stands on whatever the owner provides. Three adjustable feet of aluminium and ceramic do the standing, each with three small balls arranged above one larger one. They concentrate the contact into a few hard points and allow the table to be levelled, which matters doubly if an air-bearing arm is fitted.
 
-![Matte black panels, a white cylindrical body and white feet, with the Bergmann label in view](../../assets/photos/fade-bergmann-galder-3.webp)
+![A corner of the Galder: two black modules with a gap between them, a white foot and the Bergmann label](../../assets/photos/fade-bergmann-galder-corner.webp)
 
-*Matte black panels, a white cylindrical body and white feet, with the Bergmann label in view. Photo: Bergmann Audio.*
+*The gap between the platter module and the motor module. A plate underneath joins them. Photo: Bergmann Audio.*
 
 Here the sharpest objection arrives. One critic holds that the Galder lacks an adequate isolating suspension, and that the Dohmann Helix offers a better one, along with a better drive system, for similar money. Another forum member reports the opposite experience, calling Bergmann turntables completely insensitive to mechanical feedback. A third takes no chances and sets his Bergmann on a Vibraplane, which rests in turn on a 700-pound granite isolation table.
 
 All three may be right about their own houses. A sprung wooden floor beside a pair of large loudspeakers poses a different problem from a concrete slab, and a buyer with the former should budget for the support as part of the turntable.
 
-That budget is already substantial. Stereophile gives $26,800 for the Galder with vacuum hold-down and no tonearm, and $35,700 with the Odin, which puts the arm at $8,900 within the package. Poland's High Fidelity listed the pair at 111,000 PLN at the time of its review. In Bergmann's range the Modi is the entry point, and the Galder-Odin Signature of 2022 is the flagship. The standard Galder, shown in Munich at the 2016 High End, sits between them.
+That budget is already substantial. *Stereophile* gives $26,800 for the Galder with vacuum hold-down and no tonearm, and $35,700 with the Odin, which puts the arm at $8,900 within the package. Poland's High Fidelity listed the pair at 111,000 PLN at the time of its review. In Bergmann's range the Modi is the entry point, and the Galder-Odin Signature of 2022 is the flagship. The standard Galder, shown in Munich at the 2016 High End, sits between them.
 
 ## Sixty-Eight Holes
 
@@ -80,7 +82,7 @@ A platter floating on air has little friction to steady it, so the motor must be
 
 The motor's shaft is polymer. It passes torque to the rim of the platter through a wide, flat belt, while the motor itself stands decoupled from the plinth, so its vibration has a harder route to the record. Start-up is slow by design, to spare the belt. One reviewer would have liked a blinking indicator to confirm speed lock, a modest request of a machine that is already keeping count.
 
-The manufacturer's measured figure for speed variation is 0.0027 percent; Stereophile specifies speed accuracy as ±0.003 percent. One owner, using a Sumiko Palo Santos, reports the platter holding between 33.33 and 33.34 rpm consistently, with 45 behaving the same way. A reading to two decimal places is too coarse to confirm a specification in thousandths of a percent, but it does describe a platter that stays where it is put.
+The manufacturer's measured figure for speed variation is 0.0027 per cent; *Stereophile* gives the specification as ±0.003 per cent and, after its own test, called the rotational consistency outstanding. One owner, using a Sumiko Palo Santos, reports the platter holding between 33.33 and 33.34 rpm consistently, with 45 behaving the same way. A reading to two decimal places is too coarse to confirm a specification in thousandths of a per cent, but it does describe a platter that stays where it is put.
 
 Steady pitch is easiest to judge where an instrument has no vibrato to hide behind. A held piano chord will do, or a struck bell left to ring; if the speed wavers, the note seems to lean, and its decay turns sour. Those who want to depart from nominal on purpose have two smaller buttons that nudge the pitch up or down.
 
@@ -88,11 +90,11 @@ One forum member has drawn a parallel with the TechDAS Air Force III Premium, no
 
 ## The Weight Question
 
-Bass is where owners turn from the air to the metal. Against the earlier Sindre and Sleipner, the Galder has been described as being on another level, with significantly better low frequencies. That is praise within a family, and it has a limit attached. One user finds the bass free-flowing and airy, yet short of the last bit of weight at the very bottom. On a double bass, that might mean hearing the finger leave the string and the pitch settle at once, while the wooden body behind the note seems a size too small.
+Bass is where owners turn from the air to the metal. *Stereophile*'s reviewer, a sceptic about air-bearing arms, found the control and extension with the Odin very good and better than he had expected, though a far dearer rig drew smaller, sharper images. Against the earlier Sindre and Sleipner, the Galder has been described as being on another level, with significantly better low frequencies. That is praise within a family, and it has a limit attached. One user finds the bass free-flowing and airy, yet short of the last bit of weight at the very bottom. On a double bass, that might mean hearing the finger leave the string and the pitch settle at once, while the wooden body behind the note seems a size too small.
 
-![Black platter with raised circular recess and polished spindle, a white disc with a black centre ring leaning against it](../../assets/photos/fade-bergmann-galder-4.webp)
+![A white disc clamp leaning on a black platter beside a polished spindle](../../assets/photos/fade-bergmann-galder-clamp.webp)
 
-*Black platter with raised circular recess and polished spindle, a white disc with a black centre ring leaning against it. Photo: Bergmann Audio.*
+*The clamp does two jobs: lift it, and the vacuum lets go. Photo: Bergmann Audio.*
 
 Attention naturally goes to the platter. Bergmann offers a copper alternative at €3,400, and it weighs 40 kg, more than the complete standard turntable. One forum member says it has less coloration and that the extra mass gives deeper bass. Another expects it to sound better but has no experience of it. A suggestion that it would cure the missing weight described above is conjecture so far.
 

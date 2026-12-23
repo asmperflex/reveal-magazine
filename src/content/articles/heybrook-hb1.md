@@ -9,25 +9,26 @@ next: "feature"
 tier: "high"
 category: "loudspeakers"
 product: "Heybrook HB1"
-dek: "A budget classic whose survivors have been repaired, rewired and argued over."
-summary: "Change a fiddle's strings, its pegs, its bridge and its soundpost, some of them many times over, and nobody at the luthier's bench will think to call it by another name. The body has stayed put."
+dek: "A 1980s budget favourite whose survivors have been repaired, rewired and argued over."
+summary: "A sealed two-way from Plymouth that cost about £150 a pair and won What Hi-Fi awards. Today it suits the buyer who is happy to take an Allen key to the viewing."
 date: "2026-11-22"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£150 / pair, original"
+price: "£150 / pair when new, an owner’s figure"
+priceUsd: 230
 type: "Bookshelf Speaker"
-pros: ["Open, natural midrange and lively treble, by a dealer's account", "One owner kept a pair in service from 1984 to 2018"]
-cons: ["Ageing drivers fail after roughly 15 to 20 years, one poster reckons", "Later rivals have been called clearer"]
+pros: ["Tight, well-defined bass from a sealed box", "Around 90dB sensitivity: easy on small amplifiers", "The back comes off with four bolts, and parts can still be found"]
+cons: ["Woofer surrounds perish, at 15 to 20 years by one estimate", "Replacement tweeters may not fit the cabinet", "One forum member hears a gap where the drivers meet"]
 pull: "One owner kept his HB1s on Linn Sara stands from 1984 until the end of 2018, and loved them."
-sources: [{"label": "diyAudio: power efficiency enclosure quality and detail at low volumes", "url": "https://www.diyaudio.com/community/threads/power-efficiency-enclosure-quality-and-detail-at-low-volumes.202487/"}, {"label": "AudioKarma: heybrook hb 1 speakers", "url": "https://audiokarma.org/forums/threads/heybrook-hb-1-speakers.292490/#post-3630833"}, {"label": "Naim Audio Community: your wow speakers", "url": "https://community.naimaudio.com/t/your-wow-speakers/24384/72"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?2744-New-Radio-best-%c2%a31-24-ever-spent&s=cb69b0a82cf91c8657df9aff59451e24&p=53736#post53736"}, {"label": "referenceaudio.se: begagnad heybrook hb1 2", "url": "https://www.referenceaudio.se/produkt/begagnad-heybrook-hb1-2"}, {"label": "tradera.com: heybrook hb1 stativhogtalare 1 par", "url": "https://www.tradera.com/en/item/170301/655408137/heybrook-hb1-stativhogtalare-1-par-"}]
-image: {"src": "../../assets/photos/fade-heybrook-hb1-1.webp", "alt": "A walnut-finish HB1 with black baffle, green pinstripe border, woven-cone woofer and the maker's nameplate at its foot; a partner stands partly in view.", "fit": "cover", "tone": "graphite", "credit": "audiotrader.co.uk"}
-thumb: {"src": "../../assets/photos/fade-heybrook-hb1-1.webp", "alt": "A walnut-finish HB1 with black baffle, green pinstripe border, woven-cone woofer and the maker's nameplate at its foot; a partner stands partly in view.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: power efficiency enclosure quality and detail at low volumes", "url": "https://www.diyaudio.com/community/threads/power-efficiency-enclosure-quality-and-detail-at-low-volumes.202487/"}, {"label": "AudioKarma: heybrook hb 1 speakers", "url": "https://audiokarma.org/forums/threads/heybrook-hb-1-speakers.292490/#post-3630833"}, {"label": "Naim Audio Community: your wow speakers", "url": "https://community.naimaudio.com/t/your-wow-speakers/24384/72"}, {"label": "The Art of Sound: a bargain find", "url": "https://theartofsound.net/forum/showthread.php?2744-New-Radio-best-%c2%a31-24-ever-spent&p=53736#post53736"}, {"label": "Reference Audio (Sweden): a used pair", "url": "https://www.referenceaudio.se/produkt/begagnad-heybrook-hb1-2"}, {"label": "Tradera (Sweden): a used pair", "url": "https://www.tradera.com/en/item/170301/655408137/heybrook-hb1-stativhogtalare-1-par-"}, {"label": "What Hi-Fi?: Heybrook is back with the HB1 Evolution", "url": "https://www.whathifi.com/news/heybrook-is-back-hb1-evolution-speakers-reimagine-the-beloved-80s-classic"}]
+image: {"src": "../../assets/photos/cut-heybrook-hb1-worn.webp", "alt": "A Heybrook HB1 with a walnut top, black baffle, green pinstripe, dome tweeter and large woofer, its edges worn with age", "fit": "contain", "tone": "studio", "credit": "audiotrader.co.uk"}
+thumb: {"src": "../../assets/photos/cut-heybrook-hb1-worn.webp", "alt": "A Heybrook HB1 with a walnut top, black baffle, green pinstripe, dome tweeter and large woofer, its edges worn with age", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 Change a fiddle's strings, its pegs, its bridge and its soundpost, some of them many times over, and nobody at the luthier's bench will think to call it by another name. The body has stayed put. That is enough.
 
-The Heybrook HB1 makes the same claim on us, and I approach it with some suspicion. Here is a two-way standmount from Plymouth that one owner calls cheap and another remembers as a £150 pair. It won a What Hi-Fi award and sold in many thousands. Decades on, people are still sourcing drive units for it, comparing part numbers and arguing over tweeters. An award is pleasant, but it is no reason to rebuild a budget loudspeaker. What, exactly, is being kept alive?
+The Heybrook HB1 makes the same claim on us, and I approach it with some suspicion. Here is a two-way standmount from Plymouth that one owner calls cheap and another remembers as a £150 pair. It won *What Hi-Fi* awards three years running, from 1983 to 1985, and sold in many thousands. Decades on, people are still sourcing drive units for it, comparing part numbers and arguing over tweeters. An award is pleasant, but it is no reason to rebuild a budget loudspeaker. What, exactly, is being kept alive?
 
 ## The case against
 
@@ -35,7 +36,7 @@ Begin with the dates, which are loose. One owner bought his pair in 1983 and ano
 
 The cabinet invites no reverence either. It is described as well made, but some examples are clad in vinyl. The company was based at Estover, in Plymouth, before moving to Liskeard in Cornwall in the early 1990s, and at one point its cabinets were made in local prisons. It is a good anecdote, and it tells us nothing about how the boxes sound.
 
-Nor is the authorship settled. One forum member says he is pretty certain that Peter Comeau designed both the HB1 and its sibling, the HB2. "Pretty certain" is an honest phrase, and it stops short of proof. The later company history is firmer: David and Wendy Boughton acquired the brand in the mid-to-late 1980s and brought in Mike Jewitt for design work, JPW took a majority share in 1997, and the OEM work dried up in 2000 and 2001.
+The authorship, at least, is settled. *What Hi-Fi* names Peter Comeau, a co-founder of the company, as the designer, and in 2024 it reported that he was bringing the speaker back as the HB1 Evolution. The company history in between is less tidy: David and Wendy Boughton acquired the brand in the mid-to-late 1980s and brought in Mike Jewitt for design work, JPW took a majority share in 1997, and the OEM work dried up in 2000 and 2001.
 
 The specification is modest. A dealer lists approximately 42 Hz to 20 kHz, which indicates reach and says nothing about evenness. The same listing gives sensitivity of around 90 dB, an impedance of 8 ohms, dimensions of roughly 290 × 470 × 230 mm and a weight of about 8 kg each. A secondhand listing adds power handling of 75 W.
 
@@ -43,7 +44,7 @@ The original drivers were a bass/mid unit of approximately eight inches and a on
 
 The most serious charge is acoustic. One forum member describes a "nasty response gap" between the two drivers at the crossover point, and says the tweeter can "take off" above it on most HB1s, the very earliest excepted. No curve accompanies the remark, so a buyer must listen for the fault. In a two-way with a woofer this large, the handover is likely to fall where consonants give a voice its intelligibility. A dip there would set a singer back; a rising tweeter above it would push sibilants and cymbals forward, so that the top of the voice seemed to arrive separately from its body. A dealer's listing speaks of an open, natural midrange and lively treble. "Lively" may be the friendly word for the same behaviour. I leave the question open.
 
-So the prosecution has a cheap speaker, an uncertain designer, a disputed tweeter rating and an alleged hole in the response. It is a respectable opening.
+So the prosecution has a cheap speaker, a vinyl coat, a disputed tweeter rating and an alleged hole in the response. It is a respectable opening.
 
 <!-- cut -->
 
@@ -57,9 +58,9 @@ The original woofer is discontinued. A new Vifa M21 replacement has been quoted 
 
 The tweeter is the more awkward patient. The original has no rear chamber, and a replacement that does have one may not fit the cabinet. One owner found woofers easily and tweeters not at all. Another says ScanSpeak still makes a drop-in replacement, while Wilmslow Audio recommends the Vifa D27TG or ScanSpeak D2606. Fitting the hole is one test. Matching the old unit's level through an unchanged crossover is another, and the alleged trouble around the handover gives good reason to care about it.
 
-![Dome tweeter above cone woofer: an HB1 in wood veneer with dark textured grille cloth, resting on a leather sofa.](../../assets/photos/fade-heybrook-hb1-2.webp)
+![A Heybrook HB1 in pale wood veneer standing on a leather sofa](../../assets/photos/fade-heybrook-hb1-sofa.webp)
 
-*Dome tweeter above cone woofer: an HB1 in wood veneer with dark textured grille cloth, resting on a leather sofa. Photo: lencoheaven.net.*
+*A pair in better health, waiting for a stand. Photo: lencoheaven.net.*
 
 Previous owners add hazards of their own. One man found Radio Shack 40-1024A polypropylene woofers in his HB1s, fitted by someone who had not sealed them properly. In a sealed loudspeaker that is a grave fault: the trapped air is part of the bass system, the spring against which the cone works, and a leak weakens it. Another owner found woofers made in Taiwan. He thought they sounded okay, but wanted the proper Vifas.
 
@@ -77,13 +78,9 @@ He then reduced the cabinet to the original HB1 volume and added damping. The ba
 
 One should be careful here. He changed the volume and the damping together, so neither can take all the credit. Textbook sealed-box behaviour also says that a bigger enclosure, taken alone, lowers the system's Q and would not ordinarily add boom, so the thinner panels or some other feature of the big box may have played their part. Nor is the tinny quality explained away. Remove a bloom from the bass and a bright top has less to hide behind, which is what the earlier complaint about the tweeter would predict. That is an inference, no more.
 
-Even so, the direction of the result is telling. The bass unit was intended for sealed loading, and when it was returned to something like its proper working conditions the owner heard the low notes come into focus. The designer, whoever he was, appears to have chosen the box with care. A sealed alignment gives up the extra output a port can provide near its tuning frequency, and in exchange rolls off more gently below resonance. For an eight-inch driver in a domestic room that is a sensible bargain, and it accords with the dealer's remark that the bass impresses for the speaker's size.
+Even so, the direction of the result is telling. The bass unit was intended for sealed loading, and when it was returned to something like its proper working conditions the owner heard the low notes come into focus. Comeau appears to have chosen the box with care. A sealed alignment gives up the extra output a port can provide near its tuning frequency, and in exchange rolls off more gently below resonance. For an eight-inch driver in a domestic room that is a sensible bargain, and it accords with the dealer's remark that the bass impresses for the speaker's size.
 
 The woofer itself has respectable relations. The same Vifa unit is said to have served in the original Snell Model K and in the JPW AP2. Sharing a driver does not make three loudspeakers equal, since cabinet and crossover decide what becomes of it. It does suggest that Heybrook's budget standmount was built around a part that others also thought worth using.
-
-![Four wood-veneer cabinets before a backdrop of records. Ports are visible here, though the HB1 is described as a sealed design: a detail any buyer should query.](../../assets/photos/fade-heybrook-hb1-3.webp)
-
-*Four wood-veneer cabinets before a backdrop of records. Ports are visible here, though the HB1 is described as a sealed design: a detail any buyer should query. Photo: whathifi.com.*
 
 ## Witnesses, and the better rival
 
