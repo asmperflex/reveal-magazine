@@ -15,19 +15,20 @@ date: "2026-11-03"
 updated: "2026-12-23"
 readMinutes: 9
 price: "€20,000 / 2 x 1 m interconnect, Polish review"
+priceUsd: 23000
 type: "Interconnect Cable"
-pros: ["More natural, refined and transparent for several listeners", "Grounding can be chosen by ear"]
-cons: ["One listener heard more detail from the cheaper Double Crown", "Best choice of grounding changes with the system"]
+pros: ["More natural, refined and transparent for several listeners", "Grounding can be chosen by ear", "Solderless joints and rotating XLR plugs"]
+cons: ["One listener heard more detail from the cheaper Double Crown", "Best choice of grounding changes with the system", "Heavy, stiff and hard to route"]
 pull: "Detail is precisely what the more expensive cable is supposed to preserve."
-sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-633&lang=en"}, {"label": "Stereophile", "url": "http://stereophile.com/?page=474"}, {"label": "Enjoy the Music: Siltech Master Crown Cables Review Launch Event", "url": "https://enjoythemusic.com/magazine/manufacture/0724/Siltech_Master_Crown_Cables_Review_Launch_Event.htm"}, {"label": "Naim Audio Community: furutech discussion", "url": "https://community.naimaudio.com/t/furutech-discussion/31169/1411"}, {"label": "What's Best Forum: siltech triple crown", "url": "https://www.whatsbestforum.com/threads/siltech-triple-crown.15534/#post-282573"}, {"label": "Audiogon: siltech cables triple crown xlr interconnect 1 5 meters interconnects", "url": "https://www.audiogon.com/listings/lisbc7c2-siltech-cables-triple-crown-xlr-interconnect-1-5-meters-interconnects"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/bvdiman/posts?page=5"}, {"label": "review.u-audio.com.tw", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1334"}, {"label": "sorishop.com: board view", "url": "https://www.sorishop.com/board/reviewa/board_view.html?s_key=&s_field=subject&category=&page=27&no=193"}]
-image: {"src": "../../assets/photos/fade-siltech-triple-crown-2.webp", "alt": "Siltech's Triple Crown: gold-coloured hexagonal housings at both ends and midspan, blue insulation beneath a black braided sleeve, a small label on one housing.", "fit": "cover", "tone": "graphite", "credit": "normanaudio.com"}
-thumb: {"src": "../../assets/photos/fade-siltech-triple-crown-2.webp", "alt": "Siltech's Triple Crown: gold-coloured hexagonal housings at both ends and midspan, blue insulation beneath a black braided sleeve, a small label on one housing.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "High Fidelity (Poland): Siltech Triple Crown", "url": "https://highfidelity.pl/@main-633&lang=en"}, {"label": "Enjoy the Music: Siltech Master Crown launch", "url": "https://enjoythemusic.com/magazine/manufacture/0724/Siltech_Master_Crown_Cables_Review_Launch_Event.htm"}, {"label": "Naim Audio Community: Furutech discussion", "url": "https://community.naimaudio.com/t/furutech-discussion/31169/1411"}, {"label": "What's Best Forum: Siltech Triple Crown", "url": "https://www.whatsbestforum.com/threads/siltech-triple-crown.15534/#post-282573"}, {"label": "Audiogon: Triple Crown XLR interconnect for sale", "url": "https://www.audiogon.com/listings/lisbc7c2-siltech-cables-triple-crown-xlr-interconnect-1-5-meters-interconnects"}, {"label": "Audiogon: an owner's posts on Siltech", "url": "https://forum.audiogon.com/users/bvdiman/posts?page=5"}, {"label": "U-Audio (Taiwan): Triple Crown review", "url": "https://review.u-audio.com.tw/reviewdetail.asp?reviewid=1334"}, {"label": "Sorishop (Korea): Triple Crown review", "url": "https://www.sorishop.com/board/reviewa/board_view.html?s_key=&s_field=subject&category=&page=27&no=193"}]
+image: {"src": "../../assets/photos/fade-siltech-triple-crown-1.webp", "alt": "Gold hexagonal housings, blue inner cable and black braided sleeve of the Siltech Triple Crown on a dark blue ground", "fit": "cover", "tone": "graphite", "credit": "Artisan Fidelity"}
+thumb: {"src": "../../assets/photos/fade-siltech-triple-crown-1.webp", "alt": "Gold hexagonal housings, blue inner cable and black braided sleeve of the Siltech Triple Crown on a dark blue ground", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
-Siltech's manual for the Triple Crown reportedly tells the owner to ground the shield. The man who designed the cable prefers to leave it floating. Between those two instructions lies an audible difference in treble, bass weight and apparent speed, and an interconnect priced like a car leaves its owner to settle the matter.
+Siltech's manual for the Triple Crown reportedly tells the owner to ground the shield. The man who designed the cable prefers to leave it floating. Between those two instructions lies an audible difference in treble, bass weight and apparent speed, and an interconnect priced like a car leaves its owner to settle the matter. A Polish review put the bill at €20,000 for two one-metre lengths.
 
-It also asks for a system resolving enough to make the answer clear. The company it has kept suggests the scale. One owner runs the XLR version with a Vitus integrated amplifier, a Luxman D10X SACD player and Harbeth 40.2 loudspeakers. At a Krakow Sonic Society session it replaced Acrolink and Oyaide cabling among Accuphase electronics and Dynaudio loudspeakers, and participants reported a large improvement. A Taiwanese review placed two balanced interconnects between an Audio Research Reference CD9 and a Constellation Virgo III preamplifier, with Centaur monoblocks driving Dynaudio Consequence UE loudspeakers. A Korean review used Esoteric P02X, D02X and G01 digital sources, a Boulder 2110 preamplifier, a Boulder 2160 power amplifier and B&W 800D3 loudspeakers.
+It also asks for a system resolving enough to make the answer clear. The company it has kept suggests the scale. One owner runs the XLR version with a Vitus integrated amplifier, a Luxman D10X SACD player and Harbeth 40.2 loudspeakers. At a Kraków Sonic Society session it replaced Acrolink and Oyaide cabling among Accuphase electronics and Dynaudio loudspeakers, and participants reported a large improvement. A Taiwanese review placed two balanced interconnects between an Audio Research Reference CD9 and a Constellation Virgo III preamplifier, with Centaur monoblocks driving Dynaudio Consequence UE loudspeakers. A Korean review used Esoteric P02X, D02X and G01 digital sources, a Boulder 2110 preamplifier, a Boulder 2160 power amplifier and B&W 800D3 loudspeakers.
 
 These are not modest surroundings, and that matters. One listener observed that the Triple Crown does not beat its junior, the Double Crown, in every system or with every recording. Where resolution is lower, the less senior cable may make the stronger first impression.
 
@@ -41,7 +42,7 @@ Listeners' accounts of the settings run in a consistent direction. Float is fast
 
 These are impressions, not measurements, but there is a plausible reason for them to vary from one installation to the next. A shield tied to a chassis at one end, at both or at neither presents a different electrical arrangement to the equipment around it. The outcome should therefore depend partly on that equipment, and nobody can predict it from the cable alone.
 
-Hence the disagreement. Against the manual's reported advice stands Edwin van der Kley, the designer, who favours float for high-resolution systems. Several owners agree with him. Others use star grounding or grounded settings, as their systems dictate. A new owner could be forgiven for some confusion when the printed instruction points one way and its author's colleague down the corridor points another.
+Hence the disagreement. Against the manual's reported advice stands Edwin van der Kley, the designer, who favours float for high-resolution systems. The Kraków listeners preferred it that way, and several owners agree. Others use star grounding or grounded settings, as their systems dictate. A new owner could be forgiven for some confusion when the printed instruction points one way and its author's colleague down the corridor points another.
 
 The practical course is to treat the shield as part of the installation. Begin with the manual's grounded setting if a fixed starting point helps, then float both ends and repeat the same recordings at the same level. Listen first to the treble: does a cymbal gain air, or only brightness? Then follow a bass line, and ask whether the extra weight of the grounded setting fills out the instrument or obscures the notes above it. Try each one-sided position. Write down the results, since four states are enough to confuse an unaided memory over one evening.
 
@@ -55,9 +56,9 @@ The conductor is pure monocrystal silver, in the thickest profile Siltech could 
 
 Around the metal is a multicell weave using Kapton and Teflon insulation, with wide-range shielding and an outer layer of ultra-low-density insulation. Teflon is valued as a dielectric for its low permittivity and low losses; Kapton, a polyimide, brings mechanical and thermal stability. The balanced version has three cores, matching the three contacts of an XLR connection.
 
-![A gold-coloured XLR connector and strain-relief housing, with blue inner insulation and a dark outer jacket.](../../assets/photos/fade-siltech-triple-crown-1.webp)
+![An XLR connector in gold finish at the end of the Siltech Triple Crown cable, against dark blue](../../assets/photos/fade-siltech-triple-crown-2.webp)
 
-*A gold-coloured XLR connector and strain-relief housing, with blue inner insulation and a dark outer jacket. Photo: siltechcables.com.*
+*A gold-coloured XLR connector and its housing, with the blue inner cable between them. Photo: Siltech.*
 
 The termination was reached by elimination. Siltech used silver solder and abandoned it. Ultrasonic compression went the same way. In the finished design the conductors are clamped to the pins in a special machine, with no solder at all. That removes an intermediate alloy from the junction and leaves conductor and pin in direct mechanical contact.
 
@@ -75,11 +76,11 @@ A cable that claims to impose nothing is best judged against its closest relativ
 
 Several listeners found the Triple Crown more natural, more refined and more transparent, with better stereo imaging. Some called the Double Crown more "swanky", or more immediately exciting. By the same accounts the Triple Crown is the more elegant of the two and lets more of the system through. That fits the design aim. It also suggests a less arresting first ten minutes, because a cable that adds little of its own has little to announce.
 
-How large is the gap? A listener named Tomek put it at only a few percent. Another, Rysiek, held that anyone who had bought Double Crown cables without first hearing the Triple Crown had wasted the money. Both were talking about the same two products, and both may be right. A few percent can be trivial or decisive, depending on who is counting and who is paying.
+How large is the gap? One member of the Kraków panel put it at only a few percent. Another held that anyone who had bought Double Crown cables without first hearing the Triple Crown had wasted the money. Both were talking about the same two products, and both may be right. A few percent can be trivial or decisive, depending on who is counting and who is paying.
 
 The comparison itself has a trap in it. One reviewer noted that the Triple Crown's greater energy can overload a room's bass if the loudspeakers stay where they were. A quick exchange of cables may therefore mislead: positions optimised for the Double Crown may flatter it, and the thickened bass that follows the swap may belong to the room. A fair trial allows for moving the loudspeakers, then listening again.
 
-So the variables multiply. Four shield states meet an adjustable loudspeaker position and whatever other cables remain in the chain. The Vitus and Harbeth owner would remove that last uncertainty by recommending a full Triple Crown loom, for the most density, weight and transparency. His advice comes from someone already committed to the approach, and it makes the experiment considerably less casual.
+So the variables multiply. Four shield states meet an adjustable loudspeaker position and whatever other cables remain in the chain. The Vitus and Harbeth owner would remove that last uncertainty by recommending a full Triple Crown loom, for the most density, weight and transparency. The advice comes from someone already committed to the approach, and it makes the experiment considerably less casual.
 
 A sensible sequence is to leave the loudspeakers alone at first and settle the shield setting with the new cable in place. Adjust position if the bass has thickened, then check the shield setting once more. Only after that is a verdict on the Double Crown worth having. Reach it with more than one recording, because the preference has been reported to change with the programme as well as the equipment.
 
@@ -91,9 +92,9 @@ The cable is heavy and rigid, and it arrives in a large package. Ask the dealer 
 
 Routing between components can be difficult, particularly with short lengths. A short run has less distance over which to make a turn, and a thick conductor in a multicell construction does not turn willingly. The rotating XLR plugs help at the socket. They do nothing to tighten the bend behind it.
 
-![Gold-plated hexagonal connector housings, blue insulated conductor and black braided sleeve, with the cable coiled at right.](../../assets/photos/fade-siltech-triple-crown-3.webp)
+![Both ends of the Siltech Triple Crown with gold hexagonal housings, a small label visible on one](../../assets/photos/melt-siltech-triple-crown-3.webp)
 
-*Gold-plated hexagonal connector housings, blue insulated conductor and black braided sleeve, with the cable coiled at right. Photo: artisanfidelity.com.*
+*The break-out housings are large and need somewhere to be. Photo: Norman Audio.*
 
 Weight also loads the connectors. One owner, concerned about the stress, placed a support halfway along the run. The idea costs next to nothing and is worth borrowing wherever the cable would otherwise hang between two rear panels. Measure the actual path, not the straight-line distance between sockets. Check the depth behind the rack, and allow for the break-out bodies, which are large and will need somewhere to be.
 

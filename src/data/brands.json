@@ -1007,61 +1007,85 @@
   "id": "rotel",
   "name": "Rotel",
   "origin": "Japan",
-  "dek": "Japanese family-owned maker of amplifiers and players.",
+  "dek": "A Japanese family firm since 1961, making sensible amplifiers and players with the money spent inside.",
   "tier": "high",
-  "creed": "First in Reveal: the Rotel RA-1592 MKII.",
-  "philosophy": "Reveal's first piece on this house looks at the Rotel RA-1592 MKII.",
-  "hallmarks": []
+  "creed": "Good sense, well powered.",
+  "philosophy": "Rotel has stayed in the same family since it was founded. It winds its own transformers and keeps its styling plain, and leaves the more ambitious work to its Michi line, from which parts and ideas come back down.",
+  "hallmarks": [
+   "Large toroidal transformers",
+   "Class AB power",
+   "The Michi line above"
+  ]
  },
  {
   "id": "fulton",
   "name": "Fulton",
   "origin": "Minnesota, USA",
-  "dek": "Robert Fulton's American maker of loudspeakers and cables.",
+  "dek": "Robert Fulton's Minneapolis company, which made small, simple loudspeakers and an early name in cables.",
   "tier": "high",
-  "creed": "First in Reveal: the Fulton FMI-80.",
-  "philosophy": "Reveal's first piece on this house looks at the Fulton FMI-80.",
-  "hallmarks": []
+  "creed": "Aliveness before extension.",
+  "philosophy": "Fulton Musical Industries put very little between the amplifier and the driver. The FMI-80 stood on its own as a small box and served as the midrange of the larger J-Modular system.",
+  "hallmarks": [
+   "Minimal crossovers",
+   "Voiced with valve amplifiers",
+   "Modular systems"
+  ]
  },
  {
   "id": "classic-audio",
   "name": "Classic Audio Loudspeakers",
   "origin": "Michigan, USA",
-  "dek": "American maker of horn loudspeakers after classic designs.",
+  "dek": "John Wolff's Michigan workshop, which rebuilds the great American horn speakers with modern drivers.",
   "tier": "high",
-  "creed": "First in Reveal: the Classic Audio Loudspeakers Hartsfield.",
-  "philosophy": "Reveal's first piece on this house looks at the Classic Audio Loudspeakers Hartsfield.",
-  "hallmarks": []
+  "creed": "Old outlines, new diaphragms.",
+  "philosophy": "Classic Audio Loudspeakers keeps the shapes of the 1950s and changes what is inside: beryllium diaphragms, added supertweeters and field-coil magnets for those who want them.",
+  "hallmarks": [
+   "Field-coil drivers",
+   "Beryllium compression drivers",
+   "JBL Hartsfield reproduction"
+  ]
  },
  {
   "id": "rel",
   "name": "REL Acoustics",
   "origin": "Wales, United Kingdom",
-  "dek": "British maker of subwoofers.",
+  "dek": "Welsh subwoofers designed to extend good loudspeakers and otherwise stay out of the way.",
   "tier": "high",
-  "creed": "First in Reveal: the REL Acoustics No. 25.",
-  "philosophy": "Reveal's first piece on this house looks at the REL Acoustics No. 25.",
-  "hallmarks": []
+  "creed": "Below the music, not on top of it.",
+  "philosophy": "Richard Lord founded REL because he could not find a subwoofer fit for music. Its high-level input takes the signal from the main amplifier's speaker terminals, so the bass follows the same electronics as everything else.",
+  "hallmarks": [
+   "High-level Speakon input",
+   "Stacked line arrays",
+   "Sealed and passive-radiator cabinets"
+  ]
  },
  {
   "id": "bg",
   "name": "Bohlender Graebener",
   "origin": "Nevada, USA",
-  "dek": "American maker of planar ribbon drivers and loudspeakers.",
+  "dek": "A Nevada maker of long planar ribbon drivers and the slim towers built around them.",
   "tier": "high",
-  "creed": "First in Reveal: the Bohlender Graebener Radia 520.",
-  "philosophy": "Reveal's first piece on this house looks at the Bohlender Graebener Radia 520.",
-  "hallmarks": []
+  "creed": "A line, not a point.",
+  "philosophy": "Bohlender Graebener, of Carson City, sold planar drivers to other makers and home builders and put them in its own Radia line, where a tall ribbon covers everything above the bass.",
+  "hallmarks": [
+   "Planar-magnetic line sources",
+   "Radia towers",
+   "Drivers for home builders"
+  ]
  },
  {
   "id": "perreaux",
   "name": "Perreaux",
   "origin": "New Zealand",
-  "dek": "New Zealand maker of amplifiers.",
+  "dek": "New Zealand amplifiers since 1974, powerful, MOSFET-based and built to be kept.",
   "tier": "high",
-  "creed": "First in Reveal: the Perreaux Éloquence 250i.",
-  "philosophy": "Reveal's first piece on this house looks at the Perreaux Éloquence 250i.",
-  "hallmarks": []
+  "creed": "Reserve first.",
+  "philosophy": "Peter Perreaux founded the company in 1974. Its amplifiers are known for generous power supplies and MOSFET output stages, now built in the south of the country.",
+  "hallmarks": [
+   "MOSFET output stages",
+   "Large toroidal supplies",
+   "Built in New Zealand"
+  ]
  },
  {
   "id": "horning",
@@ -1466,31 +1490,43 @@
   "id": "bassocontinuo",
   "name": "Bassocontinuo",
   "origin": "Italy",
-  "dek": "Italian maker of supports and room equipment.",
+  "dek": "Italian racks and supports that treat furniture and vibration control as one job.",
   "tier": "high",
-  "creed": "First in Reveal: the Bassocontinuo Accordeon XL4.",
-  "philosophy": "Reveal's first piece on this house looks at the Bassocontinuo Accordeon XL4.",
-  "hallmarks": []
+  "creed": "Furniture that keeps quiet.",
+  "philosophy": "Bassocontinuo builds racks around stainless-steel legs and shelves isolated one from another, then finishes them in wood, glass, leather or whatever the owner orders.",
+  "hallmarks": [
+   "Decoupled shelves",
+   "Made-to-measure finishes",
+   "Modular frames"
+  ]
  },
  {
   "id": "martinlogan",
   "name": "MartinLogan",
-  "origin": "United States",
-  "dek": "American loudspeaker maker.",
+  "origin": "Kansas, USA",
+  "dek": "Kansas electrostatic loudspeakers, known for the curved transparent panel.",
   "tier": "high",
-  "creed": "First in Reveal: the MartinLogan CLX Art.",
-  "philosophy": "Reveal's first piece on this house looks at the MartinLogan CLX Art.",
-  "hallmarks": []
+  "creed": "Film instead of cones.",
+  "philosophy": "MartinLogan bends the electrostatic panel so that treble spreads across the room. Most of its models add a cone woofer below; the CLX is the one that does without.",
+  "hallmarks": [
+   "Curved electrostatic panels",
+   "Hybrid woofer designs",
+   "Perforated steel stators"
+  ]
  },
  {
   "id": "hartley",
   "name": "Hartley",
   "origin": "United Kingdom and United States",
-  "dek": "Maker of full-range loudspeaker drivers.",
+  "dek": "Founded in London in the late 1920s by H.A. Hartley, later a small American maker of hand-built drivers.",
   "tier": "high",
-  "creed": "First in Reveal: the Hartley 215.",
-  "philosophy": "Reveal's first piece on this house looks at the Hartley 215.",
-  "hallmarks": []
+  "creed": "A loudspeaker should have no voice.",
+  "philosophy": "Hartley argued that resonance belongs to instruments and not to loudspeakers. The company moved to New York in the 1950s, where Harold Luth gave it polymer cones and magnetic suspension, and later to North Carolina.",
+  "hallmarks": [
+   "Full-range drivers",
+   "The Boffle enclosure",
+   "Polymer cones"
+  ]
  },
  {
   "id": "russell-k",

@@ -9,19 +9,20 @@ next: "cards"
 tier: "high"
 category: "rooms"
 product: "Bassocontinuo Accordeon XL4"
-dek: "Whatever a transformer is humming about on one floor is given an obstacle before it can reach the neighbours."
-summary: "Stainless steel is what one expects to find around a restaurant sink, running along the edge of a fishmonger's counter or holding up the canopy of a shop that sells expensive spectacles; glass belongs to windows, tabletops and the fronts of cabinets containing things one is not to touch; wood is for chopping boards, floors and the sort of drawer that sticks in August; and leather, patient and faintly self-satisfied, is for suitcases, saddles, desk blotters and the seats of cars driven by people who mention them, so that it takes a moment to accept that all four have been gathered in Italy, cut, fitted and in places wrapped, for the purpose of putting a hi-fi on top. What, exactly, is all this meant to keep still?"
+dek: "An Italian rack of steel, wood and leather, with a separate cushion under every shelf and strong views on finish."
+summary: "Steel, glass, wood and leather have been gathered in Italy, cut, fitted and in places wrapped, for the purpose of putting a hi-fi on top. What, exactly, is all this meant to keep still?"
 date: "2026-11-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€1,120 / two shelves"
+price: "€1,120 / two shelves, before options"
+priceUsd: 1200
 type: "Equipment Rack"
-pros: ["Each shelf stands on its own isolation", "Made to order in many finishes"]
-cons: ["Extras add up quickly", "Its effect depends on the floor beneath"]
+pros: ["Each shelf stands on its own isolation", "Made to order in many finishes", "Shelves can be added, and carry 90 to 110 kg each"]
+cons: ["Extras add up quickly", "Its effect depends on the floor beneath", "No published isolation figures"]
 pull: "This is the correct order of events and is followed less often than it should be."
-sources: [{"label": "Naim Audio Community: dagostino progression integrated vs gryphon diablo 333 vs naim 332 300 350", "url": "https://community.naimaudio.com/t/dagostino-progression-integrated-vs-gryphon-diablo-333-vs-naim-332-300-350/41112/325"}, {"label": "Hifisentralen (Norway): finn ms hifidagbok mk ii", "url": "https://www.hifisentralen.no/forumet/threads/finn-ms-hifidagbok-mk-ii.35379/page-23#post-3007725"}, {"label": "What's Best Forum: new to gryphon diablo 333", "url": "https://www.whatsbestforum.com/threads/new-to-gryphon-diablo-333.41381/#post-1079290"}, {"label": "Naim Audio Community: dagostino progression integrated vs gryphon diablo 333 vs naim 332 300 350", "url": "https://community.naimaudio.com/t/dagostino-progression-integrated-vs-gryphon-diablo-333-vs-naim-332-300-350/41112?page=16"}, {"label": "hifilink.fr: basso continuo accordeon xl4 2 1", "url": "https://www.hifilink.fr/boutique/divers-passif/meubles-hifi/basso-continuo-accordeon-xl4-2-1/"}, {"label": "TMR Audio: bassocontinuo accordeon xl4 2 1 mc edition 3 shelf rack mcintosh finish", "url": "https://tmraudio.com/products/bassocontinuo-accordeon-xl4-2-1-mc-edition-3-shelf-rack-mcintosh-finish"}]
-image: {"src": "../../assets/photos/fade-bassocontinuo-accordeon-xl4-1.webp", "alt": "Stainless posts, black frames, three wood-effect shelves and spiked feet: the Accordeon XL4 before anyone has given it something to do", "fit": "cover", "tone": "graphite", "credit": "soundline.co.nz"}
-thumb: {"src": "../../assets/photos/fade-bassocontinuo-accordeon-xl4-1.webp", "alt": "Stainless posts, black frames, three wood-effect shelves and spiked feet: the Accordeon XL4 before anyone has given it something to do", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Naim Audio Community: D'Agostino Progression, Gryphon Diablo 333 or Naim", "url": "https://community.naimaudio.com/t/dagostino-progression-integrated-vs-gryphon-diablo-333-vs-naim-332-300-350/41112/325"}, {"label": "Hifisentralen (Norway): an owner's hi-fi diary", "url": "https://www.hifisentralen.no/forumet/threads/finn-ms-hifidagbok-mk-ii.35379/page-23#post-3007725"}, {"label": "What's Best Forum: new to the Gryphon Diablo 333", "url": "https://www.whatsbestforum.com/threads/new-to-gryphon-diablo-333.41381/#post-1079290"}, {"label": "Hifilink (France): Accordeon XL4 2.1", "url": "https://www.hifilink.fr/boutique/divers-passif/meubles-hifi/basso-continuo-accordeon-xl4-2-1/"}, {"label": "TMR Audio: Accordeon XL4 2.1 MC Edition", "url": "https://tmraudio.com/products/bassocontinuo-accordeon-xl4-2-1-mc-edition-3-shelf-rack-mcintosh-finish"}]
+image: {"src": "../../assets/photos/fade-bassocontinuo-accordeon-xl4-1.webp", "alt": "A Bassocontinuo Accordeon XL4 with three central tiers and two low side shelves, holding silver components in a grey stone room", "fit": "cover", "tone": "graphite", "credit": "Bassocontinuo"}
+thumb: {"src": "../../assets/photos/fade-bassocontinuo-accordeon-xl4-1.webp", "alt": "A Bassocontinuo Accordeon XL4 with three central tiers and two low side shelves, holding silver components in a grey stone room", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -29,7 +30,7 @@ Stainless steel is what one expects to find around a restaurant sink, running al
 
 What, exactly, is all this meant to keep still?
 
-A box with some lights on it. Occasionally a box with valves.
+A box with some lights on it. Occasionally a box with valves. The charge for two shelves begins at about €1,120, and the likely payer is someone whose amplifier weighs more than their coffee table.
 
 ## The Upholstered Shelf
 
@@ -61,13 +62,13 @@ The stainless frame supplies the mass and rigidity on which all these soft parts
 
 A rack makes no sound of its own, or had better not. Whatever it contributes, it contributes by altering what reaches the electronics, and some electronics are more easily upset than others. The elements inside a valve are held in position by small supports, and if they are shaken the movement can appear in the signal as a faint ring or a thickening around notes that ought to have stopped. A turntable is more exposed still, since a cartridge exists to turn movement into voltage and has no means of asking where the movement came from. A streamer on a concrete slab leads a quieter life.
 
-So a prospective owner knows where to listen. Try a plucked double bass at a realistic level, and attend to the end of the note rather than the start: does it finish when the player's hand comes down, or does the room's boom find its way back through the shelf and carry on without him? Try a piano chord left to fade, and notice whether its pitch and colour hold steady as it thins. Then move the same component to the sideboard and repeat. If nothing changes, the floor was innocent, and the case for the rack rests on storage and good looks.
+So a prospective owner knows where to listen. Try a plucked double bass at a realistic level, and attend to the end of the note rather than the start: does it finish when the player's hand comes down, or does the room's boom find its way back through the shelf and carry on alone? Try a piano chord left to fade, and notice whether its pitch and colour hold steady as it thins. Then move the same component to the sideboard and repeat. If nothing changes, the floor was innocent, and the case for the rack rests on storage and good looks.
 
-One owner on the Norwegian forum Hifisentralen has given the XL4 plenty to look after. His system combines it with Marten Django L loudspeakers, a McIntosh MC275 power amplifier and an Ayon valve CD player and preamplifier, alongside a Montana drawer unit and a Draken CD cabinet. It contains two of the things one would most wish to shelter: glowing glass and a spinning disc.
+One owner on the Norwegian forum Hifisentralen has given the XL4 plenty to look after. The system combines it with Marten Django L loudspeakers, a McIntosh MC275 power amplifier and an Ayon valve CD player and preamplifier, alongside a Montana drawer unit and a Draken CD cabinet. It contains two of the things one would most wish to shelter: glowing glass and a spinning disc.
 
-![Three tiers in the centre, two corner shelves and silver components in residence: modularity, having been given an inch](../../assets/photos/fade-bassocontinuo-accordeon-xl4-2.webp)
+![Three-tier Accordeon XL4 rack with black frames, wood-effect shelves, stainless posts and spiked feet](../../assets/photos/melt-bassocontinuo-accordeon-xl4-2.webp)
 
-*Three tiers in the centre, two corner shelves and silver components in residence: modularity, having been given an inch. Photo: bassocontinuo.biz.*
+*Black frames, wood-effect shelves and spiked feet: the rack before anyone has given it something to do. Photo: Soundline.*
 
 ## Ten Years of Second Thoughts
 
@@ -87,15 +88,15 @@ The XL4 may be had with two, three, four or five shelves. Each offers a usable a
 
 A vinyl shelf is among the options, as are carbon cable organisers at €175 for two, €315 for four and €455 for six. An indicative price for a two-shelf rack in Nighthawk with 95 mm spacing is €1,120. Add counter-spikes and a pair of organisers and one arrives at €1,375, still with only two shelves and nothing on them. One forum member considering the MC Edition observed that it was not cheap, but liked that it was Italian, a form of accountancy with a long and honourable history.
 
-The modular idea is most persuasive where life is changing. One owner consolidated five Naim boxes into three units on the rack, a reminder that systems occasionally shrink, and that a simple three-shelf arrangement can then look like a decision rather than a shortfall. On the Naim forum, a three-shelf XL4 holds a USB reclocker on top, with a Rockna WaveLight server and streamer intended to join it, and its owner is pleased with both the looks and the sound. He is entitled to be. It is his floor.
+The modular idea is most persuasive where life is changing. One owner consolidated five Naim boxes into three units on the rack, a reminder that systems occasionally shrink, and that a simple three-shelf arrangement can then look like a decision rather than a shortfall. On the Naim forum, a three-shelf XL4 holds a USB reclocker on top, with a Rockna WaveLight server and streamer intended to join it, and its owner is pleased with both the looks and the sound. That is an owner's right. It is an owner's floor.
 
-Systems also grow. One enthusiast noted that adding an Aqua LinQ streamer would require another shelf, and later reported that his rack was full, which is what racks become. Elsewhere, a disciplined four-piece system was under contemplation, consisting of Aqua LinQ, Aqua Formula, Accuphase T-1000 and Diablo 333, and the question arose of whether the lot might go into a television stand. The owner of an XL4 replied that his rack should take four devices, provided the height of the Gryphon was checked. The television stand's views were not recorded.
+Systems also grow. One enthusiast noted that adding an Aqua LinQ streamer would require another shelf, and later reported that the rack was full, which is what racks become. Elsewhere, a disciplined four-piece system was under contemplation, consisting of Aqua LinQ, Aqua Formula, Accuphase T-1000 and Diablo 333, and the question arose of whether the lot might go into a television stand. The owner of an XL4 replied that the rack should take four devices, provided the height of the Gryphon was checked. The television stand's views were not recorded.
 
 The lesson is to count boxes, including the one you insist you will not buy, then measure the tallest, weigh the heaviest and allow for ventilation and the backs of cables. Modularity means that a miscalculation can be corrected with another shelf. It does not mean the correction will be free, or that the ceiling of a particular cupboard will move to accommodate it.
 
-![Curved black shelves on brushed silver posts and spikes, dressed for an evening when nobody wishes to discuss the furniture](../../assets/photos/fade-bassocontinuo-accordeon-xl4-3.webp)
+![Accordeon XL4 rack with three curved black shelves on brushed silver posts](../../assets/photos/melt-bassocontinuo-accordeon-xl4-3.webp)
 
-*Curved black shelves on brushed silver posts and spikes, dressed for an evening when nobody wishes to discuss the furniture. Photo: soundline.co.nz.*
+*Curved black shelves on brushed silver posts, dressed for an evening when nobody wishes to discuss the furniture. Photo: Soundline.*
 
 There is something agreeably perverse about so much effort spent on an object whose best performance would consist of nothing happening. The steel stands, the washers yield, the resonators attend to their small private business, and if all goes well the only thing in the room that moves is the music. Success, for a rack, is having nothing to report.
 
