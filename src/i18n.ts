@@ -39,7 +39,7 @@ export const VI: Record<string, string> = {
   'We gather': 'Chúng tôi thu thập', 'Respected journals for measurements and context; owner forums across continents for life with the component, months after the honeymoon.': 'Các tạp chí uy tín cho số đo và bối cảnh; diễn đàn chủ nhân khắp các châu lục cho cuộc sống cùng thiết bị, nhiều tháng sau tuần trăng mật.',
   'We weigh': 'Chúng tôi cân nhắc', 'Every opinion is read, sorted and weighed. Where listeners agree we say so plainly; where they part ways we show you why.': 'Mọi ý kiến đều được đọc, phân loại và cân nhắc. Nơi người nghe đồng ý, chúng tôi nói thẳng; nơi họ chia đôi, chúng tôi cho bạn thấy vì sao.',
   'We edit': 'Chúng tôi biên tập', 'A panel led by veteran audiophiles approves each piece. Quotes stay short and sources are always linked.': 'Một ban biên tập do các audiophile lâu năm dẫn dắt duyệt từng bài. Trích dẫn luôn ngắn và nguồn luôn được dẫn link.',
-  'The threshold': 'Ngưỡng cửa', 'We only cover components at or above these prices.': 'Chúng tôi chỉ viết về thiết bị từ mức giá này trở lên.',
+  'The threshold': 'Ngưỡng cửa',
   'The morning listen': 'Bài nghe buổi sáng', 'One beautiful email, each morning': 'Một email đẹp, mỗi sáng', 'The day’s pieces, before your first coffee. No noise, ever.': 'Các bài trong ngày, trước ly cà phê đầu tiên. Không bao giờ ồn ào.', 'Email address': 'Địa chỉ email',
   'Thank you. Your first morning listen arrives tomorrow. (Preview: the mailing service is not connected yet.)': 'Cảm ơn bạn. Bài nghe buổi sáng đầu tiên sẽ đến vào ngày mai. (Bản xem trước: dịch vụ email chưa được kết nối.)', 'Please enter a valid email address.': 'Vui lòng nhập địa chỉ email hợp lệ.',
   // article

@@ -30,7 +30,8 @@ const rest = pool.filter((e) => e.id !== lead.id);
 const seconds = rest.slice(0, 2);
 const brief = rest.slice(2, 8);
 const picks = all.filter((e) => e.data.kind === 'review').sort((a, b) => (b.data.score ?? 0) - (a.data.score ?? 0));
-const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'], ['Digital', 30, '$3,000'], ['Analogue', 30, '$3,000']];
+// Where coverage of NEW components begins: name, where the band opens on the bar (%), reference price.
+const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['Amplification', 25, '$5,000'], ['Digital', 15, '$3,000'], ['Analogue', 15, '$3,000']];
 ---
 <Base title="Reveal" masthead description="Reveal distils the world's finest audio reviews and the long experience of owners into one impartial, beautifully written verdict on high-end and ultra high-end hi-fi."
   jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Reveal', url: Astro.site?.href, potentialAction: { '@type': 'SearchAction', target: new URL('/search/', Astro.site).href + '?q={q}', 'query-input': 'required name=q' } }}>
@@ -71,7 +72,7 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
   <section class="band month">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{LANG === 'vi' ? `${tr('The theme of')} ${monthName}` : `The theme of ${monthName}`}</span><h2>{LANG === 'vi' ? month.vi_title : month.title}</h2><p>{LANG === 'vi' ? month.vi_dek : month.dek} {tr('Each month, Reveal follows a family of houses and the beliefs that shape their sound.')}</p></div>{mPiece && <a class="more" href={url(mPiece)}>{tr('Read the essay')}</a>}</div>
-      <div class="creeds">{mHouses.map((b) => <a href={`/brands/${b!.id}/`}><small>{b!.data.origin}</small><b>{b!.data.name}</b><i>“{b!.data.creed}”</i><span>{b!.data.hallmarks.join(' · ')}</span></a>)}</div>
+      <div class="creeds">{mHouses.map((b) => <a href={`/brands/${b!.id}/`}><small>{b!.data.origin}</small><b>{b!.data.name}</b><i>{b!.data.creed}</i><span>{b!.data.hallmarks.join(' · ')}</span></a>)}</div>
     </div>
   </section>
 
@@ -105,10 +106,12 @@ const floors = [['Loudspeakers', 100, '$10,000'], ['Amplification', 50, '$5,000'
         <div><h3>{tr('We edit')}</h3><p>{tr('A panel led by veteran audiophiles approves each piece. Quotes stay short and sources are always linked.')}</p></div>
       </div>
       <div class="floors">
-        <h3 style="margin-bottom:6px">{tr('The threshold')}</h3>
-        <p class="meta" style="margin:0 0 10px">{tr('We only cover components at or above these prices.')}</p>
-        {floors.map(([n, w, v]) => <div class="r"><span>{tr(n as string)}</span><span class="t"><i data-w={w}></i></span><span class="v">{v}</span></div>)}
-        
+        <h3>{tr('The threshold')}</h3>
+        <p class="lead-in">{tr('A compass for what is new, never a verdict on what came before.')}</p>
+        <p>{tr('When a component is new to the world, our attention settles on the bands below: from these reference prices upward, where makers are free to pursue an idea to its end.')}</p>
+        <p>{tr('The older pieces in these pages keep a different clock. Many left the factory decades ago at prices that look modest today, and their quality has never needed a large number to prove it. We write about them because they still have something to say.')}</p>
+        <div class="rows">{floors.map(([n, from, v]) => <div class="r"><span>{tr(n)}</span><span class="t" aria-hidden="true"><i style={`margin-left:${from}%`} data-w={100 - from}></i></span><span class="v"><small>{tr('from')}</small> {v}</span></div>)}</div>
+        <p class="meta">{tr('Where our coverage of new components concentrates. Reference prices in US dollars, loudspeakers per pair; a guide for the editors, with room for exceptions.')}</p>
       </div>
     </div>
   </section>

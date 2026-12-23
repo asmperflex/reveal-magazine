@@ -29,7 +29,7 @@ const d = e.data, c = CATS[d.category as keyof typeof CATS], n = r.more[0];
   </div></section>)}
 {n && r.next === 'house' && brand && (
   <section class="band stone"><div class="wrap on-house">
-    <div><span class="kick">{tr('The house')} · {brand.data.origin}</span><p class="cr">“{brand.data.creed}”</p><p>{brand.data.philosophy}</p><a class="more" href={`/brands/${brand.id}/`}>{tr('Everything on')} {brand.data.name}</a></div>
+    <div><span class="kick">{tr('The house')} · {brand.data.origin}</span><p class="cr">{brand.data.creed}</p><p>{brand.data.philosophy}</p><a class="more" href={`/brands/${brand.id}/`}>{tr('Everything on')} {brand.data.name}</a></div>
     <ul>{r.kin.map((x: any) => <li><a href={url(x)}><Stage img={pic(x.data)} tone={x.data.stage} sizes="140px" widths={[180, 360]} {...plate(x.data)} /><span><small>{KIND[x.data.kind as keyof typeof KIND]}</small><b>{x.data.title}</b></span></a></li>)}</ul>
   </div></section>)}
 {n && r.next === 'cards' && (
