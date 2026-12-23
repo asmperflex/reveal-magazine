@@ -44,7 +44,7 @@ The stated aim is to confine and dissipate cabinet vibration in the service of t
 
 The maker also promises spare parts for 15 years after the model is discontinued, alongside a five-year warranty. For an object of this mass and price, that is part of the design. Nobody wants to replace a 100 kg cabinet because one motor has failed.
 
-![The whole Academy Serendipity seen from above: ribbed walnut flanks and a black baffle with the drivers in descending size](../../assets/photos/cut-chario-academy-serendipity-whole.webp)
+![The whole Academy Serendipity seen from above: ribbed walnut flanks and a black baffle with the drivers in descending size](../../assets/photos/melt-chario-academy-serendipity-whole.webp)
 
 *Vertical strips follow the curve of the wooden flank, framing a black baffle in which three drivers are visible. Photo: almaaudio.com.*
 
@@ -77,10 +77,6 @@ The official low-frequency limit is 23 Hz at 3 dB down, a figure the maker refer
 Sensitivity is quoted as 93 dB for 2.83 V, normalised to one metre. The conditions matter. The test uses decorrelated left and right pink noise in a room compliant with IEC 268-13 or ITU-R BS 1116-1, so the result cannot be set directly beside an anechoic figure for another loudspeaker. Note also that 2.83 V into 4 Ω is two watts, not one. The rated impedance is 4 Ω and the minimum 3.0 Ω, with a phase argument of ±36 degrees. This is a load that asks for current.
 
 The documentation asks for power too. With the amplifier on the lower terminals and the upper pair linked to the middle by the supplied short cable, it recommends an average of 400 W into 4 Ω. With the amplifier on the lower and middle terminals and the upper pair left free, the figure is 200 W. Separate terminals also permit bi-wiring and bi-amping. Anyone planning an installation should settle which scheme is in use before choosing an amplifier. Yet the same documentation names valve amplification as a suitable match, and at least one owner has taken it at its word.
-
-![The Serendipity in a light wood finish, its curved sides flanking a black baffle with woofer, midrange and tweeter in view](../../assets/photos/fade-chario-academy-serendipity-3.webp)
-
-*The Serendipity in a light wood finish, its curved sides flanking a black baffle with woofer, midrange and tweeter in view. Photo: audioconnection.com.au.*
 
 ## The Room It Asks For
 

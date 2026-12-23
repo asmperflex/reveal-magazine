@@ -20,9 +20,9 @@ type: "Mono Tube Amplifier"
 pros: ["Natural body and presence in the midrange", "Plays loudly with efficient speakers", "Can take a DAC or CD player directly, with no preamplifier"]
 cons: ["Transformer hum in early units", "The 300B must be gripped by its glass", "Mains voltage cannot be converted by the user"]
 pull: "With 95 dB speakers, one reviewer rarely took the volume control past ten o'clock."
-sources: [{"label": "Dagogo: DA08SE review (August 2006)", "url": "https://www.dagogo.com/dignity-audio-da08se-300b-monoblocks-amplifier-review/"}, {"label": "Stereo Times: DA08SE review (May 2006)", "url": "https://stereotimes.com/post/dignity-audio-da08se-300b-mono-tube-amplifiers/#respond"}, {"label": "High Fidelity Review: DA08SE review (February 2008)", "url": "https://www.highfidelityreview.com/dignity-audio-da08se.html"}, {"label": "Review33 (Hong Kong): 300B discussion", "url": "https://www.review33.com/avforum/forum_message.php?topic=99121218172143&page=&item=&post=40&sortby="}]
-image: {"src": "../../assets/photos/fade-dignity-audio-da08se-1.webp", "alt": "Decorative illustration, not a photograph of the DA08SE. The question it keeps company with is one of proportion: how much should go to what is heard, and how much to what is touched?", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-dignity-audio-da08se-1.webp", "alt": "Decorative illustration, not a photograph of the DA08SE. The question it keeps company with is one of proportion: how much should go to what is heard, and how much to what is touched?", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Dagogo: DA08SE review (August 2006)", "url": "https://www.dagogo.com/dignity-audio-da08se-300b-monoblocks-amplifier-review/"}, {"label": "Stereo Times: DA08SE review (May 2006)", "url": "https://stereotimes.com/post/dignity-audio-da08se-300b-mono-tube-amplifiers/"}, {"label": "High Fidelity Review: DA08SE review (February 2008)", "url": "https://www.highfidelityreview.com/dignity-audio-da08se.html"}, {"label": "Review33 (Hong Kong): 300B discussion", "url": "https://www.review33.com/avforum/forum_message.php?topic=99121218172143&page=&item=&post=40&sortby="}]
+image: {"src": "../../assets/photos/cut-dignity-audio-da08se-open.webp", "alt": "The Dignity Audio DA08SE with its cover off: a narrow chassis with a silver front, one 300B, one small driver valve and the transformers behind them", "fit": "contain", "tone": "studio", "credit": "High Fidelity Review"}
+thumb: {"src": "../../assets/photos/cut-dignity-audio-da08se-open.webp", "alt": "The Dignity Audio DA08SE with its cover off: a narrow chassis with a silver front, one 300B, one small driver valve and the transformers behind them", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -43,6 +43,10 @@ The power transformer and filter choke use Z11 silicon steel laminates, a sensib
 One may disagree with such an allocation. It is difficult to call it careless.
 
 <!-- cut -->
+
+![Two narrow Dignity Audio DA08SE amplifiers with brushed fronts, one covered and one open to show its 300B](../../assets/photos/fade-dignity-audio-da08se-pair.webp)
+
+*One chassis for each channel: the left one covered, the right one open to show the 300B and its driver. Photo: High Fidelity Review.*
 
 ## What the Hand Finds
 

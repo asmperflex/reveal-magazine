@@ -70,7 +70,7 @@ What joined the computer to the outside world was glass. The decoder accepts AT&
 
 For anyone buying today, the lesson is practical. Confirm that the interface and its supply are in the carton, or that the transport has the matching glass output. One seller has put the warning in as many words: only the AT&T input is there.
 
-That same seller offers the decoder with a WT2000s transport, a DigiLink 40 and a slimline PSM201C supply, which shows how a chain could be assembled within the family. Another owner reports that his or her unit has been brought up to the final version of its operating software. It is a detail worth asking after, since in a machine defined by its program, the revision is part of the circuit.
+That same seller offers the decoder with a WT2000s transport, a DigiLink 40 and a slimline PSM201C supply, which shows how a chain could be assembled within the family. Another owner reports that his or her unit has been brought up to the final version of its operating software. It is a detail worth asking after, since in a machine defined by its software, the revision is part of the circuit.
 
 The choice of source has one firm boundary. The 2000 accepts sampling rates of 32, 44.1 and 48 kHz, which suits it to classic CD systems and shuts out high-resolution files at higher rates. A streamer might serve if it can be set to deliver a permitted rate through a suitable interface, but that should be established before money changes hands.
 

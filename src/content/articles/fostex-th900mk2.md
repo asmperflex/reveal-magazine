@@ -62,10 +62,6 @@ Loud is only part of the job. A low-impedance load leans on current more than vo
 
 The exterior, then, is composed. The interior wants current and a kick drum.
 
-![The brown TH900mk2 seen from the side, with gold lettering on the cup](../../assets/photos/cut-fostex-th900mk2-brown-side.webp)
-
-*The same brown edition from the side. Nothing here announces what the driver behind it likes to do. Photo: Fostex.*
-
 ## A Voice Owners Keep Re-voicing
 
 The tuning is widely heard as a V: generous bass, a forward treble and a midrange that sits somewhat back between them. Much of that is intent. Fostex was after deep, controlled bass, a straightforward middle and a particularly present top. The first and last of those announce themselves readily. The middle is less settled: some owners find it recessed or laid back, others find it detailed, and the amplifier may account for part of the gap.

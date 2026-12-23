@@ -74,10 +74,6 @@ The company it has kept is correspondingly varied. *Fidelity* used a Lavardin II
 
 *The first version's panel, with its four controls. Photo: Positive Feedback.*
 
-![The original Borg rear panel in black: four knobs marked Damping, Mid, Presence and High above two pairs of terminals](../../assets/photos/fade-finkteam-borg-controls.webp)
-
-*The first version's panel, with its four controls. Photo: Positive Feedback.*
-
 For such pairings the original rear panel offers a Damping control with three positions: the first for transistor amplifiers with firm damping, the second for vintage or low-damping designs and for rooms already heavy in the bass, the third for valve amplifiers alone. Three further controls work in small steps. Mid shelves the region from 300 to 2000 Hz by about half a decibel either way. Presence acts on a narrow band around 2.5 kHz. High adjusts the tweeter by about 0.2 dB from 1 to 10 kHz. These are increments for an owner who has already placed the speakers well and wishes to settle a last doubt about the brightness of violins or the forwardness of a voice. Some users found the array overwhelming.
 
 ![The rear panel of a later version of the Borg: two toggle switches and gold terminals set in brushed black aluminium](../../assets/photos/cut-finkteam-borg-panel.webp)
