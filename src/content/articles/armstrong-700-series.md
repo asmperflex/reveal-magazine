@@ -1,5 +1,5 @@
 ---
-title: "Armstrong Sold Two Hundred, and One of Its Designers Is Surprised Any Still Work"
+title: "Fewer Than Fifty Pairs: The Last Armstrong"
 seoTitle: "Armstrong 700 Series review: owners' reports"
 brand: "armstrong"
 kind: "review"
@@ -9,89 +9,83 @@ next: "cards"
 tier: "high"
 category: "amplification"
 product: "Armstrong 700 Series"
-dek: "A clever British amplifier of which two hundred were sold, and few were expected to last."
-summary: "Told that an Armstrong 700 Series was still in working order, one of the people who designed it is said to have reacted with surprise. It is an awkward thing for a designer to be surprised by."
+dek: "A 200-watt British power amplifier and its preamplifier, finished just as the firm that made them ran out of factory and money."
+summary: "The Armstrong 730 and 732 were meant to carry an old London maker up-market. Previewed in 1981 at a probable £870 the pair, they were built in tens, not hundreds, before the company stopped."
 date: "2026-04-29"
 updated: "2026-12-23"
-readMinutes: 8
-type: "Integrated Amplifier"
-pros: ["Fast, wide-bandwidth design", "Sister models can sound superb once repaired"]
-cons: ["Ran hot and could fail", "Awkward with difficult loudspeakers"]
-pull: "Armstrong was asking to be judged on a circuit, and circuits are difficult to judge across a shop counter."
-sources: [{"label": "diyAudio: 90 90 volt rails", "url": "https://www.diyaudio.com/community/threads/90-90-volt-rails.139920/page-2"}, {"label": "archive.org: manualsbase id 616547", "url": "https://archive.org/stream/manualsbase-id-616547/616547_djvu.txt"}, {"label": "armstrongkorea.com", "url": "https://www.armstrongkorea.com/sites/default/files/resources/documents/527-H.pdf"}]
-image: {"src": "../../assets/photos/fade-armstrong-700-series-1.webp", "alt": "The case opened: a green circuit board with red capacitors, a row of power transistors on their heatsink and, at right, the orange toroidal transformer.", "fit": "cover", "tone": "graphite", "credit": "ukhhsoc.torrens.org"}
-thumb: {"src": "../../assets/photos/fade-armstrong-700-series-1.webp", "alt": "The case opened: a green circuit board with red capacitors, a row of power transistors on their heatsink and, at right, the orange toroidal transformer.", "fit": "cover", "tone": "graphite"}
+readMinutes: 6
+price: "£870 / the pair, UK, 1981 (730 £295, 732 £575)"
+priceUsd: 1750
+type: "Preamplifier and Power Amplifier"
+pros: ["Great reserves of clean power", "Open to inspection: its designer has published how it works"]
+cons: ["Fewer than fifty pairs were made", "Two reviewers were not won over by the sound"]
+pull: "The loudspeaker was to get whatever it asked for, and a fuse was to settle the argument if it asked too much."
+sources: [{"label": "Jim Lesurf: Armstrong 700 range", "url": "https://audiomisc.co.uk/Armstrong/700/700page1.html"}, {"label": "Jim Lesurf: the 1982 reviews", "url": "https://audiomisc.co.uk/Armstrong/reviews/finale/1982.html"}, {"label": "Jim Lesurf: the factory closes, 1979–81", "url": "https://audiomisc.co.uk/Armstrong/reviews/FactoryCloses/1979-81.html"}, {"label": "diyAudio: 90 90 volt rails", "url": "https://www.diyaudio.com/community/threads/90-90-volt-rails.139920/page-2"}]
+image: {"src": "../../assets/photos/cut-armstrong-700-series-1.webp", "alt": "The Armstrong 730 preamplifier standing on the 732 power amplifier, both with brown metal fronts", "fit": "contain", "tone": "studio", "credit": "audiomisc.co.uk"}
+thumb: {"src": "../../assets/photos/cut-armstrong-700-series-1.webp", "alt": "The Armstrong 730 preamplifier standing on the 732 power amplifier, both with brown metal fronts", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-Told that an Armstrong 700 Series was still in working order, one of the people who designed it is said to have reacted with surprise.
+In February 1981, at the Audio 81 show, a London firm better known for sensible receivers put two unfamiliar boxes on display. One was a preamplifier, the 730. The other, the 732, was a power amplifier rated at 200 watts a channel. Production was due that summer. The probable prices, with VAT, were £295 and £575.
 
-It is an awkward thing for a designer to be surprised by. Only about 200 were sold, according to the enthusiasts who have pieced the story together, and what is known of the amplifier now lives largely in a forum discussion: a schematic read closely by people who understand such things, a few recollections, and the efforts of one member who contacted Mike Solomon, one of the original designers, for the circuit diagrams and printed-circuit board designs. That an owner of a British amplifier should have to go looking for its author says a good deal about how completely the product, and the business behind it, slipped from view.
+Buyers would have to be quick, though nobody at the show could have told them so. By the account of the people who made them, fewer than fifty pairs were ever built, perhaps about forty. Then the company that had designed them stopped.
 
-## A Budget Name at Quad Prices
+## The Receiver Maker Moves House
 
-Armstrong's name had been attached to budget hi-fi. The 700 Series, a solid-state integrated amplifier from the 1970s or 1980s, was described as the firm's break from that trade and its entry into precision equipment at a high price.
+Armstrong had been making radios and amplifiers for about half a century. Its reputation rested on tuner-amplifiers for ordinary homes, honestly built and fairly priced, and in the middle of the 1970s that became a hard way to live. Japanese makers were taking a growing share of the British market, and they could offer more for the money than a small London factory ever would.
 
-The ambition is easy to understand. A manufacturer of affordable goods tends to live on volume and thin margins, while the prestige, along with the more comfortable profit, sits further up the dealer's shelf. But a company that may decide what it wishes to charge cannot decide what its name is worth to the person paying.
+The answer was to stop competing on those terms. The receivers would go. In their place would come separate components for people with difficult loudspeakers and firm opinions, priced accordingly. The aim was accuracy at high power into awkward loads, a plain engineering goal and a rather bold commercial one, because the name on the front had always promised something else.
 
-That person had alternatives. For similar money he could have Quad or Linn, and by all accounts he preferred them. Armstrong was asking to be judged on a circuit, and circuits are difficult to judge across a shop counter. The badge is rather easier.
+It took more than five years. A prototype 732 was already being tried in a director's house in the late 1970s, while the preamplifier was still unfinished. Time of that sort is expensive for a small firm. The 700 range was, in effect, a bet that the company could last until it was ready.
 
-As forum members tell it, some 200 units found owners and the company went bust, its customers unwilling to pay that much for an Armstrong. It is a tidy explanation, perhaps tidier than the death of any firm usually is. Still, it is the one that has come down to us, and it leaves a better question behind. What was Armstrong offering for the money?
+## Two Boxes, One Argument
 
-The answer lies largely in what the designers chose to leave out.
+Some later accounts call the 700 Series an integrated amplifier. It was not. It was a pair, and the division of work is the first thing to understand about it.
 
-## What the Schematic Leaves Out
+The 730 is the quiet half. It offers a phono stage and two tape loops, and its volume control is a stepped attenuator built from laser-trimmed resistors, held within a quarter of a decibel. That figure matters more than it looks. Ordinary volume potentiometers drift apart between channels at low settings, and a singer who should stand in the middle edges towards one loudspeaker as the evening grows late. A stepped control keeps her where she was.
 
-Those who have studied the circuit describe a transformerless design with bipolar output transistors. "Transformerless" is best understood as referring to the signal path, since a large toroidal transformer is plainly visible inside the case, presumably serving the mains supply.
+![The 730 preamplifier with its lid off: circuit boards, screened transformer and the long blue ribbon cables that run to the selector switches](../../assets/photos/fade-armstrong-700-series-3.webp)
 
-At the front is a push-pull long-tailed pair. The long-tailed pair is the familiar differential input stage, which compares the incoming signal with a sample of the output returned as negative feedback. The push-pull arrangement uses complementary halves, so that the voltage amplifier stage behind it can be driven from both sides. That second stage develops the large signal swing the output transistors require, and one schematic reader likened it to the topology associated with Tom Holman. The comparison was qualified: Holman's arrangement, it was said, with a long-tailed front end added and the cascode missing.
+*The 730 preamplifier with its lid off: circuit boards, screened transformer and the long blue ribbon cables that run to the selector switches. Photo: audiomisc.co.uk.*
 
-A cascode places a second transistor above the amplifying device, holding the voltage across the latter more nearly constant and so reducing the influence of its internal capacitance. It is a common refinement where rails are high and bandwidth matters. The Apt-1 amplifier, raised separately in the same discussion, was described as having one, together with a Baker clamp, a diode arrangement that keeps a transistor out of deep saturation so that it recovers promptly after being driven to its limit. Armstrong, on this reading, took the plainer course.
-
-The more striking omission concerns compensation. Every feedback amplifier accumulates phase shift as frequency rises. If enough gain remains when the phase has turned far enough, negative feedback becomes positive and the circuit oscillates. The usual remedy is a small capacitor, or several, placed to reduce the gain in a controlled fashion before that point is reached. The Armstrong schematic is reported to show none, and no separate bandwidth limiting either. Stability appears to rest on a single resistor-capacitor network across the input pair.
+The 732 is the loud half. The rating is 200 watts continuous into 8 ohms, both channels driven, from 20 Hz to 20 kHz. The maker's own bench gave about 240 watts at 1 kHz and roughly 300 watts into 4 ohms. When *Popular Hi-Fi* measured one in 1982, it found 260 watts into 8 ohms and 380 into 4. Very few British amplifiers of the period could follow it there.
 
 <!-- cut -->
 
-That network deserves some respect. Placed there, a series resistor and capacitor can reduce the stage's effective gain at high frequencies, which is itself a form of compensation, applied at the input and not around the voltage stage. The attraction is that the voltage stage is spared the work of charging a capacitor whenever the signal moves quickly. Forum members accordingly describe a design with higher open-loop gain, wider bandwidth and faster operation than convention would have produced. Read "faster" as a statement of intent, drawn from a diagram.
+## What the Designers Left Out
 
-The cost is margin. An amplifier stabilised so sparingly depends more heavily on its layout, on the particular transistors fitted and on whatever is connected to its terminals. A replacement device with different characteristics, or a loudspeaker cable of unusual capacitance, is the sort of thing that conventional compensation is there to forgive. The schematic's readers saw the danger, and raised the prospect of oscillation and instability.
+Jim Lesurf, who worked on the design, has since published a long explanation of it, circuit by circuit. This is an unusual gift. Most amplifiers of 1981 took their reasoning with them.
 
-Protection was the next thing to go. A VI limiter watches the voltage across the output transistors and the current through them, and steals drive when the combination strays toward what the devices cannot survive. Poorly judged, such a circuit can intervene during ordinary music into an awkward loudspeaker, and do so audibly. Armstrong's position, as one forum member relayed it, was that protection circuits harmed the sound. The 700 Series was therefore built without them.
+Each channel uses four output devices. The input is handled by a pair of long-tailed stages, the first of them fed from its own 15-volt rails, set by Zener diodes and well away from the high voltages further on. Two 12,000 µF reservoirs feed the output. A stabilised supply was tried during development and dropped.
 
-It is a coherent philosophy. Anything whose job was to restrain the amplifier was regarded with suspicion and, as far as possible, removed. The arrangement asks a good deal of the owner, who becomes, in effect, the protection circuit.
+The most telling decision concerns protection. The usual practice was to fit a circuit that watches the voltage across the output transistors and the current through them, and cuts the drive when the combination looks dangerous. Such limiters can be fooled by a reactive loudspeaker into acting in the middle of ordinary music, and when they act, one hears it. Armstrong fitted none. The output stage was designed for peaks of about 30 amperes, and the job of stopping a disaster went to 5-ampere fuses in the supply, a thermal cut-out at 60°C and a monitor board with a relay.
 
-## Ninety Volts Either Side
+The loudspeaker was to get whatever it asked for, and a fuse was to settle the argument if it asked too much.
 
-The supply rails are reported at approximately plus and minus 90 volts, and the output is remembered as around 200 watts. The load at which that rating applied is not stated, and anyone with 4-ohm loudspeakers should treat the omission as a warning.
+![The 732 from above: the toroidal transformer in the middle, four output transistors on each side and the two large reservoirs at the back](../../assets/photos/fade-armstrong-700-series-2.webp)
 
-Some arithmetic shows why. A sine wave delivering 200 watts into 8 ohms requires about 40 volts rms, or 57 volts at the peak, and a peak current of about 7 amperes. Offer the same voltage to a 4-ohm load and the current doubles to some 14 amperes. The schematic readers count two pairs of output transistors, which leaves two devices to share that current on each half of the waveform.
+*The 732 from above: the toroidal transformer in the middle, four output transistors on each side and the two large reservoirs at the back. Photo: audiomisc.co.uk.*
 
-Heat is the sterner matter. Assume that the output stage runs from those 90-volt rails, that they hold firm, and that the stage works in conventional class B or something close to it. The theoretical worst-case dissipation into a resistive 8-ohm load is then a little over 200 watts, spread among four transistors. Into 4 ohms it is roughly 400 watts.
+It is a coherent position, and it asks something of the owner. A blown fuse is cheap and silent. It is also inconvenient, and it does not explain itself.
 
-A real supply sags, and real music is not a continuous test tone; both offer some relief. A real loudspeaker takes some of it back. Being reactive, it can ask a transistor to pass heavy current while a large voltage stands across it, which is the condition bipolar devices like least, and the one a VI limiter exists to police.
+## Two Reviewers, Mildly Unmoved
 
-![Seen from above: the finned heatsink, the gold-tone output bracket with its Hitachi-marked devices, red and yellow capacitors, the toroidal transformer below, and a wiring loom in red, brown, grey and blue.](../../assets/photos/fade-armstrong-700-series-2.webp)
+The reviews came in 1982, and they were not what the project needed.
 
-*Seen from above: the finned heatsink, the gold-tone output bracket with its Hitachi-marked devices, red and yellow capacitors, the toroidal transformer below, and a wiring loom in red, brown, grey and blue. Photo: ukhhsoc.torrens.org.*
+For *Hi-Fi News*, Martin Colloms tested the pair that July. He thought it good, and he thought it rather expensive. The comparison that hurt was with the Quad 405, a British amplifier that everybody knew and that cost about two and a half times less. A severe load test ended with a blown fuse, exactly as the design intended, although a reader skimming the page might have taken it as a failure.
 
-The objection from multiple forum members was accordingly blunt. Two pairs, they held, were insufficient for a 200-watt amplifier driving real loads; on such rails the output stage would overheat and fail, especially into low impedances. Theirs is an engineering judgement made from the diagram, and the sums above do nothing to embarrass it.
+*Popular Hi-Fi*, in September, admired the smoothness and the power and still came away unsatisfied by the music. It is hard to argue with a sentence like that, and harder to sell against it.
 
-The high voltage caused trouble at the other end of the circuit too. The input stage is reported to be fed from those same lofty rails through regulation made of zener diodes and resistors. The method is simple and cheap. The resistor drops the surplus voltage and turns it into heat for as long as the amplifier is switched on, while the zener holds what remains. Critics judged that the arrangement ran hot, could short and was a hazard to reliability. It is a curious place to find economy in an expensive amplifier.
+A kinder memory survives at second hand. On an audio forum, one contributor reports that older British acquaintances recalled a 200-watt Armstrong that sounded very good, and slightly warmer than the national habit. It is a recollection of a recollection. It is also nearly all the listening evidence there is outside those two magazines, which is what happens when forty households own a thing.
 
-High rails and high temperatures were not peculiar to Armstrong. The Phase Linear 700B, with rails of about plus and minus 100 volts, was cited in the discussion as another amplifier that runs very hot. The comparison shows that ambitious voltages had company. It does not show that two output pairs were enough.
+## Forty Pairs and an Empty Factory
 
-None of this obliges a particular unit to fail on a particular evening. An amplifier used at moderate levels into an undemanding loudspeaker may spend its life well inside the limits described above. Should it approach them, however, nothing is reported to stand in the way.
+By the time those reviews appeared, the outcome was more or less settled. Armstrong had lost its factory in Warlters Road and could not raise the capital to start again elsewhere. The amplifiers were finished. The company, after some fifty years, was finished too.
 
-## Slightly Warmer Than British
+So the 700 pair is rare for a sad reason and not a grand one. Nobody limited the edition. It simply ran out of building.
 
-And how did it sound? The best testimony comes at second hand. One forum member had elderly British acquaintances who remembered the amplifier, and they recalled a 200-watt machine that sounded very good, and slightly warmer than the typical British sound.
+For anyone offered a pair now, the practical questions are plain. Are both boxes present, and do they work together? Has the 732 been serviced by someone who knows it, with the large capacitors measured, the output offset checked and the relay board tested? Are the fuses of the right rating, or has some impatient owner fitted larger ones, and so removed the only referee the designers allowed? The published circuit notes are a real help here. A competent technician can read what each part was meant to do.
 
-"Slightly" is the useful word there. Warmth, as listeners commonly use the term, means a tonal balance leaning toward the upper bass and lower midrange, where a cello keeps its body and a male voice its chest. A slight degree of it, set against a national norm, suggests a difference of accent. These were people comparing the Armstrong with the British amplifiers they knew, and what stayed with them was its tone. Nobody, it seems, thought to mention its speed.
+What the buyer gets is power that was exceptional for its place and time, a volume control better than most, and a design whose author will still tell you why he did it. Whether it sings is less certain, and the two people paid to say so at the time were polite about it.
 
-That is mildly ironic, given what the circuit was built to do. It is tempting to draw a line from the diagram to the memory: no compensation capacitor for the voltage stage to charge, no limiter to interrupt a demanding passage, ample voltage in hand above ordinary listening levels. Those choices could plausibly bear on how the amplifier behaved when an orchestra reached full cry. They do not, on their own, predict warmth. Wide bandwidth is no recipe for a fuller tonal balance, and the quality its listeners remembered may have owed little to the omissions its designers cared about most.
-
-A neighbouring model offers a little context. An owner of an Armstrong 600 Series amplifier, also solid-state and transformerless, described it as sounding absolutely sublime after a recap. It suggests that the house could build something an owner would cherish, and that age-worn capacitors are worth attending to. The compliment cannot be transferred to the 700, which is a different product with its own risks.
-
-Those risks settle the question of who should leave a survivor alone. The owner of low-impedance loudspeakers is the first. Rails of this height, two output pairs and no reported protection make poor partners for a load that demands twice the current, and on no point were the warnings more pointed.
-
-The second is anyone unwilling to work from the schematic, or to pay a technician who will. A prudent custodian would want the diagram in hand, the hot-running regulators inspected, the ageing capacitors assessed and the output checked for oscillation on an oscilloscope before a favourite pair of loudspeakers was connected. Those who will do all that acquire something rare: an argument about sound, carried through in hardware by a firm that could not persuade enough people to pay for it. Those who find it too much trouble for an integrated amplifier have arrived, somewhat late, at the same decision as the customers who bought the Quad.
+Those forty-odd pairs were supposed to be the beginning. Someone, in the summer of 1981, must have packed the first of them with a certain satisfaction, written the address on the carton, and gone back to the bench for the next.

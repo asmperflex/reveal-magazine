@@ -14,14 +14,15 @@ summary: "A photographer who carries a handheld light meter has made a small and
 date: "2026-04-26"
 updated: "2026-12-23"
 readMinutes: 9
-price: "DM 1,800"
+price: "DM 1,800 / Germany, 1987–91; $1,200 in the US"
+priceUsd: 1200
 type: "FM Tuner"
 pros: ["Signal meter accurate to 2 dB", "Easy to service"]
 cons: ["The antenna socket is a weak spot", "An exact meter cannot improve a poor station"]
 pull: "Most equipment is content to let its owner believe that a disappointing evening is the fault of some other box, preferably one that can be replaced."
 sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/68821-kaufberatung-f%C3%BCr-tuner/&postID=881016#post881016"}, {"label": "AudioKarma: good digital tuners", "url": "https://audiokarma.org/forums/threads/good-digital-tuners.240083/page-8"}, {"label": "Hifisentralen (Norway): ukens vintagekjp", "url": "https://www.hifisentralen.no/forumet/threads/ukens-vintagekj%C3%B8p.81443/page-32#post-3340412"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/175210-analog-tuner-weiter-nutzen/&postID=2803959#post2803959"}, {"label": "commons.wikimedia.org: File:Grundig Fine Arts T 9000 (crop).jpg", "url": "https://commons.wikimedia.org/wiki/File:Grundig_Fine_Arts_T-9000_(crop).jpg"}, {"label": "FMtuners.groups.io", "url": "https://FMtuners.groups.io/g/main/messages?expanded=1&msgnum=94146"}]
-image: {"src": "../../assets/photos/fade-grundig-fine-arts-t-9000-1.webp", "alt": "The black front panel in full, with its display window, brass-accented keys, tuning controls and gold-tone feet: a sober face for an instrument with a good deal of arithmetic behind it.", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-grundig-fine-arts-t-9000-1.webp", "alt": "The black front panel in full, with its display window, brass-accented keys, tuning controls and gold-tone feet: a sober face for an instrument with a good deal of arithmetic behind it.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-grundig-fine-arts-t-9000-1.webp", "alt": "The black front panel in full, with its display window, brass-accented keys, tuning controls and gold-tone feet: a sober face for an instrument with a good deal of arithmetic behind it.", "fit": "contain", "tone": "studio", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/cut-grundig-fine-arts-t-9000-1.webp", "alt": "The black front panel in full, with its display window, brass-accented keys, tuning controls and gold-tone feet: a sober face for an instrument with a good deal of arithmetic behind it.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 

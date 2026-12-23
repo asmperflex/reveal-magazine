@@ -14,13 +14,15 @@ summary: "Nobody needs a 300B to drive the input of a power amplifier. The tube 
 date: "2026-04-25"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$7,999 / US"
+priceUsd: 7999
 type: "Tube Preamplifier"
 pros: ["An easy load for any source", "Output choice for different amplifiers"]
 cons: ["Heat and size for a preamplifier", "Expensive valves to replace"]
 pull: "Listeners who love it accept that limit as the price of its company."
 sources: [{"label": "Audiogon: manley laboratories neo classic 300b preamplifier tube", "url": "https://www.audiogon.com/listings/lisbg849-manley-laboratories-neo-classic-300b-preamplifier-tube"}, {"label": "AudioKarma: hard to believe tube amps humming", "url": "https://audiokarma.org/forums/threads/hard-to-believe-tube-amps-humming.1058342/#post-17080506"}, {"label": "What's Best Forum: looking for warm rich euphonic tube preamp must pair well with pass power amp", "url": "https://www.whatsbestforum.com/threads/looking-for-warm-rich-euphonic-tube-preamp-must-pair-well-with-pass-power-amp-budget-6000-7000.34640/#post-789360"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/180720-thivan-labs-r%C3%B6hren-verst%C3%A4rker/&postID=3025826#post3025826"}, {"label": "moon-audio.com: manley labs neo classic 300 b amp review", "url": "https://www.moon-audio.com/blogs/expert-advice/manley-labs-neo-classic-300-b-amp-review"}, {"label": "soundofstrings.com.hk: manley neo classic 300b preamplifier rc", "url": "https://soundofstrings.com.hk/product/manley-neo-classic-300b-preamplifier-rc-%e5%89%8d%e7%b4%9a%e6%94%be%e5%a4%a7%e5%99%a8/"}]
-image: {"src": "../../assets/photos/fade-manley-laboratories-neo-classic-300b-preamplifier-1.webp", "alt": "Glass in the open: the Neo-Classic 300B with its blue-grey brushed front panel, black top plate, black knobs and two headphone jacks.", "fit": "cover", "tone": "graphite", "credit": "moon-audio.com"}
-thumb: {"src": "../../assets/photos/fade-manley-laboratories-neo-classic-300b-preamplifier-1.webp", "alt": "Glass in the open: the Neo-Classic 300B with its blue-grey brushed front panel, black top plate, black knobs and two headphone jacks.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-manley-laboratories-neo-classic-300b-preamplifier-1.webp", "alt": "Glass in the open: the Neo-Classic 300B with its blue-grey brushed front panel, black top plate, black knobs and two headphone jacks.", "fit": "contain", "tone": "studio", "credit": "moon-audio.com"}
+thumb: {"src": "../../assets/photos/cut-manley-laboratories-neo-classic-300b-preamplifier-1.webp", "alt": "Glass in the open: the Neo-Classic 300B with its blue-grey brushed front panel, black top plate, black knobs and two headphone jacks.", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -52,7 +54,7 @@ The noise figures speak for the whole circuit. The noise floor is typically -70 
 
 The price is paid in heat. The unit consumes 170 W, nearly all of which ends up warming the room. The 300Bs run very hot and must not be touched while the preamplifier is powered, and inserting one incorrectly can damage the unit. Manley advises placing it at least 10 inches from its amplifier, with ample ventilation. The chassis is 19 inches wide and 13 inches long, with a top deck height of 4 inches and transformers of 3.5 inches; the suggested shelf height is no less than 10. Shipping weight is 28 lbs. It wants an open shelf, and some thought about who else is in the house.
 
-![Front view of the black chassis, with exposed valves, a transformer, headphone jacks, power switch and large volume knob.](../../assets/photos/fade-manley-laboratories-neo-classic-300b-preamplifier-2.webp)
+![Front view of the black chassis, with exposed valves, a transformer, headphone jacks, power switch and large volume knob.](../../assets/photos/cut-manley-laboratories-neo-classic-300b-preamplifier-2.webp)
 
 *Front view of the black chassis, with exposed valves, a transformer, headphone jacks, power switch and large volume knob. Photo: moon-audio.com.*
 
@@ -74,7 +76,7 @@ Its composition is the more telling part. The second harmonic lies an octave abo
 
 Channel separation is modest. From left to right it is 48 dB at 1 kHz, 35 dB at 10 kHz and 34 dB at 20 kHz; from right to left, 50, 40 and 37 dB. Many solid-state preamplifiers publish far higher numbers. Instruments panned hard left and hard right will still read as left and right at these levels, but anyone who prizes the last degree of isolation in the treble, above all on headphones, where each ear hears only its own channel, should weigh the figures.
 
-![From the rear: two large glass tubes, two smaller ones and two capacitors above the numbered inputs and the gold jacks for Main, Sub and Record outputs.](../../assets/photos/fade-manley-laboratories-neo-classic-300b-preamplifier-3.webp)
+![From the rear: two large glass tubes, two smaller ones and two capacitors above the numbered inputs and the gold jacks for Main, Sub and Record outputs.](../../assets/photos/cut-manley-laboratories-neo-classic-300b-preamplifier-3.webp)
 
 *From the rear: two large glass tubes, two smaller ones and two capacitors above the numbered inputs and the gold jacks for Main, Sub and Record outputs. Photo: moon-audio.com.*
 

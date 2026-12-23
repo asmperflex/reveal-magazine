@@ -14,14 +14,15 @@ summary: "There is nearly always too much of it. The amplifier is connected, the
 date: "2026-05-02"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£803.31 / metre"
+price: "£803.31 / metre, UK"
+priceUsd: 1070
 type: "Speaker Cable"
 pros: ["Black background and good bass", "Settled, warm manner"]
 cons: ["Too stiff for some rooms", "Odd tonally for one owner"]
 pull: "One professional reviewer found the Black Diamond less quicksilver in manner and more settled than Nordost's Heimdall 2."
 sources: [{"label": "telluriumq.com: black diamond speaker cable", "url": "https://telluriumq.com/products/speaker-cables/black-diamond-speaker-cable/"}, {"label": "telluriumq.com: tibor szegedi hungary black diamond speaker cable", "url": "https://telluriumq.com/tibor-szegedi-hungary-black-diamond-speaker-cable/#content"}, {"label": "telluriumq.com: mono stereo black diamond speaker cable", "url": "https://telluriumq.com/mono-stereo-black-diamond-speaker-cable/"}, {"label": "6moons", "url": "http://6moons.com/audioreviews2/telluriumq/3.html"}, {"label": "Audiogon: tellurium q black diamond cables", "url": "https://forum.audiogon.com/discussions/tellurium-q-black-diamond-cables?sort_order=desc"}, {"label": "Naim Audio Community: tellurium speaker cables or alternative", "url": "https://community.naimaudio.com/t/tellurium-speaker-cables-or-alternative/41297/4"}, {"label": "Audiogon: tellurium q black diamond cables", "url": "https://forum.audiogon.com/discussions/tellurium-q-black-diamond-cables/post?postid=1297324#1297324"}, {"label": "Naim Audio Community: what was the last bit of gear you bought in 2025", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought-in-2025/38349/203"}, {"label": "instalaudio.pl: tellurium q black diamond speaker cable przewod glosnikowy 2x3 0m", "url": "https://instalaudio.pl/manufacturer/tellurium-q/tellurium-q-black-diamond-speaker-cable-przewod-glosnikowy-2x3-0m.html"}, {"label": "hificlub.co.kr: shop prod", "url": "https://www.hificlub.co.kr/shop_prod/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjc6ImtleXdvcmQiO3M6MjA6IlvsmKTrlJTsmKTslYTsmrjroJtdIjt9&bmode=view&idx=167544582&t=board"}]
-image: {"src": "../../assets/photos/fade-tellurium-q-black-diamond-speaker-cable-1.webp", "alt": "Two Black Diamond speaker cables with black braided sleeves, gold-tone plugs, silver clamps and red and black labels", "fit": "cover", "tone": "graphite", "credit": "instalaudio.pl"}
-thumb: {"src": "../../assets/photos/fade-tellurium-q-black-diamond-speaker-cable-1.webp", "alt": "Two Black Diamond speaker cables with black braided sleeves, gold-tone plugs, silver clamps and red and black labels", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/melt-tellurium-q-black-diamond-speaker-cable-1.webp", "alt": "A pair of Black Diamond cables with their flat braided sleeves, red labels and gold-toned banana plugs", "fit": "contain", "tone": "studio", "credit": "mcru.co.uk"}
+thumb: {"src": "../../assets/photos/melt-tellurium-q-black-diamond-speaker-cable-1.webp", "alt": "A pair of Black Diamond cables with their flat braided sleeves, red labels and gold-toned banana plugs", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -63,9 +64,9 @@ Naim owners form a small chorus of their own around this cable, and they do not 
 
 Naim's own NACA5 is the obvious alternative in such systems, though it brings routing troubles of its own. One user feared it might sound too raw and prove awkward to bend along the intended path; another found it too stiff for the installation altogether. The Black Diamond owner arranging hairpins on the carpet is in sympathetic company.
 
-![Black jacketed cable coiled on speckled granite with blue hook-and-loop ties: tidy for the camera, though one owner advises against coiling it in use](../../assets/photos/fade-tellurium-q-black-diamond-speaker-cable-2.webp)
+![Two Black Diamond speaker cables with black braided sleeves, gold-tone plugs, silver clamps and red and black labels](../../assets/photos/fade-tellurium-q-black-diamond-speaker-cable-2.webp)
 
-*Black jacketed cable coiled on speckled granite with blue hook-and-loop ties: tidy for the camera, though one owner advises against coiling it in use. Photo: headmania.org.*
+*Two Black Diamond speaker cables with black braided sleeves, gold-tone plugs, silver clamps and red and black labels. Photo: instalaudio.pl.*
 
 The comparisons beyond the Naim circle are just as instructive. One professional reviewer found the Black Diamond less quicksilver in manner and more settled than Nordost's Heimdall 2. Picture a plucked guitar string: a quicksilver cable draws the ear to the flick of the nail, while a settled one lets it rest on the note that follows. Neither is wrong, but a listener who prizes the first may find the second a little unhurried.
 

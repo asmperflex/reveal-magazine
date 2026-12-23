@@ -14,13 +14,15 @@ summary: "A watch keeps its force and its judgement in different places. The mai
 date: "2026-04-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$2,295 / US, TDB-2250"
+priceUsd: 2295
 type: "Hybrid Power Amplifier"
 pros: ["Sweet, dynamic and strong in the bass", "Preferred to a dearer Classé by one owner"]
 cons: ["Valves worked near saturation trouble one critic", "Gain needs matching to the preamplifier"]
 pull: "What should a critic judge here, the regulator or the gear train?"
-sources: [{"label": "butleraudio.com", "url": "https://butleraudio.com/pdf/2250manual.pdf"}, {"label": "butleraudio.com", "url": "https://butleraudio.com/idea.php"}, {"label": "butleraudio.com: butler audio home mini", "url": "https://butleraudio.com/pdf/butler_audio_home_mini.pdf"}, {"label": "Stereophile", "url": "https://stereophile.com/node?page=3568"}, {"label": "Hifisentralen (Norway): butler anyone", "url": "https://www.hifisentralen.no/forumet/threads/butler-anyone.62604/?mode=hybrid"}, {"label": "Steve Hoffman Music Forums: the best place to have a tube buffer stage", "url": "https://forums.stevehoffman.tv/threads/the-best-place-to-have-a-tube-buffer-stage.1187604/"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/triode/posts?page=4"}, {"label": "Audiogon: butler audio tdb 5150 multi channel amps", "url": "https://www.audiogon.com/listings/lisaf005-butler-audio-tdb-5150-multi-channel-amps"}, {"label": "soundandvision.com: epos m22 speaker system and butler audio tdb 5150 amplifier page 2", "url": "https://www.soundandvision.com/content/epos-m22-speaker-system-and-butler-audio-tdb-5150-amplifier-page-2?qt-related_posts=1#qt-related_posts"}, {"label": "dimensionaudio.com.sg", "url": "http://www.dimensionaudio.com.sg/pdf/BulterAudioReview.pdf"}]
-image: {"src": "../../assets/photos/fade-butler-audio-tube-driver-blue-1.webp", "alt": "From the wider Butler Audio range, not the Tube Driver Blue.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-butler-audio-tube-driver-blue-1.webp", "alt": "From the wider Butler Audio range, not the Tube Driver Blue.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "butleraudio.com", "url": "https://butleraudio.com/pdf/2250manual.pdf"}, {"label": "butleraudio.com", "url": "https://butleraudio.com/idea.php"}, {"label": "butleraudio.com: butler audio home mini", "url": "https://butleraudio.com/pdf/butler_audio_home_mini.pdf"}, {"label": "Hifisentralen (Norway): butler anyone", "url": "https://www.hifisentralen.no/forumet/threads/butler-anyone.62604/?mode=hybrid"}, {"label": "Steve Hoffman Music Forums: the best place to have a tube buffer stage", "url": "https://forums.stevehoffman.tv/threads/the-best-place-to-have-a-tube-buffer-stage.1187604/"}, {"label": "Audiogon: butler audio tdb 5150 multi channel amps", "url": "https://www.audiogon.com/listings/lisaf005-butler-audio-tdb-5150-multi-channel-amps"}, {"label": "soundandvision.com: epos m22 speaker system and butler audio tdb 5150 amplifier page 2", "url": "https://www.soundandvision.com/content/epos-m22-speaker-system-and-butler-audio-tdb-5150-amplifier-page-2?qt-related_posts=1#qt-related_posts"}, {"label": "dimensionaudio.com.sg", "url": "http://www.dimensionaudio.com.sg/pdf/BulterAudioReview.pdf"}, {"label": "TMR Audio: TDB-2250", "url": "https://tmraudio.com/products/butler-audio-tdb-2250-stereo-tube-hybrid-power-amplifier-black"}]
+image: {"src": "../../assets/photos/cut-butler-audio-tube-driver-blue-1.webp", "alt": "The two-channel TDB-2250 in black: a plain front, two small grilles with a valve behind each, and a perforated lid.", "fit": "contain", "tone": "studio", "credit": "tmraudio.com"}
+thumb: {"src": "../../assets/photos/cut-butler-audio-tube-driver-blue-1.webp", "alt": "The two-channel TDB-2250 in black: a plain front, two small grilles with a valve behind each, and a perforated lid.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -57,6 +59,10 @@ A circuit that runs a valve hard and couples it directly to large transistors ha
 The demands on the owner are equally plain. The amplifier must not be operated in a closed cabinet. In a rack, it needs at least one empty space above and one below. At 7 inches without feet, the chassis already claims a considerable slice of any rack, and the margins enlarge the claim. Anyone planning to hide it behind a door should plan again. Unrestricted airflow is a condition of the design, as binding as the mains voltage.
 
 There is one encouraging piece of family evidence. An owner of the TDB-5150, a sibling in the series, has left it powered continuously for about six years without heat trouble. That is a different model in one particular installation, so it suggests something about the thermal thinking and proves nothing about yours.
+
+![The back of the TDB-2250: one input and one pair of posts per channel, a stereo/mono switch and separate terminals for bridged use.](../../assets/photos/cut-butler-audio-tube-driver-blue-2.webp)
+
+*The back of the TDB-2250: one input and one pair of posts per channel, a stereo/mono switch and separate terminals for bridged use. Photo: tmraudio.com.*
 
 ## Two dials that disagree
 

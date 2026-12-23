@@ -20,8 +20,8 @@ pros: ["More open than a supplied switcher", "Firmer bass with a DAC"]
 cons: ["Lost drive for some listeners", "A bright, flashing light"]
 pull: "Or the noise removed may have been lending an edge that some listeners heard as pace, so that its absence registered as lost drive."
 sources: [{"label": "faradpowersupplies.com: super3 115vac 19vdc", "url": "https://faradpowersupplies.com/product/supply/super3-115vac-19vdc/"}, {"label": "faradpowersupplies.com: products overview", "url": "https://faradpowersupplies.com/products-overview/"}, {"label": "faradpowersupplies.com: super3 230vac 7vdc", "url": "https://faradpowersupplies.com/product/supply/super3-230vac-7vdc/#tab-additional_information"}, {"label": "the-ear.net: farad super3 linear power supply", "url": "https://the-ear.net/review-hardware/farad-super3-linear-power-supply/"}, {"label": "Stereo Times: farad super3 power supply with level 2 dc power cables", "url": "https://www.stereotimes.com/post/farad-super3-power-supply-with-level-2-dc-power-cables/"}, {"label": "Head-Fi: chord electronics dave", "url": "https://www.head-fi.org/threads/chord-electronics-dave.766517/page-1842#post-18911819"}, {"label": "Naim Audio Community: stuck a linear power supply on my switch blimey", "url": "https://community.naimaudio.com/t/stuck-a-linear-power-supply-on-my-switch-blimey/34026/895"}, {"label": "What's Best Forum: super3 a supercapacitor lps by farad power supplies", "url": "https://www.whatsbestforum.com/threads/super3-a-supercapacitor-lps-by-farad-power-supplies.29931/page-17#post-1123857"}, {"label": "Audiogon: best linear psu under 1000", "url": "https://forum.audiogon.com/discussions/best-linear-psu-under-1000?sort_order=desc"}, {"label": "rayanintl.com", "url": "https://www.rayanintl.com/products/9cd8725d-70f1-4037-a8b1-9e65b9c57513"}, {"label": "community.volumio.com: rivo power supply lineo5 vs farad super3", "url": "https://community.volumio.com/t/rivo-power-supply-lineo5-vs-farad-super3/70081/8"}]
-image: {"src": "../../assets/photos/fade-farad-super3-1.webp", "alt": "Black anodised flanks, ribbed, with a single blue light: the Super3 gives little away about the stack of filtering inside.", "fit": "cover", "tone": "graphite", "credit": "Farad"}
-thumb: {"src": "../../assets/photos/fade-farad-super3-1.webp", "alt": "Black anodised flanks, ribbed, with a single blue light: the Super3 gives little away about the stack of filtering inside.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-farad-super3-1.webp", "alt": "Black anodised flanks, ribbed, with a single blue light: the Super3 gives little away about the stack of filtering inside.", "fit": "contain", "tone": "studio", "credit": "Farad"}
+thumb: {"src": "../../assets/photos/cut-farad-super3-1.webp", "alt": "Black anodised flanks, ribbed, with a single blue light: the Super3 gives little away about the stack of filtering inside.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -47,7 +47,7 @@ The other result is less flattering and more interesting. The 12 V sample gave 1
 
 Inside, regulation happens twice, with the supercapacitors in the middle. Farad's idea is that the bank should act like a battery, holding energy close to the second regulator, without a battery's drawbacks. That second regulator then sets the output. The gold-plated circuit board uses star grounding and a star supply layout, so that return currents meet at a common point instead of sharing paths. A microprocessor watches for short circuits, over- and under-voltage, reversed voltage, excess temperature and surges, with crowbar protection as well. In a box that will often feed something costlier than itself, those precautions are worth paying for.
 
-![Four screws, one blue LED and the model name at lower left. There is no power switch, here or anywhere else.](../../assets/photos/fade-farad-super3-2.webp)
+![Four screws, one blue LED and the model name at lower left. There is no power switch, here or anywhere else.](../../assets/photos/cut-farad-super3-2.webp)
 
 *Four screws, one blue LED and the model name at lower left. There is no power switch, here or anywhere else. Photo: Farad.*
 
@@ -73,7 +73,7 @@ Address matters too. One owner found the Super3 clearly superior to a switch-mod
 
 Accessories add their own confusion. Owners trade notes on Synergistic Research Purple and Orange fuses, AudioMagic Supreme and HifiTuning parts. One specifically advises against the HifiTuning Supreme. Another warns that a new fuse can sound unpleasant for days. One found Farad's Level 2 silver cable quicker to settle than the copper, and better at laying out the stage. My advice is dull: judge the supply with its standard 50 cm lead and original fuse, give it a few weeks, and change one thing at a time.
 
-![Round the back: the four-pin output, the red RES indicator, the IEC inlet and heatsink fins. Much of the argument over cables and fuses begins here.](../../assets/photos/fade-farad-super3-3.webp)
+![Round the back: the four-pin output, the red RES indicator, the IEC inlet and heatsink fins. Much of the argument over cables and fuses begins here.](../../assets/photos/cut-farad-super3-3.webp)
 
 *Round the back: the four-pin output, the red RES indicator, the IEC inlet and heatsink fins. Much of the argument over cables and fuses begins here. Photo: Farad.*
 
@@ -93,7 +93,7 @@ The Chord DAVE offers the most instructive witness, and Farad has taken that DAC
 
 For a digital transport or a Pink Faun or JCAT card, another user suggests that freedom from ripple and sag may make digital cables sound warmer. That is a conjecture, and should be priced as one.
 
-![Ribbed aluminium, rubber feet and a finned heatsink: the unglamorous hardware on which the case for a quieter rail rests.](../../assets/photos/fade-farad-super3-4.webp)
+![Ribbed aluminium, rubber feet and a finned heatsink: the unglamorous hardware on which the case for a quieter rail rests.](../../assets/photos/cut-farad-super3-4.webp)
 
 *Ribbed aluminium, rubber feet and a finned heatsink: the unglamorous hardware on which the case for a quieter rail rests. Photo: Farad.*
 

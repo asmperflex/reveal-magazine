@@ -66,7 +66,7 @@ It is an unusual recipe, and yet the engineering offers some clues to it. The ba
 
 Those with less floor to spare have another course open to them. One forum member recommends the Allegra for nearfield listening, where the room has less say in the matter.
 
-![A pair in dark ebony veneer on curved black bases, the top driver unit of each standing above two tan-coloured bass drivers](../../assets/photos/fade-sonics-allegra-2.webp)
+![A pair in dark ebony veneer on curved black bases, the top driver unit of each standing above two tan-coloured bass drivers](../../assets/photos/cut-sonics-allegra-2.webp)
 
 *A pair in dark ebony veneer on curved black bases, the top driver unit of each standing above two tan-coloured bass drivers. Photo: tonepublications.com.*
 

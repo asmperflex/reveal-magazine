@@ -21,8 +21,8 @@ pros: ["Large conductors with low resistance", "A correction for lean systems"]
 cons: ["Heavy and hard to place", "Hundreds of hours to settle"]
 pull: "In a chain already weighted toward the bass, or in a room that stores low frequencies generously, it may be too much of a good direction."
 sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-4793&lang="}, {"label": "Positive Feedback: stageIII levithan", "url": "https://www.positive-feedback.com/Issue78/stageIII_levithan.htm"}, {"label": "Positive Feedback: stage iii leviathan power cord", "url": "https://pollux.positive-feedback.com/reviews/hardware-reviews/stage-iii-leviathan-power-cord/"}, {"label": "What's Best Forum: stage 3 concept power cords", "url": "https://www.whatsbestforum.com/threads/stage-3-concept-power-cords.10984/page-3#post-348954"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/345511555498163/posts/1339767942739181/?ref=fb_answers"}, {"label": "What's Best Forum: stage 3 concept power cords", "url": "https://www.whatsbestforum.com/threads/stage-3-concept-power-cords.10984/page-2#post-249469"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/582665094325961/posts/805436138715521/?ref=fb_answers"}, {"label": "devaaudio.com: leviathan power", "url": "https://www.devaaudio.com/stage-iii/leviathan-power/"}, {"label": "singularity-audio.com: stage iii concepts", "url": "https://www.singularity-audio.com/product-category/stage-iii-concepts/?product_order=desc&product_view=list&product_orderby=price"}]
-image: {"src": "../../assets/photos/fade-stage-iii-concepts-leviathan-1.webp", "alt": "The termination in close view: a black moulded plug housing with ribbed grips, a silver VL monogram badge and two metal pins, the braided cable entering from above.", "fit": "cover", "tone": "graphite", "credit": "dreamaudio.eu"}
-thumb: {"src": "../../assets/photos/fade-stage-iii-concepts-leviathan-1.webp", "alt": "The termination in close view: a black moulded plug housing with ribbed grips, a silver VL monogram badge and two metal pins, the braided cable entering from above.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-stage-iii-concepts-leviathan-1.webp", "alt": "The termination in close view: a black moulded plug housing with ribbed grips, a silver VL monogram badge and two metal pins, the braided cable entering from above.", "fit": "contain", "tone": "studio", "credit": "dreamaudio.eu"}
+thumb: {"src": "../../assets/photos/cut-stage-iii-concepts-leviathan-1.webp", "alt": "The termination in close view: a black moulded plug housing with ribbed grips, a silver VL monogram badge and two metal pins, the braided cable entering from above.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -70,7 +70,7 @@ The floor presents its own problem. One experienced listener reports that direct
 
 ![A Limited Edition plug, from a later version of the model, resting on carpet. The label beneath its white cap reads "Reference Leviathan, High Current Precision Power, Limited Edition."](../../assets/photos/fade-stage-iii-concepts-leviathan-2.webp)
 
-*A Limited Edition plug, from a later version of the model, resting on carpet. The label beneath its white cap reads "Reference Leviathan, High Current Precision Power, Limited Edition.". Photo: monoandstereo.com.*
+*A Limited Edition plug, from a later version of the model, resting on carpet. The label beneath its white cap reads "Reference Leviathan, High Current Precision Power, Limited Edition." Photo: monoandstereo.com.*
 
 The plug pictured above belongs to a later version of the cable. Stage III released a Limited Edition variant for the company's 25th anniversary in 2021, and its label should not be expected on earlier cords.
 

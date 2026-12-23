@@ -14,13 +14,15 @@ summary: "Some buildings are put up without expansion joints. Every member is ti
 date: "2026-04-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$685 / US, 1973"
+priceUsd: 685
 type: "Power Amplifier"
 pros: ["Very good bass control", "Built for hard work"]
 cons: ["Treble draws complaints", "Rare op-amps are hard to replace"]
 pull: "Its buyer wanted the same result on Friday that he had on Monday, preferably from a hot equipment cupboard."
-sources: [{"label": "crownaudio.com", "url": "https://www.crownaudio.com/zh/products/d-series#description"}, {"label": "crownaudio.com", "url": "https://www.crownaudio.com/en/products/d-series"}, {"label": "AudioKarma: crown dc 300 vs dc 300a vs dc 300a series ii", "url": "https://audiokarma.org/forums/threads/crown-dc-300-vs-dc-300a-vs-dc-300a-series-ii.1067707/"}, {"label": "diyAudio: resurrecting a crown dc300a", "url": "https://www.diyaudio.com/community/threads/resurrecting-a-crown-dc300a.86650/page-25"}, {"label": "Steve Hoffman Music Forums: crown dc300a series 2 amplifier", "url": "https://forums.stevehoffman.tv/threads/crown-dc300a-series-2-amplifier.137419/#navigation"}, {"label": "Audiogon: 121of250 simaudio moon audio w5 le limited edition dual mono 200wpc 8 ohms", "url": "https://www.audiogon.com/listings/lisb8989-121of250-simaudio-moon-audio-w5-le-limited-edition-dual-mono-200wpc-8-ohms-stereo-pow-solid-state"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/crown/dc-300a/"}, {"label": "soundbroker.com: crown dc 300 a yom s tbd good 7 8", "url": "https://www.soundbroker.com/AMPLIFIER/listingview/crown-dc-300-a-yom-s-tbd-good-7-8/"}]
-image: {"src": "../../assets/photos/fade-crown-dc-300a-1.webp", "alt": "Two silver knobs, one central rocker and the name on the lower panel: the DC-300A states its business without ornament, beneath a ventilated top cover.", "fit": "cover", "tone": "graphite", "credit": "vintagetechnologyarchive.com"}
-thumb: {"src": "../../assets/photos/fade-crown-dc-300a-1.webp", "alt": "Two silver knobs, one central rocker and the name on the lower panel: the DC-300A states its business without ornament, beneath a ventilated top cover.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "crownaudio.com", "url": "https://www.crownaudio.com/zh/products/d-series#description"}, {"label": "crownaudio.com", "url": "https://www.crownaudio.com/en/products/d-series"}, {"label": "AudioKarma: crown dc 300 vs dc 300a vs dc 300a series ii", "url": "https://audiokarma.org/forums/threads/crown-dc-300-vs-dc-300a-vs-dc-300a-series-ii.1067707/"}, {"label": "diyAudio: resurrecting a crown dc300a", "url": "https://www.diyaudio.com/community/threads/resurrecting-a-crown-dc300a.86650/page-25"}, {"label": "Steve Hoffman Music Forums: crown dc300a series 2 amplifier", "url": "https://forums.stevehoffman.tv/threads/crown-dc300a-series-2-amplifier.137419/#navigation"}, {"label": "Audiogon: 121of250 simaudio moon audio w5 le limited edition dual mono 200wpc 8 ohms", "url": "https://www.audiogon.com/listings/lisb8989-121of250-simaudio-moon-audio-w5-le-limited-edition-dual-mono-200wpc-8-ohms-stereo-pow-solid-state"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/crown/dc-300a/"}, {"label": "soundbroker.com: crown dc 300 a yom s tbd good 7 8", "url": "https://www.soundbroker.com/AMPLIFIER/listingview/crown-dc-300-a-yom-s-tbd-good-7-8/"}, {"label": "Audio, March 1973: Crown DC300A", "url": "https://gammaelectronics.xyz/audio_03-1973_crown.html"}, {"label": "muzines: Amcron DC-300A Series II", "url": "https://www.muzines.co.uk/articles/amcron-dc-300a-series-ii-power-amplifier/2879"}]
+image: {"src": "../../assets/photos/cut-crown-dc-300a-1.webp", "alt": "Two silver knobs, one central rocker and the name on the lower panel: the DC-300A states its business without ornament, beneath a ventilated top cover.", "fit": "contain", "tone": "studio", "credit": "vintagetechnologyarchive.com"}
+thumb: {"src": "../../assets/photos/cut-crown-dc-300a-1.webp", "alt": "Two silver knobs, one central rocker and the name on the lower panel: the DC-300A states its business without ornament, beneath a ventilated top cover.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -36,7 +38,7 @@ Nobody has a record collection that requires 1 Hz. The practical point is that t
 
 The second number is a damping factor of 750. Referred to an 8-ohm load, that implies an output impedance of about 0.011 ohms, and your speaker cable will probably contribute more resistance than the amplifier does. A moving woofer generates a voltage of its own, and an output this low in impedance gives the resulting current an easy path, which brakes the cone. The voice coil's resistance sets the limit on that braking, so 750 is not audibly ten times better than 75. What it does ensure is that the amplifier will not be the part that lets a bass note overstay.
 
-Crown had a particular customer in mind. Introduced in 1971, the DC-300A was a professional power amplifier for live sound, studio monitoring and fixed installations, and it was not marketed as consumer hi-fi. Its buyer wanted the same result on Friday that he had on Monday, preferably from a hot equipment cupboard. Balanced inputs arrive on combined XLR and quarter-inch sockets, with an impedance of 20 kΩ balanced or 10 kΩ unbalanced. Sensitivity is listed as 1.75 V, with 26.3 dB of gain. Check a domestic preamplifier against those figures, particularly the lower impedance if it has a valve output.
+Crown had a particular customer in mind. Introduced in 1971, the DC-300A was a professional power amplifier for live sound, studio monitoring and fixed installations, and it was not marketed as consumer hi-fi. Its buyer wanted the same result on Friday that he had on Monday, preferably from a hot equipment cupboard. Inputs arrive on quarter-inch jack sockets, unbalanced, into 25 kΩ. Sensitivity is listed as 1.75 V, with 26.3 dB of gain. Check a domestic preamplifier against those figures, and allow for adaptors.
 
 The sitting room found it anyway. Listeners took to its neutrality and its reputation for carrying on, and a following gathered that the professional catalogue had not set out to recruit.
 
@@ -54,17 +56,17 @@ Published power is 155 W per channel into 8 ohms, although 150 W also appears. I
 
 Distortion is quoted at 0.05% and signal-to-noise ratio at 110 dB. Both are tidy figures, and neither predicts the complaints that owners make about the treble.
 
-Heat is managed in two ways. A thermistor mounted on the heatsink tracks temperature and trims the bias to suit, which guards against the runaway in which a warm transistor draws more current and so becomes warmer still. A fan then moves air through the box. That is no hardship behind a stage. In a quiet room, it is a reason to think about where the amplifier will sit.
+Heat is managed in two ways. A thermistor mounted on the heatsink tracks temperature and trims the bias to suit, which guards against the runaway in which a warm transistor draws more current and so becomes warmer still. There is no fan. Massive fins and the chassis itself carry the heat away, and a reviewer of the Series II advised good ventilation, or an external fan, for rack use at high output. In a quiet room, the silence is welcome and the clear space above the fins is the price of it.
 
 Early versions used a discrete input section. The DC-300A moved to an integrated op-amp, the uA739 or uA749, and added a control circuit labelled SPACE to prevent overloading. A later variant gained the Input Output Comparator, or IOC, which checks what came out against what went in and signals when the two part company.
 
-All of this sits in a steel chassis behind an anodised aluminium panel, 19 inches wide for the rack. The listed weight is 45 lb, and the IOC version is given as 48 lb. Sources disagree sharply about depth, offering 9.75 inches and 18 inches. Take a tape measure to the actual unit before ordering shelving.
+All of this sits in a steel chassis behind an anodised aluminium panel, 19 inches wide for the rack. The listed weight is 45 lb, and the IOC version is given as 48 lb. Depth is given as 9.75 inches behind the panel, though one source says 18, so take a tape measure to the actual unit before ordering shelving.
 
-This is civil engineering: iron for the load, extra members to share it, ventilation for the occupants. The aim was sustained current and durability, with tonal flattery left off the drawings.
+This is civil engineering: iron for the load, extra members to share it, open air for the occupants. The aim was sustained current and durability, with tonal flattery left off the drawings.
 
-![A later version of the DC-300A, with silver-grey knobs for channels 1 and 2, a small power button and LED, and a black fabric cover on top.](../../assets/photos/fade-crown-dc-300a-2.webp)
+![The later DC-300A Series II, with silver-grey knobs for channels 1 and 2, a small power button and LED, and a black fabric cover on top.](../../assets/photos/fade-crown-dc-300a-2.webp)
 
-*A later version of the DC-300A, with silver-grey knobs for channels 1 and 2, a small power button and LED, and a black fabric cover on top. Photo: musicgoround.com.*
+*The later DC-300A Series II, with silver-grey knobs for channels 1 and 2, a small power button and LED, and a black fabric cover on top. Photo: musicgoround.com.*
 
 ## When the Structure Shifts
 
@@ -76,7 +78,7 @@ Suspects have been named, though none should be treated as convicted in any part
 
 The same applies at the front door. DC leaking from a source is amplified along with everything else. At 26.3 dB of gain, 100 mV arriving becomes about 2 V leaving. Find out what your preamplifier puts out when it believes it is putting out nothing.
 
-Elsewhere in the logs the entries are more routine. The fan fails, and fitting a modern equivalent is a frequent upgrade. Capacitors age, both in the power supply and in the signal circuitry. The thermistor degrades and the bias drifts, which is unfortunate in the component appointed to prevent drift. Connectors wear.
+Elsewhere in the logs the entries are more routine. Capacitors age, both in the power supply and in the signal circuitry. The thermistor degrades and the bias drifts, which is unfortunate in the component appointed to prevent drift. Connectors wear.
 
 The op-amp is a particular nuisance. The uA739 and uA749 are described as rare and difficult to replace, and some owners regard the part as a weak point even when it works. One reports needing factory restoration every seven years or so, with small capacitors, diodes and integrated circuits replaced. That is a single owner's history rather than a service interval, but it is a useful budgeting tool.
 
@@ -102,6 +104,6 @@ The neighbours have opinions. Veterans rate Bryston models such as the 4BSST as 
 
 Within the family, the earlier DC-300 is regarded as a rather different animal, and the DC-300A as the more dependable worker. The DC-300A II adopted a more common op-amp along with IOC circuitry, and some users prefer its sound to the non-IOC model. For anyone who expects to keep the amplifier for years, the easier spare part may be the stronger argument. The later PS-200 and PS-400 series are described as slightly smoother.
 
-So buy a DC-300A that has been serviced, and ask for the paperwork. Have the output offset measured, the zero adjustment checked, the capacitors and bias circuit assessed and the fan confirmed working. Then use it below the crossover, where control of the cone matters and its treble manners are beside the point.
+So buy a DC-300A that has been serviced, and ask for the paperwork. Have the output offset measured, the zero adjustment checked, the capacitors and bias circuit assessed and the cooling fins clean. Then use it below the crossover, where control of the cone matters and its treble manners are beside the point.
 
 One caution goes with that advice. Bass duty does not protect a woofer from DC. In an actively bi-amplified system, with the amplifier wired directly to the driver, the woofer is fully exposed, and a properly specified external DC protection circuit is a sensible addition. Check the offset now and then, even when nothing seems wrong. The directness that lets the lowest notes through is the same directness that lets the fault through, and no amount of servicing will separate them. A building without expansion joints can stand very well for years. It merely expects someone to inspect it.

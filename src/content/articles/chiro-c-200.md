@@ -14,7 +14,7 @@ summary: "You press the button and the amplifier answers with a thump. One chann
 date: "2026-05-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,000"
+price: "$1,000 / US, 1996"
 priceUsd: 1000
 type: "Power Amplifier"
 pros: ["Detailed and natural beside an Acurus", "Large transformer for the money"]
@@ -86,9 +86,9 @@ The choice of preamplifier matters. The C-200 needs one, as an owner plainly obs
 
 Valves can evidently be made to work. One owner paired the amplifier with a Sonic Frontiers SFL-1, fitted with new-old-stock Telefunken 12AX7s, and a pair of Totem 1 speakers. It is an appealing arrangement on its face: tubes chosen with care at the front, a small stand-mounted speaker at the end, and between them an amplifier with far more supply behind it than the price would lead one to expect. Other owners stayed in the family with the matching C-800 preamplifier. Another used a Rotel.
 
-![A black rear panel with rows of gold RCA jacks, a multi-channel interface, video inputs, a zone 2 output and a barcode serial label: connections that belong to a preamplifier or processor, not to a two-channel power amplifier.](../../assets/photos/fade-chiro-c-200-2.webp)
+![The back of the companion C-800 preamplifier, not of the C-200: rows of gold RCA jacks, video inputs, a zone 2 output and a barcode serial label.](../../assets/photos/fade-chiro-c-200-2.webp)
 
-*A black rear panel with rows of gold RCA jacks, a multi-channel interface, video inputs, a zone 2 output and a barcode serial label: connections that belong to a preamplifier or processor, not to a two-channel power amplifier. Photo: therevolverclub.com.*
+*The back of the companion C-800 preamplifier, not of the C-200: rows of gold RCA jacks, video inputs, a zone 2 output and a barcode serial label. Photo: therevolverclub.com.*
 
 ## What the Used Price Knows
 

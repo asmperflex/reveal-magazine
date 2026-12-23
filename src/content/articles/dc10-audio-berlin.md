@@ -16,13 +16,13 @@ updated: "2026-12-23"
 readMinutes: 9
 price: "$6,500 / pair, 2012"
 priceUsd: 6500
-type: "Floorstanding Speaker"
+type: "Bookshelf Speaker"
 pros: ["Open and efficient beside a Magico Q1", "Happy in small rooms"]
 cons: ["One show visitor heard a dry sound", "Slow delivery for one buyer"]
 pull: "At sensible levels in a modest room, a couple of watts can do real work into a loudspeaker in the mid-nineties."
-sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/comment/521641#comment-521641"}, {"label": "Audiogon: vapor cirrus black vs dc10 berlin studio monitor", "url": "https://forum.audiogon.com/discussions/vapor-cirrus-black-vs-dc10-berlin-studio-monitor/by_member?username=mountain-high"}, {"label": "What's Best Forum", "url": "https://www.whatsbestforum.com/threads/rmaf-2015.18493/page-2"}, {"label": "Audiogon: dc10audio blade stands speaker stands mounts", "url": "https://www.audiogon.com/listings/lisa2aa7-dc10audio-blade-stands-speaker-stands-mounts"}, {"label": "Audiogon: mountain high", "url": "https://forum.audiogon.com/users/mountain-high/posts?page=4"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=4011"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/web2022/board/view.asp?table=brd_10281&pid=10658&brdcat=110"}]
-image: {"src": "../../assets/photos/fade-dc10-audio-berlin-1.webp", "alt": "A decorative illustration, not a likeness of the Berlin: a pause to consider one carved horn and its two acoustic duties.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-dc10-audio-berlin-1.webp", "alt": "A decorative illustration, not a likeness of the Berlin: a pause to consider one carved horn and its two acoustic duties.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/comment/521641#comment-521641"}, {"label": "What's Best Forum", "url": "https://www.whatsbestforum.com/threads/rmaf-2015.18493/page-2"}, {"label": "Audiogon: dc10audio blade stands speaker stands mounts", "url": "https://www.audiogon.com/listings/lisa2aa7-dc10audio-blade-stands-speaker-stands-mounts"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=4011"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/web2022/board/view.asp?table=brd_10281&pid=10658&brdcat=110"}, {"label": "Audiogon: Berlin R", "url": "https://www.audiogon.com/listings/monitors-dc10audio-viking-acoustics-berlin-r-horn-loudspeakers-2017-08-17-speakers"}]
+image: {"src": "../../assets/photos/fade-dc10-audio-berlin-1.webp", "alt": "A Berlin at a show: the turned wooden horn, signed at its lip, hangs over the woofer and most of the cabinet.", "fit": "cover", "tone": "graphite", "credit": "Audiogon"}
+thumb: {"src": "../../assets/photos/fade-dc10-audio-berlin-1.webp", "alt": "A Berlin at a show: the turned wooden horn, signed at its lip, hangs over the woofer and most of the cabinet.", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -66,6 +66,10 @@ All of this matters to the amplifier. A nominal 8 ohms is a friendly starting po
 
 ## Resonance Admitted
 
+![A Berlin R in matte white: a broad maple horn, the word "berlin" burnt into its rim, above an eight-inch woofer.](../../assets/photos/fade-dc10-audio-berlin-2.webp)
+
+*A Berlin R in matte white: a broad maple horn, the word "berlin" burnt into its rim, above an eight-inch woofer. Photo: Audiogon.*
+
 DC10's stated ambition is a loudspeaker that behaves like a musical instrument. The baffle and resonator are meant to control cabinet resonance while contributing some of their own, so that notes carry a little of the body and decay associated with worked wood. A violin maker would recognise the wager. A violin, though, has only its own voice to produce. A loudspeaker must reproduce everyone's, and whatever the cabinet adds to a cello it also adds to the oboe and the kick drum.
 
 Early reaction was mixed. One attendee at RMAF 2012 heard a dry sound and faulted the demonstration so thoroughly that he declined to judge soundstage or imaging at all. Dryness is a curious complaint against a cabinet designed to resonate, where one might have expected bloom or overhang. The room, the programme, the placement or the electronics could each have been responsible.
@@ -84,11 +88,11 @@ The grandest claim comes from a review of the Berlin Reference, which presents i
 
 ## What to Put Beside It
 
-Small rooms are no obstacle. The Reference is said to need no large listening space and to show the advantages of a horn even in a compact one. At 34.2 by 53.3 by 45.7 centimetres (width, height, depth), it is also shorter than the word "floorstander" leads one to expect, so confirm with the seller how it should be supported and where its horn will sit relative to your ears. The II Mini is smaller again, at 38 centimetres tall.
+Small rooms are no obstacle. The Reference is said to need no large listening space and to show the advantages of a horn even in a compact one. At 34.2 by 53.3 by 45.7 centimetres (width, height, depth), it is a stand-mount, and sellers have offered it with matching Blade stands, so confirm whether those are included and where the horn will sit relative to your ears. The II Mini is smaller again, at 38 centimetres tall.
 
 Successful partners cover a wide span. The Reference review used a Unison Research pentode integrated with good results, and its writer still wished to try low-power single-ended triodes. At RMAF 2015, a Berlin R room with Audio Tekne amplification and ZenWave Audio cabling drew praise for bass definition. A Playback Designs IPS-3, rated at 130 watts into 8 ohms, drove the II Mini without strain. Set those beside the Tektron and the ten-watt family room, and the common thread is hard to find. These are different versions in different rooms, and the wattage that flattered one may starve another.
 
-The purchase itself needs some care. The company has been criticised for its marketing and sales practices, including eBay and Audiogon listings and inconsistent pricing, so establish the current price, exact version, warranty and return terms in writing. One Berlin 2 owner waited quite a while for his pair to be built and shipped, though he found the packing excellent. Ask for a delivery date.
+The purchase itself needs some care. The company has been criticised for its marketing and sales practices, including eBay and Audiogon listings and inconsistent pricing, so establish the current price (a limited Berlin R was listed in 2017 with a retail price of $16,000), exact version, warranty and return terms in writing. One Berlin 2 owner waited quite a while for his pair to be built and shipped, though he found the packing excellent. Ask for a delivery date.
 
 Then settle the amplifier question at home. Begin with a good low-power triode, seated at your usual distance, and play your loudest reasonable recording as well as your quietest. Listen for massed strings turning hard on peaks, for bass lines losing their outline, and for voices that change character as the volume rises. Follow with an amplifier of real power, match the levels and repeat the same passages.
 

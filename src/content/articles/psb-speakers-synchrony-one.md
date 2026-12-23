@@ -14,15 +14,15 @@ summary: "A bass note leaves the amplifier, passes the binding posts and arrives
 date: "2026-04-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$4,500–5,000 / pair"
+price: "$4,500–5,000 / pair, US"
 priceUsd: 4500
 type: "Floorstanding Speaker"
 pros: ["One of the clearest midranges one owner has heard", "Lively but neutral"]
 cons: ["Bass unruly near a wall", "Treble can be bright in a poor match"]
 pull: "Three sources place their holes in different spots, so that where one is weak, the other two are generally still at work."
 sources: [{"label": "psbspeakers.com", "url": "https://www.psbspeakers.com/int/amfile/file/download/file/1945/product/580/"}, {"label": "psbspeakers.com", "url": "https://www.psbspeakers.com/ca/amfile/file/download/file/1972/product/580/"}, {"label": "psbspeakers.com", "url": "https://www.psbspeakers.com/ca/amfile/file/download/file/1954/product/580/"}, {"label": "Stereophile: psb synchrony one loudspeaker specifications", "url": "https://stereophile.com/content/psb-synchrony-one-loudspeaker-specifications"}, {"label": "Secrets of Home Theater and High Fidelity: psb synchrony ones speakers", "url": "https://hometheaterhifi.com/reviews/speaker/floor-standing/psb-synchrony-ones-speakers/"}, {"label": "Enjoy the Music: psb synchrony one", "url": "https://enjoythemusic.com/magazine/equipment/0511/psb_synchrony_one.htm"}, {"label": "AudioKarma: placement options for psb synchrony one bs", "url": "https://audiokarma.org/forums/threads/placement-options-for-psb-synchrony-one-bs.614922/#post-8127240"}, {"label": "Audiogon: magnepan 3 7 or psb synchrony one", "url": "https://forum.audiogon.com/discussions/magnepan-3-7-or-psb-synchrony-one"}, {"label": "Audiogon: psb synchrony one center channel loudspeaker full range", "url": "https://www.audiogon.com/listings/lisb373d-psb-synchrony-one-center-channel-loudspeaker-full-range"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/how-much-of-an-upgrade-would-revel-f228-be-speakers-be-over-psb-synchrony-ones.19089/#post-920105"}, {"label": "soundandvision.com: psb synchrony one speaker system", "url": "https://www.soundandvision.com/content/psb-synchrony-one-speaker-system?qt-related_posts=1#qt-related_posts"}, {"label": "TMR Audio: psb synchrony one floorstanding speakers 1", "url": "https://tmraudio.com/products/psb-synchrony-one-floorstanding-speakers-1"}]
-image: {"src": "../../assets/photos/fade-psb-speakers-synchrony-one-1.webp", "alt": "The pair in dark cherry and black, seen from the front", "fit": "cover", "tone": "graphite", "credit": "PSB Speakers"}
-thumb: {"src": "../../assets/photos/fade-psb-speakers-synchrony-one-1.webp", "alt": "The pair in dark cherry and black, seen from the front", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-psb-speakers-synchrony-one-1.webp", "alt": "The pair in dark cherry and black, seen from the front", "fit": "contain", "tone": "studio", "credit": "PSB Speakers"}
+thumb: {"src": "../../assets/photos/cut-psb-speakers-synchrony-one-1.webp", "alt": "The pair in dark cherry and black, seen from the front", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -42,9 +42,9 @@ Higher up the frequency range, matters are conducted with similar regard for who
 
 The internal volume is 67 litres. PSB claims 30 Hz to 23 kHz within 3 dB either way, and 33 Hz to 20 kHz within a tighter 1.5 dB, both on axis. The third line reveals more: 33 Hz to 10 kHz, again within 1.5 dB, at 30 degrees off axis. Output is down 10 dB at 24 Hz, which is to say that the lowest organ pedals are acknowledged rather than fully entertained. For a cabinet of this width, it is a respectable acknowledgement.
 
-![Cherry veneer beside a black front panel, with two woofers, a midrange and a small dome tweeter in view](../../assets/photos/fade-psb-speakers-synchrony-one-2.webp)
+![The matching Synchrony One centre-channel speaker, lying on its side: two woofers flank a midrange and a small dome tweeter](../../assets/photos/cut-psb-speakers-synchrony-one-2.webp)
 
-*Cherry veneer beside a black front panel, with two woofers, a midrange and a small dome tweeter in view. Photo: PSB Speakers.*
+*The matching Synchrony One centre-channel speaker, lying on its side: two woofers flank a midrange and a small dome tweeter. Photo: PSB Speakers.*
 
 <!-- cut -->
 
@@ -82,7 +82,7 @@ This sits awkwardly beside a claimed tolerance of plus or minus 1.5 dB, though n
 
 Staging draws a similar split. *Sound & Vision*'s reviewer found that the image did not extend much in width or depth beyond the speakers themselves, and put this down to accuracy. A listener weighing the PSB against a Magnepan heard a stage significantly wider than the panel's.
 
-![Five drivers on the left, a plain black grille on the right, and reddish-brown veneer along the flanks](../../assets/photos/fade-psb-speakers-synchrony-one-3.webp)
+![Five drivers on the left, a plain black grille on the right, and reddish-brown veneer along the flanks](../../assets/photos/cut-psb-speakers-synchrony-one-3.webp)
 
 *Five drivers on the left, a plain black grille on the right, and reddish-brown veneer along the flanks. Photo: PSB Speakers.*
 
