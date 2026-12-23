@@ -9,23 +9,26 @@ next: "cards"
 tier: "high"
 category: "loudspeakers"
 product: "Aurelia Aniara"
-dek: "The Aniara answers with coherence and control."
-summary: "Put a processor inside a small Finnish loudspeaker and the first question will be about Genelec. The Aurelia Aniara has lived with that question since 2014, when an active DSP version joined the passive original."
+dek: "A three-kilogram Finnish box moulded from wood fibre, sold first without an amplifier and then with a processor inside."
+summary: "The Aurelia Aniara began as a €590 passive speaker and grew amplifiers and a processor. What the fibre cabinet and waveguide do, which version suits a desk or a room, and where the small woofer stops."
 date: "2026-11-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€590 / pair"
-type: "Bookshelf Loudspeaker"
+price: "€590 / pair, passive, Lyd & Bilde, 2013"
+specSource: "Figures from Aurelia and Lyd & Bilde. For official information, consult the maker."
+specs: [["Version", "Passive"], ["Drivers", "25 mm titanium dome in a waveguide, 100 mm woofer"], ["Crossover", "2,000 Hz"], ["Sensitivity", "85 dB, 1 W at 1 m"], ["Impedance", "6 ohms"], ["Dimensions", "242 × 132 × 208 mm"], ["Weight", "3 kg each"]]
+priceUsd: 690
+type: "Standmount loudspeaker"
 pros: ["Coherent and controlled for its size", "Easy on placement and on the wallet"]
 cons: ["Adjustment over USB has been called cumbersome", "Small woofer sets a limit in the bass"]
 pull: "Placement asks for less money, if not less thought."
-sources: [{"label": "aurelia.fi: Kyttohje Aniara DSP", "url": "http://www.aurelia.fi/wp-content/uploads/2017/01/K%C3%A4ytt%C3%B6ohje-Aniara-DSP.pdf"}, {"label": "lydogbilde.no: aurelia aniara", "url": "https://www.lydogbilde.no/test/hoyttalere/aurelia-aniara/#respond"}, {"label": "tekniikanmaailma.fi: aurelia aniara hifikaiutin", "url": "https://tekniikanmaailma.fi/aurelia-aniara-hifikaiutin/"}, {"label": "hifimaailma.fi: testissa aurelia aniara dsp aktiivikaiutin 6.108.22951.75cd078864", "url": "https://www.hifimaailma.fi/tuoteesittely/testissa-aurelia-aniara-dsp-aktiivikaiutin-6.108.22951.75cd078864"}, {"label": "stereo.ru: aurelia aniara dspe active speakers available", "url": "https://stereo.ru/news/aurelia-aniara-dspe-active-speakers-available"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleList.html?page=68&total=2478&sc_section_code=&sc_sub_section_code=&sc_serial_code=&sc_area=A&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=LS+%EC%8A%A4%ED%94%BC%EC%BB%A4&box_idxno=&sc_multi_code=&sc_is_image=&sc_is_movie=&sc_order_by=E&view_type=sm"}]
-image: {"src": "../../assets/photos/fade-aurelia-aniara-1.webp", "alt": "Black or white, the plan is the same: a dome tweeter above, a perforated mesh grille over the woofer below.", "fit": "cover", "tone": "graphite", "credit": "lydogbilde.no"}
-thumb: {"src": "../../assets/photos/fade-aurelia-aniara-1.webp", "alt": "Black or white, the plan is the same: a dome tweeter above, a perforated mesh grille over the woofer below.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Aurelia: Aniara DSP manual (Finnish, PDF)", "url": "http://www.aurelia.fi/wp-content/uploads/2017/01/K%C3%A4ytt%C3%B6ohje-Aniara-DSP.pdf"}, {"label": "Lyd & Bilde (Norway): Aurelia Aniara", "url": "https://www.lydogbilde.no/test/hoyttalere/aurelia-aniara/"}, {"label": "Tekniikan Maailma (Finland): Aurelia Aniara", "url": "https://tekniikanmaailma.fi/aurelia-aniara-hifikaiutin/"}, {"label": "Hifimaailma (Finland): the active Aniara DSP", "url": "https://www.hifimaailma.fi/tuoteesittely/testissa-aurelia-aniara-dsp-aktiivikaiutin-6.108.22951.75cd078864"}, {"label": "Stereo.ru: the Aniara DSPe", "url": "https://stereo.ru/news/aurelia-aniara-dspe-active-speakers-available"}, {"label": "Audio HT (Korea)", "url": "https://www.audioht.co.kr/news/articleList.html?page=68&total=2478&sc_section_code=&sc_sub_section_code=&sc_serial_code=&sc_area=A&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=LS+%EC%8A%A4%ED%94%BC%EC%BB%A4&box_idxno=&sc_multi_code=&sc_is_image=&sc_is_movie=&sc_order_by=E&view_type=sm"}]
+image: {"src": "../../assets/photos/melt-aurelia-aniara-white.webp", "alt": "Two white Aniara loudspeakers, one straight on and one at an angle, with the tweeter deep in its waveguide above a perforated woofer grille and the Aurelia name low on the front", "fit": "contain", "tone": "studio", "credit": "stereo.ru"}
+thumb: {"src": "../../assets/photos/melt-aurelia-aniara-white.webp", "alt": "Two white Aniara loudspeakers, one straight on and one at an angle, with the tweeter deep in its waveguide above a perforated woofer grille and the Aurelia name low on the front", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
-Put a processor inside a small Finnish loudspeaker and the first question will be about Genelec. The Aurelia Aniara has lived with that question since 2014, when an active DSP version joined the passive original. Genelec's DSP models are its closest competitors in size and price, so the comparison is fair. It also comes with a ready-made order of merit: control first, convenience second, character somewhere further down the page.
+Put a processor inside a small Finnish loudspeaker and the first question will be about Genelec. That was not yet the case when the Aniara was a plain passive box at €590 a pair, aimed at listeners with a desk, a shelf or a small room and an amplifier of their own. Aurelia has lived with it since 2014, when an active DSP version joined the passive original. Genelec's DSP models are its closest competitors in size and price, so the comparison is fair. It also comes with a ready-made order of merit: control first, convenience second, character somewhere further down the page.
 
 Antti Louhivaara, who designed the Aniara, had a different order in mind. He wanted a large, dynamic and accurate sound image from a very small box, but he also preferred vividness and a rich, soft presentation to flawless sterility. Those wishes pull against each other. Accuracy can be checked; vividness has to be chosen. What becomes of such a preference when the speaker is handed filters, a microphone input and a neighbour known for discipline?
 
@@ -73,9 +76,9 @@ The passive and active models share their drivers and cabinet, yet they do not t
 
 The crossover offers a plausible explanation. Gentler slopes leave tweeter and woofer sharing a broader band of frequencies. Steeper ones confine that shared region, so each driver does less work outside its preferred range. Consonants and string attacks around the handover may consequently be drawn with a firmer line. So may the hard edge on a badly recorded voice. One listener will call that honesty; another will reach for a different album.
 
-![Seen straight on and at an angle: the tweeter in its waveguide, the large perforated woofer grille and a small logo low on the front.](../../assets/photos/fade-aurelia-aniara-2.webp)
+![Four Aniara loudspeakers in black and in white, lined up at different angles against a dark ground](../../assets/photos/fade-aurelia-aniara-row.webp)
 
-*Seen straight on and at an angle: the tweeter in its waveguide, the large perforated woofer grille and a small logo low on the front. Photo: stereo.ru.*
+*Black or white, the plan is the same: a dome in its waveguide above, a perforated grille over the woofer below. Photo: lydogbilde.no.*
 
 The active owner does have ways to answer back. Simple controls alter the bass by up to 4 dB and the treble by up to 2 dB in either direction. Level can be set from -12 to +12 dB in 6 dB steps. The parametric bands allow finer work, such as trimming a bass note swollen by a nearby wall while leaving its neighbours alone.
 

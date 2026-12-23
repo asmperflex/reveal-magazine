@@ -10,23 +10,25 @@ tier: "high"
 category: "cables"
 product: "CryoParts Custom USB Cable"
 dek: "One ordinary USB cable, frozen, shielded and wrapped, then set against the same cable left alone."
-summary: "The most dangerous rival to the CryoParts Custom Cable cost nothing, came in the box with something else, and was, underneath, much the same cable. In late 2008 a professional reviewer put the two in the same system, one treated and wrapped, the other exactly as supplied."
+summary: "CryoParts took a generic USB cable, froze it, shielded it and wrapped it. In 2008 a reviewer compared it with the same cable untreated and with two dearer rivals, and the result was awkward for everyone."
 date: "2026-11-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$69.95 / 6 ft, US, 2008"
+price: "$69.95 / 6 ft, US, Positive Feedback, 2008"
+specSource: "Figures from Positive Feedback, 2008. For official information, consult the maker."
+specs: [["Base", "generic USB cable, cryogenically treated"], ["Shielding", "two added layers, one of carbon fibre"], ["Ends", "EMI/RFI suppression fabric (ERS)"], ["Length reviewed", "6 ft"]]
 priceUsd: 69.95
 type: "USB Cable"
 pros: ["Bold and colourful in a second system", "The least expensive of the three cables compared"]
 cons: ["Edgy and bright in the first system, where an untreated cable did better", "The reviewer could not recommend it"]
 pull: "Tonal balance can be negotiated: a dark cable may suit a lean system, a bright one may wake up a dull one, and many listeners have spent happy years trading one tilt against another."
-sources: [{"label": "Positive Feedback", "url": "https://positive-feedback.com/Issue40/usb.htm"}, {"label": "Head-Fi: sneak p review the tale of the two twags", "url": "https://www.head-fi.org/threads/sneak-p-review-%E2%80%9Cthe-tale-of-the-two-twags%E2%80%9D.501848/"}, {"label": "Head-Fi: balanced hd800 impressions", "url": "https://www.head-fi.org/threads/balanced-hd800-impressions.429474/page-12"}, {"label": "Head-Fi: the past present and future", "url": "https://www.head-fi.org/threads/the-past-present-and-future.575540/#top"}, {"label": "head-case.org", "url": "https://www.head-case.org/forums/profile/436-bhjazz/content/page/20/?all_activity=1"}, {"label": "headfonia.com: the sennheiser trio hd580 hd600 hd650", "url": "https://www.headfonia.com/the-sennheiser-trio-hd580-hd600-hd650/2/"}]
-image: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable-1.webp", "alt": "Decorative illustration for the CryoParts Custom Cable article", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
+sources: [{"label": "Positive Feedback: three USB cables (issue 40, 2008)", "url": "https://positive-feedback.com/Issue40/usb.htm"}, {"label": "Head-Fi: a tale of two cables", "url": "https://www.head-fi.org/threads/sneak-p-review-%E2%80%9Cthe-tale-of-the-two-twags%E2%80%9D.501848/"}, {"label": "Head-Fi: balanced HD800 impressions", "url": "https://www.head-fi.org/threads/balanced-hd800-impressions.429474/page-12"}, {"label": "Head-Fi: the past, present and future", "url": "https://www.head-fi.org/threads/the-past-present-and-future.575540/"}]
+image: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable-1.webp", "alt": "Decorative illustration for the CryoParts Custom Cable article", "fit": "cover", "tone": "graphite", "credit": "maker"}
 thumb: {"src": "../../assets/photos/fade-cryoparts-custom-usb-cable-1.webp", "alt": "Decorative illustration for the CryoParts Custom Cable article", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
-The most dangerous rival to the CryoParts Custom Cable cost nothing, came in the box with something else, and was, underneath, much the same cable. In late 2008 a professional reviewer put the two in the same system, one treated and wrapped, the other exactly as supplied. He preferred the one nobody had touched.
+The most dangerous rival to the CryoParts Custom Cable cost nothing, came in the box with something else, and was, underneath, much the same cable. In late 2008 Jeff Day of Positive Feedback put the two in the same system, one treated and wrapped, the other exactly as supplied. He preferred the one nobody had touched.
 
 That result deserves more thought than a poor review of a $69.95 accessory usually gets. The CryoParts was the least expensive of three high-performance USB cables covered in that November/December review, each priced at a six-foot length. Above it sat two models from Locus Design Group: the Polestar at $249 and the Axis at $549. CryoParts set out to improve an ordinary cable by working on it from the outside. The idea is reasonable, and it is also open to an embarrassingly direct test.
 
