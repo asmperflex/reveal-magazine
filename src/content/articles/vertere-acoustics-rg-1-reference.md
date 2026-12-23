@@ -10,24 +10,26 @@ tier: "high"
 category: "analogue"
 product: "Vertere Acoustics RG-1 Reference"
 dek: "A turntable where every part beneath the stylus has been made somebody's business."
-summary: "Somewhere there is a Roksan TMS3 whose owner has set the terms of its surrender. Nothing in the Vertere range beneath the RG-1 Reference would persuade them to part with it."
+summary: "Vertere's RG-1 fights the vibration that a turntable makes for itself, and refuses to clamp the record. What its bearing and suspension do, which extras belong in the budget, and what owners compared it with."
 date: "2026-09-02"
 updated: "2026-12-23"
 readMinutes: 10
-price: "about £30,000–32,000"
-type: "Turntable"
+price: "£30,000 to £32,000 / UK, without tonearm"
+specs: [["Motor", "24-pole synchronous, belt drive"], ["Bearing clearance", "under 4 microns"], ["Speed error", "under 0.2%"], ["Isolation", "12 tuned silicone decouplers"], ["Plinth", "layered cast acrylic"], ["Weight", "23 kg"]]
+specSource: "Figures from Vertere Acoustics. For official information, consult the maker."
+type: "Belt-drive turntable"
 pros: ["Carefully isolated at every stage", "Well-liked phono cables from the same house"]
 cons: ["Upgrades are costly", "Room and support affect the outcome"]
 pull: "It also means that the room has a vote in what the finished system costs."
-sources: [{"label": "vertereacoustics.com", "url": "https://www.vertereacoustics.com/rg-1"}, {"label": "vertereacoustics.com: a first in belgium audio show with atc and vertere vertere rg 1 reference", "url": "https://www.vertereacoustics.com/events/a-first-in-belgium-audio-show-with-atc-and-vertere-vertere-rg-1-reference-groove-on-atc-scm150a-vertere-mg1-mkii-magic-groove-on-atc-scm50a-special-edition-ft2jz"}, {"label": "What's Best Forum: vertere acoustics", "url": "https://www.whatsbestforum.com/tags/vertere-acoustics/"}, {"label": "Audiogon: any vertere acoustics owners out there that could provide feedback on t", "url": "https://forum.audiogon.com/discussions/any-vertere-acoustics-owners-out-there-that-could-provide-feedback-on-t/by_member?username=parkie"}, {"label": "Naim Audio Community: fm acoustics vertere show", "url": "https://community.naimaudio.com/t/fm-acoustics-vertere-show/22532?page=2"}, {"label": "Steve Hoffman Music Forums: relatively affordable new tt to lust after vertere dg 1", "url": "https://forums.stevehoffman.tv/threads/relatively-affordable-new-tt-to-lust-after-vertere-dg-1.838347/page-2#navigation"}, {"label": "audiotechnique.com: vertereacousticsrg 1referencegroove", "url": "https://www.audiotechnique.com/vertereacousticsrg-1referencegroove"}, {"label": "hifilink.fr: vertere rg 1 reference groove", "url": "https://www.hifilink.fr/boutique/sources-hifi/platine-vinyl/vertere-rg-1-reference-groove/"}]
-image: {"src": "../../assets/photos/fade-vertere-acoustics-rg-1-reference-1.webp", "alt": "The RG-1 Reference from the front: a stacked plinth of black and clear acrylic, a silver platter under a black mat, and at the right a tonearm carrying a purple-bodied cartridge.", "fit": "cover", "tone": "graphite", "credit": "Vertere Acoustics"}
-thumb: {"src": "../../assets/photos/fade-vertere-acoustics-rg-1-reference-1.webp", "alt": "The RG-1 Reference from the front: a stacked plinth of black and clear acrylic, a silver platter under a black mat, and at the right a tonearm carrying a purple-bodied cartridge.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Vertere: RG-1", "url": "https://www.vertereacoustics.com/rg-1"}, {"label": "Vertere: a show in Belgium", "url": "https://www.vertereacoustics.com/events/a-first-in-belgium-audio-show-with-atc-and-vertere-vertere-rg-1-reference-groove-on-atc-scm150a-vertere-mg1-mkii-magic-groove-on-atc-scm50a-special-edition-ft2jz"}, {"label": "What's Best Forum: Vertere", "url": "https://www.whatsbestforum.com/tags/vertere-acoustics/"}, {"label": "Audiogon: an owner's account of Vertere", "url": "https://forum.audiogon.com/discussions/any-vertere-acoustics-owners-out-there-that-could-provide-feedback-on-t"}, {"label": "Naim Audio Community: FM Acoustics and Vertere", "url": "https://community.naimaudio.com/t/fm-acoustics-vertere-show/22532?page=2"}, {"label": "Steve Hoffman Music Forums: Vertere DG-1", "url": "https://forums.stevehoffman.tv/threads/relatively-affordable-new-tt-to-lust-after-vertere-dg-1.838347/page-2"}, {"label": "Audiotechnique (Hong Kong): RG-1", "url": "https://www.audiotechnique.com/vertereacousticsrg-1referencegroove"}, {"label": "hifilink (France): RG-1 Reference Groove", "url": "https://www.hifilink.fr/boutique/sources-hifi/platine-vinyl/vertere-rg-1-reference-groove/"}, {"label": "Hi-Fi+: RG-1 and SG-1 tonearm (2014)", "url": "https://hifiplus.com/articles/sneak-peak-vertere-rg-1-turntable-and-sg-1-tonearm/"}]
+image: {"src": "../../assets/photos/cut-vertere-rg-1-front.webp", "alt": "The RG-1 from the front: layers of black and clear acrylic on polished feet, a silver platter with a black mat, and a tonearm with a purple cartridge", "fit": "contain", "tone": "studio", "credit": "Vertere Acoustics"}
+thumb: {"src": "../../assets/photos/cut-vertere-rg-1-front.webp", "alt": "The RG-1 from the front: layers of black and clear acrylic on polished feet, a silver platter with a black mat, and a tonearm with a purple cartridge", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 Somewhere there is a Roksan TMS3 whose owner has set the terms of its surrender. Nothing in the Vertere range beneath the RG-1 Reference would persuade them to part with it. At first hearing this sounds like a brisk dismissal of the DG-1, the MG-1 and the SG-1, until one learns that the same listener reckoned the SG-1, fitted with the Reference tonearm, the best front end they had heard. So the insult to the lower decks is also a compliment to one of them, the compliment to the flagship stops well short of a purchase, and loyalty to an old turntable has acquired a very precise exit clause. It is not an order.
 
-Other observers bring other yardsticks. One is the Linn LP-12, the incumbent in a great many British listening rooms. At a loftier altitude stand the Basis Inspiration or Work of Art and the TechDAS Air Force One, against which one visitor to the Vertere factory wished the RG-1 could be lined up side by side. The wish is a sensible one, because this is the company of rivals the price invites. In the UK the RG-1 costs around £30,000 to £32,000, depending on finish.
+Other observers bring other yardsticks. One is the Linn LP-12, the incumbent in a great many British listening rooms. At a loftier altitude stand the Basis Inspiration or Work of Art and the TechDAS Air Force One, against which one visitor to the Vertere factory wished the RG-1 could be lined up side by side. The wish is a sensible one, because this is the company of rivals the price invites. In the UK the RG-1 costs around £30,000 to £32,000, depending on finish and before a tonearm. In 2014 *Hi-Fi+* quoted £19,735 to £26,700 with one.
 
 ## The Price of Admission
 
@@ -47,9 +49,9 @@ The isolation is described as three stages of compliance and two of rigidity. It
 
 <!-- cut -->
 
-![Between the clear acrylic plates, red and black suspension springs sit in plain view alongside chrome-finished feet and adjusters.](../../assets/photos/fade-vertere-acoustics-rg-1-reference-2.webp)
+![A close view between the clear acrylic plates of the RG-1, with red and black silicone parts and polished steel feet](../../assets/photos/fade-vertere-rg-1-suspension.webp)
 
-*Between the clear acrylic plates, red and black suspension springs sit in plain view alongside chrome-finished feet and adjusters. Photo: Vertere Acoustics.*
+*Between the acrylic plates, the red and black silicone parts of the isolation are in plain view. Photo: Vertere Acoustics.*
 
 With the motor drive, the argument moves from mechanics to mains. Some versions come with the SG-1 MkII unit as standard. The Reference RG-1 Motor Drive is a separate, microprocessor-controlled linear supply with three independent transformers, two rectifier circuits and four fully regulated DC rails, housed in its own 4.2 kg enclosure measuring 214 by 450 by 58 mm. A synchronous motor takes its speed from the frequency it is fed and its smoothness, in good part, from the quality of that feed. Attending to the supply is therefore attending to the music's pitch. The unit also provides seven fine speed adjustments, from ±0.25% to ±3.00%. Whether all of this belongs in the basic price or among the extras is a matter on which the buyer of a £30,000 deck may hold firm views. Establish which drive is included before discussing anything else.
 
@@ -71,7 +73,7 @@ Threads have no balls or races to chatter, and an arm asked to ride every ripple
 
 ## Witnesses
 
-Testimony, then, and with it cross-examination. The most detailed comes from an Audiogon contributor known as parkie, whose previous decks include the SG-1, the Linn LP-12, the VPI Classic 1 and 3, several Regas, the Audio Note TT-1 and TT-2 Pro, the Luxman PD-289 and a NAD. He has heard cartridges from the Denon DL-103 up to the Goldfinger Statement, mostly moving coils, and he would not trade the RG-1 for any other table. This is long experience and a firm verdict. Yet a contented owner is not a neutral witness, and parkie himself mentions another owner who moved on from the RG-1 to a Nagra Reference turntable. The Vertere has not ended everybody's search.
+Testimony, then, and with it cross-examination. The most detailed comes from an owner on Audiogon, whose previous decks include the SG-1, the Linn LP-12, the VPI Classic 1 and 3, several Regas, the Audio Note TT-1 and TT-2 Pro, the Luxman PD-289 and a NAD. This owner has heard cartridges from the Denon DL-103 up to the Goldfinger Statement, mostly moving coils, and would not trade the RG-1 for any other table. This is long experience and a firm verdict. Yet a contented owner is not a neutral witness, and the same writer mentions another owner who moved on from the RG-1 to a Nagra Reference turntable. The Vertere has not ended everybody's search.
 
 The factory visitor who wanted the Basis and TechDAS comparisons was nevertheless confident that turntable and arm together constitute one of the very best record-playing systems in the world. A dealer-sourced assessment, which should be weighed with its source in mind, puts the RG-1 in a "sweet spot" that begins around the prices of Brinkmann and AMG designs and ends with the VPI Classic Direct Drive and Kronos. Beyond that, it suggests, one buys "more" rather than "better". The deck has also taken a Stereo Sound Grand Prix, reported as a 2026 award. That is a respectable endorsement, though a trophy cannot tell you how the RG-1 would fare against a particular rival on a given afternoon.
 

@@ -10,19 +10,21 @@ tier: "high"
 category: "amplification"
 product: "Naim Audio Statement NAP S1"
 dek: "Linear amplification, given all the weight and money it could want."
-summary: "Somewhere inside the Naim Statement NAP S1 is a gain stage that has been excused from ever meeting a loudspeaker. This is an odd privilege to grant in a power amplifier, a machine whose whole purpose is the meeting."
+summary: "Naim's NAP S1 splits a power amplifier into a stage that shapes the voltage and one that does the heavy work, inside a 101 kg tower. What owners have learned about its class, its partners and its warm-up."
 date: "2026-09-02"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$65,333 / each, 2015"
+price: "$65,333 / each, US, Enjoy the Music, 2015"
 priceUsd: 65333
-type: "Monoblock Power Amplifier"
+specs: [["Output", "746 W into 8 ohms, 1,450 W into 4"], ["Burst", "9 kW into 1 ohm"], ["Input", "one balanced XLR"], ["Dimensions", "940 × 256 × 383 mm"], ["Weight", "101 kg each"], ["Introduced", "2014"]]
+specSource: "Figures from Naim Audio. For official information, consult the maker."
+type: "Mono power amplifier"
 pros: ["Immense power and control", "Silent, convection-cooled chassis"]
 cons: ["Enormous size, weight and price", "Long warm-up"]
 pull: "Naim had lifted the limits on weight, cost and size, and kept only one, on how many people would want the result."
-sources: [{"label": "Naim Audio Community: nap s1 single wiring vs bi wiring kudos titan 808s with chord music", "url": "https://community.naimaudio.com/t/nap-s1-single-wiring-vs-bi-wiring-kudos-titan-808s-with-chord-music/46317/24"}, {"label": "Naim Audio Community: nap s1 single wiring vs bi wiring kudos titan 808s with chord music", "url": "https://community.naimaudio.com/t/nap-s1-single-wiring-vs-bi-wiring-kudos-titan-808s-with-chord-music/46317/18"}, {"label": "Naim Audio Community: statement amps", "url": "https://community.naimaudio.com/t/statement-amps/43097/40"}, {"label": "Enjoy the Music: Naim Statement NAC S1 Pre NAP S1 Amp Review", "url": "https://www.enjoythemusic.com/superioraudio/equipment/0415/Naim_Statement_NAC_S1_Pre_NAP_S1_Amp_Review.htm"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/articles/page/26/?page=79&y=0"}, {"label": "Hi-Fi+: naim audio statement 500 series amplifiers", "url": "https://test.hifiplus.com/articles/naim-audio-statement-500-series-amplifiers/"}, {"label": "TMR Audio: naim statement nap s1 monoblock power amplifier pair demo w warranty", "url": "https://tmraudio.com/fresh-arrivals/naim-statement-nap-s1-monoblock-power-amplifier-pair-demo-w-warranty/"}, {"label": "homecinemachoice.com: naim audio unveils ultra high end mono power amp", "url": "https://www.homecinemachoice.com/content/naim-audio-unveils-ultra-high-end-mono-power-amp"}]
-image: {"src": "../../assets/photos/fade-naim-audio-statement-nap-s1-1.webp", "alt": "Three black cabinets seen from behind: binding posts and IEC inlets on the outer pair, a small congress of connectors in the middle", "fit": "cover", "tone": "graphite", "credit": "overtureav.com"}
-thumb: {"src": "../../assets/photos/fade-naim-audio-statement-nap-s1-1.webp", "alt": "Three black cabinets seen from behind: binding posts and IEC inlets on the outer pair, a small congress of connectors in the middle", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Naim Audio Community: single wiring and Titan 808s", "url": "https://community.naimaudio.com/t/nap-s1-single-wiring-vs-bi-wiring-kudos-titan-808s-with-chord-music/46317/24"}, {"label": "Naim Audio Community: bi-wiring and Titan 808s", "url": "https://community.naimaudio.com/t/nap-s1-single-wiring-vs-bi-wiring-kudos-titan-808s-with-chord-music/46317/18"}, {"label": "Naim Audio Community: Statement amplifiers", "url": "https://community.naimaudio.com/t/statement-amps/43097/40"}, {"label": "Enjoy the Music: Naim Statement review", "url": "https://www.enjoythemusic.com/superioraudio/equipment/0415/Naim_Statement_NAC_S1_Pre_NAP_S1_Amp_Review.htm"}, {"label": "Hi-Fi+: Statement and 500 Series", "url": "https://test.hifiplus.com/articles/naim-audio-statement-500-series-amplifiers/"}, {"label": "TMR Audio: NAP S1 demonstration pair", "url": "https://tmraudio.com/fresh-arrivals/naim-statement-nap-s1-monoblock-power-amplifier-pair-demo-w-warranty/"}, {"label": "Home Cinema Choice: NAP S1 announced", "url": "https://www.homecinemachoice.com/content/naim-audio-unveils-ultra-high-end-mono-power-amp"}, {"label": "The Audio Beat: Naim Statement (2015)", "url": "https://www.theaudiobeat.com/equipment/naim_statement.htm"}, {"label": "Stereophile: Naim's Statement amplifier (2014)", "url": "https://www.stereophile.com/content/naim%E2%80%99s-statement-amplifier"}]
+image: {"src": "../../assets/photos/fade-naim-statement-rear.webp", "alt": "The full Statement system from behind: two black NAP S1 power amplifiers on either side of the NAC S1 preamplifier", "fit": "cover", "tone": "graphite", "credit": "overtureav.com"}
+thumb: {"src": "../../assets/photos/fade-naim-statement-rear.webp", "alt": "The full Statement system from behind: two black NAP S1 power amplifiers on either side of the NAC S1 preamplifier", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -56,11 +58,15 @@ The verticality has a purpose, and it is a social one. The power supply lives at
 
 Downstairs does the heavy lifting. Naim's figures are 746 W into 8 ohms and 1,450 W into 4 ohms, very nearly a doubling as the load halves, followed by a burst capability of 9 kW into 1 ohm. Few households contain a 1 ohm loudspeaker, and fewer require nine kilowatts of it, but the figure describes an amplifier unlikely to be flustered when an awkward speaker's impedance dips during a loud passage.
 
+![The NAP S1 without its covers: circuit boards on shelves in a metal frame, with large black capacitors at the base](../../assets/photos/fade-naim-nap-s1-interior.webp)
+
+*The interior at CES in 2014, with the power supply at the base and the signal boards above it. Photo: stereophile.com.*
+
 One professional reviewer heard the difference where one would expect to find it. The NAP 500 DR, from the series below, was judged to get close, but the Statement hit with greater visceral punch and had a stentorian bottom end, which only loudspeakers approaching full-range designs fully revealed. It is a sensible qualification. A reserve of current has its plainest work in the bass, and a speaker that gives up before the bottom octave cannot report on what the basement is doing.
 
-![Finned flanks, a brushed metal knob at the centre and a small "stream" label: the black three-part arrangement poses for its portrait](../../assets/photos/fade-naim-audio-statement-nap-s1-2.webp)
+![The Statement system from above: finned power amplifiers left and right, and a large volume knob on the preamplifier between them](../../assets/photos/cut-naim-statement-above.webp)
 
-*Finned flanks, a brushed metal knob at the centre and a small "stream" label: the black three-part arrangement poses for its portrait. Photo: Naim Audio.*
+*From above, the volume knob belongs to the preamplifier. The finned towers on either side are the NAP S1s. Photo: Naim Audio.*
 
 The connections are briskly stated. Each monoblock accepts one balanced XLR input. At the other end are custom binding posts in silver-plated phosphor bronze, which take spades or 4 mm banana plugs: bronze for its spring and durability, silver on the surface for its conductivity.
 
@@ -78,9 +84,9 @@ Output impedance has been discussed with rather more precision. One technically 
 
 Warming up is a matter of faith and patience. One member reports that the NAPs need several hours to a few days to come properly on song. The same member, elsewhere, puts the figure for Statement amplifiers at more than three months, and advises against frequent powering down. Readers may choose whichever interval suits their temperament. Circuits do change behaviour as they approach thermal equilibrium, and a large chassis cooled by convection will take its time about it, but a season is a long while to wait for a heatsink. Anyone arranging a demonstration might reasonably ask how long the amplifiers have been switched on.
 
-![Two black tiers, vertical ribs, spiked feet and a strip of light at the seam](../../assets/photos/fade-naim-audio-statement-nap-s1-3.webp)
+![The Statement from the side, showing the deep vertical cooling fins and a band of clear acrylic between base and upper section](../../assets/photos/cut-naim-statement-side.webp)
 
-*Two black tiers, vertical ribs, spiked feet and a strip of light at the seam. Photo: Naim Audio.*
+*The fins of one NAP S1, and the acrylic band that separates power supply from signal. Photo: Naim Audio.*
 
 ## The Company It Keeps
 
@@ -96,6 +102,6 @@ Those going passive may care for a homely detail. In a discussion of Kudos Titan
 
 Outside the family, a professional reviewer placed the NAP S1 among the three best amplifiers he had heard, alongside the Soulution 725 and 701 and the Kondo M1000 MkII with Kagura, and described the Naim as the most neutral of the three in tonal accuracy. Put that beside the stentorian bass and a more particular portrait emerges: an amplifier forceful at the foundations that does not tint the voices above them. It sits well with an architecture meant to keep the loudspeaker's demands away from the stage that shapes the voltage. Dissent exists. A dealer reportedly preferred a Linn pre and power combination to the Naim Statement set at a comparative event, although the Statement preamplifier was not used in the main tournament, a footnote that rather complicates the scoring.
 
-Money, having been excused from the design brief, returns at the till. A 2015 review listed each NAP S1 at $65,333, the complete Statement system was priced at around £235,000 in the UK, and a dealer's demonstration pair has been advertised against a list price of $199,998. The distance from the 500 Series is large enough to make a gradual ascent awkward, and the floor space must be found as well as the funds. A prospective owner should measure the room, question the joists and consider the stairs.
+Money, having been excused from the design brief, returns at the till. One 2015 review listed each NAP S1 at $65,333 and another, late that year, at $76,000; the complete Statement system was priced at around £235,000 in the UK, and a dealer's demonstration pair has been advertised against a list price of $199,998. The distance from the 500 Series is large enough to make a gradual ascent awkward, and the floor space must be found as well as the funds. A prospective owner should measure the room, question the joists and consider the stairs.
 
 When the Statement appeared in 2014 it was intended as a short run, and nobody had cast it as the company's flagship. Buyers had other ideas, and it is still in the catalogue. Naim had lifted the limits on weight, cost and size, and kept only one, on how many people would want the result. That was the estimate it got wrong. It leaves an awkward question for the sensible amplifiers further down the range, where one box must raise the voltage, find the current and answer the door as well: how much of what we have taken for their character was only the strain of doing everything at once?

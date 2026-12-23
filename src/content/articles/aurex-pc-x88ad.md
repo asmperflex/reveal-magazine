@@ -10,18 +10,20 @@ tier: "high"
 category: "analogue"
 product: "Aurex PC-X88AD"
 dek: "A cassette deck with its own language for noise, understood by nobody else."
-summary: "One tester found that ADRES cut tape noise further than Dolby B, and placed it closer to Dolby C. A forum poster looked at the same deck, the Aurex PC-X88AD, and noticed what it lacked: a second capstan."
+summary: "Toshiba's Aurex PC-X88AD put its money into ADRES, a noise reduction system that no other maker's deck could read. What it offers a home recordist, where the mechanism is modest, and what to test after forty years."
 date: "2026-09-02"
 updated: "2026-12-23"
 readMinutes: 8
-price: "£199 / 1981"
-type: "Cassette Deck"
+price: "¥99,800 / Japan, 1981"
+specs: [["Noise reduction", "ADRES and Dolby B"], ["Heads", "three"], ["Response", "20 Hz to 20 kHz, metal tape"], ["Wow and flutter", "0.035% WRMS"], ["Signal to noise", "88 dB with ADRES"], ["Weight", "4.8 kg"]]
+specSource: "Figures from Audio Database and Radiomuseum."
+type: "Three-head cassette deck"
 pros: ["Very quiet with ADRES", "Serious engineering inside"]
 cons: ["Tapes made with ADRES need ADRES to play", "Single capstan"]
 pull: "The bargain holds only if the second moment understands the first."
-sources: [{"label": "Naim Audio Community: system pics 2022", "url": "https://community.naimaudio.com/t/system-pics-2022/20888/3961"}, {"label": "AudioKarma: who uses noise reduction i cant stand it", "url": "https://audiokarma.org/forums/threads/who-uses-noise-reduction-i-cant-stand-it.168891/"}, {"label": "Naim Audio Community: system pics 2022", "url": "https://community.naimaudio.com/t/system-pics-2022/20888/3959"}, {"label": "AudioKarma: new amp new setup", "url": "https://audiokarma.org/forums/threads/new-amp-new-setup.168274/#post-1995625"}, {"label": "stereo.ru", "url": "https://stereo.ru/users/@AlexDao/comments"}, {"label": "StereoNET: toshiba aurex pc x88ad cassette deck", "url": "https://www.stereonet.com/forums/classifieds/item/17672-toshiba-aurex-pc-x88ad-cassette-deck/"}]
-image: {"src": "../../assets/photos/fade-aurex-pc-x88ad-1.webp", "alt": "The Aurex PC-X88AD in black with a cassette loaded, showing its tape counter, twin illuminated level meters and large knob. A small silver unit stands at left.", "fit": "cover", "tone": "graphite", "credit": "audio-database.com"}
-thumb: {"src": "../../assets/photos/fade-aurex-pc-x88ad-1.webp", "alt": "The Aurex PC-X88AD in black with a cassette loaded, showing its tape counter, twin illuminated level meters and large knob. A small silver unit stands at left.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Naim Audio Community: owners' systems, 2022", "url": "https://community.naimaudio.com/t/system-pics-2022/20888/3961"}, {"label": "AudioKarma: who uses noise reduction?", "url": "https://audiokarma.org/forums/threads/who-uses-noise-reduction-i-cant-stand-it.168891/"}, {"label": "Naim Audio Community: a second deck, 2022", "url": "https://community.naimaudio.com/t/system-pics-2022/20888/3959"}, {"label": "AudioKarma: new amplifier, new setup", "url": "https://audiokarma.org/forums/threads/new-amp-new-setup.168274/"}, {"label": "stereo.ru (Russia): cassette deck list", "url": "https://stereo.ru/users/@AlexDao/comments"}, {"label": "StereoNET: PC-X88AD listing", "url": "https://www.stereonet.com/forums/classifieds/item/17672-toshiba-aurex-pc-x88ad-cassette-deck/"}, {"label": "Audio Database (Japan): Aurex PC-X88AD", "url": "https://audio-database.com/AUREX/player/pc-x88ad.html"}, {"label": "Radiomuseum: Aurex PC-X88AD", "url": "https://www.radiomuseum.org/r/toshiba_aurex_pc_x88ad.html"}]
+image: {"src": "../../assets/photos/fade-aurex-pc-x88ad-front.webp", "alt": "The PC-X88AD in black with a cassette loaded, two lit level meters and a large recording knob, and a small silver ADRES unit leaning at the left", "fit": "cover", "tone": "graphite", "credit": "audio-database.com"}
+thumb: {"src": "../../assets/photos/fade-aurex-pc-x88ad-front.webp", "alt": "The PC-X88AD in black with a cassette loaded, two lit level meters and a large recording knob, and a small silver ADRES unit leaning at the left", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -31,7 +33,7 @@ They were attending to different things, and a cassette deck is one of the few a
 
 ## Where the Money Went
 
-Aurex was Toshiba's upscale audio name, and the PC-X88AD was a premium three-head machine within it. The date usually given is 1981, though some sources say 1980 or 1982. One owner recalled that it cost £199 in 1981, and a German forum post puts the price at about 1,000 DM. Both are recollections, best held loosely.
+Aurex was Toshiba's upscale audio name, and the PC-X88AD was a premium three-head machine within it. The date usually given is 1981, though some sources say 1980 or 1982. A Japanese reference site gives the original price as ¥99,800. One owner recalled that it cost £199 in Britain in 1981, and a German forum post puts it at about 1,000 DM. The last two are recollections, best held loosely.
 
 The clearest sign of the designers' priorities is inside. ADRES, short for Automatic Dynamic Range Expansion System, was Toshiba's proprietary method of noise reduction, and here it occupies a separate large circuit board carrying four compander and expander units. A companding system has two jobs, one during recording and one during playback. A three-head deck can do both at once, because one head section writes while another reads what has just been written, and a stereo machine has two channels to serve. Two jobs, two channels, four units. The listener can therefore monitor off the tape with the noise reduction working, and judge a recording as it is being made instead of discovering its faults on rewind.
 
@@ -47,7 +49,7 @@ All this can be read as a company putting its effort where it had something of i
 
 Noise reduction of the companding kind is an agreement between two moments. The deck squeezes the dynamic range as it records, lifting quiet material clear of the tape's own hiss, then opens the range out again on replay, pushing the hiss down as the music returns to its proper proportions. The bargain holds only if the second moment understands the first.
 
-With ADRES the claimed gain is large. A figure of about 22 to 25 dB of added noise reduction is quoted for it, while the manual claims 30 dB, a number one owner finds excessive. The basic signal-to-noise specification is 60 dB. Whichever ADRES figure is nearer the truth, the tester's comparison with Dolby C suggests an improvement that would matter most where cassette hiss usually shows itself: the tail of a piano note, the pause between movements, the slow fade at the end of a side.
+With ADRES the claimed gain is large. A figure of about 22 to 25 dB of added noise reduction is quoted for it, while the manual claims 30 dB, a number one owner finds excessive. The basic signal-to-noise specification is 60 dB, and 88 dB is listed with ADRES in use. Whichever ADRES figure is nearer the truth, the tester's comparison with Dolby C suggests an improvement that would matter most where cassette hiss usually shows itself: the tail of a piano note, the pause between movements, the slow fade at the end of a side.
 
 The price of that quiet is paid in company. A tape encoded with ADRES is fully compatible only with decks that have ADRES. Carried to a car or a friend's machine without the matching decoder, it arrives still compressed, its loud and soft passages drawn toward each other and its tonal balance liable to sound wrong. For someone who records and replays at one desk, this hardly matters. For someone who exchanges tapes, it matters a great deal.
 

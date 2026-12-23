@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Gingko Audio ClaraVu"
 dek: "A small monitor with two woofers behind a single cone, and a subwoofer for the rest."
-summary: "Each Gingko ClaraVu 7 contains a woofer that its owner will never see. It sits directly behind the one he can see, sealed in a paperboard tube, and it does not make the speaker play deeper than its modest size suggests."
+summary: "Gingko's ClaraVu 7 hides a second woofer behind the first to shrink the box, then sells the missing bass separately. How it suits small valve amplifiers, why it needs space behind it, and what the full system costs."
 date: "2026-09-03"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$4,995 / pair"
+price: "$4,995 / pair, Mk.3, US"
 priceUsd: 4995
-type: "Floorstanding Speaker"
+specs: [["Drivers", "1 in dome, ribbon, two 6.5 in woofers"], ["Response", "45 Hz to 20 kHz, ±3 dB"], ["Sensitivity", "85 dB"], ["Impedance", "10 ohms, 8 minimum"], ["Dimensions", "22 × 9 × 15 in"], ["Weight", "47 lb"]]
+specSource: "Figures from Gingko Audio and Positive Feedback. For official information, consult the maker."
+type: "Stand-mounted loudspeaker"
 pros: ["Good bass detail", "Wide praise when paired with its subwoofer"]
 cons: ["Not bass-heavy by itself", "Less generous with a full orchestra"]
 pull: "Every compact speaker makes that bargain, and most prefer to keep quiet about it."
-sources: [{"label": "Stereophile: gingko audio", "url": "https://stereophile.com/content/gingko-audio?qt-related_posts=0"}, {"label": "SoundStage!", "url": "https://soundstagehifi.com/index.php?Itemid=4&catid=55:full-length-reviews&id=153:gingko-audio-claravu-7-loudspeakers&option=com_content&view=article"}, {"label": "Dagogo: rmaf coverage part i", "url": "https://www.dagogo.com/2012-rmaf-coverage-part-i/3/"}, {"label": "Audiogon: gingko audio claravu monitor cleaning systems", "url": "https://www.audiogon.com/listings/lis8ih37-gingko-audio-claravu-monitor-cleaning-systems"}, {"label": "Hifisentralen (Norway): stvlokk plexiglass", "url": "https://www.hifisentralen.no/forumet/threads/st%C3%B8vlokk-plexiglass.86120/"}, {"label": "Audiogon: denafrips dac owner impressions feedback general discussion que", "url": "https://forum.audiogon.com/discussions/denafrips-dac-owner-impressions-feedback-general-discussion-que/post?postid=1548444#1548444"}, {"label": "AudioKarma: aftermarket blues ii", "url": "https://audiokarma.org/forums/threads/aftermarket-blues-ii.683629/"}, {"label": "ginkgoaudio.com", "url": "http://www.ginkgoaudio.com/wp-content/uploads/2016/01/ClaraVu7FullRangeManual.pdf"}, {"label": "denafrips.com: single post", "url": "https://www.denafrips.com/single-post/2018/04/22/post-axpona"}]
-image: {"src": "../../assets/photos/fade-gingko-audio-claravu-1.webp", "alt": "From the wider Gingko Audio range, not the ClaraVu.", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-gingko-audio-claravu-1.webp", "alt": "From the wider Gingko Audio range, not the ClaraVu.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Gingko Audio at RMAF 2012", "url": "https://stereophile.com/content/gingko-audio?qt-related_posts=0"}, {"label": "SoundStage! Hi-Fi: ClaraVu 7 review", "url": "https://soundstagehifi.com/index.php?Itemid=4&catid=55:full-length-reviews&id=153:gingko-audio-claravu-7-loudspeakers&option=com_content&view=article"}, {"label": "Dagogo: RMAF 2012", "url": "https://www.dagogo.com/2012-rmaf-coverage-part-i/3/"}, {"label": "Audiogon: ClaraVu listing", "url": "https://www.audiogon.com/listings/lis8ih37-gingko-audio-claravu-monitor-cleaning-systems"}, {"label": "Audiogon: Denafrips owners' impressions", "url": "https://forum.audiogon.com/discussions/denafrips-dac-owner-impressions-feedback-general-discussion-que/post?postid=1548444#1548444"}, {"label": "Gingko Audio: ClaraVu 7 manual (PDF)", "url": "http://www.ginkgoaudio.com/wp-content/uploads/2016/01/ClaraVu7FullRangeManual.pdf"}, {"label": "Denafrips: after AXPONA 2018", "url": "https://www.denafrips.com/single-post/2018/04/22/post-axpona"}, {"label": "Positive Feedback: ClaraVu 7 and bass module (2013)", "url": "https://positive-feedback.com/Issue67/gingko_claravu7.htm"}, {"label": "Positive Feedback: ClaraVu 7", "url": "https://positive-feedback.com/Issue47/claravu7.htm"}]
+image: {"src": "../../assets/photos/melt-gingko-claravu-finishes.webp", "alt": "Three ClaraVu 7 loudspeakers in maple, cherry and black, each with one visible woofer below a small tweeter", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
+thumb: {"src": "../../assets/photos/melt-gingko-claravu-finishes.webp", "alt": "Three ClaraVu 7 loudspeakers in maple, cherry and black, each with one visible woofer below a small tweeter", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -91,6 +93,10 @@ Still, I concede the second point, and it is a large one. Given that clearance a
 Which leaves the bass, and the bill.
 
 The matching module repeats the monitor's idea: two 6.5-inch paper cones, isobaric, one behind the other. It adds an amplifier rated at 75 watts into 8 ohms and 100 watts into 4, with controls for volume, crossover frequency and phase. It accepts low-level interconnects or speaker-level wires, so the owner of a simple valve integrated without a line output is not shut out. Each module weighs 48 pounds.
+
+![A ClaraVu 7 in a reviewer's room, standing on its matching bass module, beside a small valve amplifier](../../assets/photos/fade-gingko-claravu-with-module.webp)
+
+*The ClaraVu 7 on its bass module, in a reviewer's room with valve amplification. Photo: positive-feedback.com.*
 
 The arithmetic is plain. Monitors at $4,995 a pair and two modules at $4,000 make $8,995, which squares with the $9,000 system of 2018. My suspicion of staged buying eases a little here, because the monitors work without the modules, the later purchase shares their driver arrangement, and the crossover and phase controls let the owner fit one to the other in his own room. The same reviewer who found the speakers light in the bass advised that they may benefit from a very high-quality subwoofer, as opposed to the typical home-theatre article. That is advice to spend carefully. It also confirms that the question of weight is real.
 
