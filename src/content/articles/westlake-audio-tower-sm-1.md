@@ -14,15 +14,15 @@ summary: "Each one weighs 442 kilograms. Before the Westlake Audio Tower SM-1 ha
 date: "2026-10-25"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$260,000"
+price: "$260,000 / with internal crossovers, later listing"
 priceUsd: 260000
 type: "Floorstanding Speaker"
 pros: ["Realistic scale from a five-way design", "High sensitivity"]
 cons: ["Substantial appetite for current", "Reveals a problem in a mix without softening it"]
 pull: "A speaker voiced to reveal a problem in a mix has little reason to add warmth that was not captured."
-sources: [{"label": "Audiogon: westlake audio tower sm1", "url": "https://www.audiogon.com/listings/westlake-audio-tower-sm1"}, {"label": "What's Best Forum: what do we think of westlake audio speakers specifically the sm1", "url": "https://www.whatsbestforum.com/threads/what-do-we-think-of-westlake-audio-speakers-specifically-the-sm1.18283/#footer"}, {"label": "AudioKarma: worlds most expensive speaker", "url": "https://audiokarma.org/forums/threads/worlds-most-expensive-speaker.420361/#post-5365987"}, {"label": "Hifisentralen (Norway): the best studio monitor presentdayproduction ever used", "url": "https://www.hifisentralen.no/forumet/threads/the-best-studio-monitor-presentdayproduction-ever-used.105551/#post-3658166"}, {"label": "stereo.ru: m7 skolko vesit horoshiy zvuk akusticheskie sistemy westlake audio tower sm 1", "url": "https://stereo.ru/p/653m7-skolko-vesit-horoshiy-zvuk-akusticheskie-sistemy-westlake-audio-tower-sm-1/23955"}, {"label": "thevintageknob.org", "url": "https://thevintageknob.org/oldtvk/AJW/SM1/SM1.html"}]
-image: {"src": "../../assets/photos/fade-westlake-audio-tower-sm-1-1.webp", "alt": "The Tower SM-1 in walnut: two woofers, a midrange driver and a horn tweeter, seen in three-quarter view", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-westlake-audio-tower-sm-1-1.webp", "alt": "The Tower SM-1 in walnut: two woofers, a midrange driver and a horn tweeter, seen in three-quarter view", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: Westlake Tower SM-1, 2012 listing", "url": "https://www.audiogon.com/listings/westlake-audio-tower-sm1"}, {"label": "The Vintage Knob: Westlake SM-1", "url": "https://thevintageknob.org/oldtvk/AJW/SM1/SM1.html"}, {"label": "Stereo.ru: how much does good sound weigh", "url": "https://stereo.ru/p/653m7-skolko-vesit-horoshiy-zvuk-akusticheskie-sistemy-westlake-audio-tower-sm-1"}, {"label": "What's Best Forum: Westlake and the SM-1", "url": "https://www.whatsbestforum.com/threads/what-do-we-think-of-westlake-audio-speakers-specifically-the-sm1.18283/"}, {"label": "AudioKarma: the world's most expensive speaker", "url": "https://audiokarma.org/forums/threads/worlds-most-expensive-speaker.420361/"}, {"label": "Hifisentralen (Norway): the best studio monitor", "url": "https://www.hifisentralen.no/forumet/threads/the-best-studio-monitor-presentdayproduction-ever-used.105551/"}]
+image: {"src": "../../assets/photos/cut-westlake-audio-tower-sm-1-walnut.webp", "alt": "The Tower SM-1 in walnut: an 18-inch woofer at top and bottom, a midbass cone and the horn section between them", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-westlake-audio-tower-sm-1-walnut.webp", "alt": "The Tower SM-1 in walnut: an 18-inch woofer at top and bottom, a midbass cone and the horn section between them", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -60,11 +60,11 @@ One dealer has nonetheless proposed the Tower as a partner for low-powered singl
 
 The sensitivity figure has had its own small argument. The official rating is 101 dB at one metre for 2.83 volts, while the Norwegian listing gives 101 dB for one watt. The two are not interchangeable: 2.83 volts into 4 ohms is about two watts, which makes the official figure equivalent to roughly 98 dB for one.
 
-On Audiokarma, some have wondered whether "ultra high efficiency" is the right phrase at all. Others answer that the number is an average held across a very wide bandwidth. A forum member called bowtie427ss, who describes Westlake's speakers as hand-built, with hand-wound inductors and matched components, makes the same point. It seems a fair one. A horn playing only the middle frequencies has an easier life than a system asked to reach 20 Hz.
+On Audiokarma, some have wondered whether "ultra high efficiency" is the right phrase at all. Others answer that the number is an average held across a very wide bandwidth. Another member, who describes Westlake's speakers as hand-built, with hand-wound inductors and matched components, makes the same point. It seems a fair one. A horn playing only the middle frequencies has an easier life than a system asked to reach 20 Hz.
 
 ## Flat, and Whether That Is a Complaint
 
-The most interesting criticism of Westlake comes close to praising it by its own standards. Amir, a member of What's Best Forum, heard a pair of the company's speakers at CES and found the sound flat and boring. He also noted that they were played very loudly without distortion. He was careful about the limits of his remarks: this was a show impression of about fifteen minutes, and he did not remember the model number. His verdict therefore speaks to the house voice, and cannot be pinned on the Tower.
+The most interesting criticism of Westlake comes close to praising it by its own standards. A member of What's Best Forum heard a pair of the company's speakers at CES and found the sound flat and boring. He also noted that they were played very loudly without distortion. He was careful about the limits of his remarks: this was a show impression of about fifteen minutes, and he did not remember the model number. His verdict therefore speaks to the house voice, and cannot be pinned on the Tower.
 
 His advice was not to expect a euphonic presentation. He set Westlake against the Focal Stella Utopia as a stark example of how professional monitor voicing differs from audiophile voicing, and suggested that some tastes would not be served.
 
@@ -72,7 +72,7 @@ That is useful counsel. A speaker voiced to reveal a problem in a mix has little
 
 "Flat" is a curious word in this setting, because an engineer might accept it gladly. A listener at home may use it to mean that nothing leaned forward to greet him. Both can be honest. Another enthusiast has pointed toward the Nola Concert Grand Reference Gold as a more audiophile-minded alternative at a similar price, a reminder that buyers at this level are choosing a temperament.
 
-There are warmer recollections too. A contributor called ddk holds that Westlake speakers of the 1980s were better than the competing models from JBL and TAD. An Audiokarma member said that his own Westlakes surpassed every speaker he had owned except the Eggleston Works Andra. Neither remark concerns this flagship specifically, but both come from people who had other things to listen to.
+There are warmer recollections too. One contributor holds that Westlake speakers of the 1980s were better than the competing models from JBL and TAD. An Audiokarma member said that his own Westlakes surpassed every speaker he had owned except the Eggleston Works Andra. Neither remark concerns this flagship specifically, but both come from people who had other things to listen to.
 
 The Tower's paradox lies here. What made a monitor valuable at work was its refusal to take sides. Brought home, that refusal can sound to one person like freedom from interference and to another like a lack of charm. Multi-amplification gives an owner some room to adjust levels and match electronics, though using it to flatter every record would rather defeat the purpose of the thing.
 
@@ -84,7 +84,7 @@ Stereo.ru, sensibly, did not have the speakers transported for its review. It he
 
 The comments that followed were pleasingly practical. One noted how difficult it was to get behind the speakers, which matters when there are several pairs of connections to make. Another observed that the room had no acoustic treatment, despite the cost of what stood in it. Both bear on the original problem. A control room is prepared for its monitors. A house usually is not, and a system able to play this loudly and this low will excite whatever the room is inclined to do.
 
-Later listings put the price at $260,000 with internal crossovers and $250,000 without. A member of diyAudio has argued that the parts represent a small fraction of such sums and that the buyer is paying mostly for craftsmanship. The defence is that the craftsmanship is real, spent on a custom-built product made in very small numbers. How much winding an inductor by hand is worth remains a matter for each purchaser, and the sceptic is entitled to ask.
+Later listings put the price at $260,000 with internal crossovers and $250,000 without. The used market is kinder: a pair built in 2009 was offered from Germany in 2012 at $100,000. A member of diyAudio has argued that the parts represent a small fraction of such sums and that the buyer is paying mostly for craftsmanship. The defence is that the craftsmanship is real, spent on a custom-built product made in very small numbers. How much winding an inductor by hand is worth remains a matter for each purchaser, and the sceptic is entitled to ask.
 
 Scarcity adds another consideration. A Chinese forum post notes that large TAD woofers have become almost impossible to buy, and describes Westlake's stock of them as the owner's collection. Anyone contemplating a pair today should ask about spare drivers first and amplifiers second.
 

@@ -10,22 +10,24 @@ tier: "high"
 category: "loudspeakers"
 product: "Blumenhofer Acoustics Genuin FS 1"
 dek: "One horn, one woofer and one seam between them, in the place where a fault would be heard."
-summary: "Before the Blumenhofer Genuin FS 1 asks for an amplifier, it asks for floor. Thirty square metres or more is the space in which the HiFi-Stars reviewer placed it, and the figure is reasonable."
+summary: "Blumenhofer's Genuin FS 1 joins a sixteen-inch paper cone to a horn at 850 Hz, in the middle of the voice. How the MK 3 differs from its elders, what drives it, and how much floor it wants."
 date: "2026-09-09"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€28,800–35,000 / pair"
-type: "Floorstanding Speaker"
-pros: ["Detailed, airy treble in the Mk 2", "Fine woodwork"]
+price: "€28,800–35,000 / pair, by version and year"
+specs: [["Drivers", "16 in paper woofer, 1.4 in compression driver"], ["Crossover", "850 Hz"], ["Response", "35 Hz to 20 kHz, ±2 dB"], ["Efficiency", "96 dB"], ["Impedance", "8 ohms"], ["Dimensions", "1160 × 450 × 620 mm"], ["Weight", "60 kg each"]]
+specSource: "Figures from Blumenhofer Acoustics for the MK 3. For official information, consult the maker."
+type: "Floorstanding horn loudspeaker"
+pros: ["Efficient enough for thirty valve watts", "Horn level and impedance can be set to suit room and amplifier"]
 cons: ["Needs around thirty square metres", "Long running-in"]
 pull: "The cost is that the floor joins the acoustic design, and the gap beneath the cabinet must be respected."
-sources: [{"label": "blumenhofer-acoustics.com: GenuinFS1 3", "url": "https://blumenhofer-acoustics.com/Products/SerieGenuin/GenuinFS1-3/GenuinFS1-3.php?categories=Sweden"}, {"label": "blumenhofer-acoustics.com: 06 05 HiFi Stars 47 Genuin FS1 Mk III web", "url": "https://www.blumenhofer-acoustics.com/resources/Test/2020_06_05-HiFi-Stars_47_Genuin_FS1_Mk_III-web.pdf"}, {"label": "blumenhofer-acoustics.com: GenuinFS1 3", "url": "https://www.blumenhofer-acoustics.com/Products/SerieGenuin/GenuinFS1-3/GenuinFS1-3.php?id=7513213695209482769/things-change&lang=it"}, {"label": "What's Best Forum: keithrs dream speaker search", "url": "https://www.whatsbestforum.com/threads/keithrs-dream-speaker-search.27069/page-148"}, {"label": "hifivision.com: which amp for be 718 and ayon cd 1s", "url": "https://www.hifivision.com/threads/which-amp-for-be-718-and-ayon-cd-1s.12193/page-4"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/16175-carsten-r/&pageNo=67"}, {"label": "Hifisentralen (Norway): fotos af jeres hjttalere", "url": "https://www.hifisentralen.no/forumet/threads/fotos-af-jeres-h%C3%B8jttalere.97726/page-4#post-3016571"}, {"label": "connect.de: lautsprecher blumenhofer genuin fs1 329252", "url": "https://www.connect.de/testbericht/lautsprecher-blumenhofer-genuin-fs1-329252.html"}, {"label": "hificlub.co.kr", "url": "https://www.hificlub.co.kr/review?bmode=view&idx=162973809&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mzt9&t=board"}]
-image: {"src": "../../assets/photos/fade-blumenhofer-acoustics-genuin-fs-1-1.webp", "alt": "A later version of the Genuin FS 1: light wood veneer, a large woofer below, and the horn with its dark grey mouth mounted on top", "fit": "cover", "tone": "graphite", "credit": "eligoaudioculture.com"}
-thumb: {"src": "../../assets/photos/fade-blumenhofer-acoustics-genuin-fs-1-1.webp", "alt": "A later version of the Genuin FS 1: light wood veneer, a large woofer below, and the horn with its dark grey mouth mounted on top", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Blumenhofer Acoustics: Genuin FS 1 MK 3", "url": "https://blumenhofer-acoustics.com/Products/SerieGenuin/GenuinFS1-3/GenuinFS1-3.php?categories=Sweden"}, {"label": "HiFi-Stars 47 (Germany): Genuin FS 1 MK 3, 2020 (PDF)", "url": "https://www.blumenhofer-acoustics.com/resources/Test/2020_06_05-HiFi-Stars_47_Genuin_FS1_Mk_III-web.pdf"}, {"label": "What's Best Forum: a dream speaker search", "url": "https://www.whatsbestforum.com/threads/keithrs-dream-speaker-search.27069/page-148"}, {"label": "HiFiVision (India): amplifier choices", "url": "https://www.hifivision.com/threads/which-amp-for-be-718-and-ayon-cd-1s.12193/page-4"}, {"label": "Analog Forum (Germany): show impressions", "url": "https://www.analog-forum.de/wbboard/index.php?user-post-list/16175-carsten-r/&pageNo=67"}, {"label": "Hifisentralen (Norway): photographs of members' loudspeakers", "url": "https://www.hifisentralen.no/forumet/threads/fotos-af-jeres-h%C3%B8jttalere.97726/page-4"}, {"label": "connect (Germany): the original Genuin FS 1", "url": "https://www.connect.de/testbericht/lautsprecher-blumenhofer-genuin-fs1-329252.html"}, {"label": "HiFi Club (Korea): Genuin FS 1 MK 3", "url": "https://www.hificlub.co.kr/review?bmode=view&idx=162973809&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mzt9&t=board"}]
+image: {"src": "../../assets/photos/fade-blumenhofer-fs-1-horn.webp", "alt": "The upper half of a Genuin FS 1: the square horn on its slotted rail above the sixteen-inch woofer, in light and dark veneer", "fit": "cover", "tone": "graphite", "credit": "eligoaudioculture.com"}
+thumb: {"src": "../../assets/photos/fade-blumenhofer-fs-1-horn.webp", "alt": "The upper half of a Genuin FS 1: the square horn on its slotted rail above the sixteen-inch woofer, in light and dark veneer", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-Before the Blumenhofer Genuin FS 1 asks for an amplifier, it asks for floor. Thirty square metres or more is the space in which the HiFi-Stars reviewer placed it, and the figure is reasonable. A sixteen-inch cone and a horn need some distance before their outputs arrive as one voice, and low notes need air in which to form. No dealer can supply this, and no cable will make up for its absence. The house has it or it does not.
+Before the Blumenhofer Genuin FS 1 asks for an amplifier, it asks for floor. Thirty square metres or more is the space in which the HiFi-Stars reviewer placed it, and the figure is reasonable. A sixteen-inch cone and a horn need some distance before their outputs arrive as one voice, and low notes need air in which to form. No dealer can supply this, and no cable will make up for its absence. The house has it or it does not. Prices have run from about €28,800 to €35,000 a pair, so the question is worth settling with a tape measure first.
 
 The speaker offers something in return. In its current form the FS 1 fires its reflex port downward, into the narrow space above the floor, and stands on three adjustable spikes. The port therefore meets a boundary whose distance is set by the design, whatever the walls may be doing, and three points of contact will settle on an uneven floor without rocking. The same reviewer found placement largely uncritical, with little excitation of the room. The bargain is clear enough: the listener supplies the area, and the speaker is less particular about where within it to stand.
 
@@ -55,9 +57,9 @@ The family resemblance helps to place the design. The FS 2 MK 2 uses the same th
 
 A German listener who heard the MK 2 in a very large room at the Mitteldeutsche Hifitage in 2018 called it an exception: a two-way with a very large woofer that had succeeded brilliantly. He counted the woofer as fifteen inches, although it is a sixteen-inch unit. The word "exception" is the more interesting measurement. It carries a trace of surprise, as if the type had disappointed him before.
 
-![A later version of the Genuin FS 1 as a pair on a wooden floor, the horns set above the large woofers and unfinished cables lying on the floor](../../assets/photos/fade-blumenhofer-acoustics-genuin-fs-1-2.webp)
+![Two Blumenhofer loudspeakers with large woofers and top-mounted horns on a workshop floor, cables lying loose](../../assets/photos/fade-blumenhofer-fs-1-pair.webp)
 
-*A later version of the Genuin FS 1 as a pair on a wooden floor, the horns set above the large woofers and unfinished cables lying on the floor. Photo: solid-foundation.gr.*
+*Two of the family during assembly; the one on the left has a slot in its front panel, the one on the right has none. Photo: solid-foundation.gr.*
 
 ## A Paper Cone of Its Own
 
@@ -75,9 +77,9 @@ Appearance divides people. One observer, judging from pictures, found Blumenhofe
 
 Patience is the other requirement. HiFi-Stars warns that every new Blumenhofer demands it, and the reviewer's sample had already run for more than 200 hours. A short demonstration of an unused pair may therefore mislead. The same reviewer advises good electronics and cables, which is sensible for a practical reason: at this efficiency, a preamplifier's hiss or hum becomes easier to hear too.
 
-![A later version of the Genuin FS 1 against white, showing figured light veneer, the dark surround of the woofer, the horn on top and the black base plinth](../../assets/photos/fade-blumenhofer-acoustics-genuin-fs-1-3.webp)
+![A Genuin FS 1 in figured light veneer, with the horn on its sliding mount above the woofer](../../assets/photos/cut-blumenhofer-fs-1-front.webp)
 
-*A later version of the Genuin FS 1 against white, showing figured light veneer, the dark surround of the woofer, the horn on top and the black base plinth. Photo: auralhifi.com.*
+*The whole speaker, with the horn on its sliding mount. Photo: auralhifi.com.*
 
 ## Two Switches and a Decision
 
@@ -91,6 +93,6 @@ The second control lowers the horn by one or two decibels. One listener describe
 
 One decibel sounds trivial and may be sufficient. Because the horn begins at 850 Hz, the control reaches well below the treble and into the voice itself. After changing it, listen to a singer before returning to the cymbals.
 
-The FS 1 suits a listener with a large room and a fondness for valves, who is willing to wait through the running-in. Published prices for a pair have run from about €28,800 to €35,000, depending on version and date. The official warranty on the MK 3 is five years, though reviews have quoted longer terms, so ask the dealer to confirm it in writing. Those with small rooms should take a tape measure to the floor before reading the specifications again.
+The FS 1 suits a listener with a large room and a fondness for valves, who is willing to wait through the running-in. The official warranty on the MK 3 is five years, though reviews have quoted longer terms, so ask the dealer to confirm it in writing. Those with small rooms should take a tape measure to the floor before reading the specifications again.
 
 At the audition, bring a piano recording and sit as far away as you would at home. The piano is the honest examiner here. Its middle octaves cross the seam at 850 Hz, and its upper notes put the horn's explicitness on trial. A scale played slowly upward will pass from paper to titanium somewhere on the way. Blumenhofer's wager is that you will not be able to say where. If you can, no quantity of oiled veneer will make you forget it; if you cannot, thirty square metres may begin to seem a modest thing to ask.

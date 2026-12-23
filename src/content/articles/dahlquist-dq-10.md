@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Dahlquist DQ-10"
 dek: "A loudspeaker without a box that leaves the owner to provide the walls."
-summary: "Give each speaker two to four feet of clear air from the rear and side walls, lift it eight to twelve inches off the floor on a stand or cinder blocks, and set your chair well back. That is a long list of demands from a loudspeaker, and I am suspicious of it."
+summary: "Five drivers, mostly without a box, arranged so that their sound arrives together. Stereophile's founder heard something close to a Quad with more volume. Owners have been arguing with him, and each other, ever since."
 date: "2026-10-15"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$395 / US, 1974, listed by Stereophile; $425 each in dealer histories"
+priceUsd: 395
 type: "Floorstanding Speaker"
-pros: ["Open midrange with little cabinet sound", "Compared by owners with far dearer modern speakers"]
-cons: ["Tweeter fires low, at about knee height", "Power-hungry and not made for loud rock"]
+pros: ["\"Sounds like one big speaker\", in J. Gordon Holt's phrase", "Open midrange with little cabinet sound", "Around 55,000 made, so pairs and advice are easy to find"]
+cons: ["Bass loose in Stereophile's audition, lean to many owners", "Tweeter fires low, at about knee height", "Power-hungry, and not made for loud rock"]
 pull: "It passed to the owner, whose walls, floor and chair now finish what the designer left open."
-sources: [{"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/108?page=9"}, {"label": "Stereophile", "url": "https://www.stereophile.com/?page=1319"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?slideshowtimer=4&page=2684"}, {"label": "Audiogon: how do dahlquist dq10 stack up against current speakers", "url": "https://forum.audiogon.com/discussions/how-do-dahlquist-dq10-stack-up-against-current-speakers/post?postid=2914073#2914073"}, {"label": "AudioKarma: got myself a dahlquist dq10", "url": "https://audiokarma.org/forums/threads/got-myself-a-dahlquist-dq10.1078403/#post-17598032"}, {"label": "Steve Hoffman Music Forums: dahlquist dq 10", "url": "https://forums.stevehoffman.tv/threads/dahlquist-dq-10.1099915/#navigation"}, {"label": "AudioKarma: dahlquist dq 10 restoration progress and a few questions", "url": "https://audiokarma.org/forums/threads/dahlquist-dq-10-restoration-progress-and-a-few-questions.1091614/"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/dahlquist/"}, {"label": "lhuillierparis.com", "url": "https://www.lhuillierparis.com/en/lot/162514/28694103"}]
-image: {"src": "../../assets/photos/fade-dahlquist-dq-10-10.webp", "alt": "A blue-clothed pair with walnut side panels, walnut pedestal columns and black rectangular bases", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-dahlquist-dq-10-10.webp", "alt": "A blue-clothed pair with walnut side panels, walnut pedestal columns and black rectangular bases", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: DQ-10 review by J. Gordon Holt", "url": "https://www.stereophile.com/floorloudspeakers/174dq10/index.html"}, {"label": "Stereophile: DQ-10 specifications and price", "url": "https://www.stereophile.com/content/dahlquist-dq-10-loudspeaker-specifications"}, {"label": "Aural HiFi: the history of Dahlquist", "url": "https://auralhifi.com/pages/dahlquist"}, {"label": "Audio Asylum: The Dahlquist DQ-10 Reconsidered (2023, PDF)", "url": "https://www.audioasylum.com/images/The-Dahlquist-DQ-10-Reconsidered-2023.pdf"}, {"label": "Audiogon: how does the DQ-10 stack up today?", "url": "https://forum.audiogon.com/discussions/how-do-dahlquist-dq10-stack-up-against-current-speakers"}, {"label": "AudioKarma: got myself a DQ-10", "url": "https://audiokarma.org/forums/threads/got-myself-a-dahlquist-dq10.1078403/#post-17598032"}, {"label": "AudioKarma: DQ-10 restoration", "url": "https://audiokarma.org/forums/threads/dahlquist-dq-10-restoration-progress-and-a-few-questions.1091614/"}, {"label": "Steve Hoffman Music Forums: DQ-10 thread", "url": "https://forums.stevehoffman.tv/threads/dahlquist-dq-10.1099915/"}, {"label": "Vintage Technology Archive: Dahlquist", "url": "https://vintagetechnologyarchive.com/audio/dahlquist/"}, {"label": "Lhuillier Paris: auction lot with dimensions", "url": "https://www.lhuillierparis.com/en/lot/162514/28694103"}]
+image: {"src": "../../assets/photos/cut-dahlquist-dq-10-front.webp", "alt": "A pair of Dahlquist DQ-10 loudspeakers with blue cloth fronts and walnut sides, on low black stands", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/cut-dahlquist-dq-10-front.webp", "alt": "A pair of Dahlquist DQ-10 loudspeakers with blue cloth fronts and walnut sides, on low black stands", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 Give each speaker two to four feet of clear air from the rear and side walls, lift it eight to twelve inches off the floor on a stand or cinder blocks, and set your chair well back.
 
-That is a long list of demands from a loudspeaker, and I am suspicious of it. A design that needs this much real estate before it will behave may be excusing itself, since any disappointment can be blamed on the room. Yet the point cannot be waved away. One owner reported needing a pretty large room in order to sit far enough from the DQ-10s for the five drivers to become coherent. The remark describes a threshold. On one side of it sits a loudspeaker; on the other, a collection of drivers.
+That is a long list of demands from a loudspeaker, and I am suspicious of it. A design that needs this much real estate before it will behave may be excusing itself, since any disappointment can be blamed on the room. Yet the point cannot be waved away. One owner reported needing a pretty large room in order to sit far enough from the DQ-10s for the five drivers to become coherent. The DQ-10 cost about $400 when it was new and is bought second-hand now, usually by people who like the sound of a Quad and wish it played louder. The remark describes a threshold. On one side of it sits a loudspeaker; on the other, a collection of drivers.
 
 ## The Tenancy Terms
 
@@ -70,9 +72,15 @@ One listener held that a Spendor BC1 made the DQ-10 sound like a toy. An owner o
 
 The Quad question gets no cleaner answer. The DQ-10 is often described as a dynamic attempt at the ESL-57's manner. One listener who weighed the resemblance found none, calling the Dahlquist coloured, a touch stringent and nothing like a Quad. That is a serious charge against the whole brief, and no amount of affection for the design should bury it.
 
+The most distinguished witness took the other side. J. Gordon Holt, who founded *Stereophile*, heard a pair at a dealer's in the 1970s and wrote that the DQ-10 "sounds like one big speaker", with a focus and coherence surpassed only by the Quad itself. He thought the Quad still did it a little better, and could not play nearly as loud. His criticism was the bass, a bit loose and flabby and somehow unrelated to the rest. He put the seam in the same place that owners do.
+
 Nor should the complaint of weak clarity in the lower midrange be buried. One person made it, and one person is not a pattern. But it does fall near the join, where a sealed woofer hands over to a small open-baffle midrange whose lowest notes get no help from an enclosure. That makes the complaint plausible without proving it.
 
 Another critic called the speaker power-hungry, short of bass, a shade too polite and not dynamic enough for rock. He had also been considering Altec 19s and Klipschorns, which tells us something about what he wanted. His first two complaints, however, have plenty of company.
+
+![The backs of two DQ-10s: a black woofer box below and the other drivers on open boards behind mesh, on tapered wooden legs](../../assets/photos/cut-dahlquist-dq-10-back.webp)
+
+*From behind, the bargain is plain: a sealed box for the woofer, open boards and mesh for the rest. Photo: auralhifi.com.*
 
 Power comes up again and again. One owner measured about 4.5 ohms at the input terminals. A single reading is no impedance curve, but it argues for an amplifier that is comfortable into four ohms. The prevailing advice is 200 watts per channel or more. Owners have used a GAS Ampzilla, a Parasound HCA2200 and a Peavey CS-400, and one listener heard a pair on an Amber 70. No official sensitivity or power rating is available to settle the matter, so try your amplifier on the pair before you pay for the speakers.
 
@@ -91,6 +99,10 @@ Around 55,000 units were made, or 27,500 pairs, over a production life of more t
 Early crossovers used electrolytic capacitors. From approximately serial number 22000, Mylar film capacitors replaced them. From approximately serial number 29093, mirror-imaged pairs became standard. Earlier non-mirrored pairs are common, and in those the left and right arrays repeat one layout when they should reflect each other. The two channels then present different path geometry to the same chair, which can tug a centred singer to one side or make the voice seem wider than it should. Many owners rearrange early pairs into mirrored ones. A verdict on imaging means little until we know which kind was heard.
 
 The woofer changed too. Originals used a CTS unit, later examples a long-excursion Large Advent woofer with a Masonite ring. I would not assume that two pairs with different woofers give the same bass, or meet the midrange in quite the same way.
+
+![A pair of DQ-10s seen from the side, with the woofer cabinet behind a gently curved walnut-edged front](../../assets/photos/cut-dahlquist-dq-10-side.webp)
+
+*In profile. The curved front hides drivers set at different depths. Photo: auralhifi.com.*
 
 Age complicates everything. Foam surrounds rot. Capacitors may need replacing, grilles can rust, and drivers fail; replacements can be hard to find, especially for the midbass. The exposed array also collects dust, and without its grilles it is an untidy sight.
 

@@ -10,25 +10,27 @@ tier: "high"
 category: "digital"
 product: "Ideon Audio Absolute DAC"
 dek: "A familiar chip inside, and an unusual effort to keep it undisturbed."
-summary: "Take two cameras built around the same bought-in sensor. Give one of them a different lens, a different shutter, a different processor to interpret the charge once it has been collected, and a stiffer body to hold the whole arrangement still."
+summary: "Ideon's flagship converter starts from an ESS chip anyone can buy and wraps it in seventeen regulated supplies. What that does for the sound, what four years of revisions did to the price, and who should pass."
 date: "2026-09-09"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$34,900 / 2021"
-priceUsd: 34900
+price: "$49,900 / Meta edition, US, Stereophile 2024"
+priceUsd: 49900
+specs: [["Converter", "ESS ES9038PRO"], ["Inputs", "USB, AES/EBU, coaxial"], ["Formats", "PCM to 32-bit/384 kHz, DSD512"], ["Output", "9 V balanced, 4.5 V single-ended"], ["Dimensions", "490 × 110 × 350 mm"], ["Weight", "24 kg"]]
+specSource: "Figures from Ideon Audio for the 2024 Meta edition. For official information, consult the maker."
 type: "Reference DAC"
 pros: ["Full-bodied, quiet presentation", "Very elaborate power supply"]
-cons: ["Fullness can be too much in some systems", "Later revision costs far more"]
+cons: ["Fullness can be too much in some systems", "Price has risen from $34,900 to $49,900 and beyond"]
 pull: "Paralleling lets uncorrelated noise average down while the wanted signal adds."
-sources: [{"label": "ideonaudio.com: absolute dac", "url": "https://ideonaudio.com/absolute-dac/"}, {"label": "ideonaudio.com: absolute perfection", "url": "https://ideonaudio.com/absolute-perfection/"}, {"label": "ideonaudio.com: 4 pages v.1.1 web", "url": "http://ideonaudio.com/images/download/REVIEWS/4-pages-v.1.1-web.pdf"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/articles/page/12/?page=9"}, {"label": "Stereophile: baun audio ideon audio and jmf audio", "url": "https://stereophile.com/content/baun-audio-ideon-audio-and-jmf-audio"}, {"label": "The Absolute Sound: ideon audio absolute digital to analog converter", "url": "https://www.theabsolutesound.com/articles/ideon-audio-absolute-digital-to-analog-converter/"}, {"label": "What's Best Forum: ideon absolute time and signature v in system", "url": "https://www.whatsbestforum.com/threads/ideon-absolute-time-and-signature-v-in-system.41538/#post-1089608"}, {"label": "Audiogon: ideon audio absolute suite with absolute epsilon dac absolute time master clock", "url": "https://www.audiogon.com/listings/lisb87fi-ideon-audio-absolute-suite-with-absolute-epsilon-dac-absolute-time-master-clock-and-a-da-converters"}, {"label": "Naim Audio Community: audio show and audio event reports", "url": "https://community.naimaudio.com/t/audio-show-and-audio-event-reports/42260/122"}, {"label": "Audiogon: dac comparison msb select vs dcs vivaldi apex vs wadax atlantis r", "url": "https://forum.audiogon.com/discussions/2023-dac-comparison-msb-select-vs-dcs-vivaldi-apex-vs-wadax-atlantis-r/post?postid=2547669"}, {"label": "absolutehiend.com: ideon audio absolute epsilon dac australia", "url": "http://absolutehiend.com/product/ideon-audio-absolute-epsilon-dac-australia/"}, {"label": "audiotechnique.com: ideon audio absolute", "url": "https://www.audiotechnique.com/single-post/ideon-audio-absolute"}]
-image: {"src": "../../assets/photos/fade-ideon-audio-absolute-dac-1.webp", "alt": "The Absolute DAC in light grey metal, its black front panel embossed \"absolute,\" with the round control at the right.", "fit": "cover", "tone": "graphite", "credit": "Ideon Audio"}
-thumb: {"src": "../../assets/photos/fade-ideon-audio-absolute-dac-1.webp", "alt": "The Absolute DAC in light grey metal, its black front panel embossed \"absolute,\" with the round control at the right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Ideon Audio: Absolute DAC", "url": "https://ideonaudio.com/absolute-dac/"}, {"label": "Ideon Audio: design notes", "url": "https://ideonaudio.com/absolute-perfection/"}, {"label": "Ideon Audio: press reprint (PDF)", "url": "http://ideonaudio.com/images/download/REVIEWS/4-pages-v.1.1-web.pdf"}, {"label": "Hi-Fi+: Ideon coverage", "url": "https://hifiplus.com/articles/page/12/?page=9"}, {"label": "Stereophile: Baun Audio, Ideon Audio and JMF Audio, Munich 2024", "url": "https://stereophile.com/content/baun-audio-ideon-audio-and-jmf-audio"}, {"label": "The Absolute Sound: Ideon Absolute", "url": "https://www.theabsolutesound.com/articles/ideon-audio-absolute-digital-to-analog-converter/"}, {"label": "What's Best Forum: Ideon Absolute, Time and Signature V in a system", "url": "https://www.whatsbestforum.com/threads/ideon-absolute-time-and-signature-v-in-system.41538/"}, {"label": "Audiogon: Absolute Epsilon suite listing", "url": "https://www.audiogon.com/listings/lisb87fi-ideon-audio-absolute-suite-with-absolute-epsilon-dac-absolute-time-master-clock-and-a-da-converters"}, {"label": "Naim Audio Community: show reports", "url": "https://community.naimaudio.com/t/audio-show-and-audio-event-reports/42260/122"}, {"label": "Audiogon: MSB Select, dCS Vivaldi Apex and Wadax compared", "url": "https://forum.audiogon.com/discussions/2023-dac-comparison-msb-select-vs-dcs-vivaldi-apex-vs-wadax-atlantis-r/post?postid=2547669"}, {"label": "Absolute Hi End (Australia): Absolute Epsilon", "url": "http://absolutehiend.com/product/ideon-audio-absolute-epsilon-dac-australia/"}, {"label": "Audiotechnique (Hong Kong): Ideon Absolute", "url": "https://www.audiotechnique.com/single-post/ideon-audio-absolute"}]
+image: {"src": "../../assets/photos/cut-ideon-absolute-angle.webp", "alt": "The Absolute DAC from the left: a pale aluminium case with its name cut into the front beside a round control and a black window", "fit": "contain", "tone": "studio", "credit": "Ideon Audio"}
+thumb: {"src": "../../assets/photos/cut-ideon-absolute-angle.webp", "alt": "The Absolute DAC from the left: a pale aluminium case with its name cut into the front beside a round control and a black window", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
 Take two cameras built around the same bought-in sensor. Give one of them a different lens, a different shutter, a different processor to interpret the charge once it has been collected, and a stiffer body to hold the whole arrangement still. No photographer would confuse the results. Anyone reading only the line marked "sensor" would call them the same camera, and might reasonably ask why one costs so much more.
 
-In the Ideon Audio Absolute DAC, the line marked "sensor" reads ES9038PRO.
+In the Ideon Audio Absolute DAC, a $49,900 converter for listeners who already own the rest of the system, the line marked "sensor" reads ES9038PRO.
 
 That is an awkward line for this particular company. Ideon describes its work as entirely proprietary and in-house, neither using nor relying on off-the-shelf solutions or third-party components. It has declared "war on linear and non-linear distortion and noise." Yet at the centre of its flagship sits a 32-bit, eight-channel HyperStream converter from ESS, a part with its own maker, its own model number and its own data sheet.
 
@@ -62,9 +64,9 @@ That analogue stage is balanced, with four output channels, two to each side of 
 
 The chassis is milled from a single block of aluminium, a job of 17 hours: one for every regulator, as it happens. Its stated purposes are mechanical stability and shielding. Inside, the construction is modular, so that later hardware can be fitted. For anyone contemplating a product that has already moved from original to Epsilon to Meta, that may prove the most practical feature of all.
 
-![The rear panel: two XLR and two RCA analogue outputs, USB and further digital inputs, and a mains inlet with its switch.](../../assets/photos/fade-ideon-audio-absolute-dac-3.webp)
+![The rear of the Absolute: two XLR and two RCA outputs, USB, coaxial and AES inputs, and a mains inlet](../../assets/photos/cut-ideon-absolute-rear.webp)
 
-*The rear panel: two XLR and two RCA analogue outputs, USB and further digital inputs, and a mains inlet with its switch. Photo: absolutehiend.com.*
+*The rear panel, with analogue outputs at the left and digital inputs in the middle. Photo: absolutehiend.com.*
 
 Around the back, the digital inputs are USB, AES/EBU on XLR and coaxial on RCA. PCM is accepted up to 32-bit/384 kHz. USBCore, as its name suggests, serves only one of these doors. An owner planning to feed the AES or coaxial socket should not assume that the USB figures travel with the signal.
 
@@ -84,13 +86,13 @@ The circuit offers plausible causes. A generous, finely divided supply is the ob
 
 The volume control needs plainer advice. It works in the digital domain and gives up one bit of resolution for every 6 dB of attenuation. At 24 dB down, four bits have gone. Ideon itself strongly recommends a preamplifier over driving a power amplifier directly from the variable output. It is rare for a manufacturer to fit a convenience and then argue against using it, and the candour deserves to be taken at its word.
 
-![Brushed silver front with the control at the left and a display reading usb, pcm, 384.0 kHz.](../../assets/photos/fade-ideon-audio-absolute-dac-2.webp)
+![The front of the Absolute, its display reading usb, pcm, 384.0 kHz](../../assets/photos/cut-ideon-absolute-front.webp)
 
-*Brushed silver front with the control at the left and a display reading usb, pcm, 384.0 kHz. Photo: absolutehiend.com.*
+*The front, with the single control that does everything. Photo: absolutehiend.com.*
 
 Daily use has its irritations. The single front-panel knob takes learning, since one must memorise what a push does and what a turn does. One reviewer had trouble playing DSD512 files from a USB flash drive and saw DSD256 files announced as "PCM 384," faults he regarded as classic for this kind of product. A wrong label is not proof of wrong conversion. It does mean the display should not be the only witness.
 
-Nor do published descriptions of the Absolute always agree. Native DSD is officially supported to DSD512, while some reviews cite DSD1024. The official Meta dimensions are 490 x 110 x 350 mm (W x H x D); The Absolute Sound in 2022 gave a height of 4.7 inches, nearly a centimetre more, and High Fidelity gave 130 mm. Weight is 24 kg for the Meta, 26 kg in an earlier official listing, 28 kg according to one distributor and 22 kg in The Absolute Sound's 2021 review. Even the photographs here disagree about which side the knob belongs on. Revisions may account for some of this. Before clearing a shelf or signing an invoice, ask for the specification of the actual unit on offer.
+Nor do published descriptions of the Absolute always agree. Native DSD is officially supported to DSD512, while some reviews cite DSD1024. The official Meta dimensions are 490 x 110 x 350 mm (W x H x D); The Absolute Sound in 2022 gave a height of 4.7 inches, nearly a centimetre more, and High Fidelity gave 130 mm. Weight is 24 kg for the Meta, 26 kg in an earlier official listing, 28 kg according to one distributor and 22 kg in The Absolute Sound's 2021 review. Revisions may account for some of this. Before clearing a shelf or signing an invoice, ask for the specification of the actual unit on offer.
 
 ## Who Should Leave It on the Shelf
 

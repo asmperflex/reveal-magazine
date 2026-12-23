@@ -1,6 +1,6 @@
 ---
 title: "Nobody Is Asked to Love a Chronometer: The Benchmark AHB2"
-seoTitle: "Benchmark AHB2 review: owners' reports"
+seoTitle: "Benchmark AHB2 review: owners' reports and price"
 brand: "benchmark"
 kind: "review"
 layout: "classic"
@@ -14,13 +14,15 @@ summary: "Nobody is asked to love a marine chronometer. It sits in its gimbals b
 date: "2026-10-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$3,499 / US, 2026"
+priceUsd: 3499
 type: "Power Amplifier"
 pros: ["Vanishingly low noise and distortion", "More transparent than a Luxman to one owner"]
 cons: ["Several owners call it dull or lifeless", "Not advised for loads that dip to 2 ohms"]
 pull: "Nobody is asked to love a marine chronometer."
-sources: [{"label": "The Absolute Sound: benchmark media systems la4 line amplifier and dac3 b dac", "url": "https://test.theabsolutesound.com/articles/benchmark-media-systems-la4-line-amplifier-and-dac3-b-dac/"}, {"label": "Audiogon: benchmark hpa4 solid state", "url": "https://www.audiogon.com/listings/lisb9c7c-benchmark-hpa4-solid-state"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/benchmark-abh2-replacement.55014/"}, {"label": "What's Best Forum: legacy i v2 or benchmark abh2", "url": "https://www.whatsbestforum.com/threads/legacy-i-v2-or-benchmark-abh2.40744/#post-1048531"}, {"label": "Audiogon: benchmark ahb2 in mono block configuration", "url": "https://forum.audiogon.com/discussions/benchmark-ahb2-in-mono-block-configuration/post?postid=2663819#2663819"}, {"label": "audioshark.org: benchmark abh2 mono block consideration", "url": "https://www.audioshark.org/threads/benchmark-abh2-mono-block-consideration.22473/"}, {"label": "Audiogon: are future improvements in amp preamps slowing to a crawl", "url": "http://forum.audiogonstaging.com/discussions/are-future-improvements-in-amp-preamps-slowing-to-a-crawl/by_member?username=shadorne"}]
-image: {"src": "../../assets/photos/fade-benchmark-ahb2-1.webp", "alt": "From the wider Benchmark Media Systems range, not the AHB2.", "fit": "cover", "tone": "graphite", "credit": "Benchmark Media Systems"}
-thumb: {"src": "../../assets/photos/fade-benchmark-ahb2-1.webp", "alt": "From the wider Benchmark Media Systems range, not the AHB2.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Benchmark: AHB2, specifications and price", "url": "https://benchmarkmedia.com/products/benchmark-ahb2-power-amplifier"}, {"label": "Stereophile: AHB2 review, 2015", "url": "https://www.stereophile.com/content/benchmark-media-systems-ahb2-power-amplifier"}, {"label": "Hi-Fi+: AHB2 review", "url": "https://hifiplus.com/articles/benchmark-ahb2-power-amplifier/"}, {"label": "Enjoy the Music: AHB2 review, December 2014", "url": "https://www.enjoythemusic.com/magazine/equipment/1214/Benchmark_Media_AHB2_Stereo_Power_Amplifier_Review.htm"}, {"label": "Audio Science Review: AHB2 replacement", "url": "https://www.audiosciencereview.com/forum/index.php?threads/benchmark-abh2-replacement.55014/"}, {"label": "What's Best Forum: Legacy i.V2 or AHB2", "url": "https://www.whatsbestforum.com/threads/legacy-i-v2-or-benchmark-abh2.40744/"}, {"label": "Audiogon: AHB2 in monoblock configuration", "url": "https://forum.audiogon.com/discussions/benchmark-ahb2-in-mono-block-configuration"}, {"label": "AudioShark: AHB2 monoblocks", "url": "https://www.audioshark.org/threads/benchmark-abh2-mono-block-consideration.22473/"}]
+image: {"src": "../../assets/photos/fade-benchmark-ahb2-books.webp", "alt": "The black AHB2 on an old wooden crate beside a book and a coil of speaker cable, its name in red at the left of the front", "fit": "cover", "tone": "graphite", "credit": "Benchmark Media Systems"}
+thumb: {"src": "../../assets/photos/fade-benchmark-ahb2-books.webp", "alt": "The black AHB2 on an old wooden crate beside a book and a coil of speaker cable, its name in red at the left of the front", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -28,7 +30,7 @@ Nobody is asked to love a marine chronometer. It sits in its gimbals beside a re
 
 Benchmark Media Systems' AHB2 makes the same proposition in audio. It is a two-channel solid-state power amplifier, and its rate certificate, in the manufacturer's figure, reads total harmonic distortion plus noise below 0.0003 per cent at full rated power from 20 Hz to 20 kHz.
 
-People have been asking themselves whether they love this one ever since its release, which one account dates to 2016. It is compact, relatively affordable beside the amplifiers it is compared with, and built to an intention that can be checked against its owners' reactions. Benchmark wants neutrality: no added warmth, no even-harmonic colouring, no tonal signature of any kind. The output should follow the input closely. The argument surrounding the AHB2 concerns what a listener is to do when it does.
+People have been asking themselves whether they love this one since it reached the shops in the winter of 2014. It is compact, relatively affordable beside the amplifiers it is compared with ($2,995 when Stereophile reviewed it in 2015, $3,499 from the maker now), and built to an intention that can be checked against its owners' reactions. Benchmark wants neutrality: no added warmth, no even-harmonic colouring, no tonal signature of any kind. The output should follow the input closely. The argument surrounding the AHB2 concerns what a listener is to do when it does.
 
 ## The Movement Inside
 
@@ -38,11 +40,15 @@ The stage combines Class AB and Class H operation with feed-forward error correc
 
 The handover is where a conventional push-pull amplifier can leave its fingerprint. Crossover distortion is a small notch at the point where the waveform passes from one half of the circuit to the other. It matters most when the signal is quiet, because the flaw does not necessarily shrink with the music. Freedom from it is one of the design's declared targets. So is wide bandwidth.
 
-The name honours both the method and a man: it alludes to the topology and also to Allen H. Burdick, Benchmark's founder.
+The correction circuit is THX's Achromatic Audio Amplifier, developed with Benchmark: a small auxiliary amplifier drives a correction signal into the main, lightly biased one. The name honours both the method and a man: it alludes to the topology and also to Allen H. Burdick, Benchmark's founder.
 
 Power comes from a switched-mode supply, described by one forum contributor as carefully designed to push its own noise out of the audio band. A supply whose disturbances sit above hearing leaves less for quiet passages to compete with. Doing without a large mains-frequency transformer also helps explain a chassis said to weigh about 12 lb.
 
 The connections are austere. Inputs are balanced XLR only, so owners of single-ended sources will need a plan before the carton arrives. Speakers meet the amplifier at multiway binding posts or Neutrik NL4 connectors, and a further NL4 output serves bridged-mono use. A switch on the rear panel sets gain, and with it the input level needed to reach full output.
+
+![The rear panel: two XLR inputs, two pairs of clear binding posts, three Speakon sockets and the gain switch](../../assets/photos/fade-benchmark-ahb2-rear.webp)
+
+*The back holds two XLR inputs, two pairs of posts and three Speakon sockets, and no RCA. Photo: Benchmark, via Stereophile.*
 
 Benchmark also stresses professional reliability, around the clock. It is a studio virtue, and it suits an object meant to behave identically on every day of its service.
 
@@ -64,6 +70,10 @@ Can any of this be heard? Some posters doubt it, reasonably observing that disto
 
 One practical answer lies with very sensitive loudspeakers. A horn can turn a tiny residue of amplifier hiss into something audible from the chair, and with Klipschorn and Avantgarde designs the AHB2 has been valued for its low noise and its lack of crossover distortion. Here the measurement has somewhere to show itself: in the pause before the music begins, and in the last second of a piano note as it falls towards the hiss of the tape.
 
+![The AHB2 with a silver front, seen from slightly above between its two black heatsinks](../../assets/photos/cut-benchmark-ahb2-silver.webp)
+
+*The silver version. The box is 28 cm wide and weighs under 6 kg. Photo: Benchmark, via Stereophile.*
+
 ## What the Dial Lacks
 
 Precision has not made friends with everyone.
@@ -73,6 +83,8 @@ Several owners describe the sound as dull or lifeless. "Elevator music" is the h
 The NAD M23 and M33, both using Purifi modules, have drawn several listeners who preferred their excitement and "tingle factor". Others chose the Benchmark for its transparency and for the accuracy with which it starts and stops a note. Low distortion and wide bandwidth would favour that second hearing. They cannot oblige anyone to prefer it.
 
 Other solid-state rivals divide opinion along similar lines. One owner found the Accuphase P-4600 more engaging, with a wider and deeper soundstage and a sweeter midrange and treble, at much higher cost. Another judged the Pass Labs XA25 more refined, sweeter at the top and more spacious through the middle, and heard the AHB2 as the more forward and dynamic of the two. A McIntosh MC462 owner enjoyed the McIntosh more and heard it as bigger; the Benchmark sounded fine to him, but maybe a hair thin. A listener familiar with Bryston's 2.5B3 monos may have supplied a clue to that sort of verdict, hearing a slight bump in their bottom and mid-bass where the Benchmarks were very flat. Take away a familiar bump, and accuracy can pass for a deficit.
+
+Stereophile's reviewer lived with both sides of the argument. On large B&W loudspeakers he came to think the AHB2 more right than any other amplifier he had to hand. On a pair of Monitor Audio Silver 8s in the country it sounded hard and thin, and familiar women's voices lost some of their warmth. He still called it a bargain.
 
 The upper midrange draws a different complaint. One long-term owner found it and the lower treble slightly bright, with voices placed further forward than he liked. Nothing in the published figures identifies a cause, and the recording, the speaker and the room may be implicated as much as the amplifier. Treat it as a reading taken in one house. The same goes for the Spendor D7.2 owner who thought the AHB2 too dynamic, even "hyper", at low volume, which is nearly the opposite of dull.
 
@@ -86,7 +98,7 @@ Others bring their warmth from elsewhere. A CODA 07x SET preamplifier and an Aud
 
 Every instrument has conditions under which its certificate applies.
 
-The first is load. One owner does not recommend the AHB2, in stereo or mono, for difficult speakers that dip to 2 ohms. A forum poster reported it entering protection at 133 watts into 4 ohms at 45 Hz during a sweep, while others suggested that the protection logic was responding to the test signal. A single event under a sweep does not establish how the amplifier behaves with music, but anyone with a demanding impedance curve should take the question seriously.
+The first is load. Benchmark rates the amplifier down to 2 ohms, at 259 watts per channel. One owner does not recommend the AHB2, in stereo or mono, for difficult speakers that dip to 2 ohms. A forum poster reported it entering protection at 133 watts into 4 ohms at 45 Hz during a sweep, while others suggested that the protection logic was responding to the test signal. A single event under a sweep does not establish how the amplifier behaves with music, but anyone with a demanding impedance curve should take the question seriously.
 
 Bridging requires particular care. It raises the available power, yet each channel now effectively sees half the speaker's impedance. One poster, pointing out that output impedance doubles and current capability is halved, warns against bridged use with very low-impedance electrostatics. Against that caution stand reports of bridged pairs driving Martin Logan CLX Art panels transparently and without colouration. Both can be true at different levels, in different rooms. Electrostatic owners should check the impedance curve before buying a second chassis.
 

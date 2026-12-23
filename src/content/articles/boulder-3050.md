@@ -14,15 +14,15 @@ summary: "An amplifier begins in noise. Parts hiss, transformers hum, metal ring
 date: "2026-10-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$205,000 / pair, 2011"
+price: "$205,000 / pair, US, 2013"
 priceUsd: 205000
 type: "Monoblock Power Amplifier"
 pros: ["Very quiet background", "Bipolar inputs chosen for low distortion and reliability"]
 cons: ["Too cool for some with YG loudspeakers", "Said to mix best with its own family"]
 pull: "Neutrality cannot be heard directly."
-sources: [{"label": "boulderamp.com: Tech Paper Updated Front email", "url": "https://boulderamp.com/wp-content/uploads/3050-Tech-Paper-Updated-Front-email.pdf"}, {"label": "boulderamp.com: mono power amplifier", "url": "https://boulderamp.com/products/3050-mono-power-amplifier/"}, {"label": "boulderamp.com: Boulder Amplifiers 3050 Instruction Manual Updated", "url": "https://boulderamp.com/wp-content/uploads/Boulder-Amplifiers-3050-Instruction-Manual-Updated.pdf"}, {"label": "Stereophile: boulder amplifiers looks future new factory", "url": "https://www.stereophile.com/content/boulder-amplifiers-looks-future-new-factory"}, {"label": "tonepublications.com", "url": "https://www.tonepublications.com/author/toneaudio/page/21/"}, {"label": "tonepublications.com", "url": "https://www.tonepublications.com/tag/boulder-3050/"}, {"label": "What's Best Forum: gryphon mephisto and alexandrias", "url": "https://www.whatsbestforum.com/threads/gryphon-mephisto-and-alexandrias.6044/page-8"}, {"label": "Audiogon: who would buy a boulder 3050 amplifier", "url": "https://forum.audiogon.com/discussions/who-would-buy-a-boulder-3050-amplifier?sort_order=asc"}, {"label": "Audiogon: boulder 3050 solid state", "url": "https://www.audiogon.com/listings/lisa8g8b-boulder-3050-solid-state?refsource=hifishark"}, {"label": "diyAudio: john curls blowtorch preamplifier part ii", "url": "https://www.diyaudio.com/community/threads/john-curls-blowtorch-preamplifier-part-ii.146693/page-4578#post-5035707"}, {"label": "online.stereosound.co.jp", "url": "https://online.stereosound.co.jp/_ct/17833607"}, {"label": "theaudiotailor.com.au: boulder 3050 mono power amplifiers pair", "url": "https://www.theaudiotailor.com.au/products/boulder-3050-mono-power-amplifiers-pair?pr_prod_strat=e5_desc&pr_rec_id=658806d0b&pr_rec_pid=6622482006131&pr_ref_pid=7870457577587&pr_seq=uniform"}]
-image: {"src": "../../assets/photos/fade-boulder-3050-1.webp", "alt": "Two white 3050 monoblocks on black plinths, the Boulder logo on the front and vents across the top and sides", "fit": "cover", "tone": "graphite", "credit": "pearlaudio.com"}
-thumb: {"src": "../../assets/photos/fade-boulder-3050-1.webp", "alt": "Two white 3050 monoblocks on black plinths, the Boulder logo on the front and vents across the top and sides", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Boulder: 3050 product page", "url": "https://boulderamp.com/products/3050-mono-power-amplifier/"}, {"label": "Boulder: 3050 technical paper", "url": "https://boulderamp.com/wp-content/uploads/3050-Tech-Paper-Updated-Front-email.pdf"}, {"label": "Boulder: 3050 instruction manual", "url": "https://boulderamp.com/wp-content/uploads/Boulder-Amplifiers-3050-Instruction-Manual-Updated.pdf"}, {"label": "TONE Audio: Boulder 3050, 2013", "url": "https://tonepublications.com/?p=11339"}, {"label": "Stereophile: the 3050 at CES, January 2011", "url": "https://stereophile.com/content/boulders-3050-monoblocks"}, {"label": "Stereophile: Boulder's new factory, 2016", "url": "https://www.stereophile.com/content/boulder-amplifiers-looks-future-new-factory"}, {"label": "Enjoy the Music: Boulder 3050, October 2011", "url": "https://enjoythemusic.com/magazine/equipment/1011/boulder_3050_monoblocks.htm"}, {"label": "What's Best Forum: Gryphon Mephisto and Alexandrias", "url": "https://www.whatsbestforum.com/threads/gryphon-mephisto-and-alexandrias.6044/page-8"}, {"label": "Audiogon: who would buy a Boulder 3050?", "url": "https://forum.audiogon.com/discussions/who-would-buy-a-boulder-3050-amplifier"}, {"label": "diyAudio: the Blowtorch preamplifier thread", "url": "https://www.diyaudio.com/community/threads/john-curls-blowtorch-preamplifier-part-ii.146693/page-4578"}, {"label": "Stereo Sound (Japan): Boulder", "url": "https://online.stereosound.co.jp/_ct/17833607"}]
+image: {"src": "../../assets/photos/cut-boulder-3050-front.webp", "alt": "A silver 3050 on its black base, with a faceted front and a pattern of openings cut in the side", "fit": "contain", "tone": "studio", "credit": "Boulder Amplifiers"}
+thumb: {"src": "../../assets/photos/cut-boulder-3050-front.webp", "alt": "A silver 3050 on its black base, with a faceted front and a pattern of openings cut in the side", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -40,13 +40,13 @@ Voltage gain comes from two of Boulder's own 99H modules, discrete surface-mount
 
 The audio supply is linear, as is the separate regulated supply for the supervising microprocessor. Four American-made toroidal transformers, two for each output phase, sit in the potted tube, which alone weighs more than 100 pounds. The DC-blocking circuit will cope with up to 3 volts of offset on the line, the sort of contamination that can set a large toroid buzzing. After the transformers come 48 large electrolytic filter capacitors, which forum contributors put at 4,700 microfarads and 160 volts apiece.
 
-![With the top cover removed, a large toroidal transformer occupies the centre, flanked by circuit boards and heatsinks, with red and blue capacitors visible](../../assets/photos/fade-boulder-3050-2.webp)
+![The 3050 from above with its cover off: a large steel tube down the middle, a circuit board at each side](../../assets/photos/cut-boulder-3050-inside.webp)
 
-*With the top cover removed, a large toroidal transformer occupies the centre, flanked by circuit boards and heatsinks, with red and blue capacitors visible. Photo: pearlaudio.com.*
+*Cover off. The large tube along the middle holds the potted transformers. Photo: pearlaudio.com.*
 
 The metalwork is treated as another possible source of noise. The casework is machined from solid billets of 6061-T6 aluminium and interlocks, with no 90-degree terminations on the exterior. The heatsink begins as a 115-pound billet and has no standalone fins to sing along with the signal. Against it, a machined clamp bar holds the 120 bipolar output devices so that pressure and temperature stay even across them. The top cover uses constrained-layer damping, the feet are damped in three layers, and beneath everything sits a heavy base intended to make a specialist rack or isolation accessory unnecessary.
 
-What that base is made of depends on which Boulder document one reads. The technical paper describes cut and polished granite, Colorado Absolute Black Zimbabwe by name. The product page and manual say aluminium. Its weight is given as 86 pounds on the product page and 104 in the manual, while *Stereophile* reported 75. This may reflect a change during production, or merely untidy paperwork. A buyer is entitled to ask which.
+What that base is made of depends on which Boulder document one reads. The technical paper describes cut and polished granite, Colorado Absolute Black Zimbabwe by name. The product page and manual say aluminium. Its weight is given as 86 pounds on the product page and 104 in the manual, while *Stereophile* reported 75. At the 2011 debut, and again in 2016, reporters who saw the amplifiers wrote of granite, so the aluminium may be a later change. A buyer is entitled to ask which.
 
 <!-- cut -->
 
@@ -64,9 +64,9 @@ The claim of no signature also implies something about lineage. If Boulder's amp
 
 At launch the company claimed that no other linear amplifier matched its 1,500 watts. Power on that scale can read as ambition of a loud kind. In Boulder's account it serves reticence: the reserve exists so that the amplifier never has to announce that it is working.
 
-![Angled facets, a slotted flank and the script Boulder badge, set above a black base](../../assets/photos/fade-boulder-3050-3.webp)
+![Two 3050s side by side on black bases](../../assets/photos/cut-boulder-3050-pair.webp)
 
-*Angled facets, a slotted flank and the script Boulder badge, set above a black base. Photo: Boulder Amplifiers.*
+*A pair. Left and right are built as mirror images. Photo: pearlaudio.com.*
 
 ## What the Silence Sounds Like to Others
 
@@ -84,9 +84,9 @@ Quiet, at least, draws more agreement. A 3060 and 3010 owner with Wilson WAMM lo
 
 There is also the view that Boulder is best heard with Boulder, and mixes less readily with other brands. At CES 2011 the 3050 was shown with a Wadia 922 source, a Boulder preamplifier and German Physiks Emperor loudspeakers, so outside company is hardly forbidden. One long-term owner of the company's equipment holds that it needs to stay powered, with a signal running, to sound its best. Even silence, it seems, likes to be kept warm.
 
-That warmth is literal, and it is part of the invoice. The amplifier gives off considerable heat and needs free air around it; if the output transistors become too hot, protection mutes the output. Each monoblock wants its own dedicated 220 to 240 volt line, and *TONE Audio* stressed that 20 amps would not do. The detachable mains connector is a 32 amp IEC type, chosen because the amplifier can draw nearly 30 amps at peak. Each unit weighs 355 pounds before the base, and the manual calls for at least four people and recommends professional movers. Speaker cables must end in spades, clamped under 6 mm wingscrews; bananas and bare wire are not accommodated. Boulder's own sales director has said that the amplifiers have not been sent out for review because few listening rooms can supply enough power.
+That warmth is literal, and it is part of the invoice. The amplifier gives off considerable heat and needs free air around it; if the output transistors become too hot, protection mutes the output. Each monoblock wants its own dedicated 220 to 240 volt line, and *TONE Audio* stressed that 20 amps would not do. The detachable mains connector is a 32 amp IEC type, chosen because the amplifier can draw nearly 30 amps at peak. Each unit weighs 355 pounds before the base by Boulder's figure (visitors have been told anything up to 450), and the manual calls for at least four people and recommends professional movers. Speaker cables must end in spades, clamped under 6 mm wingscrews; bananas and bare wire are not accommodated. Boulder's own sales director has said that the amplifiers have not been sent out for review because few listening rooms can supply enough power.
 
-The price has been reported at $205,000 the pair by *TONE Audio* in 2013 and $215,000 in a *Stereophile* factory tour. An Audiogon discussion asked who would buy such a thing, and several participants called it excessive, or a waste of resources. The question is fair. It is also one that engineering cannot answer.
+The price has climbed with the years: $180,000 the pair at its debut in January 2011, $195,000 that autumn, $205,000 in *TONE Audio* in 2013 and $215,000 in a *Stereophile* factory tour of 2016. An Audiogon discussion asked who would buy such a thing, and several participants called it excessive, or a waste of resources. The question is fair. It is also one that engineering cannot answer.
 
 ## The Twenty-Eight Seconds
 

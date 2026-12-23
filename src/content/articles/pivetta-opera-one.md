@@ -8,27 +8,29 @@ ending: "balance"
 next: "index"
 tier: "ultra"
 category: "amplification"
-product: "Pivetta Opera One"
+product: "Pivetta Opera One and Opera Only"
 dek: "Something this large must surely be about output. Its maker had an audience in mind as well."
-summary: "Switched off, it is a black prism of twelve sides, with no opening, no connection, and no hint of where a signal might enter or leave. Apply power and the outer structure parts into six separate arcs."
+summary: "Pivetta built a tower amplifier called the Opera One, then a larger one called the Opera Only that opens like a flower when it is switched on. Both make most sense as exhibits that happen to amplify."
 date: "2026-09-21"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$650,000"
+price: "$650,000 / Opera One; Opera Only about €1.6 million"
 priceUsd: 650000
-type: "Power Amplifier"
+type: "Multichannel power amplifiers"
+specs: [["Opera One", "12 × 1,600 W into 8 Ω, Class AB"], ["Opera Only", "2 × 60, 6 × 20 or 12 × 10 kW, Class A"], ["Only, open", "1850 × 2500 × 1850 mm"], ["Only, weight", "1,500 kg"]]
+specSource: "Figures from Sound & Vision and AF Digitale. For official information, consult Pivetta."
 pros: ["Extraordinary power and construction", "Opens itself like a sculpture"]
 cons: ["Needs an exhibition hall", "Class A heat and consumption"]
 pull: "A critic may admire the clarity of the idea while doubting the need for it."
-sources: [{"label": "High Fidelity (Poland): pivetta opera only na audio video show 2017", "url": "https://highfidelity.pl/news/pivetta-opera-only-na-audio-video-show-2017/"}, {"label": "What's Best Forum", "url": "https://www.whatsbestforum.com/threads/650k-turntable.3212/page-5"}, {"label": "diyAudio: worlds most expensive tube amp", "url": "https://www.diyaudio.com/community/threads/worlds-most-expensive-tube-amp.223382/#post-3238711"}, {"label": "Naim Audio Community: the most sincere form of flattery", "url": "https://community.naimaudio.com/t/the-most-sincere-form-of-flattery/45822/10"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/doug99/posts?page=14"}, {"label": "soundandvision.com: pivetta opera one multichannel power amp", "url": "https://www.soundandvision.com/content/pivetta-opera-one-multichannel-power-amp?qt-related_posts=0"}, {"label": "afdigitale.it: pivetta opera only", "url": "https://www.afdigitale.it/pivetta-opera-only/"}]
-image: {"src": "../../assets/photos/fade-pivetta-opera-one-1.webp", "alt": "A tower of stacked black modules and radiating panels, punctuated by blue indicator lights and round white components above a glossy black surface.", "fit": "cover", "tone": "graphite", "credit": "onlycreative.it"}
-thumb: {"src": "../../assets/photos/fade-pivetta-opera-one-1.webp", "alt": "A tower of stacked black modules and radiating panels, punctuated by blue indicator lights and round white components above a glossy black surface.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "High Fidelity (Poland): Pivetta Opera Only at Audio Video Show 2017", "url": "https://highfidelity.pl/news/pivetta-opera-only-na-audio-video-show-2017/"}, {"label": "What’s Best Forum: the $650,000 turntable thread", "url": "https://www.whatsbestforum.com/threads/650k-turntable.3212/page-5"}, {"label": "diyAudio: the world’s most expensive tube amplifier?", "url": "https://www.diyaudio.com/community/threads/worlds-most-expensive-tube-amp.223382/#post-3238711"}, {"label": "Naim Audio Community: the most sincere form of flattery", "url": "https://community.naimaudio.com/t/the-most-sincere-form-of-flattery/45822/10"}, {"label": "Sound & Vision: Pivetta Opera One multichannel amplifier", "url": "https://www.soundandvision.com/content/pivetta-opera-one-multichannel-power-amp?qt-related_posts=0"}, {"label": "AF Digitale (Italy): Pivetta Opera Only", "url": "https://www.afdigitale.it/pivetta-opera-only/"}]
+image: {"src": "../../assets/photos/fade-pivetta-opera-only-pair.webp", "alt": "Two tall black Pivetta Opera Only columns lit in blue, one opened to show its circuits and one closed", "fit": "cover", "tone": "graphite", "credit": "onlycreative.it"}
+thumb: {"src": "../../assets/photos/fade-pivetta-opera-only-pair.webp", "alt": "Two tall black Pivetta Opera Only columns lit in blue, one opened to show its circuits and one closed", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
-Switched off, it is a black prism of twelve sides, with no opening, no connection, and no hint of where a signal might enter or leave. Apply power and the outer structure parts into six separate arcs. Behind them stand six electronic sections, every one in view, inside a chassis of aeronautical aluminium that a moment earlier was keeping the whole matter to itself.
+Switched off, the Pivetta Opera Only is a black prism of twelve sides, with no opening, no connection, and no hint of where a signal might enter or leave. Apply power and the outer structure parts into six separate arcs. Behind them stand six electronic sections, every one in view, inside a chassis of aeronautical aluminium that a moment earlier was keeping the whole matter to itself.
 
-The natural assumption is that anything this large must be large for the sake of its output. Andrea Pivetta, the Italian designer, says otherwise. The enormous dimensions of the Opera Only, he explains, exist to display the technology and its functions, and every feature serves a purpose. One of those purposes, evidently, is to be looked at.
+The natural assumption is that anything this large must be large for the sake of its output. Andrea Pivetta, the Italian designer, says otherwise. The enormous dimensions of the Opera Only, he explains, exist to display the technology and its functions, and every feature serves a purpose. One of those purposes, evidently, is to be looked at. The asking price has been quoted at about €1.6 million, against $650,000 for the earlier Opera One, so the intended buyer is someone with a hall and a public.
 
 ## The Vitrine
 
@@ -54,9 +56,9 @@ Three Class A configurations are listed: two channels of 60,000 watts RMS, six o
 
 Class A is a meaningful choice. In a push-pull Class A stage the output devices remain in conduction through the whole signal cycle within their rated range, avoiding the handover between devices that Class B and AB designs must manage around the zero crossing. The cost is current drawn continuously, music or no music, and a great deal of heat. At this scale, that trade is severe.
 
-![A tall blue sculpted unit with glass-panelled flanks and exposed internal parts, with loudspeakers and a window beyond.](../../assets/photos/fade-pivetta-opera-one-2.webp)
+![A Pivetta tower with glass-panelled flanks and exposed parts, in blue light](../../assets/photos/fade-pivetta-opera-blue.webp)
 
-*A tall blue sculpted unit with glass-panelled flanks and exposed internal parts, with loudspeakers and a window beyond. Photo: designworldnews.net.*
+*A Pivetta tower in blue, its working parts behind glass. Photo: designworldnews.net.*
 
 <!-- cut -->
 
@@ -78,9 +80,9 @@ The Opera One reads as an earlier draft. It shares the appetite for scale and di
 
 It is described as a Class AB design of twelve channels, each rated at 1600 watts into eight ohms, for a total of 19,200 watts, with higher output into four. Every channel has balanced and unbalanced inputs, and a bridging option was said to be under development. THD is quoted as 0.05 percent from 20 Hz to 20 kHz. That is twenty-five times the figure given for the Only, but one is THD and the other THD+N, so the ratio should not be mistaken for a controlled comparison. The One stands six feet tall. Its weight is usually given as more than half a ton, though one forum post says 500 pounds, which would make it a considerably easier delivery.
 
-![Two tall black cylinders with blue LED strips on a dark reflective floor, the left one open to show panels of white tubular elements, the right one closed.](../../assets/photos/fade-pivetta-opera-one-3.webp)
+![The Opera Only opened, its black modules and panels spread around a central column](../../assets/photos/fade-pivetta-opera-only-open.webp)
 
-*Two tall black cylinders with blue LED strips on a dark reflective floor, the left one open to show panels of white tubular elements, the right one closed. Photo: onlycreative.it.*
+*The larger Opera Only, opened: the interior becomes the subject. Photo: onlycreative.it.*
 
 Photographs of it prompted a close reading among members of diyAudio, who are inclined to look past the sculpture to the parts. They picked out rows of TO-3 devices on heatsinks, toroidal transformers, supply capacitors and stud-mount rectifiers. These are sturdy, familiar elements. TO-3 is the old metal-can transistor package, a shape any technician of a certain age knows by sight, and a stud-mount rectifier is bolted down to carry heat away from a high-current junction. Seen in long ranks, they suggest a design that reaches its output by multiplying conventional parts.
 
@@ -94,7 +96,7 @@ A different comparison flatters the Pivetta, at least on a spreadsheet. At list 
 
 In a work made for display, the price is one of the exhibits, as visible as the aluminium. It is also less stable.
 
-The Opera One has been listed at $650,000, with a discounted figure of $490,000 from HigherFi. The Opera Only was originally quoted at roughly €2 million and later at €1.6 million. With gaps of that size, only a current written quotation means anything.
+The Opera One has been listed at $650,000, with a discounted figure of $490,000 from HigherFi. The Opera Only was put at about €1.5 million by What Hi-Fi? in 2013 and at €1.65 million by New Atlas the same year, with €2 million also in circulation; at Warsaw in 2017 the figure was about $1.6 million. With gaps of that size, only a current written quotation means anything.
 
 Onlookers reach for their own units of measure. One reckons the price of the Only in Naim Statement monoblocks, and arrives at ten. Another, surveying the direction of the high-end industry, cites its two million in a discussion that also takes in Goldmund's most expensive amplifiers. A third says he would be content with a pair of Boulder 3060s, which in this company passes for modesty.
 

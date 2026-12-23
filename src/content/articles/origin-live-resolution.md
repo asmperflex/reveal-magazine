@@ -14,14 +14,14 @@ summary: "Two owners, two verdicts. The first had lived with both an Acoustic Si
 date: "2026-10-24"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£2,300 / without arm, 2008, Mk2"
+price: "£5,049 / Mk5, without arm, UK"
 type: "Turntable"
 pros: ["No springs to fall out of tune", "Beat an aged LP12 for detail in one report"]
 cons: ["Some miss weight in the bass", "Belts and control boxes age"]
 pull: "This is mass applied at chosen places, in a deck that remains light by the standards of the heavyweight school."
-sources: [{"label": "originlive.com: resolution turntable reviews", "url": "https://www.originlive.com/hi-fi/turntable-record-player/record-deck-resolution/resolution-turntable-reviews/"}, {"label": "originlive.com: high end tonearm enterprise", "url": "https://www.originlive.com/hi-fi/tonearm/high-end-tonearm-enterprise/enterprise-tonearm-reviews/"}, {"label": "originlive.com: turntable record player", "url": "https://www.originlive.com/hi-fi/turntable-record-player/record-deck-resolution/gruvyawards_300/"}, {"label": "Hi-Fi News: origin live resolution mk 2 2300 without arm", "url": "https://www.hifinews.com/content/origin-live-resolution-mk-2-%C2%A32300-without-arm?qt-related_posts=2#qt-related_posts"}, {"label": "Stereo Times: origin live resolution turntable with enterprise arm", "url": "https://stereotimes.com/post/origin-live-resolution-turntable-with-enterprise-arm/#content"}, {"label": "What's Best Forum: feickert blackbird vs clearaudio ovation vs origin live sovreign", "url": "https://www.whatsbestforum.com/threads/feickert-blackbird-vs-clearaudio-ovation-vs-origin-live-sovreign.34885/#post-831076"}, {"label": "Audiogon: origin live resolution mk4 truly special m fremer stereophile free ship", "url": "https://www.audiogon.com/listings/lis8g22e-origin-live-resolution-mk4-truly-special-m-fremer-stereophile-free-ship-turntables"}, {"label": "Naim Audio Community: show us your turntable", "url": "https://community.naimaudio.com/t/show-us-your-turntable/7944/2699"}, {"label": "Audiogon: new turntable teres nottingham origin", "url": "https://forum.audiogon.com/discussions/new-turntable-teres-nottingham-origin/by_member?username=flyingred"}, {"label": "richersounds.com: origin live resolution mkv in store clearance", "url": "https://www.richersounds.com/origin-live-resolution-mkv-in-store-clearance/"}, {"label": "hifi-voice.com: origin live resolution mkv illustrious mkv", "url": "https://www.hifi-voice.com/testy-a-recenze/gramofony-a-analog/7283-origin-live-resolution-mkv-illustrious-mkv"}]
-image: {"src": "../../assets/photos/fade-origin-live-resolution-1.webp", "alt": "Gloss black against a red field: a record on the platter beneath a rainbow-hued clamp, with the tonearm at the right.", "fit": "cover", "tone": "graphite", "credit": "Origin Live"}
-thumb: {"src": "../../assets/photos/fade-origin-live-resolution-1.webp", "alt": "Gloss black against a red field: a record on the platter beneath a rainbow-hued clamp, with the tonearm at the right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Origin Live: Resolution reviews", "url": "https://www.originlive.com/hi-fi/turntable-record-player/record-deck-resolution/resolution-turntable-reviews/"}, {"label": "Hi-Fi News: Resolution Mk2, 2009", "url": "https://www.hifinews.com/content/origin-live-resolution-mk-2-%C2%A32300-without-arm"}, {"label": "Stereo Times: Resolution with the Enterprise arm", "url": "https://stereotimes.com/post/origin-live-resolution-turntable-with-enterprise-arm/"}, {"label": "StereoNET: Resolution Mk4 and Illustrious", "url": "https://www.stereonet.com/uk/reviews/origin-live-resolution-iv-illustrious-turntable-review"}, {"label": "Hi-Fi Voice (Czechia): Resolution MkV", "url": "https://www.hifi-voice.com/testy-a-recenze/gramofony-a-analog/7283-origin-live-resolution-mkv-illustrious-mkv"}, {"label": "Richer Sounds: Resolution MkV, price and weight", "url": "https://www.richersounds.com/origin-live-resolution-mkv"}, {"label": "What's Best Forum: Feickert, Clearaudio and Origin Live", "url": "https://www.whatsbestforum.com/threads/feickert-blackbird-vs-clearaudio-ovation-vs-origin-live-sovreign.34885/"}, {"label": "Naim Audio Community: show us your turntable", "url": "https://community.naimaudio.com/t/show-us-your-turntable/7944"}, {"label": "Audiogon: Teres, Nottingham, Origin Live", "url": "https://forum.audiogon.com/discussions/new-turntable-teres-nottingham-origin"}]
+image: {"src": "../../assets/photos/fade-origin-live-resolution-red.webp", "alt": "The Resolution in gloss black on a white block against red: a record under a rainbow-rimmed clamp, the arm at the right", "fit": "cover", "tone": "graphite", "credit": "Origin Live"}
+thumb: {"src": "../../assets/photos/fade-origin-live-resolution-red.webp", "alt": "The Resolution in gloss black on a white block against red: a record under a rainbow-rimmed clamp, the arm at the right", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -31,7 +31,7 @@ That gap opens onto a much older British argument, one that has occupied listeni
 
 ## Five Marks and a Migration
 
-The Resolution has been around long enough to have a genealogy. One reviewer owned an original in about 2001. The line has since run through Mk2, Mk3, Mk3-1, Mk4 and Mk5, sitting below the Sovereign in Origin Live's range and sold without arm or cartridge so that the buyer may choose both. Its prices mark the years as clearly as its suffixes do. The Mk2 was reviewed at £2,300 without arm in 2008; the Mk3 stood at $3,300, or £2,570, in 2013; a 2025 review put the Mk5 chassis at EUR 6,250. Along the way the Resolution and Enterprise arm together took a 2013 Stereo Times Publisher's Choice award as a "Most Wanted Component", and the deck received a Gruvy Award from Michael Fremer.
+The Resolution has been around long enough to have a genealogy. One reviewer owned an original in about 2001. The line has since run through Mk2, Mk3, Mk3-1, Mk4 and Mk5, sitting below the Sovereign in Origin Live's range and sold without arm or cartridge so that the buyer may choose both. Its prices mark the years as clearly as its suffixes do. The Mk2 was reviewed at £2,300 without arm in Hi-Fi News in April 2009; the Mk3 stood at $3,300, or £2,570, in 2013; a 2025 review put the Mk5 chassis at EUR 6,250, and a British retailer lists it at £5,049. Along the way the Resolution and Enterprise arm together took a 2013 Stereo Times Publisher's Choice award as a "Most Wanted Component", and the deck received a Gruvy Award from Michael Fremer.
 
 Some of its owners came from the LP12, and their testimony is pointed. One moved from a Linn already fitted with an Origin Live DC motor and an Ittok arm, and reported a big step up in detail, bass and neutrality. Another said the Resolution had completely trounced an aged LP12 for detail, bass retrieval and soundstage. The word "aged" deserves to be kept in view, since an old sprung deck is hardly the fairest witness for its school. Even so, the two accounts agree on the direction of travel, and on the low frequencies in particular.
 
@@ -47,15 +47,15 @@ The bearing is precision-bored, honed and polished, and turns within an oil film
 
 The platter is a specially formulated acrylic. Later versions developed it into the Multi-Layer Platter, in which a laser-cut top plate is screwed to a composite layer and the acrylic beneath, so that vibration meets a change of material on its way through. Under the platter sits a stainless-steel Heavy Inertia Disc, accompanied by four smaller discs at the perimeter, all there to resist disturbance arriving through the ground or the air.
 
-This is mass applied at chosen places, in a deck that remains light by the standards of the heavyweight school. A Mk3 dealer listing gives 30 lbs, with a width of 19 inches, a depth of 16 and a height of 6. The Mk5 is listed at 490 mm wide, 360 mm deep and 170 mm high; anyone planning a wall shelf should ask the dealer for its weight, which the listing omits.
+This is mass applied at chosen places, in a deck that remains light by the standards of the heavyweight school. A Mk3 dealer listing gives 30 lbs, with a width of 19 inches, a depth of 16 and a height of 6. The Mk5 is listed at 490 mm wide, 360 mm deep and 170 mm high, and at only 12.1 kg, which is good news for anyone planning a wall shelf.
 
 The motor lives apart in its own pod, a separation that leaves the belt as its working link to the platter. It is a DC design with electronic switching between 33 and 45 rpm and adjustment of pitch; 78 rpm was available on request with the Mk3. That version used a DC 200 unit, while the Mk5 has a Swiss DC 100. Between them, the Mk3-1 acquired a higher-torque motor and the "Ultra" power supply, compensated for both temperature and load, with a balanced transformer as an optional upgrade. A Mk4 listing describes microprocessor control and a blue LED sensor reading a reflective strip beneath the platter. For the Mk5, a retailer quotes wow and flutter of 0.05 per cent.
 
 The arm board is interchangeable and accepts most tonearms, among them SME, Linn, Graham, Hadcock and Rega-based types, with a dual-board option for those who cannot settle on one. The consequence is easily overlooked when reading other people's opinions of the deck. Every one of them is also an opinion of whatever was bolted on top.
 
-![A blue LED glows from the power unit at left, while the silver arm and banded cylindrical feet catch the light against gloss black.](../../assets/photos/fade-origin-live-resolution-2.webp)
+![The deck from the front, a blue light glowing under the platter between three round feet](../../assets/photos/cut-origin-live-resolution-blue.webp)
 
-*A blue LED glows from the power unit at left, while the silver arm and banded cylindrical feet catch the light against gloss black. Photo: Origin Live.*
+*The blue sensor light under the platter, with the motor pod at the left. Photo: Origin Live.*
 
 ## Tuned by Hand After All
 
@@ -69,9 +69,9 @@ The mains supply is another matter left partly to the household. Origin Live's m
 
 Such is the bargain. The single point spares the owner one of the older rituals of British vinyl and leaves others in its place: the siting of a pod, the judging of a belt, the matching of an arm. Some people will recognise in that list a pleasant Sunday. The rest should budget for a competent dealer.
 
-![Where the owner's choice is bolted down: armboard, chrome arm pillar and clamp, and a black tonearm and headshell beside the dark curve of the plinth.](../../assets/photos/fade-origin-live-resolution-3.webp)
+![The arm pillar and clamp on a round armboard, seen from above](../../assets/photos/fade-origin-live-resolution-pillar.webp)
 
-*Where the owner's choice is bolted down: armboard, chrome arm pillar and clamp, and a black tonearm and headshell beside the dark curve of the plinth. Photo: Origin Live.*
+*The interchangeable armboard from above, with an Origin Live arm bolted to it. Photo: Origin Live.*
 
 ## Air Against Mass
 

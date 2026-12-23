@@ -10,25 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Exposure XVI"
 dek: "Two monoblocks that ought to be twins, with boards dated years apart."
-summary: "If an amplifier really is what John Farlowe is reported to have called it, a \"frequency-modulated power supply\", then the Exposure XVI is best understood as a building that consists chiefly of foundations, with the accommodation for the music arranged politely on top. Two such buildings, put up as a pair, ought at least to share a floor plan."
+summary: "The Exposure XVI is a 120-watt British monoblock from the 1990s, now very rare. One owner preferred a pair to Naim's 135s for its rounder midrange. It is for a patient collector who will ask to see inside both chassis before paying."
 date: "2026-10-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $6,000 / original US"
+price: "about $6,000 / pair, original US price according to a seller"
 priceUsd: 6000
 type: "Power Amplifier"
-pros: ["Very highly rated by one admirer", "Regulated supply for steady current"]
-cons: ["Two units may differ inside", "Heavy, and easily scratched on a shelf"]
-pull: "This is an admirable thing to admit in public, and a rare one."
-sources: [{"label": "AudioKarma: exposure amps mixed up", "url": "https://audiokarma.org/forums/threads/exposure-amps-mixed-up.1073472/#top"}, {"label": "Audiogon: solid state exposure xvi dual regulated rare mono power amp system 2015 09 12", "url": "https://www.audiogon.com/listings/solid-state-exposure-xvi-dual-regulated-rare-mono-power-amp-system-2015-09-12-amplifiers-85213-mesa-az"}, {"label": "Audiogon: exposure vs exposure", "url": "https://forum.audiogon.com/discussions/exposure-vs-exposure/post?postid=1288640"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/63293-exposure-verst%C3%A4rker-aus-der-farlowe-%C3%A4ra/&postID=2067661#post2067661"}, {"label": "patents.google.com", "url": "https://patents.google.com/patent/WO1982001080A1?oq=patent%3A5881444"}, {"label": "content.edgar-online.com", "url": "https://content.edgar-online.com/ExternalLink/EDGAR/0001812554-24-000027.html?hash=1e490c877c8d7b30a0e48e907f4b433c2f4190589078e7621ab12531e32f5523&dest=ocic-20240331x10qex1012_htm#ocic-20240331x10qex1012_htm"}]
-image: {"src": "../../assets/photos/fade-exposure-xvi-1.webp", "alt": "An Exposure interior, from the wider range rather than the XVI", "fit": "cover", "tone": "graphite", "credit": "tonepublications.com"}
-thumb: {"src": "../../assets/photos/fade-exposure-xvi-1.webp", "alt": "An Exposure interior, from the wider range rather than the XVI", "fit": "cover", "tone": "graphite"}
+pros: ["Pace of a Naim 135 with a rounder midrange, says one owner", "Regulated supply and hand-wired construction", "120 watts into 8 ohms from each chassis"]
+cons: ["Two units may not match inside", "Very rare, so there is little choice of condition", "Sockets take only 4mm plugs"]
+pull: "A capacitor from the early 1990s is authentic but no longer what it was when new."
+sources: [{"label": "AudioKarma: Exposure amps mixed up", "url": "https://audiokarma.org/forums/threads/exposure-amps-mixed-up.1073472/"}, {"label": "Audiogon: Exposure XVI mono system, listing (2015)", "url": "https://www.audiogon.com/listings/solid-state-exposure-xvi-dual-regulated-rare-mono-power-amp-system-2015-09-12-amplifiers-85213-mesa-az"}, {"label": "Audiogon: Exposure versus Exposure", "url": "https://forum.audiogon.com/discussions/exposure-vs-exposure/post?postid=1288640"}, {"label": "Analog Forum (Germany): Exposure amplifiers of the Farlowe era", "url": "https://www.analog-forum.de/wbboard/index.php?thread/63293-exposure-verst%C3%A4rker-aus-der-farlowe-%C3%A4ra/&postID=2067661#post2067661"}]
+image: {"src": "../../assets/photos/cut-exposure-interior.webp", "alt": "Inside a current Exposure amplifier. No clear photograph of the XVI itself could be found", "fit": "contain", "tone": "studio", "credit": "tonepublications.com"}
+thumb: {"src": "../../assets/photos/cut-exposure-interior.webp", "alt": "Inside a current Exposure amplifier. No clear photograph of the XVI itself could be found", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 If an amplifier really is what John Farlowe is reported to have called it, a "frequency-modulated power supply", then the Exposure XVI is best understood as a building that consists chiefly of foundations, with the accommodation for the music arranged politely on top.
 
-Two such buildings, put up as a pair, ought at least to share a floor plan. Yet a repair thread on the XVI describes internal boards dated 1991/1992 and 1994/1995. The "Power Amp Regulator" board sits at the top in one unit and at the bottom in the other, and the components and transistor heatsinks differ as well. Either the architect changed his mind, or a later builder arrived with a soldering iron and views of his own.
+Two such buildings, put up as a pair, ought at least to share a floor plan. Yet a repair thread on the XVI describes internal boards dated 1991/1992 and 1994/1995. The "Power Amp Regulator" board sits at the top in one unit and at the bottom in the other, and the components and transistor heatsinks differ as well. Either the architect changed his mind, or a later builder arrived with a soldering iron and views of his own. The pair is said to have cost about $6,000 in the United States when new. Today it is one for the patient collector.
 
 ## Mostly Foundations
 

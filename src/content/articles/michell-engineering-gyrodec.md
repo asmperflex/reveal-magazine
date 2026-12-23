@@ -10,18 +10,20 @@ tier: "high"
 category: "analogue"
 product: "Michell Engineering GyroDec"
 dek: "The brass weights turn in plain sight. The part that matters is underneath."
-summary: "The most persuasive part of the GyroDec is one its owner will almost never see. Inside the inverted bearing, under all that acrylic and brass, sits an Archimedes screw, and its job is to lift oil."
+summary: "The GyroDec looks like laboratory apparatus and works better than its looks suggest. After more than forty years production is ending, and buyers have to ask who will look after it next."
 date: "2026-09-12"
 updated: "2026-12-23"
 readMinutes: 9
-price: "£4,500"
-type: "Turntable"
+price: "£4,500 / UK, without arm"
+type: "Belt-drive turntable"
+specs: [["Drive", "Belt, separate DC motor"], ["Suspension", "Three springs"], ["Bearing", "Inverted, self-oiling"], ["Introduced", "1982, at £590"], ["Size with lid open", "53 × 49 × 55 cm"], ["Weight", "14 kg"]]
+specSource: "Figures from Michell dealers. For official information, consult Michell Engineering."
 pros: ["Beautiful and easy to upgrade", "Holds its own against far dearer decks when tuned"]
 cons: ["Soft suspension on wooden floors", "The clamp is a nuisance to some"]
 pull: "So the question is what each visible part does when nobody is admiring it."
-sources: [{"label": "Hi-Fi News", "url": "https://www.hifinews.com/index.html?page=2&qt-related_posts=3"}, {"label": "SoundStage!", "url": "https://soundstageultra.com/index.php?amp;amp;amp;amp;amp;Itemid=2&amp;start=30"}, {"label": "SoundStage!: michell apollo phono preamplifier and muse power supply", "url": "https://mail.soundstageultra.com/index.php/equipment-menu/1294-michell-apollo-phono-preamplifier-and-muse-power-supply"}, {"label": "Naim Audio Community: michell engineering", "url": "https://community.naimaudio.com/t/michell-engineering/39247/29"}, {"label": "Audiogon: vintage gyrodec tt power supply question", "url": "https://forum.audiogon.com/discussions/vintage-gyrodec-tt-power-supply-question"}, {"label": "Audiogon: michell engineering gyrodec sme iv turntables", "url": "https://www.audiogon.com/listings/lis9g748-michell-engineering-gyrodec-sme-iv-turntables"}, {"label": "AudioKarma: michell gyrodec turntable opinions please", "url": "https://audiokarma.org/forums/threads/michell-gyrodec-turntable-opinions-please.97860/#post-1001294"}, {"label": "vickershifi.com", "url": "https://www.vickershifi.com/products/micgd"}, {"label": "robbreport.com: 10 design minded turntables clearaudio vpi eg17", "url": "https://robbreport.com/gear/audio/slideshow/10-design-minded-turntables-clearaudio-vpi-eg17/michell-engineering-gyrodec/"}]
-image: {"src": "../../assets/photos/fade-michell-engineering-gyrodec-1.webp", "alt": "Lid up, works exposed: the GyroDec in silver with black mat, its arm to the right and gold-coloured accents at the platter's base.", "fit": "cover", "tone": "graphite", "credit": "vickershifi.com"}
-thumb: {"src": "../../assets/photos/fade-michell-engineering-gyrodec-1.webp", "alt": "Lid up, works exposed: the GyroDec in silver with black mat, its arm to the right and gold-coloured accents at the platter's base.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "SoundStage! Ultra: Michell Apollo and Muse", "url": "https://www.soundstageultra.com/index.php/equipment-menu/1294-michell-apollo-phono-preamplifier-and-muse-power-supply"}, {"label": "Naim Community: Michell Engineering", "url": "https://community.naimaudio.com/t/michell-engineering/39247/29"}, {"label": "Audiogon: vintage GyroDec power supply", "url": "https://forum.audiogon.com/discussions/vintage-gyrodec-tt-power-supply-question"}, {"label": "Audiogon: GyroDec with SME IV listing", "url": "https://www.audiogon.com/listings/lis9g748-michell-engineering-gyrodec-sme-iv-turntables"}, {"label": "AudioKarma: opinions on the GyroDec", "url": "https://audiokarma.org/forums/threads/michell-gyrodec-turntable-opinions-please.97860/#post-1001294"}, {"label": "Vickers Hi-Fi: Michell GyroDec", "url": "https://www.vickershifi.com/products/micgd"}, {"label": "Robb Report: ten design-minded turntables", "url": "https://robbreport.com/gear/audio/slideshow/10-design-minded-turntables-clearaudio-vpi-eg17/michell-engineering-gyrodec/"}, {"label": "Hi-Fi News: Michell Gyro review", "url": "https://www.hifinews.com/content/michell-gyro-turntablearm"}, {"label": "Hi-Fi News: a short history of the GyroDec", "url": "https://www.hifinews.com/content/michell-gyro-turntablearm-boxout"}, {"label": "SoundStage!: genesis and history of the GyroDec", "url": "https://soundstageu.soundstagenetwork.com/index.php/features-menu/in-good-company/1089-the-genesis-and-history-of-the-legendary-michell-gyrodec-turntable-dawn-of-a-new-era"}]
+image: {"src": "../../assets/photos/cut-gyrodec-black.webp", "alt": "A black Michell GyroDec with its clear lid raised and gold-coloured weights under the platter", "fit": "contain", "tone": "studio", "credit": "vickershifi.com"}
+thumb: {"src": "../../assets/photos/cut-gyrodec-black.webp", "alt": "A black Michell GyroDec with its clear lid raised and gold-coloured weights under the platter", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -29,7 +31,7 @@ The most persuasive part of the GyroDec is one its owner will almost never see. 
 
 As the platter turns, the helix borrows a little of that rotation and spends it on a slow climb, catching lubricant from below and walking it upward, thread by thread, towards the place where the load is carried and metal would otherwise meet metal with too little between. Then the oil finds its way down and is collected for another ascent. This goes on for as long as the record plays, and it asks nothing of the listener.
 
-A self-lubricating bearing is a promise about the years ahead, and Michell Engineering has had longer than most to be held to it. The GyroDec was first developed in the 1960s and has been revised repeatedly since. Survival on that scale is evidence of something. Whether it is evidence of good engineering, or merely of a handsome object that people are reluctant to stop buying, takes a closer look.
+A self-lubricating bearing is a promise about the years ahead, and Michell Engineering has had longer than most to be held to it. The first GyroDec left the factory in January 1982 at £590, the oil-lifting bearing arrived in 1989, and the design has been revised repeatedly since. Survival on that scale is evidence of something. Whether it is evidence of good engineering, or merely of a handsome object that people are reluctant to stop buying, takes a closer look.
 
 ## The case against
 
@@ -59,7 +61,7 @@ Now the small print. A pre-2001 GyroDec with the Papst motor cannot take the cur
 
 Support is praised, and conducted chiefly by telephone. One owner found that email was not always available and that calls were directed to the managing director, which is charming if you like talking to managing directors and less so if you want an answer in writing. Another enthusiast has worried aloud about the risk of shipping a turntable away for repair. With 14 kg of sprung deck, an acrylic lid and a delicate arm to pack, that is no idle concern.
 
-Then there is the money. The GyroDec is listed at £4,500 for chassis, cover and base, without arm or cartridge. The Gyro SE saves something by leaving out cover and plinth. Production of both has been announced to end, with a successor, called simply the Gyro, introduced at £5,995. Anyone buying the older design now is buying a platform whose life as a new product is closing. Its upgrade history still counts in its favour, but it would be sensible to ask, before paying, which parts will remain available and for how long.
+Then there is the money. The GyroDec is listed at £4,500 for chassis, cover and base, without arm or cartridge. The Gyro SE saves something by leaving out cover and plinth. Production of both has been announced to end, with a successor, called simply the Gyro, introduced in the autumn of 2025 at £5,995. By Michell's own count the new deck shares only three parts with the old one: the motor, the belt and the on/off switch. Anyone buying the older design now is buying a platform whose life as a new product is closing. Its upgrade history still counts in its favour, but it would be sensible to ask, before paying, which parts will remain available and for how long.
 
 The strongest witness for longevity is a professional reviewer who has used the GyroDec as his reference for 26 years. He states that his upgraded rig, at more than £12,000, has outclassed some exotic turntables costing up to £25,000.
 
@@ -75,9 +77,9 @@ That last testimony proves less than it seems. Deck, arm and cartridge all chang
 
 The counter-evidence is broader than the doubter supposed. Rega's RB300, RB600 and RB3000 are all in use, as is Michell's own Technoarm. One owner found the RB3000 a significant upgrade over the Technoarm, and a Gyro SE owner has paired that Rega with a Benz ACE SL. A long-term owner recommends Origin Live's Onyx and Silver. Another praises a modified Moth arm feeding a Lehmann phono stage. This does not look like a deck that tolerates only one neighbour, and the balanced arm plate explains why it should not be.
 
-![The black version on its gloss-black base, cover raised and arm at the right, with gold-coloured parts gathered around the motor.](../../assets/photos/fade-michell-engineering-gyrodec-2.webp)
+![A silver Michell GyroDec on a clear acrylic base with its lid raised](../../assets/photos/fade-gyrodec-silver.webp)
 
-*The black version on its gloss-black base, cover raised and arm at the right, with gold-coloured parts gathered around the motor. Photo: vickershifi.com.*
+*The silver version on its clear base. The weights hang just below the platter. Photo: vickershifi.com.*
 
 There is one specific mark against the house arm. The Technoarm 2 uses a continuous cable that has been reported to fray at the RCA connectors, and one owner suffered intermittent channel dropouts as a result. A continuous run removes a junction, which is the appeal, but it also means that a damaged end cannot be cured by changing an interconnect. On a used example, inspect those plugs before anything else.
 

@@ -10,24 +10,25 @@ tier: "high"
 category: "rooms"
 product: "Andante Largo Silent Mount SM-7X"
 dek: "A flat steel puck from Japan that receives a spike and tries to send nothing back."
-summary: "A single lens bends the colours of white light by slightly different amounts, so a bright edge reaches the eye wearing a fringe. Grinding the glass with greater care does not help, because the fault belongs to the material."
+summary: "The Silent Mount SM-7X is a steel puck, about 70mm across, that sits under a loudspeaker spike. Four cost about €599. Two German magazines heard steadier images and more dynamics. It is for floorstanders whose sound already pleases, except for blurred bass or wandering images."
 date: "2026-10-02"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €599 / four"
+price: "€599 / set of four, Germany, HiFi Test, 2026"
+priceUsd: 700
 type: "Isolation Feet"
-pros: ["Steadier images and wider dynamics in one test", "Discreet and simple to fit"]
-cons: ["A pair of loudspeakers needs two sets", "Spike angle must suit the cup"]
-pull: "Grinding the glass with greater care does not help, because the fault belongs to the material."
-sources: [{"label": "hifitest.de: andante largo silent mount sm 7x spiketeller und ts 8 spikes 24829", "url": "https://www.hifitest.de/test/zubehoer-hifi/andante-largo-silent-mount-sm-7x-spiketeller-und-ts-8-spikes-24829"}, {"label": "audiovenue.uk: silent mount sm 7x", "url": "https://www.audiovenue.uk/product/silent-mount-sm-7x/?add_to_wishlist=37318&_wpnonce=5a258b9d32"}, {"label": "3-h.de: SL GeraeteFue Andante Largo Vrz F81 2", "url": "https://3-h.de/wp-content/uploads/SL_GeraeteFue_Andante_Largo_Vrz_F81-2.pdf"}, {"label": "fidelity-online.de: andante largo th spikes silent mount sm 7x", "url": "https://www.fidelity-online.de/andante-largo-th-spikes-silent-mount-sm-7x/"}, {"label": "audio-connoisseur.de: andante largo silent mount sm 7x neu", "url": "https://www.audio-connoisseur.de/products/andante-largo-silent-mount-sm-7x-neu"}, {"label": "audio-markt.de: andante largo bei hifibelzer 58673", "url": "https://www.audio-markt.de/en/news/detail/andante-largo-bei-hifibelzer-58673"}]
-image: {"src": "../../assets/photos/fade-andante-largo-silent-mount-sm-7x-1.webp", "alt": "Two polished, two black: concentric rings lead the eye to the central cup where each spike comes to rest.", "fit": "cover", "tone": "graphite", "credit": "fidelity-online.de"}
-thumb: {"src": "../../assets/photos/fade-andante-largo-silent-mount-sm-7x-1.webp", "alt": "Two polished, two black: concentric rings lead the eye to the central cup where each spike comes to rest.", "fit": "cover", "tone": "graphite"}
+pros: ["Steadier images and wider dynamics in a German magazine's trial", "Rated for 150kg on each foot", "Simple to fit, and to remove"]
+cons: ["A pair of floorstanders needs two sets, about €1,198", "Spikes must have a tip angle of 70 degrees or less", "The maker publishes no vibration measurements"]
+pull: "The yardstick was live music, both band and orchestra, and the development was done empirically."
+sources: [{"label": "HiFi Test (Germany): SM-7X and TS-8 spikes review", "url": "https://www.hifitest.de/test/zubehoer-hifi/andante-largo-silent-mount-sm-7x-spiketeller-und-ts-8-spikes-24829"}, {"label": "Audio Venue (UK): SM-7X", "url": "https://www.audiovenue.uk/product/silent-mount-sm-7x/"}, {"label": "Fidelity (Germany): Andante Largo review reprint (PDF)", "url": "https://3-h.de/wp-content/uploads/SL_GeraeteFue_Andante_Largo_Vrz_F81-2.pdf"}, {"label": "Fidelity (Germany): Andante Largo spikes and SM-7X", "url": "https://www.fidelity-online.de/andante-largo-th-spikes-silent-mount-sm-7x/"}, {"label": "Audio Connoisseur (Germany): SM-7X", "url": "https://www.audio-connoisseur.de/products/andante-largo-silent-mount-sm-7x-neu"}, {"label": "Audio Markt (Germany): Andante Largo at Hifi Belzer", "url": "https://www.audio-markt.de/en/news/detail/andante-largo-bei-hifibelzer-58673"}]
+image: {"src": "../../assets/photos/fade-andante-largo-silent-mount-sm-7x-under.webp", "alt": "Beneath a black cabinet with a wooden top, four stainless-steel spikes take their places in round black plates", "fit": "cover", "tone": "graphite", "credit": "hifitest.de"}
+thumb: {"src": "../../assets/photos/fade-andante-largo-silent-mount-sm-7x-under.webp", "alt": "Beneath a black cabinet with a wooden top, four stainless-steel spikes take their places in round black plates", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
 A single lens bends the colours of white light by slightly different amounts, so a bright edge reaches the eye wearing a fringe. Grinding the glass with greater care does not help, because the fault belongs to the material. Opticians found their remedy in a second element, made of a different glass with an opposing curve, whose dispersion runs against that of the first. The compound lens sets one error to work against another, and the image is what remains when the two have largely settled their account.
 
-The same reasoning can be carried down to the floor, where a metal spike bears the weight of a loudspeaker. The point wants something hard beneath it, and hard metals, once struck, tend to sing on. Soften the support and you lose the firmness you wanted. Keep the firmness and you put up with the song. A third course is to bond to the first metal a second, chosen to counter its behaviour, while the spike goes on standing on something unyielding. That is the course taken by a flat steel puck from Japan, the Andante Largo Silent Mount SM-7X.
+The same reasoning can be carried down to the floor, where a metal spike bears the weight of a loudspeaker. The point wants something hard beneath it, and hard metals, once struck, tend to sing on. Soften the support and you lose the firmness you wanted. Keep the firmness and you put up with the song. A third course is to bond to the first metal a second, chosen to counter its behaviour, while the spike goes on standing on something unyielding. That is the course taken by a flat steel puck from Japan, the Andante Largo Silent Mount SM-7X. Four cost about €599, and they are meant for an owner who likes a pair of loudspeakers but not the way they meet the floor.
 
 ## The Doctrine He Inherited
 
@@ -55,13 +56,13 @@ In the box are felt floor protectors and a small installation tool. The tool eng
 
 Good practice around the mount is unglamorous. Dealers advise screwing the spikes as deeply into the cabinet as they will go, which shortens the lever and keeps the coupling point low. The felt belongs only on a highly polished floor; elsewhere it adds a yielding layer to an assembly whose purpose is to stand firm. Once all the feet are in, check the cabinet for rock and level it at the spikes.
 
-![Beneath a black cabinet with a wooden top, four stainless-steel spikes take their places in round black plates.](../../assets/photos/fade-andante-largo-silent-mount-sm-7x-2.webp)
+![Polished and black versions: top faces with the central cup above, undersides below](../../assets/photos/fade-andante-largo-silent-mount-sm-7x-faces.webp)
 
-*Beneath a black cabinet with a wooden top, four stainless-steel spikes take their places in round black plates. Photo: hifitest.de.*
+*Polished and black versions: top faces with the central cup above, undersides below. Photo: fidelity-online.de.*
 
 ## Eighteen Years of Wooden Cylinders
 
-Accessories are often judged against bare floor. A more instructive trial sets the newcomer against something its owner already likes. The reviewer Michael Vrzal conducted one. For eighteen years he had favoured lightweight wooden cylinders from Acoustic System, valuing them for a relaxed, unforced quality that nobody surrenders lightly after so long.
+Accessories are often judged against bare floor. A more instructive trial sets the newcomer against something its owner already likes. The reviewer Michael Vrzal conducted one for the German magazine *Fidelity*. For eighteen years he had favoured lightweight wooden cylinders from Acoustic System, valuing them for a relaxed, unforced quality that nobody surrenders lightly after so long.
 
 In their place he put two four-packs of the SM-7X under his Ayon Seagull/c floorstanding loudspeakers, using Andante Largo's TS-M8 through-hole spikes. He heard a clear step forward in three respects: the stability of the stereo image, definition and dynamic range.
 
@@ -81,7 +82,7 @@ The catalogue around it does not run in the order one might expect. The SM-5TX, 
 
 The argument made on its behalf is that it behaves like a change of component. Professional reviewers rank it in the top class of such supports, and one holds that the set reaches component status in its own right. A German dealer advises considering this kind of resonance treatment before buying new equipment. That advice carries a commercial interest, though it is not unreasonable. An owner who likes a loudspeaker's tonal character but finds its images restless or its bass lines indistinct has a specific complaint, and here a specific, reversible thing to try. An owner who wants a different tonal balance should look elsewhere in the system.
 
-![A study in grey: polished spike, ringed black disc and the glossy edge of the platform above.](../../assets/photos/fade-andante-largo-silent-mount-sm-7x-3.webp)
+![A study in grey: polished spike, ringed black disc and the glossy edge of the platform above](../../assets/photos/fade-andante-largo-silent-mount-sm-7x-spike.webp)
 
 *A study in grey: polished spike, ringed black disc and the glossy edge of the platform above. Photo: fidelity-online.de.*
 

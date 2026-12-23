@@ -10,29 +10,29 @@ tier: "high"
 category: "loudspeakers"
 product: "Thiel Audio CS3.7"
 dek: "A flat midrange disc, ribbed for strength, in a design that wants everything to arrive at once."
-summary: "Put a tweeter at the centre of a midrange cone and you have seated it at the bottom of a funnel. The treble must climb out past sloping walls that reflect and diffract it, while the cone itself, like any diaphragm, waits for the frequency at which it will ring."
+summary: "Jim Thiel flattened the midrange cone and ribbed it like a shell so the tweeter at its centre could speak freely. The CS3.7 cost $12,900 a pair and needs an amplifier with real current."
 date: "2026-10-13"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$12,900 / pair"
+price: "$12,900 / pair, US, 2008, Stereophile"
 priceUsd: 12900
 type: "Floorstanding Speaker"
-pros: ["Accurate and convincing with music", "Smoother on top than a dearer sibling"]
-cons: ["Leaner in the midrange than some rivals", "Shows up faults in the chain and the recording"]
+pros: ["One source for midrange and treble, with coherent timing", "Accurate and convincing with music, in several comparisons", "Slightly more sensitive than its 90 dB rating when measured"]
+cons: ["Impedance stays between 2 and 3 ohms over much of the band", "Leaner in the midrange than some rivals", "Shows up faults in the chain and the recording"]
 pull: "A fault in the chain is likely to be heard, and so is a fault in the recording."
-sources: [{"label": "Stereophile: thiel cs37 loudspeaker", "url": "https://www.stereophile.com/content/thiel-cs37-loudspeaker"}, {"label": "The Absolute Sound: news gibson thiel create sunburst finished cs37 loudspeakers", "url": "https://www.theabsolutesound.com/articles/news-gibson-thiel-create-sunburst-finished-cs37-loudspeakers/"}, {"label": "theaudiobeat.com: thiel cs37", "url": "https://www.theaudiobeat.com/equipment/thiel_cs37.htm"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/tomthiel/posts?page=5"}, {"label": "Audiogon: full range thiel audio cs 3 7 top 25 speaker 2016 12 26 speakers 63109 saint", "url": "https://www.audiogon.com/listings/full-range-thiel-audio-cs-3-7-top-25-speaker-2016-12-26-speakers-63109-saint-louis-mo"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/coaxial-driver-experiences-and-preferences.11377/page-2"}, {"label": "Audiogon: thiel with quot warmest quot midrange 2 7 vs 3 7 vs older", "url": "https://forum.audiogon.com/discussions/thiel-with-quot-warmest-quot-midrange-2-7-vs-3-7-vs-older/post?postid=2270332#2270332"}, {"label": "thielaudio.com: PDF tech papers", "url": "http://www.thielaudio.com/THIEL_Site05/PDF_files/PDF_tech_papers/CS3_7premtech.pdf"}, {"label": "soundandvision.com: thiel cs37 speaker system specs", "url": "https://www.soundandvision.com/content/thiel-cs37-speaker-system-specs?qt-related_posts=2"}]
-image: {"src": "../../assets/photos/fade-thiel-audio-cs3-7-1.webp", "alt": "The argument in two circles: metal dome tweeters and large drivers set into black baffles, framed by walnut flanks", "fit": "cover", "tone": "graphite", "credit": "holthill.com"}
-thumb: {"src": "../../assets/photos/fade-thiel-audio-cs3-7-1.webp", "alt": "The argument in two circles: metal dome tweeters and large drivers set into black baffles, framed by walnut flanks", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: review by Wes Phillips, December 2008", "url": "https://www.stereophile.com/content/thiel-cs37-loudspeaker"}, {"label": "Stereophile: measurements by John Atkinson", "url": "https://www.stereophile.com/content/thiel-cs37-loudspeaker-measurements"}, {"label": "Stereophile: specifications and price", "url": "https://www.stereophile.com/content/thiel-cs37-loudspeaker-specifications"}, {"label": "The Audio Beat: CS3.7 review", "url": "https://www.theaudiobeat.com/equipment/thiel_cs37.htm"}, {"label": "Thiel Audio: technical paper (PDF)", "url": "http://www.thielaudio.com/THIEL_Site05/PDF_files/PDF_tech_papers/CS3_7premtech.pdf"}, {"label": "Sound & Vision: CS3.7 specifications", "url": "https://www.soundandvision.com/content/thiel-cs37-speaker-system-specs"}, {"label": "The Absolute Sound: Gibson and Thiel's sunburst finish", "url": "https://www.theabsolutesound.com/articles/news-gibson-thiel-create-sunburst-finished-cs37-loudspeakers/"}, {"label": "Audiogon: CS2.7, CS3.7 and older Thiels compared", "url": "https://forum.audiogon.com/discussions/thiel-with-quot-warmest-quot-midrange-2-7-vs-3-7-vs-older"}, {"label": "Audio Science Review: coaxial drivers", "url": "https://www.audiosciencereview.com/forum/index.php?threads/coaxial-driver-experiences-and-preferences.11377/page-2"}, {"label": "Audiogon: used listing, 2016", "url": "https://www.audiogon.com/listings/full-range-thiel-audio-cs-3-7-top-25-speaker-2016-12-26-speakers-63109-saint-louis-mo"}]
+image: {"src": "../../assets/photos/fade-thiel-audio-cs3-7-shop.webp", "alt": "A pair of Thiel CS3.7 in walnut, the ribbed midrange disc at the top of each black baffle", "fit": "cover", "tone": "graphite", "credit": "holthill.com"}
+thumb: {"src": "../../assets/photos/fade-thiel-audio-cs3-7-shop.webp", "alt": "A pair of Thiel CS3.7 in walnut, the ribbed midrange disc at the top of each black baffle", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
 Put a tweeter at the centre of a midrange cone and you have seated it at the bottom of a funnel. The treble must climb out past sloping walls that reflect and diffract it, while the cone itself, like any diaphragm, waits for the frequency at which it will ring. Either fault is stubborn. A loudspeaker that aims for time and phase coherence through a first-order crossover can hide neither, because its gentle 6dB-per-octave slopes keep feeding a driver well outside its nominal band, where its worst habits live.
 
-Flatten the cone and the funnel vanishes. So does most of the stiffness, since a cone owes its strength to its shape and a thin flat sheet bends easily. Something must replace what the profile gave away. Jim Thiel's answer was a flat aluminium disc with radial ribs, driven by an unusually large voice coil.
+Flatten the cone and the funnel vanishes. So does most of the stiffness, since a cone owes its strength to its shape and a thin flat sheet bends easily. Something must replace what the profile gave away. Jim Thiel's answer was a flat aluminium disc with radial ribs, driven by an unusually large voice coil. It cost $12,900 a pair when *Stereophile* reviewed it in December 2008, and it suits the listener who values precision above warmth and owns the amplifier to go with it.
 
 ## The Plane and the Rib
 
-Thiel announced the CS3.7 in 2005 as successor to the CS3.6. Priced at $12,900 per pair and positioned as a reference three-way floorstander, it gathered up the ideas its designer had spent a career refining. The most eloquent of them is a circle 4.5 inches across.
+Thiel announced the CS3.7 in 2005 as successor to the CS3.6. Positioned as a reference three-way floorstander, it gathered up the ideas its designer had spent a career refining. The most eloquent of them is a circle 4.5 inches across.
 
 Read it as a drawing. In plan, ribs run outward from the centre like the fluting of a scallop. In section, the face is flat. The ribs do the stiffening that a cone gets from its profile, so rigidity no longer has to be bought with a shape that shadows the tweeter. At the centre sits a 1-inch aluminium dome, mounted both coaxially and coplanarly: the two sources share an axis and a plane.
 
@@ -48,11 +48,11 @@ For the listener, the coincident layout addresses something specific. When midra
 
 The cabinet makes its case in profile. Its side walls are curved, built from 15 plies of laminated birch, masonite and paper, steamed and moulded into shape. A curved panel is harder to excite than a flat one of similar material, and a laminate of dissimilar layers is less inclined to ring at a single pitch than a uniform slab. The curve also denies the interior a pair of broad parallel walls. The back and internal braces are machined MDF.
 
-In front, the material changes. The baffle is sculpted from T6061 aluminium, a rigid mounting surface whose contours ease the passage of sound past its edges. A die-cast aluminium cap closes the form above. The manufacturer's figures are 44.9 inches high, 12.6 wide and 21.3 deep (*Sound & Vision* lists 45 by 12.5 by 21), with a weight of 91 pounds. At roughly 1.7 times as deep as it is wide, the speaker presents a slim face and keeps its volume behind it.
+In front, the material changes. The baffle is sculpted from T6061 aluminium, a rigid mounting surface whose contours ease the passage of sound past its edges. A die-cast aluminium cap closes the form above. The manufacturer's figures are 44.9 inches high, 12.6 wide and 21.3 deep, with a weight of 91 pounds. At roughly 1.7 times as deep as it is wide, the speaker presents a slim face and keeps its volume behind it.
 
-![Curved lamination in walnut dress: the arched crown and black baffle give each tall enclosure its profile](../../assets/photos/fade-thiel-audio-cs3-7-3.webp)
+![A pair of CS3.7 from the front in reddish wood, with arched black tops and metal drivers](../../assets/photos/melt-thiel-audio-cs3-7-pair.webp)
 
-*Curved lamination in walnut dress: the arched crown and black baffle give each tall enclosure its profile. Photo: soundvintagehifi.com.*
+*The arched crown and tapering black baffle. The lower disc is the passive radiator. Photo: soundvintagehifi.com.*
 
 Look for a port and you will find none. A 10-inch flat aluminium passive radiator partners the 10-inch flat aluminium woofer, doing the tuning work of a vent with a moving diaphragm. No column of air rushes through a tube, and there is no open mouth through which midrange energy can leak from the box. The visual rhyme is pleasing, too: two broad flat discs, and above them the small ribbed one with its dome.
 
@@ -62,15 +62,15 @@ Production history matters to a buyer on the used market. Manufacture of the dri
 
 ## What Honesty Costs
 
-Sensitivity is quoted at 90dB for 2.83 volts at one metre. That sounds accommodating until one reads the impedance: 4 ohms nominal, with a 2.8-ohm minimum. Into 4 ohms, 2.83 volts is two watts rather than one, and the amplifier must supply the current to match. The recommended power runs from 100 to 600 watts. One owner found even Benchmark AHB2 monoblocks underpowered, and his was a small room.
+Sensitivity is quoted at 90dB for 2.83 volts at one metre. That sounds accommodating until one reads the impedance: 4 ohms nominal, with a 2.8-ohm minimum. John Atkinson measured slightly better sensitivity, 90.7dB, and a slightly worse load: a minimum of 2.4 ohms at 125Hz, and between 2 and 3 ohms over much of the audio band. Even at 4 ohms, 2.83 volts is two watts rather than one, and the amplifier must supply the current to match. The recommended power runs from 100 to 600 watts. One owner found even Benchmark AHB2 monoblocks underpowered, and his was a small room.
 
 The successful pairings are more varied than that warning implies. The Gryphon Diablo 300 integrated has drawn praise for full-bodied sound, transparency, speed and a very wide, deep stage, with no trouble in the bass. One owner settled on the CODA #8 as a match in both power and tonal character, with the CODA #16 in mind as a further step. A professional reviewer named Lamm M1.2 monoblocks, Ayre MX-R monoblocks and the valve Audio Research Reference 110 as excellent partners. Another owner reported that Conrad-Johnson Premier 12 valve monoblocks drove the CS3.7 well. In Thiel's own listening room, Krell monos produced impressive bass depth and heft. The common requirement is composure into a low impedance, and valves are clearly not excluded.
 
 Upstream, the same candour applies. Owners describe the speaker as highly revealing, and recommend sources and preamplifiers to suit. A fault in the chain is likely to be heard, and so is a fault in the recording. A harsh or heavily compressed album may become unpleasant, even unbearable, and the Thiel will offer it no cover. The flat disc was built to add as little as it can, which leaves it little with which to soften anything.
 
-![Grilles on, the drawing turns discreet: walnut veneer, curved black top caps and wooden plinths](../../assets/photos/fade-thiel-audio-cs3-7-2.webp)
+![The same pair in walnut with black grilles fitted](../../assets/photos/fade-thiel-audio-cs3-7-grilles.webp)
 
-*Grilles on, the drawing turns discreet: walnut veneer, curved black top caps and wooden plinths. Photo: holthill.com.*
+*With the grilles on, only the veneer and the black caps remain. Photo: holthill.com.*
 
 Patience is part of the bill. One owner reports that the CS3.7 needs around 500 hours of break-in and that, straight from the carton, it sounds "shrill and painful." That is a single account, and a severe one. It is still a reason to ask how many hours a pair has run before judging its treble.
 

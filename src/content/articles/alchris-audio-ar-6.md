@@ -10,23 +10,26 @@ tier: "high"
 category: "loudspeakers"
 product: "Alchris Audio AR-6"
 dek: "A monitor that shows the detail and declines to press the point."
-summary: "A portrait photographer choosing between two lenses of the same focal length will not always take the sharper one. One records every pore, every stray lash, the faint ridge where powder has settled into a line beside the mouth."
+summary: "The Alchris AR-6 is a Yorkshire-built standmount that owners call detailed but unforced. How it compares with horns and larger rivals, which electronics upset it, and why toe-in matters."
 date: "2026-09-02"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Bookshelf Speaker"
+price: "£950 / pair, UK, new, per one seller"
+specs: [["Made in", "Yorkshire, England"], ["Weight", "about 10 kg each, boxed"], ["Placement", "stands, with little toe-in"], ["Sensitivity", "not confirmed"]]
+specSource: "Details from owners and private sellers. For official information, consult the maker."
+type: "Stand-mounted loudspeaker"
 pros: ["Detailed without harshness", "Easy to live with over long sessions"]
 cons: ["Less immediate than horns on voices", "Bright electronics show through"]
 pull: "It describes two loudspeakers able to show detail, one of which presses it on the listener harder than the other."
-sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/showthread.php?14476-A-few-Changes&s=26be220f60e8ca60a3ab4d7489f38f05&p=1315532#post1315532"}, {"label": "avforums.com: alchris audio owners thread", "url": "https://www.avforums.com/threads/alchris-audio-owners-thread.2510586/page-14#post-33610722"}, {"label": "Pink Fish Media: alchris audio speakers", "url": "https://pinkfishmedia.net/forum/threads/alchris-audio-speakers.274733/#post-4864956"}, {"label": "audioaddicts.freeforums.net: alchris audio expand", "url": "https://audioaddicts.freeforums.net/thread/1337/alchris-audio-expand?page=3&scrollTo=68509"}, {"label": "avforums.com: stand mounted speakers to replace dali oberon 5", "url": "https://www.avforums.com/threads/stand-mounted-speakers-to-replace-dali-oberon-5.2436771/page-2"}, {"label": "Pink Fish Media: alchris ar6 speakers", "url": "https://pinkfishmedia.net/forum/threads/alchris-ar6-speakers.286499/#post-5231021"}]
-image: {"src": "../../assets/photos/fade-alchris-audio-ar-6-1.webp", "alt": "From the wider Alchris Audio range, not the AR-6.", "fit": "cover", "tone": "graphite", "credit": "alchrisaudio.co.uk"}
-thumb: {"src": "../../assets/photos/fade-alchris-audio-ar-6-1.webp", "alt": "From the wider Alchris Audio range, not the AR-6.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Art of Sound: a few changes", "url": "https://www.theartofsound.net/forum/showthread.php?14476-A-few-Changes&s=26be220f60e8ca60a3ab4d7489f38f05&p=1315532#post1315532"}, {"label": "AVForums: Alchris Audio owners", "url": "https://www.avforums.com/threads/alchris-audio-owners-thread.2510586/page-14"}, {"label": "Pink Fish Media: Alchris Audio", "url": "https://pinkfishmedia.net/forum/threads/alchris-audio-speakers.274733/"}, {"label": "Audio Addicts: Alchris to expand", "url": "https://audioaddicts.freeforums.net/thread/1337/alchris-audio-expand?page=3&scrollTo=68509"}, {"label": "AVForums: replacing Dali Oberon 5s", "url": "https://www.avforums.com/threads/stand-mounted-speakers-to-replace-dali-oberon-5.2436771/page-2"}, {"label": "Pink Fish Media: AR6 for sale", "url": "https://pinkfishmedia.net/forum/threads/alchris-ar6-speakers.286499/"}]
+image: {"src": "../../assets/photos/fade-alchris-range-monitor.webp", "alt": "A two-way monitor from the Alchris Audio range, not confirmed as the AR-6: a tweeter in a ribbed plate above one woofer, in a wood-veneered box", "fit": "cover", "tone": "graphite", "credit": "alchrisaudio.co.uk"}
+thumb: {"src": "../../assets/photos/fade-alchris-range-monitor.webp", "alt": "A two-way monitor from the Alchris Audio range, not confirmed as the AR-6: a tweeter in a ribbed plate above one woofer, in a wood-veneered box", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
 A portrait photographer choosing between two lenses of the same focal length will not always take the sharper one. One records every pore, every stray lash, the faint ridge where powder has settled into a line beside the mouth. The other resolves the eyes fully, keeps the weave of a collar legible, and then eases by a small degree before skin becomes topography. The first will win any test conducted on a printed chart. The second is often the one left mounted on the camera, because the picture is of a person, and a person examined too closely turns into a surface.
 
-The Alchris AR-6, a bookshelf loudspeaker, invites the same kind of choice. One owner, setting it beside the SHL5plus, found the AR-6 a tad smoother in the top end and easier to get on with, yet not as fiercely resolving. The adverb carries the point. Nothing in that account calls the Alchris vague or soft. It describes two loudspeakers able to show detail, one of which presses it on the listener harder than the other. In a very bright room, where hard surfaces return treble with little mercy, that difference can decide whether a pair of speakers is used every evening or quietly moved on. The owner in question had such a room, and could not make the SHL5plus work in it.
+The Alchris AR-6, a standmount made in Yorkshire and once priced new at £950 a pair according to one seller, invites the same kind of choice from anyone with a bright room and a mixed collection. One owner, setting it beside the SHL5plus, found the AR-6 a tad smoother in the top end and easier to get on with, yet not as fiercely resolving. The adverb carries the point. Nothing in that account calls the Alchris vague or soft. It describes two loudspeakers able to show detail, one of which presses it on the listener harder than the other. In a very bright room, where hard surfaces return treble with little mercy, that difference can decide whether a pair of speakers is used every evening or quietly moved on. The owner in question had such a room, and could not make the SHL5plus work in it.
 
 ## Resolving Power, Withheld
 

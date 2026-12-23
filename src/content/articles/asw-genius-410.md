@@ -19,9 +19,9 @@ type: "Floorstanding Speaker"
 pros: ["Deep bass from a two-way floorstander", "Kind to bright, compressed recordings"]
 cons: ["Treble leans toward discretion", "Sounds best slightly angled, whatever the symmetry suggests"]
 pull: "There is a quiet comedy in a column designed for symmetry that prefers, in the end, to stand slightly askew."
-sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/camilladsp-vs-hifiberry-dsp-what%e2%80%99s-your-take.59385/page-2"}, {"label": "aswls.ru", "url": "http://aswls.ru/rus/products/genius10/"}, {"label": "idealo.de: genius 410 asw", "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/2693892_-genius-410-asw.html"}, {"label": "samara.pult.ru: asw genius 410 crerry", "url": "https://samara.pult.ru/product/asw-genius-410-crerry"}, {"label": "connect.de: im test standlautsprecher asw genius 410 1116731", "url": "https://www.connect.de/testbericht/im-test-standlautsprecher-asw-genius-410-1116731.html"}, {"label": "kakaku.com", "url": "https://kakaku.com/item/K0000379409/spec/#tab"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=2102"}]
-image: {"src": "../../assets/photos/fade-asw-genius-410-1.webp", "alt": "Walnut veneer, rounded shoulders and a mirrored driver layout: the Genius 410 pair puts its smallest radiator at the centre of the argument.", "fit": "cover", "tone": "graphite", "credit": "idealo.de"}
-thumb: {"src": "../../assets/photos/fade-asw-genius-410-1.webp", "alt": "Walnut veneer, rounded shoulders and a mirrored driver layout: the Genius 410 pair puts its smallest radiator at the centre of the argument.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "connect.de: ASW Genius 410 test", "url": "https://www.connect.de/testbericht/im-test-standlautsprecher-asw-genius-410-1116731.html"}, {"label": "idealo.de: Genius 410, with test digest", "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/2693892_-genius-410-asw.html"}, {"label": "Audio Science Review: a Genius 410 owner on DSP", "url": "https://www.audiosciencereview.com/forum/index.php?threads/camilladsp-vs-hifiberry-dsp-what%e2%80%99s-your-take.59385/page-2"}, {"label": "ASW Russia: Genius series", "url": "http://aswls.ru/rus/products/genius10/"}, {"label": "Kakaku (Japan): Genius 410 specification", "url": "https://kakaku.com/item/K0000379409/spec/"}, {"label": "U-Audio (Taiwan): ASW at the Kaohsiung show, 2012", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=2102"}, {"label": "Pult.ru (Russia): Genius 410 in cherry", "url": "https://samara.pult.ru/product/asw-genius-410-crerry"}]
+image: {"src": "../../assets/photos/cut-asw-genius-410-cherry.webp", "alt": "Two Genius 410s in cherry veneer: woofer, small ceramic dome and woofer on one, black cloth grille on its partner.", "fit": "contain", "tone": "studio", "credit": "soundmir.ru"}
+thumb: {"src": "../../assets/photos/cut-asw-genius-410-cherry.webp", "alt": "Two Genius 410s in cherry veneer: woofer, small ceramic dome and woofer on one, black cloth grille on its partner.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -51,7 +51,7 @@ The woofers have cones of wood fibre and cellulose, carried in aluminium baskets
 
 Two such drivers give the Genius 410 the radiating area of a substantial single woofer while keeping the front face narrow. Power handling is given as 160 W nominal, with peak figures between 200 and 250 W depending on the source.
 
-![In white, the geometry reads like a diagram: woofer, tweeter, woofer, set above black adjustable feet.](../../assets/photos/fade-asw-genius-410-2.webp)
+![In white, the geometry reads like a diagram: woofer, tweeter, woofer, set above black adjustable feet.](../../assets/photos/cut-asw-genius-410-white.webp)
 
 *In white, the geometry reads like a diagram: woofer, tweeter, woofer, set above black adjustable feet. Photo: soundmir.ru.*
 
@@ -61,9 +61,9 @@ As an object, it is disciplined: a little over a metre tall, under a quarter of 
 
 The name is older than the form. The Genius line dates to 1987. The 410 belongs to the refreshed series of around 2010 to 2011, which brought new cabinets and Vifa drivers, and it cost approximately €3,200 a pair in 2011. At that price money has to be allotted with care between drivers, cabinet and finish, and here a visible share of it went into the curve of the walls and the motor behind the dome.
 
-![Cherry-finish veneer from the front and the rear quarter: two woofers flank the tweeter on one cabinet, while black cloth dresses its partner.](../../assets/photos/fade-asw-genius-410-3.webp)
+![The upper half of a walnut pair: two woofers with the small dome between them, curved flanks behind.](../../assets/photos/fade-asw-genius-410-walnut-drivers.webp)
 
-*Cherry-finish veneer from the front and the rear quarter: two woofers flank the tweeter on one cabinet, while black cloth dresses its partner. Photo: soundmir.ru.*
+*Walnut, close up: the smallest radiator sits at the centre of the argument. Photo: idealo.de.*
 
 ## Where the Gloss Went
 

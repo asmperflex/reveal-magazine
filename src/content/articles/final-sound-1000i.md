@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Final Sound 1000i"
 dek: "A Dutch electrostatic that tries to be easier on the amplifier."
-summary: "In most electrostatic loudspeakers, the part that moves is the part the music never touches. The film sits between two plates under a fixed charge, and the plates do the talking."
+summary: "Final Sound's 1000i sends the music through the film of an electrostatic panel and leaves the fixed charge to its outer plates. What that does for the amplifier, where the bass gives out, and whom the narrow treble suits."
 date: "2026-09-01"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$9,999 / pair, chrome"
+price: "$9,999 / pair, chrome, US, 2007"
 priceUsd: 9999
+specs: [["Film", "12-micron Mylar"], ["Response", "38 Hz to 20 kHz, ±3 dB"], ["Sensitivity", "86 dB, 1 W, 1 m"], ["Impedance", "4 ohms, about 2 at 20 kHz"], ["Dimensions", "78.3 × 14.2 × 2 in"], ["Weight", "50.5 lb each"]]
+specSource: "Figures from Final Sound, as printed in Enjoy the Music, 2007. For official information, consult the maker."
 type: "Electrostatic Loudspeaker"
 pros: ["Coherent and transparent", "Steadier load than most electrostatics"]
 cons: ["Not for heavy rock or full orchestra", "Smaller model sounds almost the same"]
 pull: "Whatever transparency the speaker offers begins with those absences."
-sources: [{"label": "Secrets of Home Theater and High Fidelity: final sound 1000i speakers 8 2007 part 1", "url": "https://hometheaterhifi.com/volume_14_3/final-sound-1000i-speakers-8-2007-part-1.html"}, {"label": "Enjoy the Music: final sound 1000i", "url": "https://enjoythemusic.com/superioraudio/equipment/1107/final_sound_1000i.htm"}, {"label": "tonepublications.com", "url": "http://www.tonepublications.com/REVPDF/FinalSpeakers.pdf"}, {"label": "diyAudio: class d recomendation for esl speaker", "url": "https://www.diyaudio.com/community/threads/class-d-recomendation-for-esl-speaker.362199/"}, {"label": "Audiogon: mbl alternatives", "url": "https://forum.audiogon.com/discussions/mbl-alternatives/by_member?username=atmasphere"}, {"label": "AudioKarma: xlr vs rca shootout", "url": "https://audiokarma.org/forums/threads/xlr-vs-rca-shootout.467919/#post-6044923"}, {"label": "What's Best Forum: essence electrostatic loudspeakers", "url": "https://www.whatsbestforum.com/threads/essence-electrostatic-loudspeakers.16458/"}, {"label": "finalsound.ru", "url": "http://www.finalsound.ru/rus/news/?action=show&id=60"}, {"label": "manualslib.com: Final Sound 1000i", "url": "https://www.manualslib.com/manual/3822648/Final-Sound-1000i.html"}]
-image: {"src": "../../assets/photos/fade-final-sound-1000i-2.webp", "alt": "The 1000i in silver aluminium, with dark vertical slats, a black oval base and a small control panel near the bottom", "fit": "cover", "tone": "graphite", "credit": "soundmir.ru"}
-thumb: {"src": "../../assets/photos/fade-final-sound-1000i-2.webp", "alt": "The 1000i in silver aluminium, with dark vertical slats, a black oval base and a small control panel near the bottom", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Secrets of Home Theater and High Fidelity: 1000i review", "url": "https://hometheaterhifi.com/volume_14_3/final-sound-1000i-speakers-8-2007-part-1.html"}, {"label": "Enjoy the Music: Final Sound 1000i", "url": "https://enjoythemusic.com/superioraudio/equipment/1107/final_sound_1000i.htm"}, {"label": "TONEAudio: Final loudspeakers (PDF)", "url": "http://www.tonepublications.com/REVPDF/FinalSpeakers.pdf"}, {"label": "diyAudio: Class D for an electrostatic", "url": "https://www.diyaudio.com/community/threads/class-d-recomendation-for-esl-speaker.362199/"}, {"label": "Audiogon: alternatives to MBL", "url": "https://forum.audiogon.com/discussions/mbl-alternatives"}, {"label": "AudioKarma: balanced against single-ended leads", "url": "https://audiokarma.org/forums/threads/xlr-vs-rca-shootout.467919/"}, {"label": "What's Best Forum: Essence electrostatics", "url": "https://www.whatsbestforum.com/threads/essence-electrostatic-loudspeakers.16458/"}, {"label": "Final Sound Russia: news", "url": "http://www.finalsound.ru/rus/news/?action=show&id=60"}, {"label": "ManualsLib: 1000i manual", "url": "https://www.manualslib.com/manual/3822648/Final-Sound-1000i.html"}, {"label": "Stereophile: Final 'Statics at CES 2006", "url": "https://www.stereophile.com/content/final-statics"}]
+image: {"src": "../../assets/photos/cut-final-sound-1000i-panels.webp", "alt": "The 1000i in silver from the front and from the side: a tall panel only two inches deep, leaning back slightly on a black oval base", "fit": "contain", "tone": "studio", "credit": "soundmir.ru"}
+thumb: {"src": "../../assets/photos/cut-final-sound-1000i-panels.webp", "alt": "The 1000i in silver from the front and from the side: a tall panel only two inches deep, leaning back slightly on a black oval base", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -60,9 +62,9 @@ What the strip cannot do is make the speaker indifferent to where you sit. The t
 
 Reviewers suggest starting about five feet from the rear wall. An open panel radiates behind as well as ahead, and the rear output needs some distance before it returns to mix with the front. The treble strips belong on the inner edges, with the panels toed in toward the listening seat. A spacious, uncluttered room helps. So does patience, since the base must be assembled, the panels are tricky to align and tilt, and the finished speakers are awkward to move. Settle on their position before you build them.
 
-![A pair of 1000i panels on beige carpet against orange walls, sharing the room with a reel-to-reel deck and a silver amplifier](../../assets/photos/fade-final-sound-1000i-1.webp)
+![A hotel room at a show with two pairs of tall, thin Final Sound panels, the taller pair in front](../../assets/photos/fade-final-sound-ces-2006.webp)
 
-*A pair of 1000i panels on beige carpet against orange walls, sharing the room with a reel-to-reel deck and a silver amplifier. Photo: martinloganowners.com.*
+*Final Sound's electrostatics at CES in 2006. The 1000i was the largest of the range. Photo: stereophile.com.*
 
 ## Two Ohms at the Top
 

@@ -1,6 +1,6 @@
 ---
 title: "The Radiator Speaks Second: Mackie HR824"
-seoTitle: "Mackie HR824 review: owners' reports"
+seoTitle: "Mackie HR824 review: owners' reports and price"
 brand: "mackie"
 kind: "review"
 layout: "poster"
@@ -10,21 +10,23 @@ tier: "high"
 category: "loudspeakers"
 product: "Mackie HR824"
 dek: "A studio monitor whose rear radiator finishes what the woofer starts."
-summary: "The HR824 keeps its longest diaphragm out of sight. Behind the woofer and tweeter, on the back of the cabinet, sits a flat elliptical piston measuring 6 by 12 inches."
+summary: "The Mackie HR824 is a powered studio monitor from 1997 that listed at $1,498 a pair. A hidden rear radiator gives it bass well below its size. It still suits a desk or a small room, provided the woofers are healthy."
 date: "2026-09-27"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,498 / pair, US list, 1997"
+priceUsd: 1498
 type: "Studio Monitor"
-pros: ["Deep bass from a compact box", "Useful controls for a boomy room"]
-cons: ["Woofers are hard to replace", "Phase in the bass is debated"]
-pull: "Owners troubled by boom have a control to try before they have a loudspeaker to sell."
-sources: [{"label": "mackie.com", "url": "http://www.mackie.com/jp/products/hr824/pdf/HR824_OM_JP.pdf"}, {"label": "mackie.com: translated manuals", "url": "http://www.mackie.com/common/includes/translated_manuals/spanish/hr824mk2_OM_SP.PDF"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/mackie-hr824-repair-or-rebuild.44607/"}, {"label": "Audiogon: mackie hr824", "url": "https://forum.audiogon.com/discussions/mackie-hr824/by_member?username=markaray"}, {"label": "Head-Fi: good best active monitor suggestions in the price range of 1300", "url": "https://www.head-fi.org/threads/good-best-active-monitor-suggestions-in-the-price-range-of-1300.83120/#_xfUid-2-1759288396"}, {"label": "AudioKarma: getting into active studio monitors", "url": "https://audiokarma.org/forums/threads/getting-into-active-studio-monitors.793255/#post-10963179"}, {"label": "mackie-jp.com", "url": "https://mackie-jp.com/downloads/HR824MK2_OM_French.pdf"}, {"label": "fullcompass.com", "url": "http://www.fullcompass.com/common/files/2036-hr824%20mackie.pdf"}]
-image: {"src": "../../assets/photos/fade-mackie-hr824-1.webp", "alt": "Grille-less and worn at the edges: a pair of HR824s shows its forward-facing business, one tweeter and one woofer per side", "fit": "cover", "tone": "graphite", "credit": "guitarcenter.com"}
-thumb: {"src": "../../assets/photos/fade-mackie-hr824-1.webp", "alt": "Grille-less and worn at the edges: a pair of HR824s shows its forward-facing business, one tweeter and one woofer per side", "fit": "cover", "tone": "graphite"}
+pros: ["Deep, controlled bass from a compact cabinet", "Amplifiers built in, matched to each driver", "Rear switches tame a boomy room"]
+cons: ["Replacement woofers are hard to find", "Slightly forward top end, says Sound On Sound", "The radiator's delay is still debated"]
+pull: "It has no voice coil and no amplifier, and it faces the wall."
+sources: [{"label": "Mackie: HR824 owner's manual (Japanese, PDF)", "url": "http://www.mackie.com/jp/products/hr824/pdf/HR824_OM_JP.pdf"}, {"label": "Mackie: HR824mk2 owner's manual (Spanish, PDF)", "url": "http://www.mackie.com/common/includes/translated_manuals/spanish/hr824mk2_OM_SP.PDF"}, {"label": "Audio Science Review: HR824, repair or rebuild?", "url": "https://www.audiosciencereview.com/forum/index.php?threads/mackie-hr824-repair-or-rebuild.44607/"}, {"label": "Audiogon: Mackie HR824", "url": "https://forum.audiogon.com/discussions/mackie-hr824"}, {"label": "Head-Fi: best active monitors under $1,300", "url": "https://www.head-fi.org/threads/good-best-active-monitor-suggestions-in-the-price-range-of-1300.83120/#_xfUid-2-1759288396"}, {"label": "AudioKarma: getting into active monitors", "url": "https://audiokarma.org/forums/threads/getting-into-active-studio-monitors.793255/#post-10963179"}, {"label": "Mackie: HR824mk2 owner's manual (French, PDF)", "url": "https://mackie-jp.com/downloads/HR824MK2_OM_French.pdf"}, {"label": "Full Compass: HR824 specification sheet (PDF)", "url": "http://www.fullcompass.com/common/files/2036-hr824%20mackie.pdf"}, {"label": "Sound On Sound: Mackie HR824 review (1997)", "url": "https://www.soundonsound.com/reviews/mackie-hr824"}]
+image: {"src": "../../assets/photos/cut-mackie-hr824-pair.webp", "alt": "Grille-less and worn at the edges: a pair of HR824s shows its forward-facing business, one tweeter and one woofer per side", "fit": "contain", "tone": "studio", "credit": "guitarcenter.com"}
+thumb: {"src": "../../assets/photos/cut-mackie-hr824-pair.webp", "alt": "Grille-less and worn at the edges: a pair of HR824s shows its forward-facing business, one tweeter and one woofer per side", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
-The HR824 keeps its longest diaphragm out of sight. Behind the woofer and tweeter, on the back of the cabinet, sits a flat elliptical piston measuring 6 by 12 inches. It has no voice coil and no amplifier, and it faces the wall. The lowest octave depends on it, and it always arrives a little late.
+The HR824 keeps its longest diaphragm out of sight. Behind the woofer and tweeter, on the back of the cabinet, sits a flat elliptical piston measuring 6 by 12 inches. It has no voice coil and no amplifier, and it faces the wall. The lowest octave depends on it, and it always arrives a little late. A pair listed at $1,498 in 1997, and it was built for people who mix records for a living.
 
 To see why, follow the signal. It enters from below, by balanced quarter-inch TRS, XLR or unbalanced RCA, through sockets that face downward so that no plug need stand between the cabinet and a wall. It meets a 20 kΩ balanced bridging input, a nominal sensitivity of 0 dBu and a trim control. A modified Linkwitz-Riley network with 24 dB-per-octave slopes then divides it at 2,000 Hz, while it is still at line level.
 
@@ -72,9 +74,9 @@ An advocate of the AVI ADM 9.1t was blunter: the AVIs would destroy the Mackies 
 
 Softness and depth may be two views of one choice. A radiator tuned to carry a compact cabinet into the thirties may trade some promptness for reach. How much that matters depends on the programme, the room and the person at the desk.
 
-![A later version of the HR824, in three-quarter view: glossy side panel, small tweeter, large woofer and a round badge](../../assets/photos/fade-mackie-hr824-2.webp)
+![The later HR824mk2, in three-quarter view: glossy side panel, small tweeter, large woofer and a round badge](../../assets/photos/fade-mackie-hr824-mk2.webp)
 
-*A later version of the HR824, in three-quarter view: glossy side panel, small tweeter, large woofer and a round badge. Photo: Mackie.*
+*The later HR824mk2, in three-quarter view: glossy side panel, small tweeter, large woofer and a round badge. Photo: Mackie.*
 
 ## Three Switches Against a Wall
 
@@ -100,13 +102,13 @@ At a desk, a flat target is a working tool. Whether it is what a listener wants 
 
 ## Twenty-Odd Years On
 
-The HR824 dates from 1997. It became a standard point of comparison among near-field monitors, sold for recording and post-production and also pressed into hi-fi and home cinema service.
+The HR824 dates from 1997. *Sound On Sound*, reviewing it that November, thought the bass exceptional for its depth and control, and the top crisp and slightly forward. It became a standard point of comparison among near-field monitors, sold for recording and post-production and also pressed into hi-fi and home cinema service.
 
 The MK2, developed with EAW engineers, brought a rounded aluminium baffle, slightly more cabinet volume and a piano-black finish. Its manual quotes 35 Hz to 20 kHz. Original units were made in the USA; MK2s have been reported from both the USA and China. One forum member holds that the MK2 measures worse than the MK1. A buyer should know which is on the table, and which one a given opinion describes.
 
-![A later version of the HR824, front and back: tweeter, woofer and round badge on one side, the labelled connector panel on the other](../../assets/photos/fade-mackie-hr824-3.webp)
+![The rear of the HR824mk2, with its labelled connector panel](../../assets/photos/cut-mackie-hr824-mk2-back.webp)
 
-*A later version of the HR824, front and back: tweeter, woofer and round badge on one side, the labelled connector panel on the other. Photo: musicradar.com.*
+*The rear of the HR824mk2, with its labelled connector panel. Photo: musicradar.com.*
 
 The rivals settle little. One listener preferred Event's SP8 for natural, full, detailed sound; another pointed to the Mackie's almost linear response chart against a less flat one from Event. One user preferred the Genelec 8040B to the MK2, thought the Mackie could be flatter given a saving of only €100, and still found it satisfactory for price and size. Behringer's Truth B2031A is regarded on the forums as a clone, down to the 8.75-inch woofer and the calibration sheet, but with an inferior driver.
 

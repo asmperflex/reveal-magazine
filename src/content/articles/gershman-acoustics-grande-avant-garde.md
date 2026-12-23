@@ -10,25 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Gershman Acoustics Grande Avant Garde"
 dek: "Twenty-two hertz is a strange thing to promise from a cabinet less than a metre tall."
-summary: "Twenty-two hertz is a strange thing to promise from a cabinet less than a metre tall. Bass that low usually arrives with a loudspeaker the size of a wardrobe and a frank discussion with the rest of the household."
+summary: "A cabinet less than a metre tall that promises bass to 22 Hz, with the help of a second box underneath. It was $13,000 a pair in 2019 and $17,000 by 2023."
 date: "2026-10-10"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$12,999–13,000 / pair"
-priceUsd: 12999
+price: "$17,000 / pair, US, 2023, Stereophile"
+priceUsd: 17000
 type: "Floorstanding Speaker"
-pros: ["Deep bass from a cabinet under a metre tall", "Excellent with Pass and Lamm amplifiers"]
-cons: ["Loses some bite and focus", "Sensitivity figures do not agree"]
+pros: ["Deep, substantial bass from a cabinet 39 inches tall", "Images that rise and hold their place, to several listeners", "Warm voices and strings"]
+cons: ["Loses some bite and focus at the top", "Wants a powerful amplifier and the right volume", "Sensitivity is given as both 87 and 89 dB"]
 pull: "The window is found by ear, album by album, so a remote control with fine steps is a kindness."
-sources: [{"label": "gershmanacoustics.com: 30th anniversary grand avant garde", "url": "https://gershmanacoustics.com/speaker-model/30th-anniversary-grand-avant-garde/"}, {"label": "gershmanacoustics.com: gershman acoustics grande avant garde loudspeaker", "url": "https://gershmanacoustics.com/review/gershman-acoustics-grande-avant-garde-loudspeaker/"}, {"label": "gershmanacoustics.com: gershman acoustics grande avant garde loudspeaker 2", "url": "https://gershmanacoustics.com/review/gershman-acoustics-grande-avant-garde-loudspeaker-2/"}, {"label": "Stereophile: gershman acoustics vac emm labs wolf audio cardas", "url": "https://www.stereophile.com/content/gershman-acoustics-vac-emm-labs-wolf-audio-cardas?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/AXPONA_2017/Part3/page3.htm"}, {"label": "theaudiobeat.com: highend2019 vtl gershman", "url": "https://theaudiobeat.com/highend2019/highend2019_vtl_gershman.htm"}, {"label": "Audiogon: world s best speakers for 2021", "url": "https://forum.audiogon.com/discussions/world-s-best-speakers-for-2021/by_member?username=ihcho"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/twoleftears/posts?page=117"}, {"label": "TMR Audio: gershman acoustics grande avant garde floorstanding speakers 2", "url": "https://tmraudio.com/products/gershman-acoustics-grande-avant-garde-floorstanding-speakers-2"}, {"label": "audioshark.org", "url": "https://www.audioshark.org/archive/index.php/t-8872.html?login=1"}]
-image: {"src": "../../assets/photos/fade-gershman-acoustics-grande-avant-garde-1.webp", "alt": "Gloss black, gold badge and slotted grilles: the Grande Avant Garde on its dark grey plinth, looking modest about the whole affair", "fit": "cover", "tone": "graphite", "credit": "hifiplus.com"}
-thumb: {"src": "../../assets/photos/fade-gershman-acoustics-grande-avant-garde-1.webp", "alt": "Gloss black, gold badge and slotted grilles: the Grande Avant Garde on its dark grey plinth, looking modest about the whole affair", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "hi-fi+: Grande Avant Garde review by Roy Gregory, December 2020", "url": "https://hifiplus.com/articles/gershman-acoustics-grande-avant-garde-loudspeaker/"}, {"label": "Enjoy the Music: Grande Avant Garde review, 2015", "url": "https://enjoythemusic.com/superioraudio/equipment/0915/Gershman_Acoustics_Grande_Avant_Garde_Loudspeakers_Review.htm"}, {"label": "Stereophile: Florida Audio Expo 2023", "url": "https://www.stereophile.com/content/gershman-acoustics-vac-emm-labs-wolf-audio-cardas"}, {"label": "Stereophile: High End Munich 2019", "url": "https://www.stereophile.com/content/gershman-grand-avant-garde-loudspeakers-vtl-amplification"}, {"label": "Stereophile: AXPONA 2019", "url": "https://www.stereophile.com/content/gershman-grande-avant-garde-loudspeakers-vac-master-preamp-nordost-cables"}, {"label": "Gershman Acoustics: 30th Anniversary edition", "url": "https://gershmanacoustics.com/speaker-model/30th-anniversary-grand-avant-garde/"}, {"label": "House of Stereo: 30th Anniversary edition, price and specifications", "url": "https://houseofstereo.com/products/gershman-acoustics-30th-anniversary-grand-avant-garde"}, {"label": "Enjoy the Music: AXPONA 2017", "url": "https://enjoythemusic.com/AXPONA_2017/Part3/page3.htm"}, {"label": "The Audio Beat: High End 2019", "url": "https://theaudiobeat.com/highend2019/highend2019_vtl_gershman.htm"}, {"label": "Audiogon: best speakers for 2021", "url": "https://forum.audiogon.com/discussions/world-s-best-speakers-for-2021"}, {"label": "TMR Audio: used listing", "url": "https://tmraudio.com/products/gershman-acoustics-grande-avant-garde-floorstanding-speakers-2"}, {"label": "AudioShark: archived thread", "url": "https://www.audioshark.org/archive/index.php/t-8872.html"}]
+image: {"src": "../../assets/photos/cut-gershman-acoustics-grande-avant-garde-black.webp", "alt": "The Gershman Grande Avant Garde in gloss black: a tapered tower with slotted grilles on a separate grey base", "fit": "contain", "tone": "studio", "credit": "hifiplus.com"}
+thumb: {"src": "../../assets/photos/cut-gershman-acoustics-grande-avant-garde-black.webp", "alt": "The Gershman Grande Avant Garde in gloss black: a tapered tower with slotted grilles on a separate grey base", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
 Twenty-two hertz is a strange thing to promise from a cabinet less than a metre tall. Bass that low usually arrives with a loudspeaker the size of a wardrobe and a frank discussion with the rest of the household. The Gershman Acoustics Grande Avant Garde asks for a patch of floor roughly 300mm square and, behind that, room for a base that runs back to almost twice the depth.
 
-There are terms. The owner is expected to supply a capable amplifier, some care over the volume control, a sensible choice of electronics and a little patience with the hardware underneath. None of this is unreasonable, but all of it is better known before the cartons arrive. So is the weight: somewhere between 82 and 89lb a side, depending on whose scales you believe.
+There are terms. The price was $17,000 a pair in *Stereophile*'s report of February 2023, which marks this out as a speaker for someone with the means for a big one and no space for it. The owner is expected to supply a capable amplifier, some care over the volume control, a sensible choice of electronics and a little patience with the hardware underneath. None of this is unreasonable, but all of it is better known before the cartons arrive. So is the weight: somewhere between 82 and 89lb a side, depending on whose scales you believe.
 
 ## The Lodger Downstairs
 
@@ -54,9 +54,9 @@ The rest of the design is refreshingly easy to list. It is a passive three-and-a
 
 The choice of parts suggests a certain temperament. A soft dome is a common route to a treble that does not nag. Carbon fibre, stiff for its weight, is a reasonable thing to ask to carry voices. Aluminium is chosen for rigidity, so that a bass cone moves as one piece when worked hard.
 
-![Grey-blue front panels with their slotted cut-outs, a tapered black tower, and four small feet holding up the plinth](../../assets/photos/fade-gershman-acoustics-grande-avant-garde-2.webp)
+![The same speaker with blue-grey front panels, standing against weathered boards](../../assets/photos/fade-gershman-acoustics-grande-avant-garde-grey.webp)
 
-*Grey-blue front panels with their slotted cut-outs, a tapered black tower, and four small feet holding up the plinth. Photo: hifiplus.com.*
+*Grey-blue front panels, and the separate base that does the work downstairs. Photo: hifiplus.com.*
 
 On sensitivity, the paperwork cannot agree. Gershman's own anniversary page gives 87dB. The technical panel in *hi-fi+*, which reviewed the speaker in Issue 186, gives 89dB. One dealer, showing admirable diplomacy, lists 87 to 89dB. Two decibels sounds like small change, but at the lower figure an amplifier needs nearly 60 per cent more power to reach the same level. Prudence suggests planning around 87dB and treating anything better as a pleasant surprise.
 
@@ -66,11 +66,11 @@ This need not mean a kilowatt and a dedicated supply from the substation. It doe
 
 The speaker may be bi-wired or bi-amped. Those who decline both will need links between the two sets of terminals, and the links should be decent ones, counted as part of the cable budget.
 
-As for the budget proper, figures of $12,999 to $13,000 a pair were quoted at earlier shows, while a dealer listing gives $17,995. The gap is large enough to merit a telephone call.
+As for the budget proper, the climb is easy to trace: $13,000 a pair at the 2019 shows, £12,500 in *hi-fi+* at the end of 2020, $17,000 in early 2023, and $21,995 in a more recent American dealer listing for the anniversary edition. Ask for today's figure in writing.
 
 ## Row M, Not Row A
 
-The published review describes a seat some way back in the hall. Perspective is slightly distant. Those who want the singer's intake of breath delivered to the bridge of the nose, or each desk of violins separated with a ruler, will find the Gershman disinclined to oblige. The balance leans to warmth, which puts body behind voices and lower strings, and loud passages swell without lunging at the listener.
+Roy Gregory's review in *hi-fi+* describes a seat some way back in the hall. Perspective is slightly distant. Those who want the singer's intake of breath delivered to the bridge of the nose, or each desk of violins separated with a ruler, will find the Gershman disinclined to oblige. The balance leans to warmth, which puts body behind voices and lower strings, and loud passages swell without lunging at the listener.
 
 The top end is the other half of that bargain. It lacks a little bite and texture, and the sound gives up some focus and transparency as a result. A cymbal may have its shimmer without quite all of its metal. One might point at the soft dome, though a loudspeaker is voiced by more than one component. Ultra-resolution does not appear to have been the object.
 
@@ -96,9 +96,9 @@ Look underneath. The same pair came with Delrin cones tipped with ball bearings,
 
 Finding a pair may take some effort too. One would-be customer reported limited representation in Britain, and another found the maker's website less than helpful. An audition may involve some travel.
 
-![Two dressings for the same household: walnut veneer with its slotted grille on the left, gloss black with tweeter, midrange and woofer on show at the right](../../assets/photos/fade-gershman-acoustics-grande-avant-garde-3.webp)
+![Two Grande Avant Gardes: one with a walnut grille, one with tweeter, midrange and woofer exposed](../../assets/photos/fade-gershman-acoustics-grande-avant-garde-pair.webp)
 
-*Two dressings for the same household: walnut veneer with its slotted grille on the left, gloss black with tweeter, midrange and woofer on show at the right. Photo: Gershman Acoustics.*
+*With the grille and without it. The bass driver's nominal size is eight inches. Photo: Gershman Acoustics.*
 
 People will also tell you that it looks like a Wilson Sabrina. It does, somewhat. The original Avant Garde predates that model by almost two decades, a point the owner may make once, politely, and then let drop.
 

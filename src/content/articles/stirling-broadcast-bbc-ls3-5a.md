@@ -10,17 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Stirling Broadcast BBC LS3/5a"
 dek: "A replacement for a working pair has to behave like a working pair, so the warm rise in the upper bass had to survive."
-summary: "Early in the 2000s, Stirling Broadcast held a licence to make the BBC LS3/5a and was losing the means to use it. The company had arrived there by an unusual road."
+summary: "When KEF stopped making the drivers of the BBC's LS3/5a, Stirling Broadcast had to copy its character with other parts. Which flaws the V2 kept, where it departs, and what the V3 and V3.2 changed."
 date: "2026-09-01"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Bookshelf Speaker"
+price: "$1,695 / pair, V2, US, Stereophile, 2007; V3 £2,198, UK, 2019"
+priceUsd: 1695
+specs: [["Drivers", "19 mm dome, polypropylene mid-bass"], ["Crossover", "3 kHz"], ["Response", "75 Hz to 18 kHz, ±3 dB"], ["Sensitivity", "83 dB, 1 W, 1 m"], ["Impedance", "11 ohms, V2"], ["Dimensions", "302 × 188 × 168 mm"]]
+specSource: "Figures from Stirling Broadcast, V2. For official information, consult the maker."
+type: "Stand-mounted loudspeaker"
 pros: ["Consistent from pair to pair", "Lovely midrange true to the original"]
 cons: ["Bi-wire terminals only", "Bass and level limits of the original"]
 pull: "It is less a criticism of Stirling than of the brief."
-sources: [{"label": "stirlingbroadcast.com", "url": "https://www.stirlingbroadcast.com/"}, {"label": "stirlingbroadcast.com", "url": "https://www.stirlingbroadcast.com/ls35a/index.html#carousel-8598"}, {"label": "stirlingbroadcast.com", "url": "https://stirlingbroadcast.com/ab-2/#carousel-12356"}, {"label": "Stereophile: bbc ls35a loudspeaker stirling measurements", "url": "https://stereophile.com/content/bbc-ls35a-loudspeaker-stirling-measurements"}, {"label": "The Absolute Sound: falcon acoustics bbc ls35a", "url": "https://test.theabsolutesound.com/articles/falcon-acoustics-bbc-ls35a/"}, {"label": "The Absolute Sound: stirling broadcast ls35a v2 loudspeaker", "url": "https://www.theabsolutesound.com/articles/stirling-broadcast-ls35a-v2-loudspeaker/"}, {"label": "AudioKarma: rogers bbc ls3 5a", "url": "https://audiokarma.org/forums/threads/rogers-bbc-ls3-5a.555172/"}, {"label": "Audiogon: monitors stirling broadcast ls3 5a v2 speakers gene rubin audio since 1979 2014", "url": "https://www.audiogon.com/listings/monitors-stirling-broadcast-ls3-5a-v2-speakers-gene-rubin-audio-since-1979-2014-07-23-speakers-93003-san-buenaventura-ca"}, {"label": "Steve Hoffman Music Forums: kef speaker appreciation", "url": "https://forums.stevehoffman.tv/threads/kef-speaker-appreciation.1216461/page-2#navigation"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/rogers-ls3-5a-bbc-speaker-review.49746/page-20"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/bbc/ls3-5a/"}, {"label": "en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/LS3/5A"}]
-image: {"src": "../../assets/photos/fade-stirling-broadcast-bbc-ls3-5a-1.webp", "alt": "A later version of the Stirling Broadcast LS3/5a, seen from the front: striped wood grain frames a black mesh grille, with the Stirling badge at upper left", "fit": "cover", "tone": "graphite", "credit": "hifi12a.de"}
-thumb: {"src": "../../assets/photos/fade-stirling-broadcast-bbc-ls3-5a-1.webp", "alt": "A later version of the Stirling Broadcast LS3/5a, seen from the front: striped wood grain frames a black mesh grille, with the Stirling badge at upper left", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stirling Broadcast", "url": "https://www.stirlingbroadcast.com/"}, {"label": "Stirling Broadcast: LS3/5a", "url": "https://www.stirlingbroadcast.com/ls35a/index.html#carousel-8598"}, {"label": "Stirling Broadcast: AB-2 bass extender", "url": "https://stirlingbroadcast.com/ab-2/#carousel-12356"}, {"label": "Stereophile: measurements of the Stirling V2", "url": "https://stereophile.com/content/bbc-ls35a-loudspeaker-stirling-measurements"}, {"label": "The Absolute Sound: Falcon Acoustics LS3/5a", "url": "https://test.theabsolutesound.com/articles/falcon-acoustics-bbc-ls35a/"}, {"label": "The Absolute Sound: Stirling LS3/5a V2", "url": "https://www.theabsolutesound.com/articles/stirling-broadcast-ls35a-v2-loudspeaker/"}, {"label": "AudioKarma: Rogers LS3/5a", "url": "https://audiokarma.org/forums/threads/rogers-bbc-ls3-5a.555172/"}, {"label": "Audiogon: Stirling V2 listing", "url": "https://www.audiogon.com/listings/monitors-stirling-broadcast-ls3-5a-v2-speakers-gene-rubin-audio-since-1979-2014-07-23-speakers-93003-san-buenaventura-ca"}, {"label": "Steve Hoffman Music Forums: KEF loudspeakers", "url": "https://forums.stevehoffman.tv/threads/kef-speaker-appreciation.1216461/page-2"}, {"label": "Audio Science Review: Rogers LS3/5a", "url": "https://www.audiosciencereview.com/forum/index.php?threads/rogers-ls3-5a-bbc-speaker-review.49746/page-20"}, {"label": "Vintage Technology Archive: LS3/5a", "url": "https://vintagetechnologyarchive.com/audio/bbc/ls3-5a/"}, {"label": "Wikipedia: LS3/5A", "url": "https://en.wikipedia.org/wiki/LS3/5A"}, {"label": "Stereophile: LS3/5a prices and specifications", "url": "https://www.stereophile.com/content/bbc-ls35a-loudspeaker-bbc-ls35a-specifications"}, {"label": "Hi-Fi+: Stirling LS3/5a V3 (2019)", "url": "https://hifiplus.com/articles/stirling-broadcast-ls3-5a-v3-stand-mount-loudspeaker/"}]
+image: {"src": "../../assets/photos/cut-stirling-ls3-5a-zebrano.webp", "alt": "A Stirling Broadcast LS3/5a in a boldly striped wood veneer, with a black mesh grille carrying the maker's badge", "fit": "contain", "tone": "studio", "credit": "hifi12a.de"}
+thumb: {"src": "../../assets/photos/cut-stirling-ls3-5a-zebrano.webp", "alt": "A Stirling Broadcast LS3/5a in a boldly striped wood veneer, with a black mesh grille carrying the maker's badge", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -32,7 +36,7 @@ For a designer, that sentence contains a trap. A replacement for a working pair 
 
 ## The Brief Nobody Wanted
 
-Stirling gave the job to Derek Hughes. The result, the V2, appeared in 2005 under BBC licence, with drive units specially prepared by SEAS and ScanSpeak: a 19mm doped fabric dome tweeter, and a mid-bass cone formed from polypropylene copolymer with a damping coating and a synthetic rubber roll surround.
+Stirling gave the job to Derek Hughes. The result, the V2, appeared in 2005 under BBC licence and cost $1,695 a pair in the United States by 2007, with drive units specially prepared by SEAS and ScanSpeak: a 19mm doped fabric dome tweeter, and a mid-bass cone formed from polypropylene copolymer with a damping coating and a synthetic rubber roll surround.
 
 Neither is a copy of a KEF part. A cone of different material stores and releases energy differently, and it rolls off in its own way at the top of its range. A different dome brings its own sensitivity and dispersion. The raw ingredients were wrong for forgery, which left the crossover to do the forging.
 

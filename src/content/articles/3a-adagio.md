@@ -10,17 +10,19 @@ tier: "high"
 category: "loudspeakers"
 product: "3A Adagio"
 dek: "A dome midrange asked to begin where most would refuse."
-summary: "Four hundred hertz is a little below the A to which an orchestra tunes. It is also where the Adagio Infinie V1 hands the music to a dome 50 mm across, and few domes of any size are asked to start so low."
+summary: "3A's Adagio name covered several French loudspeakers of the 1970s and early 1980s, one with a dome midrange that starts unusually low. How to tell them apart, what the presence switch does, and which parts cannot be replaced."
 date: "2026-08-30"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Loudspeaker"
+specs: [["Drivers", "27 cm woofer, 50 mm and 19 mm domes"], ["Crossover", "400 Hz and 4 kHz"], ["Sensitivity", "90 dB, 1 W, 1 m"], ["Impedance", "6 ohms"], ["Dimensions", "78 × 32 × 30 cm"], ["Weight", "24 kg"]]
+specSource: "Figures for the Adagio Infinie V1, from the 3A archive site."
+type: "Three-way loudspeaker"
 pros: ["Large midrange dome with rare openness", "Level control for voices"]
 cons: ["Restraint needed with the volume", "Heavy and bulky"]
 pull: "This is a tonal control with spatial consequences, and it deserves to be set by ear with a familiar voice."
-sources: [{"label": "Audiogon", "url": "https://forum.audiogon.com/users/jazzgene/posts?page=8"}, {"label": "diyAudio: the dome midrange thread", "url": "https://www.diyaudio.com/community/threads/the-dome-midrange-thread.407105/"}, {"label": "art-et-acoustique-appliquee.fr", "url": "https://art-et-acoustique-appliquee.fr/catalogue.php?nom=Art+et+Acoustique+Appliquee&serie=Digitale&type=Adagio&version=D+120+V1&photo=%3Ca+href=%27#'%3E%3Cspan+style='color:#FC0'%3E1-face%3C/span%3E%3C/a%3E"}, {"label": "fr.audiofanzine.com: audiophile adagio", "url": "https://fr.audiofanzine.com/enceinte-hifi/3a/audiophile-adagio/avis/"}]
-image: {"src": "../../assets/photos/fade-3a-adagio-1.webp", "alt": "Three ways in walnut veneer: tweeter and midrange dome above a large woofer, with the port grille low on the baffle", "fit": "cover", "tone": "graphite", "credit": "hifi-guide.com"}
-thumb: {"src": "../../assets/photos/fade-3a-adagio-1.webp", "alt": "Three ways in walnut veneer: tweeter and midrange dome above a large woofer, with the port grille low on the baffle", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: an enthusiast's posts", "url": "https://forum.audiogon.com/users/jazzgene/posts?page=8"}, {"label": "diyAudio: dome midrange drivers", "url": "https://www.diyaudio.com/community/threads/the-dome-midrange-thread.407105/"}, {"label": "Art et Acoustique Appliquée archive (France): Adagio", "url": "https://art-et-acoustique-appliquee.fr/catalogue.php?nom=Art+et+Acoustique+Appliquee&serie=Digitale&type=Adagio&version=D+120+V1&photo=%3Ca+href=%27#'%3E%3Cspan+style='color:#FC0'%3E1-face%3C/span%3E%3C/a%3E"}, {"label": "Audiofanzine (France): an owner's review of the Adagio", "url": "https://fr.audiofanzine.com/enceinte-hifi/3a/audiophile-adagio/avis/"}]
+image: {"src": "../../assets/photos/cut-3a-adagio-pair.webp", "alt": "A pair of 3A Adagio loudspeakers in walnut, each with a small tweeter, a dome midrange on a silver plate, a level switch and a large white-coned woofer", "fit": "contain", "tone": "studio", "credit": "hifi-guide.com"}
+thumb: {"src": "../../assets/photos/cut-3a-adagio-pair.webp", "alt": "A pair of 3A Adagio loudspeakers in walnut, each with a small tweeter, a dome midrange on a silver plate, a level switch and a large white-coned woofer", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -52,9 +54,9 @@ The Monitor keeps to the earlier vocabulary, with a German accent in the bass. I
 
 The Monitor also has a quirk of layout. Its midrange sits off-centre, and the two cabinets are not built as mirror images. There is no left and no right. One speaker therefore places its midrange toward the inside of the stage and the other toward the outside, a detail that can bear on lateral image focus at close range. Small changes of toe-in, and a chair moved back a little, are the obvious first experiments.
 
-![Seen from behind: two tall dark grey cabinets, each with red and black binding posts and a small white label](../../assets/photos/fade-3a-adagio-2.webp)
+![Two dark grey Adagio cabinets from behind, each with a small terminal cup and a white label near the floor](../../assets/photos/fade-3a-adagio-rear.webp)
 
-*Seen from behind: two tall dark grey cabinets, each with red and black binding posts and a small white label. Photo: hifi-guide.com.*
+*From behind. The white label at the bottom says which Adagio it is. Photo: hifi-guide.com.*
 
 The Digitale turns in another direction. The D 120 V1 carries a 31 cm woofer, a 50 mm dome and the 3A-TE3A ribbon. It is rated at 8 Ω, 120 watts nominal and 180 maximum, lists 40 to 25,000 Hz and 91 dB, and measures 82 × 42 × 32 cm at about 20 kg.
 
@@ -72,9 +74,9 @@ The catalogue's means to that end is a 75 litre enclosure it calls Bafflelex, a 
 
 3A also attached individual measurement printouts to its products. It is an appealing gesture, the loudspeaker arriving with its own certificate, and a retrospective article has questioned it, suggesting that the sheets may have been a marketing ploy more than evidence of genuine per-unit testing. The suspicion is worth keeping in mind without treating it as a verdict. A printout found with a surviving pair is a document of interest. It is no substitute for measuring the speakers as they are now, after decades of ageing in suspensions and crossover parts.
 
-![The connection end: a black rear panel, a recessed terminal cup with one red and one black post, and the white label giving model, impedance and power ratings](../../assets/photos/fade-3a-adagio-3.webp)
+![The label on an Adagio: 6 ohms, 70 watts, 20 to 35,000 Hz, with red and black spring terminals above it](../../assets/photos/fade-3a-adagio-label.webp)
 
-*The connection end: a black rear panel, a recessed terminal cup with one red and one black post, and the white label giving model, impedance and power ratings. Photo: hifi-guide.com.*
+*The label on this pair reads 6 ohms and 70 watts. Photo: hifi-guide.com.*
 
 The label on the back is the more useful piece of paper. With impedance given as 6 or 8 Ω and nominal power ratings running from 50 watts to 120, it is the quickest way to establish which Adagio is standing in the room.
 

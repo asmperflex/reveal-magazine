@@ -1,6 +1,6 @@
 ---
 title: "Five Sealed Boxes and One Large Delegate: Atlantic Technology's System 450 THX"
-seoTitle: "Atlantic Technology System 450 THX review: owners' reports"
+seoTitle: "Atlantic Technology System 450 THX review: owners' reports and price"
 brand: "atlantic-technology"
 kind: "review"
 layout: "noir"
@@ -14,13 +14,14 @@ summary: "Buy two extra loudspeakers, run cable to them, give each its own chann
 date: "2026-10-22"
 updated: "2026-12-23"
 readMinutes: 9
+price: "over $4,000 / five speakers, owner report"
 type: "Home Theater Speaker System"
 pros: ["Deep, powerful bass handled by one large subwoofer", "Small cabinets free of low-frequency work"]
 cons: ["Boxes cannot do without the subwoofer", "Made for film first"]
 pull: "Listed like that, the system sounds like a catalogue of things it cannot do."
-sources: [{"label": "atlantictechnology.com: Sys450 manual", "url": "http://atlantictechnology.com/files/4913/9102/8070/Sys450_manual.pdf"}, {"label": "Audiogon: full range atlantic technology system 450 thx ultra certified 5 1 speaker", "url": "https://www.audiogon.com/listings/full-range-atlantic-technology-system-450-thx-ultra-certified-5-1-speaker-system-with-cabling-and-2012-10-23-speakers-v5k2j9"}, {"label": "Audiogon: krell preamp function", "url": "https://forum.audiogon.com/discussions/krell-preamp-function/by_member?username=rcandpc"}, {"label": "soundandvision.com: hi fi 98 product previews", "url": "https://www.soundandvision.com/content/hi-fi-98-product-previews?qt-related_posts=2#qt-related_posts"}, {"label": "manualzz.com", "url": "https://manualzz.com/doc/14527299/#transcript"}]
-image: {"src": "../../assets/photos/fade-atlantic-technology-system-450-thx-1.webp", "alt": "A later version of the System 450 THX in gloss black, grilles on: two tall floor towers, a centre channel, a subwoofer and two slimmer towers against a grey backdrop.", "fit": "cover", "tone": "graphite", "credit": "son-video.com"}
-thumb: {"src": "../../assets/photos/fade-atlantic-technology-system-450-thx-1.webp", "alt": "A later version of the System 450 THX in gloss black, grilles on: two tall floor towers, a centre channel, a subwoofer and two slimmer towers against a grey backdrop.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Atlantic Technology: System 450 manual", "url": "http://atlantictechnology.com/files/4913/9102/8070/Sys450_manual.pdf"}, {"label": "Sound & Vision: HI-FI '98 previews", "url": "https://www.soundandvision.com/content/hi-fi-98-product-previews"}, {"label": "Home Theater Forum: System 450 THX for sale, price paid", "url": "https://www.hometheaterforum.com/community/threads/fs-atlantic-technology-system-450-thx-speakers.134692/"}, {"label": "Audioholics forum: a complete System 450 THX", "url": "https://forums.audioholics.com/forums/threads/home-theater-system-atlantic-technology-system-450-thx.87655/"}, {"label": "Audiogon: System 450 THX, 2012 listing", "url": "https://www.audiogon.com/listings/full-range-atlantic-technology-system-450-thx-ultra-certified-5-1-speaker-system-with-cabling-and-2012-10-23-speakers-v5k2j9"}, {"label": "Audiogon: a Krell preamp and the 450", "url": "https://forum.audiogon.com/discussions/krell-preamp-function"}, {"label": "Manualzz: summary of the manual", "url": "https://manualzz.com/doc/14527299/"}]
+image: {"src": "../../assets/photos/fade-atlantic-technology-system-450-thx-set.webp", "alt": "The set in gloss black: front and surround speakers on pedestals, two with grilles off, around a centre speaker and a large subwoofer", "fit": "cover", "tone": "graphite", "credit": "son-video.com"}
+thumb: {"src": "../../assets/photos/fade-atlantic-technology-system-450-thx-set.webp", "alt": "The set in gloss black: front and surround speakers on pedestals, two with grilles off, around a centre speaker and a large subwoofer", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -28,7 +29,7 @@ Buy two extra loudspeakers, run cable to them, give each its own channel of ampl
 
 The reticence runs through the whole design. The three front speakers leave the lowest octaves to somebody else, which is a faintly perverse thing for a range leader to do, and they hold back from spraying their output toward floor and ceiling while spreading it generously from side to side. Listed like that, the system sounds like a catalogue of things it cannot do. I would call them things it was designed to leave undone. A domestic room is a poor imitation of a cinema, and a soundtrack balanced for the large space can go tonally and spatially astray in the small one unless somebody decides which component is to correct what.
 
-The photograph shows a later version of the model. Treat it as a family portrait; the dimensions given below belong to the original cabinets.
+The photograph shows the front and surround speakers on matching pedestals, which is why they look like towers; the dimensions given below belong to the cabinets alone.
 
 ## The Floor at Eighty
 
@@ -82,7 +83,7 @@ Their official sensitivity is 87dB, four decibels below the fronts, which means 
 
 At its introduction the System 450 THX sat at the head of Atlantic Technology's range, above the System 350. The later System 370 THX was described as a more cost-effective relation sharing some of the technology, and in 1999 the flagship itself was revised as the 450e THX. The 450 collected CES Design and Engineering awards, a score of 93 from *Home Theater* magazine and an A rating from the *Stereophile Guide to Home Theater*. It was taken seriously in its own day, when digital surround was still teaching households what five channels and a separate low-frequency effects track might ask of them.
 
-One seller has since claimed that exchanging it for bookshelf speakers of similar cost would be a marked step down, and that matching it from retail stores would take more than $10,000. He had a system to sell, and the figure should be weighed accordingly.
+One early owner paid a little over $4,000 for the five speakers and their front pedestals, without the subwoofer, and asked $1,500 for them two years later. Another seller has since claimed that exchanging it for bookshelf speakers of similar cost would be a marked step down, and that matching it from retail stores would take more than $10,000. He had a system to sell, and the figure should be weighed accordingly.
 
 The better argument is structural. The system asks its owner to accept a subwoofer of considerable size, a capable receiver, some care over levels and a clear idea of which box is responsible for what. In return, bass, speech and atmosphere are each assigned to hardware shaped for the task.
 

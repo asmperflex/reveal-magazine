@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Mordaunt-Short Performance 6"
 dek: "A tapered tube behind the tweeter, and a cabinet that adds little of its own."
-summary: "A tapered metal rod in a rubber jacket pokes out of the back of this loudspeaker, and the first duty of any sensible buyer is to be suspicious of it. The Performance 6 was seen at CEDIA in 2004, and show floors are where appendages go to be photographed."
+summary: "Mordaunt-Short gave its flagship a moulded resin shell and a tweeter that breathes out through a long tail. The result is an unusually quiet box, and a speaker that passes comment on whatever feeds it."
 date: "2026-09-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$6,500 / pair"
+price: "$6,500 / pair, US, 2005"
 priceUsd: 6500
-type: "Floorstanding Speaker"
+type: "Three-way floorstander"
+specs: [["System", "Three-way, four aluminium drivers"], ["Sensitivity", "89 dB"], ["Impedance", "4–8 Ω"], ["Response", "35 Hz – 25 kHz, maker’s figure"], ["Crossovers", "350 Hz and 3 kHz"], ["Weight", "30 kg each"]]
+specSource: "Figures from Mordaunt-Short and Stereophile. For official information, consult Mordaunt-Short."
 pros: ["Very quiet cabinet", "Consistent across the sofa"]
 cons: ["Less bass weight than a B&W rival", "Shows up weak links"]
 pull: "A speaker that adds little of its own passes judgment on everything else, and not every owner has enjoyed the verdict."
-sources: [{"label": "Stereophile: mordaunt short performance 6 loudspeaker page 2", "url": "https://www.stereophile.com/content/mordaunt-short-performance-6-loudspeaker-page-2"}, {"label": "Stereophile: mordaunt short performance 6 loudspeaker", "url": "http://stereophile.com/content/mordaunt-short-performance-6-loudspeaker"}, {"label": "Audiogon: mordaunt short speakers tri wire vs single wire", "url": "https://forum.audiogon.com/discussions/mordaunt-short-speakers-tri-wire-vs-single-wire?highlight=mordaunt%2Bshort"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/q-acoustics-concept-500-vs-cambridge-edge-s-decision.72964/"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/3418?by_user=hens#48325"}, {"label": "hifivision.com", "url": "https://www.hifivision.com/threads/mission-m33i.371/page-2#post-34904"}, {"label": "audioholics.com: morduant short performance 6", "url": "https://www.audioholics.com/tower-speaker-reviews/morduant-short-performance-6"}, {"label": "cnet.com: mordaunt short performance 6 loudspeakers preview", "url": "https://www.cnet.com/reviews/mordaunt-short-performance-6-loudspeakers-preview/"}]
-image: {"src": "../../assets/photos/fade-mordaunt-short-performance-6-1.webp", "alt": "The Performance 6 in gloss black: tweeter, midrange and two woofers in a tapered cabinet, with the port below them and silver spikes at the floor.", "fit": "cover", "tone": "graphite", "credit": "techradar.com"}
-thumb: {"src": "../../assets/photos/fade-mordaunt-short-performance-6-1.webp", "alt": "The Performance 6 in gloss black: tweeter, midrange and two woofers in a tapered cabinet, with the port below them and silver spikes at the floor.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Mordaunt-Short Performance 6 (September 2005)", "url": "https://www.stereophile.com/content/mordaunt-short-performance-6-loudspeaker-page-2"}, {"label": "Stereophile: Mordaunt-Short Performance 6 (September 2005)", "url": "http://stereophile.com/content/mordaunt-short-performance-6-loudspeaker"}, {"label": "Audiogon: tri-wire or single wire", "url": "https://forum.audiogon.com/discussions/mordaunt-short-speakers-tri-wire-vs-single-wire?highlight=mordaunt%2Bshort"}, {"label": "Audio Science Review: Q Acoustics Concept 500 or Cambridge Edge S", "url": "https://www.audiosciencereview.com/forum/index.php?threads/q-acoustics-concept-500-vs-cambridge-edge-s-decision.72964/"}, {"label": "HiFiVision: thread mentioning the Performance 6", "url": "https://www.hifivision.com/threads/mission-m33i.371/page-2#post-34904"}, {"label": "Audioholics: Performance 6 review and measurements", "url": "https://www.audioholics.com/tower-speaker-reviews/morduant-short-performance-6"}, {"label": "CNET: Performance 6 preview", "url": "https://www.cnet.com/reviews/mordaunt-short-performance-6-loudspeakers-preview/"}]
+image: {"src": "../../assets/photos/cut-mordaunt-short-performance-6.webp", "alt": "The Mordaunt-Short Performance 6 in gloss black, a tapered tower with four aluminium drivers", "fit": "contain", "tone": "studio", "credit": "techradar.com"}
+thumb: {"src": "../../assets/photos/cut-mordaunt-short-performance-6.webp", "alt": "The Mordaunt-Short Performance 6 in gloss black, a tapered tower with four aluminium drivers", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-A tapered metal rod in a rubber jacket pokes out of the back of this loudspeaker, and the first duty of any sensible buyer is to be suspicious of it.
+A tapered metal rod in a rubber jacket pokes out of the back of this loudspeaker, and the first duty of any sensible buyer is to be suspicious of it. The Mordaunt-Short Performance 6 was sold at $6,500 a pair, to people who wanted a neutral floorstander and could give it space and current.
 
 The Performance 6 was seen at CEDIA in 2004, and show floors are where appendages go to be photographed. The claim Mordaunt-Short made for this one, though, is specific. It is called Aspirated Tweeter Technology, or ATT. Inside the rod, a logarithmically spiralled array of differentially tuned pipes runs back from the rear of the tweeter, intended to present a flat acoustic impedance behind the dome. That is a proposition about physics, and it can be cross-examined.
 
@@ -60,7 +62,7 @@ The results are audible in what goes missing. Stereophile compared the speaker w
 
 A relative in method offers support. The Vivid Audio B1 also pairs a moulded enclosure with a three-way array of metal diaphragms, and both speakers have been praised for openness through the presence region, the band where voices declare their consonants and a talkative cabinet can blur them. Two designs do not make a law. They do make it harder to call the approach a styling exercise.
 
-At $6,500 a pair in the United States, and around £3,500 in Britain according to one forum post, the Performance 6 was regarded as strong value for its construction. Even a sceptic can see where the money went. The harder question is what so quiet a cabinet leaves exposed.
+At that price, and around £3,500 in Britain according to one forum post, the Performance 6 was regarded as strong value for its construction. Even a sceptic can see where the money went. The harder question is what so quiet a cabinet leaves exposed.
 
 ## What neutrality costs
 
@@ -81,10 +83,6 @@ Feed them properly and the reports change tone. A Musical Fidelity A5 amplifier,
 For those who still find it bright, there are remedies. One reviewer preferred Chord Signature speaker cable to Vertex AQ Moncayo, for added warmth and a calmer top. A German owner went further and used Acourate room correction to tame the treble. Before spending on either, turn the cabinets a few degrees outward, which costs nothing.
 
 The daily irritations are small but real. Three pairs of nickel-plated, bullet-style binding posts permit tri-wiring or tri-amping, but sit so close together that one owner found no room for a wrench to tighten his spades. The styled spike lock-nuts can only be done up by finger. The stick-on gold lettering has been known to leave with the polishing cloth. Patience is required, too: one owner reserved serious listening until about 100 hours and heard the bass go on improving up to 200.
-
-![Two floorstanders on grey carpet, one with its wood-veneer front exposed and the other behind a dark grille. The uncovered front shows a tweeter, woofer and port, not the four-driver array described here.](../../assets/photos/fade-mordaunt-short-performance-6-2.webp)
-
-*Two floorstanders on grey carpet, one with its wood-veneer front exposed and the other behind a dark grille. The uncovered front shows a tweeter, woofer and port, not the four-driver array described here. Photo: whathifi.com.*
 
 ## The crossover question
 

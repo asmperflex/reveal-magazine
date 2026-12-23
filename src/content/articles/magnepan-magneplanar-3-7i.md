@@ -10,23 +10,27 @@ tier: "high"
 category: "loudspeakers"
 product: "Magnepan Magneplanar 3.7i"
 dek: "A planar speaker that arrives with its tweeter unplugged, and asks the owner to finish the job."
-summary: "The crate is open, the panels are upright, the amplifier leads are on their posts, and the true-ribbon tweeter makes no sound at all. Nothing is broken."
+summary: "Magnepan's 3.7i arrives with its ribbon tweeter unconnected and leaves the voicing to its owner. Where to put the panels, how much current they need, and why no jumper will give them deep bass."
 date: "2026-09-07"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Floorstanding Speaker"
-pros: ["Precise imaging with tweeters inside", "Preferred to three siblings by one listener"]
+price: "$8,795 / pair, US"
+priceUsd: 8795
+specs: [["Design", "three-way dipole, true-ribbon tweeter"], ["Response", "35 Hz to 40 kHz"], ["Sensitivity", "86 dB at 2.83 V, 1 m"], ["Impedance", "4 ohms"], ["Dimensions", "24 × 71 × 1⅝ in"]]
+specSource: "Figures from Magnepan. For official information, consult the maker."
+type: "Planar-magnetic loudspeaker"
+pros: ["Precise imaging with the tweeters inside", "Ribbon treble and boxless midrange for the money"]
 cons: ["No room-shaking bass", "Needs a powerful amplifier"]
 pull: "With the tweeters on the inside edges, imaging is at its most precise for a single listener."
-sources: [{"label": "magnepan.com: magnepan ccr", "url": "https://magnepan.com/products/magnepan-ccr?variant=42607785541868"}, {"label": "What's Best Forum: announcing the 3 7i", "url": "https://www.whatsbestforum.com/threads/announcing-the-3-7i.13245/#footer"}, {"label": "Audiogon: magnepan mg 3 7i speakers magneplanar black silver floor standing excellent", "url": "https://www.audiogon.com/listings/lis9d46i-magnepan-mg-3-7i-speakers-magneplanar-black-silver-floor-standing-excellent-full-range"}, {"label": "Audiogon: ps audio bhk 250 is it still a good amp", "url": "https://forum.audiogon.com/discussions/ps-audio-bhk-250-is-it-still-a-good-amp/by_member?username=larryrs"}, {"label": "Audiogon: tube amps magnapans and impedance", "url": "https://forum.audiogon.com/discussions/tube-amps-magnapans-and-impedance?sort_order=desc"}, {"label": "magneplanar.com: WSR Magnepan v3 lowres", "url": "http://www.magneplanar.com/pdfs/227_WSR_Magnepan_v3-lowres.pdf"}, {"label": "it.m.wikipedia.org", "url": "https://it.m.wikipedia.org/wiki/Magnepan"}]
-image: {"src": "../../assets/photos/fade-magnepan-magneplanar-3-7i-2.webp", "alt": "Two Magneplanar 3.7i panels with glossy red side frames and dark cloth fronts, each on a curved black base: a great deal of height, very little depth.", "fit": "cover", "tone": "graphite", "credit": "Magnepan (Standard)"}
-thumb: {"src": "../../assets/photos/fade-magnepan-magneplanar-3-7i-2.webp", "alt": "Two Magneplanar 3.7i panels with glossy red side frames and dark cloth fronts, each on a curved black base: a great deal of height, very little depth.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Magnepan: the 3.7i and its options", "url": "https://magnepan.com/products/magnepan-ccr?variant=42607785541868"}, {"label": "What's Best Forum: announcing the 3.7i", "url": "https://www.whatsbestforum.com/threads/announcing-the-3-7i.13245/"}, {"label": "Audiogon: used MG 3.7i listing", "url": "https://www.audiogon.com/listings/lis9d46i-magnepan-mg-3-7i-speakers-magneplanar-black-silver-floor-standing-excellent-full-range"}, {"label": "Audiogon: PS Audio BHK 250", "url": "https://forum.audiogon.com/discussions/ps-audio-bhk-250-is-it-still-a-good-amp"}, {"label": "Audiogon: valve amplifiers, Magnepans and impedance", "url": "https://forum.audiogon.com/discussions/tube-amps-magnapans-and-impedance"}, {"label": "Widescreen Review: Magnepan system (PDF)", "url": "http://www.magneplanar.com/pdfs/227_WSR_Magnepan_v3-lowres.pdf"}, {"label": "Wikipedia (Italian): Magnepan", "url": "https://it.m.wikipedia.org/wiki/Magnepan"}, {"label": "Audio Advice (US): Magnepan 3.7i, price", "url": "https://www.audioadvice.com/magnepan-3-7i-loudspeaker"}]
+image: {"src": "../../assets/photos/cut-magnepan-3-7i-pair.webp", "alt": "A pair of Magneplanar 3.7i panels with dark cloth fronts, glossy red side trim and curved black feet", "fit": "contain", "tone": "studio", "credit": "Magnepan"}
+thumb: {"src": "../../assets/photos/cut-magnepan-3-7i-pair.webp", "alt": "A pair of Magneplanar 3.7i panels with dark cloth fronts, glossy red side trim and curved black feet", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
 The crate is open, the panels are upright, the amplifier leads are on their posts, and the true-ribbon tweeter makes no sound at all.
 
-Nothing is broken. Magnepan sends the 3.7i out with its tweeter circuit open, so before the top of the range exists the owner must fit either a jumper, for the straight path, or one of the supplied 1-ohm resistors, for a reduced level. That is the first voicing decision, and it depends on a room and a chair the factory will never see.
+Nothing is broken. Magnepan sends the 3.7i out with its tweeter circuit open, so before the top of the range exists the owner must fit either a jumper, for the straight path, or one of the supplied 1-ohm resistors, for a reduced level. That is the first voicing decision, and it depends on a room and a chair the factory will never see. A pair is $8,795 in the United States, for a buyer with floor to spare and an amplifier that can supply current.
 
 It also explains the loudspeaker better than a brochure could. Magnepan takes away the box, the cone, the voice coil and the surround, then hands much of the remaining work to the person who paid for it. What is left needs a jumper, a suitable room, an amplifier with current to spare and, for the sharpest result, one well-chosen seat.
 
@@ -66,9 +70,9 @@ Not everyone stays. Some owners of the Eminent Technology LFT-8b bought it to re
 
 Start by closing the tweeter circuit. The jumpers and 1-ohm resistors adjust the relative balance of bass, midrange and tweeter, and a resistor in the tweeter or midrange position turns that section down. Begin with a known setting, place the speakers, listen for several days, then change one thing at a time. If violins and cymbals press forward, the tweeter position addresses the ribbon directly. If singers stand too far in front of the band, try the midrange.
 
-![Rear panel of the 3.7i: amplifier binding posts, midrange and tweeter attenuators, and two glass fuses under a metal plate. The owner's first job is here.](../../assets/photos/fade-magnepan-magneplanar-3-7i-1.webp)
+![The rear plate of a 3.7i, with amplifier posts, midrange and tweeter attenuator posts and two glass fuses](../../assets/photos/fade-magnepan-3-7i-terminals.webp)
 
-*Rear panel of the 3.7i: amplifier binding posts, midrange and tweeter attenuators, and two glass fuses under a metal plate. The owner's first job is here. Photo: Magnepan (Standard).*
+*The rear plate, where the owner's first job is done. Photo: Magnepan.*
 
 Next, bring the panels into the room. The manual suggests starting about 3 feet from the front wall. One owner calls the 3.7i superior at that distance or more and uses about 4 feet; another regards 3 feet as the minimum for any Maggie and finds 5 much better.
 

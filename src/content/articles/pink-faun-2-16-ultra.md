@@ -6,22 +6,24 @@ kind: "review"
 layout: "classic"
 ending: "night"
 next: "cards"
-tier: "high"
+tier: "ultra"
 category: "digital"
 product: "Pink Faun 2.16 Ultra"
 dek: "A music server built around the steadiness of its clocks."
-summary: "A supercapacitor is a part for bursts. It holds a large charge, gives it up quickly, and is usually called on when something needs a short, heavy shove of energy."
+summary: "Pink Faun stores nearly twenty-six farads of charge to keep two clocks quiet inside a computer that is almost idle. Some owners hear it on every record, others only on the good ones."
 date: "2026-09-12"
 updated: "2026-12-23"
 readMinutes: 9
 price: "from €24,400 / before VAT"
-type: "Network Streamer"
+type: "Music server and streamer"
+specs: [["Main clock", "Oven-controlled, 5 F supply"], ["Clock noise", "Below −130 dB at 10 Hz"], ["Memory", "32 GB ECC DDR4"], ["Storage", "1 TB, expandable"], ["Output cards", "Up to three"], ["Size", "448 × 421 × 153 mm, 30 kg"]]
+specSource: "Figures from Pink Faun and Mono and Stereo. For official information, consult Pink Faun."
 pros: ["Very low clock noise", "No fan"]
 cons: ["Options raise the price fast", "Cards need free full-size slots"]
 pull: "It holds a large charge, gives it up quickly, and is usually called on when something needs a short, heavy shove of energy."
-sources: [{"label": "pinkfaun.com", "url": "https://www.pinkfaun.com/shop/content/21-216ultra"}, {"label": "pinkfaun.com", "url": "https://www.pinkfaun.com/216ultra.html"}, {"label": "pinkfaun.com", "url": "https://pinkfaun.com/"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=2206"}, {"label": "Audiogon: pink faun 2 16 ultra black ultra usb bridge and spdif bridge 28tb ssd loaded", "url": "https://www.audiogon.com/listings/lisbff35-pink-faun-2-16-ultra-black-ultra-usb-bridge-and-spdif-bridge-28tb-ssd-loaded-with-music-media-servers"}, {"label": "What's Best Forum: my pinkfaun 2 16 ultra experience", "url": "https://www.whatsbestforum.com/threads/my-pinkfaun-2-16-ultra-experience.36315/page-11#post-1156473"}, {"label": "Naim Audio Community: roon endpoint transport only cost no object options", "url": "https://community.naimaudio.com/t/roon-endpoint-transport-only-cost-no-object-options/14815/67"}, {"label": "Steve Hoffman Music Forums: sonic advantages of a music server over a laptop", "url": "https://forums.stevehoffman.tv/threads/sonic-advantages-of-a-music-server-over-a-laptop.1148973/page-3#navigation"}, {"label": "anamightysound.com: pink faun 2 16 ultra streamer", "url": "https://www.anamightysound.com/products/pink-faun-2-16-ultra-streamer?variant=52982581952835"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/make143306.html?sec=197"}]
-image: {"src": "../../assets/photos/fade-pink-faun-2-16-ultra-16.webp", "alt": "Silver chassis, vented top and four metal feet: the 2.16 Ultra presents a plain brushed face to a complicated interior.", "fit": "cover", "tone": "graphite", "credit": "Pink Faun"}
-thumb: {"src": "../../assets/photos/fade-pink-faun-2-16-ultra-16.webp", "alt": "Silver chassis, vented top and four metal feet: the 2.16 Ultra presents a plain brushed face to a complicated interior.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Pink Faun: 2.16 Ultra in the shop", "url": "https://www.pinkfaun.com/shop/content/21-216ultra"}, {"label": "Pink Faun: 2.16 Ultra", "url": "https://www.pinkfaun.com/216ultra.html"}, {"label": "Pink Faun: home page", "url": "https://pinkfaun.com/"}, {"label": "Mono and Stereo: Pink Faun 2.16 Ultra review", "url": "https://www.monoandstereo.com/?p=2206"}, {"label": "Audiogon: used 2.16 Ultra listing", "url": "https://www.audiogon.com/listings/lisbff35-pink-faun-2-16-ultra-black-ultra-usb-bridge-and-spdif-bridge-28tb-ssd-loaded-with-music-media-servers"}, {"label": "What’s Best Forum: my Pink Faun 2.16 Ultra experience", "url": "https://www.whatsbestforum.com/threads/my-pinkfaun-2-16-ultra-experience.36315/page-11#post-1156473"}, {"label": "Naim Community: Roon transports, cost no object", "url": "https://community.naimaudio.com/t/roon-endpoint-transport-only-cost-no-object-options/14815/67"}, {"label": "Steve Hoffman Music Forums: servers against laptops", "url": "https://forums.stevehoffman.tv/threads/sonic-advantages-of-a-music-server-over-a-laptop.1148973/page-3#navigation"}, {"label": "Ana Mighty Sound (France): Pink Faun 2.16 Ultra", "url": "https://www.anamightysound.com/products/pink-faun-2-16-ultra-streamer?variant=52982581952835"}, {"label": "AV Comfort (Russia): Pink Faun", "url": "https://avcomfort.ru/make143306.html?sec=197"}]
+image: {"src": "../../assets/photos/cut-pinkfaun-ultra-front.webp", "alt": "The Pink Faun 2.16 Ultra in silver with a vented top and plain brushed front", "fit": "contain", "tone": "studio", "credit": "Pink Faun"}
+thumb: {"src": "../../assets/photos/cut-pinkfaun-ultra-front.webp", "alt": "The Pink Faun 2.16 Ultra in silver with a vented top and plain brushed front", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -36,6 +38,10 @@ All of it sits inside a computer whose processor load rarely exceeds 1%. Why sho
 The Ultra is a 30 kg object. Its dual-chassis structure is CNC-machined from aluminium, divided into shielded compartments, and measures 448 x 421 x 153 mm (W x D x H). It succeeds the 2.16 and 2.16x after a development project of fifteen months, and it is built to order as the company's flagship server and streamer. The price starts to move as soon as the options do: around €24,400 before VAT for the version supplied for professional review, roughly £23,500 or $36,000 in other listings, and €32,125 from one dealer with the Ultra USB Bridge and a 4 TB solid-state drive.
 
 Much of the weight has an electrical purpose. Star-Light is a fully linear, passively cooled ATX supply with three custom-wound transformers, fast Schottky rectification, nanocrystalline chokes and multiple rails, each independently regulated.
+
+![The linear supply of the 2.16 Ultra with three round transformers and rows of capacitors](../../assets/photos/cut-pinkfaun-ultra-inside.webp)
+
+*The Star-Light supply out of its case, with three transformers and a bank of capacitors. Photo: Pink Faun.*
 
 This is the long way round. Ordinary computers use switching supplies, which are compact and efficient but generate high-frequency noise close to sensitive circuits. Pink Faun spends space and mass on transformers, chokes and reservoirs, then arranges power and ground in a star, with regulation isolated branch by branch. The intent is that one section's noise should not become another's problem. The processor's business stays with the processor, and the clock is left alone.
 
@@ -60,6 +66,10 @@ Vibration gets similar attention. The motherboard rests on a honeycomb platter, 
 ## The Slot and a Half
 
 Outputs are modular. Bridges are available for USB, S/PDIF (coaxial or AES/EBU), I²S, MSB ProISL and CH-link, each with dedicated low-noise regulation, filtering and precision clocking. Up to three can be fitted at once, which gives an owner with two converters, or one restless about the converter he has, some room to move.
+
+![The rear of the 2.16 Ultra with two network ports, USB ports and blank slots for output cards](../../assets/photos/cut-pinkfaun-ultra-rear.webp)
+
+*The rear, with two network ports at left and the slots for output cards. Photo: Pink Faun.*
 
 The two network ports led one prospective buyer to ask whether they could support a BACCH4MAC Roon endpoint. Anyone with the same plan should put the question to the maker before ordering.
 

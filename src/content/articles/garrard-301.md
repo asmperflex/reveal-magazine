@@ -10,24 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Garrard 301"
 dek: "An idler drive that puts a brake on its own bearing, and has been forgiven for it since the 1950s."
-summary: "Free the platter of a Garrard 301 from its idler and brake, set it turning by hand, and it will come to rest sooner than those of many modern turntables. By current bearing fashion that looks like a fault."
+summary: "The Garrard 301 is a 1950s idler-drive turntable that runs its motor against a brake to hold speed. New ones cost $65,000 with an SME arm; old ones still turn up for restoration. It is for a listener who loves drive and does not mind a project."
 date: "2026-09-29"
 updated: "2026-12-23"
 readMinutes: 9
-price: "from £51,645 / current, with SME V-12"
+price: "$65,000 / US, with SME VA-12 arm, Stereophile, 2026"
+priceUsd: 65000
 type: "Turntable"
-pros: ["Low rumble from an idler drive", "Endless choice of plinths and arms"]
-cons: ["New examples are out of reach for many", "Originals need careful restoration"]
-pull: "The two faults sound different."
-sources: [{"label": "Stereophile: recommended components 2026 edition turntables", "url": "https://stereophile.com/content/recommended-components-2026-edition-turntables"}, {"label": "The Absolute Sound: golden ear garrard 301 transcription turntable by audio grail", "url": "https://www.theabsolutesound.com/articles/2025-golden-ear-garrard-301-transcription-turntable-by-audio-grail/"}, {"label": "Hi-Fi News: garrard 301 advanced", "url": "https://www.hifinews.com/content/garrard-301-advanced"}, {"label": "What's Best Forum: issues with garrard 301", "url": "https://www.whatsbestforum.com/threads/issues-with-garrard-301.41897/#post-1104312"}, {"label": "AudioKarma: restored garrard 301 schedule 2 with sme 3012", "url": "https://audiokarma.org/forums/threads/restored-garrard-301-schedule-2-with-sme-3012.1097584/"}, {"label": "Audiogon: woodsong garrard 301 artisan fidelity 301 shindo 301 sme 301 or etc", "url": "https://forum.audiogon.com/discussions/woodsong-garrard-301-artisan-fidelity-301-shindo-301-sme-301-or-etc?sort_order=desc"}, {"label": "hifivision.com: garrard turntable owners club", "url": "https://www.hifivision.com/threads/garrard-turntable-owners-club.58044/"}, {"label": "archive.org: High Fidelity 1958 Dec djvu.txt", "url": "https://archive.org/stream/rm_High-Fidelity-1958-Dec/High-Fidelity-1958-Dec_djvu.txt"}, {"label": "nytimes.com: thing what goes around", "url": "https://www.nytimes.com/1994/09/04/archives/thing-what-goes-around.html"}]
-image: {"src": "../../assets/photos/fade-garrard-301-1.webp", "alt": "A 301 chassis opened to view: the motor, its levers and black wiring, with a hand holding a cable at left.", "fit": "cover", "tone": "graphite", "credit": "garrardturntables.co.uk"}
-thumb: {"src": "../../assets/photos/fade-garrard-301-1.webp", "alt": "A 301 chassis opened to view: the motor, its levers and black wiring, with a hand holding a cable at left.", "fit": "cover", "tone": "graphite"}
+pros: ["Low rumble for an idler, once well supported", "Accepts almost any plinth and arm", "Every wearing part can be renewed"]
+cons: ["New examples are out of reach for most", "Originals need a skilled restorer", "Rumble depends heavily on the plinth"]
+pull: "A change of support was worth 10.5 dB."
+sources: [{"label": "Stereophile: Recommended Components 2026, turntables", "url": "https://stereophile.com/content/recommended-components-2026-edition-turntables"}, {"label": "The Absolute Sound: 301 by Audio Grail, Golden Ear 2025", "url": "https://www.theabsolutesound.com/articles/2025-golden-ear-garrard-301-transcription-turntable-by-audio-grail/"}, {"label": "Hi-Fi News: Garrard 301 Advanced", "url": "https://www.hifinews.com/content/garrard-301-advanced"}, {"label": "What's Best Forum: issues with the Garrard 301", "url": "https://www.whatsbestforum.com/threads/issues-with-garrard-301.41897/#post-1104312"}, {"label": "AudioKarma: restored 301 with SME 3012", "url": "https://audiokarma.org/forums/threads/restored-garrard-301-schedule-2-with-sme-3012.1097584/"}, {"label": "Audiogon: which restored 301?", "url": "https://forum.audiogon.com/discussions/woodsong-garrard-301-artisan-fidelity-301-shindo-301-sme-301-or-etc"}, {"label": "HiFi Vision (India): Garrard owners' club", "url": "https://www.hifivision.com/threads/garrard-turntable-owners-club.58044/"}, {"label": "High Fidelity, December 1958 (scan)", "url": "https://archive.org/stream/rm_High-Fidelity-1958-Dec/High-Fidelity-1958-Dec_djvu.txt"}, {"label": "The New York Times: What Goes Around (1994)", "url": "https://www.nytimes.com/1994/09/04/archives/thing-what-goes-around.html"}]
+image: {"src": "../../assets/photos/cut-garrard-301-bubinga.webp", "alt": "Gloss dark wood, a black platter with white strobe markings and a gold-accented cartridge, raised on polished metal feet", "fit": "contain", "tone": "studio", "credit": "woodsongaudio.com"}
+thumb: {"src": "../../assets/photos/cut-garrard-301-bubinga.webp", "alt": "Gloss dark wood, a black platter with white strobe markings and a gold-accented cartridge, raised on polished metal feet", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
 Free the platter of a Garrard 301 from its idler and brake, set it turning by hand, and it will come to rest sooner than those of many modern turntables. By current bearing fashion that looks like a fault. Garrard designed it in. The spindle ends flat on a thrust plate, and in the early versions the housing is packed with grease.
 
-The logic concerns the stylus. A heavily modulated groove puts a small, fluctuating load on the platter. If the motor is already working steadily against a much larger constant load, that fluctuation becomes a minor share of the total and has less say over speed.
+The logic concerns the stylus. A heavily modulated groove puts a small, fluctuating load on the platter. If the motor is already working steadily against a much larger constant load, that fluctuation becomes a minor share of the total and has less say over speed. A new one costs $65,000 with its arm in 2026. An old one costs patience, and suits an owner who has some.
 
 There is a second drag. A disc on the motor shaft turns in the field of a movable magnet, which induces eddy currents that oppose the rotation. Shift the magnet and the opposing force changes, trimming speed by roughly ±2.5 per cent without anything touching the disc. The motor supplies more than the platter needs, and the brake takes some of it back for as long as the record plays.
 
@@ -57,7 +58,7 @@ Some faults are only unfinished unpacking. When one owner found the idler engagi
 
 The original platter is slightly concave, so a rigid mat will not sit properly unless the top surface is first machined flat. One owner had this done, carefully. Another suggests an aftermarket CTC platter as the way to a level surface. On a machined-flat original, one owner prefers the SAEC SS300 and Seisin Engineering ADS3005sp mk2 mats, with neither clamp nor weight. Copper mats from Final Audio and Micro Seiki have also found their way into owners' collections.
 
-![Walnut veneer, a white motor board and black rubber mat, with a chrome tonearm carrying headshell and cartridge.](../../assets/photos/fade-garrard-301-2.webp)
+![Walnut veneer, a white motor board and black rubber mat, with a chrome tonearm carrying headshell and cartridge](../../assets/photos/cut-garrard-301-walnut.webp)
 
 *Walnut veneer, a white motor board and black rubber mat, with a chrome tonearm carrying headshell and cartridge. Photo: audiolounge.co.uk.*
 
@@ -87,15 +88,15 @@ The SME III divides opinion. One owner uses it with an Audio-Technica AT33EV; a 
 
 Another owner sold a Thorens TD 160 Super and a Linn Sondek to make room for a 301 and a 401, and has no regrets. A third chose the 301 over the Thorens TD-124 despite being told that the Thorens was better made, citing the Garrard's motor construction and its uniqueness. He may have accepted the advice and still bought the right turntable.
 
-![Gloss dark wood, a black platter with white strobe markings and a gold-accented cartridge, raised on polished metal feet.](../../assets/photos/fade-garrard-301-3.webp)
+![A 301 chassis opened to view: the motor, its levers and black wiring](../../assets/photos/fade-garrard-301-underside.webp)
 
-*Gloss dark wood, a black platter with white strobe markings and a gold-accented cartridge, raised on polished metal feet. Photo: woodsongaudio.com.*
+*A 301 chassis opened to view: the motor, its levers and black wiring. Photo: garrardturntables.co.uk.*
 
 ## The factory's second attempt
 
 SME's parent, the Cadence Group, later acquired the Garrard name. A 301 Classic followed in 2019, and there is also the 301 Advanced: a limited, made-to-order restoration built on original motor units.
 
-The strip-down is complete. The main bearing, linkage and motor springs, brake pad, suppression capacitor, wiring harness, fascia plates, mounting bolts and rubber mat are all new. Even the chassis rivets are re-created. The platter is re-machined to an accuracy of one thousandth of an inch.
+The strip-down is complete. The main bearing, linkage and motor springs, brake pad, suppression capacitor, wiring loom, fascia plates, mounting bolts and rubber mat are all new. Even the chassis rivets are re-created. The platter is re-machined to an accuracy of one thousandth of an inch.
 
 Beneath it sits a plinth of advanced polymer resin, 563 × 400 mm, on four adjustable feet with their own isolation. Further isolating layers separate arm from plinth and chassis from plinth. The assembly stands 208 mm high, weighs 23 kg and draws 16 W, or 2 W at idle. The original motor unit, for scale, measured 13.5 in wide by 14.5 in deep and extended 3.5 in below its board.
 
@@ -121,7 +122,7 @@ One reviewer finds that the combination works, and the engineering makes the cla
 
 The arm needs thought too. The SME VA-12 has no easy azimuth adjustment, which matters to anyone who changes cartridges often or owns one whose stylus sits slightly askew.
 
-The price is £51,645 with the SME V-12 arm, or US$65,000 with the VA-12. Critics say this puts the machine out of reach for many, and one reviewer wishes it were more affordable. It is hard to disagree. An original motor unit, a competent restorer and a good plinth offer another route, though the buyer then becomes project manager and carries the risk of every choice described above.
+The price is £43,945 with SME's M2-12R arm and £51,645 with the V-12, or US$65,000 with the VA-12. Critics say this puts the machine out of reach for many, and one reviewer wishes it were more affordable. It is hard to disagree. An original motor unit, a competent restorer and a good plinth offer another route, though the buyer then becomes project manager and carries the risk of every choice described above.
 
 ## Something to push against
 

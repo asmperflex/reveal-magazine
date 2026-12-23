@@ -1,6 +1,6 @@
 ---
 title: "Dual's Flagship Arrived Somewhat Lighter Than the One Before"
-seoTitle: "Dual CS 721 review: owners' reports"
+seoTitle: "Dual CS 721 review: owners' reports and price"
 brand: "dual"
 kind: "review"
 layout: "ledger"
@@ -10,23 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Dual CS 721"
 dek: "A motor with a reputation for quiet, and an arm meant to get along with almost anybody."
-summary: "Flagships are supposed to gain weight. The Dual CS 721 went the other way: about seven pounds, or roughly thirty per cent, lighter than the CS 701, with a platter put at 1.5 kilograms against the older deck's 2.9."
+summary: "The Dual CS 721 is a fully automatic direct-drive turntable that was the maker's flagship in the late 1970s. Its motor is famously quiet and its arm takes most cartridges. It suits a listener who wants a serviced vintage deck and an easy life."
 date: "2026-09-30"
 updated: "2026-12-23"
 readMinutes: 9
+price: "¥99,800 / Japan, about 1978"
+priceUsd: 475
 type: "Turntable"
-pros: ["One of the quietest direct-drive motors, by reputation", "Arm works with many cartridges"]
-cons: ["Lid hinges are hard to balance", "Electronics are now decades old"]
+pros: ["One of the quietest direct-drive motors, by reputation", "The arm height adjusts and most cartridges fit", "Fully automatic, with pitch control and strobe"]
+cons: ["The plinth is a light plastic tub", "Lid hinges are hard to balance", "Electronics and mechanism now need a proper service"]
 pull: "There is a modest pleasure in watching the markings stand still."
-sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/108264-dual-cs-721-empfehlenswerter-plattenspieler/&postID=1355583#post1355583"}, {"label": "Audiogon: dual cs 721 replacement cartridge", "url": "https://forum.audiogon.com/discussions/dual-cs-721-replacement-cartridge"}, {"label": "AudioKarma: question about dual turntables", "url": "https://audiokarma.org/forums/threads/question-about-dual-turntables.448449/page-2#post-5773819"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/101871-neue-erfahrung-mit-shure-v15iii-und-jico-sas-im-dual-cs-721/&postID=1276978#post1276978"}, {"label": "catawiki.com: dual cs 721", "url": "https://www.catawiki.com/zh-Hant/l/105087361-dual-cs-721"}, {"label": "d2dve11u4nyc18.cloudfront.net: dual 721 turntable opinions advice", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/dual-721-turntable-opinions-advice/by_member?username=mtandrews"}]
-image: {"src": "../../assets/photos/fade-dual-cs-721-1.webp", "alt": "Silver rim, black mat, silver knobs, and a small black plate that announces the chief business of the house: ELECTRONIC DIRECT DRIVE.", "fit": "cover", "tone": "graphite", "credit": "stereonomono.blogspot.com"}
-thumb: {"src": "../../assets/photos/fade-dual-cs-721-1.webp", "alt": "Silver rim, black mat, silver knobs, and a small black plate that announces the chief business of the house: ELECTRONIC DIRECT DRIVE.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Analog Forum (Germany): is the CS 721 worth buying?", "url": "https://www.analog-forum.de/wbboard/index.php?thread/108264-dual-cs-721-empfehlenswerter-plattenspieler/&postID=1355583#post1355583"}, {"label": "Audiogon: CS 721 replacement cartridge", "url": "https://forum.audiogon.com/discussions/dual-cs-721-replacement-cartridge"}, {"label": "AudioKarma: Dual turntables", "url": "https://audiokarma.org/forums/threads/question-about-dual-turntables.448449/page-2#post-5773819"}, {"label": "Analog Forum (Germany): Shure V15 III and Jico SAS on the CS 721", "url": "https://www.analog-forum.de/wbboard/index.php?thread/101871-neue-erfahrung-mit-shure-v15iii-und-jico-sas-im-dual-cs-721/&postID=1276978#post1276978"}, {"label": "Catawiki: CS 721, listing", "url": "https://www.catawiki.com/zh-Hant/l/105087361-dual-cs-721"}, {"label": "Audiogon: opinions on the Dual 721", "url": "https://forum.audiogon.com/discussions/dual-721-turntable-opinions-advice"}, {"label": "Audio Database (Japan): Dual CS721", "url": "https://audio-database.com/DUAL/player/cs-721.html"}]
+image: {"src": "../../assets/photos/fade-dual-cs-721-walnut.webp", "alt": "Silver rim, black mat, silver knobs, and a small black plate that announces the chief business of the house: ELECTRONIC DIRECT DRIVE.", "fit": "cover", "tone": "graphite", "credit": "stereonomono.blogspot.com"}
+thumb: {"src": "../../assets/photos/fade-dual-cs-721-walnut.webp", "alt": "Silver rim, black mat, silver knobs, and a small black plate that announces the chief business of the house: ELECTRONIC DIRECT DRIVE.", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
 Flagships are supposed to gain weight. The Dual CS 721 went the other way: about seven pounds, or roughly thirty per cent, lighter than the CS 701, with a platter put at 1.5 kilograms against the older deck's 2.9. These are owners' figures and should be held as such. One member supplies the difference in total weight, and one offers the platter comparison as what he thinks is right, leaving the inner platter out of the count. Still, the direction of travel is plain. Decades of showroom handshakes and grunting two-person lifts have taught us that a company's senior turntable ought to weigh at least as much as the one it replaces, and preferably more, so that the buyer can feel the progress in the small of his back.
 
-Dual, it seems, had other plans. The interest of the 721 lies in a motor with a reputation for quiet and an arm meant to get along with almost anybody.
+Dual, it seems, had other plans. The interest of the 721 lies in a motor with a reputation for quiet and an arm meant to get along with almost anybody. It cost ¥99,800 in Japan around 1978, and it was made for someone who wanted good sound without having to get up when the record ended.
 
 ## Where the Weight Went
 
@@ -50,7 +52,7 @@ The name that comes up again and again is the Shure V15 Type III, including the 
 
 The most instructive pairing may be the V15 III fitted with a Jico SAS stylus, which one owner says gives good results after he adjusted the arm height. The condition is the interesting part. A replacement stylus need not leave the cartridge body sitting at quite the attitude its original did, and an arm that can be raised or lowered lets you put the geometry right with the adjuster instead of with a stack of spacers. Here the adjustable VTA earns its keep in an ordinary domestic way.
 
-![Lid up, cartridge fitted, controls gathered to the right: the arm in question stands ready under its smoked transparent cover.](../../assets/photos/fade-dual-cs-721-2.webp)
+![Lid up, cartridge fitted, controls gathered to the right: the arm in question stands ready under its smoked transparent cover](../../assets/photos/fade-dual-cs-721-black.webp)
 
 *Lid up, cartridge fitted, controls gathered to the right: the arm in question stands ready under its smoked transparent cover. Photo: springair.de.*
 

@@ -1,6 +1,6 @@
 ---
 title: "What Does a Signal Meet Inside a Hafler DH-200?"
-seoTitle: "Hafler DH-200 review: owners' reports"
+seoTitle: "Hafler DH-200 review: owners' reports and price"
 brand: "hafler"
 kind: "review"
 layout: "essay"
@@ -14,13 +14,14 @@ summary: "The signal arrives at an electrolytic capacitor, which is an unpromisi
 date: "2026-10-23"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$329.95 / kit, US, 1980"
 type: "Power Amplifier"
 pros: ["Easy to maintain and modify", "A kit whose quality the owner can check"]
 cons: ["Noise and offset figures are modest", "Lateral devices are not interchangeable with ordinary ones"]
 pull: "Owners praise these measures, and as maintenance they are easy to defend."
-sources: [{"label": "Stereophile", "url": "https://www.stereophile.com/solidpoweramps/512/index.html?qt-related_posts=3#qt-related_posts"}, {"label": "Stereophile: advice hafler dh 200 turn transient", "url": "https://stereophile.com/content/advice-hafler-dh-200-turn-transient"}, {"label": "diyAudio: hafler homies", "url": "https://www.diyaudio.com/community/threads/hafler-homies.437702/"}, {"label": "Audiogon: difference btw hafler dh 200 and dh 220", "url": "https://forum.audiogon.com/discussions/difference-btw-hafler-dh-200-and-dh-220?sort_order=asc"}, {"label": "AudioKarma: hafler dh 200 high offset", "url": "https://audiokarma.org/forums/threads/hafler-dh-200-high-offset.1072691/#post-17446753"}, {"label": "diyAudio", "url": "https://www.diyaudio.com/archive/blogs/comments/comment3127.html#comment2660"}, {"label": "archive.org: ETI1980 02February djvu.txt", "url": "https://archive.org/stream/ETIA1980/ETI%201980-02%20February_djvu.txt"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/hafler/dh-200/"}]
-image: {"src": "../../assets/photos/fade-hafler-dh-200-1.webp", "alt": "Black fascia, white lettering, an amber lamp and a red switch at lower right: the front panel gives little away", "fit": "cover", "tone": "graphite", "credit": "vintagetechnologyarchive.com"}
-thumb: {"src": "../../assets/photos/fade-hafler-dh-200-1.webp", "alt": "Black fascia, white lettering, an amber lamp and a red switch at lower right: the front panel gives little away", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Ken Rockwell: Hafler DH-200, prices and measurements", "url": "https://kenrockwell.com/audio/hafler/dh-200.htm"}, {"label": "ETI, February 1980: DH-200 test", "url": "https://archive.org/stream/ETIA1980/ETI%201980-02%20February_djvu.txt"}, {"label": "Vintage Technology Archive: DH-200", "url": "https://vintagetechnologyarchive.com/audio/hafler/dh-200/"}, {"label": "diyAudio: Hafler homies", "url": "https://www.diyaudio.com/community/threads/hafler-homies.437702/"}, {"label": "Audiogon: DH-200 and DH-220 compared", "url": "https://forum.audiogon.com/discussions/difference-btw-hafler-dh-200-and-dh-220"}, {"label": "AudioKarma: DH-200 with high offset", "url": "https://audiokarma.org/forums/threads/hafler-dh-200-high-offset.1072691/"}, {"label": "Stereophile forum: DH-200 turn-off transient", "url": "https://stereophile.com/content/advice-hafler-dh-200-turn-transient"}]
+image: {"src": "../../assets/photos/cut-hafler-dh-200-heatsinks.webp", "alt": "The black DH-200 from the front right, with finned heatsinks, an amber lamp and a red switch", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/cut-hafler-dh-200-heatsinks.webp", "alt": "The black DH-200 from the front right, with finned heatsinks, an amber lamp and a red switch", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -32,7 +33,7 @@ Outside, there is a plain metal case. No meters, no level controls. It says very
 
 ## The case against
 
-The DH-200 was Hafler's second product, after the DH-101 preamplifier, and it was reviewed in 1979 and 1980. David Hafler's aim was an affordable amplifier without unnecessary features, one that would bring MOSFET output devices within reach of ordinary buyers. It could be had factory-assembled or as a kit. The kit was meant to lower the price. It also moved part of the quality control from a production line to a kitchen table.
+The DH-200 was Hafler's second product, after the DH-101 preamplifier, and it was reviewed in 1979 and 1980. David Hafler's aim was an affordable amplifier without unnecessary features, one that would bring MOSFET output devices within reach of ordinary buyers. It could be had factory-assembled or as a kit. The kit was meant to lower the price: $329.95 against $429.95 ready-built in 1980, according to one collector's table. It also moved part of the quality control from a production line to a kitchen table.
 
 That is the first difficulty for anyone assessing one today. Professional reviewers noted at the time that construction quality in kit form could vary, and the years since have not improved poor wiring or a dry solder joint. Two examples with the same name on the front may differ in ways that matter. When one misbehaves, the builder's handiwork becomes a second suspect alongside the circuit.
 
@@ -46,9 +47,9 @@ These are individual cases, not failure rates. They show where to look first.
 
 The output devices need a paragraph to themselves. Lateral MOSFETs are awkward to replace, counterfeits are common, and matched pairs must stay together. There is also a specific trap. The 2SK133 and 2SJ48 look like close relations of the 2SK134 and 2SJ49, but they are rated at 120V and are not safe substitutes here. Rails of ±60V already span 120V, and mains variation can carry them to ±64V. A repairer who treats the two families as interchangeable has left no margin, or less than none.
 
-![Finned heatsinks flank the brushed black fascia, with an amber lamp, a red rocker switch and four rubber feet below](../../assets/photos/fade-hafler-dh-200-2.webp)
+![A used DH-200 on a workbench, seen from the front](../../assets/photos/fade-hafler-dh-200-bench.webp)
 
-*Finned heatsinks flank the brushed black fascia, with an amber lamp, a red rocker switch and four rubber feet below. Photo: auralhifi.com.*
+*A well-used example: an amber lamp, a rocker switch and nothing else to operate. Photo: vintagetechnologyarchive.com.*
 
 <!-- cut -->
 
@@ -70,9 +71,9 @@ One practical detail counts in the designer's favour. The stock 2-amp output fus
 
 The bench, then, finds a competent and rather serious amplifier. It cannot say what one sounds like after decades, or after somebody else's repairs.
 
-![Cover off: the central transformer, two grey filter capacitors and circuit boards within the finned black aluminium heatsink chassis](../../assets/photos/fade-hafler-dh-200-3.webp)
+![Cover off: a central transformer, two grey capacitors and a driver board at each side](../../assets/photos/fade-hafler-dh-200-inside.webp)
 
-*Cover off: the central transformer, two grey filter capacitors and circuit boards within the finned black aluminium heatsink chassis. Photo: stereonet.com.*
+*Cover off: the transformer, two large capacitors, and a driver board beside each heatsink. Photo: stereonet.com.*
 
 ## Witnesses
 

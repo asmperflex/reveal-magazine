@@ -10,19 +10,21 @@ tier: "high"
 category: "loudspeakers"
 product: "Coincident Total Eclipse"
 dek: "Heavy, simple parts and an easy load: a speaker that set out to satisfy both camps."
-summary: "The inductor feeding the woofers weighs more than ten pounds. It is a coil of large-gauge, oxygen-free copper wound on nothing but air, a part that would look at home in an electrical substation, and at the turn of the millennium Coincident Speaker Technology put one in each cabinet of a domestic loudspeaker."
+summary: "Coincident's Total Eclipse promised deep bass and an easy life for small valve amplifiers, then a laboratory measured its sensitivity eight decibels below the claim. What the simple crossover does well, and how much power to plan for."
 date: "2026-09-04"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$7,999 / pair, launch"
+price: "$7,999 / pair, US, SoundStage!, 2001"
 priceUsd: 7999
-type: "Floorstanding Speaker"
-pros: ["Easy for valve amplifiers to drive", "Warm, tight and tuneful"]
-cons: ["Less detailed than its larger sibling", "The warmth is not strictly neutral"]
+specs: [["Drivers", "1 in dome, two 6.5 in, two side-firing 10 in"], ["Crossover", "first order, 125 Hz and 3 kHz"], ["Sensitivity", "94 dB claimed, 86 dB measured"], ["Impedance", "14 ohms nominal"], ["Dimensions", "52 × 9 × 22 in"], ["Weight", "165 lb each"]]
+specSource: "Figures from Coincident and SoundStage!, 2001. For official information, consult the maker."
+type: "Floorstanding loudspeaker"
+pros: ["High impedance, easy on valve amplifiers", "Tight bass that reaches about 20 Hz in a room"]
+cons: ["Measured far less sensitive than claimed", "Needs a large room and some volume"]
 pull: "This is an old and sensible bargain."
-sources: [{"label": "coincidentspeaker.com", "url": "https://www.coincidentspeaker.com/innerear.htm"}, {"label": "coincidentspeaker.com: total stereotimes review", "url": "https://www.coincidentspeaker.com/total_stereotimes_review.html"}, {"label": "coincidentspeaker.com: total review tas 137", "url": "https://www.coincidentspeaker.com/total_review_tas_137.html"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/ces2001/monday/"}, {"label": "Stereo Times: jont gale", "url": "https://stereotimes.com/post/author/jont-gale/"}, {"label": "SoundStage!", "url": "https://www.soundstagehifi.com/feedback/resp54.htm"}, {"label": "Audiogon: after hrs", "url": "https://forum.audiogon.com/users/after_hrs/posts?page=8"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/4927?by_user=charles1dad#68059"}, {"label": "diyAudio: 10 16 ohm project for atma sphere otl amp", "url": "https://www.diyaudio.com/community/threads/10-16-ohm-project-for-atma-sphere-otl-amp.79171/"}, {"label": "What's Best Forum: set amp owners thread", "url": "https://www.whatsbestforum.com/threads/set-amp-owners-thread.27070/page-106#post-817245"}, {"label": "StereoNET: sold fs coincident speaker technology total eclipse loudspeaker pair", "url": "https://www.stereonet.com/forums/topic/69113-sold-fs-coincident-speaker-technology-total-eclipse-loudspeaker-pair/#comment-1163805"}, {"label": "Audio Asylum", "url": "https://audioasylum.com/audio/speakers/messages/4/45364.html"}]
-image: {"src": "../../assets/photos/fade-coincident-total-eclipse-1.webp", "alt": "A closer look within the wider Coincident Speaker Technology range (not the Total Eclipse)", "fit": "cover", "tone": "graphite", "credit": "Coincident Speaker Technology"}
-thumb: {"src": "../../assets/photos/fade-coincident-total-eclipse-1.webp", "alt": "A closer look within the wider Coincident Speaker Technology range (not the Total Eclipse)", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Coincident: Inner Ear review", "url": "https://www.coincidentspeaker.com/innerear.htm"}, {"label": "Coincident: StereoTimes review", "url": "https://www.coincidentspeaker.com/total_stereotimes_review.html"}, {"label": "Coincident: The Absolute Sound review", "url": "https://www.coincidentspeaker.com/total_review_tas_137.html"}, {"label": "Enjoy the Music: CES 2001", "url": "https://enjoythemusic.com/ces2001/monday/"}, {"label": "StereoTimes: reviews", "url": "https://stereotimes.com/post/author/jont-gale/"}, {"label": "SoundStage!: reader feedback", "url": "https://www.soundstagehifi.com/feedback/resp54.htm"}, {"label": "Audiogon: an owner's account", "url": "https://forum.audiogon.com/users/after_hrs/posts?page=8"}, {"label": "Audiogon: an owner's system", "url": "https://www.audiogon.com/systems/4927?by_user=charles1dad#68059"}, {"label": "diyAudio: loudspeakers for an OTL amplifier", "url": "https://www.diyaudio.com/community/threads/10-16-ohm-project-for-atma-sphere-otl-amp.79171/"}, {"label": "What's Best Forum: single-ended amplifier owners", "url": "https://www.whatsbestforum.com/threads/set-amp-owners-thread.27070/page-106"}, {"label": "StereoNET: Total Eclipse listing", "url": "https://www.stereonet.com/forums/topic/69113-sold-fs-coincident-speaker-technology-total-eclipse-loudspeaker-pair/#comment-1163805"}, {"label": "Audio Asylum: loudspeaker discussion", "url": "https://audioasylum.com/audio/speakers/messages/4/45364.html"}, {"label": "SoundStage!: Coincident Total Eclipse (2001)", "url": "https://www.soundstagenetwork.com/hifi/revequip/coincident_total_eclipse.htm"}]
+image: {"src": "../../assets/photos/fade-coincident-range-detail.webp", "alt": "A loudspeaker from Coincident's wider range, not the Total Eclipse: two yellow-coned drivers around a tweeter, beside a curved wooden side panel", "fit": "cover", "tone": "graphite", "credit": "Coincident Speaker Technology"}
+thumb: {"src": "../../assets/photos/fade-coincident-range-detail.webp", "alt": "A loudspeaker from Coincident's wider range, not the Total Eclipse: two yellow-coned drivers around a tweeter, beside a curved wooden side panel", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 

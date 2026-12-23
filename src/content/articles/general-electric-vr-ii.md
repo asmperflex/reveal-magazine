@@ -10,17 +10,19 @@ tier: "high"
 category: "analogue"
 product: "General Electric VR II"
 dek: "A mono cartridge that ignores vertical movement, and the damage that lies there."
-summary: "General Electric's VR II is deaf in one direction, and was built that way. Follow the signal and the omission becomes clear."
+summary: "General Electric's VR II hears only side-to-side movement, which quiets worn mono records and ruins stereo ones. How to load it, what arm it needs, and where a Denon DL-102 is the wiser choice."
 date: "2026-09-10"
 updated: "2026-12-23"
 readMinutes: 10
-type: "Phono Cartridge"
-pros: ["Clear on worn mono records", "Low surface noise"]
-cons: ["Less detailed than a Shure to one owner", "Can harm stereo records"]
+specs: [["Principle", "variable reluctance, lateral only"], ["Output", "more than 8 mV at 5.5 cm/s"], ["Tracking force", "4 to 6 g"], ["Compliance", "1.7 × 10⁻⁶ cm/dyne"], ["Response", "20 Hz to 20 kHz, ±2 dB, as claimed"]]
+specSource: "Figures from Selezione Radio, 1965. For official information, consult period General Electric literature."
+type: "Mono phono cartridge"
+pros: ["Clear and quiet on worn mono records", "High output that asks little of a phono stage"]
+cons: ["Permanently damages stereo records", "Needs a heavy arm and careful loading"]
 pull: "A stylus that cannot follow that movement does not politely ignore it."
-sources: [{"label": "AudioKarma: ge mono carts rpx vs vr ii", "url": "https://audiokarma.org/forums/threads/ge-mono-carts-rpx-vs-vr-ii.1019457/page-3#post-16278660"}, {"label": "Steve Hoffman Music Forums: general electric vrii mono cartridge on a modern tonearm", "url": "https://forums.stevehoffman.tv/threads/general-electric-vrii-mono-cartridge-on-a-modern-tonearm.229999/"}, {"label": "AudioKarma: garrard rc88 4 stylus question ditch or keep", "url": "https://audiokarma.org/forums/threads/garrard-rc88-4-stylus-question-ditch-or-keep.518079/#post-6743844"}, {"label": "AudioKarma: anybody know whats so good about old ge cartridges", "url": "https://audiokarma.org/forums/threads/anybody-know-whats-so-good-about-old-ge-cartridges.61495/#post-603117"}, {"label": "vintagegeneralelectric.com: vintage general electric ge vr ii variable reluctance cartridge headshell", "url": "https://vintagegeneralelectric.com/en/vintage-general-electric-ge-vr-ii-variable-reluctance-cartridge-headshell.html"}, {"label": "listserv.loc.gov: cgi bin", "url": "https://listserv.loc.gov/cgi-bin/wa?A2=ARSCLIST;2d1596cc.1408&FT=&P=35331055&H=N&S="}]
-image: {"src": "../../assets/photos/fade-general-electric-vr-ii-1.webp", "alt": "Under the shield: the VR II's black body in a silver headshell, white leads and gold screw on view, with a red clip and a small gold stylus waiting in their clear case", "fit": "cover", "tone": "graphite", "credit": "theartofsound.net"}
-thumb: {"src": "../../assets/photos/fade-general-electric-vr-ii-1.webp", "alt": "Under the shield: the VR II's black body in a silver headshell, white leads and gold screw on view, with a red clip and a small gold stylus waiting in their clear case", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: GE mono cartridges, RPX against VR II", "url": "https://audiokarma.org/forums/threads/ge-mono-carts-rpx-vs-vr-ii.1019457/page-3"}, {"label": "Steve Hoffman Music Forums: the VR II on a modern tonearm", "url": "https://forums.stevehoffman.tv/threads/general-electric-vrii-mono-cartridge-on-a-modern-tonearm.229999/"}, {"label": "AudioKarma: Garrard RC88/4 stylus question", "url": "https://audiokarma.org/forums/threads/garrard-rc88-4-stylus-question-ditch-or-keep.518079/"}, {"label": "AudioKarma: what is so good about old GE cartridges", "url": "https://audiokarma.org/forums/threads/anybody-know-whats-so-good-about-old-ge-cartridges.61495/"}, {"label": "Vintage General Electric: the VR II and its headshell", "url": "https://vintagegeneralelectric.com/en/vintage-general-electric-ge-vr-ii-variable-reluctance-cartridge-headshell.html"}, {"label": "Library of Congress, ARSCLIST: transfer engineers on mono cartridges", "url": "https://listserv.loc.gov/cgi-bin/wa?A2=ARSCLIST;2d1596cc.1408&P=35331055&H=N&S="}]
+image: {"src": "../../assets/photos/fade-ge-vr-ii-headshell.webp", "alt": "A VR II in a silver headshell with its white leads and gold fixing screw on view, beside an open case holding a red-knobbed stylus", "fit": "cover", "tone": "graphite", "credit": "theartofsound.net"}
+thumb: {"src": "../../assets/photos/fade-ge-vr-ii-headshell.webp", "alt": "A VR II in a silver headshell with its white leads and gold fixing screw on view, beside an open case holding a red-knobbed stylus", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -58,9 +60,9 @@ Still, the benefit turns up in use. For a dub made for a friend, one owner found
 
 <!-- cut -->
 
-![Stylus absent, anatomy exposed: embossed VR II lettering on the beige-grey body, a chrome rear housing, brass armature and contacts, and two bare copper output pins](../../assets/photos/fade-general-electric-vr-ii-2.webp)
+![The VR II without its stylus: a beige-grey body embossed VR II, a chrome shell and two bare copper output pins](../../assets/photos/fade-ge-vr-ii-body.webp)
 
-*Stylus absent, anatomy exposed: embossed VR II lettering on the beige-grey body, a chrome rear housing, brass armature and contacts, and two bare copper output pins. Photo: bigdmc.com.*
+*The body with no stylus fitted: embossed lettering, a chrome shell and two copper output pins. Photo: bigdmc.com.*
 
 The second exhibit is the layout. The electrical pickup sits directly in line with the stylus, and one owner holds that this reduces cantilever resonance, with an important condition attached: the damper blocks must be in good order. If that holds, one would expect fewer narrow peaks to harden a soprano or add an edge to brass. I can accept the mechanism as plausible. I cannot accept it as a guarantee for any particular surviving stylus, given the decades many have had in which to deteriorate.
 
@@ -90,9 +92,9 @@ On a Technics SL-1200 at 4 g, one owner found the VR II "kind of blah" until mas
 
 The remedy can be humble. Very good results have been reported on an SL-1200MK2 with a modified Numark headshell and a penny fixed on top with BlueStik, on an arm damped with shrink tubing. The partners praised most often are more substantial: the Garrard RC80M, RC88/4 and RC98 changers, Rek-O-Kut arms, and an Audax arm on a turntable reserved for mono. Light or plastic arms also tend to bring needle talk, the small mechanical chatter heard directly from the stylus and arm, which some owners find noticeable. A penny will add mass. It will not turn plastic into a heavy transcription arm.
 
-![Ready for duty: the tan VR II body in its open silver headshell, four wires attached, gold cantilever and stylus in plain view](../../assets/photos/fade-general-electric-vr-ii-3.webp)
+![The underside of a VR II in an open headshell, its cantilever and stylus running between the pole pieces](../../assets/photos/fade-ge-vr-ii-stylus.webp)
 
-*Ready for duty: the tan VR II body in its open silver headshell, four wires attached, gold cantilever and stylus in plain view. Photo: lencoheaven.net.*
+*The underside of a VR II in its headshell, the cantilever centred between the pole pieces. Photo: lencoheaven.net.*
 
 The second suspect is the stylus assembly itself. It is user-replaceable on a T-bar holder, and the through-body shaft diameter is shared by the RPX, VR II and stereo VR22. That sounds convenient until one learns that the T-bar rail widths differ. One used VR II turned out to have the wrong T-bar fitted, which kept correct VR II styli out altogether. Original GE styli are scarce. Aftermarket ones vary: damper blocks harden or fall off, tips can be misaligned, and some parts are too wide for the channel. One contributor to the owners' forums believes GE's own blocks were neoprene, not rubber, and replacements certainly differ widely in damping. Even a good one needs its cantilever centred between the pole pieces.
 

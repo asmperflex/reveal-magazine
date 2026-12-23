@@ -9,24 +9,26 @@ next: "price"
 tier: "high"
 category: "loudspeakers"
 product: "JBL Paragon"
-dek: "At $1,830 on introduction it was the most expensive domestic loudspeaker in the world."
-summary: "It will not toe in. It will not stand its left channel a little further from its right."
+dek: "One cabinet, two channels and a curved wall between them. The owner does the adjusting."
+summary: "JBL’s Paragon put two horn systems and a curved reflector into one piece of furniture in 1957. It will not toe in or move apart, and its owners have been rearranging their rooms around it ever since."
 date: "2026-09-20"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,830 / introduction"
+price: "$1,830 / US, 1957"
 priceUsd: 1830
-type: "Floorstanding Speaker"
+type: "One-piece stereo horn loudspeaker"
+specs: [["System", "Two three-way horn systems"], ["Sensitivity", "95 dB"], ["Crossovers", "500 Hz and 7 kHz"], ["Impedance", "8 Ω"], ["Size", "2,630 × 900 × 610–740 mm"], ["Weight", "266–316 kg"]]
+specSource: "Figures from JBL and Audio-Database. For official information, consult JBL."
 pros: ["One piece that fills a room in stereo", "Rich, full-bodied sound"]
 cons: ["The best seat is fixed", "Less sensitive than a Klipschorn"]
 pull: "Because the midrange and treble units cannot be re-aimed, the seat is critical, and anything standing in front does harm."
-sources: [{"label": "support.jbl.com: stereo surround speakers", "url": "https://support.jbl.com/id/en/speakers/stereo-surround-speakers/speakers-floorstanding/PARAGON+D44000WXA-.html"}, {"label": "Hi-Fi News: jbl 4349 loudspeaker horn heritage", "url": "https://www.hifinews.com/content/jbl-4349-loudspeaker-horn-heritage?qt-related_posts=2#qt-related_posts"}, {"label": "AudioKarma: did you know the jbl paragon comes in three sections", "url": "https://audiokarma.org/forums/threads/did-you-know-the-jbl-paragon-comes-in-three-sections.981/#post-8365"}, {"label": "Audiogon: best jbl s you have heard", "url": "https://forum.audiogon.com/discussions/best-jbl-s-you-have-heard/by_member?username=lg1"}, {"label": "Audiogon", "url": "https://www.audiogon.com/systems/8786?by_user=zerius"}, {"label": "Steve Hoffman Music Forums: anybody here listened to the jbl paragon", "url": "https://forums.stevehoffman.tv/threads/anybody-here-listened-to-the-jbl-paragon.39489/#navigation"}, {"label": "wikidata.org", "url": "https://www.wikidata.org/wiki/Q15719223"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/jbl/paragon-d44000/"}]
-image: {"src": "../../assets/photos/fade-jbl-paragon-1.webp", "alt": "The curved centre panel holds court, flanked by open compartments and horn mouths, on tapered wooden legs that seem rather slight for the job.", "fit": "cover", "tone": "graphite", "credit": "insheepsclothinghifi.com"}
-thumb: {"src": "../../assets/photos/fade-jbl-paragon-1.webp", "alt": "The curved centre panel holds court, flanked by open compartments and horn mouths, on tapered wooden legs that seem rather slight for the job.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "JBL: Paragon D44000WXA", "url": "https://support.jbl.com/id/en/speakers/stereo-surround-speakers/speakers-floorstanding/PARAGON+D44000WXA-.html"}, {"label": "Hi-Fi News: JBL 4349 and its horn heritage", "url": "https://www.hifinews.com/content/jbl-4349-loudspeaker-horn-heritage?qt-related_posts=2#qt-related_posts"}, {"label": "AudioKarma: the Paragon comes in three sections", "url": "https://audiokarma.org/forums/threads/did-you-know-the-jbl-paragon-comes-in-three-sections.981/#post-8365"}, {"label": "Audiogon: the best JBLs heard", "url": "https://forum.audiogon.com/discussions/best-jbl-s-you-have-heard"}, {"label": "Steve Hoffman Music Forums: listening to the JBL Paragon", "url": "https://forums.stevehoffman.tv/threads/anybody-here-listened-to-the-jbl-paragon.39489/#navigation"}, {"label": "Wikidata: JBL Paragon", "url": "https://www.wikidata.org/wiki/Q15719223"}, {"label": "Vintage Technology Archive: Paragon D44000", "url": "https://vintagetechnologyarchive.com/audio/jbl/paragon-d44000/"}, {"label": "Audio Heritage: the JBL Paragon", "url": "https://audioheritage.org/html/profiles/jbl/paragon.htm"}, {"label": "Audio-Database (Japan): Paragon specifications", "url": "https://audio-database.com/JBL/speaker/paragon.html"}]
+image: {"src": "../../assets/photos/fade-jbl-paragon-records.webp", "alt": "A JBL Paragon in dark wood with its curved centre panel, on tapered legs, in a listening room", "fit": "cover", "tone": "graphite", "credit": "insheepsclothinghifi.com"}
+thumb: {"src": "../../assets/photos/fade-jbl-paragon-records.webp", "alt": "A JBL Paragon in dark wood with its curved centre panel, on tapered legs, in a listening room", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
-It will not toe in. It will not stand its left channel a little further from its right. It will not let you nudge a tweeter, tilt a midrange horn, or try the whole arrangement six inches wider to see what happens. It will not make way for a coffee table. These are the ordinary courtesies of a stereo pair, and the JBL Paragon declines every one of them. It is a single cabinet in which two loudspeakers have been joined on either side of a broad, semi-circular reflector, so the angles, the spacing and the relation of one side to the other were all settled in the factory, by people who are not available to discuss the matter.
+It will not toe in. It will not stand its left channel a little further from its right. It will not let you nudge a tweeter, tilt a midrange horn, or try the whole arrangement six inches wider to see what happens. It will not make way for a coffee table. It cost $1,830 when it was new, and it suits a listener with a long free wall and nobody to consult about it. These are the ordinary courtesies of a stereo pair, and the JBL Paragon declines every one of them. It is a single cabinet in which two loudspeakers have been joined on either side of a broad, semi-circular reflector, so the angles, the spacing and the relation of one side to the other were all settled in the factory, by people who are not available to discuss the matter.
 
 The adjusting is therefore left to you. You move the chair. You move the table, the lamp and, in due course, the other furniture. You find out where the Paragon would like you to sit, and you sit there. The arrangement will be familiar to anyone who has lived with a large and elderly relative.
 
@@ -34,11 +36,11 @@ The adjusting is therefore left to you. You move the chair. You move the table, 
 
 JBL launched the Paragon in 1957 as an integrated stereo reproducer. The phrase is dry and exactly right. Inside are two complete three-way, horn-loaded systems, left and right. Each has a 15-inch woofer, a 4-inch compression driver for the midrange and a 1.75-inch compression driver for the top, with the handovers at 500 Hz and 7 kHz. Six drivers, then, and one piece of furniture.
 
-Early stereo posed a domestic problem. Two loudspeakers meant two large boxes and a narrow patch of carpet from which both made sense. The Paragon's answer was the curved panel, which takes sound from the horns and spreads it into the room, with the intention of widening the area in which a listener hears two channels and not merely the nearer one. It is a mechanical solution, a matter of geometry. Nothing about it can be switched off.
+The reflector principle came from Richard Ranger, and the industrial designer Arnold Wolf gave the cabinet its shape. Early stereo posed a domestic problem. Two loudspeakers meant two large boxes and a narrow patch of carpet from which both made sense. The Paragon's answer was the curved panel, which takes sound from the horns and spreads it into the room, with the intention of widening the area in which a listener hears two channels and not merely the nearer one. It is a mechanical solution, a matter of geometry. Nothing about it can be switched off.
 
 The idea seems to have begun life as something else. As the story is told, with JBL's own engineers as its source, this was to be the centre channel of a three-speaker system, standing between a pair of main loudspeakers along the lines of the Hartsfield. Cost put an end to that. What had been meant to fill the middle was left to do the whole job.
 
-It did not come cheaply even so. At $1,830 on introduction it was the most expensive domestic loudspeaker in the world. An official listing also gives $999.95 per system, a figure that sits awkwardly beside the first and which we shall leave sitting there.
+It did not come cheaply even so. At its introductory price it was the most expensive domestic loudspeaker in the world. An official listing also gives $999.95 per system, a figure that sits awkwardly beside the first and which we shall leave sitting there.
 
 The cabinet was intended to be furniture of a high order, and it has the dimensions of furniture that expects its own wall. It is 2.63 metres wide and 900 mm tall. Depth is given as 610 mm for examples of the 1960s and 740 mm from the 1970s, with weight rising from 266 kg to a little over 316 kg. One professional review puts it at 2.7 metres and 390 kg. One owner, working in the older money, gives 8 feet 8 inches across. Nobody has suggested that it is small.
 
@@ -54,11 +56,11 @@ Both follow from the construction. A reflector that spreads sound over a wide ar
 
 As for the bass, a horn loads its driver well only down to a limit set by its length and the size of its mouth. Fit one into a cabinet that must still pass for a sideboard and the length is what gives way. One recollection has the output falling away rapidly from about 35 Hz. JBL's specifications offer no frequency response to set against it, so a buyer with a fondness for organ music should treat that figure as a memory and take a recording along. Above the roll-off, a horn-loaded 15-inch cone need not travel far to make itself heard, which favours the pluck of a double bass over the rumble beneath it. Further down, the organ pedals are largely on their own.
 
-The sensitivity is high, officially 95 dB for one watt at one metre, with another source saying 96. The interesting figures are the ones by band, which an owner quotes from the operations manual: 95 dB from 100 to 500 Hz, 118 dB for the midrange and 110 dB for the high frequencies, each at one watt. On those numbers the midrange is some 23 dB more sensitive than the bass. It has to be held firmly back if the two are to meet on level terms, and anyone meddling with the crossover is handling a good deal of spare output. The drivers usually identified as original are the LE15A woofer, the 375 compression driver and the 075 ring radiator, joined by LX5 and N7000 crossovers.
+The sensitivity is high, officially 95 dB for one watt at one metre, with another source saying 96. The interesting figures are the ones by band, which an owner quotes from the operations manual: 95 dB from 100 to 500 Hz, 118 dB for the midrange and 110 dB for the high frequencies, each at one watt. On those numbers the midrange is some 23 dB more sensitive than the bass. It has to be held firmly back if the two are to meet on level terms, and anyone meddling with the crossover is handling a good deal of spare output. The first cabinets used the 150-4C woofer, and the LE15A took its place in the early 1960s. The 375 compression driver and the 075 ring radiator completed the set, joined by LX5 and N7000 crossovers.
 
-![Reddish-brown timber under a glossy top, dark grille openings below, and a valve amplifier and turntable waiting respectfully to one side.](../../assets/photos/fade-jbl-paragon-2.webp)
+![A reddish-brown Paragon with a valve amplifier and a turntable beside it](../../assets/photos/fade-jbl-paragon-turntable.webp)
 
-*Reddish-brown timber under a glossy top, dark grille openings below, and a valve amplifier and turntable waiting respectfully to one side. Photo: korfaudio.com.*
+*A Paragon with its amplifier and turntable set to one side. Photo: korfaudio.com.*
 
 The 075 has not made friends everywhere. One critic holds that it is better suited to use as a siren than as a tweeter. So sensitive a device can turn cymbals hard and insistent if its level is set too high, which may be what he had in mind. Some owners have replaced it with the 076 or 077. One runs a modified crossover. These are reasonable things to do on a Saturday, though each takes the instrument a step away from what left the works.
 
@@ -82,13 +84,13 @@ People make these arrangements with surprising good cheer. One owner gave up a c
 
 ## One Craftsman Retires
 
-![A matte black variation on the theme: curved front panels, an oval gold-framed opening at left, a gold-coloured horn flare at right and dark metal feet.](../../assets/photos/fade-jbl-paragon-3.webp)
+![A black Paragon, with an oval gold-framed opening and a gold-coloured horn](../../assets/photos/fade-jbl-paragon-horn.webp)
 
-*A matte black variation on the theme: curved front panels, an oval gold-framed opening at left, a gold-coloured horn flare at right and dark metal feet. Photo: vintagetechnologyarchive.com.*
+*A black example, showing the horn aimed across the curved panel. Photo: vintagetechnologyarchive.com.*
 
 For an object so set in its ways, the Paragon did change. The cabinet was plywood at first and particleboard after 1964. In the later D44000WXA versions the alnico-magnet LE15A woofer gave way to the ferrite LE15H, and the 375 compression driver to the 376. The broad plan stayed: horns, three ways, two sides and the great curve between them.
 
-About 1,000 were built. Production ran from 1957 to 1983, longer than that of any other JBL loudspeaker. The end, according to an account that goes back to the company's chief development engineer, came when the sole craftsman retired and JBL concluded that devising a new way to manufacture it would not pay. It is a very quiet way for a flagship to go. By that account no rival sank it and no successor pushed it aside. A man went home.
+About 1,000 are thought to have been built, although JBL kept no exact record. Production ran from 1957 to 1983, longer than that of any other JBL loudspeaker. The end, according to an account that goes back to the company's chief development engineer, came when the sole craftsman retired and JBL concluded that devising a new way to manufacture it would not pay. It is a very quiet way for a flagship to go. By that account no rival sank it and no successor pushed it aside. A man went home.
 
 Clones and replicas are now common. A buyer should look hard at what is inside, since enthusiasts hold that non-standard drivers disqualify a cabinet from being a real Paragon, and the price ought to reflect it. One sceptic has also doubted whether a particular clone's bass horns performed as they should. Copying the outline is one task, and copying the horn behind it is another.
 

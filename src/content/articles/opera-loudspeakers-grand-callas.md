@@ -1,6 +1,6 @@
 ---
 title: "Measured Against the Tebaldi"
-seoTitle: "Opera Loudspeakers Grand Callas review: owners' reports"
+seoTitle: "Opera Loudspeakers Grand Callas review: owners' reports and price"
 brand: "opera-loudspeakers"
 kind: "review"
 layout: "ledger"
@@ -14,13 +14,14 @@ summary: "The most awkward rival the Opera Grand Callas faces is another Opera. 
 date: "2026-10-21"
 updated: "2026-12-23"
 readMinutes: 9
+price: "CHF 12,498 / pair, Switzerland"
 type: "Floorstanding Speaker"
 pros: ["Praised balance, smoothness and imaging", "Warm partnership with the Unico 150"]
 cons: ["Cannot be tri-amplified", "A dearer capacitor in the crossover may be the worse one"]
 pull: "Woofers and midrange are divided at 200 Hz, then treated as a single system under the control of a low-pass filter."
-sources: [{"label": "operaloudspeakers.com: grand callas edizione speciale", "url": "https://www.operaloudspeakers.com/en/prodotti/grand-callas-edizione-speciale/"}, {"label": "operaloudspeakers.com: grand callas edizione speciale", "url": "https://www.operaloudspeakers.com/prodotti/grand-callas-edizione-speciale/"}, {"label": "Audiogon: opera loudspeakers grand callas full range", "url": "https://www.audiogon.com/listings/lisa5d1f-opera-loudspeakers-grand-callas-full-range"}, {"label": "Audiogon: erik squires", "url": "https://forum.audiogon.com/users/erik_squires/posts?page=789#masthead"}, {"label": "Head-Fi: opera callas diva loudspeakers", "url": "https://www.head-fi.org/threads/opera-callas-diva-loudspeakers.863762/"}, {"label": "Audiogon: full range opera loudspeakers grand callas mk 1 cherry finish new in factory", "url": "https://www.audiogon.com/listings/full-range-opera-loudspeakers-grand-callas-mk-1-cherry-finish-new-in-factory-sealed-boxes-2016-11-15-speakers-85338-goodyear-az"}, {"label": "pl.horn.eu: OPERA LOUDSPEAKERS", "url": "https://pl.horn.eu/uk/PL/BRANDS/OPERA_LOUDSPEAKERS/CALLAS_LINE/CALLAS?s1=1"}, {"label": "stereolife.pl: opera grand callas", "url": "https://www.stereolife.pl/archiwum/testy/kolumny-i-glosniki/2492-opera-grand-callas"}]
-image: {"src": "../../assets/photos/fade-opera-loudspeakers-grand-callas-1.webp", "alt": "A pair of Grand Callas with wood veneer fronts and black side panels, the left cabinet showing its tweeter, midrange and two woofers", "fit": "cover", "tone": "graphite", "credit": "hifiguru.com.au"}
-thumb: {"src": "../../assets/photos/fade-opera-loudspeakers-grand-callas-1.webp", "alt": "A pair of Grand Callas with wood veneer fronts and black side panels, the left cabinet showing its tweeter, midrange and two woofers", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Opera: Grand Callas Edizione Speciale", "url": "https://www.operaloudspeakers.com/en/prodotti/grand-callas-edizione-speciale/"}, {"label": "TechRadar: Grand Callas review, 2009", "url": "https://www.techradar.com/reviews/audio-visual/hi-fi-and-audio/hi-fi-and-av-speakers/opera-grand-callas-499282/review"}, {"label": "StereoLife (Poland): Grand Callas test", "url": "https://www.stereolife.pl/archiwum/testy/kolumny-i-glosniki/2492-opera-grand-callas"}, {"label": "Horn (Switzerland): Grand Callas, price and specifications", "url": "https://ch.horn.eu/en/CH/BRANDS/OPERA_LOUDSPEAKERS/CALLAS_LINE/GRAND_CALLAS?s1=1"}, {"label": "Audiogon: Grand Callas listing", "url": "https://www.audiogon.com/listings/lisa5d1f-opera-loudspeakers-grand-callas-full-range"}, {"label": "Audiogon: Grand Callas Mk1, 2016 listing", "url": "https://www.audiogon.com/listings/full-range-opera-loudspeakers-grand-callas-mk-1-cherry-finish-new-in-factory-sealed-boxes-2016-11-15-speakers-85338-goodyear-az"}, {"label": "Head-Fi: Opera Callas Diva", "url": "https://www.head-fi.org/threads/opera-callas-diva-loudspeakers.863762/"}]
+image: {"src": "../../assets/photos/cut-opera-loudspeakers-grand-callas-pair.webp", "alt": "A pair of Grand Callas with curved mahogany-coloured sides, one with its grille on and one showing tweeter, midrange and two woofers", "fit": "contain", "tone": "studio", "credit": "hifiguru.com.au"}
+thumb: {"src": "../../assets/photos/cut-opera-loudspeakers-grand-callas-pair.webp", "alt": "A pair of Grand Callas with curved mahogany-coloured sides, one with its grille on and one showing tweeter, midrange and two woofers", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -30,11 +31,11 @@ The name has been attached to more than one loudspeaker. An early Mk1 appeared i
 
 ## A Name Kept, a Speaker Replaced
 
-The Mk1 reads today like the work of a different school. Bass came from three 5-inch SEAS Excel woofers in a sealed cabinet, and with them worked a 5-inch magnesium-cone midrange with neodymium magnets and a copper phase plug. Two 1-inch Sonotex dome tweeters faced the listener; three more faced the wall. The crossover points fell at 360 and 1500 Hz. The whole stood 106 cm high, 27 cm wide and 40 cm deep, and weighed 50 kg. A classified listing for one quotes a TechRadar review that praised its tonal balance, smoothness and imaging.
+The Mk1 reads today like the work of a different school. Bass came from three 5-inch SEAS Excel woofers in a sealed cabinet, and with them worked a 5-inch magnesium-cone midrange with neodymium magnets and a copper phase plug. Two 1-inch Sonotex dome tweeters faced the listener; three more faced the wall. The crossover points fell at 360 and 1500 Hz. The whole stood 106 cm high, 27 cm wide and 40 cm deep, and weighed 50 kg. It cost £6,500 a pair in Britain in February 2009, when TechRadar praised its even-handed, open sound and wished for more dynamic grip and drama.
 
 Very little of that parts list survives. The sealed enclosure has given way to a rear-ported reflex design, and the three small woofers to two 8-inch ScanSpeak units built to Opera's specification, with aluminium cones, rubber surrounds, symmetrised magnet assemblies and stabilising rings. The midrange has grown to 7 inches and exchanged magnesium for heat-treated polypropylene, with a symmetrised magnetic circuit and a black ABS phase plug. The handover to the tweeter has moved up to roughly 2000 Hz, the lower crossover down to roughly 200 Hz.
 
-The object has grown too. Officially it measures 130 x 31 x 55 cm and weighs 75 kg apiece, so anyone with stairs to negotiate should plan the delivery before choosing the veneer. One Finnish dealer page describes a shorter speaker of 39 kg and differs on sensitivity and upper crossover point as well; a buyer who meets those numbers should ask the seller which version is actually on offer.
+The object has grown too, and so has the bill: a Swiss dealer lists it at CHF 6,249 each, sold in pairs. Officially it measures 130 x 31 x 55 cm and weighs 75 kg apiece, so anyone with stairs to negotiate should plan the delivery before choosing the veneer. One Finnish dealer page describes a shorter speaker of 39 kg and differs on sensitivity and upper crossover point as well; a buyer who meets those numbers should ask the seller which version is actually on offer.
 
 The logic of the change is legible. Two 8-inch cones offer more radiating area than three 5-inch ones, and they have 80 of the cabinet's 92 litres in which to work. The ports extend what that volume can do, and the official response runs from 32 Hz to 25 kHz at the -3 dB points. That is deep enough to take in the bottom string of a double bass, though not the lowest pedal notes of a large organ.
 
@@ -50,9 +51,9 @@ The current arrangement uses two 1-inch rear tweeters in what Opera calls a natu
 
 A smaller loudspeaker asked to match a larger one would ordinarily be given more bass, or more cone. Opera has attended to both, but it has also enlisted the room. Part of the sense of size is to come from the surface behind the speaker, which every owner already possesses. It follows that the surface matters. Bare plaster will send back most of what it receives; a heavy curtain will swallow much of it; a crowded bookcase will scatter it. The same pair of speakers could therefore sound brighter in one house than in the next, and the furnishings deserve as much thought as the cables.
 
-![The Grand Callas with walnut veneer sides and black front baffle, standing on spikes](../../assets/photos/fade-opera-loudspeakers-grand-callas-2.webp)
+![The Grand Callas with walnut veneer sides and a black sculpted front](../../assets/photos/cut-opera-loudspeakers-grand-callas-walnut.webp)
 
-*The Grand Callas with walnut veneer sides and black front baffle, standing on spikes. Photo: listenroom.com.*
+*In walnut, with the sculpted black front. Photo: listenroom.com.*
 
 The Polish journal StereoLife, which tested the speaker, found that its stereo image held steady as the listener moved about the room, or even stood in a corner, and likened the behaviour to that of good electrostatics. The comparison is suggestive. Many electrostatic panels also radiate to the rear, and their owners know how much depends on what happens behind them. The Grand Callas remains a box with moving-coil drivers, sending only its upper range rearward, so the resemblance should not be pressed too far. Still, anyone who dislikes holding his head in one spot has reason to take note.
 
@@ -80,9 +81,9 @@ The advice offered there is sound: measure the impedance of the whole loudspeake
 
 The dealer's case rests partly on convenience, and here convenience has been engineered in some detail. Near the input terminals is a switch for low-frequency adjustment, set independently on each speaker. The reflex ports can also be closed. Between them these provide four configurations, and because left and right need not match, a speaker crowded by a corner can be treated differently from its partner standing in open space. Few living rooms are symmetrical, and fewer households will rearrange one to make it so.
 
-![A later version of the Grand Callas, with matte black front baffle, red figured wood side panels and dome-shaped top](../../assets/photos/fade-opera-loudspeakers-grand-callas-3.webp)
+![Two Grand Callas with red veneer sides, one at an angle and one from the front](../../assets/photos/cut-opera-loudspeakers-grand-callas-red.webp)
 
-*A later version of the Grand Callas, with matte black front baffle, red figured wood side panels and dome-shaped top. Photo: hifidiprinzio.it.*
+*In red, with the curve of the cabinet visible from above. Photo: hifidiprinzio.it.*
 
 The official recommendation is to leave at least 20 cm behind the cabinet, against the 50 cm suggested for the Mk1. That should be read as a minimum. With ports and two tweeters all facing backwards, the owner would be wise to try greater distances where the room permits, listening first for bass notes that stay equal in weight as a line descends, and then for the point at which the rear treble enlarges the stage without smearing the positions of the players on it.
 

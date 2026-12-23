@@ -10,19 +10,21 @@ tier: "high"
 category: "digital"
 product: "Berkeley Audio Design Alpha DAC Reference Series 3"
 dek: "A converter that leaves out USB on principle and stands by the decision."
-summary: "This is an incomplete product. A buyer in 2019, arriving with $22,000 and the ordinary expectations of that year, might have supposed that a flagship digital-to-analogue converter would accept a USB cable from the computer or server that by then held much of a collector's music."
+summary: "Berkeley's flagship converter has no USB socket, no network port and no native DSD, and its maker means it. What the omissions buy, what they cost in extra boxes, and how listeners describe the sound."
 date: "2026-09-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$22,000"
+price: "$22,000 / US, at launch in 2019"
 priceUsd: 22000
+specs: [["Inputs", "AES/EBU, two BNC S/PDIF, TosLink"], ["Rates", "32 to 192 kHz, to 24 bits"], ["Distortion", "below −120 dBFS at recommended level"], ["Output", "6.15 V balanced, 3.25 V single-ended"], ["Dimensions", "3.5 × 17.5 × 12.5 in"], ["Weight", "30 lb"]]
+specSource: "Figures from Berkeley Audio Design. For official information, consult the maker."
 type: "Reference DAC"
-pros: ["Honest and uncoloured", "No brightness, to one careful listener"]
-cons: ["No USB or network input", "Cool with lean loudspeakers"]
+pros: ["Praised for transparency and pinpoint images", "Can drive a power amplifier directly"]
+cons: ["No USB, network or native DSD input", "Can sound cool with lean loudspeakers"]
 pull: "A doctrine is cheap to admire and dearer to live under."
-sources: [{"label": "berkeleyaudiodesign.com", "url": "https://www.berkeleyaudiodesign.com/news-1"}, {"label": "berkeleyaudiodesign.com: alpha dac reference series 3p", "url": "https://www.berkeleyaudiodesign.com/alpha-dac-reference-series-3p"}, {"label": "berkeleyaudiodesign.com", "url": "https://www.berkeleyaudiodesign.com/company"}, {"label": "The Absolute Sound: berkeley audio design alpha dac series 3p digital to analog converter", "url": "https://www.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-series-3p-digital-to-analog-converter/"}, {"label": "The Absolute Sound", "url": "https://test.theabsolutesound.com/tag/berkeley/"}, {"label": "The Absolute Sound: berkeley audio design alpha dac reference series 3p and alpha usb reference", "url": "https://test.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-reference-series-3p-and-alpha-usb-reference-series-noise-isolation-device/"}, {"label": "Audiogon: berkeley audio design alpha dac reference series 3 da converters", "url": "https://www.audiogon.com/listings/lisb1e06-berkeley-audio-design-alpha-dac-reference-series-3-da-converters"}, {"label": "What's Best Forum: berkeley alpha dac reference 3", "url": "https://www.whatsbestforum.com/threads/berkeley-alpha-dac-reference-3.27309/#post-553866"}, {"label": "Naim Audio Community: source first nd555 vs the world and my search for the ultimate digital front end", "url": "https://community.naimaudio.com/t/source-first-nd555-vs-the-world-and-my-search-for-the-ultimate-digital-front-end/43921/121"}, {"label": "Audiogon: dac upgrade 13", "url": "https://forum.audiogon.com/discussions/dac-upgrade-13?sort_order=desc"}, {"label": "economik.com: alpha dac reference series 3", "url": "https://www.economik.com/collections/berkeley-audio-design/products/alpha-dac-reference-series-3"}, {"label": "iavlife.com", "url": "https://iavlife.com/93726.html#respond"}]
-image: {"src": "../../assets/photos/fade-berkeley-audio-design-alpha-dac-reference-series-3-2.webp", "alt": "Silver rails, black lid, orange numerals reading 192: a later version of the Reference Series 3, shown from the front", "fit": "cover", "tone": "graphite", "credit": "Berkeley Audio Design"}
-thumb: {"src": "../../assets/photos/fade-berkeley-audio-design-alpha-dac-reference-series-3-2.webp", "alt": "Silver rails, black lid, orange numerals reading 192: a later version of the Reference Series 3, shown from the front", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Berkeley Audio Design: news", "url": "https://www.berkeleyaudiodesign.com/news-1"}, {"label": "Berkeley Audio Design: Alpha DAC Reference Series 3P", "url": "https://www.berkeleyaudiodesign.com/alpha-dac-reference-series-3p"}, {"label": "Berkeley Audio Design: the company", "url": "https://www.berkeleyaudiodesign.com/company"}, {"label": "The Absolute Sound: Alpha DAC Series 3P", "url": "https://www.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-series-3p-digital-to-analog-converter/"}, {"label": "The Absolute Sound: Reference Series 3P and Alpha USB Reference", "url": "https://test.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-reference-series-3p-and-alpha-usb-reference-series-noise-isolation-device/"}, {"label": "Audiogon: Reference Series 3 listing", "url": "https://www.audiogon.com/listings/lisb1e06-berkeley-audio-design-alpha-dac-reference-series-3-da-converters"}, {"label": "What's Best Forum: Berkeley Alpha DAC Reference 3", "url": "https://www.whatsbestforum.com/threads/berkeley-alpha-dac-reference-3.27309/"}, {"label": "Naim Audio Community: a search for a digital front end", "url": "https://community.naimaudio.com/t/source-first-nd555-vs-the-world-and-my-search-for-the-ultimate-digital-front-end/43921/121"}, {"label": "Audiogon: DAC upgrade", "url": "https://forum.audiogon.com/discussions/dac-upgrade-13"}, {"label": "Economik (Canada): Reference Series 3", "url": "https://www.economik.com/collections/berkeley-audio-design/products/alpha-dac-reference-series-3"}, {"label": "iavlife (China): Berkeley review", "url": "https://iavlife.com/93726.html"}]
+image: {"src": "../../assets/photos/cut-berkeley-reference-3-angle.webp", "alt": "The Alpha DAC Reference from the front corner: a black lid engraved with an alpha, silver edges and an orange display reading 192", "fit": "contain", "tone": "studio", "credit": "Berkeley Audio Design"}
+thumb: {"src": "../../assets/photos/cut-berkeley-reference-3-angle.webp", "alt": "The Alpha DAC Reference from the front corner: a black lid engraved with an alpha, silver edges and an orange display reading 192", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -50,9 +52,9 @@ What remains is arranged with the same suspicion. The conversion itself is multi
 
 The clock sits a fraction of an inch from the converter, on the same board, joined to it by a transmission line of controlled impedance. A timing signal with so little distance to cover has little opportunity to be disturbed on the way. Critical areas of the circuit use a ceramic board material, and the enclosure is machined from solid billet 6061-T6 aluminium, intended to isolate the circuits electrically, mechanically and thermally. The linear power supply is divided too, with two large EI transformers serving the digital and analogue sections, so that the arithmetic and the music each have their own.
 
-![The back of a later version of the Series 3: XLR and RCA outputs, AES, twin BNC and TosLink inputs, and no USB socket in sight](../../assets/photos/fade-berkeley-audio-design-alpha-dac-reference-series-3-3.webp)
+![The rear of the Series 3: RCA and XLR outputs, TosLink, two BNC and one AES input, and no USB socket](../../assets/photos/cut-berkeley-reference-3-rear.webp)
 
-*The back of a later version of the Series 3: XLR and RCA outputs, AES, twin BNC and TosLink inputs, and no USB socket in sight. Photo: Berkeley Audio Design.*
+*The back of the converter: analogue outputs at the left, four digital inputs, and no USB socket in sight. Photo: Berkeley Audio Design.*
 
 The published figures are sober. At sampling rates of 88.2kHz and above, response is quoted within ±0.1dB from below 0.1Hz to 35kHz; at 176.4 and 192kHz it is 3dB down at 59kHz. Distortion at the recommended output levels is given as no higher than -120dBFS, and total harmonic distortion plus noise at maximum level as below -110dBFS. Clock accuracy is listed at ±100 parts per million at standard rates, which describes how close the frequency is to nominal and should not be mistaken for a phase-noise measurement. Phase noise, on which so much of the argument rests, is described only as ultra-low. A buyer persuaded by the theory should ask Berkeley for the number.
 
@@ -68,9 +70,9 @@ Discussion of these matters on the forums is brisk. Some have called the company
 
 And yet the arrangement is used, and in serious company. A system that took Best of Show honours in 2019 ran an Aurender W20SE server, an Alpha USB and the Reference Series 3, which is the Berkeley doctrine carried out in full. A dealer demonstrating Wilson's Chronosonic XVX loudspeakers placed a Berkeley upstream of D'Agostino amplification. Neither occasion proves what a particular listener will prefer. Both show that people with a public to satisfy have been prepared to accept the terms.
 
-![Berkeley's alpha-marked remote, black with a silver rim and round white buttons, resting against a white-finished unit with a black front panel](../../assets/photos/fade-berkeley-audio-design-alpha-dac-reference-series-3-4.webp)
+![Berkeley's remote control, black with a silver rim and round white buttons, leaning on a converter](../../assets/photos/fade-berkeley-remote.webp)
 
-*Berkeley's alpha-marked remote, black with a silver rim and round white buttons, resting against a white-finished unit with a black front panel. Photo: Berkeley Audio Design.*
+*The remote control, which also sets volume and balance. Photo: Berkeley Audio Design.*
 
 Harder to defend is the calendar. Forum members have complained of the rapid procession of "Reference" versions and questioned the claims that accompanied them, and the prices have done nothing to calm the mood. The Series 3 appeared around 2019 at $22,000; later reviews list it at $25,000 and at $28,000, and one Canadian retailer lists it at $50,000 in Canadian dollars. In 2025 came the "P", for Perfected, at $34,000, with a factory upgrade from the Series 3 at $7,000. The upgrade path is a decent thing to offer. It also obliges an owner to ask how perfected the object he already bought had been.
 
@@ -82,9 +84,9 @@ Against these stands a listener who auditioned the later 3P beside the Wadax Stu
 
 These accounts can be reconciled without calling anyone deaf. A converter aimed openly at the microphone feed invites judgement on how much upper-harmonic information it leaves standing: the rasp of rosin on a string, the shimmer that outlasts a struck cymbal, the thinning halo around a piano chord as the dampers fall. With a lean loudspeaker or in a hard room, that candour may be heard as coolness. With more body downstream, the same information may simply sound like more of the instrument. The dealer and the Wadax auditioner were also making different comparisons, the latter with a later version, so their remarks are not strictly answers to one another. The prudent course is to hear it with one's own amplifier and loudspeakers, using recordings whose faults one already knows.
 
-![A later version of the Series 3, its orange display reading 384 above the front-panel button row](../../assets/photos/fade-berkeley-audio-design-alpha-dac-reference-series-3-1.webp)
+![The front of the Reference Series 3, named at the lower left, its display reading 384](../../assets/photos/cut-berkeley-reference-3-front.webp)
 
-*A later version of the Series 3, its orange display reading 384 above the front-panel button row. Photo: Berkeley Audio Design.*
+*The front of the Series 3, its display reading the 384 kHz that MQA rendering allows. Photo: Berkeley Audio Design.*
 
 The Series 3 does allow one subtraction in the owner's favour. Its variable output can drive a power amplifier directly, with volume and balance set digitally in 0.1dB steps over a 60dB range and left-to-right gain trimmed in 0.05dB steps. The balanced output reaches 6.15 volts, although Berkeley recommends 3.1 volts or lower; the unbalanced output reaches 3.25 volts, with 2 volts or lower advised. An owner with only digital sources may therefore dispense with a preamplifier and one pair of interconnects, provided the gain of the power amplifier and the sensitivity of the loudspeakers let him work at sensible settings. It is a pleasing irony that a machine which compels some owners to add a box allows others to remove one.
 

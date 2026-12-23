@@ -10,25 +10,25 @@ tier: "high"
 category: "rooms"
 product: "Black Diamond Racing Racing Cone"
 dek: "A carbon-fibre cone that can carry a building's worth of weight, and split a room of listeners."
-summary: "Each Black Diamond Racing Cone is rated to a crush point of 10,000 pounds. Slide three beneath an ordinary amplifier, there to hold up a chassis, a transformer or two, a clutch of valves or heatsinks and whatever optimism came with the purchase, and on paper they could bear fifteen short tons before surrendering."
+summary: "A small black cone rated to carry 10,000 pounds and sold for about $60 a set. Owners cannot agree on what it is made of, how warm it sounds, or whether it does anything at all."
 date: "2026-10-17"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $60 / set"
+price: "about $60 / set of three, US, figure quoted by users"
 priceUsd: 60
 type: "Isolation Cones"
-pros: ["Inexpensive to try", "Direction and position both make a difference"]
-cons: ["Listeners disagree about its character", "Can muddy a system that is already warm"]
+pros: ["Cheap to try and easy to take away again", "Rounded tip spares the shelf; 1/4\"-20 thread screws into speakers and amplifiers", "Firmer bass and sharper focus reported under several valve preamplifiers"]
+cons: ["Listeners disagree about its character, and some hear nothing", "Said to muddy a system that is already warm", "Its own resonance can become audible on a poor rack"]
 pull: "One owner reported that placement and direction both made a noticeable difference, and preferred points down."
-sources: [{"label": "AudioKarma: dumb black diamond racing question", "url": "https://audiokarma.org/forums/threads/dumb-black-diamond-racing-question.290346/"}, {"label": "Audiogon: bdr cones pucks with bat tube amp", "url": "https://forum.audiogon.com/discussions/bdr-cones-pucks-with-bat-tube-amp/by_member?username=photon46"}, {"label": "Audiogon: black diamond racing cones mk 3b and 4", "url": "https://www.audiogon.com/listings/black-diamond-racing-cones-mk-3b-and-4"}, {"label": "What's Best Forum: a primer on isolating audio components from vibration", "url": "https://www.whatsbestforum.com/threads/a-primer-on-isolating-audio-components-from-vibration.42102/page-6#post-1120650"}, {"label": "hificlub.co.kr: shop products", "url": "https://www.hificlub.co.kr/shop-products?bmode=view&idx=170471959"}, {"label": "hifi4all.dk: forum posts.asp", "url": "https://www.hifi4all.dk/forum/forum_posts.asp?TID=68626&PN=20&TPN=2"}]
-image: {"src": "../../assets/photos/fade-black-diamond-racing-racing-cone-1.webp", "alt": "From the wider Black Diamond Racing range, not the Racing Cone", "fit": "cover", "tone": "graphite", "credit": "jackvandijk.nl"}
-thumb: {"src": "../../assets/photos/fade-black-diamond-racing-racing-cone-1.webp", "alt": "From the wider Black Diamond Racing range, not the Racing Cone", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: how to fix the cones under an amplifier", "url": "https://audiokarma.org/forums/threads/dumb-black-diamond-racing-question.290346/"}, {"label": "Audiogon: cones and pucks with a BAT valve amplifier", "url": "https://forum.audiogon.com/discussions/bdr-cones-pucks-with-bat-tube-amp"}, {"label": "Audiogon: listing for Mk3 and Mk4 cones", "url": "https://www.audiogon.com/listings/black-diamond-racing-cones-mk-3b-and-4"}, {"label": "What's Best Forum: a primer on isolating components from vibration", "url": "https://www.whatsbestforum.com/threads/a-primer-on-isolating-audio-components-from-vibration.42102/page-6#post-1120650"}, {"label": "HiFi Club (Korea): product page", "url": "https://www.hificlub.co.kr/shop-products?bmode=view&idx=170471959"}, {"label": "HiFi4All (Denmark): forum thread", "url": "https://www.hifi4all.dk/forum/forum_posts.asp?TID=68626&PN=20&TPN=2"}]
+image: {"src": "../../assets/photos/fade-black-diamond-racing-cones.webp", "alt": "Three glossy cones from Black Diamond Racing on an oak surface, one tipped over to show the brass thread in its base", "fit": "cover", "tone": "graphite", "credit": "jackvandijk.nl"}
+thumb: {"src": "../../assets/photos/fade-black-diamond-racing-cones.webp", "alt": "Three glossy cones from Black Diamond Racing on an oak surface, one tipped over to show the brass thread in its base", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
 Each Black Diamond Racing Cone is rated to a crush point of 10,000 pounds. Slide three beneath an ordinary amplifier, there to hold up a chassis, a transformer or two, a clutch of valves or heatsinks and whatever optimism came with the purchase, and on paper they could bear fifteen short tons before surrendering.
 
-No domestic amplifier will ever call that bluff. The figure belongs to a culture of tweaking that liked its virtues quantified, in which hardness was widely held to matter and a number with a comma in it gave a small object some standing in an argument. A crush point does say something about the moulded compound: it will not slump under a heavy component. It says far less about how that compound handles vibration, which is the job the cone is sold to do.
+No domestic amplifier will ever call that bluff. At about $60 for a set, the cone is aimed at the owner who has finished buying boxes and has started to wonder what the boxes stand on. The figure belongs to a culture of tweaking that liked its virtues quantified, in which hardness was widely held to matter and a number with a comma in it gave a small object some standing in an argument. A crush point does say something about the moulded compound: it will not slump under a heavy component. It says far less about how that compound handles vibration, which is the job the cone is sold to do.
 
 About the compound itself, accounts part company almost at once. One dealer's listing describes a proprietary blend of carbon fibre and resin. One forum user, writing with no evident doubt, held that the cones are definitely not carbon fibre.
 
@@ -42,7 +42,7 @@ Its physical manners are easier to establish. The tip is rounded, so it will not
 
 Not everyone found the fixing obvious. One owner, planning to put the cones under an SAE Mark 31B amplifier with the points aimed at the shelf, as BDR directs, had to ask how to secure a cone to the amp in the first place. It is a pleasingly ordinary question, and it recalls what this hobby looks like from the floor: a heavy component tipped on its side, a handful of hardware, and a thread that may or may not correspond to anything already tapped into the metal.
 
-One practical gap remains. The cone's height and diameter are not specified, so anyone working with a tight shelf should ask the seller before ordering.
+One practical gap remains. We found no published height or diameter for the cone, so anyone working with a tight shelf should ask the seller before ordering.
 
 ## Two Temperatures
 

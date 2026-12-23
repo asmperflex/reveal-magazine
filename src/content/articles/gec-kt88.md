@@ -10,27 +10,27 @@ tier: "high"
 category: "amplification"
 product: "GEC KT88"
 dek: "The original valve, the reissue that borrowed its name, and listeners who can tell them apart."
-summary: "A quad of original GEC KT88s has been quoted at US$1,500 to 1,660, and a pair at €1,000 or more. The reissue Gold Lion KT88 costs far less, is sold to people who want to use it this week, and has become the yardstick by which the older valve must justify itself."
+summary: "A quad of original GEC KT88s has been quoted at $1,500 to $1,660. The reissue that borrowed its Gold Lion name is $79.95 a valve. Owners disagree about whether the difference can be heard."
 date: "2026-10-13"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,500–1,660 / quad"
+price: "$1,500–1,660 / quad, used, quoted by owners"
 priceUsd: 1500
 type: "Vacuum Tube"
-pros: ["Spacious, with full midrange and impact", "Long valued by owners of good amplifiers"]
-cons: ["Original quads are costly and getting scarcer", "A reissue is warmer, and not the same tube"]
+pros: ["Clear, spacious and even from top to bottom in most owners' accounts", "Generous ratings: 35 W at the anode, up to 100 W from a pair", "A reputation for very long life"]
+cons: ["Original quads cost about five times the reissue and are getting scarcer", "Old stock can red-plate or arrive faulty", "Some owners hear no difference from new valves"]
 pull: "One listener calls the reissue warmer, with a little more bottom end."
-sources: [{"label": "diyAudio: red plate kt88", "url": "https://www.diyaudio.com/community/threads/red-plate-kt88.219370/"}, {"label": "Audiogon: gec kt88 single getter vs triple getter tubes", "url": "https://forum.audiogon.com/discussions/gec-kt88-single-getter-vs-triple-getter-tubes"}, {"label": "AudioKarma: gec kt88s", "url": "https://audiokarma.org/forums/threads/gec-kt88s.865398/#post-12630105"}, {"label": "Head-Fi: zmf aegis official thread", "url": "https://www.head-fi.org/threads/zmf-aegis-official-thread.972476/page-326"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/tubes/kt88/"}, {"label": "decware.com: cgi bin", "url": "https://decware.com/cgi-bin/yabb22/YaBB.pl?num=1711277276/4"}]
-image: {"src": "../../assets/photos/fade-gec-kt88-1.webp", "alt": "Two GEC KT88s: clear envelopes, G.E.C. KT88 printing on black plates, silver metal bases and dark getter deposits at the crown", "fit": "cover", "tone": "graphite", "credit": "vintage-electronics.co.uk"}
-thumb: {"src": "../../assets/photos/fade-gec-kt88-1.webp", "alt": "Two GEC KT88s: clear envelopes, G.E.C. KT88 printing on black plates, silver metal bases and dark getter deposits at the crown", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Vintage Technology Archive: GEC KT88 data", "url": "https://vintagetechnologyarchive.com/tubes/kt88/"}, {"label": "The Tube Store: Genalex Gold Lion KT88 reissue, price", "url": "https://www.thetubestore.com/genalex-gold-lion-kt88"}, {"label": "TNT-Audio: the Gold Lion reissue reviewed, 2015", "url": "https://tnt-audio.com/accessories/genalex_goldlion_kt88_e.html"}, {"label": "Audiogon: single getter against triple getter", "url": "https://forum.audiogon.com/discussions/gec-kt88-single-getter-vs-triple-getter-tubes"}, {"label": "AudioKarma: GEC KT88 thread", "url": "https://audiokarma.org/forums/threads/gec-kt88s.865398/"}, {"label": "diyAudio: a red-plating KT88", "url": "https://www.diyaudio.com/community/threads/red-plate-kt88.219370/"}, {"label": "Head-Fi: valve rolling in the ZMF Aegis", "url": "https://www.head-fi.org/threads/zmf-aegis-official-thread.972476/page-326"}, {"label": "Decware forum: KT88s in the ZMA", "url": "https://decware.com/cgi-bin/yabb22/YaBB.pl?num=1711277276/4"}]
+image: {"src": "../../assets/photos/cut-gec-kt88-four.webp", "alt": "Four GEC KT88 valves in a row, each with an oval G.E.C. label on clear glass above a silver metal base", "fit": "contain", "tone": "studio", "credit": "audiomagical.com"}
+thumb: {"src": "../../assets/photos/cut-gec-kt88-four.webp", "alt": "Four GEC KT88 valves in a row, each with an oval G.E.C. label on clear glass above a silver metal base", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
-A quad of original GEC KT88s has been quoted at US$1,500 to 1,660, and a pair at €1,000 or more. The reissue Gold Lion KT88 costs far less, is sold to people who want to use it this week, and has become the yardstick by which the older valve must justify itself. One listener calls the reissue warmer, with a little more bottom end. Another sides with the old glass, which he finds clearer and more linear, its notes set against a blacker background. The owner of a Cary SLI-80 hears more air and a more delicate midrange from the GEC. A man running a push-pull Class A triode amplifier into Klipsch Cornwalls could not tell them apart.
+A quad of original GEC KT88s has been quoted at US$1,500 to 1,660, and a pair at €1,000 or more. The reissue Gold Lion KT88 costs far less ($79.95 a valve, or about $320 for a matched quad, at The Tube Store), is sold to people who want to use it this week, and has become the yardstick by which the older valve must justify itself. One listener calls the reissue warmer, with a little more bottom end. Another sides with the old glass, which he finds clearer and more linear, its notes set against a blacker background. The owner of a Cary SLI-80 hears more air and a more delicate midrange from the GEC. A man running a push-pull Class A triode amplifier into Klipsch Cornwalls could not tell them apart.
 
 When one prospective buyer asked whether an old quad was worth its enormous premium over brand-new tubes, some owners answered that they could hear no difference in their own equipment. The copy is cheaper and can be had. The original has to answer for itself.
 
-Here it is: a tubular glass bulb on a metal-shelled octal base, one example dated February 1960 at GEC's Hammersmith works.
+Here it is: a glass bulb on a metal-shelled octal base, one example dated February 1960 at GEC's Hammersmith works.
 
 It looks like a KT88. Whether it behaves like something else is the question.
 
@@ -38,7 +38,7 @@ It looks like a KT88. Whether it behaves like something else is the question.
 
 A datasheet is a design brief read backwards. It sets down what the makers were prepared to promise, and the promises show what they had in mind.
 
-The form is plain. The bulb is a straight-sided tube, with none of the shoulders or swelling that give some valves a silhouette. Maximum overall length is 125 mm, seated length 110 mm, diameter 52 mm. At the foot sits a wafer octal base whose metal shell makes a bright collar between glass and socket. Black plates show through the clear envelope, and the getter leaves its dark deposit at the top. Nothing here was arranged to be admired, although the proportions happen to be good.
+The form is plain. The bulb rises to a rounded crown and narrows a little towards the base, with none of the pronounced shoulders that give some valves a silhouette. Maximum overall length is 125 mm, seated length 110 mm, diameter 52 mm. At the foot sits a wafer octal base whose metal shell makes a bright collar between glass and socket. Black plates show through the clear envelope, and the getter leaves its dark deposit at the top. Nothing here was arranged to be admired, although the proportions happen to be good.
 
 The intent is stated without ceremony: a beam power pentode, meant primarily for the output stage of an audio-frequency amplifier. Its heater draws 1.6 A at 6.3 V. In pentode connection, with 250 V on both anode and screen, transconductance is 11 mA/V and anode impedance 12 kΩ. Strap it as a triode at the same voltage and transconductance rises slightly, to 12 mA/V, while anode impedance falls to 670 Ω.
 
@@ -60,9 +60,9 @@ The quoted operating points repay a little arithmetic. At 250 V, the pentode fig
 
 The grid circuit is less forgiving. Maximum grid-to-cathode resistance is 220 kΩ with cathode bias, but only 100 kΩ with fixed bias. A designer who treats the second figure casually is removing some of the protection that keeps a fixed-bias valve under control, however stout its plates.
 
-![A GEC KT88 laid on the diagonal, green G.E.C. label on clear glass, metal base to the lower right and the printed box behind](../../assets/photos/fade-gec-kt88-2.webp)
+![A GEC KT88 lying across its printed carton, green oval label on clear glass](../../assets/photos/fade-gec-kt88-box.webp)
 
-*A GEC KT88 laid on the diagonal, green G.E.C. label on clear glass, metal base to the lower right and the printed box behind. Photo: medialux.blog.*
+*A GEC KT88 on its printed carton, with the green label. Photo: medialux.blog.*
 
 Longevity is the claim that owners press hardest. One hopes his will live up to a potential 20,000 hours. Another estimates that a GEC will outlast a current-production KT88 by a factor of four to ten under the same conditions. A third, speaking of the amplifiers he calls his "Conrads," names the GEC as the most reliable and lasting valve he has tried, with fewer failures than Tung-Sol or present-day tubes.
 
@@ -84,9 +84,9 @@ A preamplifier is not where one looks for an output valve, yet the KT88 has its 
 
 The EAT KT88 Diamond, a current-production valve, draws a finer line. Beside it the original GEC has been called a bit drier, with a blacker background. "Drier" can be praise or complaint. It depends on what the rest of the system has already supplied.
 
-![Four GEC KT88s in a row, each with its oval G.E.C. label and silver metal base](../../assets/photos/fade-gec-kt88-3.webp)
+![Close view of two GEC KT88s with white G.E.C. KT88 printing and dark getter deposits near the crown](../../assets/photos/fade-gec-kt88-pair.webp)
 
-*Four GEC KT88s in a row, each with its oval G.E.C. label and silver metal base. Photo: audiomagical.com.*
+*Two KT88s with the maker's name printed straight on the glass, and the getter's dark deposit at the crown. Photo: vintage-electronics.co.uk.*
 
 The quad is the form in which the valve is often coveted, and the form in which its risks multiply. One buyer of NOS stock had to return two tubes from an initial batch because they worked only intermittently and were probably unsafe. A printed box and an intact label say nothing about the vacuum, the welds or the cathode.
 
@@ -96,7 +96,7 @@ The TT21 has produced the same contradiction. One owner saw both it and the GEC 
 
 ## What the Copy Does Better
 
-The reissue has its own case, and it need not be made by way of apology.
+The reissue has its own case, and it need not be made by way of apology. Frank Burgers of *TNT-Audio*, who tried a set in 2015, heard a bigger stage and deeper bass than from the EL34s they replaced, with a warning that they run hot and can turn harsh in a system that is already bright. He had no originals to compare them with, and said so.
 
 It is warmer, to the ear of the listener who found a little more bottom end in it. In a system already lean, or one where the Ref 3 user's concern about deep bass applies, that is a functional difference and possibly the preferable one. A valve is chosen to complete a circuit and a room. The older part has no claim on either by seniority.
 

@@ -10,19 +10,19 @@ tier: "high"
 category: "amplification"
 product: "Mark Levinson No. 33H"
 dek: "Half of a flagship, with enough current to notice the wall socket."
-summary: "The hard part ought to be over. Two black towers, 175 pounds apiece, have been walked into position."
+summary: "Rated at half the power of the No. 33, the 33H still weighs 175 pounds a side, idles at over a kilowatt a pair and measured far above its modest rating. The question is what your house wiring makes of it."
 date: "2026-10-15"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$19,950 / pair, original"
+price: "$19,950 / pair, US, Stereophile, 1998"
 priceUsd: 19950
 type: "Monoblock Power Amplifier"
-pros: ["Tightens and clears the bass of difficult loudspeakers", "Enormous current and damping"]
-cons: ["Heavy demands on the mains", "One owner preferred the larger No. 33 outright"]
+pros: ["Clipped at 265W into 8 ohms on the bench, against a 150W rating", "Tightens and clears the bass of difficult loudspeakers", "Output that holds steady into almost any load"]
+cons: ["About 1.1kW for the pair at idle, 420W in standby", "Brutally revealing of what feeds it, an owner warns", "175 pounds each, and long out of production"]
 pull: "It is a useful counterweight to the assumption that so much electrical control must make music sound dissected."
-sources: [{"label": "Stereophile: mark levinson no33h monoblock power amplifier specifications and associated", "url": "https://stereophile.com/content/mark-levinson-no33h-monoblock-power-amplifier-specifications-and-associated-equipment"}, {"label": "Stereo Times: the mark levinson no. 33h mono power amplifiers mostly in holistic terms", "url": "http://stereotimes.com/post/the-mark-levinson-no.-33h-mono-power-amplifiers-mostly-in-holistic-terms/#respond"}, {"label": "Stereophile: mark levinson no33h monoblock power amplifier", "url": "https://www.stereophile.com/content/mark-levinson-no33h-monoblock-power-amplifier"}, {"label": "Audiogon: mark levinson no 33h mono amps solid state", "url": "https://www.audiogon.com/listings/lisb68hh-mark-levinson-no-33h-mono-amps-solid-state"}, {"label": "Audiogon: help levinson no333 or no 33h", "url": "https://forum.audiogon.com/discussions/help-levinson-no333-or-no-33h"}, {"label": "Audiogon: solid state best of the best serviced and perfect 2017 11 18 amplifiers", "url": "https://www.audiogon.com/listings/solid-state-best-of-the-best-serviced-and-perfect-2017-11-18-amplifiers"}, {"label": "Audiogon: the levinson 33h pros and cons", "url": "https://forum.audiogon.com/discussions/the-levinson-33h-pros-and-cons"}, {"label": "SoundStage!: nuforce reference 9se", "url": "http://www.ultra.soundstagenetwork.com/equipment/nuforce_reference_9se.htm"}, {"label": "drivers.control4.com", "url": "https://drivers.control4.com/support/?certified=true&manufacturer=Mark+Levinson&proxy=aswitch&control=relay"}]
-image: {"src": "../../assets/photos/fade-mark-levinson-no-33h-1.webp", "alt": "Twin towers: black monoblocks with silver-grey faces, a round power button on each and finned heatsinks at the flanks", "fit": "cover", "tone": "graphite", "credit": "jensonaudio.com"}
-thumb: {"src": "../../assets/photos/fade-mark-levinson-no-33h-1.webp", "alt": "Twin towers: black monoblocks with silver-grey faces, a round power button on each and finned heatsinks at the flanks", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: No. 33H review (1998)", "url": "https://www.stereophile.com/content/mark-levinson-no33h-monoblock-power-amplifier"}, {"label": "Stereophile: No. 33H specifications", "url": "https://stereophile.com/content/mark-levinson-no33h-monoblock-power-amplifier-specifications-and-associated-equipment"}, {"label": "Stereo Times: No. 33H review", "url": "http://stereotimes.com/post/the-mark-levinson-no.-33h-mono-power-amplifiers-mostly-in-holistic-terms/"}, {"label": "Audiogon: the 33H, pros and cons", "url": "https://forum.audiogon.com/discussions/the-levinson-33h-pros-and-cons"}, {"label": "Audiogon: No. 333 or No. 33H?", "url": "https://forum.audiogon.com/discussions/help-levinson-no333-or-no-33h"}, {"label": "Audiogon: listing for a No. 33H pair", "url": "https://www.audiogon.com/listings/lisb68hh-mark-levinson-no-33h-mono-amps-solid-state"}, {"label": "Audiogon: listing for a serviced pair (2017)", "url": "https://www.audiogon.com/listings/solid-state-best-of-the-best-serviced-and-perfect-2017-11-18-amplifiers"}, {"label": "SoundStage! Ultra: NuForce Reference 9 SE review", "url": "http://www.ultra.soundstagenetwork.com/equipment/nuforce_reference_9se.htm"}]
+image: {"src": "../../assets/photos/fade-mark-levinson-no-33h-room.webp", "alt": "A pair of Mark Levinson No. 33H monoblocks on trolleys: grey fronts, a round button on each and tall black heatsinks at the sides", "fit": "cover", "tone": "graphite", "credit": "jensonaudio.com"}
+thumb: {"src": "../../assets/photos/fade-mark-levinson-no-33h-room.webp", "alt": "A pair of Mark Levinson No. 33H monoblocks on trolleys: grey fronts, a round button on each and tall black heatsinks at the sides", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -30,13 +30,13 @@ The hard part ought to be over. Two black towers, 175 pounds apiece, have been w
 
 The scene is imagined, but the load is not. One audiophile has recounted that a friend, on moving to the Mark Levinson No. 33H, needed a dedicated AC line, and the specifications show how that could come to pass. Official consumption is 540 watts, give or take five per cent, for each monoblock at idle, which puts a pair near 1.1 kilowatts before a note has been played. Standby, the state in which one might suppose an amplifier to be resting, still takes 210 watts per chassis. One owner's reckoning, about 400 watts for the two in standby and 1,000 once ready, with noticeable warmth and a utility bill to match, lands close to the printed figures.
 
-This is the amplifier Madrigal offered to people who did not need all the power of the No. 33. What is a half-powered design doing with an appetite like that?
+This is the amplifier Madrigal offered, at $19,950 a pair, to people who did not need all the power of the $33,000 No. 33. What is a half-powered design doing with an appetite like that?
 
 ## Half of What, Exactly?
 
 The brief was plain enough. Introduced in the late 1990s, with production cited as running from 1997 to 2007, and priced originally at $19,950 the pair, the 33H was conceived as a half-powered version of the flagship No. 33 Reference. It would carry the larger amplifier's core engineering into a more practical package, and it would not be called a Reference product. The halving is real where the rating is concerned. It is much harder to find elsewhere.
 
-Consider the published ladder: 150 watts into 8 ohms, 300 into 4, 600 into 2, 1,200 into 1. Every rung equals 21.8 dBW, the arithmetic signature of a voltage source, an output that holds its signal steady while the load's impedance falls and the demand for current climbs. Stereophile's bench found considerably more in hand, with clipping at 265 watts into 8 ohms, 500 into 4 and 900 into 2; the 1-ohm point went unmeasured because of the limits of the test load.
+Consider the published ladder: 150 watts into 8 ohms, 300 into 4, 600 into 2, 1,200 into 1. Every rung equals 21.8 dBW, the arithmetic signature of a voltage source, an output that holds its signal steady while the load's impedance falls and the demand for current climbs. *Stereophile*'s bench found considerably more in hand, with clipping at 265 watts into 8 ohms, 500 into 4 and 900 into 2; the 1-ohm point went unmeasured because of the limits of the test load.
 
 Those measured steps fall a little short of exact doubling, slipping by well under a decibel between 8 ohms and 2. Since measured output can be limited by sag in the incoming mains, the wall socket belongs in any reading of them. Even so, the 8-ohm result sits about 2.5 dB above the rating. The modest figure on the data sheet is a floor.
 
@@ -54,9 +54,9 @@ The signal path they serve is balanced with unusual rigour. Madrigal's "double-b
 
 The demands on a preamplifier are light. Input impedance is 100k ohms balanced and 50k unbalanced, and with 26.8 dB of voltage gain the amplifier reaches its full rating from 1.59 volts. The manual also describes an Adaptive Biasing System that optimises the bias of each output device, a sensible attention in a chassis that spends its idle hours turning so much electricity into warmth.
 
-![The business end: red and black binding posts, mains cable and rating label, framed by black finned heatsinks](../../assets/photos/fade-mark-levinson-no-33h-2.webp)
+![The rear of a No. 33H: two pairs of red and black speaker posts, inputs, trigger jacks and a thick mains cable between black heatsinks](../../assets/photos/cut-mark-levinson-no-33h-rear.webp)
 
-*The business end: red and black binding posts, mains cable and rating label, framed by black finned heatsinks. Photo: auralhifi.com.*
+*Two sets of speaker posts, for bi-wiring, and the cable that matters most. Photo: auralhifi.com.*
 
 The protection has a boundary, however. The regenerated supply stops at the drivers. The current-gain section, the part that does the heavy work of moving a voice coil, draws on the main supply without the benefit of that private sine wave. One seasoned listener has for this reason advised filtered mains, and the advice makes electrical sense, provided that whatever does the filtering can pass the current without becoming a bottleneck itself.
 
@@ -86,9 +86,9 @@ Within the family, the 33H occupies a position that rated wattage describes badl
 
 Several listeners place it clearly above the No. 436, one of them citing its power regeneration and parts quality he considered superior to that of the 400 series. An owner who later moved on to the No. 53 found improvements in power delivery, resolution and heat, while the tonal character stayed much the same. For someone who already likes the 33H's voice, then, the case for the newer amplifier rests on what surrounds that voice.
 
-![A pair on grey felt bases over a wooden floor, white perforated top panels above silver lower fronts](../../assets/photos/fade-mark-levinson-no-33h-3.webp)
+![A pair of No. 33H amplifiers seen from above, with pale slotted top plates between rows of black fins](../../assets/photos/fade-mark-levinson-no-33h-top.webp)
 
-*A pair on grey felt bases over a wooden floor, white perforated top panels above silver lower fronts. Photo: jensonaudio.com.*
+*From above: the fins run the full depth of the case, 23 inches of it. Photo: jensonaudio.com.*
 
 There is also the complaint one would expect of any half-powered amplifier: a listener felt that the 33H lacked a little power for aggressive listening. Others disputed this strongly, and the clipping figures give them a solid case. Still, loudspeaker sensitivity, room volume, listening distance and the health of the AC line all enter into how hard an amplifier is being worked. Someone with an inefficient speaker, a large room and a soft circuit could meet a limit that another owner never approaches.
 

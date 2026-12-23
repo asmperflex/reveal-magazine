@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Vienna Acoustics Klimt The Music"
 dek: "A flat midrange disc in a head that turns, and a puzzle in placing it."
-summary: "At the heart of this 1.3-metre loudspeaker is a flat disc seven inches across. Three nine-inch woofers, a cabinet with walls at least 40 mm thick and a swivelling upper enclosure are all arranged around it, so that a voice can come from one place."
+summary: "Vienna Acoustics built The Music around one flat seven-inch driver, so that a voice would come from one place. The upper cabinet turns on its own, and the sound depends on where it is pointed."
 date: "2026-09-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$25,000–27,000 / pair, launch"
+price: "$25,000–27,500 / pair, US; £21,000 in the UK"
 priceUsd: 25000
-type: "Floorstanding Speaker"
+type: "Three-way floorstanding loudspeaker"
+specs: [["Midrange and treble", "18 cm flat coaxial driver"], ["Woofers", "Three, 23 cm"], ["Response", "22 Hz – 100 kHz ±3 dB"], ["Sensitivity", "91 dB claimed, 87.5 dB measured"], ["Impedance", "4 Ω minimum"], ["Size", "130 × 27 × 63 cm, 82 kg"]]
+specSource: "Figures from Vienna Acoustics, Hi-Fi+ and Revue du Son. For official information, consult Vienna Acoustics."
 pros: ["Coherent midrange from one flat driver", "Upper section can be aimed at the listener"]
 cons: ["Dull when badly aimed", "Bass is light to some listeners"]
 pull: "Two cabinets per side, each with its own angle, make a puzzle that rewards patience."
-sources: [{"label": "vienna-acoustics.com: speakers corner", "url": "http://www.vienna-acoustics.com/images/speakers_corner/1REVIEWS/02KlimtSeries/content/PDFs/01.pdf"}, {"label": "vienna-acoustics.com: klimt series", "url": "https://www.vienna-acoustics.com/speakers/klimt-series/the-music/"}, {"label": "vienna-acoustics.com: KLIMT Series Owners Manual english", "url": "https://www.vienna-acoustics.com/wordpress/wp-content/uploads/2023/02/KLIMT-Series-Owners-Manual_-english.pdf"}, {"label": "Enjoy the Music: pgold speakers2", "url": "https://enjoythemusic.com/fsi_expo_2008/pgold_speakers2.htm"}, {"label": "The Absolute Sound: tas 195 vienna acoustics the music loudspeaker", "url": "https://www.theabsolutesound.com/articles/tas-195-vienna-acoustics-the-music-loudspeaker/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/content/music?qt-related_posts=1#qt-related_posts"}, {"label": "Audiogon: vienna acoustics the music klimt chicago pick up pos 2", "url": "https://www.audiogon.com/listings/vienna-acoustics-the-music-klimt-chicago-pick-up-pos--2"}, {"label": "Hifisentralen (Norway): vienna acoustics", "url": "https://www.hifisentralen.no/forumet/threads/vienna-acoustics.20072/page-3"}, {"label": "AudioKarma: my first audition of vienna acoustics speakers", "url": "https://audiokarma.org/forums/threads/my-first-audition-of-vienna-acoustics-speakers.401267/#post-5096757"}, {"label": "What's Best Forum: audio names", "url": "https://www.whatsbestforum.com/threads/audio-names.14794/"}, {"label": "vienna-acoustics.fr: enceintes the music", "url": "https://vienna-acoustics.fr/produits/enceintes-the-music/"}, {"label": "hifilink.fr: BE Vienna Acoustics THE MUSIC NRSHC", "url": "https://www.hifilink.fr/wp-content/uploads/2012/12/BE_Vienna-Acoustics-THE_MUSIC_NRSHC.pdf"}]
-image: {"src": "../../assets/photos/fade-vienna-acoustics-klimt-the-music-1.webp", "alt": "Two tall floorstanding Klimt The Music loudspeakers, their wood veneer showing a reddish-brown grain beneath black upper units, each standing on black spiked feet.", "fit": "cover", "tone": "graphite", "credit": "Vienna Acoustics"}
-thumb: {"src": "../../assets/photos/fade-vienna-acoustics-klimt-the-music-1.webp", "alt": "Two tall floorstanding Klimt The Music loudspeakers, their wood veneer showing a reddish-brown grain beneath black upper units, each standing on black spiked feet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Vienna Acoustics: The Music press review (PDF)", "url": "http://www.vienna-acoustics.com/images/speakers_corner/1REVIEWS/02KlimtSeries/content/PDFs/01.pdf"}, {"label": "Vienna Acoustics: The Music", "url": "https://www.vienna-acoustics.com/speakers/klimt-series/the-music/"}, {"label": "Vienna Acoustics: Klimt Series owner’s manual", "url": "https://www.vienna-acoustics.com/wordpress/wp-content/uploads/2023/02/KLIMT-Series-Owners-Manual_-english.pdf"}, {"label": "Enjoy the Music: FSI 2008 show report", "url": "https://enjoythemusic.com/fsi_expo_2008/pgold_speakers2.htm"}, {"label": "The Absolute Sound: The Music", "url": "https://www.theabsolutesound.com/articles/tas-195-vienna-acoustics-the-music-loudspeaker/"}, {"label": "Stereophile: The Music at a show", "url": "https://www.stereophile.com/content/music"}, {"label": "Audiogon: used The Music listing", "url": "https://www.audiogon.com/listings/vienna-acoustics-the-music-klimt-chicago-pick-up-pos--2"}, {"label": "Hifisentralen (Norway): Vienna Acoustics", "url": "https://www.hifisentralen.no/forumet/threads/vienna-acoustics.20072/page-3"}, {"label": "AudioKarma: a first audition of Vienna Acoustics", "url": "https://audiokarma.org/forums/threads/my-first-audition-of-vienna-acoustics-speakers.401267/#post-5096757"}, {"label": "What’s Best Forum: audio names", "url": "https://www.whatsbestforum.com/threads/audio-names.14794/"}, {"label": "Vienna Acoustics France: The Music", "url": "https://vienna-acoustics.fr/produits/enceintes-the-music/"}, {"label": "Revue du Son: The Music on the test bench (PDF)", "url": "https://www.hifilink.fr/wp-content/uploads/2012/12/BE_Vienna-Acoustics-THE_MUSIC_NRSHC.pdf"}, {"label": "Hi-Fi+: Vienna Acoustics The Music", "url": "https://hifiplus.com/articles/vienna-acoustics-the-music-floorstanding-loudspeaker/"}]
+image: {"src": "../../assets/photos/cut-klimt-music-pair.webp", "alt": "A pair of Vienna Acoustics The Music loudspeakers in reddish wood with black upper cabinets", "fit": "contain", "tone": "studio", "credit": "Vienna Acoustics"}
+thumb: {"src": "../../assets/photos/cut-klimt-music-pair.webp", "alt": "A pair of Vienna Acoustics The Music loudspeakers in reddish wood with black upper cabinets", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
-At the heart of this 1.3-metre loudspeaker is a flat disc seven inches across. Three nine-inch woofers, a cabinet with walls at least 40 mm thick and a swivelling upper enclosure are all arranged around it, so that a voice can come from one place.
+At the heart of this 1.3-metre loudspeaker is a flat disc seven inches across. Three nine-inch woofers, a cabinet with walls at least 40 mm thick and a swivelling upper enclosure are all arranged around it, so that a voice can come from one place. It cost $25,000 a pair at launch, and it was made for a listener with a large room and the patience to aim it.
 
 Vienna Acoustics introduced Klimt The Music around 2008 as the flagship and first model of a series named after Gustav Klimt. The Kiss followed as a smaller companion, and Poetry also belongs to the family. High-resolution digital formats were then promising information far above the audible band, while the large loudspeaker was still wrestling with an older problem: how to make several drivers speak as one.
 
@@ -44,9 +46,9 @@ The crossover uses first-order slopes of 6 dB per octave. Such a filter is kind 
 
 That intent puts The Music in interesting company. Its vocal coherence has been compared favourably with full-range electrostatics from SoundLab, Quad and MartinLogan, with the difference that the Klimt adds deep bass and physical weight. Its expansive stage and time alignment have also drawn comparison with KEF's Uni-Q designs, such as the Model 207/2, and with the TAD Reference One. All three put treble and midrange on one axis. The flat face is Vienna's own argument.
 
-![Inside the network: copper-wound air coils, green and black capacitors, blue resistors and bare silver leads arranged on a board with a grey metal base.](../../assets/photos/fade-vienna-acoustics-klimt-the-music-4.webp)
+![The crossover board of The Music with copper coils, green capacitors and blue resistors](../../assets/photos/cut-klimt-music-crossover.webp)
 
-*Inside the network: copper-wound air coils, green and black capacitors, blue resistors and bare silver leads arranged on a board with a grey metal base. Photo: Vienna Acoustics.*
+*The crossover, assembled in Germany and held to 0.7 percent. Photo: Vienna Acoustics.*
 
 Crossover components are assembled in Germany to the company's specification, with inductors held to a tolerance of 0.7 percent. The figure matters because a central voice depends on two loudspeakers behaving alike. The closer left and right agree, the more firmly that voice stays fixed between them.
 
@@ -68,11 +70,11 @@ Inside are three 23 cm woofers, manufactured by Eton in Germany, with radially r
 
 At the top of the bass cabinet sits a Murata piezoelectric super-tweeter, 1.2 to 1.3 cm in size, assigned the span from 20 kHz to 100 kHz. It is the most literal trace of the loudspeaker's era, a provision for what the new formats might contain.
 
-![The rear hardware at close range: a silver metal plate and, below it, a single pair of single-wire terminals on black.](../../assets/photos/fade-vienna-acoustics-klimt-the-music-2.webp)
+![The rear plate of The Music with three small switches above the loudspeaker terminals](../../assets/photos/fade-klimt-music-plate.webp)
 
-*The rear hardware at close range: a silver metal plate and, below it, a single pair of single-wire terminals on black. Photo: Vienna Acoustics.*
+*The rear plate, with three switches for tuning the bass to the room. Photo: Vienna Acoustics.*
 
-Connection is by a single pair of terminals. Bi-wiring is off the table, and one fewer decision to agonise over is perhaps a mercy in a design that already asks for so many.
+Three small switches sit above the terminals, under the words "Room Acoustics". Each adds a little lift to the lower, middle or upper bass, and Hi-Fi+ advises starting with all of them off. Connection is by a single pair of terminals. Bi-wiring is off the table, and one fewer decision to agonise over is perhaps a mercy in a design that already asks for so many.
 
 ## What the Numbers Decline to Say
 
@@ -104,7 +106,7 @@ Other pairings sketch the range of the possible:
 
 Set beside established rivals, The Music has been called less clinical and more expressive than some. That may be the same quality heard in Paris as darkness, described with more sympathy.
 
-The enclosure itself divides opinion. One listener who had heard other Vienna Acoustics models, though not this one, thought them boxy; the reply was that placement and seating are critical, and that The Music is not boxy when properly set up. Even so, a reviewer who found that the loudspeakers largely receded from attention was occasionally reminded that he was listening to a box. The bass draws its own split verdict. Against the French reservations stands the reviewer who proposed a REL Studio III subwoofer, crossed at 22 Hz, for still more concussive impact, while considering it unnecessary.
+The enclosure itself divides opinion. One listener who had heard other Vienna Acoustics models, though not this one, thought them boxy; the reply was that placement and seating are critical, and that The Music is not boxy when properly set up. Even so, a reviewer who found that the loudspeakers largely receded from attention was occasionally reminded that he was listening to a box. The bass draws its own split verdict. Against the French reservations stands the reviewer who proposed a REL Studio III subwoofer, crossed at 22 Hz, for still more concussive impact, while considering it unnecessary. Hi-Fi+, which recommended the loudspeaker very highly for its natural tone and coherence, agreed with the French on one point: it needs a powerful amplifier and a room of reasonable size.
 
 The Music is also candid about its source material. On worn analogue recordings, surface noise becomes more apparent along with the music it interrupts.
 

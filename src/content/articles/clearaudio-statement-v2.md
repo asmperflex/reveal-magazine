@@ -10,18 +10,21 @@ tier: "ultra"
 category: "analogue"
 product: "Clearaudio Statement v2"
 dek: "A platter turned by magnets, on top of more than a metre of machine."
-summary: "The torque begins conventionally enough, in a 24 V DC motor. It passes into a belt, which carries rotation across a distance and is less eager than a rigid linkage to bring the motor's tremor along with it."
+summary: "Clearaudio's Statement v2 turns its record platter through a magnetic gap and sets some 350 kg around it. What the gap is for, whether the mass earns its price, and which version a used buyer is looking at."
 date: "2026-09-05"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€150,000 / dealer"
+price: "$300,000 / US, Stereophile, 2025"
+priceUsd: 300000
+specs: [["Drive", "belt to sub-platter, magnetic coupling to platter"], ["Speeds", "33⅓, 45 and 78 rpm"], ["Wow and flutter", "below ±0.03%"], ["Dimensions", "690 × 620 × 1325 mm with TT1"], ["Weight", "about 350 kg"]]
+specSource: "Figures from Clearaudio. For official information, consult the maker."
 type: "Turntable"
-pros: ["Drive without contact at the main platter", "Very steady speed"]
+pros: ["No contact between drive and record platter", "Room for several tonearms"]
 cons: ["Needs a floor to match its weight", "Used listings confuse the versions"]
 pull: "A machine 1.3 metres tall and as heavy as several adults is installed; nobody carries it in and tries it on the sideboard."
-sources: [{"label": "clearaudio.de: produkt laufwerk statement v2", "url": "https://www.clearaudio.de/en/produkt-laufwerk-statement-v2/"}, {"label": "clearaudio.de: produkt laufwerk statement v2", "url": "https://www.clearaudio.de/produkt-laufwerk-statement-v2/"}, {"label": "clearaudio.de: produkt tonabnehmer goldfinger statement v2 1", "url": "https://www.clearaudio.de/en/produkt-tonabnehmer-goldfinger-statement-v2-1/"}, {"label": "The Absolute Sound: clearaudio goldfinger statement v2 1 phono cartridge", "url": "https://test.theabsolutesound.com/articles/clearaudio-goldfinger-statement-v2-1-phono-cartridge/"}, {"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/AXPONA_2025/Bruce/Sunday/"}, {"label": "Naim Audio Community: what was the last bit of gear you bought in 2025", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought-in-2025/38349/375"}, {"label": "Audiogon: clearaudio statement v2 turntable turntables", "url": "https://www.audiogon.com/listings/lisbcg7h-clearaudio-statement-v2-turntable-turntables"}, {"label": "What's Best Forum: clearaudio goldfinger statement v2", "url": "https://www.whatsbestforum.com/threads/clearaudio-goldfinger-statement-v2.21657/#footer"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/the-courteous-vinyl-playback-discussion.34143/page-87#post-2606875"}, {"label": "clearaudio.info: cartridges mc goldfinger statement v2", "url": "https://www.clearaudio.info/en/products/cartridges-mc-goldfinger_statement_v2.1.php"}, {"label": "auditorium.de: clearaudio statement v2 acryl wood", "url": "https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-statement-v2-acryl-wood"}]
-image: {"src": "../../assets/photos/fade-clearaudio-statement-v2-2.webp", "alt": "The contact that remains: a gold-bodied cartridge at the platter, with the silver-capped spindle, silver lift lever and the black tonearm's cylindrical counterweight housing close by", "fit": "cover", "tone": "graphite", "credit": "Clearaudio"}
-thumb: {"src": "../../assets/photos/fade-clearaudio-statement-v2-2.webp", "alt": "The contact that remains: a gold-bodied cartridge at the platter, with the silver-capped spindle, silver lift lever and the black tonearm's cylindrical counterweight housing close by", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Clearaudio: Statement v2", "url": "https://www.clearaudio.de/en/produkt-laufwerk-statement-v2/"}, {"label": "Clearaudio: Goldfinger Statement v2.1", "url": "https://www.clearaudio.de/en/produkt-tonabnehmer-goldfinger-statement-v2-1/"}, {"label": "The Absolute Sound: Goldfinger Statement v2.1", "url": "https://test.theabsolutesound.com/articles/clearaudio-goldfinger-statement-v2-1-phono-cartridge/"}, {"label": "Enjoy the Music: AXPONA 2025", "url": "https://www.enjoythemusic.com/AXPONA_2025/Bruce/Sunday/"}, {"label": "Naim Audio Community: recent purchases", "url": "https://community.naimaudio.com/t/what-was-the-last-bit-of-gear-you-bought-in-2025/38349/375"}, {"label": "Audiogon: Statement V2 listing", "url": "https://www.audiogon.com/listings/lisbcg7h-clearaudio-statement-v2-turntable-turntables"}, {"label": "What's Best Forum: Goldfinger Statement v2", "url": "https://www.whatsbestforum.com/threads/clearaudio-goldfinger-statement-v2.21657/"}, {"label": "Audio Science Review: vinyl playback discussion", "url": "https://www.audiosciencereview.com/forum/index.php?threads/the-courteous-vinyl-playback-discussion.34143/page-87"}, {"label": "Clearaudio: cartridges", "url": "https://www.clearaudio.info/en/products/cartridges-mc-goldfinger_statement_v2.1.php"}, {"label": "Auditorium (Germany): Statement v2, acrylic and wood", "url": "https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-statement-v2-acryl-wood"}, {"label": "Stereophile: a $1.6 million reunion at AXPONA 2025", "url": "https://www.stereophile.com/content/wilson-d%E2%80%99agostino-clearaudio-dcs-and-stromtank-anchor-16-million-reunion"}, {"label": "Stereophile: T.H.E. Show 2015, day one", "url": "https://www.stereophile.com/content/show-day-one-discoveries"}]
+image: {"src": "../../assets/photos/fade-clearaudio-statement-arm.webp", "alt": "The tangential arm of the Statement over its platter: a black bridge and pillar, a silver lift lever and a gold cartridge beside the record clamp", "fit": "cover", "tone": "graphite", "credit": "Clearaudio"}
+thumb: {"src": "../../assets/photos/fade-clearaudio-statement-arm.webp", "alt": "The tangential arm of the Statement over its platter: a black bridge and pillar, a silver lift lever and a gold cartridge beside the record clamp", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -31,7 +34,7 @@ Nothing solid crosses.
 
 The manoeuvre is repeated on the vertical axis. One might expect the main platter to settle its considerable self onto a thrust surface and grind out its working life there. Instead it is supported by Clearaudio's patented CMB magnetic bearing, with a ground and polished spindle to hold it true while the field takes the load. Around these two places, where very little happens, the company has assembled aluminium, stainless steel and Panzerholz, a platter 98 mm deep, a stand of several levels and an official mass of approximately 350 kg, excluding tonearm and power supply.
 
-All that, for two absences.
+All that, for two absences. *Stereophile* put the price at $300,000 in 2025, which sets the sort of buyer, and the sort of floor, it has in mind.
 
 ## The Gap
 
@@ -61,6 +64,10 @@ Around the rotating parts comes the static mass. Aluminium and stainless steel a
 
 The strangest component hangs. A pendulum, floating in a diamond-coated gyroscopic bearing, serves to keep the chassis level, with gravity supplying the reference. It is the most theatrical element of the design, and it has a sober purpose. A magnetically supported platter and a delicately balanced arm both assume that down is where the designer left it. A floor that yields a little under a great load, or under a passing owner, can quietly revise that assumption.
 
+![A complete Statement V2 at a show: the platter on top, clear acrylic arms below it, then four levels of stand with the round pendulum weight hanging near the floor](../../assets/photos/fade-clearaudio-statement-whole.webp)
+
+*The whole machine at T.H.E. Show in 2015, with the pendulum weight near the floor. Photo: stereophile.com.*
+
 The official figures give approximately 690 × 620 × 1325 mm with the TT1 tonearm fitted. One dealer lists the depth as 570 mm, a difference of five centimetres that a prospective owner should settle before ordering the joiner. Weights circulating on forums run from "600-plus" pounds to 770, the upper value agreeing closely with the official 350 kg and the lower presumably a loose floor. Either way, this is a structural question for the room. A machine 1.3 metres tall and as heavy as several adults is installed; nobody carries it in and tries it on the sideboard.
 
 ## The Same Trick Elsewhere
@@ -69,7 +76,7 @@ The drive principle has company. The owner of a Transrotor Fat Bob S TMD points 
 
 On that surrounding material opinion divides sharply. One sceptic holds that such metalwork is inexpensive to produce. The rejoinder, from the owner of a Clearaudio deck, is that the maker uses high-precision, high-quality materials and builds by hand in-house, which cannot be done cheaply. Both have a point. Turning and balancing large components to close tolerance consumes machine time and skilled labour; whether it consumes enough to account for the asking price is a separate argument, and a livelier one.
 
-The asking price itself moves about. A show report puts it at about $250,000. A forum estimate of about $300,000 includes the TT1 linear arm and a Goldfinger cartridge. A European dealer lists €150,000. Differences of configuration, market, tax and date could account for some of the spread, so any quotation should name the arm, the cartridge, the stand, the delivery and the tax before it is compared with another. The neighbours at this altitude are quoted higher still: the SAT XD1 record player system at north of $350,000, and the OMA K3 at around $400,000 with stand.
+The asking price itself moves about. *Stereophile* gave $200,000 in 2015, soon after the V2 appeared, and $300,000 in 2025. Another 2025 show report puts it at about $250,000. A forum estimate of about $300,000 includes the TT1 linear arm and a Goldfinger cartridge. A European dealer has listed €150,000. Differences of configuration, market, tax and date could account for some of the spread, so any quotation should name the arm, the cartridge, the stand, the delivery and the tax before it is compared with another. The neighbours at this altitude are quoted higher still: the SAT XD1 record player system at north of $350,000, and the OMA K3 at around $400,000 with stand.
 
 Elsewhere the testimony is drier. One observer, noting that the Clearaudio outweighs his SL1300G, doubts that it would sound better in objective listening tests, while finding the assembly instructions interesting. The doubt deserves a serious hearing. Mass is easy to weigh and audible advantage much harder to demonstrate. The way to settle it would be a level-matched blind comparison using identical arms and cartridges, and nobody weighing up this purchase will find a published one to lean on. Another commentator contents himself with calling the magnetic drive "crazy stuff", which could be either verdict.
 
@@ -79,11 +86,15 @@ Even the name wobbles. One used listing is headed Statement V2 and then describe
 
 For a design so occupied with keeping things away from the record, the Statement v2 is notably hospitable to tonearms. The classified description lists four mounting bases, two of them recommended for the TT1, or alternatively room for four pivoted arms. The TT1, developed alongside the turntable, is a tangential design. It aims to carry the stylus along a radius, much as a cutting head travels across the lacquer, and so to avoid the changing tracking-angle error that a pivoted arm accepts as the price of its simplicity. That error generally grows most troublesome towards the label, where the groove passes more slowly under the stylus and a massed choir or a closing brass climax is already short of room. A tangential arm has its best case to make there, in the last minutes of a side.
 
+![The upper half of a Statement at AXPONA 2025: a deep platter, clear acrylic, steel pillars and an arm support engraved Statement TT1](../../assets/photos/fade-clearaudio-statement-platter.webp)
+
+*The platter and the TT1 arm at AXPONA in 2025. Photo: stereophile.com.*
+
 A collector with mono pressings, 78s and stereo records could find real use for several bases, especially since the drive offers 33⅓, 45 and 78 rpm. Each could keep its own arm and cartridge, aligned once and left alone.
 
-![Gold where the groove is met: the engraved Goldfinger Statement body, its stylus exposed above a black reflective surface](../../assets/photos/fade-clearaudio-statement-v2-1.webp)
+![Clearaudio's gold Goldfinger cartridge above its own reflection](../../assets/photos/fade-clearaudio-goldfinger.webp)
 
-*Gold where the groove is met: the engraved Goldfinger Statement body, its stylus exposed above a black reflective surface. Photo: Clearaudio.*
+*The Goldfinger, the maker's own cartridge for the top of the chain. Photo: Clearaudio.*
 
 The Goldfinger included in that $300,000 estimate completes a single-maker chain from platter to stylus. This should simplify the matching of arm and cartridge, and it concentrates responsibility for the result: if something hums, mistracks or drifts, there is one telephone number to call. The phono stage and its loading remain the owner's problem, and deserve a share of the budget that the turntable will be inclined to swallow.
 

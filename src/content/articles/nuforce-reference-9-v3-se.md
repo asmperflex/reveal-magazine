@@ -1,6 +1,6 @@
 ---
 title: "Many Small Capacitors Do the Work of Two"
-seoTitle: "NuForce Reference 9 V3 SE review: owners' reports"
+seoTitle: "NuForce Reference 9 V3 SE review: owners' reports and price"
 brand: "nuforce"
 kind: "review"
 layout: "ledger"
@@ -10,23 +10,25 @@ tier: "high"
 category: "amplification"
 product: "NuForce Reference 9 V3 SE"
 dek: "A tiny Class D monoblock that rebuilt its power supply and changed some minds."
-summary: "Highs: bright. Highs, again: lean."
+summary: "The NuForce Reference 9 V3 SE is a tiny 175-watt Class D monoblock that cost $5,000 a pair in 2010. It kept its maker's tight bass and lost some of the old glare. It suits current-hungry loudspeakers and an owner patient enough to run it in."
 date: "2026-09-25"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$5,000 / pair, US, Home Technology Review, 2010"
+priceUsd: 5000
 type: "Monoblock Power Amplifier"
-pros: ["Tight, deep bass", "Refined, with a very low noise floor"]
-cons: ["Long running-in and warm-up", "Lower gain asks more of the preamplifier"]
+pros: ["Deep, tightly held bass", "Smoother than earlier versions, with very low noise", "175 watts from a chassis you can lift in one hand"]
+cons: ["Long running-in and warm-up", "Lower gain asks more of the preamplifier", "Highs can sound dry at first"]
 pull: "In a plucked bass line, that control is heard at the end of the note: the string stops, and so does the speaker."
-sources: [{"label": "nuforce.com: AVguide.com Ref18 Review", "url": "http://www.nuforce.com/hi/Documents/AVguide.com_Ref18_Review.pdf"}, {"label": "The Absolute Sound: first listen nuforce reference 9 v3 special edition monoblock amplifiers", "url": "https://www.theabsolutesound.com/articles/first-listen-nuforce-reference-9-v3-special-edition-monoblock-amplifiers/"}, {"label": "Audiogon: nuforce reference 9 v3 se solid state", "url": "https://www.audiogon.com/listings/lisbb2a6-nuforce-reference-9-v3-se-solid-state"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/dorkwad/posts?page=6"}, {"label": "Audiogon: class d amps bang for your buck ones", "url": "https://forum.audiogon.com/discussions/class-d-amps-bang-for-your-buck-ones?page=2&sort_order=desc"}, {"label": "hometechnologyreview.com: nuforce reference 9 v3 special edition", "url": "https://hometechnologyreview.com/nuforce-reference-9-v3-special-edition/"}, {"label": "hifi.gxcnc.net", "url": "http://hifi.gxcnc.net/hifidb/view.html?type_x=old&sort_num=15813&pagenum=71&pernum=8&indextype=1"}]
-image: {"src": "../../assets/photos/fade-nuforce-reference-9-v3-se-1.webp", "alt": "Brushed silver, angled side blocks and a single blue LED: the V3 SE from the front, with three vents along its lower edge.", "fit": "cover", "tone": "graphite", "credit": "svhouse.com.vn"}
-thumb: {"src": "../../assets/photos/fade-nuforce-reference-9-v3-se-1.webp", "alt": "Brushed silver, angled side blocks and a single blue LED: the V3 SE from the front, with three vents along its lower edge.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "NuForce: AVguide review of the Reference 18 (PDF)", "url": "http://www.nuforce.com/hi/Documents/AVguide.com_Ref18_Review.pdf"}, {"label": "The Absolute Sound: first listen, Reference 9 V3 SE (2009)", "url": "https://www.theabsolutesound.com/articles/first-listen-nuforce-reference-9-v3-special-edition-monoblock-amplifiers/"}, {"label": "Audiogon: Reference 9 V3 SE, listing", "url": "https://www.audiogon.com/listings/lisbb2a6-nuforce-reference-9-v3-se-solid-state"}, {"label": "Audiogon: Class D amplifiers, bang for your buck", "url": "https://forum.audiogon.com/discussions/class-d-amps-bang-for-your-buck-ones?page=2"}, {"label": "Home Technology Review: Reference 9 V3 SE (2010)", "url": "https://hometechnologyreview.com/nuforce-reference-9-v3-special-edition/"}, {"label": "HiFi database (China): Reference 9 V3 SE", "url": "http://hifi.gxcnc.net/hifidb/view.html?type_x=old&sort_num=15813&pagenum=71&pernum=8&indextype=1"}]
+image: {"src": "../../assets/photos/cut-nuforce-reference-9-v3-se-top.webp", "alt": "Brushed silver, angled side blocks and a single blue LED: the V3 SE from the front, with three vents along its lower edge.", "fit": "contain", "tone": "studio", "credit": "svhouse.com.vn"}
+thumb: {"src": "../../assets/photos/cut-nuforce-reference-9-v3-se-top.webp", "alt": "Brushed silver, angled side blocks and a single blue LED: the V3 SE from the front, with three vents along its lower edge.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
 Highs: bright. Highs, again: lean. Presentation: slightly mechanical where it should have been fluid. By October 2009 the complaints about NuForce's Reference 9 were old enough to be familiar, and so was the praise. Its bass was tightly held, a trait credited to a very high damping factor. Its midrange was open and transparent, its response to transients fast. The task for the third-generation Special Edition was to clear the first list without disturbing the second, and the two are awkwardly close neighbours. Soften an amplifier's treble carelessly and its speed appears to go too.
 
-NuForce kept the engine and revised what surrounded it. The V3 remained a Class D design built on the company's patented analog switching topology, but its feedback path was improved, its control extended over a wider bandwidth and its gain brought down. For the Special Edition, the power supply's capacitor bank was rebuilt as well: where the standard V3 uses two large capacitors, the V3 SE uses an array of small ones. This is the logic of repair. If the switching stage already does its job, look at the feedback that governs it and the reservoir that feeds it.
+NuForce kept the engine and revised what surrounded it. The V3 remained a Class D design built on the company's patented analogue switching topology, but its feedback path was improved, its control extended over a wider bandwidth and its gain brought down. For the Special Edition, the power supply's capacitor bank was rebuilt as well: where the standard V3 uses two large capacitors, the V3 SE uses an array of small ones. This is the logic of repair. If the switching stage already does its job, look at the feedback that governs it and the reservoir that feeds it. A pair cost $5,000, and the obvious buyer already owned the older model and wished its treble would settle.
 
 ## The Fault List
 
@@ -52,17 +54,17 @@ The company's hopes for the array were unusually specific. It wanted more refine
 
 <!-- cut -->
 
-The modulation scheme is where the amplifier departs from common practice. Many Class D designs compare the audio with a fixed-frequency carrier to generate their pulse-width modulation. NuForce's topology, abbreviated SOA, does without that fixed carrier. Modulation is analog, driven by the audio signal itself, inside a closed loop. The output devices still switch; it is the instruction to switch that comes from the music.
+The modulation scheme is where the amplifier departs from common practice. Many Class D designs compare the audio with a fixed-frequency carrier to generate their pulse-width modulation. NuForce's topology, abbreviated SOA, does without that fixed carrier. Modulation is analogue, driven by the audio signal itself, inside a closed loop. The output devices still switch; it is the instruction to switch that comes from the music.
 
-All this sits in a compact enclosure of extruded anodized aluminium, intended to reduce acoustic resonance. It measures 8.5 inches wide, 14 deep and 1.8 high without its feet. The official weight is 9 lb. One professional review says 8 lb and a used-market listing says 7, though the amplifier has presumably not been dieting.
+All this sits in a compact enclosure of extruded anodised aluminium, intended to reduce acoustic resonance. It measures 8.5 inches wide, 14 deep and 1.8 high without its feet. The official weight is 9 lb. One professional review says 8 lb and a used-market listing says 7, though the amplifier has presumably not been dieting.
 
 Inputs are single-ended RCA and true balanced XLR, selected by a switch. Speaker terminals are Eichmann Cable Pods.
 
 Official RMS power is 175 W into 8 ohms, 335 W into 4 ohms and 335 W into 2 ohms. Peak figures, over 20 milliseconds, are 325 W, 650 W and 1300 W respectively. Read the two sets side by side and the limits become clear. Continuous output stops rising below 4 ohms, while the short-term figure doubles again. A loudspeaker that dips to 2 ohms can therefore draw heavily for the length of a drum stroke, but a sustained organ pedal will have to live within the lower number. A used listing offers 190 W into 8 ohms and 300 W into 4 and 2 ohms. It conflicts with the maker's ratings, and the maker's are the ones to trust.
 
-Frequency response is specified as 20 Hz at -0.3 dB to 120 kHz at -3 dB. THD+N is 0.01 percent at 1 kHz, A-weighted, from 1 to 10 W, and signal-to-noise ratio is better than 100 dB at 100 W. The distortion figure covers a single frequency and a modest span of power. That span includes a good deal of domestic listening; it should not be stretched to cover a party.
+Frequency response is specified as 20 Hz at -0.3 dB to 120 kHz at -3 dB. THD+N is 0.01 per cent at 1 kHz, A-weighted, from 1 to 10 W, and signal-to-noise ratio is better than 100 dB at 100 W. The distortion figure covers a single frequency and a modest span of power. That span includes a good deal of domestic listening; it should not be stretched to cover a party.
 
-![One centred blue LED, angled flanks and four metal feet: the front panel carries no visible model number.](../../assets/photos/fade-nuforce-reference-9-v3-se-2.webp)
+![One centred blue LED, angled flanks and four metal feet: the front panel carries no visible model number](../../assets/photos/melt-nuforce-reference-9-v3-se-face.webp)
 
 *One centred blue LED, angled flanks and four metal feet: the front panel carries no visible model number. Photo: noir-et-blanc.com.*
 

@@ -10,23 +10,26 @@ tier: "high"
 category: "loudspeakers"
 product: "Krix Esoterix 1 Mk 2"
 dek: "A tall Australian floorstander, asked by its owners why the top is so polite."
-summary: "A luthier sets the soundpost, that small unglued dowel of spruce standing inside a violin, and for the rest of the instrument's life somebody will want it nudged. A hair this way for a brighter E string, a hair that way for a fuller G."
+summary: "Owners of the Esoterix 1 Mk 2 praise the bass and keep adjusting the treble, with wedges, equalisers and even a second pair of tweeters. The habit says a good deal about how it was voiced."
 date: "2026-09-18"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Floorstanding Speaker"
+price: "A$1,650 / used pair, Australia"
+type: "Three-way floorstander"
+specs: [["Drivers", "8-inch bass, 5-inch mid, 28 mm dome"], ["Response", "30 Hz – 20 kHz"], ["Sensitivity", "88 dB"], ["Impedance", "8 Ω"], ["Size", "940 × 254 × 406 mm"], ["Weight", "30 kg"]]
+specSource: "Figures from Decibel Hi-Fi and owners. For official information, consult Krix."
 pros: ["Welcome weight in a generous room", "Easy, unforced treble"]
 cons: ["Dull to some owners", "A smaller Krix was preferred in one room"]
 pull: "Distance from the wall is the other control, and since it costs nothing it should be the first one tried."
-sources: [{"label": "StereoNET: intergrated amp for krix esoterix", "url": "https://www.stereonet.com/forums/topic/91491-intergrated-amp-for-krix-esoterix/#comment-1474773"}, {"label": "StereoNET: suitable amp for krix", "url": "https://www.stereonet.com/forums/topic/9229-suitable-amp-for-krix/#comment-171630"}, {"label": "StereoNET: small room kdx easily sound nicer then esoterix", "url": "https://www.stereonet.com/forums/topic/9643-small-room-kdx-easily-sound-nicer-then-esoterix/#comment-165675"}]
-image: {"src": "../../assets/photos/fade-krix-esoterix-1-mk-2-1.webp", "alt": "A Krix loudspeaker from the wider range, not the Esoterix 1 Mk 2.", "fit": "cover", "tone": "graphite", "credit": "Krix"}
-thumb: {"src": "../../assets/photos/fade-krix-esoterix-1-mk-2-1.webp", "alt": "A Krix loudspeaker from the wider range, not the Esoterix 1 Mk 2.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "StereoNET: integrated amplifier for Krix Esoterix", "url": "https://www.stereonet.com/forums/topic/91491-intergrated-amp-for-krix-esoterix/#comment-1474773"}, {"label": "StereoNET: suitable amplifier for Krix", "url": "https://www.stereonet.com/forums/topic/9229-suitable-amp-for-krix/#comment-171630"}, {"label": "StereoNET: KDX or Esoterix in a small room", "url": "https://www.stereonet.com/forums/topic/9643-small-room-kdx-easily-sound-nicer-then-esoterix/#comment-165675"}, {"label": "Decibel Hi-Fi (Australia): Esoterix 1 Mk 2 specifications", "url": "https://www.decibelhifi.com.au/esoterix-1-mk2-speakers"}]
+image: {"src": "../../assets/photos/cut-krix-relative.webp", "alt": "A Krix loudspeaker from the maker’s wider range, not the Esoterix 1 Mk 2", "fit": "contain", "tone": "studio", "credit": "Krix"}
+thumb: {"src": "../../assets/photos/cut-krix-relative.webp", "alt": "A Krix loudspeaker from the maker’s wider range, not the Esoterix 1 Mk 2", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 A luthier sets the soundpost, that small unglued dowel of spruce standing inside a violin, and for the rest of the instrument's life somebody will want it nudged. A hair this way for a brighter E string, a hair that way for a fuller G.
 
-Owners of the Krix Esoterix 1 Mk 2, an older Australian floorstander, seem similarly unable to leave it as they found it. They have plugged, or wished to plug, the port at the back. They have been urged to tilt the cabinet so that its tweeter looks up. At least one has stood a second pair of tweeters on top. Each adjustment is modest. Taken together they amount to a design review, conducted in living rooms by the people who have to look at the thing every day.
+Owners of the Krix Esoterix 1 Mk 2, an older Australian floorstander that now changes hands for about A$1,650 a pair, seem similarly unable to leave it as they found it. They have plugged, or wished to plug, the port at the back. They have been urged to tilt the cabinet so that its tweeter looks up. At least one has stood a second pair of tweeters on top. Each adjustment is modest. Taken together they amount to a design review, conducted in living rooms by the people who have to look at the thing every day. Anyone with a large room and a small budget should read it before joining them.
 
 ## The Dome Set Low
 
@@ -56,7 +59,7 @@ Accessories have a habit of parting company with their owners. One second-hand b
 
 Sometimes neither is enough. One owner living in a small flat found the Esoterix overwhelming there. He and his partner preferred Krix's own KDX bookshelf speakers in that room, hearing more delicacy and clarity from them. The smaller box did not have to be better in every respect to be better in that space. It only had to stop asking the room to absorb energy the room could not manage.
 
-The specifications, as quoted by an enthusiast, are straightforward: 88 dB sensitivity for 2.83 volts at one metre, a nominal impedance of 8 ohms and a maximum amplifier power of 150 watts RMS. We have found no figure for bass extension and no cabinet dimensions, so a buyer should take a tape measure to the viewing and some familiar low notes along with it.
+The specifications, as quoted by an enthusiast, are straightforward: 88 dB sensitivity for 2.83 volts at one metre, a nominal impedance of 8 ohms and a maximum amplifier power of 150 watts RMS. A dealer’s listing adds a response of 30 Hz to 20 kHz, without a tolerance, and a cabinet 940 mm tall, 254 mm wide and 406 mm deep. A buyer should still take some familiar low notes to the viewing.
 
 Into 8 ohms, 2.83 volts corresponds to one watt, which makes the sensitivity moderate. Ten watts would bring the nominal output to 98 dB at a metre, and each further 3 dB doubles the demand. That arithmetic helps to explain why one owner insists that the speakers need plenty of power to give their best. A modest amplifier will carry an evening of quiet voices. An explosion at cinema level, with its energy concentrated in the lowest octaves, is a different request. The 150-watt figure, meanwhile, is a ceiling and should not be read as a recommendation.
 

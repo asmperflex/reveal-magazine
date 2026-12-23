@@ -1,6 +1,6 @@
 ---
 title: "Six Picofarads Behind the Urchin Heatsinks"
-seoTitle: "Alchemist Kraken review: owners' reports"
+seoTitle: "Alchemist Kraken review: owners' reports and price"
 brand: "alchemist"
 kind: "review"
 layout: "noir"
@@ -14,13 +14,14 @@ summary: "Step into the side alley and the palace becomes a brick box. Every old
 date: "2026-10-31"
 updated: "2026-12-23"
 readMinutes: 9
+price: "about £399 / 1990s UK, from memory"
 type: "Integrated Amplifier"
 pros: ["Warm, tube-like sound in reviews", "Unusual looks with real heatsinking"]
 cons: ["Modest output before distortion", "No service manual to be had"]
 pull: "And still, reviews spoke of a warm, tube-like sound."
-sources: [{"label": "AudioKarma: desperately looking for bias setting help alchemist kraken adp8", "url": "https://audiokarma.org/forums/threads/desperately-looking-for-bias-setting-help-alchemist-kraken-adp8.1091355/"}, {"label": "diyAudio: transistor question trying to repair alchemist kraken", "url": "https://www.diyaudio.com/community/threads/transistor-question-trying-to-repair-alchemist-kraken.301444/"}, {"label": "Naim Audio Community: best looking vintage hifi gear", "url": "https://community.naimaudio.com/t/best-looking-vintage-hifi-gear/24796/745"}, {"label": "Audiogon: integrated amp for magnepan 1 6qr", "url": "https://forum.audiogon.com/discussions/integrated-amp-for-magnepan-1-6qr/post?postid=618379#618379"}, {"label": "kraken.com: alchemist ai", "url": "https://www.kraken.com/da/features/futures/alchemist-ai"}, {"label": "saba-forum.dl2jas.com: Alchemist Kraken Verstrker", "url": "http://saba-forum.dl2jas.com/index.php/Thread/9595-Alchemist-Kraken-Verst%C3%A4rker/?postID=140359&s=b74c650f2ec5411de2cd95413160bc97e6d12610#post140359"}]
-image: {"src": "../../assets/photos/fade-alchemist-kraken-1.webp", "alt": "A later version of the Kraken, with a brushed silver front panel, gold input and volume knobs, a blue indicator LED and black finned heatsinks along both sides", "fit": "cover", "tone": "graphite", "credit": "alchemisthifi.info"}
-thumb: {"src": "../../assets/photos/fade-alchemist-kraken-1.webp", "alt": "A later version of the Kraken, with a brushed silver front panel, gold input and volume knobs, a blue indicator LED and black finned heatsinks along both sides", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: Kraken bias setting", "url": "https://audiokarma.org/forums/threads/desperately-looking-for-bias-setting-help-alchemist-kraken-adp8.1091355/"}, {"label": "diyAudio: repairing a Kraken", "url": "https://www.diyaudio.com/community/threads/transistor-question-trying-to-repair-alchemist-kraken.301444/"}, {"label": "Naim Audio Community: best-looking vintage hi-fi", "url": "https://community.naimaudio.com/t/best-looking-vintage-hifi-gear/24796/745"}, {"label": "Audiogon: integrated amplifiers for the Magnepan 1.6QR", "url": "https://forum.audiogon.com/discussions/integrated-amp-for-magnepan-1-6qr"}, {"label": "StereoNET: Kraken APD6 owner's listing", "url": "https://www.stereonet.com/forums/topic/533045-fs-alchemist-kraken-apd6-class-a-integrated-amplifier-2-x-55w/"}, {"label": "Hifi Pig: Audio Resurgence Kraken AR6A review", "url": "https://www.hifipig.com/?p=244096"}, {"label": "Audiograde: the history of Alchemist", "url": "https://audiograde.uk/spotlight-on-alchemist-products/"}, {"label": "Saba-Forum (Germany): Alchemist Kraken", "url": "http://saba-forum.dl2jas.com/index.php/Thread/9595-Alchemist-Kraken-Verst%C3%A4rker/"}]
+image: {"src": "../../assets/photos/cut-alchemist-kraken-front.webp", "alt": "The Kraken APD6A Mk II: brushed silver front, three gold knobs, a blue lamp and black heatsinks spreading from both sides.", "fit": "contain", "tone": "studio", "credit": "alchemisthifi.info"}
+thumb: {"src": "../../assets/photos/cut-alchemist-kraken-front.webp", "alt": "The Kraken APD6A Mk II: brushed silver front, three gold knobs, a blue lamp and black heatsinks spreading from both sides.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -30,11 +31,11 @@ The Alchemist Kraken has such a face. In original form it wore a grey-green crac
 
 ## The frontage
 
-It would be premature to hold that against it. A frontage is an argument, and this one was made with conviction. The Kraken arrived from Britain in the 1990s as a boutique integrated amplifier, built in small numbers and known among high-end enthusiasts as something of an exotic. It was sold as a Class-A design, and its appearance did much of the persuading. A rough, mineral-coloured coating suggests laboratory equipment. Spines suggest a great quantity of heat in need of escape, and heat, to a listener raised on the lore of Class-A, suggests current flowing generously whether the music asks for it or not. At least one example was dressed in stainless steel, and later units wear other clothes again.
+It would be premature to hold that against it. A frontage is an argument, and this one was made with conviction. The Kraken came from Alchemist, founded in London in 1989 by people who had left Musical Fidelity, and it was the product that put the firm on the map. Andy Light and Glen Gayle are the names attached to it. A reviewer looking back recalls a price of £399 with its separate power supply. To enthusiasts abroad it was something of an exotic. It was sold as a Class-A design, and its appearance did much of the persuading. A rough, mineral-coloured coating suggests laboratory equipment. Spines suggest a great quantity of heat in need of escape, and heat, to a listener raised on the lore of Class-A, suggests current flowing generously whether the music asks for it or not. At least one example was dressed in stainless steel, and later units wear other clothes again.
 
 The heat is real enough. Reviews remarked that the side heatsinks reached temperatures that hurt, and one Audiogon contributor wrote that the amplifier "runs hot" and called it "pure class-a." The fins themselves have been described as potentially painful to touch. One forum member prefers the original crackle coating, and it is easy to see why: it belongs to the spines in a way that brushed metal does not.
 
-Boutique standing did not keep every unit in rarefied company. Another forum member recalls Richer Sounds, the British retailer, buying up remaining stock of the crackle-finished integrated and its companion CD player, which suggests that some buyers met this exotic creature at a bargain price. That changes nothing inside the case. It does remind us that mystique and market value are separate quantities.
+A reputation for the exotic did not keep every unit in rarefied company. Another forum member recalls Richer Sounds, the British retailer, buying up remaining stock of the crackle-finished integrated and its companion CD player, which suggests that some buyers met this exotic creature at a bargain price. That changes nothing inside the case. It does remind us that mystique and market value are separate quantities.
 
 ## Behind the wall
 
@@ -42,9 +43,9 @@ A DIY analyst has read the inside of an original unit closely, and the reading i
 
 The oddities lie at the edges. Where one might expect an adjustable multiplier to set the quiescent current, there are two MPSA92 transistors wired as diodes. Current limiting is handled by more MPSA92s connected the same way, one pair for the negative branch and another for the positive. Resistor values in the driver and output stages are asymmetric. Unusual choices can be clever ones, but the measurements offer little to suggest that these were.
 
-![The Kraken from the rear: a brushed silver top cover between black finned heatsinks, with gold binding posts, RCA inputs, an IEC inlet and a green earth terminal](../../assets/photos/fade-alchemist-kraken-2.webp)
+![The Kraken from the rear: brushed silver top cover between black finned heatsinks, gold binding posts and RCA inputs.](../../assets/photos/cut-alchemist-kraken-rear.webp)
 
-*The Kraken from the rear: a brushed silver top cover between black finned heatsinks, with gold binding posts, RCA inputs, an IEC inlet and a green earth terminal. Photo: alchemisthifi.info.*
+*From the rear: gold binding posts, RCA inputs, a mains inlet and a green earth terminal, all between the fins. The plate reads "Designed and manufactured in London". Photo: alchemisthifi.info.*
 
 The central finding concerns a much smaller current than the one the Class-A story dwells upon. The analyst found only about 500 microamps running through Q7, in the voltage amplification stage. A transistor must charge and discharge the capacitances around it in order to move its output voltage, and it can do so no faster than the available current allows. A TIP32C is a power device, with far more internal capacitance to feed than a small-signal part. Half a milliamp is a meagre ration for it. The result was a slow slew rate, and high distortion above 10 watts.
 
@@ -70,11 +71,11 @@ One forum analyst went further, suggesting that the Class-A story and the second
 
 The Class-A claim itself deserves a little arithmetic. The unit examined was idling at about 350 milliamps as delivered, and 300 milliamps was suggested as an operating point for Class-A at elevated room levels. If that is the figure for each channel's output stage, ordinary push-pull theory puts the pure Class-A region at roughly one and a half to two watts into 8 ohms, beyond which the amplifier carries on in Class-AB. Two watts can be quite loud through a sensitive loudspeaker. It is still a small room inside a large facade.
 
-Owners have circled the same question from the mains side. One poster notes that the rear panel is marked 110 watts maximum consumption. Another owner, seeing only 0.3 to 0.4 amps drawn from a power conditioner, less than he expected, wondered whether his unit was truly running in Class-A at all. Mains draw and output bias are different measurements, so his reading cannot settle the matter.
+Owners have circled the same question from the mains side. A seller of an APD6 rates his at 55 watts a side, with only the first ten in Class A. One poster notes that the rear panel is marked 110 watts maximum consumption. Another owner, seeing only 0.3 to 0.4 amps drawn from a power conditioner, less than he expected, wondered whether his unit was truly running in Class-A at all. Mains draw and output bias are different measurements, so his reading cannot settle the matter.
 
-![Inside the Kraken: green circuit boards, large black capacitors, brass standoffs, red and black wiring, and gold binding posts](../../assets/photos/fade-alchemist-kraken-3.webp)
+![Inside the Kraken: green circuit boards, large black capacitors, brass standoffs and red and black wiring.](../../assets/photos/fade-alchemist-kraken-inside.webp)
 
-*Inside the Kraken: green circuit boards, large black capacitors, brass standoffs, red and black wiring, and gold binding posts. Photo: alchemisthifi.info.*
+*Inside the Kraken: green circuit boards, large black capacitors, long brass shafts behind the knobs, and gold binding posts. Photo: alchemisthifi.info.*
 
 What happens if the error is removed? The analyst replaced the Q3 and Q4 diode arrangement with a conventional multiplier and raised the Miller capacitor from 6 to 56 picofarads. Distortion came down to 0.16 percent at 30 watts and 20 kHz, and to 0.003 percent in Class-A operation. These are the numbers of a well-behaved amplifier. Whether it remains the amplifier that people liked is the awkward part, since a circuit cured of its second harmonic may also be cured of the quality that made someone want it in the kitchen.
 
@@ -92,6 +93,6 @@ So should anyone who wants an appliance. No service manual is available, and at 
 
 Parts are a further complication. The Sanyo B817 and D1047 transistors reported in one unit are obsolete and hard to find as genuine complementary pairs, while generic copies may arrive ungrouped and need matching. The former chief engineer has said that TIP35 and TIP36 devices were commonly fitted, in F grade, with C grade acceptable in the Kraken. That gives a competent technician somewhere to begin.
 
-The measurement purist will have left already. The buyer drawn to the later relaunch by Audio Resurgence, under the Alchemist name, should know that one Naim forum member noted the absence of a phono stage and of streaming or DAC inputs, while also insisting that it "does sound super and can drive anything." That last judgement sits uneasily beside the advice about easy loads. It concerns the relaunched product, and should not be read backward onto an ageing original.
+The measurement purist will have left already. The buyer drawn to the later relaunch by Audio Resurgence, under the Alchemist name, should know that it is a new amplifier, rated at 50 watts into 8 ohms and priced from £1,250, with moving-magnet phono as a £75 option and no DAC or streaming. One Naim forum member noted those absences while also insisting that it "does sound super and can drive anything." That last judgement sits uneasily beside the advice about easy loads. It concerns the relaunched product, and should not be read backward onto an ageing original.
 
 Who remains? Perhaps someone with a benign 8-ohm loudspeaker, a trustworthy repairer, a tolerance for hot spines and an honest liking for a sound that may owe part of its body to its own imprecision. There is nothing foolish in that liking. People have always been fond of buildings whose fronts told them stories, and some go on living happily in the low brick rooms behind. The harder question belongs to whoever opens the lid with a 56-picofarad capacitor in hand: having seen the side of the house, do you rebuild it to match the front, or leave it as the place somebody loved?

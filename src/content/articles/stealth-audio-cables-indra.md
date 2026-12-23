@@ -10,19 +10,21 @@ tier: "high"
 category: "cables"
 product: "Stealth Audio Cables Indra"
 dek: "An interconnect with an amorphous metal core and a loyal following."
-summary: "A luthier holds a board to the window, raps it with a knuckle and listens for the grain to answer. The spacing, direction and density of those lines, laid down over many seasons, will have their say in the finished instrument, and two boards cut from neighbouring trees may answer quite differently."
+summary: "Stealth's Indra carries music on nine hair-thin wires of amorphous metal, welded cold to its plugs. Which version is which, where owners place it in a system, and who will find it too plain-spoken."
 date: "2026-09-03"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$7,000 / 1 m pair"
+price: "$7,000 / 1 m RCA pair, US"
 priceUsd: 7000
-type: "Interconnect Cable"
+specs: [["Conductor", "amorphous alloy, nine fine wires"], ["Insulation", "porous Teflon"], ["Contacts", "solid silver, cold-welded"], ["Balanced version", "$9,300 for the first metre"], ["Introduced", "about 2003"]]
+specSource: "Figures from Stealth Audio Cables. For official information, consult the maker."
+type: "Interconnect cable"
 pros: ["Transparent midrange with good bass", "Good value used, in older versions"]
 cons: ["Less full than some listeners like", "Long runs are very costly"]
 pull: "The third is the listener who is shopping for warmth."
-sources: [{"label": "stealthaudiocables.com", "url": "http://stealthaudiocables.com/feedback/feedback.pdf"}, {"label": "6moons", "url": "https://6moons.com/audioreviews/stealth4/carbon.html"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=2434"}, {"label": "Positive Feedback: e146 stealth audio cables", "url": "https://positive-feedback.com/audio-analyst/e146-stealth-audio-cables/"}, {"label": "Audiogon: cheated by stealth audio cables", "url": "https://forum.audiogon.com/discussions/cheated-by-stealth-audio-cables/by_member?username=jwpstayman"}, {"label": "Audiogon: stealth audio cables indra rev 08 1 meter rca connectors interconnects", "url": "https://www.audiogon.com/listings/lisbc851-stealth-audio-cables-indra-rev-08-1-meter-rca-connectors-interconnects"}, {"label": "What's Best Forum: master class at kyomi audio chicago", "url": "https://www.whatsbestforum.com/threads/master-class-at-kyomi-audio-chicago.33803/#post-754189"}, {"label": "Head-Fi: the stax thread iii", "url": "https://www.head-fi.org/threads/the-stax-thread-iii.677809/page-154"}, {"label": "soundofstrings.com.hk: stealth audio usa indra v10 rca xlr interconnect cable", "url": "https://soundofstrings.com.hk/en/product/stealth-audio-usa-indra-v10-rca-xlr-interconnect-cable/"}, {"label": "interlinkhouse.com", "url": "http://www.interlinkhouse.com/products/indra/indra.html"}]
-image: {"src": "../../assets/photos/fade-stealth-audio-cables-indra-1.webp", "alt": "Coiled and waiting: white braided Indra interconnects, red lettering on the jacket, black and silver RCA plugs resting on a glossy black surface", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
-thumb: {"src": "../../assets/photos/fade-stealth-audio-cables-indra-1.webp", "alt": "Coiled and waiting: white braided Indra interconnects, red lettering on the jacket, black and silver RCA plugs resting on a glossy black surface", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stealth Audio Cables: customer feedback (PDF)", "url": "http://stealthaudiocables.com/feedback/feedback.pdf"}, {"label": "6moons: Stealth carbon cables", "url": "https://6moons.com/audioreviews/stealth4/carbon.html"}, {"label": "Mono and Stereo: Stealth", "url": "https://www.monoandstereo.com/?p=2434"}, {"label": "Positive Feedback: Stealth Audio Cables", "url": "https://positive-feedback.com/audio-analyst/e146-stealth-audio-cables/"}, {"label": "Audiogon: a complaint about a repair", "url": "https://forum.audiogon.com/discussions/cheated-by-stealth-audio-cables"}, {"label": "Audiogon: Indra Rev 08 listing", "url": "https://www.audiogon.com/listings/lisbc851-stealth-audio-cables-indra-rev-08-1-meter-rca-connectors-interconnects"}, {"label": "What's Best Forum: an evening at Kyomi Audio", "url": "https://www.whatsbestforum.com/threads/master-class-at-kyomi-audio-chicago.33803/"}, {"label": "Head-Fi: Stax headphones", "url": "https://www.head-fi.org/threads/the-stax-thread-iii.677809/page-154"}, {"label": "Sound of Strings (Hong Kong): Indra V10", "url": "https://soundofstrings.com.hk/en/product/stealth-audio-usa-indra-v10-rca-xlr-interconnect-cable/"}, {"label": "Interlinkhouse: Indra", "url": "http://www.interlinkhouse.com/products/indra/indra.html"}, {"label": "Positive Feedback: Indra and Sakra (2018)", "url": "https://positive-feedback.com/reviews/hardware-reviews/indra-sakra-interconnects-stealth-audio"}]
+image: {"src": "../../assets/photos/fade-stealth-indra-coil.webp", "alt": "A coiled pair of white braided Indra cables with the name in red on the jacket and black and silver plugs", "fit": "cover", "tone": "graphite", "credit": "positive-feedback.com"}
+thumb: {"src": "../../assets/photos/fade-stealth-indra-coil.webp", "alt": "A coiled pair of white braided Indra cables with the name in red on the jacket and black and silver plugs", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -42,7 +44,7 @@ Two owners' accounts sit comfortably with that intention. One, who had NBS Omega
 
 ## Nine Threads, Rewound
 
-The Indra did not stay as it was first made. It passed through versions known as EP, P, 08 and V10, and the last of these entered production in February 2011. The earlier ones are no longer built.
+The Indra did not stay as it was first made. It passed through versions known as EP, P, 08 and V10, and the last of these entered production in February 2011. *Positive Feedback* was reviewing a V16 by 2018, at the same price. The earlier ones are no longer built.
 
 The important change concerns the way the fine conductors are arranged. Earlier cables used a distributed Litz geometry with a single core. The V10 uses several cores, its individually insulated strands spiralling in opposing directions at differing diameters and pitches, so that they interact less electromagnetically and are less prone to electrical resonance. Anyone who has watched rope being laid will understand the appeal of the idea even without the mathematics.
 
@@ -60,9 +62,9 @@ The most enthusiastic account is also the oddest. Its author heard a dramatic ch
 
 ## Cold-Welded and Hard to Seat
 
-![Indra in the company of its black pouch and card, red bands marking the black plugs on two white leads](../../assets/photos/fade-stealth-audio-cables-indra-2.webp)
+![A white Indra pair looped over its round black pouch and a card, on a wooden table](../../assets/photos/fade-stealth-indra-pouch.webp)
 
-*Indra in the company of its black pouch and card, red bands marking the black plugs on two white leads. Photo: contrado-audio.nl.*
+*An Indra pair with the pouch and card supplied by the maker. Photo: contrado-audio.nl.*
 
 A conductor this fine has to be joined to something, and here the workshop interest is considerable. Stealth uses its own connectors and attaches the wire without solder, by a high-pressure crimp that forms a cold weld. No third metal is left sitting in the joint, which seems consistent for a designer who had taken such trouble over the first. The contacts are solid silver. The insulation inside the plug is a machined and heavily modified PTFE, and around it sit Kevlar composite frames and shells of carbon fibre and titanium. It is a great deal of construction for so small a part, though a maker preoccupied with mechanical resonance could hardly have been content with a plain metal barrel.
 
@@ -74,9 +76,9 @@ There is a less comfortable story as well. One owner reported that a failed RCA 
 
 ## Who Should Leave It Alone
 
-![Two white braided pairs on wood, their carbon-look plugs told apart by white rings and magenta rings](../../assets/photos/fade-stealth-audio-cables-indra-3.webp)
+![Four Indra plugs in carbon fibre, two marked with white rings and two with magenta rings](../../assets/photos/fade-stealth-indra-plugs.webp)
 
-*Two white braided pairs on wood, their carbon-look plugs told apart by white rings and magenta rings. Photo: contrado-audio.nl.*
+*The carbon-fibre plugs. White and magenta rings tell the channels apart. Photo: contrado-audio.nl.*
 
 The suggested retail price of a one-metre V10 pair with RCA plugs is $7,000. Each additional metre adds $5,700, so a two-metre pair comes to $12,700. In balanced XLR form the first metre is $9,300 and each further metre $7,500. At these prices, moving a component closer to its neighbour may be the best-paid half hour of the week.
 

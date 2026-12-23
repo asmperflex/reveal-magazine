@@ -9,20 +9,22 @@ next: "cards"
 tier: "high"
 category: "digital"
 product: "Exogal Comet"
-dek: "Picture a camera with a superb lens and a viewfinder too dim to frame with."
-summary: "To read the volume setting on an Exogal Comet, some owners have needed a flashlight. The display is E-Ink, it has no light of its own, and unless you are directly in front of it you may not see it at all."
+dek: "A fine converter behind a display that some owners read with a torch."
+summary: "Former Wadia engineers put the money for the $2,500 Comet into programmable logic and left the display unlit. Its control app has since been withdrawn, and its owners still like the sound."
 date: "2026-09-17"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$2,500"
+price: "$2,500 / US; $3,000 as the Comet Plus"
 priceUsd: 2500
-type: "Reference DAC"
+type: "DAC with digital volume control"
+specs: [["PCM", "Up to 32-bit/384 kHz"], ["DSD", "DSD128 over DoP"], ["Output", "2.6 V, RCA and XLR"], ["Output impedance", "9 Ω RCA, 18 Ω XLR"], ["Signal-to-noise", "106.7 dB"], ["Size", "19 × 29.2 cm, 4.2 kg"]]
+specSource: "Figures from published reviews. For official information, consult Exogal."
 pros: ["Surprisingly lively for its size", "Improves with a better power supply"]
 cons: ["Dim display", "The control app was withdrawn"]
 pull: "Into that system went the small, awkward, dimly lit box, and the system woke up, surprisingly well by the owner's account."
-sources: [{"label": "The Absolute Sound: exogal comet digital to analog converter", "url": "https://test.theabsolutesound.com/articles/exogal-comet-digital-to-analog-converter/"}, {"label": "High Fidelity (Poland): exogal comet", "url": "https://highfidelity.pl/news/exogal-comet/"}, {"label": "Dagogo: audio blast umbilical upgrade exogal comet", "url": "https://www.dagogo.com/audio-blast-umbilical-upgrade-exogal-comet/#comment-498908"}, {"label": "hifivision.com: exogal comet dac", "url": "https://www.hifivision.com/threads/exogal-comet-dac.67901/#_xfUid-1-1774946842"}, {"label": "Audiogon: exogal comet or shitt yggdrasil dac", "url": "https://forum.audiogon.com/discussions/exogal-comet-or-shitt-yggdrasil-dac/post?postid=1415676#1415676"}, {"label": "Audiogon: da converters exogal comet digital to analog converter new 2016 08 30 digital", "url": "https://www.audiogon.com/listings/da-converters-exogal-comet-digital-to-analog-converter-new-2016-08-30-digital-4212-van-nuys-ca"}, {"label": "What's Best Forum: a modern wadia x64 4", "url": "https://www.whatsbestforum.com/threads/a-modern-wadia-x64-4.39770/page-2"}, {"label": "connect.de: exogal comet test da wandler 2320474", "url": "https://www.connect.de/testbericht/exogal-comet-test-da-wandler-2320474.html"}, {"label": "lowbeats.de: test exogal comet und ion powerdac", "url": "https://www.lowbeats.de/test-exogal-comet-und-ion-powerdac/"}]
-image: {"src": "../../assets/photos/fade-exogal-comet-3.webp", "alt": "The readout in question: DAC, main, 50, set into the front of a brushed silver case with a black top panel and round recess", "fit": "cover", "tone": "graphite", "credit": "highfidelity.pl"}
-thumb: {"src": "../../assets/photos/fade-exogal-comet-3.webp", "alt": "The readout in question: DAC, main, 50, set into the front of a brushed silver case with a black top panel and round recess", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: Exogal Comet DAC", "url": "https://www.theabsolutesound.com/articles/exogal-comet-digital-to-analog-converter/"}, {"label": "High Fidelity (Poland): Exogal Comet", "url": "https://highfidelity.pl/news/exogal-comet/"}, {"label": "Dagogo: Audio Blast, umbilical upgrade for the Comet", "url": "https://www.dagogo.com/audio-blast-umbilical-upgrade-exogal-comet/#comment-498908"}, {"label": "HiFi Vision (India): Exogal Comet DAC", "url": "https://www.hifivision.com/threads/exogal-comet-dac.67901/#_xfUid-1-1774946842"}, {"label": "Audiogon: Exogal Comet or Schiit Yggdrasil", "url": "https://forum.audiogon.com/discussions/exogal-comet-or-shitt-yggdrasil-dac/post?postid=1415676#1415676"}, {"label": "Audiogon: Exogal Comet listing, 2016", "url": "https://www.audiogon.com/listings/da-converters-exogal-comet-digital-to-analog-converter-new-2016-08-30-digital-4212-van-nuys-ca"}, {"label": "What’s Best Forum: a modern Wadia x64.4", "url": "https://www.whatsbestforum.com/threads/a-modern-wadia-x64-4.39770/page-2"}, {"label": "Connect (Germany): Exogal Comet test", "url": "https://www.connect.de/testbericht/exogal-comet-test-da-wandler-2320474.html"}, {"label": "LowBeats (Germany): Comet and Ion PowerDAC test", "url": "https://www.lowbeats.de/test-exogal-comet-und-ion-powerdac/"}, {"label": "Hi-Fi+: Exogal Comet DAC and power supply", "url": "https://hifiplus.com/articles/exogal-comet-dac-and-power-supply/"}, {"label": "Positive Feedback: Exogal Comet Plus DAC", "url": "https://positive-feedback.com/reviews/hardware-reviews/exogal-comet-plus-dac/"}]
+image: {"src": "../../assets/photos/cut-exogal-comet-front.webp", "alt": "The Exogal Comet in silver with a black top panel and its small display showing 50", "fit": "contain", "tone": "studio", "credit": "highfidelity.pl"}
+thumb: {"src": "../../assets/photos/cut-exogal-comet-front.webp", "alt": "The Exogal Comet in silver with a black top panel and its small display showing 50", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -62,9 +64,9 @@ The rest of the list is practical. Digital inputs comprise asynchronous USB, AES
 
 The casework, for all my remarks about the interface, shows thought. Anodised aluminium forms the top and sides, mounted on an acrylic base to make a constrained-damping structure, and four steel ball bearings serve as feet. The idea is to control resonance by joining dissimilar materials, so that the plastic helps to dissipate energy the metal would otherwise store. The power supply sits outside, in line with its cable, at a useful remove from the audio board.
 
-![Lid off: the green circuit board, capacitors and ribbon cable inside the aluminium chassis, with XLR and RCA jacks along the front edge](../../assets/photos/fade-exogal-comet-2.webp)
+![The Comet with its cover off, showing one large green circuit board](../../assets/photos/fade-exogal-comet-inside.webp)
 
-*Lid off: the green circuit board, capacitors and ribbon cable inside the aluminium chassis, with XLR and RCA jacks along the front edge. Photo: lowbeats.de.*
+*Lid off: one large board, with the logic chips near the middle and the sockets along the edge. Photo: lowbeats.de.*
 
 ## Aberrations
 
@@ -80,9 +82,9 @@ The last fault is subtler. A seller who also modifies these units held that in s
 
 So far, the sceptic is comfortable.
 
-![Round the back of a black pair on a wooden table: analogue outputs, inputs and trigger output above, right and left binding posts below](../../assets/photos/fade-exogal-comet-1.webp)
+![A black Comet stacked on an Ion amplifier, seen from behind](../../assets/photos/fade-exogal-comet-rear.webp)
 
-*Round the back of a black pair on a wooden table: analogue outputs, inputs and trigger output above, right and left binding posts below. Photo: lowbeats.de.*
+*A black Comet, on top, with Exogal’s Ion PowerDAC beneath it. The loudspeaker terminals belong to the Ion. Photo: lowbeats.de.*
 
 ## The Picture It Takes
 

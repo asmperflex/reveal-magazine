@@ -10,21 +10,24 @@ tier: "high"
 category: "cables"
 product: "In-Akustik Referenz LS-4004 Air"
 dek: "We usually praise a cable for what it declines to do: it does not colour, thicken or sharpen."
-summary: "How much inductance does your amplifier expect from its loudspeaker cable? The question is rarely asked in a showroom, yet some amplifiers treat the cable as part of the circuit."
+summary: "In-Akustik holds the wires of its LS-4004 Air apart with plastic guides so that most of what surrounds them is air. What it measures, why a Naim owner should ask first, and what listeners heard."
 date: "2026-08-31"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Speaker Cable"
+price: "€5,600 / 2 × 3 m, Germany, Stereoplay, 2018"
+specs: [["Conductors", "16, each of 24 lacquered copper wires"], ["Insulation", "mainly air, on plastic guides"], ["Inductance", "850 nH measured over 3 m"], ["Capacitance", "830 pF measured over 3 m"], ["Resistance", "0.099 ohm measured"], ["Status", "followed by the LS-4005 Air"]]
+specSource: "Measurements from Stereoplay, January 2018. For official information, consult the maker."
+type: "Loudspeaker cable"
 pros: ["Low capacitance and inductance with air between conductors", "Flexible for its complexity"]
 cons: ["Some amplifiers need a certain length or inductance", "Benefits are hard to prove"]
 pull: "Can such an absence be a fault?"
-sources: [{"label": "in-akustik.com: review international ls 4004 air tested by soundstage", "url": "https://www.in-akustik.com/blog/review-international-ls-4004-air-tested-by-soundstage"}, {"label": "in-akustik.com", "url": "https://www.in-akustik.com/blog/tag/LS-4004-AIR"}, {"label": "in-akustik.com: a glimpse through the keyhole ls 4004 air no 2", "url": "https://www.in-akustik.com/blog/a-glimpse-through-the-keyhole-ls-4004-air-no-2"}, {"label": "Naim Audio Community: inakustik referenz ls803 speaker cable", "url": "https://community.naimaudio.com/t/inakustik-referenz-ls803-speaker-cable/10424/13"}, {"label": "Audiogon: 10k speaker cables", "url": "https://forum.audiogon.com/discussions/10k-speaker-cables/post?postid=1714303"}, {"label": "Naim Audio Community: inakustik referenz ls803 speaker cable", "url": "https://community.naimaudio.com/t/inakustik-referenz-ls803-speaker-cable/10424/10"}, {"label": "Audiogon: 10k speaker cables", "url": "https://forum.audiogon.com/discussions/10k-speaker-cables/post?postid=1651957"}, {"label": "in-akustik.at: blick durchs schluesselloch ls 4004 air no1", "url": "https://in-akustik.at/blog/blick-durchs-schluesselloch-ls-4004-air-no1"}, {"label": "in-akustik.de: blick durchs schluesselloch ls 4004 air no2", "url": "https://in-akustik.de/blog/blick-durchs-schluesselloch-ls-4004-air-no2"}]
-image: {"src": "../../assets/photos/fade-in-akustik-referenz-ls-4004-air-1.webp", "alt": "Black LS-4004 Air leads with silver-finished spade and banana plugs, and red rings at the cable ends.", "fit": "cover", "tone": "graphite", "credit": "fidelity-magazine.com"}
-thumb: {"src": "../../assets/photos/fade-in-akustik-referenz-ls-4004-air-1.webp", "alt": "Black LS-4004 Air leads with silver-finished spade and banana plugs, and red rings at the cable ends.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "In-Akustik: the SoundStage! review", "url": "https://www.in-akustik.com/blog/review-international-ls-4004-air-tested-by-soundstage"}, {"label": "In-Akustik: posts on the LS-4004 Air", "url": "https://www.in-akustik.com/blog/tag/LS-4004-AIR"}, {"label": "In-Akustik: a test listener's report, no. 2", "url": "https://www.in-akustik.com/blog/a-glimpse-through-the-keyhole-ls-4004-air-no-2"}, {"label": "Naim Audio Community: In-Akustik LS-803", "url": "https://community.naimaudio.com/t/inakustik-referenz-ls803-speaker-cable/10424/13"}, {"label": "Audiogon: speaker cables at $10,000", "url": "https://forum.audiogon.com/discussions/10k-speaker-cables/post?postid=1714303"}, {"label": "Naim Audio Community: In-Akustik and Naim amplifiers", "url": "https://community.naimaudio.com/t/inakustik-referenz-ls803-speaker-cable/10424/10"}, {"label": "Audiogon: In-Akustik in owners' systems", "url": "https://forum.audiogon.com/discussions/10k-speaker-cables/post?postid=1651957"}, {"label": "In-Akustik Austria: a test listener's report, no. 1", "url": "https://in-akustik.at/blog/blick-durchs-schluesselloch-ls-4004-air-no1"}, {"label": "Stereoplay (Germany): LS-4004 Air test, January 2018 (PDF)", "url": "https://in-akustik.com/downloads/testbericht_in-akustik_ls-4004-air_stereoplay-01-2018.pdf"}, {"label": "Hi-Fi News: the later LS-4005 Air, measured", "url": "https://www.hifinews.com/content/akustik-ref-ls-4005-air"}]
+image: {"src": "../../assets/photos/fade-in-akustik-ls-4004-plugs.webp", "alt": "Four black LS-4004 Air leads side by side, two ending in silver spades and two in banana plugs, with red rings at the joints", "fit": "cover", "tone": "graphite", "credit": "fidelity-magazine.com"}
+thumb: {"src": "../../assets/photos/fade-in-akustik-ls-4004-plugs.webp", "alt": "Four black LS-4004 Air leads side by side, two ending in silver spades and two in banana plugs, with red rings at the joints", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
-How much inductance does your amplifier expect from its loudspeaker cable? The question is rarely asked in a showroom, yet some amplifiers treat the cable as part of the circuit. Their designers have left something out on the assumption that the wire will supply it. So when owners pass around a figure of 0.11 µH per metre for the In-Akustik Referenz LS-4004 Air, attributed to a Canadian distributor, and set it beside a stated minimum load of 3.5 µH for Naim amplification, taste has to wait its turn. On paper, at least, two well-regarded products may have no business being joined.
+How much inductance does your amplifier expect from its loudspeaker cable? The question is rarely asked in a showroom, yet some amplifiers treat the cable as part of the circuit, and a buyer with €5,600 to spend on two three-metre lengths ought to know whether theirs is one. Their designers have left something out on the assumption that the wire will supply it. So when owners pass around a figure of 0.11 µH per metre for the In-Akustik Referenz LS-4004 Air, attributed to a Canadian distributor, and set it beside a stated minimum load of 3.5 µH for Naim amplification, taste has to wait its turn. On paper, at least, two well-regarded products may have no business being joined.
 
 We usually praise a cable for what it declines to do: it does not colour, thicken or sharpen. Can such an absence be a fault? An amplifier that relies on its neighbour has made an arrangement, and a neighbour that brings almost nothing has broken it without doing anything at all. The LS-4004 Air is meant to add no signature of its own. For one kind of amplifier, the trouble begins precisely where that intention succeeds.
 
@@ -48,13 +51,13 @@ For everyone else the sum may hold no warning whatever. An amplifier that does n
 
 ## Air, Held in Place
 
-The LS-4004 Air is built from multiple fine conductors, and they are not left to lie where they fall. A system of guides and isolators holds them in a particular wind, at a particular separation.
+The LS-4004 Air is built from sixteen conductors, each a braid of 24 lacquered copper wires round a plastic core, and they are not left to lie where they fall. A system of guides and isolators holds them in a particular wind, at a particular separation.
 
 This is the heart of the design, because a cable's inductance and capacitance depend heavily on geometry: how far the outgoing and returning conductors sit from each other, how they cross, and what lies between them. The two quantities tend to pull in opposite directions. Bring the conductors close and inductance falls while capacitance tends to rise; move them apart and the reverse happens. Dividing the path among many fine conductors and controlling their positions is one way of negotiating that exchange. A guide that fixes the spacing also improves the odds that the geometry chosen at the factory will survive the bends behind an equipment rack.
 
-![The silver anodised housing, engraved with the model name, where two black leads enter; at right, the dark mesh sleeve and its copper-coloured strands.](../../assets/photos/fade-in-akustik-referenz-ls-4004-air-2.webp)
+![A silver collar engraved inakustik Referenz LS-4004 Air, where two black leads enter a thick braided sleeve](../../assets/photos/fade-in-akustik-ls-4004-collar.webp)
 
-*The silver anodised housing, engraved with the model name, where two black leads enter; at right, the dark mesh sleeve and its copper-coloured strands. Photo: fidelity-magazine.com.*
+*The aluminium collar carries the model name. Copper shows through the braid. Photo: fidelity-magazine.com.*
 
 The cable is very thick. It is also described as extremely flexible, a combination that its size would not lead one to expect. A stiff cable of large gauge pulls at binding posts and has opinions about where the rack may stand. One that bends readily is easier to route and less inclined to lever against the terminals.
 
@@ -64,9 +67,9 @@ A Pure Silver variant received a Fidelity Award in 2020. The honour belongs to t
 
 As for purpose, In-Akustik's aim is a connection faithful in tone, one that keeps the timbre of instruments and the placing of images intact. The cable is presented as suitable for high-end systems at any level. That is a generous invitation, and the Naim question shows why it needs a condition attached: suitability here has less to do with the level of a system than with the circuit at the amplifier's output.
 
-![Black braided sleeve with brown accents and two aluminium collars, dividing into separate insulated conductors with banana plugs and spade terminals.](../../assets/photos/fade-in-akustik-referenz-ls-4004-air-3.webp)
+![Two LS-4004 Air cables in dark braided sleeves, each dividing at an aluminium collar into two black leads with silver plugs](../../assets/photos/fade-in-akustik-ls-4004-ends.webp)
 
-*Black braided sleeve with brown accents and two aluminium collars, dividing into separate insulated conductors with banana plugs and spade terminals. Photo: fidelity-magazine.com.*
+*Each cable divides at the collar into two leads for the terminals. Photo: fidelity-magazine.com.*
 
 ## Numbers Nobody Has Signed
 
@@ -78,7 +81,7 @@ Explanations are easy to imagine. Figures can be taken per conductor or per loop
 
 Suppose the true value were several times higher. Taking 0.433 purely as an illustration, 3.5 µH would arrive at about eight metres: still a long run, though no longer an absurd one.
 
-In-Akustik's description of this model does not state its conductor material, dielectric or shielding, or confirm its electrical values, so a buyer should ask the distributor in writing. Request loop inductance and capacitance per metre, with the measuring frequency, and put the answer in front of the amplifier's maker. A company that holds its conductors so deliberately in place ought to be well equipped to say what results.
+A magazine has put one length on the bench. The German *Stereoplay* measured 850 nH and 830 pF in January 2018, for a cable sold in three-metre lengths. If those are totals for the length, the inductance is about 0.28 µH per metre, and 3.5 µH would take about twelve metres. The Naim warning survives, in a milder form. A careful buyer should still ask the distributor in writing. Request loop inductance and capacitance per metre, with the measuring frequency, and put the answer in front of the amplifier's maker. A company that holds its conductors so deliberately in place ought to be well equipped to say what results.
 
 A smaller doubt concerns the excess. Cable is sold in lengths and rooms are not, and one forum member questioned the "non-inductive" way of tidying whatever is left over. The thought behind such a method is plain enough, since a neat coil is, electrically, a coil. Whether a given manner of folding achieves what its name promises in a cable of this construction is another matter. Nor should a Naim owner be tempted to run the idea in reverse and wind the surplus into a remedy. An improvised coil is no substitute for a specified load.
 

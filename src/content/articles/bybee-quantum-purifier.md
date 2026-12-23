@@ -10,19 +10,21 @@ tier: "high"
 category: "cables"
 product: "Bybee Quantum Purifier"
 dek: "A small part said to quiet the noise in the current. Where it acts is the question."
-summary: "Three megahertz is the figure that matters in a German studio magazine's measurements of the Small Slipstream Quantum Purifier. Above it, the little cylinder begins to behave inductively, much as a ferrite core threaded onto a wire would."
+summary: "A sealed cylinder said to come from submarine research, measured in Germany and found to act only above three megahertz. What is inside the Bybee Quantum Purifier, what listeners report, and how to try one fairly."
 date: "2026-09-07"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$85 / each, 2002"
+price: "$85 / each, US, Enjoy the Music, 2002"
 priceUsd: 85
-type: "Power Conditioner"
-pros: ["Easy to add without opening equipment", "Discreet and passive"]
-cons: ["Its measured effect lies at three megahertz, far above the music", "Price is high for the parts"]
+specs: [["Large", "2 in long, 15 A, 14-gauge leads"], ["Small", "1 in long, 4.3 A, 18-gauge leads"], ["Resistance", "about 0.1 ohm (2002)"], ["Rating", "more than 1,000 V"]]
+specSource: "Figures from Enjoy the Music, 2002. For official information, consult the maker."
+type: "In-line noise device"
+pros: ["Passive, small and free of controls", "A 2002 reviewer ranked it above costly cable"]
+cons: ["No measured effect in the audio band", "Must be soldered in series, which may void a warranty"]
 pull: "This is no proof of an audible fault."
-sources: [{"label": "Enjoy the Music", "url": "https://www.enjoythemusic.com/magazine/equipment/1202/bybee.htm"}, {"label": "6moons", "url": "http://6moons.com/audioreviews/bybee/bybee.html"}, {"label": "diyAudio: bybee quantum purifier experience", "url": "https://www.diyaudio.com/community/threads/bybee-quantum-purifier-experience.13058/page-8"}, {"label": "Audiogon: anybody using bybee diy quantum purifiers", "url": "https://forum.audiogon.com/discussions/anybody-using-bybee-diy-quantum-purifiers?highlight=sonic%2Bimpact"}, {"label": "Steve Hoffman Music Forums: fan of the bybee quantum purifier interesting article concerning room", "url": "https://forums.stevehoffman.tv/threads/fan-of-the-bybee-quantum-purifier-interesting-article-concerning-room-temperature-superconductors.329840/"}, {"label": "diyAudio: bybee quantum purifier experience", "url": "https://www.diyaudio.com/community/threads/bybee-quantum-purifier-experience.13058/#_xfUid-1-1765510807"}, {"label": "stereo.ru: n e audio bach music server", "url": "https://stereo.ru/news/n-e-audio-bach-music-server/70143#70143"}, {"label": "gecom-technologies.com: Bybee Quantum Purifier Teil2", "url": "https://www.gecom-technologies.com/wp-content/uploads/2019/02/Bybee_Quantum_Purifier_Teil2.pdf"}]
-image: {"src": "../../assets/photos/fade-bybee-quantum-purifier-1.webp", "alt": "A black shell lies open to show its grey fibrous filling; below it, a copper-ended cylinder wrapped in grey fibres, with two silver leads.", "fit": "cover", "tone": "graphite", "credit": "laventure.net"}
-thumb: {"src": "../../assets/photos/fade-bybee-quantum-purifier-1.webp", "alt": "A black shell lies open to show its grey fibrous filling; below it, a copper-ended cylinder wrapped in grey fibres, with two silver leads.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: Bybee Quantum Purifiers (2002)", "url": "https://www.enjoythemusic.com/magazine/equipment/1202/bybee.htm"}, {"label": "6moons: Bybee", "url": "http://6moons.com/audioreviews/bybee/bybee.html"}, {"label": "diyAudio: Bybee Quantum Purifier experience", "url": "https://www.diyaudio.com/community/threads/bybee-quantum-purifier-experience.13058/page-8"}, {"label": "Audiogon: DIY Bybee purifiers", "url": "https://forum.audiogon.com/discussions/anybody-using-bybee-diy-quantum-purifiers"}, {"label": "Steve Hoffman Music Forums: Bybee and superconductors", "url": "https://forums.stevehoffman.tv/threads/fan-of-the-bybee-quantum-purifier-interesting-article-concerning-room-temperature-superconductors.329840/"}, {"label": "stereo.ru (Russia): a music server with Bybee parts", "url": "https://stereo.ru/news/n-e-audio-bach-music-server/70143#70143"}, {"label": "Gecom Technologies (Germany): Bybee measurements, part 2 (PDF)", "url": "https://www.gecom-technologies.com/wp-content/uploads/2019/02/Bybee_Quantum_Purifier_Teil2.pdf"}]
+image: {"src": "../../assets/photos/fade-bybee-purifier-open.webp", "alt": "A Bybee purifier taken apart: the black shell above, and below it a cylinder wrapped in grey fibre with copper ends and two silver leads", "fit": "cover", "tone": "graphite", "credit": "laventure.net"}
+thumb: {"src": "../../assets/photos/fade-bybee-purifier-open.webp", "alt": "A Bybee purifier taken apart: the black shell above, and below it a cylinder wrapped in grey fibre with copper ends and two silver leads", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -52,9 +54,9 @@ The particular enemy is 1/f noise, also called flicker noise, whose energy rises
 
 Bybee offered earlier versions to audio and video enthusiasts until about five years before the Slipstream generation arrived. The newer devices are described as carbon-fibre based and using nanotechnology, and there is a silver and carbon-fibre variant for digital circuits.
 
-![Two cylinders in black heat-shrink, with thin bare leads, rest across the grey scale of a string action gauge: the whole visible design in very little space.](../../assets/photos/fade-bybee-quantum-purifier-2.webp)
+![Two small black cylinders with short leads lying on a steel ruler marked in inches](../../assets/photos/fade-bybee-purifier-gauge.webp)
 
-*Two cylinders in black heat-shrink, with thin bare leads, rest across the grey scale of a string action gauge: the whole visible design in very little space. Photo: vhaudio.com.*
+*Two purifiers against a steel rule: the body is about an inch long. Photo: vhaudio.com.*
 
 A classified formula, by definition, cannot be examined. Critics point to the absence of published research by Bybee on the subject, and have noted that he does not appear in a Stanford physics faculty listing. Neither observation shows that the military history is false. Both leave it resting on the word of those who tell it.
 
@@ -84,9 +86,9 @@ For a reader inclined to try it, the sensible course is narrow. This is a late a
 
 Attend to the mains first. One view treats the purifier as a polisher, to be preceded by coarse and medium-grade filtration of both common-mode and transverse-mode noise. There is also overlap to consider. An owner who fed every component from a TAD AC Power Purifier incorporating Bybee technology heard a system-wide improvement, after which additional Bybee filters at the loudspeakers became subtle. A good conditioner or power cord may, as some maintain, make the larger difference; others regard the small insert as the cheaper alternative to new cords. Compare before multiplying.
 
-![A black cylindrical body with two insulated leads ending in gold-coloured tips, photographed on white with nothing to suggest what lies within.](../../assets/photos/fade-bybee-quantum-purifier-3.webp)
+![A black Bybee cylinder with an insulated lead at each end, tipped in gold](../../assets/photos/cut-bybee-purifier-black.webp)
 
-*A black cylindrical body with two insulated leads ending in gold-coloured tips, photographed on white with nothing to suggest what lies within. Photo: partsconnexion.com.*
+*A later version with insulated leads. Nothing outside suggests what lies within. Photo: partsconnexion.com.*
 
 If the loudspeakers are the experiment, begin at the driver terminals, in series with the voice coil. That is where the designer's principle of working as far downstream as possible leads. One unit per driver terminal is the general recommendation for a home builder, which means two for each driver and a budget that grows quickly in a three-way design. Talon Audio has gone further, with two purifiers at both the positive and negative terminals of every driver. Follow the maker's sizing: Large for woofers and large midrange drivers; Small for tweeters, smaller midrange units and lower-current circuits.
 

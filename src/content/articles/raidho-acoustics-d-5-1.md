@@ -10,25 +10,27 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Raidho Acoustics D-5.1"
 dek: "The second attempt at a flagship, written around the faults of the first."
-summary: "The D-5 had a raised shelf in the bass. It also had a hollow in the presence region, two to three decibels deep, where the midrange hands over to the tweeter."
+summary: "Raidho rebuilt the midrange of its D-5 and rewrote the crossover to mend a hump in the bass and a hollow above it. One reviewer called the change dramatic, and still reached for the foam plugs."
 date: "2026-09-18"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$225,000 / pair, black"
+price: "$225,000 / pair in black, US"
 priceUsd: 225000
-type: "Floorstanding Speaker"
+type: "Three-way floorstander"
+specs: [["System", "Three-way, seven drivers"], ["Tweeter", "Sealed ribbon"], ["Response", "25 Hz – 50 kHz"], ["Sensitivity", "89 dB"], ["Impedance", "Above 6 Ω"], ["Weight", "165 kg each"]]
+specSource: "Figures from Raidho and The Absolute Sound. For official information, consult Raidho."
 pros: ["Tames the earlier model's bass hump", "Ports can be tuned to the room"]
 cons: ["Bass still needs care in placement", "A smaller sibling may offer most of it"]
 pull: "A large room that absorbs low frequencies generously may welcome the ports open."
-sources: [{"label": "raidho.dk: products old", "url": "https://www.raidho.dk/de/products-old/td6"}, {"label": "raidho.dk", "url": "https://www.raidho.dk/products/td6"}, {"label": "The Absolute Sound", "url": "https://www.theabsolutesound.com/articles/raidho-d-51/"}, {"label": "Stereophile: dealer events cambridge canada thursday", "url": "https://www.stereophile.com/content/dealer-events-cambridge-canada-thursday?qt-related_posts=0#qt-related_posts"}, {"label": "Audiogon: for trade raidho acoustics d5 1 loudspeakers walnut burl full range", "url": "https://www.audiogon.com/listings/lisa2cda-for-trade-raidho-acoustics-d5-1-loudspeakers-walnut-burl-full-range"}, {"label": "vnexpress.net: loa cao 2 met gia 5 7 ty tai ha noi 3508340", "url": "https://vnexpress.net/loa-cao-2-met-gia-5-7-ty-tai-ha-noi-3508340.html"}, {"label": "abtec.co.nz: RAIDHO ACOUSTICS D5 1", "url": "https://www.abtec.co.nz/product/8852-RAIDHO-ACOUSTICS-D5-1"}]
-image: {"src": "../../assets/photos/fade-raidho-acoustics-d-5-1-1.webp", "alt": "The D-5.1 in dark grey with a burl-veneered flank, its drive units stacked in a single vertical line.", "fit": "cover", "tone": "graphite", "credit": "bestofhighend.com"}
-thumb: {"src": "../../assets/photos/fade-raidho-acoustics-d-5-1-1.webp", "alt": "The D-5.1 in dark grey with a burl-veneered flank, its drive units stacked in a single vertical line.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Raidho: earlier products", "url": "https://www.raidho.dk/de/products-old/td6"}, {"label": "Raidho: the later TD6", "url": "https://www.raidho.dk/products/td6"}, {"label": "The Absolute Sound: Raidho D-5.1", "url": "https://www.theabsolutesound.com/articles/raidho-d-51/"}, {"label": "Stereophile: dealer events, Cambridge, Canada", "url": "https://www.stereophile.com/content/dealer-events-cambridge-canada-thursday?qt-related_posts=0#qt-related_posts"}, {"label": "Audiogon: used D-5.1 listing", "url": "https://www.audiogon.com/listings/lisa2cda-for-trade-raidho-acoustics-d5-1-loudspeakers-walnut-burl-full-range"}, {"label": "VnExpress (Vietnam): the D-5.1 shown in Hanoi", "url": "https://vnexpress.net/loa-cao-2-met-gia-5-7-ty-tai-ha-noi-3508340.html"}, {"label": "Abtec (New Zealand): Raidho D-5.1", "url": "https://www.abtec.co.nz/product/8852-RAIDHO-ACOUSTICS-D5-1"}]
+image: {"src": "../../assets/photos/cut-raidho-d-5-1-pair.webp", "alt": "A pair of Raidho D-5.1 loudspeakers in reddish-brown burl with black baffles", "fit": "contain", "tone": "studio", "credit": "audio-absolute.com"}
+thumb: {"src": "../../assets/photos/cut-raidho-d-5-1-pair.webp", "alt": "A pair of Raidho D-5.1 loudspeakers in reddish-brown burl with black baffles", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
-The D-5 had a raised shelf in the bass. It also had a hollow in the presence region, two to three decibels deep, where the midrange hands over to the tweeter. These were the flagship's faults, and they are now the opening lines of its successor's biography.
+The D-5 had a raised shelf in the bass. It also had a hollow in the presence region, two to three decibels deep, where the midrange hands over to the tweeter. These were the flagship's faults, and they are now the opening lines of its successor's biography. The Raidho D-5.1 costs $225,000 a pair in black, and it is written for the owner of a large room who found the D-5 almost right.
 
-Raidho Acoustics brought out the D-5.1 at around the time of CES 2016. It kept the tall, curve-sided cabinet, the dimensions and the broad three-way architecture of the D-5, replaced the midrange drivers and rewrote parts of the crossover. Those who already owned the older loudspeaker were offered a factory route to the new one for $32,000, a sum that would ordinarily buy a very serious pair of loudspeakers and here buys a set of corrections.
+Raidho Acoustics brought out the D-5.1 at around the time of CES 2016. It kept the tall, curve-sided cabinet, the dimensions and the broad three-way architecture of the D-5, replaced the midrange drivers and rewrote parts of the crossover. Those who already owned the older loudspeaker were offered an upgrade to the new one for $32,000, including a two-day visit, a sum that would ordinarily buy a very serious pair of loudspeakers and here buys a set of corrections.
 
 Revisions of this weight have precedents. The reviewer for *The Absolute Sound* called the improvement dramatic, and set it beside Magico's progress from the Mini to the Q1 and MartinLogan's from the CLS to the CLX. In each case a maker returned to a known idea and altered what one could reasonably expect of it. The comparison is generous. It is also strictly a family matter: it tells us how far the D-5.1 has travelled from its own starting point, and leaves open how it stands against everyone else.
 
@@ -78,15 +80,15 @@ The reviewer found further help from Stein Music System H2 Harmonizers placed be
 
 Perspective on the low end came from outside the family. Set against Magico's M Pro partnered with JL Audio's Gotham subwoofers, the D-5.1 was judged still a far cry from that combination in the bass. The contest pits one pair of cabinets against another with dedicated subwoofers in support, a more elaborate arrangement altogether, yet a buyer at this level is entitled to stage it. The same buyer should treat Raidho's quoted range of 25 Hz to 50 kHz as a description of reach, since it generally appears without a decibel tolerance and so cannot say how evenly the lowest notes arrive.
 
-Even the location of the ports is disputed, some accounts placing them at the front and others at the rear. In a domestic room the distinction matters, because rear vents generally make the distance to the wall behind a more delicate variable. A prospective owner should look at the actual cabinet before drawing up a floor plan.
+Even the location of the ports is reported differently from one dealer to the next. *The Absolute Sound*, which had the loudspeaker in the room and its plugs in hand, describes them as firing forwards. That makes the distance to the wall behind a less delicate variable, though hardly one to ignore with four bass drivers a side.
 
 ## The Shadow in the Room
 
 The physical facts are blunt. The D-5.1 weighs 165 kg. It stands 1,950 mm tall, 250 mm wide and 680 mm deep, growing to 2,085 mm in height and 815 mm in depth once feet and spikes are counted. The Brazilian listing offers 2,010 by 250 by 670 mm. By any of these accounts it is a narrow object, taller than most of the people who will own it, to be positioned with care and then, preferably, left alone.
 
-![A pair in reddish-brown burl with black baffles and black metal bases: two copies of the second edition.](../../assets/photos/fade-raidho-acoustics-d-5-1-2.webp)
+![The drivers of a D-5.1 stacked in one vertical line in a dark grey baffle](../../assets/photos/fade-raidho-d-5-1-drivers.webp)
 
-*A pair in reddish-brown burl with black baffles and black metal bases: two copies of the second edition. Photo: audio-absolute.com.*
+*The line of drivers in a dark grey baffle. The burl veneer shown at the top of the page is the dearer finish. Photo: bestofhighend.com.*
 
 The prices carry their own variant readings. *The Absolute Sound* gives $225,000 in black and $250,000 in walnut burl. Dealer listings show $236,000, with a walnut premium of $29,500 against the magazine's $25,000. Whichever column one consults, the choice of veneer costs nearly as much as the upgrade from a D-5.
 

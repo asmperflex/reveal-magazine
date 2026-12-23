@@ -1,6 +1,6 @@
 ---
 title: "Musical Fidelity A1 Divides the People Who Know It Best"
-seoTitle: "Musical Fidelity A1 review: owners' reports"
+seoTitle: "Musical Fidelity A1 review: owners' reports and price"
 brand: "musical-fidelity"
 kind: "review"
 layout: "classic"
@@ -10,23 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Musical Fidelity A1"
 dek: "A small, hot Class A integrated that its best-informed listeners cannot agree about."
-summary: "Two owners compared the A1 with the same rival, a Class D amplifier called the 3E Audio A7. One found the A1 clearly better."
+summary: "The Musical Fidelity A1 is a slim, very hot Class A integrated from the 1980s, reissued in 2023 and priced at $1,779. Admirers hear a warmth close to valves; careful testers hear no difference. It is for a small room and an easy loudspeaker."
 date: "2026-09-27"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,779 / US, Stereophile, 2024"
+priceUsd: 1779
 type: "Integrated Amplifier"
-pros: ["Tube-like warmth with solid-state power", "Much loved for decades"]
-cons: ["Runs very hot", "Old volume controls and capacitors fail"]
-pull: "Its admirers call the character nearly tube-like, with solid-state power underneath."
-sources: [{"label": "Hi-Fi+: musical fidelity a1 integrated amplifier", "url": "https://test.hifiplus.com/articles/musical-fidelity-a1-integrated-amplifier/"}, {"label": "Stereophile: musical fidelity a1 integrated amplifier page 2", "url": "https://www.stereophile.com/content/musical-fidelity-a1-integrated-amplifier-page-2?qt-related_posts=1#qt-related_posts"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/!ev/artykuly/18_07_2008/musical.html"}, {"label": "diyAudio: musical fidelity a1 martin kuhne pdf", "url": "https://www.diyaudio.com/community/attachments/musical-fidelity-a1-martin-kuhne-pdf.1376850/"}, {"label": "AudioKarma: musical fidelity a1 the new version", "url": "https://audiokarma.org/forums/threads/musical-fidelity-a1-the-new-version.1086440/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/getting-tired-of-the-d-sound.70613/page-3#post-2565343"}, {"label": "Audiogon: musical fidelity a1 experiences", "url": "https://forum.audiogon.com/discussions/musical-fidelity-a1-experiences"}, {"label": "tradera.com: british fidelity a1 integrerad class a forstarkare", "url": "https://www.tradera.com/en/item/170613/753777333/british-fidelity-a1-integrerad-class-a-forstarkare"}, {"label": "canuckaudiomart.com", "url": "https://www.canuckaudiomart.com/forum/viewtopic.php?f=9&t=19025&view=previous"}]
-image: {"src": "../../assets/photos/fade-musical-fidelity-a1-1.webp", "alt": "From the wider British Fidelity range, not the Musical Fidelity A1.", "fit": "cover", "tone": "graphite", "credit": "gearpatrol.com"}
-thumb: {"src": "../../assets/photos/fade-musical-fidelity-a1-1.webp", "alt": "From the wider British Fidelity range, not the Musical Fidelity A1.", "fit": "cover", "tone": "graphite"}
+pros: ["Warm, almost valve-like tone, say admirers", "Phono stage for both magnets and coils", "The reissue has separate supplies for each channel"]
+cons: ["Runs very hot and draws 91 watts at idle", "Class A power ends near 10 watts, says Hi-Fi News", "Old units often need new controls and capacitors"]
+pull: "A better route out is a reasonable thing to want, and what it does for longevity over decades is a question that only decades can answer."
+sources: [{"label": "Hi-Fi+: Musical Fidelity A1 review", "url": "https://hifiplus.com/articles/musical-fidelity-a1-integrated-amplifier/"}, {"label": "Stereophile: Musical Fidelity A1 review", "url": "https://www.stereophile.com/content/musical-fidelity-a1-integrated-amplifier-page-2"}, {"label": "High Fidelity (Poland): Musical Fidelity", "url": "https://highfidelity.pl/!ev/artykuly/18_07_2008/musical.html"}, {"label": "diyAudio: A1 circuit notes (PDF)", "url": "https://www.diyaudio.com/community/attachments/musical-fidelity-a1-martin-kuhne-pdf.1376850/"}, {"label": "AudioKarma: the new A1", "url": "https://audiokarma.org/forums/threads/musical-fidelity-a1-the-new-version.1086440/"}, {"label": "Audio Science Review: tired of the D sound?", "url": "https://www.audiosciencereview.com/forum/index.php?threads/getting-tired-of-the-d-sound.70613/page-3#post-2565343"}, {"label": "Audiogon: Musical Fidelity A1 experiences", "url": "https://forum.audiogon.com/discussions/musical-fidelity-a1-experiences"}, {"label": "Tradera (Sweden): British Fidelity A1, listing", "url": "https://www.tradera.com/en/item/170613/753777333/british-fidelity-a1-integrerad-class-a-forstarkare"}, {"label": "Canuck Audio Mart: forum thread", "url": "https://www.canuckaudiomart.com/forum/viewtopic.php?f=9&t=19025&view=previous"}]
+image: {"src": "../../assets/photos/cut-musical-fidelity-a1-front.webp", "alt": "The A1 reissue: a slim black case with a ribbed top that serves as its heatsink", "fit": "contain", "tone": "studio", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-musical-fidelity-a1-front.webp", "alt": "The A1 reissue: a slim black case with a ribbed top that serves as its heatsink", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 Two owners compared the A1 with the same rival, a Class D amplifier called the 3E Audio A7. One found the A1 clearly better. The other matched the levels first, and could hear no difference at all. A third listener set the A1 against a pair of Fosi V3 monoblocks, matched those levels too, and again found nothing to separate them.
 
-What, then, are these people disagreeing about? It may be the amplifiers. It may equally be the conditions under which each of them listened, since a difference in loudness too small to register as loudness is easily taken for a difference in quality. Or it may be something about this particular amplifier, which announces its method so insistently, through the warmth of its lid and the appetite of its mains lead, that an owner can hardly sit down in front of it without already holding an opinion about what all that heat ought to be buying.
+What, then, are these people disagreeing about? It may be the amplifiers. It may equally be the conditions under which each of them listened, since a difference in loudness too small to register as loudness is easily taken for a difference in quality. Or it may be something about this particular amplifier, which announces its method so insistently, through the warmth of its lid and the appetite of its mains lead, that an owner can hardly sit down in front of it without already holding an opinion about what all that heat ought to be buying. The reissue costs £1,499 in Britain or $1,779 in the United States, and it is aimed at a small room with easy loudspeakers.
 
 ## What Is Being Paid For
 
@@ -48,6 +50,10 @@ The phono stage accepts both moving-magnet and moving-coil cartridges. There are
 
 Most of an amplifier's engineering has to be taken on trust. The A1's central decision can be felt with the hand, though a cautious hand is advised. The top of the case, a "griddle plate" in more than appearance, is the principal heatsink, and a hot-surface warning greets the user. *Hi-Fi News* measured 63°C on the heatsinks at idle; another review sample reached about 60°C after an hour. One owner in Las Vegas took to laying wet rags on the chassis, which is inventive, and not a practice anyone should copy with a mains-powered appliance.
 
+![The rear of the A1 reissue, with its analogue inputs and speaker terminals](../../assets/photos/cut-musical-fidelity-a1-rear.webp)
+
+*The rear of the A1 reissue, with its analogue inputs and speaker terminals. Photo: Stereophile.*
+
 Heat has a history here as well as a temperature. Original units are known for volume controls that grow noisy or fail; one owner had to spray his every couple of weeks. Capacitors dry out, so that a vintage example may need complete recapping, and some units develop intermittent faults. The grounding arrangement on certain older examples is considered a hazard, and the standing advice is to keep a load connected whenever the amplifier is powered. None of this is romantic. A buyer drawn to a first-generation A1 for its age should budget for a competent technician and regard the inspection as part of the purchase.
 
 The reissue addresses the thermal matter by bonding its top plate to an internal alloy spine, giving the heat a more deliberate path from the circuitry to the surface where it can leave. That should not be mistaken for a cooler amplifier. The bias still demands its current, and the energy still has to go somewhere. A better route out is a reasonable thing to want, and what it does for longevity over decades is a question that only decades can answer.
@@ -68,7 +74,7 @@ The direct switch offers a smaller experiment that any owner of the reissue can 
 
 The doubters have particulars too. Some who measured the amplifier reported audible levels of distortion at 5 volts into 4 ohms, which is a little over six watts, hardly an extreme demand, and they thought the power meagre and the price high. Anyone with 4-ohm loudspeakers should take note, because the maker gives no power rating for that load.
 
-An owner driving ATC SCM-150A monitors, loudspeakers of high resolution, heard coarse high frequencies and a coloration he found annoying. One may ask whether the glow that pleases through one loudspeaker is the same property that grates through another, merely examined more closely. A departure from accuracy can be agreeable, and there is nothing foolish in enjoying it, provided one is willing to call it by its name. The design's own priorities, after all, put flow and tonal richness ahead of measured linearity.
+An owner driving ATC SCM-150A monitors, loudspeakers of high resolution, heard coarse high frequencies and a colouration he found annoying. One may ask whether the glow that pleases through one loudspeaker is the same property that grates through another, merely examined more closely. A departure from accuracy can be agreeable, and there is nothing foolish in enjoying it, provided one is willing to call it by its name. The design's own priorities, after all, put flow and tonal richness ahead of measured linearity.
 
 ## A Small Room and an Easy Load
 

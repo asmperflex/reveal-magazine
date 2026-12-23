@@ -14,15 +14,15 @@ summary: "Half a percent of distortion, at moderate power, in a solid-state outp
 date: "2026-10-20"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$16,500"
-priceUsd: 16500
+price: "$24,995 / US, 2025"
+priceUsd: 24995
 type: "Integrated Amplifier"
 pros: ["Class A for normal listening, more power in reserve", "Precise and vibrant with sensitive headphones"]
 cons: ["Difficult loudspeakers need an audition first", "The phono stage costs extra"]
 pull: "If a thicker, more generous atmosphere were the whole point, the Mullards ought to have won."
-sources: [{"label": "Stereophile: recommended components fall 2025 edition integrated amplifiers", "url": "https://www.stereophile.com/content/recommended-components-fall-2025-edition-integrated-amplifiers"}, {"label": "Stereophile: recommended components 2022 edition integrated amplifiers receivers", "url": "https://stereophile.com/content/recommended-components-2022-edition-integrated-amplifiers-receivers"}, {"label": "Stereophile: riviera levante integrated amplifier specifications", "url": "https://stereophile.com/content/riviera-levante-integrated-amplifier-specifications"}, {"label": "Audiogon: riviera levante tube", "url": "https://www.audiogon.com/listings/lisbj96f-riviera-levante-tube"}, {"label": "Head-Fi: hifiman susvara", "url": "https://www.head-fi.org/threads/hifiman-susvara.853031/page-1564"}, {"label": "stereovideo.cz: grande tutti", "url": "http://www.stereovideo.cz/2024/07/05/grande-tutti/#respond"}, {"label": "sieveking-sound.de: Imagehifi 5 25 Riviera Levante", "url": "https://www.sieveking-sound.de/media/pdf/riviera/Imagehifi_5-25_Riviera_Levante.pdf"}]
-image: {"src": "../../assets/photos/fade-riviera-audio-laboratories-levante-1.webp", "alt": "The Levante in black, with a large silver volume knob at left, silver selector knobs at right, and headphone and night buttons, in a studio rendering", "fit": "cover", "tone": "graphite", "credit": "resolutionavnyc.com"}
-thumb: {"src": "../../assets/photos/fade-riviera-audio-laboratories-levante-1.webp", "alt": "The Levante in black, with a large silver volume knob at left, silver selector knobs at right, and headphone and night buttons, in a studio rendering", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Levante review, 2022", "url": "https://www.stereophile.com/content/riviera-levante-integrated-amplifier"}, {"label": "Stereophile: Levante measurements", "url": "https://stereophile.com/content/riviera-levante-integrated-amplifier-measurements"}, {"label": "Stereophile: Recommended Components, fall 2025", "url": "https://www.stereophile.com/content/recommended-components-fall-2025-edition-integrated-amplifiers"}, {"label": "Image Hifi (Germany), 5/2025: Levante", "url": "https://www.sieveking-sound.de/media/pdf/riviera/Imagehifi_5-25_Riviera_Levante.pdf"}, {"label": "Stereo & Video (Czech Republic): Levante with Xavian", "url": "http://www.stereovideo.cz/2024/07/05/grande-tutti/"}, {"label": "Head-Fi: HiFiMan Susvara", "url": "https://www.head-fi.org/threads/hifiman-susvara.853031/page-1564"}, {"label": "Audiogon: Levante listing", "url": "https://www.audiogon.com/listings/lisbj96f-riviera-levante-tube"}]
+image: {"src": "../../assets/photos/fade-riviera-audio-laboratories-levante-black.webp", "alt": "The Levante in black, with a large silver volume knob at the left, two smaller knobs and three buttons at the right", "fit": "cover", "tone": "graphite", "credit": "resolutionavnyc.com"}
+thumb: {"src": "../../assets/photos/fade-riviera-audio-laboratories-levante-black.webp", "alt": "The Levante in black, with a large silver volume knob at the left, two smaller knobs and three buttons at the right", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -38,7 +38,7 @@ Luca Chiomenti, the Levante's designer, begins with the listener. His premise is
 
 It is best treated as a hypothesis. Parts of it rest on familiar ground: the hearing mechanism is nonlinear, and a low-order harmonic sitting close to a loud fundamental is far more readily masked than a high-order one stranded several octaves up. The larger step is harder to establish. That a matching distortion spectrum is perceptually cancelled, and so sounds more transparent than a numerically cleaner amplifier, asks us to accept two kinds of accuracy, one that satisfies an analyzer and one that satisfies the organ for which the recording was made. When they disagree, the second must win. Chiomenti accepts this without apology.
 
-The circuit follows from the premise with unusual consistency. Global negative feedback is absent because, in the designer's view, it emphasizes higher-order harmonics and creates an undesirable noise floor; the very tool that would lower the headline figure is held to leave the remainder in a less forgivable shape. Local feedback is kept to a minimum. The damping factor is low by intent, which means a comparatively high output impedance and, as a matter of ordinary circuit behavior, some interaction with the impedance curve of whatever loudspeaker is attached.
+The circuit follows from the premise with unusual consistency. Global negative feedback is absent because, in the designer's view, it emphasizes higher-order harmonics and creates an undesirable noise floor; the very tool that would lower the headline figure is held to leave the remainder in a less forgivable shape. Local feedback is kept to a minimum. The damping factor is low by intent, about 16 into 8 ohms by the half-ohm output impedance Stereophile measured, which means a comparatively high output impedance and, as a matter of ordinary circuit behavior, some interaction with the impedance curve of whatever loudspeaker is attached.
 
 Think of the second harmonic as an octave sung very softly behind the lead voice: present, related, and easy to mistake for part of the singer. The design wagers that this is the one companion the brain will not mind.
 
@@ -46,11 +46,15 @@ Think of the second harmonic as an octave sung very softly behind the lead voice
 
 The signal first meets a pair of ECC81 (12AT7) dual triodes arranged in SRPP, the shunt-regulated push-pull topology in which one triode sits above another and serves as an active load for it. The arrangement offers useful gain and a lower output impedance than a plain resistor-loaded stage, without requiring a loop around the whole amplifier. The triode's own transfer curve, gently asymmetrical and therefore productive chiefly of second harmonic, is left largely as it is.
 
+![Two small tubes standing on a gold circuit board among cables and black capacitors](../../assets/photos/fade-riviera-audio-laboratories-levante-tubes.webp)
+
+*The two input triodes, and some of the many supply capacitors below them. Photo: Stereophile.*
+
 Bipolar transistors then drive the output devices. This is a sensible division of labor, since a bank of power MOSFETs presents considerable gate capacitance and a small-signal triode is poorly equipped to charge and discharge it. Each channel carries twelve of those MOSFETs, in six complementary pairs of Vishay IRFP240 N-channel and IRFP9240 P-channel parts. Their number spreads current and heat while bringing down the impedance of the output stage, which matters all the more when no global loop is available to lower it.
 
-![Champagne front panel with gold knobs, flanked by black finned heatsinks that form the sides of the chassis, in a three-quarter rendering](../../assets/photos/fade-riviera-audio-laboratories-levante-2.webp)
+![The champagne front with gold knobs, seen from the left with the black fins of the heatsink](../../assets/photos/cut-riviera-audio-laboratories-levante-gold.webp)
 
-*Champagne front panel with gold knobs, flanked by black finned heatsinks that form the sides of the chassis, in a three-quarter rendering. Photo: resolutionavnyc.com.*
+*The champagne and gold finish. The heatsinks form the sides of the case. Photo: resolutionavnyc.com.*
 
 <!-- cut -->
 
@@ -58,13 +62,13 @@ The power supply is built on a more extravagant scale. Two toroidal transformers
 
 The chassis is laid out as dual mono. Front and rear panels are milled from 3 cm aluminum blocks, the top plate from a single aluminum sheet, and the heatsink fins are integrated into the side panels. Riviera describes the construction as optimized against vibration, a relevant concern where triodes can be microphonic, and the motorized volume potentiometer is mechanically decoupled.
 
-All that metal brings the weight to 30 kg (66 lb), so installation is a job for two people. The Levante is 440 mm (17.3 in) wide and 490 mm (19.3 in) deep, but its published height appears as both 5.1 inches and 195 mm, which is nearer 7.7 inches; confirm it with the dealer before committing to a shelf. The styling has drawn the complaint that it is inconsistent, a matter best judged in the metal.
+All that metal brings the weight to 30 kg (66 lb), so installation is a job for two people. The Levante is 440 mm (17.3 in) wide and 490 mm (19.3 in) deep, but its published height appears as both 5.1 inches and 195 mm, which is nearer 7.7 inches. Photographs of the front agree with the millimetres, so plan the shelf for the taller figure. The styling has drawn the complaint that it is inconsistent, a matter best judged in the metal.
 
 Connections are spare: one balanced XLR input, four unbalanced RCA inputs, a single pair of three-way speaker posts, a 6.3 mm headphone socket, and a remote control in the box. There is no preamplifier output, so an owner who later wants to add an external power amplifier, or a subwoofer fed at line level, will find that road closed. The IEC mains inlet is reported to be a loose fit, a small matter until a heavy, stiff power cord begins to lever against it.
 
-![The champagne-gold rear panel, with gold binding posts, RCA and XLR inputs, IEC mains socket and gold footers](../../assets/photos/fade-riviera-audio-laboratories-levante-3.webp)
+![The champagne rear panel, with four pairs of RCA inputs, one XLR pair and gold binding posts](../../assets/photos/cut-riviera-audio-laboratories-levante-rear.webp)
 
-*The champagne-gold rear panel, with gold binding posts, RCA and XLR inputs, IEC mains socket and gold footers. Photo: rivieralabs.com.*
+*The rear panel: four RCA pairs, one XLR pair, one set of speaker posts and no preamplifier output. Photo: rivieralabs.com.*
 
 ## The Switch and the Six Watts
 
@@ -74,7 +78,7 @@ One detail softens the choice. The first 6 watts per channel remain in Class A e
 
 The laboratory gives his thesis a shape, if not a verdict. At moderate power Stereophile measured distortion of approximately 0.5%, almost entirely second harmonic. Expressed in decibels, that places the harmonic about 46 dB below the fundamental, a figure that would surprise nobody in a single-ended tube design and looks conspicuous beside two dozen MOSFETs. The composition matters as much as the quantity: a spectrum made almost wholly of second harmonic is what the designer's argument calls for.
 
-The 3% clipping threshold is equally plain. Anyone who reads wattage as a promise of low distortion up to the limit should read it differently here. The rated power is available, but the last of it arrives with a good deal more harmonic company than the first.
+The 3% clipping threshold is equally plain. Held to the usual 1%, the class A setting gave 16 watts into 8 ohms; allowed 3%, it gave 49. Anyone who reads wattage as a promise of low distortion up to the limit should read it differently here. The rated power is available, but the last of it arrives with a good deal more harmonic company than the first.
 
 Changing the input tubes tests how far that company can be encouraged. One professional reviewer fitted vintage Mullards and found the sound "too lush, too big, too densely atmospheric." The stock JJ tubes were more direct and focused, and cleared some of the mist. This is instructive. If a thicker, more generous atmosphere were the whole point, the Mullards ought to have won. Instead the preference ran toward firmer outlines, which suggests that the recipe has a narrow optimum and that the factory-fitted tubes sit close to it. Tube rolling remains open to the curious, though the maker's recommendation of at least 400 hours of burn-in means the stock pair deserves a long acquaintance before anyone passes judgment on it.
 

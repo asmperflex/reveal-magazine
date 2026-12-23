@@ -14,28 +14,29 @@ summary: "The signal arrives at a pair of WBT nextgen terminals, gold-plated at 
 date: "2026-10-30"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€4,900 / each"
+price: "$11,000 / pair, US, 2025"
+priceUsd: 11000
 type: "Floorstanding Speaker"
-pros: ["Firm bass control with good depth", "Called richer and more coherent than a sibling"]
+pros: ["Firm bass control with good depth", "Rounded cabinet and trim taps for difficult rooms"]
 cons: ["Wants a capable amplifier", "Hard, bright rooms may call for less treble"]
 pull: "Better-controlled woofers leave less bass overhang to cover the faint reverberation from which we judge distance."
-sources: [{"label": "canton.de: reference 2023 archiv", "url": "https://www.canton.de/produkte/typ/standlautsprecher/produkte/serie/reference-2023-archiv/reference-5/04404"}, {"label": "canton.de: passiv lautsprecher", "url": "https://www.canton.de/sv/produkte/typ/passiv-lautsprecher/reference-5-k/03649"}, {"label": "Stereophile", "url": "https://www.stereophile.com/node?page=129&slideshowtimer=4"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/amps-monoblocks-for-canton-refference-5.67299/page-3"}, {"label": "Audiogon: canton speakers", "url": "https://forum.audiogon.com/discussions/canton-speakers/by_member?username=investordc"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/135357-ayon-spirit-3-kt88/&postID=1730217#post1730217"}, {"label": "Hifisentralen (Norway)", "url": "https://www.hifisentralen.no/forumet/threads/canton.51079/page-3#post-2787602"}, {"label": "canton.ch: reference 2023 archiv", "url": "https://www.canton.ch/produkte/typ/standlautsprecher/produkte/serie/reference-2023-archiv/produkte/typ/passiv-lautsprecher/reference-5/04402m"}, {"label": "TMR Audio: canton reference 5 floorstanding speakers pair", "url": "https://tmraudio.com/products/canton-reference-5-floorstanding-speakers-pair?search_query=canton&searchid=1950330"}]
-image: {"src": "../../assets/photos/fade-canton-reference-5-1.webp", "alt": "Walnut veneer wraps a rounded cabinet on a black base. Buyers should note that the Reference 5 is offered in black piano high-gloss or silk-matte white.", "fit": "cover", "tone": "graphite", "credit": "Canton"}
-thumb: {"src": "../../assets/photos/fade-canton-reference-5-1.webp", "alt": "Walnut veneer wraps a rounded cabinet on a black base. Buyers should note that the Reference 5 is offered in black piano high-gloss or silk-matte white.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Canton Reference 5 review (2025)", "url": "https://www.stereophile.com/content/canton-reference-5-loudspeaker"}, {"label": "Stereophile: Reference 5 measurements", "url": "https://www.stereophile.com/content/canton-reference-5-loudspeaker-measurements"}, {"label": "Stereophile: Reference 5 specifications", "url": "https://www.stereophile.com/content/canton-reference-5-loudspeaker-specifications"}, {"label": "What Hi-Fi?: Canton Reference 5 review", "url": "https://www.whathifi.com/speakers/hi-fi-speakers/canton-reference-5"}, {"label": "Canton: Reference 5", "url": "https://www.canton.de/en/products/type/tower-speaker/products/series/reference-2023-archiv/reference-5/04402"}, {"label": "Audio Science Review: amplifiers for the Reference 5", "url": "https://www.audiosciencereview.com/forum/index.php?threads/amps-monoblocks-for-canton-refference-5.67299/page-3"}, {"label": "Analog Forum (Germany): Reference 5 with an Ayon Spirit 3", "url": "https://www.analog-forum.de/wbboard/index.php?thread/135357-ayon-spirit-3-kt88/"}, {"label": "Hifisentralen (Norway): Canton owners", "url": "https://www.hifisentralen.no/forumet/threads/canton.51079/page-3"}]
+image: {"src": "../../assets/photos/cut-canton-reference-5-white.webp", "alt": "A pair of Reference 5s in white, one turned to show its terminal plate, on black two-part bases.", "fit": "contain", "tone": "studio", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/cut-canton-reference-5-white.webp", "alt": "A pair of Reference 5s in white, one turned to show its terminal plate, on black two-part bases.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 The signal arrives at a pair of WBT nextgen terminals, gold-plated at the contacts, split for bi-wiring or bi-amping, and as yet proof of nothing.
 
-There it meets the Room Compensation adjustment, which offers to raise or lower midrange and treble in steps of 1.5 dB, and one wonders whether this is a tool for difficult rooms or an admission that the factory balance will not suit everyone. It passes into a crossover that Canton labels DC, two letters that will need to earn their place. The network divides it at 170 Hz and again at 3,000 Hz. Above the upper frontier sits a 25 mm aluminium-oxide ceramic tweeter, its material attractively stiff. Between the two lies a 174 mm cone in an enclosure of its own, made of something called Black Ceramic Tungsten, a name with three words' worth of promise. Below 170 Hz the work goes to two more 174 mm cones of the same material, modest diameters for a loudspeaker claiming to reach 21 Hz. What those woofers push into the cabinet leaves through a port that faces the floor, assisted by Canton's Bass Guide, where it must negotiate whatever carpet, timber or stone the owner happens to provide.
+There it meets the Room Compensation adjustment, which offers to raise or lower midrange and treble in steps of 1.5 dB, and one wonders whether this is a tool for difficult rooms or an admission that the factory balance will not suit everyone. It passes into a crossover that Canton labels DC, for Displacement Control, two letters that will need to earn their place. The network divides it at 170 Hz (Stereophile's sheet says 160) and again at 3,000 Hz. Above the upper frontier sits a 25 mm aluminium-oxide ceramic tweeter, its material attractively stiff. Between the two lies a 174 mm cone in an enclosure of its own, made of something called Black Ceramic Tungsten, a name with three words' worth of promise. Below 170 Hz the work goes to two more 174 mm cones of the same material, modest diameters for a loudspeaker claiming to reach 21 Hz. What those woofers push into the cabinet leaves through a port that faces the floor, assisted by Canton's Bass Guide, where it must negotiate whatever carpet, timber or stone the owner happens to provide.
 
 ## The Number on the Brochure
 
-Canton's Reference 5 is a mid-sized member of the current Reference series, built in Germany and priced there at €4,900 per loudspeaker, so the pair asks €9,800. It stands about a metre tall (102 cm on one official page, 101 cm in another), measures 30 cm across and 46 cm deep including the plinth, and weighs 36 kg.
+Canton's Reference 5 is a mid-sized member of the current Reference series, built in Germany and priced there at €4,900 per loudspeaker, so the pair asks €9,800; in the United States it was $11,000 in 2025. It stands about a metre tall (102 cm on one official page, 101 cm in another), measures 30 cm across and 46 cm deep including the plinth, and weighs 36 kg.
 
 Its published electrical figures are reassuring. Sensitivity is given as 88 dB for 2.83 V at one metre. Nominal impedance is 4 to 8 ohms. Power handling is 200 watts nominal and 370 watts on music. A buyer reading those lines might reasonably conclude that any competent integrated amplifier will do.
 
-Stereophile's measurements, as quoted by forum members, begin by being kinder still. They put sensitivity at 89.4 dB(B), comfortably above the maker's own claim. So far, the defence is winning.
+Stereophile's measurements begin by being kinder still. They put sensitivity at 89.4 dB(B), comfortably above the maker's own claim. So far, the defence is winning.
 
 Then comes the impedance. Over most of the band the magnitude stays between 4 and 8 ohms, as advertised. It also falls to 3.48 ohms at 42 Hz and 3.47 ohms at 372 Hz. Those are not alarming numbers by themselves. Plenty of amplifiers cope with them.
 
@@ -55,7 +56,7 @@ Black Ceramic Tungsten, in Canton's telling, is an aluminium cone whose molecula
 
 A cone should be light enough to start and stop readily and stiff enough to keep its shape while doing so. Aluminium gives a low-mass foundation; a ceramic fraction is a plausible route to greater rigidity. When a cone flexes, parts of it move out of step with the rest, and the ear receives a coloured version of the note. Stiffness postpones that trouble to higher frequencies, ideally beyond the range the driver is asked to cover. How much of the credit belongs to tungsten is a question I would happily put to Canton's engineers. Each cone moves on what the company calls a Wave surround, and the catalogue of names continues with Triple Curved Cone, Double Cone and Transmission Front Plate. A list is not an explanation.
 
-![One black cone and a small black-rimmed tweeter against walnut veneer, beneath the rounded top that carries the cabinet's curve overhead.](../../assets/photos/fade-canton-reference-5-3.webp)
+![One black cone and a small tweeter against walnut veneer, beneath the rounded top of the cabinet.](../../assets/photos/cut-canton-reference-5-top.webp)
 
 *One black cone and a small black-rimmed tweeter against walnut veneer, beneath the rounded top that carries the cabinet's curve overhead. Photo: Canton.*
 
@@ -63,11 +64,15 @@ The midrange enclosure needs less persuading. Giving that driver its own chamber
 
 The cabinet is a multi-layer laminate, with curved side walls, top and bottom, and round baffles cut on a five-axis CNC machine. Canton says this reduces cabinet resonance and gives homogeneous dispersion. "Reduces" is the right verb, and a more believable one than any promise of silence. Curved laminated panels tend to be stiffer than flat ones of comparable construction, and they avoid the parallel surfaces that support internal standing waves. A rounded baffle softens the edge at which high frequencies would otherwise diffract. Grudgingly, then: the shape has work to do beyond decoration.
 
-The finishes are black piano high-gloss, built from twelve lacquer layers, and silk-matte white. Twelve coats will not improve a cello. They may help to explain why one owner of a new pair called the speakers very, very good, beautifully made and beautiful to look at, though a fresh purchase is seldom judged coldly. A magnetic fabric grille, adjustable feet prepared for spikes and an included plinth complete the hardware. Passive Reference loudspeakers carry a ten-year warranty, the sort of statement that costs a manufacturer money if it proves empty.
+The finishes are black piano high-gloss, built from twelve lacquer layers, silk-matte white and, for about ten per cent more, walnut. Twelve coats will not improve a cello. They may help to explain why one owner of a new pair called the speakers very, very good, beautifully made and beautiful to look at, though a fresh purchase is seldom judged coldly. A magnetic fabric grille, adjustable feet prepared for spikes and an included plinth complete the hardware. Passive Reference loudspeakers carry a ten-year warranty, the sort of statement that costs a manufacturer money if it proves empty.
 
-![A white baffle between walnut flanks on a black base. The driver array pictured differs from the Reference 5's single tweeter, single midrange and two woofers, so take this view for its styling alone.](../../assets/photos/fade-canton-reference-5-2.webp)
+![A Reference 5 in walnut on its black base: midrange cone at the top, tweeter below it, then two woofers.](../../assets/photos/cut-canton-reference-5-walnut.webp)
 
-*A white baffle between walnut flanks on a black base. The driver array pictured differs from the Reference 5's single tweeter, single midrange and two woofers, so take this view for its styling alone. Photo: Canton.*
+*Walnut, the finish that costs a tenth more in the United States. Photo: Canton.*
+
+![A cutaway Reference 5: separate chambers for each driver, crossover boards on green panels and the port in the floor.](../../assets/photos/cut-canton-reference-5-inside.webp)
+
+*Cut open: a chamber for each cone, the crossover split between two boards, and the port breathing through the floor. Photo: Stereophile.*
 
 ## Evidence From the Amplifier Rack
 
@@ -91,15 +96,15 @@ One point of identification before anyone orders. The Reference 5 K is a differe
 
 Return to the terminals, where the Room Compensation adjustment now looks better than it did at the start. A step of 1.5 dB is large enough to hear and small enough to be useful. A bright, hard-surfaced room may call for less treble; a heavily furnished one may invite a little more. Level controls for midrange and tweeter cannot repair a room's bass modes or move a first reflection, but they can settle a tonal quarrel without an equaliser. I concede the point.
 
-![Black terminal plate, gold-tone jumper links and binding posts on walnut veneer, with labels reading Tweeter and Midrange: the place where an owner's preferences meet the circuit.](../../assets/photos/fade-canton-reference-5-4.webp)
+![Black terminal plate with gold taps marked Tweeter and Midrange above the binding posts.](../../assets/photos/fade-canton-reference-5-terminals.webp)
 
-*Black terminal plate, gold-tone jumper links and binding posts on walnut veneer, with labels reading Tweeter and Midrange: the place where an owner's preferences meet the circuit. Photo: Canton.*
+*Gold-plated taps marked Tweeter and Midrange above the binding posts: the place where an owner's preferences meet the circuit. Photo: Canton.*
 
-The DC circuit is less easily settled. One forum member has suggested removing it, on the view that the amplifier would then have better control of the low frequencies. Another argues that it should stay, because it protects the loudspeaker and reduces the power drawn by infrasonic signals, those below the range of hearing that can still move cones and tax amplifiers.
+The DC circuit is less easily settled. Canton's technical director describes it as a set of high-pass filters that limit how far the cones travel, letting the drivers be tuned lower; Stereophile adds that it raises the impedance below 20 Hz. One forum member has suggested removing it, on the view that the amplifier would then have better control of the low frequencies. Another argues that it should stay, because it protects the loudspeaker and reduces the power drawn by infrasonic signals, those below the range of hearing that can still move cones and tax amplifiers.
 
 Each position has a reasonable concern behind it. Extra elements in the bass path can alter how an amplifier and woofer interact. Removing protection can expose a ported design to excursions it was never meant to make, for below a port's tuning the woofer receives progressively less restraint from the air in the cabinet. Before touching a soldering iron, I would want impedance, phase, cone excursion and distortion plotted both ways. I would also want to know what Canton's ten-year warranty has to say about the operation.
 
-American readers have a further calculation to make. Canton's presence in the United States is limited, and resale there is reputed to be tough. Buy with the intention of keeping them, or with patience for selling them.
+American readers have a further calculation to make. Stereophile counts a little over thirty dealers across the United States and Canada, and resale there is reputed to be tough. Buy with the intention of keeping them, or with patience for selling them.
 
 Where does the investigation leave us? More persuaded than it began. The cabinet has reasons for its curves, the midrange has a room of its own for good cause, and the reports of depth and coherence are believable where they can be traced to those choices. The 88 dB looks honest, and may even be modest. It is also the friendliest number on the sheet. Budget for the amplifier that the other numbers describe, one stable and comfortable with a demanding load, and audition it at the levels you actually use.
 

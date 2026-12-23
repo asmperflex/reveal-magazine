@@ -1,6 +1,6 @@
 ---
 title: "The Black Diamond Asks More of Your Amplifier Than It Admits"
-seoTitle: "Audio Pro Black Diamond review: owners' reports"
+seoTitle: "Audio Pro Black Diamond review: owners' reports and price"
 brand: "audio-pro"
 kind: "review"
 layout: "noir"
@@ -10,23 +10,25 @@ tier: "high"
 category: "loudspeakers"
 product: "Audio Pro Black Diamond"
 dek: "The lacquer is bright, the column narrow, the feet cast in aluminium."
-summary: "The new cable did not help. With a Harman/Kardon HK 970 driving a pair of glossy Audio Pro Black Diamonds, one owner heard the sound turn slightly muddier after the swap, and was left wondering which part of the system to blame."
+summary: "The Audio Pro Black Diamond is a slim, glossy Swedish floorstander with more bass than its width suggests. The last version cost £900 a pair in Britain. It suits a style-minded living room, so long as the amplifier behind it has real current to give."
 date: "2026-09-30"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£900 / pair, V3, UK, Hifi Gear"
+priceUsd: 1200
 type: "Floorstanding Speaker"
-pros: ["Deep, juicy bass from a slim column", "Tighter still with a good amplifier"]
-cons: ["Early versions sound somewhat bright and lean", "Asks more current than its figures suggest"]
-pull: "It says much less about how composed an amplifier stays when a sustained bass line demands current."
-sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-2136&lang="}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/give-me-an-opinion-what-to-choose.47863/"}, {"label": "Hifisentralen (Norway): audio pro", "url": "https://www.hifisentralen.no/forumet/threads/audio-pro.14857/#post-316704"}, {"label": "AudioKarma: avantek five speakers by audio pro anyone familiar with these speakers or even", "url": "https://audiokarma.org/forums/threads/avantek-five-speakers-by-audio-pro-anyone-familiar-with-these-speakers-or-even-the-brand.856797/#post-12426493"}, {"label": "Audiogon: which speaker among dali dynaudio and acoustic energy should i choose", "url": "https://forum.audiogon.com/discussions/which-speaker-among-dali-dynaudio-and-acoustic-energy-should-i-choose/post?postid=2174136#2174136"}, {"label": "lydogbilde.no: syv gulvstaende hoyttalere", "url": "https://www.lydogbilde.no/test/hoyttalere/syv-gulvstaende-hoyttalere/audio-pro-black-diamond-v3"}, {"label": "prisjakt.nu", "url": "https://www.prisjakt.nu/jamfor/produkter/15650"}]
-image: {"src": "../../assets/photos/fade-audio-pro-black-diamond-1.webp", "alt": "A later version of the Black Diamond in gloss black: two woofers and a single dome on each narrow baffle, a more elaborate face than the two-way v2.", "fit": "cover", "tone": "graphite", "credit": "lydogbilde.no"}
-thumb: {"src": "../../assets/photos/fade-audio-pro-black-diamond-1.webp", "alt": "A later version of the Black Diamond in gloss black: two woofers and a single dome on each narrow baffle, a more elaborate face than the two-way v2.", "fit": "cover", "tone": "graphite"}
+pros: ["Deep, juicy bass from a column 19cm wide", "Tightens further with a stronger amplifier", "Looks far dearer than it was"]
+cons: ["Early versions can sound bright and lean", "Needs more current than its 89dB rating implies", "The three versions differ, so check which is on offer"]
+pull: "Juicy bass and a lean balance may sound like contradictory complaints."
+sources: [{"label": "High Fidelity (Poland): Audio Pro", "url": "https://highfidelity.pl/@main-2136&lang="}, {"label": "Audio Science Review: what to choose?", "url": "https://www.audiosciencereview.com/forum/index.php?threads/give-me-an-opinion-what-to-choose.47863/"}, {"label": "Hifisentralen (Norway): Audio Pro thread", "url": "https://www.hifisentralen.no/forumet/threads/audio-pro.14857/#post-316704"}, {"label": "AudioKarma: Avantek Five by Audio Pro", "url": "https://audiokarma.org/forums/threads/avantek-five-speakers-by-audio-pro-anyone-familiar-with-these-speakers-or-even-the-brand.856797/#post-12426493"}, {"label": "Audiogon: Dali, Dynaudio or Acoustic Energy?", "url": "https://forum.audiogon.com/discussions/which-speaker-among-dali-dynaudio-and-acoustic-energy-should-i-choose/post?postid=2174136#2174136"}, {"label": "Lyd & Bilde (Norway): Black Diamond v3 review", "url": "https://www.lydogbilde.no/test/hoyttalere/syv-gulvstaende-hoyttalere/audio-pro-black-diamond-v3"}, {"label": "Prisjakt (Sweden): price comparison", "url": "https://www.prisjakt.nu/jamfor/produkter/15650"}, {"label": "Hifi Gear (UK): Black Diamond V3", "url": "https://hifigear.co.uk/audio-pro-black-diamond-v3.html"}]
+image: {"src": "../../assets/photos/fade-audio-pro-black-diamond-drivers.webp", "alt": "The Black Diamond V3 in gloss black: two woofers and a single dome on each narrow baffle", "fit": "cover", "tone": "graphite", "credit": "lydogbilde.no"}
+thumb: {"src": "../../assets/photos/fade-audio-pro-black-diamond-drivers.webp", "alt": "The Black Diamond V3 in gloss black: two woofers and a single dome on each narrow baffle", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
 The new cable did not help. With a Harman/Kardon HK 970 driving a pair of glossy Audio Pro Black Diamonds, one owner heard the sound turn slightly muddier after the swap, and was left wondering which part of the system to blame.
 
-The loudspeakers themselves look blameless. The lacquer is bright, the column narrow, the feet cast in aluminium. It is a form that suggests poise and appears to ask very little of the room it stands in. So where does the fault lie? The owner blamed the partnership, and also the size and acoustics of the room. Another, who moved from a small NAD to a 100 W amplifier and heard a night-and-day change on rock with bass and drive, gives us reason to look upstream too. But a second question hangs over both accounts. Did the partnering let the loudspeaker down, or did the form promise something that only certain partners can make it keep?
+The loudspeakers themselves look blameless. The lacquer is bright, the column narrow, the feet cast in aluminium. It is a form that suggests poise and appears to ask very little of the room it stands in. So where does the fault lie? The owner blamed the partnership, and also the size and acoustics of the room. Another, who moved from a small NAD to a 100 W amplifier and heard a night-and-day change on rock with bass and drive, gives us reason to look upstream too. But a second question hangs over both accounts. Did the partnering let the loudspeaker down, or did the form promise something that only certain partners can make it keep? The price was modest, between 5,000 and 7,000 Norwegian kroner a pair at first, and the buyer was someone furnishing a living room.
 
 ## A Narrow Column in High Gloss
 
@@ -56,9 +58,9 @@ The driver itself is meant to help. The maker describes cellulose-fibre cones re
 
 The crossover, set at 2,200 Hz, follows the house view that fewer components in the signal path are better, with the network optimised for phase behaviour and clarity. The virtue is directness. The trade-off is that a sparse network offers fewer opportunities to shape or correct what the drivers do, leaving their own character more exposed.
 
-![Grilles on and badge showing, a later Black Diamond presents a quieter face above its plinth base.](../../assets/photos/fade-audio-pro-black-diamond-2.webp)
+![The V3 with its grilles on, a quieter face above its plinth base](../../assets/photos/cut-audio-pro-black-diamond-pair.webp)
 
-*Grilles on and badge showing, a later Black Diamond presents a quieter face above its plinth base. Photo: auctionet.com.*
+*The V3 with its grilles on, a quieter face above its plinth base. Photo: auctionet.com.*
 
 ## Reading the Other Number
 
@@ -78,15 +80,15 @@ One comparison is instructive for its modesty. Driven by the same Harman/Kardon 
 
 ## Three Versions, One Reservation
 
-The name covers three designs, and advice about one should not be casually applied to another. The v3 grew taller, deeper and heavier, wore black piano lacquer, received internal changes, and placed bass drivers above and below the tweeter in a D'Appolito arrangement. It cost around 7,600 kroner new.
+The name covers three designs, and advice about one should not be casually applied to another. The v3 grew taller, deeper and heavier, wore black piano lacquer, received internal changes, and placed bass drivers above and below the tweeter in a D'Appolito arrangement. It cost around 7,600 kroner new, or £900 a pair in Britain.
 
 The layout has a clear logic. Mirroring the bass drivers about the dome centres the acoustic source on the tweeter and shares the low-frequency work between two cones. It also gives the front a symmetry that the two-way v2 lacks. As design, it is the more resolved face.
 
 As sound, a professional review was unconvinced. It found the v3 short of attack, dynamics and resolution, with a soft presentation better suited to pop than to demanding classical music, and it judged the Audio Pro softer and less dynamic than rivals from Dali, Magnat and Monitor Audio. The second woofer did not, on that evidence, buy urgency. A softer balance may flatter a hard, heavily compressed vocal. It serves an orchestra less well, where a timpani stroke needs the crack of the stick before the bloom of the drum, and where violas should not vanish behind the brass as the level climbs.
 
-![Seen from behind, a later version shows round rear ports, unlike the v2's downward vent, with gold-coloured binding posts set into recessed panels.](../../assets/photos/fade-audio-pro-black-diamond-3.webp)
+![The V3 from behind: round rear ports, unlike the v2's downward vent, and a plate that asks for 25 to 150 watts](../../assets/photos/fade-audio-pro-black-diamond-back.webp)
 
-*Seen from behind, a later version shows round rear ports, unlike the v2's downward vent, with gold-coloured binding posts set into recessed panels. Photo: auctionet.com.*
+*The V3 from behind: round rear ports, unlike the v2's downward vent, and a plate that asks for 25 to 150 watts. Photo: auctionet.com.*
 
 Press opinion had not always been so cool. An owner of about a year recalled enormous praise in the hi-fi magazines, especially for the predecessor of the pair at home, and confessed to a slight letdown when the speakers did not fully meet it. Another was harsher: nothing special, barely worth the money, and second to Response loudspeakers.
 
