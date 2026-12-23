@@ -1,6 +1,6 @@
 ---
 title: "How Does a Class A Amplifier Run Cool?"
-seoTitle: "Bedini BA-802 review: owners' reports"
+seoTitle: "Bedini BA-802 review: owners' reports and price"
 brand: "bedini"
 kind: "review"
 layout: "poster"
@@ -10,23 +10,27 @@ tier: "high"
 category: "amplification"
 product: "Bedini BA-802"
 dek: "High-powered Class A warms the room while reproducing silence. Bedini looked for a way round the bill."
-summary: "If an amplifier is rated at 150 watts per channel into 8 ohms and described as Class A, where has all the heat gone? An engineer would start small, with a meter probe on each side of one 0.47-ohm emitter resistor in the output stage."
+summary: "The Bedini BA-802 is a 150-watt vintage amplifier whose Class A bias slides up with the music. How it stays cool, what fails with age, and what one owner heard before and after new capacitors."
 date: "2026-11-15"
 updated: "2026-12-23"
 readMinutes: 9
-type: "Power Amplifier"
+price: "$800 / used, about (RMB 5,800, one listing in China)"
+specSource: "Figures from a classified listing; bias from John Bedini and an owner. No service manual is in general circulation."
+specs: [["Power", "150 W into 8 ohms, 300 W into 4 ohms, per channel"], ["Bias", "sliding Class A, 35 mA at idle"], ["Transformer", "1,000 W"], ["Filter capacitance", "76,000 µF"], ["Damping factor", "above 500"], ["Weight", "42 lb"]]
+priceUsd: 800
+type: "Vintage stereo power amplifier"
 pros: ["Bias rises with demand, so it idles cooler than Class A", "One owner preferred it clearly after a rebuild"]
 cons: ["Service manuals are typically unavailable", "Fuses and output devices leave it exposed to faults"]
 pull: "At idle the output devices carry a restrained current; as demand rises, the operating point moves upward to meet it."
-sources: [{"label": "AudioKarma: any bedini owners", "url": "https://audiokarma.org/forums/threads/any-bedini-owners.953507/page-3#post-17806710"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/airtaxi/posts"}, {"label": "AudioKarma: class a amplifier", "url": "https://audiokarma.org/forums/threads/class-a-amplifier.18830/page-2#post-1351591"}, {"label": "Audiogon: personal amp evolution", "url": "https://forum.audiogon.com/discussions/personal-amp-evolution/by_member?username=naschbac"}, {"label": "hifi.gxcnc.net", "url": "http://hifi.gxcnc.net/hifidb/view.html?indextype=1&pagenum=1166&sort_num=7118&type_x=amp"}, {"label": "usaudiomart.com: bedini ba 802 class a power amplifier", "url": "https://www.usaudiomart.com/details/650217389-bedini-ba-802-class-a-power-amplifier/"}]
-image: {"src": "../../assets/photos/fade-bedini-ba-802-1.webp", "alt": "A Bedini seen from the front, drawn from the wider range rather than the BA-802 itself", "fit": "cover", "tone": "graphite", "credit": "decibelaudio.com"}
-thumb: {"src": "../../assets/photos/fade-bedini-ba-802-1.webp", "alt": "A Bedini seen from the front, drawn from the wider range rather than the BA-802 itself", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: any Bedini owners?", "url": "https://audiokarma.org/forums/threads/any-bedini-owners.953507/page-3"}, {"label": "Audiogon: an owner’s posts", "url": "https://forum.audiogon.com/users/airtaxi/posts"}, {"label": "AudioKarma: Class A amplifiers", "url": "https://audiokarma.org/forums/threads/class-a-amplifier.18830/page-2"}, {"label": "Audiogon: personal amp evolution", "url": "https://forum.audiogon.com/discussions/personal-amp-evolution/by_member?username=naschbac"}, {"label": "hifi.gxcnc.net (China): used listing", "url": "http://hifi.gxcnc.net/hifidb/view.html?indextype=1&pagenum=1166&sort_num=7118&type_x=amp"}, {"label": "US Audio Mart: BA-802 listing", "url": "https://www.usaudiomart.com/details/650217389-bedini-ba-802-class-a-power-amplifier/"}, {"label": "Audiogon: Bedini schematics for the 802 and 803, with a reply from John Bedini", "url": "https://forum.audiogon.com/posts/956725"}]
+image: {"src": "../../assets/photos/cut-bedini-100-100-front.webp", "alt": "A sister model, the Bedini 100/100 MkII: a dark brushed front panel with a large rocker switch and the Bedini script", "fit": "contain", "tone": "studio", "credit": "decibelaudio.com, showing the 100/100 MkII and not the BA-802"}
+thumb: {"src": "../../assets/photos/cut-bedini-100-100-front.webp", "alt": "A sister model, the Bedini 100/100 MkII: a dark brushed front panel with a large rocker switch and the Bedini script", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
 If an amplifier is rated at 150 watts per channel into 8 ohms and described as Class A, where has all the heat gone?
 
-An engineer would start small, with a meter probe on each side of one 0.47-ohm emitter resistor in the output stage. The figure to look for is about 16 millivolts, corresponding to the 35 milliamps of bias that John Bedini quoted for this circuit. The amplifier is the Bedini BA-802, a vintage American design, and that tiny voltage is the first clue to how it works.
+An engineer would start small, with a meter probe on each side of one 0.47-ohm emitter resistor in the output stage. The figure to look for is about 16 millivolts, corresponding to the 35 milliamps of bias that John Bedini quoted for this circuit. The amplifier is the Bedini BA-802, a vintage American design, and that tiny voltage is the first clue to how it works. It has been out of production for years, so the only price is a used one; a single listing in China asked RMB 5,800, about $800. It suits an owner who has a good technician nearby.
 
 ## Sixteen Millivolts
 
@@ -40,7 +44,7 @@ The subtlety lies in the timing. A bias that climbs must climb quickly enough to
 
 There is some circumstantial support for the thermal side. A forum contributor working on a Bedini amplifier project, model unstated, found his heat sinks at 100 degrees, much cooler than he had expected, and imagined that the conservative bias was responsible. He also noted that at loud volumes the amplifier drew only about 4 amps. Neither observation can be pinned to the BA-802, but both fit a circuit that idles modestly.
 
-A sharper doubt has been raised about a relative. In discussion of the BA-803, a 52-pound model, there was skepticism about a 200-watt-per-channel Class A rating, and speculation that it slides into Class AB at around 45 watts. That concerned the 803, not the 802, and it was speculation. Still, it frames the right question for any sliding-bias design: what does the circuit do when the signal asks for a great deal more current, and asks suddenly?
+A sharper doubt has been raised about a relative. In discussion of the BA-803, a 52-pound model, there was scepticism about a 200-watt-per-channel Class A rating, and speculation that it slides into Class AB at around 45 watts. That concerned the 803, not the 802, and it was speculation. Still, it frames the right question for any sliding-bias design: what does the circuit do when the signal asks for a great deal more current, and asks suddenly?
 
 ## The Reservoir
 
@@ -60,13 +64,13 @@ A list of happy partnerships is not a load test. It does agree with what the sup
 
 ## Nothing Between You and the Output Stage
 
-That strength comes with an exposure. According to John Bedini, the 802 and 803 have no protection circuitry. They rely on fuses, specified as MDL 8-amp bus types. MDL is a time-delay fuse, able to ride through a brief surge and open under a sustained one. It is a sound component, but it responds only to current over time. It cannot recognize a fault with the discrimination of a dedicated circuit, and it may not open before a semiconductor has been harmed.
+That strength comes with an exposure. According to John Bedini, the 802 and 803 have no protection circuitry. They rely on fuses, specified as MDL 8-amp bus types. MDL is a time-delay fuse, able to ride through a brief surge and open under a sustained one. It is a sound component, but it responds only to current over time. It cannot recognise a fault with the discrimination of a dedicated circuit, and it may not open before a semiconductor has been harmed.
 
 Speaker fuses turn up elsewhere in the family. A BA-803 owner mentions a 2-amp type, and a BA-903 owner a 10-amp one. Neither value should be transplanted into a BA-802 on the strength of a family resemblance. (One forum member had heard that the 9xx models were 220-volt versions of the 8xx series, sold later in Europe and possibly biased higher, but that remains hearsay.) A BA-903 owner also reported a fuse blowing as soon as the amplifier was switched on.
 
 Fuses can arrive with a history. One forum poster found that those in his equipment were a random assortment, put together by the previous owner. Anyone buying a used example should open the holders and read the end caps before assuming that what is fitted is what belongs there.
 
-The same poster learned something about heat, however cool the circuit is said to run. With his units stacked, the volume fell after about an hour of use, and turning up the preamplifier gain brought it no higher. He wondered whether some protection was at work. Once the units were separated and allowed to cool, normal operation returned. Sliding bias may lower the thermal burden, but it does not cancel it, and a chassis resting on another receives its neighbor's warmth.
+The same poster learned something about heat, however cool the circuit is said to run. With his units stacked, the volume fell after about an hour of use, and turning up the preamplifier gain brought it no higher. He wondered whether some protection was at work. Once the units were separated and allowed to cool, normal operation returned. Sliding bias may lower the thermal burden, but it does not cancel it, and a chassis resting on another receives its neighbour's warmth.
 
 Hum calls for quicker action. Bedini's note on the 802 and 803 warns that it can indicate damage to the dual-differential front pair, the input devices that compare the incoming signal with the returned output and so govern how the rest of the circuit behaves. It can have other origins: a BA-803 owner reported transformer hum audible through his speakers that grew worse over time, and wondered about the filter capacitors. His suspicion was never more than that, and it concerned a different model. For an 802 owner, the sensible reading is that a new or worsening hum is a reason to switch off and investigate, never something to listen around.
 
@@ -78,9 +82,9 @@ Age enters most vintage amplifiers through the electrolytic capacitors. One BA-8
 
 Before the work, he found the bass far too much and the rest merely okay. Afterwards the bass was correct, the upper end really good and the midrange improved. The complaint is a curious one, since tired supply capacitors are more often blamed for bass that has gone thin than for bass that has taken over. He had also changed two things, the parts and the bias, so their effects cannot be separated. But if the low end had been masking everything above it, bringing it back into proportion would help the midrange by itself. Either way, the amplifier's tonal balance, as he heard it, depended heavily on its condition. A verdict on an unserviced 802 may be a verdict on its capacitors.
 
-For the main reservoirs he used Mouser part 661-6D101LPN223TDA5U, which was back-ordered at the time. His advice was to measure before ordering. He thought that another poster's BA-803 carried 19,000-microfarad cans measuring 2-1/2 by 4-1/8 inches, but that was a recollection about a different model. Check the capacitance, voltage rating, terminals and dimensions of what is actually in the chassis. He really liked the finished amplifier, while admitting that he still wished he had that BA-803.
+For the main reservoirs he used Mouser part 661-6D101LPN223TDA5U, which was back-ordered at the time. His advice was to measure before ordering. He thought that another poster's BA-803 carried 19,000-microfarad cans measuring 2-1/2 by 4-1/8 inches, but that was a recollection about a different model. Check the capacitance, voltage rating, terminals and dimensions of what is actually in the chassis. The part has since been discontinued. He really liked the finished amplifier, while admitting that he still wished he had that BA-803.
 
-Other owners help to place its character. One using Audio Research tube preamplifiers found everything working well. Another set it against Bedini's own 10/10 KT-88 tube monoblocks: the valves excelled on acoustic and vocal material, while the BA-802 had better control of the bass and more power. The division makes engineering sense, because a damping factor above 500 and a large solid-state supply favor command of a woofer over the particular ease with which tubes can present a voice. One owner accordingly suggests biamping, with the BA-802 on the bottom end alongside the 10/10s. Anyone attempting it will need to match levels with care, by measurement and not by guesswork.
+Other owners help to place its character. One using Audio Research tube preamplifiers found everything working well. Another set it against Bedini's own 10/10 KT-88 tube monoblocks: the valves excelled on acoustic and vocal material, while the BA-802 had better control of the bass and more power. The division makes engineering sense, because a damping factor above 500 and a large solid-state supply favour command of a woofer over the particular ease with which tubes can present a voice. One owner accordingly suggests biamping, with the BA-802 on the bottom end alongside the 10/10s. Anyone attempting it will need to match levels with care, by measurement and not by guesswork.
 
 It has kept its followers, too. One owner reported that his 15-year-old 802A was still a fine performer, and a classified listing calls the BA-802 rare and built to last. A Chinese sale listing offered one at 5,800 RMB, described as 80 percent new with no repair history. That is a single asking price for a single unit, and the last phrase cuts both ways: an amplifier that has never been repaired may well be running on its original capacitors.
 

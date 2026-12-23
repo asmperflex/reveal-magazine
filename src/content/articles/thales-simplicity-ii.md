@@ -10,23 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Thales Simplicity II"
 dek: "Two slender tubes keep the stylus tangential to the groove, and keep the arguments going as well."
-summary: "The figure is ±0.006°, and anyone who has spent an evening with a protractor, a loupe and a diminishing sense of humour will suspect that a zero has strayed into it. A conventional nine-inch tonearm is quoted at 2.2° of maximum tracking error and lives with an offset of 23°."
+summary: "The Thales Simplicity II keeps a pivoted arm tangential to the groove to within 0.006 of a degree. How it does so, how it is set up, and why owners still disagree about its bass."
 date: "2026-11-16"
 updated: "2026-12-23"
 readMinutes: 10
-price: "$9,450 / Stereophile"
+price: "$9,450 / US, Stereophile, 2020"
+specSource: "Figures from HiFiction Thales, via Mono & Stereo. For official information, consult the maker."
+specs: [["Tracking error", "±0.006°"], ["Offset angle", "8° to 19°, variable"], ["Effective length", "229 mm"], ["Spindle to pivot", "230 mm"], ["Effective mass", "18 g"], ["Cartridge weight", "7 to 23 g"]]
 priceUsd: 9450
-type: "Tonearm"
+type: "Tangential pivoted tonearm"
 pros: ["Tangential tracking from a pivoted arm", "Works very well with the Ortofon Anna for one owner"]
 cons: ["One reviewer hears a slight limit in low-frequency weight", "Heavy cartridges need the right counterweight"]
 pull: "The theory has the curious merit of accusing the arm of two opposite faults at once."
-sources: [{"label": "Stereophile: recommended components 2020 edition turntables tonearms cartridges etc", "url": "https://www.stereophile.com/content/recommended-components-2020-edition-turntables-tonearms-cartridges-etc?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=11853"}, {"label": "Stereophile: hifiction thales ttt slim ii turntable simplicity ii tonearm", "url": "https://stereophile.com/content/hifiction-thales-ttt-slim-ii-turntable-simplicity-ii-tonearm"}, {"label": "Audiogon: thales ttt slim ii simplicity ii reference turntable and tonearm package", "url": "https://www.audiogon.com/listings/lisbifae-thales-ttt-slim-ii-simplicity-ii-reference-turntable-and-tonearm-package-turntables"}, {"label": "What's Best Forum: pivoting linear tracking tonearms", "url": "https://www.whatsbestforum.com/threads/pivoting-linear-tracking-tonearms.31982/page-8#post-1090759"}, {"label": "Audiogon: turntable tonearm choices", "url": "https://forum.audiogon.com/discussions/turntable-tonearm-choices?sort_order=asc"}, {"label": "diyAudio: angling for 90 tangential pivot tonearms", "url": "https://www.diyaudio.com/community/threads/angling-for-90-tangential-pivot-tonearms.165878/page-36#post-3901521"}, {"label": "tonarm.ch", "url": "https://www.tonarm.ch/"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good141859.html"}]
-image: {"src": "../../assets/photos/fade-thales-simplicity-ii-1.webp", "alt": "The Simplicity II in silver tone on its round base, headshell empty, awaiting both a cartridge and an opinion", "fit": "cover", "tone": "graphite", "credit": "sonicpurity.com.au"}
-thumb: {"src": "../../assets/photos/fade-thales-simplicity-ii-1.webp", "alt": "The Simplicity II in silver tone on its round base, headshell empty, awaiting both a cartridge and an opinion", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Recommended Components 2020", "url": "https://www.stereophile.com/content/recommended-components-2020-edition-turntables-tonearms-cartridges-etc?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page"}, {"label": "Mono & Stereo: Thales Simplicity II", "url": "https://www.monoandstereo.com/?p=11853"}, {"label": "Stereophile: TTT-Slim II turntable and Simplicity II tonearm", "url": "https://stereophile.com/content/hifiction-thales-ttt-slim-ii-turntable-simplicity-ii-tonearm"}, {"label": "Audiogon: TTT-Slim II and Simplicity II package", "url": "https://www.audiogon.com/listings/lisbifae-thales-ttt-slim-ii-simplicity-ii-reference-turntable-and-tonearm-package-turntables"}, {"label": "What’s Best Forum: pivoting linear-tracking tonearms", "url": "https://www.whatsbestforum.com/threads/pivoting-linear-tracking-tonearms.31982/page-8"}, {"label": "Audiogon: turntable and tonearm choices", "url": "https://forum.audiogon.com/discussions/turntable-tonearm-choices?sort_order=asc"}, {"label": "diyAudio: angling for 90°, tangential pivot tonearms", "url": "https://www.diyaudio.com/community/threads/angling-for-90-tangential-pivot-tonearms.165878/page-36"}, {"label": "HiFiction Thales: the maker’s site", "url": "https://www.tonarm.ch/"}, {"label": "AV Comfort (Russia)", "url": "https://avcomfort.ru/good141859.html"}, {"label": "Stereophile: Analog Corner on the Simplicity II", "url": "https://stereophile.com/content/analog-corner-232-hifiction-simplicity-ii-tonearm-miyajima-labs-madake-phono-cartridge"}, {"label": "The Audio Beat: TTT-Compact II and Simplicity II (2018)", "url": "https://www.theaudiobeat.com/equipment/thales_ttt_compact_ii_simplicity_ii.htm"}]
+image: {"src": "../../assets/photos/cut-thales-simplicity-ii-silver.webp", "alt": "The Simplicity II in a pale metallic finish: two slim parallel tubes, an empty octagonal headshell and a round base", "fit": "contain", "tone": "studio", "credit": "sonicpurity.com.au"}
+thumb: {"src": "../../assets/photos/cut-thales-simplicity-ii-silver.webp", "alt": "The Simplicity II in a pale metallic finish: two slim parallel tubes, an empty octagonal headshell and a round base", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
-The figure is ±0.006°, and anyone who has spent an evening with a protractor, a loupe and a diminishing sense of humour will suspect that a zero has strayed into it. A conventional nine-inch tonearm is quoted at 2.2° of maximum tracking error and lives with an offset of 23°. The Thales Simplicity II lets its offset wander between 8° and 19° as the side plays, and the wandering is the point.
+The figure is ±0.006°, and anyone who has spent an evening with a protractor, a loupe and a diminishing sense of humour will suspect that a zero has strayed into it. A conventional nine-inch tonearm is quoted at 2.2° of maximum tracking error and lives with an offset of 23°. The Thales Simplicity II lets its offset wander between 8° and 19° as the side plays, and the wandering is the point. Stereophile last gave its price as $9,450, which puts it before owners who already have a fine turntable and a cartridge to match, and who mind about the inner grooves.
 
 The arm takes its cue from Thales's Theorem. Draw a triangle on the diameter of a circle, put its third corner anywhere on the circumference, and the angle at that corner will be a right angle. A right angle between the radius of a record and the axis of a cartridge is what tangency means, so the designer, Micha Huber, needed only to persuade a headshell to keep finding it. The "only" is doing heavy work. His answer was a tetragon: two slender armtubes, not quite parallel, joined at the far end to an articulated headshell that turns a little at a time from the first groove to the last.
 
@@ -46,13 +48,13 @@ They quarrel over the furniture. To make one headshell turn, Thales requires a s
 
 The main bearing is a Cardanic gimbal built on what the company calls TTF, for Thales Tension-Free. Jewel bearings offer damping and a single point of contact; ball bearings offer smoothness and resistance to load; Thales would like both. The micro balls are therefore set in a tension-free arrangement, with the stated aims of removing backlash and providing a measure of built-in shock absorption. The headshell joint uses micro ball bearings too.
 
-This was not the first attempt. The original Simplicity used ruby bearings, and there are accounts of friction and sticking, on a review sample and on an arm shown at RMAF; one explanation lays bearing trouble at the door of a distributor's improper adjustment. The II, which arrived around 2010, changed to micro balls and refined the armtube damping, and has been described as performing flawlessly. A schoolmaster would mark that "much improved". He might also note that some of the complaints reported below are attached simply to "a Simplicity", with no word on which version, and may belong to the earlier arm.
+This was not the first attempt. The original Simplicity used ruby bearings, and there are accounts of friction and sticking, on a review sample and on an arm shown at RMAF; one explanation lays bearing trouble at the door of a distributor's improper adjustment. The II, which Stereophile’s Michael Fremer covered once the bearing trouble had been put right, changed to micro balls and refined the armtube damping, and has been described as performing flawlessly. A schoolmaster would mark that "much improved". He might also note that some of the complaints reported below are attached simply to "a Simplicity", with no word on which version, and may belong to the earlier arm.
 
-![Two black tubes, silver joints and slotted screws: the hardware that a very small tracking-error figure turns out to require](../../assets/photos/fade-thales-simplicity-ii-3.webp)
+![Two black tubes, silver joints and slotted screws: the hardware that a very small tracking-error figure turns out to require](../../assets/photos/melt-thales-simplicity-ii-head.webp)
 
 *Two black tubes, silver joints and slotted screws: the hardware that a very small tracking-error figure turns out to require. Photo: almaaudio.com.*
 
-The two aluminium tubes look so slender, and the whole affair so short, that one naturally assumes a light arm. One would be wrong. Effective mass is 18 g, because two arms working in parallel add up to a fair amount of structure. That number deserves attention before a cartridge is chosen, high-compliance designs being the usual poor companions for mass of this order. The quoted cartridge weight range is 7 to 23 g, though 7 to 26 g also appears, in connection with a set of three counterweights of differing mass. Anyone with a heavy cartridge should ask the dealer which weights are in the box.
+The two aluminium tubes look so slender, and the whole affair so short, that one naturally assumes a light arm. One would be wrong. Effective mass is 18 g by one review and 19 g by another, because two arms working in parallel add up to a fair amount of structure. That number deserves attention before a cartridge is chosen, high-compliance designs being the usual poor companions for mass of this order. The quoted cartridge weight range is 7 to 23 g, though 7 to 26 g also appears, in connection with a set of three counterweights of differing mass. Anyone with a heavy cartridge should ask the dealer which weights are in the box.
 
 <!-- cut -->
 
@@ -76,7 +78,7 @@ There are humbler matters. The hole through which the cable enters the arm base 
 
 The finishes are bronze, grey or black anodising. They, at least, require no adjustment.
 
-![Black base, octagonal bearing housing and a cartridge at last in the headshell, resting at the far end over a wooden surface](../../assets/photos/fade-thales-simplicity-ii-2.webp)
+![Black base, octagonal bearing housing and a cartridge at last in the headshell, resting at the far end over a wooden surface](../../assets/photos/fade-thales-simplicity-ii-arm.webp)
 
 *Black base, octagonal bearing housing and a cartridge at last in the headshell, resting at the far end over a wooden surface. Photo: pt.audio.*
 

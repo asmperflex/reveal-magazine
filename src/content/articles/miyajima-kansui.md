@@ -10,23 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Miyajima Laboratory Kansui"
 dek: "A cartridge admired for its directness that asks a good deal of the arm, the load and the person setting it up."
-summary: "The Miyajima Laboratory Kansui puts out about 0.23 millivolts from an internal impedance of about 16 ohms, and its maker's specifications recommend no load. One owner, speaking of Miyajima's cartridges and step-up transformers in general, sums up the difficulty in three words: \"almost nothing fits.\""
+summary: "Miyajima’s Kansui moves its coil about its own centre and gives very little voltage for the trouble. The arithmetic of matching it, what it needs from an arm, and why some owners still prefer the cheaper Shilabe."
 date: "2026-11-16"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$3,600 / Stereophile"
+price: "$3,600 / US, Stereophile, 2011"
+specSource: "Figures from Miyajima Laboratory. For official information, consult the maker."
+specs: [["Output", "about 0.23 mV"], ["Internal impedance", "about 16 ohms"], ["Response", "20 Hz to 32 kHz, −3 dB"], ["Tracking force", "2.3 g"], ["Compliance", "about 9 × 10⁻⁶ cm/dyne at 10 Hz"], ["Weight", "about 9.7 g"]]
 priceUsd: 3600
-type: "Phono Cartridge"
+type: "Moving-coil phono cartridge"
 pros: ["Quick, open and direct, with a physical presence", "Brighter and more forward than the Shilabe"]
 cons: ["Fussy about load, gain and arm height", "Rivals offer tauter bass and more detail"]
 pull: "Load, mass, angle, warmth and time are all things an owner can act upon, given the equipment and the temperament."
-sources: [{"label": "miyajima-lab.com", "url": "https://www.miyajima-lab.com/product/e-stereo.html"}, {"label": "High Fidelity (Poland): foto testy", "url": "https://www.highfidelity.pl/foto_testy/1111/miy.pdf"}, {"label": "Stereophile: analog corner 232 hifiction simplicity ii tonearm miyajima labs madake phono", "url": "https://stereophile.com/content/analog-corner-232-hifiction-simplicity-ii-tonearm-miyajima-labs-madake-phono-cartridge"}, {"label": "Positive Feedback: miyajima laboratory mc cartridge", "url": "https://positive-feedback.com/high-fidelity/miyajima-laboratory-mc-cartridge/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/134739-miyajima-laboratory-tonabnehmer/&postID=1718463#post1718463"}, {"label": "Hifisentralen (Norway): vpi s venner", "url": "https://www.hifisentralen.no/forumet/threads/vpi-s-venner.12556/page-24"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/make145650.html?seria=Stereo"}, {"label": "trueaudiophile.com: miyajima labs kansui stereo cross ring cartridge", "url": "https://trueaudiophile.com/miyajima-labs-kansui-stereo-cross-ring-cartridge/"}]
-image: {"src": "../../assets/photos/fade-miyajima-kansui-1.webp", "alt": "The Kansui in close-up: gold-coloured nameplate on a black body, openings at the side, stylus assembly at the top", "fit": "cover", "tone": "graphite", "credit": "blackpearls-shop.com"}
-thumb: {"src": "../../assets/photos/fade-miyajima-kansui-1.webp", "alt": "The Kansui in close-up: gold-coloured nameplate on a black body, openings at the side, stylus assembly at the top", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Miyajima Laboratory: stereo cartridges", "url": "https://www.miyajima-lab.com/product/e-stereo.html"}, {"label": "High Fidelity (Poland): Miyajima Kansui (2011)", "url": "https://www.highfidelity.pl/foto_testy/1111/miy.pdf"}, {"label": "Stereophile: Analog Corner on the Madake", "url": "https://stereophile.com/content/analog-corner-232-hifiction-simplicity-ii-tonearm-miyajima-labs-madake-phono-cartridge"}, {"label": "Positive Feedback: Miyajima moving-coil cartridge", "url": "https://positive-feedback.com/high-fidelity/miyajima-laboratory-mc-cartridge/"}, {"label": "Analog Forum (Germany): Miyajima cartridges", "url": "https://www.analog-forum.de/wbboard/index.php?thread/134739-miyajima-laboratory-tonabnehmer/&postID=1718463"}, {"label": "Hifisentralen (Norway): VPI’s friends", "url": "https://www.hifisentralen.no/forumet/threads/vpi-s-venner.12556/page-24"}, {"label": "AV Comfort (Russia)", "url": "https://avcomfort.ru/make145650.html?seria=Stereo"}, {"label": "True Audiophile: Miyajima Kansui", "url": "https://trueaudiophile.com/miyajima-labs-kansui-stereo-cross-ring-cartridge/"}]
+image: {"src": "../../assets/photos/cut-miyajima-kansui-front.webp", "alt": "The Kansui upside down: a polished dark blackwood body with a gold nameplate, the stylus and cantilever showing on top", "fit": "contain", "tone": "studio", "credit": "blackpearls-shop.com"}
+thumb: {"src": "../../assets/photos/cut-miyajima-kansui-front.webp", "alt": "The Kansui upside down: a polished dark blackwood body with a gold nameplate, the stylus and cantilever showing on top", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
-The Miyajima Laboratory Kansui puts out about 0.23 millivolts from an internal impedance of about 16 ohms, and its maker's specifications recommend no load. One owner, speaking of Miyajima's cartridges and step-up transformers in general, sums up the difficulty in three words: "almost nothing fits."
+The Miyajima Laboratory Kansui puts out about 0.23 millivolts from an internal impedance of about 16 ohms, and its maker's specifications recommend no load. One owner, speaking of Miyajima's cartridges and step-up transformers in general, sums up the difficulty in three words: "almost nothing fits." At the $3,600 Stereophile gave for it in 2011, it is a cartridge for someone who already owns a heavy arm and a flexible phono stage, or is ready to.
 
 Remedies are plentiful, and they disagree. One owner holds that a 1:30 transformer best suits the marque's low-output, high-impedance designs, and cites the Hashimoto HM-7. The complainant above, with the Shilabe named, has given up on transformers and prefers transistor moving-coil stages. A professional reviewer ran the Kansui into an RCM Audio Sensor Prelude IC set to high gain and a 200-ohm load. A dealer, meanwhile, offers the Miyajima ETR-KSW, a transformer produced exclusively for the Kansui, Shilabe and Waza and fitted with a demagnetisation button.
 
@@ -64,7 +66,7 @@ The manufacturer's own figure confirms that the suspension is stiff by design. C
 
 That is a demanding number for a light arm, and another user's warning that a suitable partner is hard to find deserves to be taken seriously. It can also be met. One owner reports good results on a 10.5 arm and Classic turntable after placing weights of 3.0 and 3.5 grams between headshell and cartridge, and fitting a Soundsmith Counter Intuitive counterweight. The Kansui's long mounting bolts should help when spacers thicken the stack. The cartridge itself weighs about 9.7 g by the maker's figure and 10.4 g by one review's, a spread that comes down to tolerances in cutting the wood.
 
-![The Kansui's glossy dark brown body, with two silver pins at the left, a gold label at the right, and the cantilever and stylus on top](../../assets/photos/fade-miyajima-kansui-2.webp)
+![The Kansui's glossy dark brown body, with two silver pins at the left, a gold label at the right, and the cantilever and stylus on top](../../assets/photos/fade-miyajima-kansui-side.webp)
 
 *The Kansui's glossy dark brown body, with two silver pins at the left, a gold label at the right, and the cantilever and stylus on top. Photo: stereophile.com.*
 
@@ -90,7 +92,7 @@ Miyajima speaks of balance and stillness, and says the cartridge comes into its 
 
 The limits are equally specific. Against the Denon DL-103SA, the Kansui reaches just as deep and has plenty of body, but its lowest bass is less tight, and slightly homogenised. An owner with a Lyra Kleos on a similar arm especially likes the Kansui's upper frequencies and rates its midrange very good, yet thinks the Lyra may be somewhat better in the bass. The Air Tight PC-1 Supreme resolves more, although by less than the difference in price might suggest. What the Kansui offers in reply is communication: it is praised for conveying the emotions of the music, and for some listeners that will settle the matter.
 
-It no longer sits at the head of the range. By 2014 the Madake had become Miyajima's highest model and the Kansui number two. The Madake, whose stylus is glued to an aluminium element fixed together with a very thin piece of Madake bamboo, is regarded as the more neutral and extended evolution, with better dynamics, bass definition and treble reach. The Kansui has been listed at 15,500 zł in the Polish review and at $3,600 by Stereophile; anyone shopping now should confirm the current figure.
+It no longer sits at the head of the range. By 2014 the Madake had become Miyajima's highest model and the Kansui number two. The Madake, whose stylus is glued to an aluminium element fixed together with a very thin piece of Madake bamboo, is regarded as the more neutral and extended evolution, with better dynamics, bass definition and treble reach. The Kansui has been listed at 15,500 zł in the Polish review and at $3,600 by Stereophile, both in 2011; anyone shopping now should confirm the current figure.
 
 ## Who Should Leave It Alone
 

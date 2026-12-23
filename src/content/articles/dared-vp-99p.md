@@ -10,22 +10,25 @@ tier: "high"
 category: "amplification"
 product: "Dared VP-99P"
 dek: "A polished valve integrated with one socket that ignores the volume knob."
-summary: "Chrome shows every thumbprint, and Dared has put it on the handles of the VP-99P, the one part of the amplifier certain to be grabbed. The choice is less perverse than it sounds."
+summary: "Dared’s VP-99P is a 50-watt KT88 integrated with a subwoofer socket that ignores the volume knob. What that means at home, what owners hear, and which of the published figures to trust."
 date: "2026-11-14"
 updated: "2026-12-23"
 readMinutes: 9
-price: "S$1,250–1,450 / Singapore dealers"
-type: "Integrated Amplifier"
+price: "$1,999 / US list, via TMR Audio"
+specSource: "Figures from dealer and retail listings. For official information, consult Dared."
+specs: [["Power", "50 W into 4 or 8 ohms, per channel"], ["Valves", "four KT88, five 12AX7"], ["Input sensitivity", "210 mV"], ["Distortion", "0.1 per cent at 10 W"], ["Inputs", "four line"], ["Weight", "20 to 25 kg, by source"]]
+priceUsd: 1999
+type: "Integrated valve amplifier"
 pros: ["Striking looks that have won admirers", "Several uses from one box"]
 cons: ["One output is not governed by the volume control", "Published figures do not quite agree"]
 pull: "It invites touching and then demands wiping."
-sources: [{"label": "Audiogon: dared audio vp 99p stereo tube integrated amplifier 63218 tube", "url": "https://www.audiogon.com/listings/lisb9bhi-dared-audio-vp-99p-stereo-tube-integrated-amplifier-63218-tube"}, {"label": "TMR Audio: dared audio vp 99p stereo tube integrated amplifier", "url": "https://tmraudio.com/products/dared-audio-vp-99p-stereo-tube-integrated-amplifier"}, {"label": "gambia.desertcart.com: dared vp 99p hifi vacuum tube integrated amplifier push pull", "url": "https://gambia.desertcart.com/products/233746344-dared-vp-99p-hifi-vacuum-tube-integrated-amplifier-push-pull?source=search"}, {"label": "AudioAsylum.com", "url": "https://www.AudioAsylum.com/forums/amp/messages/25/251756.html"}, {"label": "soft.com.sg: wts dared vp 99p tube integrated amp 50w kt88 tubes", "url": "https://soft.com.sg/threads/wts-dared-vp-99p-tube-integrated-amp-50w-kt88-tubes.327774/"}, {"label": "hifi4sale.net: t37251 wtsvp 99p tube integrated amp 50w good buy", "url": "https://www.hifi4sale.net/t37251-wtsvp-99p-tube-integrated-amp-50w-good-buy"}, {"label": "joincheckmate.com: dared vp 99 p hi fi vacuum tube integrated amplifier stereo amplifier with", "url": "https://joincheckmate.com/products/reverb.com/dared-vp-99-p-hi-fi-vacuum-tube-integrated-amplifier-stereo-amplifier-with-subwoofer-output-output-power-50-wx-2-kt-8812-ax-7-ac-110-and-ac-230-switchable/01j1650qdatd7m55tebbjwsv3a/d4e8c675e66f78cd47f4e2d064512e35"}]
-image: {"src": "../../assets/photos/fade-dared-vp-99p-1.webp", "alt": "Timber at the flanks, two meters, two black knobs and five small valves glowing on a gold base: the VP-99P wears its working parts as ornament.", "fit": "cover", "tone": "graphite", "credit": "amazon.com"}
-thumb: {"src": "../../assets/photos/fade-dared-vp-99p-1.webp", "alt": "Timber at the flanks, two meters, two black knobs and five small valves glowing on a gold base: the VP-99P wears its working parts as ornament.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: VP-99P listing", "url": "https://www.audiogon.com/listings/lisb9bhi-dared-audio-vp-99p-stereo-tube-integrated-amplifier-63218-tube"}, {"label": "TMR Audio: VP-99P listing", "url": "https://tmraudio.com/products/dared-audio-vp-99p-stereo-tube-integrated-amplifier"}, {"label": "Desertcart: VP-99P retail listing", "url": "https://gambia.desertcart.com/products/233746344-dared-vp-99p-hifi-vacuum-tube-integrated-amplifier-push-pull?source=search"}, {"label": "Audio Asylum: amplifier discussion", "url": "https://www.AudioAsylum.com/forums/amp/messages/25/251756.html"}, {"label": "soft.com.sg (Singapore): VP-99P listing", "url": "https://soft.com.sg/threads/wts-dared-vp-99p-tube-integrated-amp-50w-kt88-tubes.327774/"}, {"label": "hifi4sale (Singapore): VP-99P listing", "url": "https://www.hifi4sale.net/t37251-wtsvp-99p-tube-integrated-amp-50w-good-buy"}]
+image: {"src": "../../assets/photos/cut-dared-vp-99p-valves.webp", "alt": "The VP-99P without its cage: four KT88s behind chrome handles, five small valves on a gold plinth, two meters and two black knobs on a red wood front", "fit": "contain", "tone": "studio", "credit": "amazon.com"}
+thumb: {"src": "../../assets/photos/cut-dared-vp-99p-valves.webp", "alt": "The VP-99P without its cage: four KT88s behind chrome handles, five small valves on a gold plinth, two meters and two black knobs on a red wood front", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
-Chrome shows every thumbprint, and Dared has put it on the handles of the VP-99P, the one part of the amplifier certain to be grabbed. The choice is less perverse than it sounds. Chrome belongs on taps, towel rails and kettle lids because it tolerates a damp hand and comes up bright under a cloth. It invites touching and then demands wiping. On a heavy box that somebody must lift onto a shelf and somebody will afterwards admire, it has a practical job and a vain one, and it does both in plain sight.
+Chrome shows every thumbprint, and Dared has put it on the handles of the VP-99P, the one part of the amplifier certain to be grabbed. The choice is less perverse than it sounds. Chrome belongs on taps, towel rails and kettle lids because it tolerates a damp hand and comes up bright under a cloth. It invites touching and then demands wiping. On a heavy box that somebody must lift onto a shelf and somebody will afterwards admire, it has a practical job and a vain one, and it does both in plain sight. The amplifier listed at $1,999 in the United States and sold for less in Singapore, and it will appeal to someone who wants KT88s, meters and polish without a flagship bill.
 
 Gold has quieter work. Here it is plated on the connectors and the valve sockets, the points where one piece of metal meets another and a signal or a supply has to cross. Its virtue in such places is that it does not readily tarnish. Much of it vanishes from view once the cables are in and the valves are seated. A designer who separates the two platings this way has at least thought about which surfaces are for show and which are for contact, even if a little show has leaked into both.
 
@@ -33,13 +36,13 @@ Gold has quieter work. Here it is plated on the connectors and the valve sockets
 
 The VP-99P is a push-pull integrated amplifier built around four KT88 output valves, and it arrived as a new Dared design in 2012. Its proportions are those of a wide, fairly shallow box with some height to it: 49.5 by 23 by 22 centimetres, by one dealer's measure. It looks intended for the top of the furniture, in view.
 
-Dark wood-finish panels close the sides. Two VU meters and two black knobs occupy the front, and the valves stand behind them under guard. Black, silver, gold and timber make a crowded palette for one face. It holds together because each material keeps to its own territory, with wood at the flanks, bright metal where things are gripped or connected, and black perforated sheet where heat has to escape.
+Red-brown wood-finish panels close the sides. Two VU meters and two black knobs occupy the front, and the valves stand behind them under guard. Black, silver, gold and timber make a crowded palette for one face. It holds together because each material keeps to its own territory, with wood at the flanks, bright metal where things are gripped or connected, and black perforated sheet where heat has to escape.
 
 Its looks have found at least one firm admirer. In a forum discussion of how valve equipment ought to appear, a participant singled this model out as particularly attractive and preferred it to Dared's own MP-5BT. That is one person's taste, though it is taste applied where the maker evidently hoped it would be.
 
 The paperwork is less tidy than the object. The dealer figure for weight is 25 kilograms. A retail listing says 20, and gives smaller dimensions of 48.26 by 22.86 by 20.32 centimetres; the 19 by 9 by 8 inches and 44.1 pounds quoted elsewhere are the same numbers in imperial dress. Five kilograms matters to anyone choosing a shelf. Plan for the heavier figure. Even the maker's name varies, appearing simply as Dared in one place and as Shenzhen DanYiGao Audio Equipment Ltd in another.
 
-Price wanders too. Dealer listings from 2013 and 2014 put it at roughly S$1,250 to S$1,450 in Singapore. A 2013 advertisement cited a European retail price of EU$1,800, and a US certified pre-owned listing shows an MSRP of $1,999. Marketing copy speaks of some fifteen years of steady sales across Europe, America and Japan, a span that sits awkwardly with a design dating from the early 2010s. The chassis is better resolved than its biography.
+Price wanders too. Dealer listings from 2013 and 2014 put it at roughly S$1,250 to S$1,450 in Singapore. A 2013 advertisement cited a European retail price of €1,800, and a US certified pre-owned listing shows an MSRP of $1,999. Marketing copy speaks of some fifteen years of steady sales across Europe, America and Japan, a span that sits awkwardly with a design dating from the early 2010s. The chassis is better resolved than its biography.
 
 ## Four Lumps of Iron
 
@@ -53,7 +56,7 @@ The rating is 50 watts per channel into 4 or 8 ohms, from a stated input power o
 
 Among the parts named are Japanese capacitors, listed as Nichicon and ELAN, and an ALPS potentiometer. They are the components a buyer can look up, which is partly why they are advertised. The potentiometer deserves remembering, because it returns to the story shortly.
 
-![Under the black perforated cover the valves remain visible; paired meters and knobs give the front its symmetry.](../../assets/photos/fade-dared-vp-99p-2.webp)
+![Under the black perforated cover the valves remain visible; paired meters and knobs give the front its symmetry.](../../assets/photos/cut-dared-vp-99p-cage.webp)
 
 *Under the black perforated cover the valves remain visible; paired meters and knobs give the front its symmetry. Photo: amazon.ca.*
 
@@ -73,7 +76,7 @@ Consider what it asks of the person in the chair. A subwoofer is set correctly w
 
 Everything else on the chassis has been gathered into one object. There are four line-level inputs, labelled LINE1, LINE2, LINE3 and AUX. There is an IEC inlet, so the mains lead can be changed, and a selector for 115 or 230 volts, whose position a second-hand buyer should check before the first switch-on. The subwoofer output has been given its place on the panel and left out of the system.
 
-![The rear panel in silver, with gold binding posts, RCA inputs and the IEC mains inlet: the amplifier's practical side, kept out of sight.](../../assets/photos/fade-dared-vp-99p-3.webp)
+![The rear panel in silver, with gold binding posts, RCA inputs and the IEC mains inlet: the amplifier's practical side, kept out of sight.](../../assets/photos/cut-dared-vp-99p-rear.webp)
 
 *The rear panel in silver, with gold binding posts, RCA inputs and the IEC mains inlet: the amplifier's practical side, kept out of sight. Photo: amazon.co.uk.*
 
