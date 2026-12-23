@@ -202,10 +202,14 @@ p{margin:0 0 1em}
 .steps p{color:var(--mute);margin:0}
 @media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
 .floors{margin-top:clamp(36px,4vw,60px);display:grid;gap:12px;max-width:860px}
-.floors .r{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.5em;gap:16px;align-items:center;font-size:15px}
+.floors h3,.floors p{margin:0}.floors p{max-width:66ch;line-height:1.7}.floors .lead-in{font:500 italic clamp(20px,2.1vw,26px)/1.35 var(--display);color:var(--rose)}
+.floors .rows{display:grid;gap:12px;margin:14px 0 6px}.floors .v small{font-weight:500;font-size:.86em;color:var(--mute)}
+.floors .r{display:grid;grid-template-columns:9.5em minmax(0,1fr) 7.5em;gap:16px;align-items:center;font-size:15px}
 .floors .t{height:6px;background:var(--line);overflow:hidden}
 .floors .t i,.bars .t i,.trio .t i{display:block;height:100%;width:0;transition:width .7s cubic-bezier(.2,.7,.2,1)}
-.floors .t i,.bars .t i{background:var(--ink)}
+.bars .t i{background:var(--ink)}
+/* The band opens at the price and climbs from there: strong at the threshold, open-ended above it. */
+.floors .t i{background:linear-gradient(90deg,var(--ink),var(--gold) 45%,transparent)}
 .floors .v{text-align:right;font-weight:700}
 
 /* newsletter */
@@ -347,7 +351,7 @@ mark{background:rgba(148,84,76,.18);color:inherit;padding:0 2px}
   .stack tbody th{padding-inline-start:0;color:var(--ink);font-weight:700;padding-bottom:6px}
   .stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute)}
   .bars .r,.trio .r{grid-template-columns:7em minmax(0,1fr) 2.6em}
-  .floors .r{grid-template-columns:7.5em minmax(0,1fr) 4.8em;font-size:14px}
+  .floors .r{grid-template-columns:7.2em minmax(0,1fr) 6.8em;gap:12px;font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
@@ -477,6 +481,8 @@ main{counter-reset:sec}
 .hall{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .hall li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--mute)}
 .creedbox .meta a{color:var(--ink)}
+.tiernote{margin:34px 0 26px;padding:22px 0 22px 26px;border-left:2px solid var(--gold);max-width:86ch}.tiernote h2{font-size:22px;margin:0 0 8px}.tiernote p{margin:0;font-size:15px;line-height:1.7;color:var(--mute)}.tiernote p+p{margin-top:10px}.tiernote a{color:var(--ink)}
+@media(max-width:560px){.tiernote{padding-left:18px}}
 .brands .bcr{font:500 italic 16px/1.35 var(--display);color:var(--rose)}
 
 /* ---------- Comparator ---------- */

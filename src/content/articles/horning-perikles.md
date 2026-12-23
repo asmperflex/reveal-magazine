@@ -1,7 +1,7 @@
 ---
 title: "Stopped Down: Hørning's Perikles and the Lowther That Learned to Leave Things Out"
 seoTitle: "Hørning Perikles review: owners' reports and price"
-brand: "horning"
+brand: "horning-hybrid-systems"
 kind: "review"
 layout: "split"
 ending: "columns"
