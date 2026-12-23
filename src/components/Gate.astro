@@ -18,7 +18,7 @@ const [free, held] = whole ? ['', html] : splitThird(html);
   {held && (
     <form class="gate mailform" novalidate>
       <p class="lead">Read on with your email.</p>
-      <MailFields id="gate-email" send="go" button="Continue" />
+      <MailFields id="gate-email" send="go" button="Continue" offers />
       <p class="msg" id="gate-email-msg" role="status"></p>
     </form>)}
 </>}

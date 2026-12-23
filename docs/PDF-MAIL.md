@@ -16,7 +16,7 @@ Gmail cá nhân cho khoảng 500 người nhận một ngày và Google có th�
 ## Lấy danh sách để gửi quảng cáo
 Cloudflare > D1 > `reveal-readers` > Console: `SELECT * FROM mailing_list;`
 
-Chỉ gửi quảng cáo cho danh sách này: người đã **tự đánh dấu ô nhận thư** và **bấm xác nhận từ hộp thư của mình**. Bảng `readers` chứa mọi email, nhưng email chưa đồng ý không được dùng cho quảng cáo (trang Privacy cam kết như vậy). Mỗi thư phải có link hủy: `https://<tên miền>/letters/#<mail_token>`.
+Chỉ gửi quảng cáo cho danh sách này: người đã **tự đồng ý** (ô nhỏ ở cổng đọc, hoặc dòng "Yes, please" trong thư gửi PDF) và **bấm xác nhận từ hộp thư của mình**. Bảng `readers` chứa mọi email, nhưng email chưa đồng ý không được dùng cho quảng cáo (trang Privacy cam kết như vậy). Mỗi thư phải có link hủy: `https://<tên miền>/letters/#<mail_token>`.
 
 ## Mã nguồn
 | Việc | Tệp |

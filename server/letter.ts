@@ -13,7 +13,9 @@ const manageUrl = (c: Common) => `${c.origin}/letters/#${c.token}`, confirmUrl =
 const reply = (c: Common) => (c.replies ? ' If there is a component you would like us to consider next, simply reply to this letter.' : '');
 
 const ASK = 'You also asked for news and occasional offers from Reveal and its partners. Please confirm, or simply ignore this line and none will come.';
-const confirmLine = (c: Common) => `<tr><td class="pad" style="padding:0 44px 18px"><p style="margin:0;font:400 14px/22px ${SANS};color:#5a564f">${ASK} <a href="${esc(confirmUrl(c))}" style="font-weight:700;color:#94544c">Confirm</a></p></td></tr>`;
+// For a reader who has not been asked: one line, and nothing happens unless they follow it. Kept as the record of consent (functions/api/letters.ts).
+export const OFFER = 'Would you like news and occasional offers from Reveal and its partners as well?';
+const newsLine = (c: Common, ask: string, label: string) => `<tr><td class="pad" style="padding:0 44px 18px"><p style="margin:0;font:400 14px/22px ${SANS};color:#5a564f">${ask} <a href="${esc(confirmUrl(c))}" style="font-weight:700;color:#94544c">${label}</a></p></td></tr>`;
 
 // The frame every letter shares: masthead, greeting, closing, footer.
 function frame(c: Common, m: { subject: string; preview: string; opening: string; middle: string; closing: string; why: string; text: string }): Mail {
@@ -61,8 +63,9 @@ For reference only. All prices are reference prices. Reveal Magazine Team${posta
   return { subject, html, text };
 }
 
-export function pdfLetter(c: Common & { piece: Piece; pdf: string; confirm: boolean }): Mail {
+export function pdfLetter(c: Common & { piece: Piece; pdf: string; letters: string }): Mail {
   const { piece, pdf, origin } = c, online = origin + piece.path;
+  const news = c.letters === 'pending' ? [ASK, 'Confirm'] : c.letters === 'none' ? [OFFER, 'Yes, please'] : null;
   const opening = (t: string) => `Thank you for spending part of your day with Reveal. As you asked, your PDF copy of ${t} is attached to this letter, set for reading away from the screen.`;
   return frame(c, {
     subject: `Your PDF copy: ${piece.title}`, preview: `Your PDF copy is attached. ${piece.dek}`,
@@ -72,7 +75,7 @@ export function pdfLetter(c: Common & { piece: Piece; pdf: string; confirm: bool
 <td class="tx" valign="top" style="padding:24px 0"><div style="font:700 12px/18px ${SANS};color:#94544c">${esc(piece.kind)}, ${esc(piece.category)}</div>
 <div style="font:600 25px/29px ${SERIF};color:#121214;padding:8px 0 10px">${esc(piece.title)}</div>
 <div style="font:400 14px/22px ${SANS};color:#5a564f;padding-bottom:18px">${esc(piece.dek)}</div>
-${button(pdf, 'Open the PDF', true)}${button(online, 'Read it online', false)}</td></tr></table></td></tr>${c.confirm ? confirmLine(c) : ''}`,
+${button(pdf, 'Open the PDF', true)}${button(online, 'Read it online', false)}</td></tr></table></td></tr>${news ? newsLine(c, news[0], news[1]) : ''}`,
     closing: `We hope it is good company for a quiet evening and a favourite recording.${reply(c)}`,
     why: 'to request a PDF copy. If that was not you, no action is needed. The download link works for 30 days.',
     text: `${opening(`"${piece.title}"`)}
@@ -81,10 +84,10 @@ ${piece.title}
 ${piece.dek}
 
 Open the PDF: ${pdf}
-Read it online: ${online}${c.confirm ? `
+Read it online: ${online}${news ? `
 
-${ASK}
-Confirm: ${confirmUrl(c)}` : ''}`,
+${news[0]}
+${news[1]}: ${confirmUrl(c)}` : ''}`,
   });
 }
 

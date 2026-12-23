@@ -94,16 +94,16 @@ try {
   const pass = () => page.evaluate(() => { document.documentElement.classList.remove('gated'); document.querySelector('.held').inert = false; }); // the gate is checked above
   await page.goto(PIECE); await pass(); await shot('1-closed'); await ask.click();
   assert.equal(await page.evaluate(() => document.activeElement.id + '|' + document.activeElement.autocomplete), 'pdf-email|email');
-  assert.equal(await page.locator('.pdfcopy [name=letters]').isChecked(), false);
+  assert.equal(await page.locator('.pdfcopy form :is(input:not(.trap), button, a)').count(), 2); // the address and Send, nothing else
   await page.fill('#pdf-email', 'clara@'); await go.click(); assert.match(await msg.textContent(), /check the email/); assert.equal(inbox.length, 0);
-  await page.fill('#pdf-email', 'Clara@Example.com'); await page.check('.pdfcopy [name=letters]'); await shot('2-open'); await go.click();
+  await page.fill('#pdf-email', 'Clara@Example.com'); await shot('2-open'); await go.click();
   await page.waitForFunction(() => /On its way/.test(document.querySelector('.pdfcopy .msg').textContent)); await shot('3-sent');
   assert.match(await msg.textContent(), /c•••@example\.com/);
 
   step = 'the letter';
   const m = inbox[0];
   assert.deepEqual([m.to, m.auth, m.from], [['clara@example.com'], '\0editors@example.com\0abcdefgh', 'Reveal Magazine <editors@example.com>']);
-  for (const w of ['Dear reader,', 'With kind regards,', 'Reveal Magazine Team', 'Unsubscribe', 'Confirm']) { assert.ok(m.html.includes(w), w); assert.ok(m.text.includes(w), w); }
+  for (const w of ['Dear reader,', 'With kind regards,', 'Reveal Magazine Team', 'Unsubscribe', 'Yes, please']) { assert.ok(m.html.includes(w), w); assert.ok(m.text.includes(w), w); }
   assert.ok(!/undefined|\[object/.test(m.html + m.text));
   const link = m.text.match(/^Open the PDF: (.*)$/m)[1], pdf = await fetch(link), file = Buffer.from(await pdf.clone().arrayBuffer());
   assert.ok(m.pdf.data.equals(file), 'the attachment is the PDF, byte for byte'); assert.match(m.pdf.headers['Content-Disposition'], /filename="Reveal - darTZeel NHB-468.*\.pdf"/); assert.match(m.subject, /^Your PDF copy: darTZeel/);
@@ -119,8 +119,8 @@ try {
 
   step = 'the list is joined only from the mailbox';
   assert.equal(sql('SELECT * FROM mailing_list').length, 0);
-  await page.goto(m.text.match(/^Confirm: (.*)$/m)[1]); await page.click('[data-do=confirm]'); await page.waitForFunction(() => /Thank you/.test(document.querySelector('[role=status]').textContent));
-  const [row] = sql('SELECT * FROM mailing_list'); assert.equal(row.email, 'clara@example.com'); assert.match(sql("SELECT consent_text FROM readers WHERE email = 'clara@example.com'")[0].consent_text, /^Send me news and offers too$/);
+  await page.goto(m.text.match(/^Yes, please: (.*)$/m)[1]); await page.click('[data-do=confirm]'); await page.waitForFunction(() => /Thank you/.test(document.querySelector('[role=status]').textContent));
+  const [row] = sql('SELECT * FROM mailing_list'); assert.equal(row.email, 'clara@example.com'); assert.match(sql("SELECT consent_text FROM readers WHERE email = 'clara@example.com'")[0].consent_text, /^Would you like news and occasional offers/);
 
   step = 'one-click unsubscribe from the mail client, and an old confirmation cannot undo it';
   const leave = m.headers['List-Unsubscribe'].slice(1, -1), t = new URL(leave).searchParams.get('t');
