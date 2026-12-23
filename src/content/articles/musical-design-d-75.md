@@ -20,9 +20,9 @@ type: "Power Amplifier"
 pros: ["Focused, with low switching noise", "Called strong value under $1,000 used"]
 cons: ["Less open than one valve rival", "Scarce on the used market"]
 pull: "The cost, on this listener's evidence, is some of the tube amplifier's openness."
-sources: [{"label": "Musical Design", "url": "https://www.musicaldesign.com/index.html?_x_tr_sch=http"}, {"label": "Audiogon: Musical Design D-75B", "url": "https://forum.audiogon.com/discussions/musical-design-d75-b?sort_order=asc"}, {"label": "Audiogon: amplifiers for the Eminent Technology LFT-8B", "url": "https://forum.audiogon.com/discussions/what-amp-are-with-et-lftviii-8b"}, {"label": "Musical Concepts: D-75D", "url": "http://musicalconcepts.com/MD_D75C.html"}, {"label": "Audiogon: replacing a Beveridge RM-1 and D-75", "url": "http://forum.audiogonstaging.com/discussions/replacement-for-my-beveridge-rm-1-and-md-d-75/post?postid=773005"}]
-image: {"src": "../../assets/photos/melt-musical-design-relative.webp", "alt": "A Musical Design power amplifier with a silver front and a slatted vent; the photograph does not say which model it is.", "fit": "contain", "tone": "studio", "credit": "Musical Design"}
-thumb: {"src": "../../assets/photos/melt-musical-design-relative.webp", "alt": "A Musical Design power amplifier with a silver front and a slatted vent; the photograph does not say which model it is.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "eBay: original D-75, listing with interior photos", "url": "https://www.ebay.com/itm/178539007187"}, {"label": "Audiogon: D-75B Platinum listing", "url": "https://www.audiogon.com/listings/solid-state-musical-design-d-75b-platinum-2016-05-21-amplifiers-c1b2v4"}, {"label": "Musical Design", "url": "https://www.musicaldesign.com/index.html?_x_tr_sch=http"}, {"label": "Audiogon: Musical Design D-75B", "url": "https://forum.audiogon.com/discussions/musical-design-d75-b?sort_order=asc"}, {"label": "Audiogon: amplifiers for the Eminent Technology LFT-8B", "url": "https://forum.audiogon.com/discussions/what-amp-are-with-et-lftviii-8b"}, {"label": "Musical Concepts: D-75D", "url": "http://musicalconcepts.com/MD_D75C.html"}, {"label": "Audiogon: replacing a Beveridge RM-1 and D-75", "url": "http://forum.audiogonstaging.com/discussions/replacement-for-my-beveridge-rm-1-and-md-d-75/post?postid=773005"}]
+image: {"src": "../../assets/photos/fade-musical-design-d-75b-front.webp", "alt": "The Musical Design D-75B Platinum, a later version of the D-75: a low black case with blue capacitors showing through the slots above a silver front", "fit": "cover", "tone": "graphite", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/fade-musical-design-d-75b-front.webp", "alt": "The Musical Design D-75B Platinum, a later version of the D-75: a low black case with blue capacitors showing through the slots above a silver front", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -50,11 +50,19 @@ In a conventional linear supply, the rectifier tops up the reservoir capacitors 
 
 Something is surrendered in exchange: a little voltage and a little heat across the resistor, a real sacrifice in an amplifier whose output depends on its rails. Musical Design's stated return is less switching noise and, in consequence, a smoother and silkier sound.
 
+![Inside an original D-75: separate boards, four blue reservoir capacitors and a toroidal transformer, the layout the D-75D replaced with one board](../../assets/photos/fade-musical-design-d-75-inside.webp)
+
+*Inside an original D-75: separate boards, four blue reservoir capacitors and a toroidal transformer, the layout the D-75D replaced with one board. Photo: eBay listing.*
+
 The D-75D gives each channel its own CRC supply, with eight Nichicon Audio Grade capacitors in the main bank and another eight in the CRC supply feeding the front end. The DC feedback loop uses the same type. Vishay/Dale resistors occupy most positions. A toroidal transformer powers the whole, and a second can be had for an extra $200.
 
 Ahead of the MOSFETs sit a single-ended front end and a driver stage the maker calls a Class-A Ultra-Linear Cascode. Class A means the stage conducts through the whole of the waveform, with no handover between halves. A cascode stacks one device upon another so that the lower one is shielded from large voltage swings, which reduces the influence of its internal capacitance and holds its operating conditions steadier. LEDs set the bias, serving as compact voltage references, and the quiescent current is high.
 
 That current has work to do. A power MOSFET's gate behaves like a capacitor, and a driver with plenty in reserve is better placed to charge and discharge it as the signal demands. A single output pair presents less of that capacitance than a bank would. The generous driver and the frugal output stage therefore help each other.
+
+![The back of an original D-75, with its model plate, two pairs of binding posts and a mono switch](../../assets/photos/fade-musical-design-d-75-rear.webp)
+
+*The back of an original D-75, with its model plate, two pairs of binding posts and a mono switch. Photo: eBay listing.*
 
 The move to one board belongs to the same temperament. Every inter-board lead is a length of conductor with a connector or solder joint at each end, and the D-75D has fewer of them, with shorter wiring between the parts that remain. Its connections to the outside world are gold-plated Teflon RCA jacks, gold-plated high-current five-way binding posts and an IEC power socket, so the mains cord can be changed.
 
