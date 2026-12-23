@@ -10,25 +10,25 @@ tier: "high"
 category: "analogue"
 product: "Darlington Labs MP-7"
 dek: "A phono stage with no control for loading and none for gain. Every cartridge meets the same input, and owners seem not to mind."
-summary: "The Darlington Labs MP-7 is easiest to describe by what it refuses. There are no op-amps in its gain stage, which is built from discrete JFETs in single-ended form."
+summary: "A $499 moving-magnet phono stage from Massachusetts with no controls at all. The laboratory found faults that owners, with a long list of cartridges, seem not to hear."
 date: "2026-11-28"
 updated: "2026-12-23"
 readMinutes: 8
 price: "$499 / US, base price"
 priceUsd: 499
 type: "Phono Preamplifier"
-pros: ["Praised by owners for quiet backgrounds, deep bass and precise imaging", "Distortion measured below the maker's own figure"]
-cons: ["No adjustment of gain or loading", "One owner found it excessively warm, with a weak top end"]
+pros: ["Praised by owners for quiet backgrounds, deep bass and precise imaging", "Hand-assembled, with a gain stage of discrete transistors and no feedback"]
+cons: ["No adjustment of gain or loading", "SoundStage! heard splashy treble and light bass", "Moving coils need the SU-7, which takes the bill to about $1,000"]
 pull: "Owners have been warmer than the bench."
-sources: [{"label": "darlingtonlabs.com", "url": "https://www.darlingtonlabs.com/reviews"}, {"label": "SoundStage!: darlington labs mp 7 phono preamplifier and su 7 step up amplifier", "url": "https://soundstagehifi.com/index.php/videos/2-uncategorised/1844-darlington-labs-mp-7-phono-preamplifier-and-su-7-step-up-amplifier"}, {"label": "AudioKarma: darlington labs mp 7 upgrades and new model mp 8b", "url": "https://audiokarma.org/forums/threads/darlington-labs-mp-7-upgrades-and-new-model-mp-8b.1059179/#_xfUid-1-1791148861"}, {"label": "Steve Hoffman Music Forums: darlington labs phono preamps", "url": "https://forums.stevehoffman.tv/threads/darlington-labs-phono-preamps.1084671/page-25"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?members/yaroha.40333/recent-content"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/zarf/posts?page=8"}, {"label": "SoundStage!", "url": "https://soundstagenetwork.com/index.php?option=com_content&view=article&id=2966:darlington-labs-mp-7-phono-preamplifier-and-su-7-step-up-amplifier-measurements&catid=414&Itemid=547"}, {"label": "needlesandgrooves.com: the darlington labs thread new 2024 models", "url": "https://www.needlesandgrooves.com/threads/the-darlington-labs-thread-new-2024-models.2512/"}]
-image: {"src": "../../assets/photos/fade-darlington-labs-mp-7-1.webp", "alt": "Silver brushed front panel with the Darlington Labs logo and a single small LED, ahead of a dark, ribbed aluminium casing on four round feet.", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-darlington-labs-mp-7-1.webp", "alt": "Silver brushed front panel with the Darlington Labs logo and a single small LED, ahead of a dark, ribbed aluminium casing on four round feet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Darlington Labs: owners' comments", "url": "https://www.darlingtonlabs.com/reviews"}, {"label": "AudioKarma: MP-7 upgrades and the MP-8B", "url": "https://audiokarma.org/forums/threads/darlington-labs-mp-7-upgrades-and-new-model-mp-8b.1059179/#_xfUid-1-1791148861"}, {"label": "Steve Hoffman Music Forums: Darlington Labs phono stages", "url": "https://forums.stevehoffman.tv/threads/darlington-labs-phono-preamps.1084671/page-25"}, {"label": "SoundStage! Network: MP-7 laboratory measurements", "url": "https://soundstagenetwork.com/index.php?option=com_content&view=article&id=2966:darlington-labs-mp-7-phono-preamplifier-and-su-7-step-up-amplifier-measurements&catid=414&Itemid=547"}, {"label": "Needles and Grooves: Darlington Labs owners' thread", "url": "https://www.needlesandgrooves.com/threads/the-darlington-labs-thread-new-2024-models.2512/"}, {"label": "SoundStage! Hi-Fi: MP-7 and SU-7 review", "url": "https://soundstagehifi.com/index.php/equipment-reviews/1844-darlington-labs-mp-7-phono-preamplifier-and-su-7-step-up-amplifier"}, {"label": "Audiogon: MP-7 or Nova Phonomena?", "url": "https://forum.audiogon.com/posts/2545013"}]
+image: {"src": "../../assets/photos/cut-darlington-labs-mp-7-1.webp", "alt": "The Darlington Labs MP-7: silver front panel with one small light, ribbed dark aluminium case", "fit": "contain", "tone": "studio", "credit": "TMR Audio"}
+thumb: {"src": "../../assets/photos/cut-darlington-labs-mp-7-1.webp", "alt": "The Darlington Labs MP-7: silver front panel with one small light, ribbed dark aluminium case", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
 The Darlington Labs MP-7 is easiest to describe by what it refuses. There are no op-amps in its gain stage, which is built from discrete JFETs in single-ended form. No negative feedback corrects that stage's behaviour. RIAA equalisation is passive, with no feedback loop to enforce it. The mains transformer has been sent out of the enclosure altogether. And there is no control for loading and none for gain, so every cartridge meets the same input.
 
-Each refusal is meant to purchase something. Discrete JFETs are intended to deliver tube-like ease and low noise at a modest price, and the absence of feedback belongs to the same wager on tone. Passive equalisation entrusts the RIAA curve to precision resistors and capacitors. The external 24VAC supply keeps a transformer's field away from a very small signal. The fixed input spares the owner a decision, whether or not the owner wished to be spared. All this came in a moving-magnet phono stage at a base price of $499.
+Each refusal is meant to purchase something. Discrete JFETs are intended to deliver tube-like ease and low noise at a modest price, and the absence of feedback belongs to the same wager on tone. Passive equalisation entrusts the RIAA curve to precision resistors and capacitors. The external 24VAC supply keeps a transformer's field away from a very small signal. The fixed input spares the owner a decision, whether or not the owner wished to be spared. All this came in a moving-magnet phono stage at a base price of $499, for the listener who has one good cartridge and no wish to fiddle.
 
 ## The omissions ledger
 
@@ -40,11 +40,11 @@ Equalisation comes next. A phono stage must boost the bass and cut the treble by
 
 That helps to explain the attention paid to the supply. The circuit runs at a higher voltage than is typical for the job, in the interest of headroom. A single-ended circuit without feedback has limited means of rejecting what arrives on its supply, so the noise floor has to be defended before the signal gets there.
 
-The transformer lives in a wall-wart. This is an unglamorous solution and a sound one. The enclosure itself is an aluminium clamshell, about 2 inches high, 5.125 inches wide and 7 inches deep, resting on squishy hemispheric feet. Each unit is assembled by hand in the United States.
+The transformer lives in a wall-wart. This is an unglamorous solution and a sound one. The enclosure itself is an aluminium clamshell, about 2 inches high, 5.125 inches wide and 7 inches deep, resting on squishy hemispheric feet. Each unit is assembled by hand in the United States; the company is in Roslindale, Massachusetts.
 
-![Red film capacitors, aluminium electrolytics and resistors on a bare green circuit board, with silkscreen lettering visible between them.](../../assets/photos/fade-darlington-labs-mp-7-2.webp)
+![Circuit board of the Darlington Labs MP-7 with red film capacitors, electrolytics and resistors on green](../../assets/photos/fade-darlington-labs-mp-7-2.webp)
 
-*Red film capacitors, aluminium electrolytics and resistors on a bare green circuit board, with silkscreen lettering visible between them. Photo: thesoundadvocate.com.*
+*The board that does the refusing. The red film capacitors belong to the passive equalisation and the coupling between stages; there is not a switch in sight. Photo: The Sound Advocate.*
 
 The input is fixed at 47k ohms and 100pF. The first figure is the usual one for moving magnets. The second is modest, and it matters because a moving-magnet cartridge forms a resonant circuit with the total capacitance it sees, shaping both the height and the damping of its treble peak. Arm wiring and interconnect add to the 100pF. An owner whose cartridge wants more can add it externally; an owner whose cable already supplies too much cannot subtract it here.
 
@@ -74,7 +74,7 @@ Owners have been warmer than the bench. In their own comparisons they preferred 
 
 The comparison with a Quicksilver Audio tube phono stage is more precise and therefore more useful. The MP-7 came off well at roughly a third of the price, while the Quicksilver kept a slight lead in imaging and openness. That is a believable result for a solid-state circuit that borrows the manners of valves. It may come close in tonal density and still give up a little air around the players.
 
-SoundStage! set it against the Parasound Zphono. The Zphono proved more neutral but grayer; separation and imaging were similar. One may read that as the price of the MP-7's colour, or as its purpose. The circuit trades some neutrality for tone, and the listener decides whether the exchange rate suits the records.
+SoundStage! set it against the Parasound Zphono. The Zphono, a chip-based design at about half the price, proved a little more neutral but greyer; separation and imaging were similar. One may read that as the price of the MP-7's colour, or as its purpose. The circuit trades some neutrality for tone, and the listener decides whether the exchange rate suits the records.
 
 Cartridge reports cover a wide spread:
 

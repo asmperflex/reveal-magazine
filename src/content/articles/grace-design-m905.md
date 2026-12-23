@@ -10,19 +10,19 @@ tier: "high"
 category: "amplification"
 product: "Grace Design m905"
 dek: "A studio tool made for comparing sources, tried in rooms where nobody is comparing anything."
-summary: "A photographer's grey card has no ambition to be looked at. A light meter has never been asked to be beautiful."
+summary: "A two-box studio monitor controller of roughly $3,400, built to compare sources and loudspeakers fairly. Some listeners have moved it into the living room, tether, talkback and all."
 date: "2026-11-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$3,356–3,496 / US dealers, Analog version"
+price: "$3,356 / US dealers, Analog version"
 priceUsd: 3356
 type: "Monitor Controller"
-pros: ["Controls on the desk, connections in a separate rack unit", "Built for switching between sources and comparing them"]
-cons: ["Owners would like to lose the wire between the two units", "A socket that looks ready and is not makes a poor first impression"]
+pros: ["Three loudspeaker pairs and a sub output, switched and levelled from the desk", "Very low noise and distortion in Sound on Sound's own tests"]
+cons: ["The desk unit is tied to the rack by its cable", "Half-decibel trims are too coarse for a strict blind test", "Firmware updates need a Windows computer"]
 pull: "The Remote Control Unit sits on the desk and holds the controls a person reaches for most."
-sources: [{"label": "gracedesign.com: m905 Owners Manual RevD", "url": "https://www.gracedesign.com/support/m905_Owners_Manual_RevD.pdf"}, {"label": "gracedesign.com: m905 Owners Manual RevC DE web", "url": "https://www.gracedesign.com/support/manuals/m905_Owners_Manual_RevC_DE_web.pdf"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/monitor-controllers-what-do-i-need-to-know.68160/#post-2725021"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/130561-phono-vorstufe-f%C3%BCr-grace-m905/&postID=1748771#post1748771"}, {"label": "What's Best Forum: pre amp linestage with subwoofer outs", "url": "https://www.whatsbestforum.com/threads/pre-amp-linestage-with-subwoofer-outs.19056/page-3"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=181821&sid=f49918362352de8d818e07344d8d1423#p181821"}, {"label": "sweetwater.com: m905ABlk grace design m905 analog monitor control system with remote black", "url": "https://www.sweetwater.com/store/detail/m905ABlk--grace-design-m905-analog-monitor-control-system-with-remote-black"}, {"label": "vintageking.com: grace design m905 analog with premium cable upgrade and ir control option black", "url": "https://vintageking.com/products/grace-design-m905-analog-with-premium-cable-upgrade-and-ir-control-option-black?variant=44451216752743"}]
-image: {"src": "../../assets/photos/fade-grace-design-m905-2.webp", "alt": "Desk and rack, divided: the remote, with its colour screen, knobs and buttons, rests on the black 2U chassis with its green-lit power button.", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
-thumb: {"src": "../../assets/photos/fade-grace-design-m905-2.webp", "alt": "Desk and rack, divided: the remote, with its colour screen, knobs and buttons, rests on the black 2U chassis with its green-lit power button.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Grace Design: m905 owner's manual", "url": "https://www.gracedesign.com/support/m905_Owners_Manual_RevD.pdf"}, {"label": "Grace Design: m905 owner's manual (German)", "url": "https://www.gracedesign.com/support/manuals/m905_Owners_Manual_RevC_DE_web.pdf"}, {"label": "Audio Science Review: choosing a monitor controller", "url": "https://www.audiosciencereview.com/forum/index.php?threads/monitor-controllers-what-do-i-need-to-know.68160/#post-2725021"}, {"label": "Analog Forum (Germany): a phono stage for the m905", "url": "https://www.analog-forum.de/wbboard/index.php?thread/130561-phono-vorstufe-f%C3%BCr-grace-m905/&postID=1748771#post1748771"}, {"label": "What's Best Forum: pre amp linestage with subwoofer outs", "url": "https://www.whatsbestforum.com/threads/pre-amp-linestage-with-subwoofer-outs.19056/page-3"}, {"label": "Aktives Hören (Germany): m905 discussion", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=181821&sid=f49918362352de8d818e07344d8d1423#p181821"}, {"label": "Sweetwater: m905 Analog", "url": "https://www.sweetwater.com/store/detail/m905ABlk--grace-design-m905-analog-monitor-control-system-with-remote-black"}, {"label": "Vintage King: m905 Analog with cable upgrade", "url": "https://vintageking.com/products/grace-design-m905-analog-with-premium-cable-upgrade-and-ir-control-option-black?variant=44451216752743"}, {"label": "Sound on Sound: Grace Design m905 review and tests", "url": "https://www.soundonsound.com/reviews/grace-design-m905"}]
+image: {"src": "../../assets/photos/cut-grace-design-m905-2.webp", "alt": "The Grace Design m905 in black: the desk remote with its colour screen resting on the 2U rack unit", "fit": "contain", "tone": "studio", "credit": "vintageking.com"}
+thumb: {"src": "../../assets/photos/cut-grace-design-m905-2.webp", "alt": "The Grace Design m905 in black: the desk remote with its colour screen resting on the 2U rack unit", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -32,7 +32,7 @@ The second-generation replacement for the long-running m904, this stereo monitor
 
 So what happens when someone hangs the grey card on the wall as the picture?
 
-One listener has been finding out. He asks the meter to be the whole darkroom.
+One listener has been finding out. He asks the meter to be the whole darkroom. American dealers have asked from about $3,356 for the Analog version, and it is a sum for the listener who owns several sources and more than one pair of loudspeakers.
 
 ## Two Boxes, One Hand
 
@@ -56,13 +56,13 @@ This matters more for the Grace than it would for a domestic preamplifier, which
 
 <!-- cut -->
 
-The Crane Song Avocet makes an instructive neighbour. The two share a broad arrangement of three balanced analogue inputs, three balanced digital inputs with conversion, three balanced outputs and a powerful headphone amplifier. The Avocet sets volume with a relay-based ladder of precision resistors. The Grace's advantage, as its admirers tell it, lies largely on the desk: the remote and the SPL meter earn praise, and beside them the Avocet has been called clumsy and ugly. That is a severe verdict, though anyone who has lived with an awkward control will understand how it forms.
+The Crane Song Avocet makes an instructive neighbour. The two share a broad arrangement: several analogue and digital inputs, a converter, three balanced loudspeaker outputs and a powerful headphone amplifier. The Grace takes one balanced and one unbalanced stereo source, plus a balanced cue input. The Avocet sets volume with a relay-based ladder of precision resistors. The Grace's advantage, as its admirers tell it, lies largely on the desk: the remote and the SPL meter earn praise, and beside them the Avocet has been called clumsy and ugly. That is a severe verdict, though anyone who has lived with an awkward control will understand how it forms.
 
-![The working face in silver: remote panel above, headphone jack and green-ringed power button on the rack unit, red and black XLR cables below.](../../assets/photos/fade-grace-design-m905-3.webp)
+![The Grace Design m905 in silver, remote on top of the rack unit, with a headphone jack and green power button](../../assets/photos/cut-grace-design-m905-3.webp)
 
-*The working face in silver: remote panel above, headphone jack and green-ringed power button on the rack unit, red and black XLR cables below. Photo: proaudiola.com.*
+*The silver version. The jack on the rack unit works in every version; the one on the remote needs the right cable. Photo: proaudiola.com.*
 
-The Funk Tonstudiotechnik MTX, a purely analogue rival, poses a different question. One enthusiast who had not heard the Grace set the published figures side by side and found the m905 less impressive for distortion, dynamic range and noise. The Grace datasheet numbers, as quoted by a forum member, are 0.002 per cent THD+N at 0 dBu, 0.0008 per cent at both +10 and +20 dBu, 118 dB of dynamic range, and noise of -99 dBu at -20 dB gain. The MTX reads better on paper.
+The Funk Tonstudiotechnik MTX, a purely analogue rival, poses a different question. One enthusiast who had not heard the Grace set the published figures side by side and found the m905 less impressive for distortion, dynamic range and noise. The Grace datasheet numbers, as quoted by a forum member, are 0.002 per cent THD+N at 0 dBu, 0.0008 per cent at both +10 and +20 dBu, 118 dB of dynamic range, and noise of -99 dBu at -20 dB gain. The MTX reads better on paper. *Sound on Sound*, testing the digital version for itself, was satisfied: distortion under 0.001 per cent, output noise below -104 dB and 119.7 dB of dynamic range from the converter.
 
 Another listener heard both controllers through Martin Logan CLS loudspeakers and reported clear differences, with the Grace positioning instruments more sharply and giving them more body. Its analogue path is fully balanced, but it would be a stretch to name that as the cause. Nor does the account establish how closely the two units were level-matched, which returns us, rather awkwardly, to the half decibel. The observation deserves attention as experience. It does not settle the measurements, and the measurements do not cancel it.
 
@@ -76,9 +76,9 @@ The converter offers a fast or slow filter and configurable de-emphasis, with ov
 
 USB is asynchronous Class 2, accepting PCM from 44.1 to 192 kHz at 24 bits, with DSD64 and DSD128 carried by DoP. It sends two channels down to the m905 and as many as ten back to the computer. Both directions must run at the same sample rate, and switching to a non-USB digital input while the computer is playing can corrupt the data on those ten return channels. A recording engineer will learn this rule once and respect it. A person who merely wants to change from streaming to a disc transport may find it an odd rule to meet in the sitting room.
 
-![Where the studio shows its hand: XLR, BNC, RCA and D-sub connectors share the brushed silver rear panel with toggle switches and the power inlet.](../../assets/photos/fade-grace-design-m905-1.webp)
+![Rear panel of the Grace Design m905 with rows of XLR sockets, RCA, BNC, USB and optical connections](../../assets/photos/cut-grace-design-m905-1.webp)
 
-*Where the studio shows its hand: XLR, BNC, RCA and D-sub connectors share the brushed silver rear panel with toggle switches and the power inlet. Photo: vintageking.com.*
+*Where the studio shows its hand: balanced outputs for three pairs of loudspeakers, a single unbalanced input, word clock, USB and the socket for the remote. Photo: vintageking.com.*
 
 Next comes the computer housekeeping. The firmware updater runs under Windows only and is incompatible with Mac OS X. Under Windows 8 it requires driver signature enforcement to be disabled, and when the manual was written that system was not supported for DAW playback at all. For multi-device setups on Windows 98 through 7, the prescribed answer was asio4all. These details date the product, and a second-hand buyer should check them against the computer he actually owns.
 
