@@ -14,13 +14,14 @@ summary: "Siemens documentation asks for a baffle at least two metres square. Th
 date: "2026-07-16"
 updated: "2026-12-23"
 readMinutes: 9
+price: "no list price; used KL-L439 listings about €4,500, 2026"
 type: "Horn Loudspeaker"
 pros: ["Direct, lively horn sound", "Open back has its admirers"]
 cons: ["Needs a very large baffle", "Two are hard to find and house"]
 pull: "The open back has its attractions."
-sources: [{"label": "diyAudio: diy klangfilm eurodyn w 15 woofer tractrix horn", "url": "https://www.diyaudio.com/community/threads/diy-klangfilm-eurodyn-w-15-woofer-tractrix-horn.288035/#post-4640856"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/45710-siemens-eurodyn-offene-schallwand-m-horn/&postID=614444#post614444"}, {"label": "Steve Hoffman Music Forums: vintage vs modern speakers", "url": "https://forums.stevehoffman.tv/threads/vintage-vs-modern-speakers.1114495/page-19"}, {"label": "Naim Audio Community: why isn t vintage hifi appreciating in value", "url": "https://community.naimaudio.com/t/why-isn-t-vintage-hifi-appreciating-in-value/44505/50"}, {"label": "klang.jp", "url": "https://www.klang.jp/index.php?f=&ci=10392&i=10396"}, {"label": "worthpoint.com: pair klangfilm eurodyn field kl l9431 18906098", "url": "https://www.worthpoint.com/worthopedia/pair-klangfilm-eurodyn-field-kl-l9431-18906098"}]
-image: {"src": "../../assets/photos/fade-klangfilm-eurodyn-1.webp", "alt": "Dressed in black against a wood-grain panelled wall, record shelves close at hand: on each loudspeaker, a square horn mouth presides over three round drivers.", "fit": "cover", "tone": "graphite", "credit": "thomas-schick.com"}
-thumb: {"src": "../../assets/photos/fade-klangfilm-eurodyn-1.webp", "alt": "Dressed in black against a wood-grain panelled wall, record shelves close at hand: on each loudspeaker, a square horn mouth presides over three round drivers.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Klang (Japan): Klangfilm Eurodyn", "url": "https://www.klang.jp/index.php?f=&ci=10392&i=10396"}, {"label": "WorthPoint: pair of KL-L9431 Eurodyns", "url": "https://www.worthpoint.com/worthopedia/pair-klangfilm-eurodyn-field-kl-l9431-18906098"}, {"label": "HiFi Shark: Klangfilm Eurodyn listings", "url": "https://www.hifishark.com/model/klangfilm-eurodyn"}, {"label": "diyAudio: building a Eurodyn with a 15-inch woofer", "url": "https://www.diyaudio.com/community/threads/diy-klangfilm-eurodyn-w-15-woofer-tractrix-horn.288035/"}, {"label": "Analog Forum (Germany): Eurodyn on an open baffle", "url": "https://www.analog-forum.de/wbboard/index.php?thread/45710-siemens-eurodyn-offene-schallwand-m-horn/&postID=614444#post614444"}, {"label": "Steve Hoffman Music Forums: vintage against modern speakers", "url": "https://forums.stevehoffman.tv/threads/vintage-vs-modern-speakers.1114495/page-19"}, {"label": "Naim Audio Community: vintage hi-fi values", "url": "https://community.naimaudio.com/t/why-isn-t-vintage-hifi-appreciating-in-value/44505/50"}]
+image: {"src": "../../assets/photos/fade-klangfilm-eurodyn-wall.webp", "alt": "Two black Eurodyn loudspeakers set into a wood-panelled wall, each with a square horn mouth above three round drivers, record shelves at the side", "fit": "cover", "tone": "graphite", "credit": "thomas-schick.com"}
+thumb: {"src": "../../assets/photos/fade-klangfilm-eurodyn-wall.webp", "alt": "Two black Eurodyn loudspeakers set into a wood-panelled wall, each with a square horn mouth above three round drivers, record shelves at the side", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 
@@ -48,7 +49,7 @@ The baffle, then, does acoustic work, and much of the Eurodyn's character below 
 
 The drivers on that panel vary too. One Eurodyn arrangement uses three 22 cm units, type C71233-A4-A3. Another uses a single heavy 15-inch Kl.L 406 woofer. These are different bass sections under one name, and a buyer should establish which is on offer. Nor are they easily replaced from the vintage parts bin. Saba Greencones have been considered in this context and judged too inefficient to keep up with the Siemens high-pressure bass section. A weaker woofer would leave the horn shouting over its partner, with voices thinned from below.
 
-![A small horn above a single round woofer on a broad flat panel, with neighbouring cabinets waiting in the wings.](../../assets/photos/fade-klangfilm-eurodyn-2.webp)
+![A small horn above a single round woofer on a broad flat panel, with neighbouring cabinets waiting in the wings.](../../assets/photos/fade-klangfilm-eurodyn-baffle.webp)
 
 *A small horn above a single round woofer on a broad flat panel, with neighbouring cabinets waiting in the wings. Photo: diyaudio.com.*
 
@@ -64,7 +65,7 @@ The shortness pays a useful dividend. It allows the compression driver to sit ne
 
 Horn material differs between versions, aluminium in some and phenolic in others. The two have different stiffness and self-damping, and one should not assume that they ring alike. As for the direction of the sound, the horn does what it was asked to do and aims it. Toe-in and seating position consequently matter. A listener well off axis should expect a duller balance than one sitting squarely in the beam, while the bass, obeying the baffle's rules, goes its own way.
 
-![One cabinet shows its large horn mouth and round bass grille; beside it, the open works reveal horn, driver and transformers.](../../assets/photos/fade-klangfilm-eurodyn-3.webp)
+![One cabinet shows its large horn mouth and round bass grille; beside it, the open works reveal horn, driver and transformers.](../../assets/photos/fade-klangfilm-eurodyn-inside.webp)
 
 *One cabinet shows its large horn mouth and round bass grille; beside it, the open works reveal horn, driver and transformers. Photo: itishifi.com.*
 

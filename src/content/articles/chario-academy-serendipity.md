@@ -14,15 +14,15 @@ summary: "Six months before there is a loudspeaker, there is a stack of walnut, 
 date: "2026-07-18"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$32,070 / pair, 2009"
+price: "$32,070 / pair, US, Audioholics, January 2009"
 priceUsd: 32070
 type: "Floorstanding Speaker"
 pros: ["Solid walnut dried for six months", "Satisfies in a less than ideal room, an owner says"]
 cons: ["100 kg cabinets", "Wants space to work as intended"]
 pull: "Solid wood is not the obvious choice for a loudspeaker."
-sources: [{"label": "Hifisentralen (Norway): svingen68s lytterom", "url": "https://www.hifisentralen.no/forumet/threads/svingen68s-lytterom.51526/#post-1044958"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/noncondition/posts"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=d0c65cea5543c2bc2993d0c78b4607b1&t=31448&pp=50"}, {"label": "Hifisentralen (Norway): i den italienske bjrns rike eller chario sine venner", "url": "https://www.hifisentralen.no/forumet/threads/i-den-italienske-bj%C3%B8rns-rike-eller-chario-sine-venner.23326/"}, {"label": "chario.ru", "url": "http://chario.ru/kollekczii/academy-s/serendipity"}, {"label": "chariohifi.com: ACADEMY SERENDIPITY", "url": "https://www.chariohifi.com/ACADEMY_SERENDIPITY"}]
-image: {"src": "../../assets/photos/fade-chario-academy-serendipity-1.webp", "alt": "A dark matte grey baffle, a silver dome tweeter and a walnut side panel: the Academy Serendipity presents its materials without ornament", "fit": "cover", "tone": "graphite", "credit": "chariohifi.com"}
-thumb: {"src": "../../assets/photos/fade-chario-academy-serendipity-1.webp", "alt": "A dark matte grey baffle, a silver dome tweeter and a walnut side panel: the Academy Serendipity presents its materials without ornament", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audioholics: Serendipity preview at CES (January 2009)", "url": "https://www.audioholics.com/tower-speaker-reviews/koetsu-chario-serendipity"}, {"label": "Chario: Academy Serendipity", "url": "https://www.chariohifi.com/ACADEMY_SERENDIPITY"}, {"label": "Chario (Russia): Academy Serendipity", "url": "http://chario.ru/kollekczii/academy-s/serendipity"}, {"label": "Hifisentralen (Norway): an owner's listening room", "url": "https://www.hifisentralen.no/forumet/threads/svingen68s-lytterom.51526/#post-1044958"}, {"label": "Hifisentralen (Norway): Chario and its friends", "url": "https://www.hifisentralen.no/forumet/threads/i-den-italienske-bj%C3%B8rns-rike-eller-chario-sine-venner.23326/"}, {"label": "The Art of Sound: Chario owners", "url": "https://theartofsound.net/forum/printthread.php?t=31448"}]
+image: {"src": "../../assets/photos/fade-chario-academy-serendipity-drivers.webp", "alt": "The dark grey baffle of the Academy Serendipity from below, three cone drivers in a row beside a walnut side panel", "fit": "cover", "tone": "graphite", "credit": "chariohifi.com"}
+thumb: {"src": "../../assets/photos/fade-chario-academy-serendipity-drivers.webp", "alt": "The dark grey baffle of the Academy Serendipity from below, three cone drivers in a row beside a walnut side panel", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -44,7 +44,7 @@ The stated aim is to confine and dissipate cabinet vibration in the service of t
 
 The maker also promises spare parts for 15 years after the model is discontinued, alongside a five-year warranty. For an object of this mass and price, that is part of the design. Nobody wants to replace a 100 kg cabinet because one motor has failed.
 
-![Vertical strips follow the curve of the wooden flank, framing a black baffle in which three drivers are visible](../../assets/photos/fade-chario-academy-serendipity-2.webp)
+![The whole Academy Serendipity seen from above: ribbed walnut flanks and a black baffle with the drivers in descending size](../../assets/photos/cut-chario-academy-serendipity-whole.webp)
 
 *Vertical strips follow the curve of the wooden flank, framing a black baffle in which three drivers are visible. Photo: almaaudio.com.*
 
@@ -86,13 +86,13 @@ The documentation asks for power too. With the amplifier on the lower terminals 
 
 The instructions are specific. Sit more than 3.5 m away. Leave at least one metre from the front baffle to the side and rear walls. Put carpet on the floor in front. The distance lets the outputs of a tall, multi-driver array combine; the clearances delay the wall reflections and temper the bass reinforcement from nearby boundaries; the carpet deals with some of what the array still sends downward. A clever vertical arrangement reduces the floor's contribution. It does not repeal the floor.
 
-How large a room, then? One forum member, Anfield, has suggested that 30 square metres should be close to the minimum. Another worried that the speaker would simply be too big for his own room of that size. One detailed owner's account comes from exactly that borderline.
+How large a room, then? One forum member has suggested that 30 square metres should be close to the minimum. Another worried that the speaker would simply be too big for his own room of that size. One detailed owner's account comes from exactly that borderline.
 
-It belongs to svingen68, who posts on the Hifisentralen forum. His dedicated room is roughly 30 square metres with a ceiling of 220 cm, leaving less than 60 cm of air above the cabinets. By his own account it could be larger and taller, its shape is not ideal, and when he wrote it was still acoustically bare, with few furnishings, no curtains and no treatment. He had waited about 18 months between selling his house and setting the speakers up again, with Sonus Faber Cremona Auditors in service meanwhile. He describes a large difference between the two, in sound as in size.
+It comes from a member of the Norwegian forum Hifisentralen. His dedicated room is roughly 30 square metres with a ceiling of 220 cm, leaving less than 60 cm of air above the cabinets. By his own account it could be larger and taller, its shape is not ideal, and when he wrote it was still acoustically bare, with few furnishings, no curtains and no treatment. He had waited about 18 months between selling his house and setting the speakers up again, with Sonus Faber Cremona Auditors in service meanwhile. He describes a large difference between the two, in sound as in size.
 
 His amplifiers are EAR Yoshino 509 MkII valve monoblocks of 100 W, fed by a Joule Electra LA 150 MkII Signature preamplifier. That is well short of either official power figure, and he had doubted whether they could manage the driver area and the low impedance. In his experience they do so without difficulty. The change from a 250 W solid-state integrated brought, to his ears, more detail, better-defined bass, a more correct top end and a much better midrange. Cardas Golden Reference bi-wire cables serve the speakers, Moon Audio Silver Dragon cables carry the signal, and a Musical Fidelity A5 plays the discs.
 
-Visitors have added their own notes. One, tomerik, described the monoblocks driving the pair's four big bass units with ease, the low end felt in the body yet never intrusive, and a soundstage that was large, solid and homogeneous. The last of those adjectives is the one a designer might prize, given how much territory the gentle crossovers ask the drivers to share. Another, Gjert T, remarked on the system's effortlessness, precise imaging and authority, and thought the speakers well suited to the room. A friend's dCS Puccini, brought in as a source, was reported to yield deeper bass, much more detail and resolution and far greater dynamics, which suggests that the loudspeakers had not been the limit of that chain.
+Visitors have added their own notes. One described the monoblocks driving the pair's four big bass units with ease, the low end felt in the body yet never intrusive, and a soundstage that was large, solid and homogeneous. The last of those adjectives is the one a designer might prize, given how much territory the gentle crossovers ask the drivers to share. Another remarked on the system's effortlessness, precise imaging and authority, and thought the speakers well suited to the room. A friend's dCS Puccini, brought in as a source, was reported to yield deeper bass, much more detail and resolution and far greater dynamics, which suggests that the loudspeakers had not been the limit of that chain.
 
 This is one system in one room, and it proves nothing general about valves or about 30 square metres. It does show that the combination can satisfy its owner and his guests under conditions he himself calls less than ideal. He also believed there were no more pairs in his country than his own, and as far as he knew the importer had brought in none. A buyer elsewhere should not count on finding a dealer's pair warmed up and waiting. The sensible course is to mark out the metre clearances and the 3.5 m seat in tape, and see what is left of the living space.
 

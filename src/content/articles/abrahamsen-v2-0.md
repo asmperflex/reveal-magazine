@@ -14,13 +14,14 @@ summary: "The cabinet is shallow, and the amplifier does not quite fit. Two knob
 date: "2026-07-14"
 updated: "2026-12-23"
 readMinutes: 10
+price: "£900 / UK, V2.0 UP, 2015; 9,995 NOK in Norway before 2010"
 type: "Integrated Amplifier"
 pros: ["Tighter bass after the upgrade", "Open sound, owners report"]
 cons: ["Volume control faults reported", "Too tame for one owner"]
 pull: "Its owners report tighter, better-controlled bass and a more open sound, and some recommend it strongly."
-sources: [{"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?s=c5c39ee70bb5d4ba729f59f021ede2a1&t=40939&pp=10&page=1"}, {"label": "Hifisentralen (Norway): abrahamsen hegel primare", "url": "https://www.hifisentralen.no/forumet/threads/abrahamsen-hegel-primare.51751/#post-1049762"}, {"label": "Hifisentralen (Norway): abrahamsen v2 0 bias", "url": "https://www.hifisentralen.no/forumet/threads/abrahamsen-v2-0-bias.91233/?mode=hybrid"}, {"label": "Hifisentralen (Norway): abrahamsen v2 0 vs v3 0 v4 0", "url": "https://www.hifisentralen.no/forumet/threads/abrahamsen-v2-0-vs-v3-0-v4-0.17240/?mode=hybrid"}, {"label": "What Hi-Fi?: abrahamsen v2 0 up discussion", "url": "https://forums.whathifi.com/threads/abrahamsen-v2-0-up-discussion.97806/page-2"}, {"label": "theaudiostandard.net: abrahamsen audio v2", "url": "https://theaudiostandard.net/thread/1275/abrahamsen-audio-v2?page=1&scrollTo=34720"}]
-image: {"src": "../../assets/photos/fade-abrahamsen-v2-0-1.webp", "alt": "A black face, two gold knobs, a central display window, and the black remote waiting on the table", "fit": "cover", "tone": "graphite", "credit": "hifisentralen.no"}
-thumb: {"src": "../../assets/photos/fade-abrahamsen-v2-0-1.webp", "alt": "A black face, two gold knobs, a central display window, and the black remote waiting on the table", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "What Hi-Fi? forum: HiFi WigWam review of the V2.0 UP (August 2015)", "url": "https://forums.whathifi.com/threads/official-abrahamsen-v2-0up-amplifier-review-in-hifiwigwam.96917"}, {"label": "What Hi-Fi? forum: V2.0 UP discussion", "url": "https://forums.whathifi.com/threads/abrahamsen-v2-0-up-discussion.97806/page-2"}, {"label": "The Art of Sound: Abrahamsen amplifiers", "url": "https://theartofsound.net/forum/printthread.php?t=40939"}, {"label": "Hifisentralen (Norway): Abrahamsen, Hegel, Primare", "url": "https://www.hifisentralen.no/forumet/threads/abrahamsen-hegel-primare.51751/"}, {"label": "Hifisentralen (Norway): V2.0 bias", "url": "https://www.hifisentralen.no/forumet/threads/abrahamsen-v2-0-bias.91233/"}, {"label": "Hifisentralen (Norway): V2.0 against V3.0 and V4.0", "url": "https://www.hifisentralen.no/forumet/threads/abrahamsen-v2-0-vs-v3-0-v4-0.17240/"}, {"label": "The Audio Standard: Abrahamsen V2", "url": "https://theaudiostandard.net/thread/1275/abrahamsen-audio-v2"}]
+image: {"src": "../../assets/photos/fade-abrahamsen-v2-0-front.webp", "alt": "The Abrahamsen V2.0 on a white table: gloss black front, two gold knobs, a dark display window and its black remote", "fit": "cover", "tone": "graphite", "credit": "hifisentralen.no"}
+thumb: {"src": "../../assets/photos/fade-abrahamsen-v2-0-front.webp", "alt": "The Abrahamsen V2.0 on a white table: gloss black front, two gold knobs, a dark display window and its black remote", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -52,13 +53,13 @@ The UK distributor added an anecdote of the kind distributors are glad to pass a
 
 Round the back, the inheritance takes a practical form. There is one balanced XLR input, marked for CD, with three line inputs on RCA sockets and a tape output. Speaker terminals, a mains inlet and the power switch complete the panel. Placing that switch at the rear leaves the front to its two knobs and its window, and leaves the owner to reach behind.
 
-![The rear panel: speaker binding posts, a balanced XLR input for CD, RCA sockets, the mains inlet and power switch, with a gold-coloured foot below](../../assets/photos/fade-abrahamsen-v2-0-2.webp)
+![The rear panel: speaker binding posts, a balanced XLR input for CD, RCA sockets, the mains inlet and power switch, with a gold-coloured foot below](../../assets/photos/fade-abrahamsen-v2-0-rear.webp)
 
 *The rear panel: speaker binding posts, a balanced XLR input for CD, RCA sockets, the mains inlet and power switch, with a gold-coloured foot below. Photo: hifisentralen.no.*
 
 The more surprising part of the story is where one could buy it. The V2.0 was listed at 9,995 NOK and discounted to 7,495 NOK in 2010, and its Norwegian retailers included Elkjøp, a name associated with televisions and household electronics far more than with the descendants of specialist amplifiers. A lineage that enthusiasts discuss with some seriousness was sold at a markdown, where a buyer might carry it home in the same spirit as a new screen. Indeed, owners used it with televisions and in home-cinema arrangements as well as for music. Whether this diminishes the inheritance or fulfils it depends on what one thinks an inheritance is for. A design approach that reaches only those who already know the name has a narrow sort of life.
 
-Buyers in Britain found the path less easy. They remarked on limited dealer availability and the trouble of importing directly from Norway, though a UK distributor later took the amplifier on. Nor did its followers always claim much for it. On the forums it was described as not high-end in absolute terms, a modest judgement and a useful one.
+Buyers in Britain found the path less easy. They remarked on limited dealer availability and the trouble of importing directly from Norway, though a UK distributor later took the amplifier on, at about £900 for the UP version in 2015. A review circulated by that seller found it slightly warm, generous with bass if a little short of the very deepest notes through demanding PMC loudspeakers, and in need of twenty minutes to warm up. Nor did its followers always claim much for it. On the forums it was described as not high-end in absolute terms, a modest judgement and a useful one.
 
 The maker also offered a V3.0 preamplifier and V4.0 power amplifier, and described the pair as sounding essentially the same as the V2.0. It is a curious thing for a manufacturer to say, since separate boxes are usually sold on the promise of something better. It implies that the character was considered finished, ready to be divided between two cases without being altered.
 

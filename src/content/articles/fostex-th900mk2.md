@@ -14,14 +14,15 @@ summary: "Shown one cup of the Fostex TH900mk2 on its own, a stranger might gues
 date: "2026-07-16"
 updated: "2026-12-23"
 readMinutes: 9
-price: "¥178,000 / 2016"
+price: "¥178,000 / Japan, 2016; $1,599 US list"
+priceUsd: 1599
 type: "Headphones"
 pros: ["Deep, controlled bass", "Beautiful lacquer finish"]
-cons: ["Splashy recordings can bite", "Lacquer and wood need care"]
+cons: ["Splashy recordings can bite", "Weak isolation for a closed design", "Lacquer and wood need care"]
 pull: "Fostex was after deep, controlled bass, a straightforward middle and a particularly present top."
-sources: [{"label": "fostex.jp", "url": "https://www.fostex.jp/products/th900mk2ob/"}, {"label": "fostex.jp", "url": "https://fostex.jp/cms/wp-content/uploads/2015/12/TH900MK2_OM_r.pdf"}, {"label": "fostex.jp", "url": "https://www.fostex.jp/en/products/th900mk2_chn/"}, {"label": "Head-Fi: fostex th900mk2", "url": "https://www.head-fi.org/showcase/fostex-th900mk2.27586/reviews?order=rating"}, {"label": "Audiogon: fostex th900m2 headphone", "url": "https://www.audiogon.com/listings/lisba9df-fostex-th900m2-headphone?refsource=hifishark"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/your-personal-eqs-for-headphones-300usd-see-formatting.53280/"}, {"label": "Head-Fi: fostex th900mk2 out of phase fakes", "url": "https://www.head-fi.org/threads/fostex-th900mk2-out-of-phase-fakes.853761/#post-16962190"}, {"label": "fostexsound.ru: legendarnye stereonaushniki ot fostex v novyh cvetah", "url": "https://fostexsound.ru/news/legendarnye-stereonaushniki-ot-fostex-v-novyh-cvetah/"}, {"label": "crutchfield.com: Fostex TH900 MK2", "url": "https://www.crutchfield.com/S-b0p1QuFTHa0/p_163TH900M2/Fostex-TH900-MK2.html"}]
-image: {"src": "../../assets/photos/fade-fostex-th900mk2-1.webp", "alt": "Mottled red lacquer on the outside, black leather-look restraint where it meets the head: the TH900mk2 makes its first argument with surface.", "fit": "cover", "tone": "graphite", "credit": "Fostex"}
-thumb: {"src": "../../assets/photos/fade-fostex-th900mk2-1.webp", "alt": "Mottled red lacquer on the outside, black leather-look restraint where it meets the head: the TH900mk2 makes its first argument with surface.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Major HiFi: TH-900 Mk2 review (July 2016)", "url": "https://majorhifi.com/fostex-th-900-mk2-review/"}, {"label": "Sonarworks: TH900 Mk2 measured (2020)", "url": "https://www.sonarworks.com/blog/reviews/fostex-th900-mk2-studio-headphone-review"}, {"label": "Fostex: TH900mk2 owner's manual (PDF)", "url": "https://fostex.jp/cms/wp-content/uploads/2015/12/TH900MK2_OM_r.pdf"}, {"label": "Fostex: TH900mk2", "url": "https://www.fostex.jp/products/th900mk2ob/"}, {"label": "Fostex: TH900mk2 chestnut edition", "url": "https://www.fostex.jp/en/products/th900mk2_chn/"}, {"label": "Crutchfield: TH900 Mk2", "url": "https://www.crutchfield.com/S-b0p1QuFTHa0/p_163TH900M2/Fostex-TH900-MK2.html"}, {"label": "Head-Fi: owner reviews", "url": "https://www.head-fi.org/showcase/fostex-th900mk2.27586/reviews"}, {"label": "Head-Fi: out-of-phase and counterfeit samples", "url": "https://www.head-fi.org/threads/fostex-th900mk2-out-of-phase-fakes.853761/"}, {"label": "Audio Science Review: personal equaliser settings", "url": "https://www.audiosciencereview.com/forum/index.php?threads/your-personal-eqs-for-headphones-300usd-see-formatting.53280/"}, {"label": "Fostex Sound (Russia): the new colours", "url": "https://fostexsound.ru/news/legendarnye-stereonaushniki-ot-fostex-v-novyh-cvetah/"}]
+image: {"src": "../../assets/photos/cut-fostex-th900mk2-red.webp", "alt": "The Fostex TH900mk2 with glossy Bordeaux red lacquer cups, black leather pads and a gold logo", "fit": "contain", "tone": "studio", "credit": "Fostex"}
+thumb: {"src": "../../assets/photos/cut-fostex-th900mk2-red.webp", "alt": "The Fostex TH900mk2 with glossy Bordeaux red lacquer cups, black leather pads and a gold logo", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -31,7 +32,7 @@ A luthier would turn the cup under a lamp and ask the old workshop question: doe
 
 ## The Finish and Its Frailties
 
-Fostex introduced this second-generation TH900 in January 2016, at ¥178,000 before tax, as its premium closed-back headphone and the head of its dynamic-driver line. Owners have since quoted street prices around €2,000, and something like $1,100 for refurbished units. Limited editions in other colours have followed the Bordeaux, and some differ in tuning as well as in paint, so a buyer choosing by shade should ask which kind it is. At any of these figures, part of the money goes on the cups.
+Fostex introduced this second-generation TH900 in January 2016, at ¥178,000 before tax ($1,499 in one American review that summer, $1,599 in later lists), as its premium closed-back headphone and the head of its dynamic-driver line. Owners have since quoted street prices around €2,000, and something like $1,100 for refurbished units. Limited editions in other colours have followed the Bordeaux, and some differ in tuning as well as in paint, so a buyer choosing by shade should ask which kind it is. At any of these figures, part of the money goes on the cups.
 
 Urushi is a surface with habits. Allowed to become too dry, it can crack. Water can leave marks on it. The wooden housing beneath is vulnerable to knocks, high temperature and humidity. The headphone therefore asks for a little household discipline: a home away from the radiator and the sunny windowsill, dry hands, some thought before it goes into a bag. Fostex supplies a stand and a synthetic leather pouch, and the stand is the more useful hint. This is an object meant to have a resting place.
 
@@ -39,9 +40,9 @@ The pads tell a different story. They are protein leather made with eggshell mem
 
 So the luxury is unevenly distributed, concentrated where the eye goes and rationed where the skin goes. One can call that a sensible allocation or a slightly theatrical one. Both descriptions fit.
 
-![Dark wood grain, a gold logo and cables dropping from the base of each cup: a sober face for a lively temperament.](../../assets/photos/fade-fostex-th900mk2-2.webp)
+![A TH900mk2 with glossy dark brown wooden cups and a gold Fostex logo](../../assets/photos/cut-fostex-th900mk2-brown.webp)
 
-*Dark wood grain, a gold logo and cables dropping from the base of each cup: a sober face for a lively temperament. Photo: Fostex.*
+*Dark wood grain and a gold logo: one of the later editions in another finish, not the standard Bordeaux. Photo: Fostex.*
 
 ## Behind the Lacquer
 
@@ -61,15 +62,15 @@ Loud is only part of the job. A low-impedance load leans on current more than vo
 
 The exterior, then, is composed. The interior wants current and a kick drum.
 
-![Gold lettering on glossy dark brown wood. Nothing here announces what the driver behind it likes to do.](../../assets/photos/fade-fostex-th900mk2-3.webp)
+![The brown TH900mk2 seen from the side, with gold lettering on the cup](../../assets/photos/cut-fostex-th900mk2-brown-side.webp)
 
-*Gold lettering on glossy dark brown wood. Nothing here announces what the driver behind it likes to do. Photo: Fostex.*
+*The same brown edition from the side. Nothing here announces what the driver behind it likes to do. Photo: Fostex.*
 
 ## A Voice Owners Keep Re-voicing
 
 The tuning is widely heard as a V: generous bass, a forward treble and a midrange that sits somewhat back between them. Much of that is intent. Fostex was after deep, controlled bass, a straightforward middle and a particularly present top. The first and last of those announce themselves readily. The middle is less settled: some owners find it recessed or laid back, others find it detailed, and the amplifier may account for part of the gap.
 
-The treble divides opinion more sharply. One reviewer found cymbals and badly mastered tracks harsh. In another comparison it was called more piercing than most studio headphones, the 250-ohm DT770 excepted. Other owners hear no spike at all and report no fatigue. One needed a couple of weeks to get used to the brightness and sibilance, whether because the driver changed or because the ears did. Anyone whose library runs to hot, splashy masters should take the complaint seriously.
+The treble divides opinion more sharply. One reviewer found cymbals and badly mastered tracks harsh. In another comparison it was called more piercing than most studio headphones, the 250-ohm DT770 excepted. Other owners hear no spike at all and report no fatigue. One needed a couple of weeks to get used to the brightness and sibilance, whether because the driver changed or because the ears did. A measurement by *Sonarworks* is on the side of the complaint: it shows the treble lifted by roughly 9 dB from 6 kHz up, a milder rise in the bass and a dip in the upper midrange. The same test found that the cups leak a good deal and shut out little. Anyone whose library runs to hot, splashy masters should take the complaint seriously.
 
 Space is the other reservation. For a headphone of this rank the stage is relatively narrow, although the same reviewer who had expected more width praised how exactly each sound was pinned in place. Think of a small canvas, carefully drawn. The JVC DX1000 offers a far wider one, at the cost of needing tonal correction. Even here there is dissent: an admirer of the Campfire Audio Cascade, itself credited with above-average width, still counts stage among the Fostex's strengths, along with imaging and bass impact.
 
@@ -85,7 +86,7 @@ The TH909, its sibling, clarifies the point. By several accounts it loses the V,
 
 One practical matter before anyone takes it on a train: closed does not mean silent. An owner reports that people nearby can hear the leakage, and that the cup design limits what a pad swap can do for isolation. Buyers for whom that matters are pointed toward the Denon D9200, also recommended for its bass and easy drive, or the Beyerdynamic DT 1770, said to isolate better still.
 
-![Red lacquer, black frame, black pads: the formal dress in which a techno appetite goes about.](../../assets/photos/fade-fostex-th900mk2-4.webp)
+![The red TH900mk2 seen from the front, with black pads and a black headband](../../assets/photos/cut-fostex-th900mk2-red-front.webp)
 
 *Red lacquer, black frame, black pads: the formal dress in which a techno appetite goes about. Photo: Fostex.*
 

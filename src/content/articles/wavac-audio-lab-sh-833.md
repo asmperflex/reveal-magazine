@@ -14,15 +14,15 @@ summary: "A quarter of a tonne of aluminium, iron and glass stands behind each c
 date: "2026-07-15"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$350,000 / pair"
+price: "$350,000 / pair, US, Stereophile, July 2004"
 priceUsd: 350000
 type: "Monoblock Power Amplifier"
 pros: ["Extraordinary casework in thick aluminium", "All heaters on DC to limit hum"]
 cons: ["High measured distortion", "800 watts drawn per channel"]
 pull: "The main chassis is NC-machined from 60mm solid aluminium and finished in gold champagne alumite."
-sources: [{"label": "Stereophile: wavac sh 833 monoblock power amplifier specifications", "url": "https://www.stereophile.com/content/wavac-sh-833-monoblock-power-amplifier-specifications"}, {"label": "Stereophile", "url": "https://www.stereophile.com/comment/452525#comment-452525"}, {"label": "Stereophile: wavac sh 833 monoblock power amplifier measurements", "url": "https://stereophile.com/content/wavac-sh-833-monoblock-power-amplifier-measurements?qt-related_posts=1"}, {"label": "Audiogon: wavac audio sh 833 tube", "url": "https://www.audiogon.com/listings/lisa2j84-wavac-audio-sh-833-tube"}, {"label": "What's Best Forum: for sale wavac audio lab he 833 mkii 150 watt set monoblock marvels", "url": "https://www.whatsbestforum.com/threads/for-sale-wavac-audio-lab-he-833-mkii-150-watt-set-monoblock-marvels.14981/#post-271262"}, {"label": "AudioKarma: have the editors at stereophile magazine finally lost it", "url": "https://audiokarma.org/forums/threads/have-the-editors-at-stereophile-magazine-finally-lost-it.20085/#post-169125"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/reviewers-music.1373/page-2#post-36034"}, {"label": "wavac-audio.com", "url": "https://www.wavac-audio.com/jp/item/sh-833/"}, {"label": "soundandvision.com: wavac se 833 monoblock power amp", "url": "https://www.soundandvision.com/content/wavac-se-833-monoblock-power-amp"}]
-image: {"src": "../../assets/photos/fade-wavac-audio-lab-sh-833-1.webp", "alt": "Four black enclosures with louvred flanks on a reflective surface; the two at centre wear gold top plates, glass tube covers and visible valves", "fit": "cover", "tone": "graphite", "credit": "wavac-audio.com"}
-thumb: {"src": "../../assets/photos/fade-wavac-audio-lab-sh-833-1.webp", "alt": "Four black enclosures with louvred flanks on a reflective surface; the two at centre wear gold top plates, glass tube covers and visible valves", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Wavac SH-833 review (July 2004)", "url": "https://www.stereophile.com/content/wavac-sh-833-monoblock-power-amplifier"}, {"label": "Stereophile: Wavac SH-833 specifications", "url": "https://www.stereophile.com/content/wavac-sh-833-monoblock-power-amplifier-specifications"}, {"label": "Stereophile: Wavac SH-833 measurements", "url": "https://stereophile.com/content/wavac-sh-833-monoblock-power-amplifier-measurements"}, {"label": "Sound & Vision: Wavac SE-833", "url": "https://www.soundandvision.com/content/wavac-se-833-monoblock-power-amp"}, {"label": "Wavac (Japan): SH-833", "url": "https://www.wavac-audio.com/jp/item/sh-833/"}, {"label": "Audiogon: SH-833 listing", "url": "https://www.audiogon.com/listings/lisa2j84-wavac-audio-sh-833-tube"}, {"label": "What's Best Forum: Wavac HE-833 MkII", "url": "https://www.whatsbestforum.com/threads/for-sale-wavac-audio-lab-he-833-mkii-150-watt-set-monoblock-marvels.14981/"}, {"label": "AudioKarma: the debate over the review", "url": "https://audiokarma.org/forums/threads/have-the-editors-at-stereophile-magazine-finally-lost-it.20085/"}, {"label": "Audio Science Review: reviewers' music", "url": "https://www.audiosciencereview.com/forum/index.php?threads/reviewers-music.1373/page-2"}]
+image: {"src": "../../assets/photos/fade-wavac-audio-lab-sh-833-eight-boxes.webp", "alt": "The eight boxes of a Wavac SH-833 pair stacked in black, with the two gold amplifier chassis and their glowing valves in the middle", "fit": "cover", "tone": "graphite", "credit": "wavac-audio.com"}
+thumb: {"src": "../../assets/photos/fade-wavac-audio-lab-sh-833-eight-boxes.webp", "alt": "The eight boxes of a Wavac SH-833 pair stacked in black, with the two gold amplifier chassis and their glowing valves in the middle", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -44,7 +44,7 @@ The proportions reveal more than the materials do. All three supporting boxes ar
 
 Six umbilicals per amplifier join the four parts, and here form and function begin to quarrel. Separating supply from signal is a legitimate way to distance transformer fields and vibration from sensitive stages. It also turns installation into civil works. A grand complication can at least be wound by hand; this one needs floor space, cable routing, several strong backs and a clear idea of where everything will live before the first box arrives.
 
-![Two gold-finished monoblocks side by side against black, their glass covers framing white-capped tubes, glowing valves and smaller tubes at the sides](../../assets/photos/fade-wavac-audio-lab-sh-833-2.webp)
+![Two gold-finished monoblocks side by side against black, their glass covers framing white-capped tubes, glowing valves and smaller tubes at the sides](../../assets/photos/fade-wavac-audio-lab-sh-833-front.webp)
 
 *Two gold-finished monoblocks side by side against black, their glass covers framing white-capped tubes, glowing valves and smaller tubes at the sides. Photo: wavac-audio.com.*
 
@@ -86,11 +86,11 @@ A practical clue comes from an enthusiast who described a friend's tri-amplified
 
 ## Six made, and for whom
 
-The SH-833 was a tenth-anniversary flagship, priced at $350,000 a pair, or €319,000 in Europe. Only six units were reportedly produced, with two officially imported into Europe. The warranty ran for one year on parts and labour and six months on tubes. In watchmaking, rarity and finishing can carry a price on their own. An amplifier is also expected to amplify, and critics called this figure "insane" and "unacceptable" in relation to what comes out of the terminals.
+The SH-833 was a tenth-anniversary flagship, priced at $350,000 a pair, or €319,000 in Europe. Only six units were reportedly produced, with two officially imported into Europe. The warranty ran for one year on parts and labour and six months on tubes. In watchmaking, rarity and finishing can carry a price on their own. An amplifier is also expected to amplify, and critics thought this figure impossible to justify by what comes out of the terminals.
 
 The alternatives put to it are pointed. The EAR/Yoshino M100A monoblocks, at $35,000 a pair, ask a tenth of the money, and the Lamm ML1.1, at $22,690, less still; both have been advanced as offering comparable power. Within Wavac's own range, the HE-833 MkII sat at $150,000 to $195,000 a pair and used a compact version of the SH-833's power supply technology.
 
-Loyalty to the breed is mixed. One second-hand account concerns a Kondo owner who had also owned the SH-833 and felt that it offered more power but less nuance. Another enthusiast reported that a friend had replaced four-piece Wavac 833s with the Ongaku, and added the verdict that "there is no hope for 833 tube or Wavac amplifiers except the ones with old Tango transformers." These are individual judgements, relayed by others, and should be weighed as such. Complaints of thin casework have been aimed at lesser Wavac models; the thick aluminium of this one answers that charge.
+Loyalty to the breed is mixed. One second-hand account concerns a Kondo owner who had also owned the SH-833 and felt that it offered more power but less nuance. Another enthusiast reported that a friend had replaced four-piece Wavac 833s with the Ongaku, and added that only the Wavac models with old Tango transformers were worth keeping. These are individual judgements, relayed by others, and should be weighed as such. Complaints of thin casework have been aimed at lesser Wavac models; the thick aluminium of this one answers that charge.
 
 Who should leave it alone is easier to say than who should not. Owners of low-impedance loudspeakers, or of any whose impedance swings widely, should look elsewhere, because the amplifier will redraw their speakers' balance. So should listeners who expect a specification to survive the test bench. The remaining audience is very small. It has the floor, the patience and a loudspeaker whose temperament happens to suit, and it does not confuse any of these with value.
 

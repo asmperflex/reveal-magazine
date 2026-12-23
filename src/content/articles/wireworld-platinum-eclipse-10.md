@@ -14,19 +14,19 @@ summary: "Wireworld has doubled the strand groups in its flagship interconnect a
 date: "2026-07-10"
 updated: "2026-12-23"
 readMinutes: 8
-price: "$3,900 / pair, 1 m"
+price: "$3,900 / 1 m pair, US, Stereophile, Fall 2025; ¥750,000 Japan"
 priceUsd: 3900
 type: "Interconnect Cable"
 pros: ["Greater separation between instruments", "Solid silver of high purity"]
 cons: ["Less transparent than a TARA Labs Zero for one listener", "Dull highs reported with a related model"]
 pull: "Quiet passages are the place to look for it."
-sources: [{"label": "wireworldcable.com: platinum eclipse 10 speaker cable", "url": "https://wireworldcable.com/products/platinum-eclipse-10-speaker-cable?pr_prod_strat=e5_desc&pr_rec_id=1c0e80098&pr_rec_pid=8946239308072&pr_ref_pid=8946434801960&pr_request_id=9093155c-f0aa-4358-b086-074fdd9ab0de-1794769220&pr_seq=uniform"}, {"label": "wireworldcable.com: platinum eclipse 10 biwire jumpers", "url": "https://wireworldcable.com/products/platinum-eclipse-10-biwire-jumpers?variant=997583547"}, {"label": "wireworldcable.com: platinum eclipse 10 speaker cable bulk per meter foot", "url": "https://wireworldcable.com/products/platinum-eclipse-10-speaker-cable-bulk-per-meter-foot?pr_prod_strat=similar&pr_rec_id=1b7f3ab02&pr_rec_pid=9485652525352&pr_ref_pid=9485659111720&pr_seq=uniform"}, {"label": "Stereophile: recommended components fall 2025 edition cables", "url": "https://www.stereophile.com/content/recommended-components-fall-2025-edition-cables"}, {"label": "Audiogon: wireworld series 10", "url": "https://forum.audiogon.com/discussions/wireworld-series-10"}, {"label": "Audiogon: wireworld series 10", "url": "https://forum.audiogon.com/discussions/wireworld-series-10?sort_order=desc"}, {"label": "wireworldaudio.com: AudioAccessory 2026", "url": "https://wireworldaudio.com/wp-content/uploads/2025/12/AudioAccessory_2026.pdf"}, {"label": "naspecaudio.com", "url": "https://naspecaudio.com/products/other/post16192/"}]
-image: {"src": "../../assets/photos/fade-wireworld-platinum-eclipse-10-10.webp", "alt": "Two ends of the range's flagship: an XLR female connector with black body and red ring, and an RCA male in carbon weave with gold lettering", "fit": "cover", "tone": "graphite", "credit": "Wireworld"}
-thumb: {"src": "../../assets/photos/fade-wireworld-platinum-eclipse-10-10.webp", "alt": "Two ends of the range's flagship: an XLR female connector with black body and red ring, and an RCA male in carbon weave with gold lettering", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Recommended Components, Fall 2025, cables", "url": "https://www.stereophile.com/content/recommended-components-fall-2025-edition-cables"}, {"label": "Audio Accessory (Japan): Series 10 review (2026, PDF)", "url": "https://wireworldaudio.com/wp-content/uploads/2025/12/AudioAccessory_2026.pdf"}, {"label": "Naspec (Japan): Platinum Eclipse 10", "url": "https://naspecaudio.com/products/other/post16192/"}, {"label": "Wireworld: Platinum Eclipse 10 speaker cable", "url": "https://wireworldcable.com/products/platinum-eclipse-10-speaker-cable"}, {"label": "Wireworld: Platinum Eclipse 10 jumpers", "url": "https://wireworldcable.com/products/platinum-eclipse-10-biwire-jumpers"}, {"label": "Audiogon: Wireworld Series 10", "url": "https://forum.audiogon.com/discussions/wireworld-series-10"}]
+image: {"src": "../../assets/photos/cut-wireworld-platinum-eclipse-10-plugs.webp", "alt": "Two Wireworld Platinum Eclipse 10 plugs on patterned grey cable: a black XLR connector and a carbon-weave RCA plug with gold lettering", "fit": "contain", "tone": "studio", "credit": "Wireworld"}
+thumb: {"src": "../../assets/photos/cut-wireworld-platinum-eclipse-10-plugs.webp", "alt": "Two Wireworld Platinum Eclipse 10 plugs on patterned grey cable: a black XLR connector and a carbon-weave RCA plug with gold lettering", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
-Wireworld has doubled the strand groups in its flagship interconnect and declined to claim the obvious benefit. More conductors ought to mean lower resistance, and most cable makers would be glad to say so. The company says instead that the forty insulated strands of the Platinum Eclipse 10 are there to multiply the electromagnetic paths a signal can take. It is an unusual thing to ask a buyer to pay for, and the bill is not small: $3900 for a one-metre pair in Stereophile's Fall 2025 recommended-components listing, and ¥750,000 before tax from the Japanese distributor, in RCA or XLR.
+Wireworld has doubled the strand groups in its flagship interconnect and declined to claim the obvious benefit. More conductors ought to mean lower resistance, and most cable makers would be glad to say so. The company says instead that the forty insulated strands of the Platinum Eclipse 10 are there to multiply the electromagnetic paths a signal can take. It is an unusual thing to ask a buyer to pay for, and the bill is not small: $3,900 for a one-metre pair in Stereophile's Fall 2025 recommended-components listing, and ¥750,000 before tax from the Japanese distributor, in RCA or XLR.
 
 The argument runs as follows. Signal energy is carried by the electromagnetic field around the conductors, and Wireworld holds that additional strand groups strengthen that field. The stated aims are to reduce eddy-current losses and the noise modulation introduced by insulation, so that more of the original signal reaches the listener. From this the company expects greater resolution, tonal richness, three-dimensional imaging and dynamic contrast, with less listening fatigue. That is a long list of dividends from one change of geometry. The early reports from listeners support some of it, and they quarrel over one item in particular: tonal richness.
 
@@ -54,6 +54,10 @@ The RCA version uses Wireworld's patented Silver-Tube plug, with a carbon-fibre 
 
 An interconnect joins an output stage to an input stage, and its electrical behaviour matters in relation to both. Wireworld neither discloses the composition of its polymer nor specifies an impedance for the cable, so compatibility cannot be settled on paper. Owners of long runs, or of sources with unusually high output impedance, have the best reason to arrange a trial at the length they intend to buy.
 
+![Two carbon-fibre RCA plugs lettered Wireworld on coils of black and white braided cable](../../assets/photos/fade-wireworld-platinum-eclipse-10-rca.webp)
+
+*The RCA version, with its carbon-fibre plug bodies and rings of silicone rubber. Photo: Wireworld.*
+
 ## The Case for Leanness
 
 The Eclipse family has been charged with thinness through the midrange. The complaint, made by one forum participant, is that these cables suit a listener who wants detail and transparency, and are less suited to one who wants bloom in the middle of the band. It is a useful distinction. A voice or a cello draws much of its apparent body from that region, and a cable that sounds spare there may bring order to a full-bodied system while leaving a brisk one sounding brisker.
@@ -74,9 +78,13 @@ The repertoire tells us something. Baroque string writing exposes coarseness in 
 
 Older evidence exists, provided it is kept in its proper box. It concerns Series 7, two generations back.
 
-Stereophile's Mikey used the Eclipse 7 interconnect with Constellation Centaur Mono monoblock amplifiers and praised its tonality, texture and transients. He also found it less transparent than the TARA Labs Zero. Both observations can be true at once, as they often are of cables, people and hotels.
+Michael Fremer of *Stereophile* used the Eclipse 7 interconnect with Constellation Centaur Mono monoblock amplifiers and praised its tonality, texture and transients. He also found it less transparent than the TARA Labs Zero. Both observations can be true at once, as they often are of cables, people and hotels.
 
-In the magazine's speaker-cable section, MF compared the Platinum Eclipse 7 with the TARA Labs Omega Evolution. He judged the Wireworld equally transparent, resolving and dimensional, but less supple in texture, less extended at the top and less richly drawn through the midrange. The last point will catch the eye of anyone following the question of bloom, because it echoes the later forum complaint. It remains a finding about a speaker cable, made before the strand groups were doubled. Family resemblance is a reasonable thing to listen for and a poor thing to assume.
+In the magazine's speaker-cable section, he compared the Platinum Eclipse 7 with the TARA Labs Omega Evolution. He judged the Wireworld equally transparent, resolving and dimensional, but less supple in texture, less extended at the top and less richly drawn through the midrange. The last point will catch the eye of anyone following the question of bloom, because it echoes the later forum complaint. It remains a finding about a speaker cable, made before the strand groups were doubled. Family resemblance is a reasonable thing to listen for and a poor thing to assume.
+
+![A black three-pin XLR connector on black and white braided Wireworld cable](../../assets/photos/cut-wireworld-platinum-eclipse-10-xlr.webp)
+
+*The balanced version, which carries half as much silver as the RCA. Photo: Wireworld.*
 
 ## The Relatives in the Room
 

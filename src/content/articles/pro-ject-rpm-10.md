@@ -14,15 +14,15 @@ summary: "One owner set the Pro-Ject RPM 10 against a Roksan Xerxes carrying a R
 date: "2026-07-21"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $2,499"
+price: "$2,499 / US, SoundStage! Ultra, 2007 (Carbon version $4,000)"
 priceUsd: 2499
 type: "Turntable"
-pros: ["Smooth, natural and powerful for one owner", "Heavy platter steadies the speed"]
-cons: ["Something missing in the midrange, another felt", "A Xerxes owner kept the older deck"]
+pros: ["Heavy platter steadies the speed", "Clean, deep bass and an open midrange in a Hi-Fi News test of the 10.1", "Excellent finish, by an owner's account"]
+cons: ["One owner missed something in the midrange", "Azimuth hangs on one small set screw", "The light arm rules out stiff cartridges"]
 pull: "He liked the powerful sound, the great soundstage, and a reproduction that struck him as smooth and natural."
-sources: [{"label": "Audiogon: help antiskate with only a weight no dial and she s skating away", "url": "https://forum.audiogon.com/discussions/help-antiskate-with-only-a-weight-no-dial-and-she-s-skating-away/post?postid=2146531#2146531"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/28459-pro-ject-rpm-10/&postID=329960#post329960"}, {"label": "Audiogon: turntables pro ject rm 10 1 evolution superpack turntable with cartridge and", "url": "https://www.audiogon.com/listings/turntables-pro-ject-rm-10-1-evolution-superpack-turntable-with-cartridge-and-tonearm-cable-2016-02-11-analog-80222-glendale-co"}, {"label": "AudioKarma: pro ject music hall or thorens", "url": "https://audiokarma.org/forums/threads/pro-ject-music-hall-or-thorens.855297/#post-12396133"}, {"label": "project-audio.com: rpm 10 carbon", "url": "https://www.project-audio.com/en/product/rpm-10-carbon/"}, {"label": "SoundStage!: project rpm 10", "url": "https://www.ultra.soundstagenetwork.com/equipment/project_rpm_10.htm"}]
-image: {"src": "../../assets/photos/fade-pro-ject-rpm-10-10.webp", "alt": "A hand at rest on the polished platter, photographed in black and white: the RPM 10 is a turntable conceived around mass.", "fit": "cover", "tone": "graphite", "credit": "project-audio.com"}
-thumb: {"src": "../../assets/photos/fade-pro-ject-rpm-10-10.webp", "alt": "A hand at rest on the polished platter, photographed in black and white: the RPM 10 is a turntable conceived around mass.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "SoundStage! Ultra: RPM 10 review (2007)", "url": "https://soundstageu.soundstagenetwork.com/equipment/project_rpm_10.htm"}, {"label": "SoundStage! Ultra: RPM 10 Carbon review", "url": "https://soundstageu.soundstagenetwork.com/index.php/equipment-menu/787-pro-ject-rpm-10-carbon-turntable-with-10cc-evolution-tonearm"}, {"label": "Hi-Fi News: RPM 10.1 Evolution review", "url": "https://www.hifinews.com/node/128928"}, {"label": "Pro-Ject: RPM 10 Carbon", "url": "https://www.project-audio.com/en/product/rpm-10-carbon/"}, {"label": "Analog Forum (Germany): RPM 10 owners", "url": "https://www.analog-forum.de/wbboard/index.php?thread/28459-pro-ject-rpm-10/&postID=329960#post329960"}, {"label": "Audiogon: anti-skate on the RPM 10 Carbon", "url": "https://forum.audiogon.com/discussions/help-antiskate-with-only-a-weight-no-dial-and-she-s-skating-away/post?postid=2146531#2146531"}, {"label": "AudioKarma: Pro-Ject, Music Hall or Thorens", "url": "https://audiokarma.org/forums/threads/pro-ject-music-hall-or-thorens.855297/#post-12396133"}]
+image: {"src": "../../assets/photos/cut-pro-ject-rpm-10-carbon.webp", "alt": "The RPM 10 Carbon: a thick silver-edged platter and carbon-fibre arm on a dark plinth, standing on its own separate base", "fit": "contain", "tone": "studio", "credit": "project-audio.com"}
+thumb: {"src": "../../assets/photos/cut-pro-ject-rpm-10-carbon.webp", "alt": "The RPM 10 Carbon: a thick silver-edged platter and carbon-fibre arm on a dark plinth, standing on its own separate base", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -47,6 +47,10 @@ The later versions kept the idea and changed the details. The RPM 10.1 Evolution
 Pro-Ject's official figures for the Carbon give speed drift of ±0.11% at 33 rpm and ±0.10% at 45, wow and flutter of ±0.01% at both, and a signal-to-noise ratio of 73 dB. They are the maker's numbers, and they belong to that model and not to the 2006 original. But they describe what all this mass was meant to secure in the first place: steady pitch, and little rumble beneath the music.
 
 <!-- cut -->
+
+![A hand resting on the thick platter of a Pro-Ject turntable, in black and white](../../assets/photos/fade-pro-ject-rpm-10-hand.webp)
+
+*The RPM 10 Carbon, the later version, whose platter is aluminium where the original's was acrylic. Photo: Pro-Ject.*
 
 ## Where It Did Not Go
 
@@ -80,7 +84,13 @@ Between the two listeners we began with stand a good many others, and they do no
 
 The reviewer who had complained of the wall-wart had owned both the RPM 9 and the 9.1, and he was in no doubt about the step up. He found the RPM 10 an obvious cut above the 9.1 in just about every parameter, with greater dynamic prowess and a cleaner delineation of rhythmic material. Those are the gains one might hope for from a better-damped foundation and a platter that is difficult to disturb. When less of the deck's own vibration reaches the stylus, a drum stroke is easier to tell from the decay of the one before it, and a crescendo has further to climb from the quiet at its foot.
 
+The press never found the gap. *Hi-Fi News*, testing the £2,000 RPM 10.1 Evolution, described an uncoloured and open midrange, fine imaging and clean, deep bass. *SoundStage! Ultra*, returning years later for the $4,000 Carbon, wrote of huge depth and praised its neutrality: no part of the range pushed forward at the expense of another.
+
 The owner who preferred the Xerxes was listening for something else. He called the Roksan's bass exceptional, its speed good and its background quiet, and it was in the middle of the band that he missed something in the Pro-Ject. His account does not settle which part of the chain was responsible, for a turntable is heard only through its arm, cartridge and phono stage, and the Roksan came with a different arm. A buyer who lives with singers and solo strings would do well to take those records along to a demonstration, and to listen to the voice before the bass.
+
+![The RPM 10 Carbon on a dark cabinet beside a wooden loudspeaker, a window behind](../../assets/photos/fade-pro-ject-rpm-10-room.webp)
+
+*The Carbon at home, on the magnetic-footed base that is supplied with it. Photo: Pro-Ject.*
 
 Elsewhere the argument goes round again. An Audiogon user compared the RPM 10 Carbon favourably with a Well Tempered turntable, and another respondent disagreed, strongly. A comparison with the Forsell Air Reference led one enthusiast to feel that the Forsell's price was justified by its build but not by its sound alone. And a Thorens TD-160 Super owner, weighing a Music Hall MMF 7 against an RPM 10.1 Evolution, expected that the Pro-Ject would undoubtedly be an improvement, though that was a forecast made before the purchase.
 

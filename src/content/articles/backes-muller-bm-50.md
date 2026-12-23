@@ -14,14 +14,14 @@ summary: "The treble of the BM 50 leaves through a slot, and the slot invites a 
 date: "2026-07-16"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €105,000 / pair, 2005"
+price: "€54,000 each / Germany, October 2008"
 type: "Active Floorstanding Speaker"
 pros: ["Tunable to the room on site", "Level falls gently with distance"]
 cons: ["Large, and costly beside smaller siblings", "Its advantage must be heard from your chair"]
 pull: "Here the balance stays open to revision on site."
-sources: [{"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=6316&sid=39f8f71536c229e804453b32758c5cdd#p6316"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/46510-backes-m%C3%BCller-bm50/"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=6317&sid=106c9089a5dd7c1e0802e672fe52f9c8&start=15"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=98937&sid=37a08d81648d6b74acebc2f4b0ecadd7#p98937"}, {"label": "hifi-forum.de: viewthread 30 8570 4", "url": "http://www.hifi-forum.de/viewthread-30-8570-4.html"}]
-image: {"src": "../../assets/photos/fade-backes-muller-bm-50-50.webp", "alt": "Three views of the BM 50: the flank in cherry veneer, the front with its six drivers, and the rear panel with its connectors.", "fit": "cover", "tone": "graphite", "credit": "ricardo.ch"}
-thumb: {"src": "../../assets/photos/fade-backes-muller-bm-50-50.webp", "alt": "Three views of the BM 50: the flank in cherry veneer, the front with its six drivers, and the rear panel with its connectors.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "HiFi-Wiki: Backes & Müller BM Line 50", "url": "https://hifi-wiki.com/index.php/Backes_%26_M%C3%BCller_BM_Line_50"}, {"label": "Analog Forum (Germany): Backes & Müller BM 50", "url": "https://www.analog-forum.de/wbboard/index.php?thread/46510-backes-m%C3%BCller-bm50/"}, {"label": "Aktives Hören (Germany): Backes & Müller at the shows", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=6316"}, {"label": "Aktives Hören (Germany): BM Line 50", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=6317"}, {"label": "Aktives Hören (Germany): listening to the BM 50", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=98937"}, {"label": "Hifi-Forum (Germany): Backes & Müller", "url": "http://www.hifi-forum.de/viewthread-30-8570-4.html"}]
+image: {"src": "../../assets/photos/cut-backes-muller-bm-50-views.webp", "alt": "Three views of the BM 50: the cherry flank, the front with six black drivers around a wooden tweeter slot, and the rear with woofers and amplifier panel", "fit": "contain", "tone": "studio", "credit": "ricardo.ch"}
+thumb: {"src": "../../assets/photos/cut-backes-muller-bm-50-views.webp", "alt": "Three views of the BM 50: the cherry flank, the front with six black drivers around a wooden tweeter slot, and the rear with woofers and amplifier panel", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -53,7 +53,7 @@ The far-field defence has been debated, and fairly so, because a recommended dis
 
 The reviewer's own listening test used mild equalisation: a cut of roughly 1.5 dB at 3 kHz and a lift of about 2 dB at 300 Hz. Neither move addresses the centre of the notch. They work on either side of it, drawing a little brightness from consonants and bowed strings while adding warmth to the lower range of a baritone or a cello. The likely effect is a fuller, less forward balance. The hole itself would remain, since boosting a cancellation raises the signals that are cancelling along with everything else.
 
-It is tempting to connect all this with an old complaint about the house sound. One listener described the midrange and treble of Backes & Müller loudspeakers as "dissecting" rather than homogeneous, and another observed that the marque has always polarized its audience. These are remarks about a family of designs, however, and an analytical character can have many causes. A dip in one response curve does not explain a reputation. What the two share is a question for the audition: does a voice stay whole as it passes from the cones to the slot, or does the handover show?
+It is tempting to connect all this with an old complaint about the house sound. One listener described the midrange and treble of Backes & Müller loudspeakers as "dissecting" rather than homogeneous, and another observed that the marque has always polarised its audience. These are remarks about a family of designs, however, and an analytical character can have many causes. A dip in one response curve does not explain a reputation. What the two share is a question for the audition: does a voice stay whole as it passes from the cones to the slot, or does the handover show?
 
 Distance has a lateral companion. In a discussion of the BM Line 60, a listener who had heard both the BM 50 and the BM 35 several times called the model under discussion a major achievement for a particular kind of owner: someone with a large untreated room who wants a live atmosphere and accepts a fixed listening position. The praise belongs to the 60 and should not be transferred wholesale. It does sharpen a distinction that applies to any tall array in stereo. Freedom to stand up is one thing. Freedom to wander sideways is another, and a column that forgives the first may still insist on one chosen chair.
 
@@ -73,7 +73,7 @@ Another visitor to the 2005 show heard an early BM 50, came away disappointed, a
 
 ## The Price of Agreement
 
-Prices make every one of these conditions more pressing. A pair was cited at roughly €105,000 in 2005, and the later version at about €120,000. The Line series has also drawn criticism for steep surcharges on finishes such as Corian, amid wider complaints about the company's pricing and marketing. At these sums, correct installation is part of the product. A buyer should have it written into the order, with a visit after the furniture has settled and the first enthusiasm has worn off.
+Prices make every one of these conditions more pressing. A pair was cited at roughly €105,000 in 2005, one published price in October 2008 was €54,000 for each speaker, and the later version at about €120,000. The Line series has also drawn criticism for steep surcharges on finishes such as Corian, amid wider complaints about the company's pricing and marketing. At these sums, correct installation is part of the product. A buyer should have it written into the order, with a visit after the furniture has settled and the first enthusiasm has worn off.
 
 Tonal direction has been questioned too. A dealer in contact with Herr Siegler reported that, according to Siegler, the Backes line was being tonally adjusted toward that of KS Digital. The dealer himself leaned toward KS Digital because of what Backes charged. The account is secondhand, but it raises a practical point. In a DSP-corrected loudspeaker, voicing can change without any visible alteration to the cabinet. Anyone comparing an older pair with a newer one should ask which version is playing, and which settings are loaded.
 

@@ -14,12 +14,12 @@ summary: "Victor kept an XL-Z999EX in its own recording studio as the reference 
 date: "2026-07-16"
 updated: "2026-12-23"
 readMinutes: 8
-price: "¥650,000"
+price: "¥650,000 / Japan, 1998–2001"
 type: "CD Player"
 pros: ["More detail and air than its rival", "Heavily protected disc drive"]
 cons: ["Leaner and brighter in the same comparison", "Rare, so hard to repair"]
 pull: "Victor's ambition was to bring back natural waveform and harmonic detail from an ordinary CD."
-sources: [{"label": "Audiogon: stellavox st2 dac and use of worldclock generators", "url": "https://forum.audiogon.com/discussions/stellavox-st2-dac-and-use-of-worldclock-generators/by_member?username=onhwy61"}, {"label": "AudioKarma: jvc does not get much respect", "url": "https://audiokarma.org/forums/threads/jvc-does-not-get-much-respect.73137/page-26#post-8811077"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=4396&pp=10&page=777"}, {"label": "AudioKarma: lets see your great jvc gear", "url": "https://audiokarma.org/forums/threads/lets-see-your-great-jvc-gear.561107/page-15#post-12220717"}, {"label": "auctions.yahoo.co.jp", "url": "https://auctions.yahoo.co.jp/jp/auction/j1216946778"}, {"label": "hifido.co.jp", "url": "https://www.hifido.co.jp/25-47932-21655-00.html?LNG=J"}]
+sources: [{"label": "HiFi-Wiki: JVC XL-Z 999 EX", "url": "https://hifi-wiki.com/index.php/JVC_XL-Z_999_EX_(Victor_Laboratory_Series)"}, {"label": "Hifido (Japan): Victor XL-Z999EX listing", "url": "https://www.hifido.co.jp/25-47932-21655-00.html?LNG=J"}, {"label": "Audiogon: Stellavox ST2 and other digital sources", "url": "https://forum.audiogon.com/discussions/stellavox-st2-dac-and-use-of-worldclock-generators/by_member?username=onhwy61"}, {"label": "AudioKarma: JVC does not get much respect", "url": "https://audiokarma.org/forums/threads/jvc-does-not-get-much-respect.73137/page-26#post-8811077"}, {"label": "AudioKarma: great JVC equipment", "url": "https://audiokarma.org/forums/threads/lets-see-your-great-jvc-gear.561107/page-15#post-12220717"}, {"label": "The Art of Sound: disc players", "url": "https://theartofsound.net/forum/printthread.php?t=4396&pp=10&page=777"}, {"label": "Yahoo Auctions Japan: XL-Z999EX", "url": "https://auctions.yahoo.co.jp/jp/auction/j1216946778"}]
 image: {"src": "../../assets/photos/fade-victor-xl-z999ex-1.webp", "alt": "From the wider JVC (Victor) range, not the XL-Z999EX", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
 thumb: {"src": "../../assets/photos/fade-victor-xl-z999ex-1.webp", "alt": "From the wider JVC (Victor) range, not the XL-Z999EX", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"

@@ -14,14 +14,15 @@ summary: "Put the Feliks Audio Envy beside a Riviera AIC-10 and the Polish ampli
 date: "2026-07-13"
 updated: "2026-12-23"
 readMinutes: 10
-price: "€6,999"
+price: "€6,999; $7,995 US in oak, at launch"
+priceUsd: 7995
 type: "Headphone Amplifier"
 pros: ["Liquid and layered, depending on the output", "Flexible with many headphones"]
 cons: ["Hum is a common complaint", "Hot, with costly valves"]
 pull: "One owner prefers RCA for its \"liquid\" character while conceding that XLR separates and layers instruments slightly better."
-sources: [{"label": "feliksaudio.pl: Envy 2022 EN pdfA4", "url": "https://feliksaudio.pl/wp-content/uploads/2022/11/Envy-2022-EN-pdfA4.pdf"}, {"label": "feliksaudio.pl: Review FELIKS AUDIO ENVY PDF", "url": "https://feliksaudio.pl/wp-content/uploads/2022/03/Review-FELIKS-AUDIO-ENVY-PDF.pdf"}, {"label": "High Fidelity (Poland)", "url": "https://www.highfidelity.pl/@main-5116&lang="}, {"label": "Secrets of Home Theater and High Fidelity: feliks audio envy pure class a 300b tube headphone amplifier and hifiman", "url": "https://hometheaterhifi.com/reviews/amplifier/feliks-audio-envy-pure-class-a-300b-tube-headphone-amplifier-and-hifiman-susvara-1-micron-membrane-headphones-review/"}, {"label": "Stereophile: gramophone dreams 81 feliks envy headphone amplifier", "url": "https://stereophile.com/content/gramophone-dreams-81-feliks-envy-headphone-amplifier"}, {"label": "Head-Fi: feliks audio envy", "url": "https://www.head-fi.org/threads/feliks-audio-envy.960600/page-647"}, {"label": "What's Best Forum: headphone guy looking for a dac for feliks envy 25th anniversary edition", "url": "https://www.whatsbestforum.com/threads/headphone-guy-looking-for-a-dac-for-feliks-envy-25th-anniversary-edition.40116/#post-1023706"}, {"label": "Naim Audio Community: valve amps and other myths", "url": "https://community.naimaudio.com/t/valve-amps-and-other-myths/23849/84"}, {"label": "Head-Fi: feliks audio envy", "url": "https://www.head-fi.org/threads/feliks-audio-envy.960600/page-688#post-18803631"}, {"label": "richersounds.com: feliks audio envy standard edition oak", "url": "https://www.richersounds.com/feliks-audio-envy-standard-edition-oak/"}, {"label": "headamp.com: feliks audio envy", "url": "https://www.headamp.com/products/feliks-audio-envy?pr_prod_strat=e5_desc&pr_rec_id=46d327588&pr_rec_pid=8144684220633&pr_ref_pid=6873874727088&pr_seq=uniform"}]
-image: {"src": "../../assets/photos/fade-feliks-audio-envy-1.webp", "alt": "The oak Envy from the front: black panel, large dial, two knobs, guarded glass, and the transformer box standing behind.", "fit": "cover", "tone": "graphite", "credit": "hometheaterhifi.com"}
-thumb: {"src": "../../assets/photos/fade-feliks-audio-envy-1.webp", "alt": "The oak Envy from the front: black panel, large dial, two knobs, guarded glass, and the transformer box standing behind.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Gramophone Dreams #81, the Feliks Envy (2024)", "url": "https://stereophile.com/content/gramophone-dreams-81-feliks-envy-headphone-amplifier"}, {"label": "Secrets of Home Theater and High Fidelity: Envy with Hifiman Susvara (2023)", "url": "https://hometheaterhifi.com/reviews/amplifier/feliks-audio-envy-pure-class-a-300b-tube-headphone-amplifier-and-hifiman-susvara-1-micron-membrane-headphones-review/"}, {"label": "High Fidelity (Poland): Feliks Envy review", "url": "https://www.highfidelity.pl/@main-5116&lang="}, {"label": "Feliks Audio: Envy owner's manual (PDF)", "url": "https://feliksaudio.pl/wp-content/uploads/2022/11/Envy-2022-EN-pdfA4.pdf"}, {"label": "Feliks Audio: reprinted magazine review (PDF)", "url": "https://feliksaudio.pl/wp-content/uploads/2022/03/Review-FELIKS-AUDIO-ENVY-PDF.pdf"}, {"label": "Head-Fi: Feliks Envy owners", "url": "https://www.head-fi.org/threads/feliks-audio-envy.960600/"}, {"label": "What's Best Forum: a DAC for the Envy 25th Anniversary", "url": "https://www.whatsbestforum.com/threads/headphone-guy-looking-for-a-dac-for-feliks-envy-25th-anniversary-edition.40116/#post-1023706"}, {"label": "Naim Audio Community: valve amplifiers and other myths", "url": "https://community.naimaudio.com/t/valve-amps-and-other-myths/23849/84"}, {"label": "Richer Sounds: Envy Standard Edition", "url": "https://www.richersounds.com/feliks-audio-envy-standard-edition-oak/"}, {"label": "HeadAmp: Feliks Envy", "url": "https://www.headamp.com/products/feliks-audio-envy"}]
+image: {"src": "../../assets/photos/fade-feliks-audio-envy-oak.webp", "alt": "The Feliks Envy in oak against black velvet: two tall 300B valves, two caged driver valves and a large black dial", "fit": "cover", "tone": "graphite", "credit": "hometheaterhifi.com"}
+thumb: {"src": "../../assets/photos/fade-feliks-audio-envy-oak.webp", "alt": "The Feliks Envy in oak against black velvet: two tall 300B valves, two caged driver valves and a large black dial", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
 ---
 
@@ -33,9 +34,9 @@ A second comparison is kinder. One reviewer placed the Envy on eye level with th
 
 The Envy was launched at the end of 2021, and first units shipped in January 2022. It sits at the top of the Feliks headphone range, above the output-transformerless (OTL) Euforia line. The Standard Edition cost 6,999 EUR at launch, or US$7,995 in oak. The Performance Edition, at 7,799 EUR or US$8,795, added Full Music 300B power valves and UPOCC single-crystal copper wiring.
 
-Its reputation for punch depends on who is standing next to it. The Riviera has more. The Red October, according to one owner, has less: he found it more "tuby" but softer, and judged the Envy the better value as an all-rounder.
+Its reputation for punch depends on who is standing next to it. The Riviera has more. The Red October, according to one owner, has less: he found it more obviously a valve sound, but softer, and judged the Envy the better value as an all-rounder.
 
-Owners also name the Woo Audio WA33 and Viva Solista as dearer alternatives. One felt that the Envy could hold its own against "the top three," provided it had upgraded valves. That proviso costs money, as we shall see.
+Owners also name the Woo Audio WA33 and Viva Solista as dearer alternatives. One felt that the Envy could hold its own against the three best known, provided it had upgraded valves. That proviso costs money, as we shall see.
 
 The Viva Audio Egoista 2A3 was compared with the later Susvara Edition rather than the original. The reviewer heard more detail and clearer separation from the Feliks, while the Egoista kept a slight edge in low-midrange saturation. It is a small loss, but it falls close to where listeners credit the Riviera with greater density.
 
@@ -71,13 +72,13 @@ Does this account for the Riviera's advantage? Some of it, perhaps. Rising low-f
 
 ## Three Positions, One Volt
 
-![Walnut casework, black top cover and two valves under their metal grilles, with the large front dial below.](../../assets/photos/fade-feliks-audio-envy-2.webp)
+![Walnut casework, black top cover and two valves under their metal grilles, with the large front dial below.](../../assets/photos/cut-feliks-audio-envy-walnut.webp)
 
 *Walnut casework, black top cover and two valves under their metal grilles, with the large front dial below. Photo: hometheaterhifi.com.*
 
-The three-position selector was first labelled "Impedance" and later "Gain," with no change to the circuit. Review figures put maximum output at about 2V on Low, 9V on Mid and 16V on High. Feliks recommends Low for dynamic headphones of 16–60Ω, Mid for 60–300Ω and most planars, and High for difficult planars and dynamics of 300–600Ω.
+The three-position selector was first labelled Impedance and later Gain, with no change to the circuit. Review figures put maximum output at about 2V on Low, 9V on Mid and 16V on High. Feliks recommends Low for dynamic headphones of 16–60Ω, Mid for 60–300Ω and most planars, and High for difficult planars and dynamics of 300–600Ω.
 
-Input sensitivity is 1V RMS, a figure one forum member called "very much extreme." Many DACs, he noted, put out 5–10V, which is 14 to 20dB more than the Envy needs. The result is a volume control confined to the bottom of its travel, unless the source can be attenuated or a preamplifier placed between them. Check your DAC's output before ordering. If it has a valve output stage, check that it is happy with the XLR input's 10kΩ load too; the RCA inputs present an easier 100kΩ.
+Input sensitivity is 1V RMS, a figure one forum member thought extreme. Many DACs, he noted, put out 5–10V, which is 14 to 20dB more than the Envy needs. The result is a volume control confined to the bottom of its travel, unless the source can be attenuated or a preamplifier placed between them. Check your DAC's output before ordering. If it has a valve output stage, check that it is happy with the XLR input's 10kΩ load too; the RCA inputs present an easier 100kΩ.
 
 Hum is the most persistent complaint. Several owners hear it on Mid and High gain with headphones above 100dB sensitivity, though one found it absent on Low. RCA is reported to be worse than XLR. One owner heard hum begin at around 11 to 11:30 on the volume dial through RCA, then silence through XLR. Another says the Anniversary Edition greatly reduces the problem.
 
@@ -93,13 +94,13 @@ The Envy can also serve as a line preamplifier through RCA and XLR outputs, offi
 
 ## The Running Costs
 
-![Four empty sockets and the valves laid alongside: the part of the circuit the owner gets to choose.](../../assets/photos/fade-feliks-audio-envy-3.webp)
+![Four empty sockets and the valves laid alongside: the part of the circuit the owner gets to choose.](../../assets/photos/fade-feliks-audio-envy-sockets.webp)
 
 *Four empty sockets and the valves laid alongside: the part of the circuit the owner gets to choose. Photo: hometheaterhifi.com.*
 
-The stock Psvane CV-181 drivers have few friends. One owner dismissed them as "crappy stock psvanes." Another was disappointed with the whole amplifier until he fitted Melz 1578s, which he said transformed it. Other favourites include the Brimar CV1988 and 6067, the RCA VT-231 and the Electro-Harmonix Gold 6SN7, plus Mullard and Telefunken ECC82/12AU7 types used through adapters.
+The stock Psvane CV-181 drivers have few friends. One owner dismissed them outright. Another was disappointed with the whole amplifier until he fitted Melz 1578s, which he said transformed it. Other favourites include the Brimar CV1988 and 6067, the RCA VT-231 and the Electro-Harmonix Gold 6SN7, plus Mullard and Telefunken ECC82/12AU7 types used through adapters.
 
-For the power sockets, owners favour the Western Electric 300B, Elrog ER300B and Emission Labs XLS. New-old-stock driver pairs alone can cost around 500 EUR. There are risks beyond the invoice: one owner had an "incident" with adapter-based valves, and another saw a Cryotone driver spark and fail. The amplifier's warranty lasts 36 months, but valves are covered for only six.
+For the power sockets, owners favour the Western Electric 300B, Elrog ER300B and Emission Labs XLS. New-old-stock driver pairs alone can cost around 500 EUR. There are risks beyond the invoice: one owner had a mishap with adapter-based valves, and another saw a Cryotone driver spark and fail. The amplifier's warranty lasts 36 months, but valves are covered for only six.
 
 Official break-in is about 50 hours, though one reviewer suggests about 150 for the valves. Hold off on replacements until the originals have had their chance.
 

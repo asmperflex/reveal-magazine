@@ -14,15 +14,15 @@ summary: "The man who preferred the other preamplifier conceded that the Hovland
 date: "2026-07-12"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about $5,000 / line stage"
-priceUsd: 5000
+price: "$4,995 line stage; $6,495 with MC phono / US, Stereophile, November 2000"
+priceUsd: 4995
 type: "Preamplifier"
 pros: ["Repeatable volume settings", "Romantic without heavy warmth"]
 cons: ["A lean match with some amplifiers", "Phono gain must be matched to the cartridge"]
 pull: "An owner can return to precisely the same setting for the same LP."
-sources: [{"label": "Stereophile: hovland hp 100 preamplifier measurements part 2", "url": "https://www.stereophile.com/content/hovland-hp-100-preamplifier-measurements-part-2"}, {"label": "Stereophile: hovland hp 100 preamplifier measurements", "url": "https://stereophile.com/content/hovland-hp-100-preamplifier-measurements"}, {"label": "Stereophile", "url": "https://stereophile.com/node?slideshowtimer=4&page=4178"}, {"label": "diyAudio: hovland hp 100 repair", "url": "https://www.diyaudio.com/community/threads/hovland-hp-100-repair.440388/#post-8437103"}, {"label": "Audiogon: output impedance of hovland hp 100", "url": "https://forum.audiogon.com/discussions/output-impedance-of-hovland-hp-100/by_member?username=mofimadness"}, {"label": "AudioKarma: hovland hp 100 phono stage from mc to mm", "url": "https://audiokarma.org/forums/threads/hovland-hp-100-phono-stage-from-mc-to-mm.879920/#post-12962613"}, {"label": "What's Best Forum: cartridge for the kronos", "url": "https://www.whatsbestforum.com/threads/cartridge-for-the-kronos.21852/#post-421000"}, {"label": "StereoNET: hovland hp 100", "url": "https://radar.stereonet.com/listing/67638-hovland-hp-100"}, {"label": "Audiogon: opinions on hovland hp 100", "url": "http://forum.audiogonstaging.com/discussions/opinions-on-hovland-hp-100/post?postid=1026208#1026208"}]
-image: {"src": "../../assets/photos/fade-hovland-hp-100-1.webp", "alt": "Three broad chrome knobs against a dark face, a brushed grey top plate pierced by three oval vents, and a wooden base beneath: the HP-100 at rest", "fit": "cover", "tone": "graphite", "credit": "emotionalaudio.nl"}
-thumb: {"src": "../../assets/photos/fade-hovland-hp-100-1.webp", "alt": "Three broad chrome knobs against a dark face, a brushed grey top plate pierced by three oval vents, and a wooden base beneath: the HP-100 at rest", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Hovland HP-100 review (November 2000)", "url": "https://www.stereophile.com/content/hovland-hp-100-preamplifier"}, {"label": "Stereophile: HP-100 specifications and prices", "url": "https://www.stereophile.com/content/hovland-hp-100-preamplifier-specifications"}, {"label": "Stereophile: HP-100 measurements, part 2", "url": "https://www.stereophile.com/content/hovland-hp-100-preamplifier-measurements-part-2"}, {"label": "Stereophile: HP-100 measurements", "url": "https://stereophile.com/content/hovland-hp-100-preamplifier-measurements"}, {"label": "diyAudio: HP-100 repair", "url": "https://www.diyaudio.com/community/threads/hovland-hp-100-repair.440388/"}, {"label": "Audiogon: output impedance of the HP-100", "url": "https://forum.audiogon.com/discussions/output-impedance-of-hovland-hp-100"}, {"label": "Audiogon: opinions on the HP-100", "url": "https://forum.audiogon.com/discussions/opinions-on-hovland-hp-100"}, {"label": "AudioKarma: changing the phono stage from MC to MM", "url": "https://audiokarma.org/forums/threads/hovland-hp-100-phono-stage-from-mc-to-mm.879920/"}, {"label": "What's Best Forum: a cartridge for the Kronos", "url": "https://www.whatsbestforum.com/threads/cartridge-for-the-kronos.21852/"}, {"label": "StereoNET: HP-100 listing", "url": "https://radar.stereonet.com/listing/67638-hovland-hp-100"}]
+image: {"src": "../../assets/photos/fade-hovland-hp-100-front.webp", "alt": "The dark front of the Hovland HP-100 with three broad chrome knobs and small push buttons, standing on a wooden board", "fit": "cover", "tone": "graphite", "credit": "emotionalaudio.nl"}
+thumb: {"src": "../../assets/photos/fade-hovland-hp-100-front.webp", "alt": "The dark front of the Hovland HP-100 with three broad chrome knobs and small push buttons, standing on a wooden board", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -34,7 +34,7 @@ Prettier is a pleasant word. It is also a narrow one. Nobody says it of the thin
 
 ## A firm's ten years
 
-For a debut, it was received with remarkable seriousness. Michael Fremer reviewed the HP-100 for Stereophile in November 2000, and favourably; SoundStage was approving too. The line stage cost roughly $5,000 and a fully equipped example about $6,500, ambitious sums for a company with no earlier component to its name.
+For a debut, it was received with remarkable seriousness. Michael Fremer reviewed the HP-100 for Stereophile in November 2000, and favourably; SoundStage was approving too. The line stage cost $4,995, and an example with the moving-coil phono stage $6,495, ambitious sums for a company with no earlier component to its name.
 
 The object itself explains some of the welcome. It measures 18.25 inches across, 5.25 inches high including its feet and 17.375 inches deep once knobs and rear sockets are counted. Those are ordinary proportions for a full-function preamplifier; the distinction lies in the finish. Black nickel reflects its surroundings, chrome catches whatever light the room offers, and the whole proposes that a control unit, the one component an owner touches every evening, might be allowed to please the hand and eye.
 
@@ -42,7 +42,7 @@ The parts did more than decorate a brochure. Hovland's capacitors bore the compa
 
 The official line-stage complement is two 12AX7s and a 12AT7. The optional phono stage adds two 12AX7s and a 12AU7, and for the lowest-output moving-coil cartridges, internal 20dB step-up transformers could be fitted. The choice was not necessarily final. One forum contributor with the MC-7 option reported that Hovland supplied a $33 part that allowed him to remove it and use the inputs for moving-magnet cartridges. On a preamplifier of this price, it must rank among the cheaper changes of mind.
 
-![Inside the case, yellow Hovland MusiCaps sit among blue electrolytic capacitors, black cables, a valve and a circular array of resistors](../../assets/photos/fade-hovland-hp-100-2.webp)
+![Inside the case, yellow Hovland MusiCaps sit among blue electrolytic capacitors, black cables, a valve and a circular array of resistors](../../assets/photos/fade-hovland-hp-100-inside.webp)
 
 *Inside the case, yellow Hovland MusiCaps sit among blue electrolytic capacitors, black cables, a valve and a circular array of resistors. Photo: springair.de.*
 
@@ -52,7 +52,7 @@ The official line-stage complement is two 12AX7s and a 12AT7. The optional phono
 
 Romantic is a word that has aged awkwardly. It can now sound like a polite synonym for inaccurate. Applied to the HP-100 it meant something more particular, and those who used it took care to say what it did not mean. The Hovland was on the romantic side, they held, without being warm and tubey in the classic sense. Its midrange was praised for an extravagant liquidity, its treble was thought exceptional, and one seller, with a seller's natural optimism, called it full bodied.
 
-The measurements help to separate these claims from the old caricature. The line stage is specified from 10Hz to 25kHz within +0/-0.25dB. On Stereophile's bench it was flat through the audio band, down 0.25dB at 20kHz and 3dB at 80kHz. Whatever listeners heard as softness, an obviously rolled-off treble does not account for it. Distortion and noise together stood at or below 0.05 per cent at 2V into 100,000 ohms. If this was romance, it was not the sort that arrives with gross coloration.
+The measurements help to separate these claims from the old caricature. The line stage is specified from 10Hz to 25kHz within +0/-0.25dB. On Stereophile's bench it was flat through the audio band, down 0.25dB at 20kHz and 3dB at 80kHz. Whatever listeners heard as softness, an obviously rolled-off treble does not account for it. Distortion and noise together stood at or below 0.05 per cent at 2V into 100,000 ohms. If this was romance, it was not the sort that arrives with gross colouration.
 
 Comparison gives the word a firmer outline. Fremer set the Hovland favourably beside the Audio Research Reference Two and the Herron VTSP-1, and on his continuum of sound he placed it between the Audio Research and Ayre's K-1x, nearer the Ayre. Elsewhere, Audio Research was invoked as the pole of ultra detail and speed against which the Hovland's ease could be understood.
 
@@ -82,7 +82,7 @@ The phono stage strikes the sharpest bargain. Its measured gain of 72.8dB (one u
 
 Noise measured 62.5dB A-weighted but only 46dB unweighted, and the internal step-up transformers could collect radiated 60Hz hum. Input impedance of about 500 ohms further narrows the choice of partner. RIAA error was a gentle swayback within ±0.2dB, with some roll-off above 20kHz. One owner reported no difficulty with a Lyra Titan, which is encouraging. The safest candidate remains a cartridge of very low output, sited with some thought for nearby mains transformers.
 
-![The rear corner, with sockets marked PH/AUX, AUX 1, AUX 2, Tuner and Tape; within, a valve and the phono module](../../assets/photos/fade-hovland-hp-100-3.webp)
+![The rear corner, with sockets marked PH/AUX, AUX 1, AUX 2, Tuner and Tape; within, a valve and the phono module](../../assets/photos/fade-hovland-hp-100-sockets.webp)
 
 *The rear corner, with sockets marked PH/AUX, AUX 1, AUX 2, Tuner and Tape; within, a valve and the phono module. Photo: springair.de.*
 

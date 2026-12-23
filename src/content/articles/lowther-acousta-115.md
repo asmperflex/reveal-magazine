@@ -14,13 +14,14 @@ summary: "Bend your knees before lifting it. Each cabinet weighs 40 kg."
 date: "2026-07-10"
 updated: "2026-12-23"
 readMinutes: 9
+price: "from £10,099 / UK, current Acousta, Kronos AV"
 type: "Floorstanding Speaker"
 pros: ["Everything from a single source", "Openness compared with electrostatics"]
 cons: ["Takes a gentle amplifier, or it bites", "Poor recordings are shown no mercy"]
 pull: "This is a loudspeaker with a strong personality, described as one to love or hate."
-sources: [{"label": "diyAudio", "url": "https://www.diyaudio.com/community/threads/acousta-115.234715/#post-4206670"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=229940&sid=b5302ef4228d5421f3bde6d96af15cff#p229940"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/147163-lowther-acosta-115-vs-cobra-2-tangband/&postID=1976319#post1976319"}, {"label": "Hifisentralen (Norway): budsjettforsterker til lowther", "url": "https://www.hifisentralen.no/forumet/threads/budsjettforsterker-til-lowther.87085/?mode=hybrid"}, {"label": "lowther.com.hk", "url": "http://lowther.com.hk/acousta.htm"}, {"label": "lowtherloudspeakers.com: build a lowther", "url": "https://www.lowtherloudspeakers.com/build-a-lowther"}]
-image: {"src": "../../assets/photos/fade-lowther-acousta-115-1.webp", "alt": "One driver per cabinet: the Acousta 115 pair in an orange-brown wood veneer, cream cones set in black frames above the open lower compartments.", "fit": "cover", "tone": "graphite", "credit": "recordmarthifi.com"}
-thumb: {"src": "../../assets/photos/fade-lowther-acousta-115-1.webp", "alt": "One driver per cabinet: the Acousta 115 pair in an orange-brown wood veneer, cream cones set in black frames above the open lower compartments.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Kronos AV: current Lowther Acousta, price and data", "url": "https://www.kronosav.com/products/lowther-acousta-floorstanding-loudspeaker"}, {"label": "Lowther: build a Lowther", "url": "https://www.lowtherloudspeakers.com/build-a-lowther"}, {"label": "Lowther (Hong Kong): Acousta", "url": "http://lowther.com.hk/acousta.htm"}, {"label": "diyAudio: Acousta 115", "url": "https://www.diyaudio.com/community/threads/acousta-115.234715/"}, {"label": "Aktives Hören (Germany): Lowther loudspeakers", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=229940"}, {"label": "Analog Forum (Germany): Acousta 115 against the Cobra 2", "url": "https://www.analog-forum.de/wbboard/index.php?thread/147163-lowther-acosta-115-vs-cobra-2-tangband/"}, {"label": "Hifisentralen (Norway): a budget amplifier for Lowther", "url": "https://www.hifisentralen.no/forumet/threads/budsjettforsterker-til-lowther.87085/"}]
+image: {"src": "../../assets/photos/fade-lowther-acousta-115-open.webp", "alt": "A pair of Lowther Acousta 115 cabinets in orange-brown veneer, each with one cream cone above an open horn mouth", "fit": "cover", "tone": "graphite", "credit": "recordmarthifi.com"}
+thumb: {"src": "../../assets/photos/fade-lowther-acousta-115-open.webp", "alt": "A pair of Lowther Acousta 115 cabinets in orange-brown veneer, each with one cream cone above an open horn mouth", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -40,9 +41,9 @@ The price is that the standard design offers no electrical means of correction. 
 
 That makes the choice of driver consequential. Lowther recommends the PM6A Sinfonia, with the DX3 Concert and EX3 Concert also listed. Owners have gone further afield, fitting PM2a, PM6C, PM7A and DX2 units, and in some cases the Philips 9710. These are different transducers in a common enclosure, so a verdict on one should not be transferred casually to another.
 
-For the cabinet, the official guidance names MDF or Baltic birch plywood. Lowther has yet to confirm panel thickness or a CNC bill of materials, and it specifies neither sensitivity nor impedance, so a builder should ask before cutting and an amplifier buyer should borrow before paying.
+For the cabinet, the official guidance names MDF or Baltic birch plywood. Lowther has yet to confirm panel thickness or a CNC bill of materials, and it gives neither sensitivity nor impedance with the plans. For the Acousta it sells ready built, a slightly taller and lighter cabinet than the 115, the British dealer Kronos AV lists 98 to 105 dB depending on the driver, 8 ohms, and prices from £10,099. A builder should ask before cutting, and an amplifier buyer should borrow before paying.
 
-![Two Acousta 115 cabinets from the front, light brown wood framing their dark grey cloth grilles.](../../assets/photos/fade-lowther-acousta-115-2.webp)
+![Two Acousta 115 cabinets from the front, light brown wood framing their dark grey cloth grilles.](../../assets/photos/fade-lowther-acousta-115-grilles.webp)
 
 *Two Acousta 115 cabinets from the front, light brown wood framing their dark grey cloth grilles. Photo: recordmarthifi.com.*
 
@@ -50,7 +51,7 @@ For the cabinet, the official guidance names MDF or Baltic birch plywood. Lowthe
 
 ## The Back Panel Speaks
 
-A horn cabinet is meant to guide the air inside it. Its walls are not meant to join the performance, yet the rear of the Acousta can. One builder of an A115, working with Philips 9710 drivers, found that the back needed cross-bracing to the internal baffle to restrain what he called "Acousta bloom," the contribution of a vibrating rear panel.
+A horn cabinet is meant to guide the air inside it. Its walls are not meant to join the performance, yet the rear of the Acousta can. One builder of an A115, working with Philips 9710 drivers, found that the back needed cross-bracing to the internal baffle to restrain what he called Acousta bloom, the contribution of a vibrating rear panel.
 
 Bloom can sound like a compliment until one considers where it comes from. A panel set in motion stores energy and releases it late, so a plucked bass note may acquire a halo that was never in the recording, and its end becomes harder to place. A brace tying the back to the internal baffle shortens the unsupported span, raises the frequency at which the panel wants to resonate and reduces how far it moves. Anyone building from plans should settle this before the glue does, because access afterwards is a far less pleasant matter.
 
@@ -76,7 +77,7 @@ Take these warnings to an audition, along with a female voice, a solo violin and
 
 Adding a tweeter is a larger one. When a member with DX3 drivers contemplated it, another answered from five to six years of trying, with Acousta New 115 cabinets and PM7A, DX2 and DX3 units. An extra tweeter, he warned, destroys the advantage of the single point source and brings difficulties of crossover design, time alignment and dispersion. His best results came from tube preamplification and a Class A power amplifier. His counsel, in effect, is to change what feeds the cone before cutting a second hole beside it.
 
-![Two maple-veneer cabinets, the left showing its cream-coned full-range driver and the right a black upper baffle panel, both open at the bottom.](../../assets/photos/fade-lowther-acousta-115-3.webp)
+![Two maple-veneer cabinets, the left showing its cream-coned full-range driver and the right a black upper baffle panel, both open at the bottom.](../../assets/photos/fade-lowther-acousta-115-maple.webp)
 
 *Two maple-veneer cabinets, the left showing its cream-coned full-range driver and the right a black upper baffle panel, both open at the bottom. Photo: springair.de.*
 

@@ -14,14 +14,15 @@ summary: "Hold down the volume button on the remote and almost nothing happens. 
 date: "2026-07-19"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€4,490"
+price: "€4,490; $4,995 US, Stereophile, 2021"
+priceUsd: 4995
 type: "Integrated Amplifier"
-pros: ["Dynamic, with strong bass", "Separate windings protect each channel"]
-cons: ["Volume moves slowly", "Few extras in the box"]
+pros: ["Dynamic, with strong bass", "Balance control, mono switch and tape loop", "Through-hole circuits that can be repaired"]
+cons: ["Clips below its 50 W claim into 8 ohms", "Volume moves slowly by remote", "DAC, phono stage and headphones all cost extra"]
 pull: "It is the more dynamic of the two and the more generous in the bass, and its low notes arrive with greater impact."
-sources: [{"label": "moonriveraudio.com", "url": "https://moonriveraudio.com/"}, {"label": "Hi-Fi News: moonriver audio model 404 reference integrated amplifier page 2", "url": "https://www.hifinews.com/content/moonriver-audio-model-404-reference-integrated-amplifier-page-2?qt-related_posts=0#qt-related_posts"}, {"label": "High Fidelity (Poland): moonriver audio model 404 reference wzmacniacz zintegrowany", "url": "https://highfidelity.pl/news/moonriver-audio-model-404-reference-wzmacniacz-zintegrowany/"}, {"label": "the-ear.net: moonriver 404 reference more is more", "url": "https://the-ear.net/review-hardware/moonriver-404-reference-more-is-more/"}, {"label": "Audiogon: moonriver audio model 404 reference stereo integrated amplifier remote 44703", "url": "https://www.audiogon.com/listings/lisb099b-moonriver-audio-model-404-reference-stereo-integrated-amplifier-remote-44703-solid-state"}, {"label": "blog.son-video.com: moonriver model 404 reference a benchmark integrated amplifier", "url": "https://blog.son-video.com/en/2022/03/moonriver-model-404-reference-a-benchmark-integrated-amplifier/#moonriver-model-404-reference-compared-to"}, {"label": "avcomfort.ru", "url": "https://avcomfort.ru/good137670.html"}]
-image: {"src": "../../assets/photos/fade-moonriver-audio-model-404-reference-1.webp", "alt": "Rear panel: RCA line inputs, phono ground, loudspeaker binding posts, IEC mains inlet and a USB port. Optional modules take over inputs 1 and 4.", "fit": "cover", "tone": "graphite", "credit": "the-ear.net"}
-thumb: {"src": "../../assets/photos/fade-moonriver-audio-model-404-reference-1.webp", "alt": "Rear panel: RCA line inputs, phono ground, loudspeaker binding posts, IEC mains inlet and a USB port. Optional modules take over inputs 1 and 4.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: Moonriver 404 Reference review (2021)", "url": "https://stereophile.com/content/moonriver-404-reference-integrated-amplifier"}, {"label": "Stereophile: Moonriver 404 Reference measurements", "url": "https://stereophile.com/content/moonriver-404-reference-integrated-amplifier-measurements"}, {"label": "Hi-Fi News: Model 404 Reference review", "url": "https://www.hifinews.com/content/moonriver-audio-model-404-reference-integrated-amplifier"}, {"label": "Hi-Fi News: Model 404 Reference lab report", "url": "https://www.hifinews.com/content/moonriver-audio-model-404-reference-integrated-amplifier-lab-report"}, {"label": "Moonriver Audio", "url": "https://moonriveraudio.com/"}, {"label": "High Fidelity (Poland): Model 404 Reference", "url": "https://highfidelity.pl/news/moonriver-audio-model-404-reference-wzmacniacz-zintegrowany/"}, {"label": "The Ear: Moonriver 404 Reference", "url": "https://the-ear.net/review-hardware/moonriver-404-reference-more-is-more/"}, {"label": "Son-Vidéo (France): a benchmark integrated", "url": "https://blog.son-video.com/en/2022/03/moonriver-model-404-reference-a-benchmark-integrated-amplifier/#moonriver-model-404-reference-compared-to"}, {"label": "Audiogon: Model 404 Reference listing", "url": "https://www.audiogon.com/listings/lisb099b-moonriver-audio-model-404-reference-stereo-integrated-amplifier-remote-44703-solid-state"}]
+image: {"src": "../../assets/photos/fade-moonriver-audio-model-404-reference-close.webp", "alt": "The black brushed front of the Model 404 Reference in low light, with gold lettering, a large knob and the small output lamp", "fit": "cover", "tone": "graphite", "credit": "Moonriver Audio"}
+thumb: {"src": "../../assets/photos/fade-moonriver-audio-model-404-reference-close.webp", "alt": "The black brushed front of the Model 404 Reference in low light, with gold lettering, a large knob and the small output lamp", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -43,6 +44,10 @@ The options need more thought. The phono board handles moving-magnet and moving-
 
 There is a cost in sockets, too. The amplifier has five line-level RCA inputs, but the modules occupy inputs 1 and 4. Fill both positions and three remain for everything else.
 
+![Rear panel: RCA inputs, phono earth, loudspeaker binding posts, mains inlet and a USB port](../../assets/photos/cut-moonriver-audio-model-404-reference-rear.webp)
+
+*The back panel, with inputs 1 and 4 given over to the optional boards. Photo: the-ear.net.*
+
 What Moonriver does include has largely vanished from modern amplifiers. There is a balance control. There is a mono/stereo switch, handy for mono pressings and for working out whether a lopsided image belongs to the room or to the recording. A tape monitor comes with a proper tape loop, and the back panel adds two preamplifier outputs and a record output. Balance, mono and tape all have direct controls, with no menu in between.
 
 Relays handle the signal switching. A soft-start circuit built around a 30 A relay spares the power switch and keeps turn-on thumps out of the loudspeakers. At idle the amplifier draws 22 W, modest enough that nobody need feel guilty about leaving it on through dinner.
@@ -55,9 +60,9 @@ All this follows from the designer's brief: the warmth and natural tone associat
 
 The bottom plate comes away for service, and what it exposes is refreshingly legible. The analogue circuits are through-hole throughout, with no surface-mount parts. A technician can see each component, reach it with an ordinary iron and replace it. The preamplifier is fully discrete, built from bipolar transistors, and has 21,000 µF of supply capacitance to itself.
 
-After that, the output stage comes as a surprise. It consists of two National Semiconductor LM3886 integrated power modules, one per channel, bolted to a large U-shaped heatsink. Each is rated at 68 W. They are catalogue parts. A great deal of handwork leads up to two devices that someone else designed.
+After that, the output stage comes as a surprise. It consists of two LM3886 integrated power modules, one per channel, bolted to a large U-shaped heatsink. *Hi-Fi News* gives its rating as 38 W into 8 Ω, or 50 W on the higher supply voltage used here. They are catalogue parts. A great deal of handwork leads up to two devices that someone else designed.
 
-![Lid off: the large toroidal transformer, rows of blue capacitors, the aluminium heatsink and the preamplifier section on its green board.](../../assets/photos/fade-moonriver-audio-model-404-reference-2.webp)
+![Lid off: the large toroidal transformer, rows of blue capacitors, the aluminium heatsink and the preamplifier section on its green board.](../../assets/photos/fade-moonriver-audio-model-404-reference-inside.webp)
 
 *Lid off: the large toroidal transformer, rows of blue capacitors, the aluminium heatsink and the preamplifier section on its green board. Photo: the-ear.net.*
 
@@ -81,7 +86,7 @@ Translate that into listening and Moonriver's aims for the upgrade make sense: m
 
 There is a limit, and it is worth being blunt about it. Capacitance does not raise the voltage rails. A bigger reservoir helps an amplifier hold its ground, but it does not turn it into a bigger amplifier.
 
-Hence the importance of the power figures. The maker claims 50 W per channel into 8 Ω and 70 W into 4 Ω. One Greek review measured approximately 40 W and 60 W. At 8 Ω that is a fifth below the claim, or about 1 dB: a small step to the ear, a larger one on a specification sheet. Buyers with hungry loudspeakers should do their sums with the lower number.
+Hence the importance of the power figures. The maker claims 50 W per channel into 8 Ω and 70 W into 4 Ω. *Stereophile*'s bench found clipping at 39.5 W and 60 W with both channels driven; *Hi-Fi News* measured nearer 46 W and 72 W. At worst that is a fifth below the claim at 8 Ω, or about 1 dB: a small step to the ear, a larger one on a specification sheet. Buyers with hungry loudspeakers should do their sums with the lower number. *Stereophile* also recorded a strong ultrasonic noise at the preamplifier outputs, a possible cause of the buzz its reviewer heard when he used them, so anyone planning to add a power amplifier should try that connection first. Its first sample arrived with the heavy transformer's supports broken in transit, and the importer promised a stronger mounting.
 
 ## Forty Watts, Well Spent
 
@@ -99,9 +104,9 @@ None of this repeals arithmetic. It suggests that with a fair spread of loudspea
 
 The sources used with it have been just as varied. One vinyl system put a Linn Sondek LP12 through an external Gold Note PH10 phono stage with its matching PSU. Digital partners have run from the Bluesound Node and Auralic Aries Mini to the Naim ND555, by way of Yamaha's CD-S3000 and the Marantz SACD 30N. That is a wide spread of ambition for one integrated amplifier to serve. It is also a reminder that leaving the module bays empty means finding shelves for other boxes.
 
-![The black brushed front panel with its gold lettering and large knob. Despite the small jack in view, the amplifier has no headphone output.](../../assets/photos/fade-moonriver-audio-model-404-reference-3.webp)
+![The whole black front panel: four large knobs, gold lettering and dark wood at the ends](../../assets/photos/cut-moonriver-audio-model-404-reference-front.webp)
 
-*The black brushed front panel with its gold lettering and large knob. Despite the small jack in view, the amplifier has no headphone output. Photo: Moonriver Audio.*
+*Source, tape monitor, balance and volume, each with its own knob. The small light in the middle marks the output; there is no headphone socket. Photo: Stereophile.*
 
 ## What the Rivals Do Better
 

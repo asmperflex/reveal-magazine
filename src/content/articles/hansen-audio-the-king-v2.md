@@ -10,25 +10,25 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Hansen Audio The King V2"
 dek: "A Canadian flagship in a composite enclosure, and the case for keeping a box and quieting it."
-summary: "Four hundred and twenty pounds, says one listing. Four hundred and eighty, says another."
+summary: "Four hundred and twenty pounds, says one listing. Four hundred and eighty, says another. The Hansen King V2 cost $89,000 a pair in 2009 and spends most of that trying to make its own cabinet disappear."
 date: "2026-07-20"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$89,000–90,000 / pair"
+price: "$89,000 / pair, US, Stereophile, January 2009"
 priceUsd: 89000
 type: "Floorstanding Speaker"
-pros: ["Inert composite cabinet", "No recurring complaint from owners about sound"]
-cons: ["Very heavy fall in used value", "Original price hard to justify for one listener"]
+pros: ["Inert composite cabinet", "Natural tone and deep lows, by several accounts", "Easy enough for a strong valve amplifier"]
+cons: ["Very heavy, and freighted in crates", "The very lowest octave stops short of the claim", "Steep fall in used value"]
 pull: "Hansen kept the box and tried to talk it into silence."
-sources: [{"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/228?page=7"}, {"label": "Audiogon: hansen audio king v2 hansen audio the king v2 full range", "url": "https://www.audiogon.com/listings/lis8fji4-hansen-audio-king-v2-hansen-audio-the-king-v2-full-range"}, {"label": "Audiogon: hansen king v2 tad m1 yg studio reference", "url": "https://forum.audiogon.com/discussions/hansen-king-v2-tad-m1-yg-studio-reference/post?postid=170722#170722"}, {"label": "AudioKarma: another jr gets xrt1ks", "url": "https://audiokarma.org/forums/threads/another-jr-gets-xrt1ks.150932/page-2#post-1675866"}, {"label": "Audiogon: hansen audio king v2 silver in excellent cond full range", "url": "https://www.audiogon.com/listings/lis9ibf4-hansen-audio-king-v2-silver-in-excellent-cond-full-range"}, {"label": "bbs.whaudio.com: thread 29094 1 1", "url": "http://bbs.whaudio.com/thread-29094-1-1.html"}, {"label": "enjoyaudio.kr", "url": "https://enjoyaudio.kr/rhs/1291669"}]
-image: {"src": "../../assets/photos/fade-hansen-audio-the-king-v2-1.webp", "alt": "From the wider Hansen Audio range, not the King V2.", "fit": "cover", "tone": "graphite", "credit": "tmraudio.com"}
-thumb: {"src": "../../assets/photos/fade-hansen-audio-the-king-v2-1.webp", "alt": "From the wider Hansen Audio range, not the King V2.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Stereophile: the King V2 at CES (January 2009)", "url": "https://www.stereophile.com/content/its-good-be-king"}, {"label": "The Absolute Sound: The King, Version 2", "url": "https://www.theabsolutesound.com/articles/the-hansen-audio-king-loudspeaker-system-version-2/"}, {"label": "Enjoy the Music: the first King (January 2006)", "url": "https://enjoythemusic.com/superioraudio/equipment/0106/hansen_audio_the_king.htm"}, {"label": "Stereophile: Hansen's The King E (2011)", "url": "https://www.stereophile.com/content/hansens-king-e"}, {"label": "Audiogon: King V2, TAD M1 and YG Studio Reference", "url": "https://forum.audiogon.com/discussions/hansen-king-v2-tad-m1-yg-studio-reference"}, {"label": "Audiogon: listing of a silver pair", "url": "https://www.audiogon.com/listings/lis9ibf4-hansen-audio-king-v2-silver-in-excellent-cond-full-range"}, {"label": "Audiogon: an earlier King V2 listing", "url": "https://www.audiogon.com/listings/lis8fji4-hansen-audio-king-v2-hansen-audio-the-king-v2-full-range"}, {"label": "AudioKarma: Hansen and McIntosh at Lyric", "url": "https://audiokarma.org/forums/threads/another-jr-gets-xrt1ks.150932/page-2#post-1675866"}, {"label": "Enjoy Audio (Korea): a Hansen system", "url": "https://enjoyaudio.kr/rhs/1291669"}]
+image: {"src": "../../assets/photos/fade-hansen-audio-the-king-v2-ces.webp", "alt": "A pair of tall black Hansen King V2 loudspeakers at a show: two midranges around a tweeter above, two woofers below, with valve amplifiers on the floor between them", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/fade-hansen-audio-the-king-v2-ces.webp", "alt": "A pair of tall black Hansen King V2 loudspeakers at a show: two midranges around a tweeter above, two woofers below, with valve amplifiers on the floor between them", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
 Four hundred and twenty pounds, says one listing. Four hundred and eighty, says another. Both figures describe Hansen Audio's King V2 in its crate, and the 60 pounds between them, about 27 kilograms, may be down to different timber, different estimates or one seller's faith in a bathroom scale. Neither tells you what the loudspeaker weighs once the packing is off. They do tell you that nobody will be tucking it under an arm.
 
-It is an odd way to meet a loudspeaker whose whole purpose is to have its cabinet ignored. The King V2 stands 63 inches tall, 19 wide and 20.5 deep, or roughly 160 centimetres by 48 by 52. It was launched around 2008 at the top of the Canadian maker's range, at some $89,000 to $90,000 a pair, and its enclosure is described as acoustically inert. So here is a very large object that asks to be judged by how little it says.
+It is an odd way to meet a loudspeaker whose whole purpose is to have its cabinet ignored. The King V2 stands 63 inches tall, 19 wide and 20.5 deep, or roughly 160 centimetres by 48 by 52. It stood at the top of the Canadian maker's range. The first King was $55,000 a pair in 2006, *The Absolute Sound* gave about $60,000 for the second version, and by the Las Vegas show of January 2009 the V2 was $89,000. Its enclosure is described as acoustically inert. So here is a very large object that asks to be judged by how little it says.
 
 ## Silencing the Furniture
 
@@ -64,7 +64,9 @@ Both aims have a practical consequence for the owner. A five-driver speaker over
 
 The manufacturer gives the response as 18 Hz to 23,000 Hz, within 2 dB either way. The lower figure is the ambitious one. The bottom note of a piano is 27.5 Hz, and the lowest string of a standard double bass is a little over 41. At 18 Hz we are among the largest pipes of a large organ, where pitch gives way to something closer to a change in the weather.
 
-A wave at that frequency is about 19 metres long. Few living rooms can hold one comfortably, and none will leave it alone. The room will reinforce some low notes and swallow others, and a speaker with real output down there gives it more material to work with. Placement therefore deserves more patience with the King V2 than with a speaker that retires politely at 40 Hz. A few inches forwards or back may decide whether a bass line walks or wades.
+*The Absolute Sound* put the claim to the test with an organ record. Its founder heard the speaker as flat down to 32 Hz, with a great deal of air moved and plenty of articulation, but the 16 Hz pedal at the end of a Rheinberger piece did not arrive. He admitted placing the pair in a room the designer had advised against.
+
+A wave at 18 Hz is about 19 metres long. Few living rooms can hold one comfortably, and none will leave it alone. The room will reinforce some low notes and swallow others, and a speaker with real output down there gives it more material to work with. Placement therefore deserves more patience with the King V2 than with a speaker that retires politely at 40 Hz. A few inches forwards or back may decide whether a bass line walks or wades.
 
 Connections are by high-current pole terminals, designed to lower the resistance at the junction with the cable. They are among the few items here unlikely to start an argument.
 
@@ -92,6 +94,6 @@ Owner discussions show no recurring complaint about the sound. That is encouragi
 
 Money is where the grumbling starts. One forum participant found the original price difficult to justify personally, which seems a moderate way of putting it. Later, a second owner listed a pair in high-gloss silver at $15,000, about a sixth of what the speaker had cost new. An asking price is not a sale, and one listing is not a market. Even so, it changes the question. At $90,000 the buyer was backing a theory about cabinets. At something near $15,000 he is buying a very large pair of loudspeakers, and may treat the theory as a bonus.
 
-He should budget for the journey as well. One seller stipulated freight, with each speaker in its own crate. A narrow stair, a fourth-floor flat or a lift with a modest plate on the wall will settle the matter before any amplifier is consulted. He should also ask the seller for the net weight and, if any exist, for plots of impedance and off-axis response, since the figures in general circulation cover none of these. The first concerns his floor, the second his amplifier and the third his walls.
+He should budget for the journey as well. One seller stipulated freight, with each speaker in its own crate. A narrow stair, a fourth-floor flat or a lift with a modest plate on the wall will settle the matter before any amplifier is consulted. Stereophile gave 420 pounds for the later King E, which shares the height, but he should ask the seller for the net weight of this one and, if any exist, for plots of impedance and off-axis response, since the figures in general circulation cover none of these. The first concerns his floor, the second his amplifier and the third his walls.
 
 Then he should go and listen, with a recording of a voice he knows well and one of a large organ he does not mind hearing twice. The organ will show what the woofers can do. The voice is the sterner examination, for it will show whether four hundred-odd pounds of crated Canadian argument can keep quiet while somebody else is speaking.

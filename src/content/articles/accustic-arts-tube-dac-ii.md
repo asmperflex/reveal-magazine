@@ -14,14 +14,14 @@ summary: "The Accustic Arts Tube DAC II has a 12AX7 in its analogue stage. It ha
 date: "2026-07-15"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€6,390"
+price: "€6,390 / Germany; £6,150 UK, Hi-Fi News"
 type: "Reference DAC"
 pros: ["Wide, open soundstage", "Solid build with brass details"]
 cons: ["Some edge lost in the upper partials", "Benefits of the valves are debated"]
 pull: "With German Physiks PQS-302 floorstanders, one reviewer noted a wide, open soundstage."
-sources: [{"label": "accusticarts.de: tube dac ii details de", "url": "http://www.accusticarts.de/pdf/zeichnungen/tube-dac-ii-details-de.pdf"}, {"label": "accusticarts.de: Drive II DAC II", "url": "https://www.accusticarts.de/wp-content/uploads/Drive-II-DAC-II.pdf"}, {"label": "accusticarts.de", "url": "http://www.accusticarts.de/pdf/testberichte/2008-01-hifirecords.pdf"}, {"label": "Hi-Fi News: accustic arts drive iitube dac ii 67506150", "url": "https://www.hifinews.com/content/accustic-arts-drive-iitube-dac-ii-%C2%A36750%C2%A36150?qt-related_posts=2#qt-related_posts"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-1557&lang="}, {"label": "6moons", "url": "https://6moons.com/audioreviews2/accusticarts3/2.html"}, {"label": "Audiogon: dodson 218 vs accustic arts tube dac ii", "url": "https://forum.audiogon.com/discussions/dodson-218-vs-accustic-arts-tube-dac-ii?highlight=accustic%2Barts"}, {"label": "Hifisentralen (Norway): accustic arts reference series", "url": "https://www.hifisentralen.no/forumet/threads/accustic-arts-reference-series.12993/#post-276735"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/870-digital-sources-from-1992-to-2025-ranked-by-thd.47789/#post-1712071"}, {"label": "What's Best Forum: gryphon audio kalliope dac", "url": "https://www.whatsbestforum.com/threads/gryphon-audio-kalliope-dac.10542/page-2"}, {"label": "techradar.com: accustic arts tube dac ii 239180", "url": "https://www.techradar.com/reviews/audio-visual/hi-fi-and-audio/audio-systems/accustic-arts-tube-dac-ii-239180/review"}, {"label": "SoundStage!: 57 accustic arts reference tube dac ii se digital to analog converter and", "url": "https://www.ultra.soundstagenetwork.com/index.php/equipment-menu/57-accustic-arts-reference-tube-dac-ii-se-digital-to-analog-converter-and-reference-drive-ii-cd-transport"}]
-image: {"src": "../../assets/photos/fade-accustic-arts-tube-dac-ii-1.webp", "alt": "Silver fascia, two chrome-capped knobs and a perforated lid carrying the logo: the outside of the argument.", "fit": "cover", "tone": "graphite", "credit": "Accustic Arts"}
-thumb: {"src": "../../assets/photos/fade-accustic-arts-tube-dac-ii-1.webp", "alt": "Silver fascia, two chrome-capped knobs and a perforated lid carrying the logo: the outside of the argument.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Hi-Fi News: Drive II and Tube DAC II", "url": "https://www.hifinews.com/content/accustic-arts-drive-iitube-dac-ii-%C2%A36750%C2%A36150?qt-related_posts=2#qt-related_posts"}, {"label": "TechRadar: Tube DAC II review", "url": "https://www.techradar.com/reviews/audio-visual/hi-fi-and-audio/audio-systems/accustic-arts-tube-dac-ii-239180/review"}, {"label": "HiFi Records (Germany): Tube DAC II test (January 2008, PDF)", "url": "http://www.accusticarts.de/pdf/testberichte/2008-01-hifirecords.pdf"}, {"label": "High Fidelity (Poland): Accustic Arts review", "url": "https://highfidelity.pl/@main-1557&lang="}, {"label": "6moons: Accustic Arts review", "url": "https://6moons.com/audioreviews2/accusticarts3/2.html"}, {"label": "SoundStage! Ultra: Tube DAC II SE and Drive II", "url": "https://www.ultra.soundstagenetwork.com/index.php/equipment-menu/57-accustic-arts-reference-tube-dac-ii-se-digital-to-analog-converter-and-reference-drive-ii-cd-transport"}, {"label": "Accustic Arts: Tube DAC II details (PDF, German)", "url": "http://www.accusticarts.de/pdf/zeichnungen/tube-dac-ii-details-de.pdf"}, {"label": "Accustic Arts: Drive II and DAC II (PDF)", "url": "https://www.accusticarts.de/wp-content/uploads/Drive-II-DAC-II.pdf"}, {"label": "Audiogon: Dodson 218 against the Tube DAC II", "url": "https://forum.audiogon.com/discussions/dodson-218-vs-accustic-arts-tube-dac-ii"}, {"label": "Hifisentralen (Norway): Accustic Arts Reference series", "url": "https://www.hifisentralen.no/forumet/threads/accustic-arts-reference-series.12993/"}, {"label": "Audio Science Review: digital sources ranked by distortion", "url": "https://www.audiosciencereview.com/forum/index.php?threads/870-digital-sources-from-1992-to-2025-ranked-by-thd.47789/"}, {"label": "What's Best Forum: Gryphon Kalliope and its rivals", "url": "https://www.whatsbestforum.com/threads/gryphon-audio-kalliope-dac.10542/page-2"}]
+image: {"src": "../../assets/photos/fade-accustic-arts-tube-dac-ii-original.webp", "alt": "The original Accustic Arts Tube DAC II in silver, with the word TUBE and the maker's ring cut into the lid and two chrome knobs", "fit": "cover", "tone": "graphite", "credit": "techradar.com"}
+thumb: {"src": "../../assets/photos/fade-accustic-arts-tube-dac-ii-original.webp", "alt": "The original Accustic Arts Tube DAC II in silver, with the word TUBE and the maker's ring cut into the lid and two chrome knobs", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -63,7 +63,7 @@ The case follows the same habit. Its side panels and front plate are aluminium, 
 
 The original measures 100 × 482 × 375 mm, height, width and depth. The MK3 keeps those dimensions and weighs 12 kg. The tubes are selected and long-term tested, and can be replaced without adjustment.
 
-![Black version with large chrome knobs and positions marked IN 1 to IN 5. The original has three digital inputs, so buyers should confirm which variant is in front of them.](../../assets/photos/fade-accustic-arts-tube-dac-ii-2.webp)
+![A black Accustic Arts Tube DAC II with chrome knobs and an input selector marked IN 1 to IN 5](../../assets/photos/cut-accustic-arts-tube-dac-ii-black.webp)
 
 *Black version with large chrome knobs and positions marked IN 1 to IN 5. The original has three digital inputs, so buyers should confirm which variant is in front of them. Photo: usatubeaudio.com.*
 
@@ -91,9 +91,9 @@ Poor recordings receive no assistance. A review of the MK2 found that their flaw
 
 ## The 48 kHz Ceiling
 
-![Silver chassis with laser-cut logo, blue indicator and two tube windows. The valves have a view out; their contribution is harder to see.](../../assets/photos/fade-accustic-arts-tube-dac-ii-3.webp)
+![A silver Tube DAC II of a later version, with USB on its input selector and a volume knob at the right](../../assets/photos/fade-accustic-arts-tube-dac-ii-silver.webp)
 
-*Silver chassis with laser-cut logo, blue indicator and two tube windows. The valves have a view out; their contribution is harder to see. Photo: techradar.com.*
+*A later silver version, with USB on the selector and a volume control. The model reviewed first has neither. Photo: Accustic Arts.*
 
 The original Tube DAC II stops at 48 kHz. It has no USB input. Its three digital inputs are XLR, BNC and RCA, and it also provides digital outputs, but it does not handle SACD or DVD-A material. In practice it is a converter for Redbook CD and for other PCM sources that stay within its limits.
 
