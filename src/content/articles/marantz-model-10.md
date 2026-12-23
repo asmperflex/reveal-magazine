@@ -9,26 +9,26 @@ next: "price"
 tier: "high"
 category: "amplification"
 product: "Marantz Model 10"
-dek: "Yet Marantz says it wanted to preserve its house sound of warmth and spaciousness alongside the resolution."
+dek: "It makes less power into 8 ohms than the amplifier it replaces, and holds steadier into everything else. Marantz asks $15,000 for the exchange."
 summary: "Into 4 ohms, the Marantz Model 10 delivers 670W. The PM-10 it replaces managed 610W."
 date: "2026-11-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$15,000 / £13,000 / €14,500"
+price: "$15,000 / £13,000 UK, €14,500 Europe"
 priceUsd: 15000
 type: "Integrated Amplifier"
-pros: ["Preferred by one listener for detail, imaging and soundstage", "2 dB less noise than the PM-10"]
-cons: ["Less power into 8 ohms than the PM-10 measured", "A Luxman was heard as lusher in tonality"]
+pros: ["Output almost doubles from 8 to 4 ohms, with 27.3A in reserve", "Response stays within 0.1 dB into loads from 8 ohms to 1", "Preferred to a Luxman 590AXII by one listener for detail and stage"]
+cons: ["No DAC, streaming or room correction", "Less power into 8 ohms than the PM-10 measured", "Called too polite by one reviewer"]
 pull: "The mains filter has its own plated cover, and another copper plate fences off the control and headphone circuits."
-sources: [{"label": "marantz.com", "url": "https://www.marantz.com/fr-ca/product/amplifiers/model-10/300991.html?dwvar_300991_color=Gold"}, {"label": "manuals.marantz.com", "url": "https://manuals.marantz.com/MODEL10/JP/JA/download.php?filename=/MODEL10/JP/JA/pdf/MODEL10_JP_JA.pdf"}, {"label": "marantz.com", "url": "https://www.marantz.com/en/product/amplifiers/model-10/MODEL10.html?yoReviewsPage=4"}, {"label": "Secrets of Home Theater and High Fidelity: marantz model 10 reference integrated amplifier review", "url": "https://hometheaterhifi.com/reviews/marantz-model-10-reference-integrated-amplifier-review/"}, {"label": "Hi-Fi News: marantz model 10 lab report", "url": "https://hifinews.com/content/marantz-model-10-lab-report"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/articles/page/6/?products=3235"}, {"label": "Audiogon: marantz model 10 tube amp tuner and marantz 7 tube preamp", "url": "https://forum.audiogon.com/discussions/marantz-model-10-tube-amp-tuner-and-marantz-7-tube-preamp"}, {"label": "AudioKarma: marantz 10 vs 10b", "url": "https://audiokarma.org/forums/threads/marantz-10-vs-10b.958628/"}, {"label": "Steve Hoffman Music Forums: marantz model 10 amplifier", "url": "https://forums.stevehoffman.tv/threads/marantz-model-10-amplifier.1220226/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/marantz-model-10-integrated-amplifier.56633/page-3"}, {"label": "theaudiotailor.com.au: marantz model 10 reference integrated amplifier available for pre order", "url": "https://www.theaudiotailor.com.au/products/marantz-model-10-reference-integrated-amplifier-available-for-pre-order?pr_prod_strat=e5_desc&pr_rec_id=15df57a19&pr_rec_pid=7755159863411&pr_ref_pid=7302100058227&pr_seq=uniform"}, {"label": "bowerswilkins.com", "url": "https://www.bowerswilkins.com/en-ca/product/amplifiers/model-10/300991.html?dwvar_300991_color=Black"}]
-image: {"src": "../../assets/photos/fade-marantz-model-10-10.webp", "alt": "The Model 10 in champagne gold: two large knobs flank a round display reading -50 dB, between textured side cheeks.", "fit": "cover", "tone": "graphite", "credit": "Marantz"}
-thumb: {"src": "../../assets/photos/fade-marantz-model-10-10.webp", "alt": "The Model 10 in champagne gold: two large knobs flank a round display reading -50 dB, between textured side cheeks.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Marantz: Model 10 product page", "url": "https://www.marantz.com/fr-ca/product/amplifiers/model-10/300991.html?dwvar_300991_color=Gold"}, {"label": "Marantz: Model 10 owner's manual (Japan)", "url": "https://manuals.marantz.com/MODEL10/JP/JA/download.php?filename=/MODEL10/JP/JA/pdf/MODEL10_JP_JA.pdf"}, {"label": "Marantz: Model 10 page with owner reviews", "url": "https://www.marantz.com/en/product/amplifiers/model-10/MODEL10.html?yoReviewsPage=4"}, {"label": "Secrets of Home Theater and High Fidelity: Model 10 review", "url": "https://hometheaterhifi.com/reviews/marantz-model-10-reference-integrated-amplifier-review/"}, {"label": "Hi-Fi News: Model 10 lab report", "url": "https://hifinews.com/content/marantz-model-10-lab-report"}, {"label": "Hi-Fi+: Marantz coverage", "url": "https://hifiplus.com/articles/page/6/?products=3235"}, {"label": "Steve Hoffman Music Forums: Marantz Model 10 amplifier", "url": "https://forums.stevehoffman.tv/threads/marantz-model-10-amplifier.1220226/"}, {"label": "Audio Science Review: Marantz Model 10 integrated amplifier", "url": "https://www.audiosciencereview.com/forum/index.php?threads/marantz-model-10-integrated-amplifier.56633/page-3"}, {"label": "The Audio Tailor: Model 10 listing", "url": "https://www.theaudiotailor.com.au/products/marantz-model-10-reference-integrated-amplifier-available-for-pre-order?pr_prod_strat=e5_desc&pr_rec_id=15df57a19&pr_rec_pid=7755159863411&pr_ref_pid=7302100058227&pr_seq=uniform"}, {"label": "Hi-Fi News: SACD 10 and Model 10 review", "url": "https://www.hifinews.com/content/marantz-sacd-10model-10"}]
+image: {"src": "../../assets/photos/cut-marantz-model-10-a.webp", "alt": "The Marantz Model 10 in champagne gold, two large knobs either side of a round display reading -50.0", "fit": "contain", "tone": "studio", "credit": "Marantz"}
+thumb: {"src": "../../assets/photos/cut-marantz-model-10-a.webp", "alt": "The Marantz Model 10 in champagne gold, two large knobs either side of a round display reading -50.0", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
 Into 4 ohms, the Marantz Model 10 delivers 670W. The PM-10 it replaces managed 610W.
 
-That is a thin margin: 60W, or about 0.4dB, which nobody should expect to hear as extra loudness. Into 8 ohms the comparison turns awkward, because there the older amplifier measured 625W and the new one 340W. The successor costs $15,000 (£13,000, or €14,500). It is entitled to some suspicion.
+That is a thin margin: 60W, or about 0.4dB, which nobody should expect to hear as extra loudness. Into 8 ohms the comparison turns awkward, because there the older amplifier measured 625W and the new one 340W. The successor costs $15,000 (£13,000, or €14,500), though *Hi-Fi News* listed it at £11,999 for its 2025 test. It is aimed at someone who wants one large analogue box with a phono stage and has a separate digital source to feed it. At that money it is entitled to some suspicion.
 
 ## The Figure That Went Backwards
 
@@ -41,6 +41,10 @@ Short bursts carry the pattern further: 335W into 8 ohms, 675W into 4 and 1,311W
 The more persuasive evidence has nothing to do with wattage. Output impedance measured between 0.009 and 0.014 ohms across the audio band. Frequency response stayed within +0.00dB and -0.08dB from 20Hz to 20kHz, into every load from 8 ohms down to 1.
 
 A loudspeaker's impedance is never constant. It may sag in the upper bass and climb through the treble, and an amplifier with a higher output impedance will let those swings tilt its tonal balance. This one gives them almost nothing to work on. Whatever character the Model 10 has, it is unlikely to come from a response that changes with the speaker cable's far end.
+
+![The black Marantz Model 10 with a copper-coloured ring around its round display](../../assets/photos/cut-marantz-model-10-b.webp)
+
+*The same amplifier in black, with a copper-coloured ring framing the display. Photo: Marantz.*
 
 Above the audio band it rolls away, reaching -9.6dB at 100kHz. Marantz's own limits are 5Hz to 60kHz, +0dB/-3dB.
 
@@ -68,11 +72,19 @@ Now the metalwork, of which there is a great deal. The chassis is a triple-layer
 
 Inside are two floors. Downstairs live the Purifi boards and the two switching supplies, the parts most likely to generate high-frequency interference. Upstairs, on the far side of a copper shielding plate, are the circuits that would suffer from it.
 
+![Rear panel of the Marantz Model 10 with RCA and XLR sockets above eight red and white speaker terminals](../../assets/photos/cut-marantz-model-10-c.webp)
+
+*Copper shows at the back too, above two pairs of speaker terminals per channel. Photo: Marantz.*
+
 An analogue input board converts unbalanced signals to balanced before they go any further. The analogue stages draw from their own shielded toroidal transformer, so the low-level circuits are spared a switching supply. The phono module is potted and boxed in copper-anodised aluminium. The mains filter has its own plated cover, and another copper plate fences off the control and headphone circuits.
 
 The logic is easiest to see at the phono input. Moving-coil sensitivity is specified at 400µV, and amplifying a signal that small in the same enclosure as several hundred watts of switching output calls for precautions. Loading can be set to 33, 100 or 390 ohms for moving coils, with a separate moving-magnet setting. Claimed signal-to-noise is 88dB for moving magnet and 76dB for moving coil.
 
 Sceptics ask whether all this copper does anything measurable, and they are right to press. Low noise and wide separation are what good shielding and layout ought to produce, but those results belong to the complete amplifier. They cannot be credited to the plating. Keeping noisy circuits away from quiet ones is ordinary good practice. Cladding so much of the structure in copper is a further step, and a buyer should regard it as partly a matter of taste.
+
+![Close view of the gold Marantz wordmark and round black display reading 37.0](../../assets/photos/fade-marantz-model-10-d.webp)
+
+*The porthole, reading 37.0 beside its radial scale. Photo: Marantz.*
 
 The porthole needs no such defence. It is a colour TFT display with a digital level meter, its shape a nod to the Model 9 valve amplifier of 1960. The interior is illuminated as well, and both can be dimmed. Some of the budget has plainly gone on being looked at.
 

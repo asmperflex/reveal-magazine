@@ -9,7 +9,7 @@ next: "index"
 tier: "high"
 category: "loudspeakers"
 product: "Hartley 215"
-dek: "Hartley designed a loudspeaker around a distinction that is easy to state and remarkably hard to build."
+dek: "A ten-inch British driver from a designer who wanted the loudspeaker to have no voice of its own. Owners liked its voice."
 summary: "Forbid a cone to resonate. Where does the resonance go?"
 date: "2026-11-03"
 updated: "2026-12-23"
@@ -17,18 +17,18 @@ readMinutes: 9
 price: "$48 / US, 1952"
 priceUsd: 48
 type: "Full-Range Loudspeaker Driver"
-pros: ["One cone, so every note comes from one source", "Paper shaped and divided to control breakup"]
-cons: ["A single radiator faces contradictory demands", "The mechanical crossover cannot be adjusted"]
+pros: ["One cone, so every note comes from one source", "Paper shaped and divided to control breakup", "Fuller midrange than a Lowther PM2, for one owner"]
+cons: ["Treble called somewhat dark", "The mechanical crossover cannot be adjusted", "Works best in its own cabinet, which is hard to find"]
 pull: "Few products state their criterion for failure so plainly: if you can hear the loudspeaker's own note, it has not met the brief."
-sources: [{"label": "AudioKarma: the curious case of my new boffle speakers", "url": "https://audiokarma.org/forums/threads/the-curious-case-of-my-new-boffle-speakers.671646/#post-8959982"}, {"label": "facebook.com", "url": "https://www.facebook.com/groups/wcpopreps/posts/3931380827156534/"}, {"label": "AudioKarma: hartley horton a speakers", "url": "https://audiokarma.org/forums/threads/hartley-horton-a-speakers.262201/#post-3187289"}, {"label": "AudioKarma: info desired on big beautiful custom university hartley speakers", "url": "https://audiokarma.org/forums/threads/info-desired-on-big-beautiful-custom-university-hartley-speakers.821221/#post-11578775"}, {"label": "shodhganga.inflibnet.ac.in: 10 chapter ii", "url": "https://shodhganga.inflibnet.ac.in/bitstream/10603/106847/10/10_chapter-ii.pdf"}, {"label": "World Radio History: magazine archive: Audiocraft 1956 06 OCR Page 0007", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Archive-Audiocraft-IDX/IDX/Audiocraft-1956-06-OCR-Page-0007.pdf"}]
-image: {"src": "../../assets/photos/fade-hartley-215-1.webp", "alt": "From the wider Hartley range, not the 215 itself.", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-hartley-215-1.webp", "alt": "From the wider Hartley range, not the 215 itself.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: my new Boffle speakers", "url": "https://audiokarma.org/forums/threads/the-curious-case-of-my-new-boffle-speakers.671646/#post-8959982"}, {"label": "AudioKarma: Hartley-Horton A speakers", "url": "https://audiokarma.org/forums/threads/hartley-horton-a-speakers.262201/#post-3187289"}, {"label": "AudioKarma: custom University and Hartley speakers", "url": "https://audiokarma.org/forums/threads/info-desired-on-big-beautiful-custom-university-hartley-speakers.821221/#post-11578775"}, {"label": "Shodhganga (India): a thesis chapter on loudspeaker history", "url": "https://shodhganga.inflibnet.ac.in/bitstream/10603/106847/10/10_chapter-ii.pdf"}, {"label": "World Radio History: Audiocraft, June 1956", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Archive-Audiocraft-IDX/IDX/Audiocraft-1956-06-OCR-Page-0007.pdf"}, {"label": "Stereophile: Listening #37, the Hartley company", "url": "https://www.stereophile.com/content/listening-37"}, {"label": "Stereophile: Listening #37, a modern Hartley driver", "url": "https://www.stereophile.com/content/listening-37-page-2"}]
+image: {"src": "../../assets/photos/fade-hartley-215-1.webp", "alt": "Close view of a later Hartley full-range driver, a pale cone with a smaller cone at its centre", "fit": "cover", "tone": "graphite", "credit": "Stereophile"}
+thumb: {"src": "../../assets/photos/fade-hartley-215-1.webp", "alt": "Close view of a later Hartley full-range driver, a pale cone with a smaller cone at its centre", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
 Forbid a cone to resonate. Where does the resonance go? It cannot be dismissed by decree. It must be damped, divided, shifted or left for someone else to hear.
 
-In 1939, in Britain, H.A. Hartley designed a loudspeaker around a distinction that is easy to state and remarkably hard to build. A musical instrument introduces resonances deliberately, because resonance is how it manufactures its timbre and how a listener tells one voice from another. A loudspeaker, whose task is to pass those timbres on, has no business contributing one of its own. His answer, released to the market after 1946, was a ten-inch full-range driver called the 215.
+In 1939, in Britain, H.A. Hartley designed a loudspeaker around a distinction that is easy to state and remarkably hard to build. A musical instrument introduces resonances deliberately, because resonance is how it manufactures its timbre and how a listener tells one voice from another. A loudspeaker, whose task is to pass those timbres on, has no business contributing one of its own. His answer, released to the market after 1946, was a ten-inch full-range driver called the 215. It cost $48 in America in 1952, and it was meant for the listener ready to build or buy the right box for it.
 
 ## The Brief Hartley Wrote Himself
 
@@ -62,6 +62,10 @@ The cast basket serves a humbler version of the same principle. A frame that fle
 
 None of this is decorative. The paper is shaped and divided to control breakup, the edge treated to discourage reflection. A dome extends the top without a network, and a large magnet restrains what the suspension releases. Whether the sum is neutral is a separate question. A coherent intention does not certify a result.
 
+![A round Hartley driver with a pale cone, black surround ring and metal rim](../../assets/photos/cut-hartley-215-2.webp)
+
+*Another driver from the Hartley range, not the 215 itself. The hero picture shows a modern nine-inch Hartley. Photo: Aural HiFi.*
+
 ## The Eighteen-Inch Cube
 
 The driver is only half of the design. The other half is the Boffle, Hartley's patented enclosure, which was explicitly recommended for the 215 in preference to conventional bass-reflex cabinets. The companion True-Bass Boffle was an eighteen-inch cube, and Boffles were built for one, two and four drivers.
@@ -74,7 +78,7 @@ Electrically, the nominal voice-coil impedance is four ohms, and the unit is des
 
 The response figures require similar care, because they disagree. Radiomuseum lists the improved 215 at 30 Hz to 18,000 Hz, and notes that advertisements claimed 20,000 cycles. The original version has been reported at 40 Hz to 20,000 Hz, within 5 dB either way. These are not interchangeable. Only the last states a tolerance; it refers to the earlier unit, and it comes from an enthusiasts' forum. A window 10 dB from top to bottom also leaves ample room for a driver to have a recognisable tonal shape while remaining technically inside it.
 
-Price gives a sense of the ambition. The original cost $48 in 1952, plus $6 import duty. The improved model was $65 in 1955 and 1956. Its run ended in 1957, when it was succeeded by the Model 217, which had a polymer cone. The succession is suggestive. A maker committed to controlling what a cone does moved from paper to another material, though it would be unwise to read a confession into the change.
+Price gives a sense of the ambition. That $48 of 1952 carried a further $6 in import duty. The improved model was $65 in 1955 and 1956. Its run ended in 1957, when it was succeeded by the Model 217, which had a polymer cone. The succession is suggestive. A maker committed to controlling what a cone does moved from paper to another material, though it would be unwise to read a confession into the change. *Stereophile*'s history of the firm supplies a plainer reason: in 1956 Hartley, by then in New York, hired an engineer named Harold Luth, who developed a polymer of his own and moulded cones from it.
 
 ## What the Lowther Keeps
 

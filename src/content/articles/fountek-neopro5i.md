@@ -14,20 +14,21 @@ summary: "Photographers covet the fast telephoto lens before they understand it.
 date: "2026-11-08"
 updated: "2026-12-23"
 readMinutes: 9
-price: "about €200 / each"
+price: "£335 / each, UK, Falcon Acoustics"
+priceUsd: 425
 type: "Ribbon Tweeter"
-pros: ["Extremely light diaphragm", "Terminals accept wire without solder"]
-cons: ["High sensitivity is demanding on any partnering driver", "Ask for a matched pair: levels can differ"]
+pros: ["100 dB sensitivity suits low-powered valves", "Very low compression when played loud, owners measured"]
+cons: ["A peak near 10 kHz needs a notch or DSP", "Narrow vertical spread: sit still"]
 pull: "That is a demanding brief for any bass driver."
-sources: [{"label": "diyAudio: inside of fountek neopro5i", "url": "https://www.diyaudio.com/community/threads/inside-of-fountek-neopro5i.279627/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?pageNo=1&thread/147057-kennt-jemand-die-fountek-hocht%c3%b6ner/"}, {"label": "Hifisentralen (Norway): diverse effektive hytalerelement", "url": "https://www.hifisentralen.no/forumet/threads/diverse-effektive-h%C3%B8ytalerelement.1749/#post-38446"}, {"label": "Audiogon: review morrow audio 300b1 monoblocks tube amp", "url": "https://forum.audiogon.com/discussions/review-morrow-audio-300b1-monoblocks-tube-amp/by_member?username=jond"}, {"label": "ldsound.info: fountek neopro5i", "url": "https://ldsound.info/fountek-neopro5i/?_page=2#respond"}, {"label": "audioportal.club: fountek neopro5i", "url": "https://audioportal.club/diy/articles/obzory/fountek-neopro5i.html"}]
-image: {"src": "../../assets/photos/fade-fountek-neopro5i-1.webp", "alt": "A silver ribbon behind fine mesh, framed in black metal and ringed with screws: the NeoPro5i seen head-on", "fit": "cover", "tone": "graphite", "credit": "diyaudio.com"}
-thumb: {"src": "../../assets/photos/fade-fountek-neopro5i-1.webp", "alt": "A silver ribbon behind fine mesh, framed in black metal and ringed with screws: the NeoPro5i seen head-on", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "diyAudio: inside the Fountek NeoPro5i", "url": "https://www.diyaudio.com/community/threads/inside-of-fountek-neopro5i.279627/"}, {"label": "Analog Forum (Germany): Fountek tweeters", "url": "https://www.analog-forum.de/wbboard/index.php?pageNo=1&thread/147057-kennt-jemand-die-fountek-hocht%c3%b6ner/"}, {"label": "Hifisentralen (Norway): high-efficiency tweeters", "url": "https://www.hifisentralen.no/forumet/threads/diverse-effektive-h%C3%B8ytalerelement.1749/#post-38446"}, {"label": "Audiogon: Morrow Audio 300B1 monoblocks", "url": "https://forum.audiogon.com/discussions/review-morrow-audio-300b1-monoblocks-tube-amp/by_member?username=jond"}, {"label": "LDSound: Fountek NeoPro5i", "url": "https://ldsound.info/fountek-neopro5i/?_page=2#respond"}, {"label": "audioportal.club: Fountek NeoPro5i", "url": "https://audioportal.club/diy/articles/obzory/fountek-neopro5i.html"}, {"label": "Fountek: NeoPro5i data sheet, at Falcon Acoustics", "url": "https://falconacoustics.co.uk/downloads/Fountek/NeoPro5i%20datasheet.pdf"}, {"label": "Falcon Acoustics: NeoPro5i", "url": "https://falconacoustics.co.uk/fountek-neopro5i-ribbon-tweeter.html"}]
+image: {"src": "../../assets/photos/cut-fountek-neopro5i-1.webp", "alt": "A silver ribbon behind fine mesh, framed in black metal and ringed with screws: the NeoPro5i seen head-on", "fit": "contain", "tone": "studio", "credit": "diyaudio.com"}
+thumb: {"src": "../../assets/photos/cut-fountek-neopro5i-1.webp", "alt": "A silver ribbon behind fine mesh, framed in black metal and ringed with screws: the NeoPro5i seen head-on", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
 Photographers covet the fast telephoto lens before they understand it. It gathers an extravagant quantity of light through a great disc of glass, draws a distant face with rare delicacy, and works on in dim halls where other equipment has long since been packed away. It does all this across a field so narrow that a step to either side removes the subject from the frame. It also brings a handful of aberrations, a fringe of false colour here, a falling-off toward the corners there, which its owners correct afterwards as a matter of routine and without any thought of giving the lens back. The gift is large. So is the homework.
 
-Exchange aperture for sensitivity, narrow field for restricted dispersion and aberration for a peak at 10 kHz, and you have a fair portrait of the Fountek NeoPro5i, the true-ribbon high-frequency unit at the head of its maker's range. Its published sensitivity of 100 dB for 2.83 volts at one metre is a very wide aperture indeed. Its field of view is tight. Its faults are familiar enough among builders to be discussed by frequency, and largely correctable by anyone with the means and the patience.
+Exchange aperture for sensitivity, narrow field for restricted dispersion and aberration for a peak at 10 kHz, and you have a fair portrait of the Fountek NeoPro5i, the true-ribbon high-frequency unit at the head of its maker's range. Its published sensitivity of 100 dB for 2.83 volts at one metre is a very wide aperture indeed. Its field of view is tight. Its faults are familiar enough among builders to be discussed by frequency, and largely correctable by anyone with the means and the patience. At £335 each from one British supplier, it is a part for people who build their own loudspeakers.
 
 ## The Foil and the Field
 
@@ -41,11 +42,11 @@ A ribbon's own electrical impedance is tiny, so an internal step-down transforme
 
 The complete unit is 190 millimetres high, 115 wide and 104 deep, and weighs 2.84 kilograms. Those who plan cabinets should note one builder's caution that the catalogue dimensions appear to describe the exterior and not the chamber within. Two heavy screw terminals serve the back, and the internal binding posts accept wire without solder.
 
-![Front and rear together: the meshed slot on one unit; gold binding posts, finned heatsink and label on the other](../../assets/photos/fade-fountek-neopro5i-2.webp)
+![Two views of the NeoPro5i: the meshed slot of the ribbon on one unit; gold binding posts, finned top and maker's label on the other](../../assets/photos/fade-fountek-neopro5i-2.webp)
 
-*Front and rear together: the meshed slot on one unit; gold binding posts, finned heatsink and label on the other. Photo: ldsound.info.*
+*Front and rear: the ribbon's slot on one unit, the binding posts and maker's label on the other. Photo: ldsound.info.*
 
-For all this mass, the heart of the thing remains a strip of foil, and it is easily destroyed. One owner tore his while taking the driver apart, cut a replacement from kitchen aluminium, and reported measurements that matched the original. It is a charming footnote in the long history of kitchen-table repair, and a single case. The better lesson is to leave the screws alone.
+For all this mass, the heart of the thing remains a strip of foil, and it is easily destroyed. One owner tore the ribbon while taking the driver apart, cut a replacement from kitchen aluminium, and reported measurements that matched the original. It is a charming footnote in the long history of kitchen-table repair, and a single case. The better lesson is to leave the screws alone.
 
 <!-- cut -->
 
@@ -85,8 +86,8 @@ Comparison with Raal is inevitable. Zaph Audio's assessment, as one builder rela
 
 The Beyma TPL-150 is a harder rival. For professional sound reinforcement, one user preferred it on grounds of sound, higher sensitivity and probably greater durability. Another, comparing the two in the same system, thought the Fountek outclassed. A buyer whose loudspeakers must travel should take the point.
 
-Other comparisons tilt the opposite way. Against a Scan-Speak ring radiator, one owner found that the NeoPro5i spread the stage wider and put more air into it, and held that no dome detaches the music from the loudspeakers so completely. The tall foil's restricted vertical spread, which sends less energy toward floor and ceiling, is a reasonable place to look for part of the explanation. Against Magnepan's true ribbons, the hi-hat settled the matter for another owner: he heard the stick land with some weight behind it from the Fountek, and missed both the body and the blow from the Magnepan.
+Other comparisons tilt the opposite way. Against a Scan-Speak ring radiator, one owner found that the NeoPro5i spread the stage wider and put more air into it, and held that no dome detaches the music from the loudspeakers so completely. The tall foil's restricted vertical spread, which sends less energy toward floor and ceiling, is a reasonable place to look for part of the explanation. Against Magnepan's true ribbons, the hi-hat settled the matter for another owner, who heard the stick land with some weight behind it from the Fountek and missed both the body and the blow from the Magnepan.
 
-As to money, one buyer called it a costly driver, was pleased to obtain his at about €200 apiece, and put the usual price at €250 to €280 each. That is before capacitors, notch components or DSP, and before a woofer able to keep pace. The sum makes sense for a builder with a measuring microphone, a taste for two-way or line-array design and a fixed listening chair. Anyone who wants to wire in a tweeter and be done should buy something else.
+As to money, one buyer called it a costly driver, was pleased to obtain his at about €200 apiece, and put the usual price at €250 to €280 each. A British specialist, Falcon Acoustics, has listed it at £335 apiece, down from £402. All that is before capacitors, notch components or DSP, and before a woofer able to keep pace. The sum makes sense for a builder with a measuring microphone, a taste for two-way or line-array design and a fixed listening chair. Anyone who wants to wire in a tweeter and be done should buy something else.
 
 It is worth returning, finally, to that torn ribbon and its replacement from the kitchen drawer. If the repair measured as its owner says, then the part that gives this tweeter its name may be the least costly thing in it. What the money buys is the 1-tesla field, the transformer and nearly three kilograms of hardware arranged around a strip of foil, and what it cannot buy is the correction. Fountek supplies the light. The builder still has to develop the picture.

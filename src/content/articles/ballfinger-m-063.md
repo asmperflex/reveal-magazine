@@ -14,14 +14,15 @@ summary: "Machine one face of an aluminium plate and the blank may bow on the be
 date: "2026-11-08"
 updated: "2026-12-23"
 readMinutes: 10
-price: "about €27,000–28,000"
+price: "€27,000 / to €28,000, reported before the H6"
+priceUsd: 30000
 type: "Tape Recorder"
-pros: ["Milled both sides for lasting alignment", "New machine with a stiff, open frame"]
-cons: ["Very costly for a tape deck", "The name has been called awkward in English"]
+pros: ["Three direct-drive motors and closely regulated tension", "Opens for service without leaving the rack"]
+cons: ["Records to the CCIR curve only; NAB is for playback", "A refurbished Studer or Ampex costs about the same"]
 pull: "A deck that opens its outputs too early lets you hear the pitch swoop upwards as the tape gathers pace."
-sources: [{"label": "ballfinger.de: analog open reel tape recorder m 063 h6", "url": "https://www.ballfinger.de/analog-open-reel-tape-recorder-m-063-h6"}, {"label": "ballfinger.de", "url": "http://www.ballfinger.de/news"}, {"label": "What's Best Forum: brand new reel to reel machine from ballinger in germany", "url": "https://www.whatsbestforum.com/threads/brand-new-reel-to-reel-machine-from-ballinger-in-germany.22410/"}, {"label": "diyAudio: angling for 90 tangential pivot tonearms", "url": "https://www.diyaudio.com/community/threads/angling-for-90-tangential-pivot-tonearms.165878/page-54#post-4982112"}, {"label": "Audiogon: can we finally put reel to reel out of its misery put it to rest peopl", "url": "https://forum.audiogon.com/discussions/can-we-finally-put-reel-to-reel-out-of-its-misery-put-it-to-rest-peopl/by_member?username=magnetoserge"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/180377-vorf%C3%BChranlagen-auf-dem-analogforum-2025/&postID=3004771#post3004771"}, {"label": "thevinylfactory.com: ballfinger reel reel tape turntable", "url": "https://www.thevinylfactory.com/news/ballfinger-reel-reel-tape-turntable"}, {"label": "factmag.com: ballfinger unveil reel to reel tape machine turntable", "url": "https://www.factmag.com/2017/02/07/ballfinger-unveil-reel-to-reel-tape-machine-turntable/"}]
-image: {"src": "../../assets/photos/fade-ballfinger-m-063-1.webp", "alt": "The face of the M 063: two aluminium reels, VU meters, transport buttons, digital counter and a flank of brown wood.", "fit": "cover", "tone": "graphite", "credit": "Ballfinger"}
-thumb: {"src": "../../assets/photos/fade-ballfinger-m-063-1.webp", "alt": "The face of the M 063: two aluminium reels, VU meters, transport buttons, digital counter and a flank of brown wood.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Ballfinger: M 063 H6", "url": "https://www.ballfinger.de/analog-open-reel-tape-recorder-m-063-h6"}, {"label": "Ballfinger: news", "url": "http://www.ballfinger.de/news"}, {"label": "What's Best Forum: a new reel-to-reel machine from Germany", "url": "https://www.whatsbestforum.com/threads/brand-new-reel-to-reel-machine-from-ballinger-in-germany.22410/"}, {"label": "diyAudio: tangential pivot tonearms", "url": "https://www.diyaudio.com/community/threads/angling-for-90-tangential-pivot-tonearms.165878/page-54#post-4982112"}, {"label": "Audiogon: reel to reel, put it to rest?", "url": "https://forum.audiogon.com/discussions/can-we-finally-put-reel-to-reel-out-of-its-misery-put-it-to-rest-peopl/by_member?username=magnetoserge"}, {"label": "Analog Forum (Germany): demonstrations at the Analogforum 2025", "url": "https://www.analog-forum.de/wbboard/index.php?thread/180377-vorf%C3%BChranlagen-auf-dem-analogforum-2025/&postID=3004771#post3004771"}, {"label": "The Vinyl Factory: Ballfinger reel-to-reel and turntable", "url": "https://www.thevinylfactory.com/news/ballfinger-reel-reel-tape-turntable"}, {"label": "FACT: Ballfinger unveils a tape machine and turntable (2017)", "url": "https://www.factmag.com/2017/02/07/ballfinger-unveil-reel-to-reel-tape-machine-turntable/"}, {"label": "Ballfinger: M 063 MK2 technical data (2025)", "url": "https://www.ballfinger.de/wp-content/uploads/2025/11/TECHNICAL_DATA_M063MK2_EN.pdf"}, {"label": "StereoNET: Ballfinger M 002 P", "url": "https://stereonet.com/news/ballfinger-m-0002-p-compact-reel-to-reel-tape-machine"}]
+image: {"src": "../../assets/photos/cut-ballfinger-m-063-3.webp", "alt": "The M 063 lying flat: silver panel with knobs, buttons and twin VU meters, walnut side panels and two reels of tape on top", "fit": "contain", "tone": "studio", "credit": "Ballfinger"}
+thumb: {"src": "../../assets/photos/cut-ballfinger-m-063-3.webp", "alt": "The M 063 lying flat: silver panel with knobs, buttons and twin VU meters, walnut side panels and two reels of tape on top", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -33,7 +34,7 @@ The frame around it is open, and torsionally stiff. Heavy electromagnetic shield
 
 ## The Plate and the Gaps
 
-Shown at Norddeutsche HiFi-Tage in 2017, after an announcement late the previous year, the M 063 was presented as the first newly developed analogue open-reel machine in roughly 25 years. It is built in Düsseldorf and Krefeld. The words to dwell on are "newly developed". A revival can borrow its proportions from memory. A blank sheet has to justify each of them.
+Shown at Norddeutsche HiFi-Tage in 2017, after an announcement late the previous year, the M 063 was presented as the first newly developed analogue open-reel machine in roughly 25 years. It is built in Düsseldorf and Krefeld. At €27,000 to €28,000 in its early years, it is for the listener who owns copies of master tapes, or means to make some. The words to dwell on are "newly developed". A revival can borrow its proportions from memory. A blank sheet has to justify each of them.
 
 Here the justification begins with layout. Reel motors, capstan motor, power supply and audio unit occupy separate territories. Motors and transformers radiate fields; heads and low-level electronics collect them. One answer is to wrap the offender or the victim in screening metal. Another is to put space between them and keep the signal paths short. Ballfinger chose largely the second, and where longer cable runs are unavoidable they travel in a sealed, magnetically shielded harness.
 
@@ -55,15 +56,15 @@ Tension has its own instruments. Two high-precision sensors on the guide rollers
 
 The start sequence shows the thinking best. The pinch roller engages first. Only then does the motor ramp to speed, in under half a second at 38 cm/s, and only after that are the audio channels enabled. A deck that opens its outputs too early lets you hear the pitch swoop upwards as the tape gathers pace. This one is arranged so that the swoop happens in silence.
 
-Once the tape is running, the listener's interest is in pitch. A held piano chord exposes wow as a slow sway and flutter as a roughness on the sustain, because a struck string has no vibrato of its own to hide them. Firm capstan control and regulated tension are aimed squarely at that decaying chord. The quoted speed tolerance is 0.05 per cent. The wow and flutter figures are less tidy: a circulating specification sheet prints them as ">0.04%" and ">0.08%", with greater-than signs that are presumably an error. A buyer should ask for them to be restated.
+Once the tape is running, the listener's interest is in pitch. A held piano chord exposes wow as a slow sway and flutter as a roughness on the sustain, because a struck string has no vibrato of its own to hide them. Firm capstan control and regulated tension are aimed squarely at that decaying chord. The quoted speed tolerance is 0.05 per cent. The wow and flutter figures are less tidy: a circulating specification sheet prints them as ">0.04%" and ">0.08%", with greater-than signs that are presumably an error. Ballfinger's 2025 sheet for the MK2 is plainer, and better: weighted figures of about 0.05 per cent at 19 cm/s, 0.03 at 38 and 0.02 at 76.
 
 The design has not stood still. The H6 version of 2023 brought redesigned reel motors, new transport electronics, more heavily damped tension scales and heavier stabilising rollers without rubber surfaces. From summer 2024 came a new capstan motor with a 116 mm rotor and optimised magnet and Hall-sensor geometry, detecting speed inductively instead of optically. New reel motors, made in-house, arrived with it.
 
 The new capstan rotor carries 1.98 kg of rotating weight. That inertia resists the briefest disturbances, while the electronic loop looks after slower drift. These are substantial changes, and anyone shopping second-hand should establish which generation is on the bench.
 
-![Seen from above: aluminium reels on their hub adapters, the transport controls and a green LCD counter.](../../assets/photos/fade-ballfinger-m-063-2.webp)
+![The M 063 standing upright, seen head-on: two aluminium reels, transport buttons, red digital counter, two VU meters and recording knobs](../../assets/photos/fade-ballfinger-m-063-1.webp)
 
-*Seen from above: aluminium reels on their hub adapters, the transport controls and a green LCD counter. Photo: Ballfinger.*
+*The M 063 upright. Playback keys to the left, recording to the right, and the two VU meters above the level controls. Photo: Ballfinger.*
 
 ## A Grid With Round Buttons
 
@@ -83,10 +84,6 @@ The H6 redesigned the audio electronics completely, lowered the erase and bias f
 
 One more criticism concerns the name, which has been said not to work well in English. Perhaps so. It is at least attached to a very orderly panel.
 
-![Grid and grain: knobs, buttons and twin VU meters in silver, framed by walnut side panels beneath two loaded reels.](../../assets/photos/fade-ballfinger-m-063-3.webp)
-
-*Grid and grain: knobs, buttons and twin VU meters in silver, framed by walnut side panels beneath two loaded reels. Photo: Ballfinger.*
-
 ## What the Plate Has to Carry
 
 Reported prices have sat around €27,000 to €28,000, though one estimate put the H6 at roughly €33,000. At this level scepticism is part of due diligence. Early doubters asked whether a real production run would ever happen, and how development costs could be recovered at such a price. Revisions in 2023, 2024 and 2025 are at least the behaviour of a company still building on its design. The second question remains Ballfinger's business, though a customer has an interest in it, because parts and service depend on the maker's survival.
@@ -99,10 +96,14 @@ The alternatives are few and formidable. A rebuilt A80 from Fred Thal of ATAE, a
 
 The first M 063 was questioned for lacking what the big studio decks had. Half-inch versions and 76 cm/s, the metric form of 30 ips, have since been offered, and the MK2, premiered at the Analogforum in Moers in 2025, runs at 19, 38 and 76 cm/s. The trade is plain: the slowest speed goes, and the mastering speed arrives.
 
-The MK2's housing is new, its motors are revised and its tension sensors are made in-house. Most telling for a machine founded on geometry, the head assembly is now rigidly mounted and 12 mm wider, with a third tape-guide element and a servo-driven tape lifter. The accuracy of the plate is being carried further along the path, towards the point where tape meets head.
+The MK2's housing is new, its motors are revised and its tension sensors are made in-house. Most telling for a machine founded on geometry, the head assembly is now rigidly mounted and 12 mm wider, with a third tape-guide element and a servo-driven tape lifter. The machine has grown to 30 kg. The accuracy of the plate is being carried further along the path, towards the point where tape meets head.
 
-Two practical matters remain. The choice of tape is narrow, and anyone planning to record should settle on a supply before settling on a deck. Not everyone needs to record, however. A playback-only version can be ordered, a sensible subtraction given how many studio machines never lay down a signal of their own. The Thorens TM1600, a playback machine based on a Ballfinger, suggests the platform lends itself to that reading.
+Two practical matters remain. The choice of tape is narrow, and anyone planning to record should settle on a supply before settling on a deck. Not everyone needs to record, however. A playback-only version can be ordered, a sensible subtraction given how many studio machines never lay down a signal of their own. Those who will only ever play can also look lower in the range. The slimmer M 002 P, a playback deck with a belt-driven capstan, was announced in 2020 from €11,598 with German tax, and the Thorens TM1600 is based on a Ballfinger too.
 
 One visitor to that 2017 show came away admiring the looks and the immaculate build, but reported that no music had been played. A purchaser should insist on better. Take a tape you know well, preferably one with a solo piano on it, and listen to the ends of the notes.
+
+![A Ballfinger M 002 P seen from the front and above: a slim silver deck with two large reels, a few round buttons and a green counter](../../assets/photos/fade-ballfinger-m-063-2.webp)
+
+*Not the M 063 but its slimmer sister, the playback-only M 002 P, with fewer keys and a green counter. Photo: Ballfinger.*
 
 Would new engineering outargue a rebuilt Studer? On access, footprint and control of the transport, it makes a serious case. On pedigree and accumulated service experience, the older machine holds its ground. The decision will rest partly on whether you trust mass and history, or a plate cut true on two faces with its troublemakers kept at a distance. The first can be weighed. The second has to prove that it stays flat, year after year, under everything bolted to it.

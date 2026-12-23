@@ -866,161 +866,226 @@
   "id": "enacom",
   "name": "Enacom",
   "origin": "Japan",
-  "dek": "Japanese maker of small noise filters for audio.",
+  "dek": "Small noise filters by Kiuchi Kazuo of Combak, the Japanese house behind Harmonix.",
   "tier": "high",
-  "creed": "First in Reveal: the Enacom Speaker Noise Filter.",
-  "philosophy": "Reveal's first piece on this house looks at the Enacom Speaker Noise Filter.",
-  "hallmarks": []
+  "creed": "Quieten the wire, leave the music.",
+  "philosophy": "Enacom is the filter line of Combak, Kiuchi Kazuo's Japanese company, better known for its Harmonix tuning accessories. Its sealed copper cylinders sit across a connection instead of in it, and the maker asks the ear to do the judging.",
+  "hallmarks": [
+   "Parallel filters, never in the signal's way",
+   "Sealed copper cylinders",
+   "A sister line to Harmonix"
+  ]
  },
  {
   "id": "chris-sommovigo",
   "name": "Chris Sommovigo",
   "origin": "United States",
-  "dek": "American cable designer, also behind Black Cat Cable.",
+  "dek": "American cable designer, founder of Black Cat Cable and Stereolab.",
   "tier": "high",
-  "creed": "First in Reveal: the Chris Sommovigo TRØN.",
-  "philosophy": "Reveal's first piece on this house looks at the Chris Sommovigo TRØN.",
-  "hallmarks": []
+  "creed": "First get the impedance right.",
+  "philosophy": "Chris Sommovigo built digital cables around their characteristic impedance and wrapped them against interference in both directions. He made the finest of them himself, to order. Since his death in 2022 Black Cat Cable has continued under Mayu Sommovigo.",
+  "hallmarks": [
+   "Impedance held to the last centimetre",
+   "QuieTex noise-absorbing layers",
+   "Made to order by hand"
+  ]
  },
  {
   "id": "dali",
   "name": "DALI",
   "origin": "Denmark",
-  "dek": "Danish loudspeaker maker.",
+  "dek": "Danish Audiophile Loudspeaker Industries: wood-fibre cones and hybrid ribbon tweeters.",
   "tier": "high",
-  "creed": "First in Reveal: the DALI Epicon 8.",
-  "philosophy": "Reveal's first piece on this house looks at the DALI Epicon 8.",
-  "hallmarks": []
+  "creed": "In admiration of music.",
+  "philosophy": "Danish Audiophile Loudspeaker Industries has built its own drivers and cabinets in Denmark for decades. It prefers materials that keep quiet, soft surrounds and wide dispersion, so that a listener need not sit in one exact spot.",
+  "hallmarks": [
+   "Red-brown wood-fibre cones",
+   "Soft dome and ribbon side by side",
+   "Placed straight, without toe-in"
+  ],
+  "founded": 1983
  },
  {
   "id": "acoustic-plan",
   "name": "Acoustic Plan",
-  "origin": "Germany",
-  "dek": "German maker of hybrid and valve electronics.",
+  "origin": "Konstanz, Germany",
+  "dek": "Claus Jäckle's small German house of hybrid and valve electronics.",
   "tier": "high",
-  "creed": "First in Reveal: the Acoustic Plan Mantra.",
-  "philosophy": "Reveal's first piece on this house looks at the Acoustic Plan Mantra.",
-  "hallmarks": []
+  "creed": "Valves to sing, transistors to carry.",
+  "philosophy": "AcousticPlan is the work of the designer Claus Jäckle in Konstanz, on the Bodensee. Its amplifiers let valves set the tone and ask transistors to supply the current without adding a voice of their own, in small cabinets with a blue front.",
+  "hallmarks": [
+   "The blue front panel",
+   "Valve inputs, solid-state outputs",
+   "Handmade in Germany"
+  ]
  },
  {
   "id": "oma",
   "name": "Oswalds Mill Audio",
   "origin": "Pennsylvania, USA",
   "dek": "American maker of horn loudspeakers in wood, slate and iron.",
-  "tier": "high",
-  "creed": "First in Reveal: the OMA AC1.",
-  "philosophy": "Reveal's first piece on this house looks at the OMA AC1.",
-  "hallmarks": []
+  "tier": "ultra",
+  "creed": "Scale needs size.",
+  "philosophy": "Jonathan Weiss's Oswalds Mill Audio works from a mill in Pennsylvania and a loft in Brooklyn. It builds large conical-horn loudspeakers from local hardwood, around theatre-grade drivers, and defends physical size as a condition of musical scale.",
+  "hallmarks": [
+   "Straight-sided conical horns",
+   "Solid Pennsylvania hardwood",
+   "Sensitivity for low-powered valves"
+  ]
  },
  {
   "id": "marantz",
   "name": "Marantz",
   "origin": "Japan",
-  "dek": "Japanese audio brand founded in New York in 1953.",
+  "dek": "A New York name from 1953, now Japanese, known for gold faceplates and a warm house sound.",
   "tier": "high",
-  "creed": "First in Reveal: the Marantz Model 10.",
-  "philosophy": "Reveal's first piece on this house looks at the Marantz Model 10.",
-  "hallmarks": []
+  "creed": "Warmth, with the measurements to match.",
+  "philosophy": "Saul Marantz began by building a preamplifier for himself in New York. The company later moved to Japan, where its amplifiers and players are engineered. The Model 10 still borrows its round window from the Model 9 valve amplifier of 1960.",
+  "hallmarks": [
+   "Porthole display",
+   "HDAM amplifier modules",
+   "Shirakawa factory, Japan"
+  ]
  },
  {
   "id": "ryan-speakers",
   "name": "Ryan Speakers",
   "origin": "California, USA",
-  "dek": "American loudspeaker maker.",
+  "dek": "A Californian maker of quiet, heavily built loudspeakers with drivers of its own design.",
   "tier": "high",
-  "creed": "First in Reveal: the Ryan Speakers S610.",
-  "philosophy": "Reveal's first piece on this house looks at the Ryan Speakers S610.",
-  "hallmarks": []
+  "creed": "Silence the box first.",
+  "philosophy": "Ryan spends its budget on cabinet walls and in-house drivers, tuned with Klippel analysis and laser vibrometry. The Tempus is the flagship; the S-Series brings the same thinking to ordinary rooms.",
+  "hallmarks": [
+   "Constrained-layer cabinets",
+   "In-house drivers",
+   "Beryllium domes"
+  ]
  },
  {
   "id": "mytek",
   "name": "Mytek Digital",
   "origin": "New York, USA",
-  "dek": "Maker of digital converters with studio roots.",
+  "dek": "New York converters with studio roots, built to do several jobs from one box.",
   "tier": "high",
-  "creed": "First in Reveal: the Mytek Digital Manhattan II.",
-  "philosophy": "Reveal's first piece on this house looks at the Mytek Digital Manhattan II.",
-  "hallmarks": []
+  "creed": "One box, many jobs.",
+  "philosophy": "Mytek came to home audio from professional converters. Its Brooklyn and Manhattan models combine DAC, analogue preamplifier and headphone amplifier, with optional cards for phono and network.",
+  "hallmarks": [
+   "Studio-derived converters",
+   "Analogue volume control",
+   "Optional phono and network cards"
+  ]
  },
  {
   "id": "kef",
   "name": "KEF",
   "origin": "Maidstone, United Kingdom",
-  "dek": "British loudspeaker maker founded in 1961.",
+  "dek": "British loudspeakers since 1961, known for the coaxial Uni-Q driver.",
   "tier": "high",
-  "creed": "First in Reveal: the KEF LS50.",
-  "philosophy": "Reveal's first piece on this house looks at the KEF LS50.",
-  "hallmarks": []
+  "creed": "One point for the whole voice.",
+  "philosophy": "Founded by Raymond Cooke in Kent, KEF supplied the drivers of the BBC's LS3/5a and went on to put the tweeter in the middle of the woofer. Uni-Q now runs from the small LS50 to the largest models.",
+  "hallmarks": [
+   "Uni-Q coaxial driver",
+   "LS3/5a heritage",
+   "Computer-modelled cabinets"
+  ]
  },
  {
   "id": "scheu",
   "name": "Scheu Analog",
   "origin": "Berlin, Germany",
-  "dek": "German maker of turntables with acrylic platters.",
+  "dek": "German turntables with thick acrylic platters, separate motors and room for several arms.",
   "tier": "high",
-  "creed": "First in Reveal: the Scheu Analog Das Laufwerk No.2.",
-  "philosophy": "Reveal's first piece on this house looks at the Scheu Analog Das Laufwerk No.2.",
-  "hallmarks": []
+  "creed": "Mass, kept simple.",
+  "philosophy": "Thomas Scheu made his name with heavy acrylic platters and turntables that owners could build up in stages. Ulla Scheu has carried the company on, and the No.2 dates from that period.",
+  "hallmarks": [
+   "80 mm acrylic platters",
+   "String drive",
+   "Inverted ceramic bearings"
+  ]
  },
  {
   "id": "rotel",
   "name": "Rotel",
   "origin": "Japan",
-  "dek": "Japanese family-owned maker of amplifiers and players.",
+  "dek": "A Japanese family firm since 1961, making sensible amplifiers and players with the money spent inside.",
   "tier": "high",
-  "creed": "First in Reveal: the Rotel RA-1592 MKII.",
-  "philosophy": "Reveal's first piece on this house looks at the Rotel RA-1592 MKII.",
-  "hallmarks": []
+  "creed": "Good sense, well powered.",
+  "philosophy": "Rotel has stayed in the same family since it was founded. It winds its own transformers and keeps its styling plain, and leaves the more ambitious work to its Michi line, from which parts and ideas come back down.",
+  "hallmarks": [
+   "Large toroidal transformers",
+   "Class AB power",
+   "The Michi line above"
+  ]
  },
  {
   "id": "fulton",
   "name": "Fulton",
   "origin": "Minnesota, USA",
-  "dek": "Robert Fulton's American maker of loudspeakers and cables.",
+  "dek": "Robert Fulton's Minneapolis company, which made small, simple loudspeakers and an early name in cables.",
   "tier": "high",
-  "creed": "First in Reveal: the Fulton FMI-80.",
-  "philosophy": "Reveal's first piece on this house looks at the Fulton FMI-80.",
-  "hallmarks": []
+  "creed": "Aliveness before extension.",
+  "philosophy": "Fulton Musical Industries put very little between the amplifier and the driver. The FMI-80 stood on its own as a small box and served as the midrange of the larger J-Modular system.",
+  "hallmarks": [
+   "Minimal crossovers",
+   "Voiced with valve amplifiers",
+   "Modular systems"
+  ]
  },
  {
   "id": "classic-audio",
   "name": "Classic Audio Loudspeakers",
   "origin": "Michigan, USA",
-  "dek": "American maker of horn loudspeakers after classic designs.",
+  "dek": "John Wolff's Michigan workshop, which rebuilds the great American horn speakers with modern drivers.",
   "tier": "high",
-  "creed": "First in Reveal: the Classic Audio Loudspeakers Hartsfield.",
-  "philosophy": "Reveal's first piece on this house looks at the Classic Audio Loudspeakers Hartsfield.",
-  "hallmarks": []
+  "creed": "Old outlines, new diaphragms.",
+  "philosophy": "Classic Audio Loudspeakers keeps the shapes of the 1950s and changes what is inside: beryllium diaphragms, added supertweeters and field-coil magnets for those who want them.",
+  "hallmarks": [
+   "Field-coil drivers",
+   "Beryllium compression drivers",
+   "JBL Hartsfield reproduction"
+  ]
  },
  {
   "id": "rel",
   "name": "REL Acoustics",
   "origin": "Wales, United Kingdom",
-  "dek": "British maker of subwoofers.",
+  "dek": "Welsh subwoofers designed to extend good loudspeakers and otherwise stay out of the way.",
   "tier": "high",
-  "creed": "First in Reveal: the REL Acoustics No. 25.",
-  "philosophy": "Reveal's first piece on this house looks at the REL Acoustics No. 25.",
-  "hallmarks": []
+  "creed": "Below the music, not on top of it.",
+  "philosophy": "Richard Lord founded REL because he could not find a subwoofer fit for music. Its high-level input takes the signal from the main amplifier's speaker terminals, so the bass follows the same electronics as everything else.",
+  "hallmarks": [
+   "High-level Speakon input",
+   "Stacked line arrays",
+   "Sealed and passive-radiator cabinets"
+  ]
  },
  {
   "id": "bg",
   "name": "Bohlender Graebener",
   "origin": "Nevada, USA",
-  "dek": "American maker of planar ribbon drivers and loudspeakers.",
+  "dek": "A Nevada maker of long planar ribbon drivers and the slim towers built around them.",
   "tier": "high",
-  "creed": "First in Reveal: the Bohlender Graebener Radia 520.",
-  "philosophy": "Reveal's first piece on this house looks at the Bohlender Graebener Radia 520.",
-  "hallmarks": []
+  "creed": "A line, not a point.",
+  "philosophy": "Bohlender Graebener, of Carson City, sold planar drivers to other makers and home builders and put them in its own Radia line, where a tall ribbon covers everything above the bass.",
+  "hallmarks": [
+   "Planar-magnetic line sources",
+   "Radia towers",
+   "Drivers for home builders"
+  ]
  },
  {
   "id": "perreaux",
   "name": "Perreaux",
   "origin": "New Zealand",
-  "dek": "New Zealand maker of amplifiers.",
+  "dek": "New Zealand amplifiers since 1974, powerful, MOSFET-based and built to be kept.",
   "tier": "high",
-  "creed": "First in Reveal: the Perreaux Éloquence 250i.",
-  "philosophy": "Reveal's first piece on this house looks at the Perreaux Éloquence 250i.",
-  "hallmarks": []
+  "creed": "Reserve first.",
+  "philosophy": "Peter Perreaux founded the company in 1974. Its amplifiers are known for generous power supplies and MOSFET output stages, now built in the south of the country.",
+  "hallmarks": [
+   "MOSFET output stages",
+   "Large toroidal supplies",
+   "Built in New Zealand"
+  ]
  },
  {
   "id": "horning",
@@ -1325,102 +1390,143 @@
  {
   "id": "burmester",
   "name": "Burmester",
-  "origin": "Germany",
-  "dek": "German loudspeaker maker.",
-  "tier": "high",
-  "creed": "First in Reveal: the Burmester Reference Line BC350.",
-  "philosophy": "Reveal's first piece on this house looks at the Burmester Reference Line BC350.",
-  "hallmarks": []
+  "origin": "Berlin, Germany",
+  "dek": "Berlin maker of chromed reference electronics and the loudspeakers to go with them.",
+  "tier": "ultra",
+  "creed": "Art for the ear.",
+  "philosophy": "Dieter Burmester, an engineer and musician, founded the company in Berlin in 1977. It still builds complete systems by hand, from amplifiers and sources to loudspeakers, and works with partners as far apart as Porsche and the porcelain makers of KPM.",
+  "hallmarks": [
+   "Mirror-chrome front panels",
+   "Air Motion Transformer tweeters",
+   "Whole systems from one house"
+  ],
+  "founded": 1977
  },
  {
   "id": "b-k-components",
   "name": "B&K Components",
-  "origin": "United States",
-  "dek": "American maker of amplifiers.",
+  "origin": "Buffalo, New York, USA",
+  "dek": "American maker of MOSFET power amplifiers for stereo and the home cinema.",
   "tier": "high",
-  "creed": "First in Reveal: the B&K Components Reference 200.7.",
-  "philosophy": "Reveal's first piece on this house looks at the B&K Components Reference 200.7.",
-  "hallmarks": []
+  "creed": "Current first, channels after.",
+  "philosophy": "B&K Components made its name in upstate New York with solid, plainly dressed MOSFET amplifiers at moderate prices, then carried the same circuit ideas into multi-channel models. The brand is no longer active, and its amplifiers live on through repair.",
+  "hallmarks": [
+   "Lateral MOSFET output stages",
+   "Class A predrivers",
+   "Plain black faces, heavy transformers"
+  ]
  },
  {
   "id": "ballfinger",
   "name": "Ballfinger",
-  "origin": "Germany",
-  "dek": "German tape recorder maker.",
+  "origin": "Düsseldorf, Germany",
+  "dek": "Newly designed open-reel tape machines from Düsseldorf and Krefeld.",
   "tier": "high",
-  "creed": "First in Reveal: the Ballfinger M 063.",
-  "philosophy": "Reveal's first piece on this house looks at the Ballfinger M 063.",
-  "hallmarks": []
+  "creed": "A new machine for an old medium.",
+  "philosophy": "Roland Schneider's Ballfinger designs open-reel recorders from a blank sheet instead of restoring old ones: milled plates, direct-drive motors, front panels laid out on a grid. The machines are made in the Rhineland.",
+  "hallmarks": [
+   "Direct-drive transports",
+   "Grid-ordered silver panels",
+   "Built in Düsseldorf and Krefeld"
+  ]
  },
  {
   "id": "fountek",
   "name": "Fountek",
   "origin": "China",
-  "dek": "Chinese loudspeaker maker.",
+  "dek": "Chinese maker of true-ribbon tweeters and small drive units.",
   "tier": "high",
-  "creed": "First in Reveal: the Fountek NeoPro5i.",
-  "philosophy": "Reveal's first piece on this house looks at the Fountek NeoPro5i.",
-  "hallmarks": []
+  "creed": "Almost no weight to move.",
+  "philosophy": "Fountek builds ribbon tweeters, from small home units to professional ones, that aim at the finer points of European ribbons for less money. They are drive units for people who will design the rest themselves.",
+  "hallmarks": [
+   "True aluminium ribbons",
+   "Neodymium motors",
+   "Made for builders"
+  ]
  },
  {
   "id": "innuos",
   "name": "Innuos",
   "origin": "Portugal",
-  "dek": "Portuguese maker of music servers and streamers.",
+  "dek": "Portuguese music servers and streamers built around quiet power supplies and in-house software.",
   "tier": "high",
-  "creed": "First in Reveal: the Innuos ZENith Next-Gen.",
-  "philosophy": "Reveal's first piece on this house looks at the Innuos ZENith Next-Gen.",
-  "hallmarks": []
+  "creed": "Quiet at the source.",
+  "philosophy": "Innuos treats the server as the first link of the chain: clean power, low vibration, and its own Sense software. The range runs from the PULSE and STREAM machines to the STATEMENT Next-Gen.",
+  "hallmarks": [
+   "ARC6 power supplies",
+   "Sense operating system",
+   "Swappable output boards"
+  ]
  },
  {
   "id": "mirage",
   "name": "Mirage",
   "origin": "Canada",
-  "dek": "Canadian loudspeaker maker.",
+  "dek": "Canadian loudspeakers that fire forwards and backwards to fill the room as a concert hall does.",
   "tier": "high",
-  "creed": "First in Reveal: the Mirage M-1.",
-  "philosophy": "Reveal's first piece on this house looks at the Mirage M-1.",
-  "hallmarks": []
+  "creed": "Let the room join in.",
+  "philosophy": "Mirage, made by Audio Products International in Ontario, built its name on the bipolar M-1 of 1987. Matching drivers front and rear were meant to copy the mix of direct and reflected sound heard in a hall.",
+  "hallmarks": [
+   "Bipolar towers",
+   "Wide, even dispersion",
+   "Built in Scarborough, Ontario"
+  ]
  },
  {
   "id": "cornered-audio",
   "name": "Cornered Audio",
   "origin": "Denmark",
-  "dek": "Danish loudspeaker maker.",
+  "dek": "Danish loudspeakers with a triangular cabinet made for the corner of a room.",
   "tier": "high",
-  "creed": "First in Reveal: the Cornered Audio C5.",
-  "philosophy": "Reveal's first piece on this house looks at the Cornered Audio C5.",
-  "hallmarks": []
+  "creed": "Made for the corner.",
+  "philosophy": "Cornered Audio shapes and tunes its speakers for the place most designs avoid. Two rear faces meet the two walls, and the bass is held back so that the corner can supply the rest.",
+  "hallmarks": [
+   "Triangular aluminium cabinets",
+   "Hidden wall mounts",
+   "Voiced for corner placement"
+  ]
  },
  {
   "id": "bassocontinuo",
   "name": "Bassocontinuo",
   "origin": "Italy",
-  "dek": "Italian maker of supports and room equipment.",
+  "dek": "Italian racks and supports that treat furniture and vibration control as one job.",
   "tier": "high",
-  "creed": "First in Reveal: the Bassocontinuo Accordeon XL4.",
-  "philosophy": "Reveal's first piece on this house looks at the Bassocontinuo Accordeon XL4.",
-  "hallmarks": []
+  "creed": "Furniture that keeps quiet.",
+  "philosophy": "Bassocontinuo builds racks around stainless-steel legs and shelves isolated one from another, then finishes them in wood, glass, leather or whatever the owner orders.",
+  "hallmarks": [
+   "Decoupled shelves",
+   "Made-to-measure finishes",
+   "Modular frames"
+  ]
  },
  {
   "id": "martinlogan",
   "name": "MartinLogan",
-  "origin": "United States",
-  "dek": "American loudspeaker maker.",
+  "origin": "Kansas, USA",
+  "dek": "Kansas electrostatic loudspeakers, known for the curved transparent panel.",
   "tier": "high",
-  "creed": "First in Reveal: the MartinLogan CLX Art.",
-  "philosophy": "Reveal's first piece on this house looks at the MartinLogan CLX Art.",
-  "hallmarks": []
+  "creed": "Film instead of cones.",
+  "philosophy": "MartinLogan bends the electrostatic panel so that treble spreads across the room. Most of its models add a cone woofer below; the CLX is the one that does without.",
+  "hallmarks": [
+   "Curved electrostatic panels",
+   "Hybrid woofer designs",
+   "Perforated steel stators"
+  ]
  },
  {
   "id": "hartley",
   "name": "Hartley",
   "origin": "United Kingdom and United States",
-  "dek": "Maker of full-range loudspeaker drivers.",
+  "dek": "Founded in London in the late 1920s by H.A. Hartley, later a small American maker of hand-built drivers.",
   "tier": "high",
-  "creed": "First in Reveal: the Hartley 215.",
-  "philosophy": "Reveal's first piece on this house looks at the Hartley 215.",
-  "hallmarks": []
+  "creed": "A loudspeaker should have no voice.",
+  "philosophy": "Hartley argued that resonance belongs to instruments and not to loudspeakers. The company moved to New York in the 1950s, where Harold Luth gave it polymer cones and magnetic suspension, and later to North Carolina.",
+  "hallmarks": [
+   "Full-range drivers",
+   "The Boffle enclosure",
+   "Polymer cones"
+  ]
  },
  {
   "id": "russell-k",
