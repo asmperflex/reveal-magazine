@@ -34,6 +34,10 @@ The active loudspeaker was not new in 1977. JBL and Klein-Hummel, among others, 
 
 What arrived was a large, floor-standing wedge with an integral stand. The power amplification sat in a gap at the bottom of the cabinet, so the buyer had no separate power amplifier to house and no heavy loudspeaker cable to lead across the carpet. An auction listing gives approximate dimensions of 90 x 50 x 30 x 15 cm and mentions a wooden surround. Four figures for one cabinet are an invitation to bring a tape measure.
 
+![A pair with the grilles in place: brown cloth from top to bottom, and the maker's strip on the plinth](../../assets/photos/cut-meridian-m1-2.webp)
+
+*A pair with the grilles in place: brown cloth from top to bottom, and the maker's strip on the plinth. Photo: the-saleroom.com.*
+
 The finishes belonged firmly to their period. The manual mentions ash veneer with a painted top coat, and oiled wood; owners speak of black ash, rosewood and walnut. The cloth on the grille and back is described as Crimplene, a word that will return many readers to a particular decade of wardrobes. A dress fabric on a loudspeaker says something about the company the M1 was expected to keep. It would stand among the sideboard, the armchairs and the standard lamp.
 
 The manual's advice on placement is domestic too, although it asks for a fair amount of floor. The back of each speaker should be about 1 m from the wall behind, and each should stand at least 1 m from a side wall. The pair should be at least 2 m apart and angled slightly inwards towards the listener, with wider spacing if the chair is more than 3 m away.
@@ -63,6 +67,10 @@ Moving the thing had its own etiquette. The tray came out first. The cabinet was
 ## Variants and Commissions
 
 And so to the quarrel. The pair with three drivers above the bass unit and the remembered pair with a port have prompted the suggestion that some M1s were one-offs or prototypes, never regular production. That is speculation, if a plausible kind: a young firm may well try more than one arrangement. A port at the base and a passive radiator at the back are certainly different ways of loading a bass unit, and each will converse differently with the wall and floor around it. The owner who cannot match his tweeters is left with the practical end of the historical problem.
+
+![The badge that settles the family, if not the argument: Boothroyd Stuart Meridian Active Loudspeaker](../../assets/photos/fade-meridian-m1-3.webp)
+
+*The badge that settles the family, if not the argument: Boothroyd Stuart Meridian Active Loudspeaker. Photo: the-saleroom.com.*
 
 One departure is described in more detail. An account from Subjective Audio tells of a special pair with four drivers and four mono power amplifiers per channel, using the same HF2000 super-tweeter as the Spendor BC3. One amplifier to each driver was the M1's founding principle, here applied to a more elaborate speaker.
 

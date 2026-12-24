@@ -14,13 +14,15 @@ summary: "Most of them, says one forum member with firm views on early Philips h
 date: "2026-04-19"
 updated: "2026-12-23"
 readMinutes: 9
+price: "DM 14,000 / one player, 1985"
+priceUsd: 4500
 type: "CD Player"
 pros: ["Preferred by an owner to a modified CD-12", "An engaging musical character"]
 cons: ["Its capacitors have aged badly", "Well behind a modern converter for detail"]
 pull: "The difficulty is that neither statement cancels the other."
-sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/lets-talk-cd-players.9104/page-16"}, {"label": "doctorhead.ru: tsapy tda154x bb17xx audio cd pleera i prochee", "url": "https://forum.doctorhead.ru/topic/6142-tsapy-tda154x-bb17xx-audio-cd-pleera-i-prochee/page/16/?tab=comments"}]
-image: {"src": "../../assets/photos/fade-philips-lhh-2000-1.webp", "alt": "The beige face of the LHH 2000, its disc tray open and the ON, ERROR and RUN buttons ranged along the front", "fit": "cover", "tone": "graphite", "credit": "dutchaudioclassics.nl"}
-thumb: {"src": "../../assets/photos/fade-philips-lhh-2000-1.webp", "alt": "The beige face of the LHH 2000, its disc tray open and the ON, ERROR and RUN buttons ranged along the front", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/lets-talk-cd-players.9104/page-16"}, {"label": "doctorhead.ru: tsapy tda154x bb17xx audio cd pleera i prochee", "url": "https://forum.doctorhead.ru/topic/6142-tsapy-tda154x-bb17xx-audio-cd-pleera-i-prochee/page/16/?tab=comments"}, {"label": "Dutch Audio Classics: Philips LHH 2000", "url": "https://dutchaudioclassics.nl/review/Philips-LHH2000-Professional-Broadcast-cdplayer-review-1985/"}]
+image: {"src": "../../assets/photos/cut-philips-lhh-2000-1.webp", "alt": "The two halves of the LHH 2000: the pale player with its top-loading tray, and the wired control panel with keypad and dial", "fit": "contain", "tone": "studio", "credit": "dutchaudioclassics.nl"}
+thumb: {"src": "../../assets/photos/cut-philips-lhh-2000-1.webp", "alt": "The two halves of the LHH 2000: the pale player with its top-loading tray, and the wired control panel with keypad and dial", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -86,7 +88,7 @@ A further reservation concerns the output stage. One forum member argues that, i
 
 A buyer today faces the player after a long stretch of years, and the critic's sharpest point is about survival. An example that still plays is no guarantee of an example that will go on playing. The capacitors and the RF amplifier are the first things to raise with a competent technician, and his answer should come before any money changes hands. If the capacitors have already been replaced, ask when, and ask to see the invoice. If they have not, treat the work as part of the price.
 
-Some homework falls to the buyer as well. Reliable figures for output level, weight and dimensions are hard to come by, so ask the seller to measure both boxes before clearing a shelf, and check that the output suits the amplifier it will feed.
+Some homework falls to the buyer as well. The player alone weighs 7.3 kg and stands 219 mm wide, 99 mm high and 450 mm deep; the analogue outputs are balanced XLRs at a professional level of 6 dBm, so check that the amplifier it will feed can take them.
 
 There is also an alternative to consider. One forum member contrasts the LHH 2000 with the later Marantz CD-12/DA-12LE, which he regards as the true reference machine: made in Japan, with quality components. For someone drawn to players of this kind but troubled by the history above, the advice points clearly in that direction. It is no promise that any particular used Marantz will be free of trouble. And we have already met an owner who had a modified CD-12 and the Philips together and preferred the Philips. The better-built machine in one man's judgment was not the better-loved one in another's.
 

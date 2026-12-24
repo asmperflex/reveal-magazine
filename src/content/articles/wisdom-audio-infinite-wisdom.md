@@ -10,7 +10,7 @@ tier: "ultra"
 category: "loudspeakers"
 product: "Wisdom Audio Infinite Wisdom"
 dek: "A ribbon and woofer system with six thousand ways to adjust it."
-summary: "*The Wisdom Audio Infinite Wisdom* The builders have gone, and the pipes stand in their rows."
+summary: "The builders have gone, and the pipes stand in their rows."
 date: "2026-04-07"
 updated: "2026-12-23"
 readMinutes: 9
@@ -20,13 +20,11 @@ type: "Floorstanding Speaker"
 pros: ["Fine control over every crossover", "Bass left to dynamic woofers"]
 cons: ["Too many choices for some listeners", "2,400 pounds to house"]
 pull: "There are listeners, and they are not lesser ones, who want to place two loudspeakers, sit down and hear what the designer decided."
-sources: [{"label": "wisdomaudio.com: WisdomAudio PMTD", "url": "http://www.wisdomaudio.com/pdfs/WisdomAudio_PMTD.pdf"}, {"label": "wisdomaudio.com: WisdomAudio CEDIA08SageSeriesTraining", "url": "http://www.wisdomaudio.com/pdfs/WisdomAudio_CEDIA08SageSeriesTraining.pdf"}, {"label": "wisdomaudio.com: WisdomAudio DCAnalogBrain", "url": "http://www.wisdomaudio.com/pdfs/WisdomAudio-DCAnalogBrain.pdf"}, {"label": "The Absolute Sound: the worlds most expensive loudspeakers part 2 1", "url": "https://test.theabsolutesound.com/articles/the-worlds-most-expensive-loudspeakers-part-2-1/"}, {"label": "Secrets of Home Theater and High Fidelity: wisdom audio partners with d tools", "url": "https://hometheaterhifi.com/press-releases/wisdom-audio-partners-with-d-tools/"}, {"label": "What's Best Forum: top 10 most expensive speakers", "url": "https://www.whatsbestforum.com/threads/top-10-most-expensive-speakers.2053/"}, {"label": "Hifisentralen (Norway): dyrt er ikke alltid best men", "url": "https://www.hifisentralen.no/forumet/threads/dyrt-er-ikke-alltid-best-men.473/#post-12260"}, {"label": "Audiogon: wisdom audio adrenaline rush speakers complete system great oppurtunity planars", "url": "https://www.audiogon.com/listings/lis9d92d-wisdom-audio-adrenaline-rush-speakers-complete-system-great-oppurtunity-planars?refsource=hifishark"}, {"label": "What's Best Forum: friday night listening", "url": "https://www.whatsbestforum.com/threads/friday-night-listening.28569/page-7#post-716812"}, {"label": "vidia.com.vn: top 10 bo loa gia khung nhat the gioi", "url": "https://vidia.com.vn/blogs/loa-karaoke/top-10-bo-loa-gia-khung-nhat-the-gioi"}, {"label": "libraccio.it", "url": "https://www.libraccio.it/audiolibri/9781529970449/"}]
-image: {"src": "../../assets/photos/fade-wisdom-audio-infinite-wisdom-1.webp", "alt": "From the wider Wisdom Audio range, not the Infinite Wisdom: the American maker, founded in 1996, is known for planar-magnetic hybrid designs.", "fit": "cover", "tone": "graphite", "credit": "Wisdom Audio"}
-thumb: {"src": "../../assets/photos/fade-wisdom-audio-infinite-wisdom-1.webp", "alt": "From the wider Wisdom Audio range, not the Infinite Wisdom: the American maker, founded in 1996, is known for planar-magnetic hybrid designs.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "wisdomaudio.com: WisdomAudio PMTD", "url": "http://www.wisdomaudio.com/pdfs/WisdomAudio_PMTD.pdf"}, {"label": "wisdomaudio.com: WisdomAudio CEDIA08SageSeriesTraining", "url": "http://www.wisdomaudio.com/pdfs/WisdomAudio_CEDIA08SageSeriesTraining.pdf"}, {"label": "wisdomaudio.com: WisdomAudio DCAnalogBrain", "url": "http://www.wisdomaudio.com/pdfs/WisdomAudio-DCAnalogBrain.pdf"}, {"label": "The Absolute Sound: the worlds most expensive loudspeakers part 2 1", "url": "https://test.theabsolutesound.com/articles/the-worlds-most-expensive-loudspeakers-part-2-1/"}, {"label": "Secrets of Home Theater and High Fidelity: wisdom audio partners with d tools", "url": "https://hometheaterhifi.com/press-releases/wisdom-audio-partners-with-d-tools/"}, {"label": "What's Best Forum: top 10 most expensive speakers", "url": "https://www.whatsbestforum.com/threads/top-10-most-expensive-speakers.2053/"}, {"label": "Hifisentralen (Norway): dyrt er ikke alltid best men", "url": "https://www.hifisentralen.no/forumet/threads/dyrt-er-ikke-alltid-best-men.473/#post-12260"}, {"label": "Audiogon: wisdom audio adrenaline rush speakers complete system great oppurtunity planars", "url": "https://www.audiogon.com/listings/lis9d92d-wisdom-audio-adrenaline-rush-speakers-complete-system-great-oppurtunity-planars?refsource=hifishark"}, {"label": "What's Best Forum: friday night listening", "url": "https://www.whatsbestforum.com/threads/friday-night-listening.28569/page-7#post-716812"}, {"label": "vidia.com.vn: top 10 bo loa gia khung nhat the gioi", "url": "https://vidia.com.vn/blogs/loa-karaoke/top-10-bo-loa-gia-khung-nhat-the-gioi"}]
+image: {"src": "../../assets/photos/cut-wisdom-audio-infinite-wisdom-1.webp", "alt": "One channel of the Infinite Wisdom in the maker's own drawing: the planar-magnetic tower at the left, its woofer column at the right", "fit": "contain", "tone": "studio", "credit": "whatsbestforum.com"}
+thumb: {"src": "../../assets/photos/cut-wisdom-audio-infinite-wisdom-1.webp", "alt": "One channel of the Infinite Wisdom in the maker's own drawing: the planar-magnetic tower at the left, its woofer column at the right", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
-
-*The Wisdom Audio Infinite Wisdom*
 
 The builders have gone, and the pipes stand in their rows. Each one speaks; none speaks quite as it should. Now the voicer arrives with a roll of small tools and no train to catch. He listens to one pipe, then to its neighbour. He nicks a languid, opens a toe hole, closes it a little. A rank that sang well in the workshop may shout in the nave, because stone answers differently from timber, and so he works in the room where the organ will live.
 
@@ -67,6 +65,10 @@ Others go further and doubt the whole class of very costly loudspeakers that spr
 What can be said on the other side? A larger radiating area, shared among sections, asks less of each. Duties divided well let each driver keep to the range that suits it. An orchestra at full strength is a severe test, and a system with such reserves of area has a fair chance of keeping the violas legible when the brass enters, where a smaller one might thicken. Neither argument settles the matter in the abstract. A particular room, and ears in it, will have to.
 
 Wisdom's own range suggests that the company has not settled on one size of answer. Below the Infinite Wisdom sits the Infinite Rush, with three 75-inch planar-magnetic drivers and four 12-inch woofers per channel. Above it stands the Infinite Wisdom Grande, with six 75-inch ribbon drivers and twelve 12-inch bass drivers per channel, at $700,000. The model between them is neither the modest solution nor the extreme one, if modest is a word that can be used here at all. An organ builder, too, will offer a chamber instrument and a cathedral one, and would not call the second an improved version of the first. It is made for another building.
+
+![The range on one stage: the larger Grande at the front, with the smaller systems drawn up behind the amplifiers](../../assets/photos/fade-wisdom-audio-infinite-wisdom-2.webp)
+
+*The range on one stage: the larger Grande at the front, with the smaller systems drawn up behind the amplifiers. Photo: whatsbestforum.com.*
 
 ## An Instrument Seldom Heard
 

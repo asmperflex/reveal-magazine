@@ -66,7 +66,7 @@ Among servers, a dealer favours the Formula behind a Taiko, and a long-term revi
 
 ## The Exit Wound
 
-![From behind, the transport and its silver tray lid sit above the converter, where XLR and RCA outputs offer two very different ways out.](../../assets/photos/fade-aqua-acoustic-quality-formula-xhd-2.webp)
+![From behind, the transport and its silver tray lid sit above the converter, where XLR and RCA outputs offer two very different ways out.](../../assets/photos/cut-aqua-acoustic-quality-formula-xhd-2.webp)
 
 *From behind, the transport and its silver tray lid sit above the converter, where XLR and RCA outputs offer two very different ways out. Photo: tonepublications.com.*
 
@@ -94,7 +94,7 @@ Time is a further variable. Some owners report that hundreds of hours pass befor
 
 The verdicts themselves do not converge. Herb Reichert heard the Formula xHD as "thicker and more ponderous" than his reference, the HoloAudio Spring "Kitsuné Tuned Edition" Level 3, and judged it "too opaque for a perfectionist DAC at any price." That was in his system, and it is a severe sentence: density bought at the expense of the view through it. It sits awkwardly beside the praise for midrange richness heard with the Carmel 2, though the two reports may describe one trait. Weight that fills out a lean loudspeaker can clog a system already well supplied with it.
 
-A dealer who finds the Formula very musical nonetheless concedes that it does not dig out the last of the air and resolution he hears from the Davinci. One listener scored the MSB Select DAC II far ahead, 100 per cent to the Aqua's 77. Another dealer's account has the early adopter Mike Lavigne replacing his Formula with a $90,000 MSB Select, which says something about the price of the next step he wanted. One forum member holds that the Denafrips Terminator sounds much better; a dealer replies that the comparison was made against the older, pre-xHD Formula. The T+A DAC 8 DSD has its advocate as a strong value choice, especially when fed DSD512. Several of these disputes could not be settled without knowing which boards were in which case.
+A dealer who finds the Formula very musical nonetheless concedes that it does not dig out the last of the air and resolution he hears from the Davinci. One listener scored the MSB Select DAC II far ahead, 100 per cent to the Aqua's 77. Another dealer's account has a well-known early adopter replacing his Formula with a $90,000 MSB Select, which says something about the price of the next step he wanted. One forum member holds that the Denafrips Terminator sounds much better; a dealer replies that the comparison was made against the older, pre-xHD Formula. The T+A DAC 8 DSD has its advocate as a strong value choice, especially when fed DSD512. Several of these disputes could not be settled without knowing which boards were in which case.
 
 The decisions are easier to judge. The sign-magnitude ladder, the four boards, the optical barrier and the divided supply form a consistent argument, and the refusal of the digital filter follows from it, whatever one thinks of the premise. The balanced transformer is where the argument met a material limit, severely in one sample and far more mildly in a later one. For a single-ended system, the case for hearing a Formula is a good deal simpler than for a balanced one.
 

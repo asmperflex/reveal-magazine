@@ -21,8 +21,8 @@ pros: ["Quick, clear treble", "More depth and range than the D30"]
 cons: ["Bass too strong in small rooms", "Some 500 hours to run in"]
 pull: "The light element can start and stop in a manner the heavier cones cannot follow, and the ear notices the change of gait."
 sources: [{"label": "Audiogon: proac response d40r or d48r", "url": "https://forum.audiogon.com/discussions/proac-response-d40r-or-d48r?sort_order=desc"}, {"label": "Audiogon: proac response d48r floorstanding speakers in mahogany finish w setup guide", "url": "https://www.audiogon.com/listings/lisbj3b8-proac-response-d48r-floorstanding-speakers-in-mahogany-finish-w-setup-guide-spikes-full-range"}, {"label": "Naim Audio Community: how to improve 252 supercap dr nds ps555dr 300dr proac d48r", "url": "https://community.naimaudio.com/t/how-to-improve-252-supercap-dr-nds-ps555dr-300dr-proac-d48r/15673/148"}, {"label": "Audiogon: proac response d48r loudspeakers rosewood full range", "url": "https://www.audiogon.com/listings/lis949j5-proac-response-d48r-loudspeakers-rosewood-full-range"}, {"label": "vickershifi.com: proac response d48 and d48r speakers", "url": "https://www.vickershifi.com/products/prod48/proac-response-d48-and-d48r-speakers"}, {"label": "sorishop.com: board view", "url": "https://www.sorishop.com/board/reviewa/board_view.html?s_key=&s_field=subject&category=&page=3&no=1175"}]
-image: {"src": "../../assets/photos/fade-proac-response-d48r-2.webp", "alt": "Two tall cabinets in figured wood veneer with a pale central stripe, one wearing its black grille, on a carpeted floor.", "fit": "cover", "tone": "graphite", "credit": "vickershifi.com"}
-thumb: {"src": "../../assets/photos/fade-proac-response-d48r-2.webp", "alt": "Two tall cabinets in figured wood veneer with a pale central stripe, one wearing its black grille, on a carpeted floor.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-proac-response-d48r-3.webp", "alt": "Grille on, grille off: black wood-grain cabinets on plinths, the uncovered one showing two woofers and the ribbon between them", "fit": "contain", "tone": "studio", "credit": "vickershifi.com"}
+thumb: {"src": "../../assets/photos/cut-proac-response-d48r-3.webp", "alt": "Grille on, grille off: black wood-grain cabinets on plinths, the uncovered one showing two woofers and the ribbon between them", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -42,9 +42,9 @@ The complaints bear this out. One owner reports boom severe enough to make some 
 
 The recommended clearances are no gentler. Accounts range from about three feet to more than six from the back wall, with three to three and a half feet at the sides. Whatever the down-firing port achieves, it has not produced a speaker that can be parked against the plaster. The kindest reading is that a rear-facing vent might have made matters worse, which is small comfort to anyone whose sofa has already claimed the middle of the room.
 
-![Grille on, grille off: black wood-grain cabinets on plinths, the uncovered one showing two woofers and a central slot.](../../assets/photos/fade-proac-response-d48r-3.webp)
+![Two tall cabinets in figured wood veneer with a pale central stripe, one wearing its black grille, on a carpeted floor](../../assets/photos/fade-proac-response-d48r-2.webp)
 
-*Grille on, grille off: black wood-grain cabinets on plinths, the uncovered one showing two woofers and a central slot. Photo: vickershifi.com.*
+*Two tall cabinets in figured wood veneer with a pale central stripe, one wearing its black grille, on a carpeted floor. Photo: vickershifi.com.*
 
 <!-- cut -->
 
@@ -70,9 +70,9 @@ The D48R is a two-way. There is no dedicated midrange unit, and the same pair of
 
 Above their range works a 60 × 10 mm ribbon with a rear damping chamber and, according to a Korean review, an alnico magnet. A ribbon's moving element is very light, which gives a sound basis for the speed and clarity its admirers describe. The crossover is Stewart Tyler's design, built with selected components, wired in multistrand OFC and split so that the speaker can be bi-wired or bi-amped.
 
-![A pair in warm reddish-brown veneer, two woofers to each tall cabinet.](../../assets/photos/fade-proac-response-d48r-1.webp)
+![The D48 with a soft-dome tweeter in place of the ribbon, in warm reddish-brown veneer](../../assets/photos/cut-proac-response-d48r-1.webp)
 
-*A pair in warm reddish-brown veneer, two woofers to each tall cabinet. Photo: vickershifi.com.*
+*The D48 with a soft-dome tweeter in place of the ribbon, in warm reddish-brown veneer. Photo: vickershifi.com.*
 
 The join between ribbon and cone is where hybrids usually confess. The light element can start and stop in a manner the heavier cones cannot follow, and the ear notices the change of gait. Here the witnesses are unusually favourable. Several who compared the ribbon and dome versions preferred the ribbon for speed, clarity, presence and, tellingly, coherence. One dissents, holding that the soft dome integrates better with dynamic drivers. It is the classic objection, made on reasonable grounds.
 

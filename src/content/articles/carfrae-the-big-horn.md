@@ -15,13 +15,14 @@ date: "2026-04-13"
 updated: "2026-12-23"
 readMinutes: 9
 price: "£21,300 / original price"
+priceUsd: 35000
 type: "Horn Loudspeaker"
 pros: ["Direct and lively", "Built in dense hardwood and birch"]
 cons: ["Early driver could shout", "Bass struggles with very small amplifiers"]
 pull: "Consistency is an unglamorous virtue, rather like punctuality, and people tend to value it after a long stretch without."
 sources: [{"label": "Enjoy the Music", "url": "https://enjoythemusic.com/ces2002/bonus/clarkjohnsen4.htm"}, {"label": "Enjoy the Music", "url": "https://enjoythemusic.com/hifishow99/sept24a.htm"}, {"label": "diyAudio: pics new 4 way azura horn system plus big bass horn", "url": "https://www.diyaudio.com/community/threads/pics-new-4-way-azura-horn-system-plus-big-bass-horn.254757/page-2"}, {"label": "Audiogon: full range carfrae big horn 2016 10 01 speakers pl17 8ps", "url": "https://www.audiogon.com/listings/full-range-carfrae-big-horn-2016-10-01-speakers-pl17-8ps"}, {"label": "What's Best Forum: whats best in highly sensitive efficient speakers", "url": "https://www.whatsbestforum.com/threads/whats-best-in-highly-sensitive-efficient-speakers.12603/page-12#post-553686"}, {"label": "AudioKarma: carfrae little big horn kits and other creation audio kits", "url": "https://audiokarma.org/forums/threads/carfrae-little-big-horn-kits-and-other-creation-audio-kits.443866/#post-5696520"}, {"label": "robbreport.com: home entertainment dont box them 238653", "url": "https://robbreport.com/gear/electronics/home-entertainment-dont-box-them-238653/"}, {"label": "World Radio History: magazine archive", "url": "https://www.worldradiohistory.com/UK/Hi-Fi/Hi-Fi-009.pdf"}]
-image: {"src": "../../assets/photos/fade-carfrae-the-big-horn-1.webp", "alt": "Decorative illustration: a pause between one driver and the next. The Big Horn itself is not pictured.", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-carfrae-the-big-horn-1.webp", "alt": "Decorative illustration: a pause between one driver and the next. The Big Horn itself is not pictured.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-carfrae-the-big-horn-1.webp", "alt": "A Carfrae Big Horn in birch, a tall curved cabinet with a single full-range driver at listening height", "fit": "cover", "tone": "graphite", "credit": "audiogon.com"}
+thumb: {"src": "../../assets/photos/fade-carfrae-the-big-horn-1.webp", "alt": "A Carfrae Big Horn in birch, a tall curved cabinet with a single full-range driver at listening height", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
 ---
 

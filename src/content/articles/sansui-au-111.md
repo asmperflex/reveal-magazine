@@ -20,8 +20,8 @@ pros: ["Warm, rich and accurate when restored", "A clean, quiet phono stage"]
 cons: ["Slightly bright in one system", "Old switches fail"]
 pull: "Some of the disagreement among owners about this amplifier's balance may begin there."
 sources: [{"label": "AudioKarma", "url": "https://audiokarma.org/forums/threads/au-111.9404/#post-74298"}, {"label": "Audiogon: sansui au 111 vacuum tube amplifier", "url": "https://forum.audiogon.com/discussions/sansui-au-111-vacuum-tube-amplifier/by_member?username=atmasphere"}, {"label": "diyAudio: sansui au111 output transformer", "url": "https://www.diyaudio.com/community/threads/sansui-au111-output-transformer.28151/"}, {"label": "AudioKarma: sansui au 111", "url": "https://audiokarma.org/forums/threads/sansui-au-111.1111916/#post-18466700"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/audio/sansui/au-111/"}, {"label": "auctions.yahoo.co.jp", "url": "https://auctions.yahoo.co.jp/jp/auction/q1252586519"}]
-image: {"src": "../../assets/photos/fade-sansui-au-111-1.webp", "alt": "The AU-111's black front panel, with gold pinstripe trim, silver knobs and toggle switches, beside the grey side cover", "fit": "cover", "tone": "graphite", "credit": "auctions.yahoo.co.jp"}
-thumb: {"src": "../../assets/photos/fade-sansui-au-111-1.webp", "alt": "The AU-111's black front panel, with gold pinstripe trim, silver knobs and toggle switches, beside the grey side cover", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-sansui-au-111-1.webp", "alt": "The AU-111's black front panel, with gold pinstripe trim, silver knobs and toggle switches, beside the grey side cover", "fit": "contain", "tone": "studio", "credit": "auctions.yahoo.co.jp"}
+thumb: {"src": "../../assets/photos/cut-sansui-au-111-1.webp", "alt": "The AU-111's black front panel, with gold pinstripe trim, silver knobs and toggle switches, beside the grey side cover", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -61,7 +61,7 @@ Output is less clear-cut. Sansui claimed 40 watts per channel and 96 watts of IH
 
 The front panel belongs to a period that expected listeners to intervene. Bass and treble controls each offer two selectable turnover points, and each can be switched out entirely. The preamplifier will also work alone, delivering a rated 2.1 volts from 710 ohms, so an owner could change half the system without discarding the other half.
 
-![The AU-111's black perforated top cover and silver-edged side trim, with a row of silver knobs along the front panel](../../assets/photos/fade-sansui-au-111-3.webp)
+![The AU-111's black perforated top cover and silver-edged side trim, with a row of silver knobs along the front panel](../../assets/photos/cut-sansui-au-111-3.webp)
 
 *The AU-111's black perforated top cover and silver-edged side trim, with a row of silver knobs along the front panel. Photo: auctions.yahoo.co.jp.*
 

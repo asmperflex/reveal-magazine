@@ -10,7 +10,7 @@ tier: "high"
 category: "loudspeakers"
 product: "Kinoshita RM-7V"
 dek: "A studio monitor of 250 kilograms photographed beside a sofa."
-summary: "A red sofa sits in front of a pair of Kinoshita RM-7Vs in the photograph below, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console."
+summary: "A red sofa sits in front of a pair of Kinoshita RM-7Vs in one owner's photograph, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console."
 date: "2026-04-06"
 updated: "2026-12-23"
 readMinutes: 9
@@ -24,7 +24,7 @@ thumb: {"src": "../../assets/photos/fade-kinoshita-rm-7v-1.webp", "alt": "Built 
 pen: "The Column"
 ---
 
-A red sofa sits in front of a pair of Kinoshita RM-7Vs in the photograph below, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console. Rey Audio, Shozo Kinoshita's company, introduced them in 1986, and the first installation was at Studio Pan in Yokohama. Masterfonics in Nashville, Studio Des Dames in Paris and Noms in London followed soon after. Only later did the model find its way to a museum and into the rooms of private owners, where the sofas are.
+A red sofa sits in front of a pair of Kinoshita RM-7Vs in one owner's photograph, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console. Rey Audio, Shozo Kinoshita's company, introduced them in 1986, and the first installation was at Studio Pan in Yokohama. Masterfonics in Nashville, Studio Des Dames in Paris and Noms in London followed soon after. Only later did the model find its way to a museum and into the rooms of private owners, where the sofas are.
 
 The studio bought a tool; the collector may see a trophy. A control room asks a monitor to report what is on the tape, however unwelcome the news. A living room usually asks a loudspeaker to make an evening agreeable. Kinoshita designed for the first request, and much of the argument about the RM-7V since then has come from people making the second.
 
