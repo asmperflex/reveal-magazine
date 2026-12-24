@@ -5,7 +5,7 @@ Dead  = 404/410, DNS failure or connection refused: fix the link or remove it.
 Blocked = 401/403/429/503 (sites that refuse robots): listed, not counted as dead.
 Usage: python3 tools/extlinkcheck.py [--report ext-links.md]
 """
-import glob, json, re, sys, urllib.request, urllib.error, concurrent.futures as cf, socket
+import glob, http.client, json, re, sys, urllib.parse, urllib.request, urllib.error, concurrent.futures as cf, socket
 
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15'
 files = sorted(glob.glob('src/content/articles/*.md')) + ['src/data/brands.json', 'src/data/site.json']
@@ -17,14 +17,15 @@ for f in files:
         where.setdefault(u, set()).add(f.split('/')[-1])
 
 def check(u):
+    ascii_url = urllib.parse.quote(u, safe="%/:=&?~#+!$,;'@()*[]")  # sources may carry accents or Chinese characters
     for method in ('HEAD', 'GET'):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(u, method=method, headers={'User-Agent': UA, 'Accept': 'text/html,*/*'}), timeout=25)
+            r = urllib.request.urlopen(urllib.request.Request(ascii_url, method=method, headers={'User-Agent': UA, 'Accept': 'text/html,*/*'}), timeout=25)
             return u, r.status
         except urllib.error.HTTPError as e:
             if method == 'HEAD' and e.code in (403, 405, 400, 404, 429, 500, 501, 503): continue
             return u, e.code
-        except (urllib.error.URLError, socket.timeout, ConnectionError) as e:
+        except (urllib.error.URLError, http.client.HTTPException, socket.timeout, ConnectionError, ValueError) as e:
             if method == 'HEAD': continue
             return u, f'error: {getattr(e, "reason", e)}'
     return u, 'error'
