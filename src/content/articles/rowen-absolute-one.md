@@ -20,8 +20,8 @@ pros: ["Clear edge to a guitar string, one listener says", "Runs cool"]
 cons: ["Brighter than one owner first allowed", "A former owner preferred early Pass"]
 pull: "One listener hears the edge of a guitar string more clearly."
 sources: [{"label": "What's Best Forum: KR Audio and Riccardo Kron", "url": "https://www.whatsbestforum.com/threads/kr-kt150rk-riccardo-kron.27322/page-2"}, {"label": "Audiogon: DACs for CD playback", "url": "https://forum.audiogon.com/discussions/absolute-top-tier-dac-for-standard-res-redbook-cd?page=46&sort_order=desc"}, {"label": "What's Best Forum: amplifiers for difficult loudspeakers", "url": "https://www.whatsbestforum.com/threads/need-an-amplifier-that-can-make-any-speaker-its-bitch.18998/page-3"}, {"label": "What's Best Forum: DAC measurements", "url": "https://www.whatsbestforum.com/threads/lampizator-dac-measurements.18792/page-5"}, {"label": "Emosound (Switzerland): Rowen Absolute One", "url": "https://emosound.ch/rowen-absolute-one/"}, {"label": "hifi-forum.de: Rowen Absolute One", "url": "https://www.hifi-forum.de/viewthread-108-7330.html"}]
-image: {"src": "../../assets/photos/fade-rowen-absolute-one-inside.webp", "alt": "Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right.", "fit": "cover", "tone": "graphite", "credit": "living.audio"}
-thumb: {"src": "../../assets/photos/fade-rowen-absolute-one-inside.webp", "alt": "Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-rowen-absolute-one-front.webp", "alt": "The Rowen Absolute One: a silver cube with a large blue-lit R on the front and the Rowen name below", "fit": "contain", "tone": "studio", "credit": "hmmusic.ch"}
+thumb: {"src": "../../assets/photos/cut-rowen-absolute-one-front.webp", "alt": "The Rowen Absolute One: a silver cube with a large blue-lit R on the front and the Rowen name below", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -85,9 +85,9 @@ For a sensitive loudspeaker in a moderate room, 65 W may be ample. For an ineffi
 
 The dual-mono layout earns its keep in stereo. With a transformer for each side, a heavy demand on the left should not pull down the supply on the right. A piano's left hand can then lean on one channel without disturbing the singer who depends on both to stay centred.
 
-![From behind, two silver aluminium cases show the business end: XLR input, binding posts, mains inlet and switch](../../assets/photos/fade-rowen-absolute-one-rear.webp)
+![Lid off: four large cylindrical capacitors in a stack, with a toroidal transformer and its wrapped wiring to the right](../../assets/photos/fade-rowen-absolute-one-inside.webp)
 
-*From behind, two silver aluminium cases show the business end: XLR input, binding posts, mains inlet and switch. Photo: audiog.com.*
+*Lid off: a stack of reservoir capacitors beside the wrapped windings of a toroidal transformer. Photo: living.audio.*
 
 The input is XLR, and its 50 kΩ impedance is an easy load for most balanced preamplifiers. Anyone with single-ended outputs alone will need to plan for that before purchase. Signal-to-noise ratio is quoted at 124 dB.
 

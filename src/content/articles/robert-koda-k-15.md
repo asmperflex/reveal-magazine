@@ -108,7 +108,7 @@ One reviewer has cautioned that the EX cannot be inserted into any system in the
 
 The later versions change the terms somewhat. The EX is reported to offer lower distortion and greater drive. The EX SuperGround adds circuitry designed to facilitate external grounding boxes, to which it is said to respond well. One owner of that version, using a Gryphon Mephisto Class A amplifier, called the pairing a "match made in heaven", citing nuance, clarity and authority. It is an encouraging report about the SuperGround, and should not be transferred wholesale to its predecessor.
 
-![The later Robert Koda K-15 EX with a white front, gold trim line and two white knobs](../../assets/photos/cut-robert-koda-k-15-ex.webp)
+![The later Robert Koda K-15 EX with a white front, gold trim line and two white knobs](../../assets/photos/cut-robert-koda-k-15-ex-solid.webp)
 
 *The later K-15 EX, which kept the two knobs and the refusal of a remote. Photo: Robert Koda.*
 

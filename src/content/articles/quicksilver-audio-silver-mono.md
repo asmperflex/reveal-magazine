@@ -23,8 +23,8 @@ pros: ["Full midrange with a gentle top", "Easy to maintain at home"]
 cons: ["List and manual give different bias figures", "Less transparent than VTL to one listener"]
 pull: "Routine setting is a job for the owner, not the service bench."
 sources: [{"label": "Steve Hoffman Music Forums: Quicksilver Audio", "url": "https://forums.stevehoffman.tv/threads/quicksilver-audio.1217631/"}, {"label": "Audiogon: VTL ST-85 against Quicksilver Silver Sixty", "url": "https://forum.audiogon.com/discussions/vtl-st-85-vs-quicksilver-silver-sixty?sort_order=desc"}, {"label": "Audiogon: used Silver 88 listing", "url": "https://www.audiogon.com/listings/lisa00ji-quicksilver-audio-silver-88-mono-tube-power-amplifier-pair-22871-tube"}, {"label": "AudioKarma: Quicksilver amplifiers", "url": "https://audiokarma.org/forums/threads/quicksilver-amplifiers.221199/page-2#post-5237318"}, {"label": "HiFiVerse: Quicksilver Audio", "url": "https://www.hifiverse.io/fr/brands/brand-quicksilver-audio"}, {"label": "StereoBuyers: Quicksilver Audio models", "url": "https://www.stereobuyers.com/stereo-equipment-and-components-we-buy/quicksilver-audio/"}, {"label": "LP Gear: Quicksilver Silver 88 specifications and price", "url": "https://www.lpgear.com/product/QUICKSILVERSIL88.html"}, {"label": "Audiogon Bluebook: Quicksilver Silver", "url": "https://www.audiogon.com/bluebook/brands/quicksilver/products/quicksilver-silver"}]
-image: {"src": "../../assets/photos/fade-quicksilver-kt88-pair.webp", "alt": "A pair of Quicksilver KT88 monoblocks, a related model and not the Silver Mono itself", "fit": "cover", "tone": "graphite", "credit": "audiophileshop.com.au"}
-thumb: {"src": "../../assets/photos/fade-quicksilver-kt88-pair.webp", "alt": "A pair of Quicksilver KT88 monoblocks, a related model and not the Silver Mono itself", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-quicksilver-silver-mono-top.webp", "alt": "A pair of Quicksilver Silver Monos from above with the tubes removed: two black transformers, three capacitors and polished steel on each", "fit": "cover", "tone": "graphite", "credit": "Audiogon listing"}
+thumb: {"src": "../../assets/photos/fade-quicksilver-silver-mono-top.webp", "alt": "A pair of Quicksilver Silver Monos from above with the tubes removed: two black transformers, three capacitors and polished steel on each", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -50,9 +50,9 @@ Respect the voltages while you are at it. A screw on top is a convenience. It do
 
 The circuit says a good deal about what its designer cared for.
 
-![A pair of Silver Monos from above with the tubes removed: two black transformers, three capacitors and polished steel on each](../../assets/photos/fade-quicksilver-silver-mono-top.webp)
+![A pair of Quicksilver KT88 monoblocks with their tubes in place, a related model and not the Silver Mono itself](../../assets/photos/fade-quicksilver-kt88-pair.webp)
 
-*A pair of Silver Monos from above with the tubes removed: two black transformers, three capacitors and polished steel on each. Photo: Audiogon listing.*
+*For the look of the thing with its tubes in place: a related Quicksilver KT88 pair, not the Silver Mono itself. Photo: audiophileshop.com.au.*
 
 Each monoblock uses two KT88 output tubes in push-pull and is rated at 90 watts. A 12AX7, a 12BH7 and a GZ34 complete the set. The first two are long-established dual triodes, the 12AX7 a high-gain type and the 12BH7 a medium-gain one. The GZ34 is a rectifier, which means the high-voltage supply passes through a vacuum tube and not through silicon diodes. A tube rectifier brings that supply up gradually and gives away some voltage under load. It is also one more tube to replace, a trade its adherents make willingly.
 

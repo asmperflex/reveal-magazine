@@ -21,8 +21,8 @@ pros: ["Adjustable shelf height", "Can grow with the system"]
 cons: ["Freedom costs some stiffness", "Check the load before adding heavy amplifiers"]
 pull: "The Aria offered a third course: buy the beginning, and add the rest when the equipment demanded it."
 sources: [{"label": "Hi-Fi World, September 1994: Apollo advertisement for the Aria (PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1994/Hi-Fi-World-1994-09.pdf"}, {"label": "Hi-Fi World, April 1996: the same system advertised (PDF)", "url": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1996/Hi-Fi-World-1996-04.pdf"}, {"label": "StereoNET: an owner's Apollo racks", "url": "https://www.stereonet.com/forums/topic/535401-apollo-hi-fi-racks/"}, {"label": "PicClick UK: Apollo Aria, five glass shelves, £45", "url": "https://picclick.co.uk/Apollo-Aria-Modular-Hi-Fi-Stand-Rack-Equipment-273196860387.html"}]
-image: {"src": "../../assets/photos/fade-apollo-aria-rack.webp", "alt": "An Apollo rack with black tubular legs and a grey tinted glass shelf, holding a silver disc player; a steel spike stands on one leg", "fit": "cover", "tone": "graphite", "credit": "StereoNET member photo"}
-thumb: {"src": "../../assets/photos/fade-apollo-aria-rack.webp", "alt": "An Apollo rack with black tubular legs and a grey tinted glass shelf, holding a silver disc player; a steel spike stands on one leg", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-apollo-aria-whole.webp", "alt": "An Apollo rack with five smoked-glass shelves between black tubular legs, a black disc player on the fourth shelf", "fit": "contain", "tone": "graphite", "credit": "StereoNET member photo"}
+thumb: {"src": "../../assets/photos/fade-apollo-aria-whole.webp", "alt": "An Apollo rack with five smoked-glass shelves between black tubular legs, a black disc player on the fourth shelf", "fit": "contain", "tone": "graphite"}
 pen: "Crossfire"
 ---
 

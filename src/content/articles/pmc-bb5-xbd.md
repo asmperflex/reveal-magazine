@@ -21,8 +21,8 @@ pros: ["Deep, fast, uncompressed bass", "Tells the truth about a mix"]
 cons: ["Very unforgiving", "Enormous"]
 pull: "An unforgiving witness still benefits from a second witness."
 sources: [{"label": "pmc-speakers.com: a history of pmc", "url": "https://pmc-speakers.com/a-history-of-pmc/"}, {"label": "pmc-speakers.com: pmc marks closure legendary bbc maida vale studios", "url": "https://pmc-speakers.com/news/pmc-marks-closure-legendary-bbc-maida-vale-studios/"}, {"label": "pmc-speakers.com: 20 years pmc loudspeaker inspiration", "url": "https://pmc-speakers.com/news/20-years-pmc-loudspeaker-inspiration/"}, {"label": "pro-light-news.pro-music-news.com", "url": "http://www.pro-light-news.pro-music-news.com/html/10/e80922pm.htm"}, {"label": "soundstore.pro: polochnaya akustika pmc bb5 se walnut", "url": "https://soundstore.pro/product/polochnaya-akustika-pmc-bb5-se-walnut/"}, {"label": "World Wide Stereo: PMC BB5XBD-A SE active", "url": "https://www.worldwidestereo.com/products/pmc-bb5xbd-a-se-active-3-way-twin-floorstanding-speakers-pair"}]
-image: {"src": "../../assets/photos/fade-pmc-bb5-xbd.webp", "alt": "Two tall black monitors flanking a mixing console, the working position for which the design was conceived.", "fit": "cover", "tone": "graphite", "credit": "vintageking.com"}
-thumb: {"src": "../../assets/photos/fade-pmc-bb5-xbd.webp", "alt": "Two tall black monitors flanking a mixing console, the working position for which the design was conceived.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-pmc-bb5-xbd-walnut.webp", "alt": "The PMC BB5-XBD in walnut veneer: two stacked cabinets, each with a large ribbed woofer, a dome midrange and a tweeter above", "fit": "contain", "tone": "studio", "credit": "playbackdistribution.com"}
+thumb: {"src": "../../assets/photos/cut-pmc-bb5-xbd-walnut.webp", "alt": "The PMC BB5-XBD in walnut veneer: two stacked cabinets, each with a large ribbed woofer, a dome midrange and a tweeter above", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -86,9 +86,9 @@ The passive cabinet is listed at 1040 mm high, 432 mm wide and 790 mm deep, at 8
 
 The active SE is listed at 17 inches wide, 81.9 inches high and 31 inches deep, at 299.2 pounds, which agrees with the open-day report of BB5 XBDs over 2 metres tall and 136 kg apiece. PMC has itself remarked that not many houses can accommodate loudspeakers over 2 metres tall and over 70 kg each. The other obstacle is money: an American dealer lists the active SE at $199,999 a pair. It is unusual for a maker to state the obstacle of size so directly, and the prospective private buyer should take the company at its word.
 
-![The walnut veneer finish on a black reflective surface, with two black woofers and a small dome tweeter on the front.](../../assets/photos/fade-pmc-bb5-xbd-walnut.webp)
+![Two tall black monitors flanking a mixing console, the working position for which the design was conceived](../../assets/photos/fade-pmc-bb5-xbd.webp)
 
-*The walnut veneer finish on a black reflective surface, with two black woofers and a small dome tweeter on the front. Photo: playbackdistribution.com.*
+*A pair at work, either side of the console they were conceived for. Photo: vintageking.com.*
 
 The walnut veneer pictured here may sit more easily among furniture, but it does nothing to shorten the wavelengths or raise the ceiling. This is the wrong loudspeaker for anyone whose listening room is a shared domestic space of ordinary proportions, with no position for a cabinet 31 inches deep and no wall into which it could properly be built. It is wrong, too, for anyone who has not yet considered the floor, the doorways and the staircase against the weight.
 

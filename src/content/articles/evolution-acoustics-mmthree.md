@@ -58,9 +58,9 @@ The difficulty taken away from the amplifier has largely been deposited in the c
 
 The acoustic logic is plain enough. Parallel surfaces at a fixed spacing favour particular frequencies; irregular ones give a reflection fewer chances to repeat itself. Varying the wall thickness spreads a panel's tendencies in a comparable way. No structure is silent, but this one is meant to keep its own contribution low and unpatterned, so that a cello's body resonance is the cello's and owes nothing to the plywood.
 
-![Stepped, curving bands of gloss black interrupt the red wood grain, a close view of the MMThree's refusal to be a plain box](../../assets/photos/fade-evolution-acoustics-mmthree-2.webp)
+![A pair of MMThree towers in red wood and black at a show, a large woofer at the top and bottom of each, either side of a rack of darTZeel electronics](../../assets/photos/fade-evolution-acoustics-mmthree-pair.webp)
 
-*Stepped, curving bands of gloss black interrupt the red wood grain, a close view of the MMThree's refusal to be a plain box. Photo: Evolution Acoustics.*
+*The whole loudspeaker at last, at a 2008 show: a woofer above, a woofer below, and the midrange and tweeter held between them. Photo: Enjoy the Music.*
 
 Within that mass sits a D'Appolito arrangement, two ceramic midrange drivers flanking a ribbon tweeter, with one 15-inch woofer above the array and another below. The system is officially described as three-way, and as time and phase aligned. Its constant-voltage crossover uses hand-matched film-and-foil capacitors, Goertz copper-foil inductors, 1 percent Mills wirewound resistors and solid-core copper wire insulated in Teflon, all soldered point to point without circuit-board traces. The resistor tolerance is a number anyone with a meter can check. What the wiring method contributes to the sound is a matter for ears and argument.
 

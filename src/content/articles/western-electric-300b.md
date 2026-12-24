@@ -21,8 +21,8 @@ pros: ["Clean midrange with fine detail", "Rated for 40,000 hours, with a five-y
 cons: ["Several owners report faulty tubes", "Costs many times a JJ", "Little power, so loudspeakers must be sensitive"]
 pull: "The specification can be checked against curves."
 sources: [{"label": "Stereophile: Feliks Arioso and the Western Electric 300B", "url": "https://stereophile.com/content/gramophone-dreams-51-feliks-audio-arioso-amplifier-western-electric-300b-tube-page-2"}, {"label": "The Absolute Sound: Western Electric 91E and 300B", "url": "https://www.theabsolutesound.com/articles/western-electric-91e-integrated-amplifier-and-300b-tube/"}, {"label": "Enjoy the Music: SV300B review (1999)", "url": "https://enjoythemusic.com/magazine/equipment/1199/sv300b.htm"}, {"label": "Audiogon: new and old 300B hum levels", "url": "https://forum.audiogon.com/discussions/we300b-new-vs-old-hum-levels"}, {"label": "Head-Fi: Western Electric B-stock tubes", "url": "https://www.head-fi.org/threads/western-electric-300b-b-stock-tubes.977690/#post-18809212"}, {"label": "AudioKarma: where to buy a 300B", "url": "https://audiokarma.org/forums/threads/300b-tube-source-recommendations.1077851/"}, {"label": "diyAudio: gassy WE 300B", "url": "https://www.diyaudio.com/community/threads/gassy-we-300b.184117/"}, {"label": "Western Electric: 300B", "url": "https://www.westernelectric.com/300b"}, {"label": "Vintage Technology Archive: Western Electric 300B", "url": "https://vintagetechnologyarchive.com/audio/western-electric/300b/"}]
-image: {"src": "../../assets/photos/fade-western-electric-300b-box.webp", "alt": "A clear-glass 300B with its black base and yellow printing, shown in a white, blue-lined box beside its test certificate and booklet.", "fit": "cover", "tone": "graphite", "credit": "wooaudio.com"}
-thumb: {"src": "../../assets/photos/fade-western-electric-300b-box.webp", "alt": "A clear-glass 300B with its black base and yellow printing, shown in a white, blue-lined box beside its test certificate and booklet.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-western-electric-300b-block.webp", "alt": "The Western Electric 300B at rest on a clear acrylic block, gold lettering on its black base and its pins in plain view", "fit": "contain", "tone": "studio", "credit": "wooaudio.com"}
+thumb: {"src": "../../assets/photos/cut-western-electric-300b-block.webp", "alt": "The Western Electric 300B at rest on a clear acrylic block, gold lettering on its black base and its pins in plain view", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -56,9 +56,9 @@ The rated average life is 40,000 hours within published limits. The standard war
 
 Some owners have begun to test that arithmetic. Four reissue tubes in a pair of parallel single-ended monoblocks still sounded excellent to their owner after more than three years and about 7,500 hours. That is under a fifth of the rated figure, but it is real use. Another owner reports that two sets of new tubes run silently in an Air Tight ATM-300, no small matter for a design whose cathode is also its heater.
 
-![The 300B at rest on a clear acrylic block, the gold lettering on its black base and its pins in plain view](../../assets/photos/melt-western-electric-300b-block.webp)
+![A clear-glass 300B with its black base in a white, blue-lined box beside its test certificate and booklet](../../assets/photos/fade-western-electric-300b-box.webp)
 
-*The 300B at rest on a clear acrylic block, the gold lettering on its black base and its pins in plain view. Photo: wooaudio.com.*
+*As it arrives: the valve in its lined box, with the test certificate and booklet. Photo: wooaudio.com.*
 
 ## Is It the Same Picture?
 
