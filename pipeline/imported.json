@@ -767,11 +767,13 @@
   "787": "grace-f9-series",
   "788": "densen-b-350",
   "789": "western-electric-91e-integrated-amplifier",
-  "790": "gato-audio-amp-150"
+  "790": "gato-audio-amp-150",
+  "791": "gryphon-audio-designs-diablo-300",
+  "792": "avalon-acoustics-tesseract",
+  "793": "luxman-m-10x"
  },
  "skipped": {
   "9": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/final-d8000-pro.md)",
-  "770": "withdrawn 2026-12-24: a third piece on the Reimyo DAP-999EX, with no photo of the machine; reimyo-dap-999ex is kept (draft kept in src/content/drafts/harmonix-reimyo-dap-999ex.md)",
   "34": "withdrawn 2026-12-23: a one-off amplifier with no photo and no price (draft kept in src/content/drafts/beard-audio-p1000.md)",
   "102": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/audio-technica-ath-adx5000.md)",
   "155": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/etymotic-er-4s.md)",
@@ -783,6 +785,7 @@
   "619": "withdrawn 2026-12-23: no usable photo of the machine could be found (draft kept in src/content/drafts/candeias-modelo-ii-d-a.md)",
   "681": "withdrawn 2026-12-24: the third piece on the Reimyo DAP-999EX, with no photo; 665 stays (draft kept in src/content/drafts/combak-reimyo-dap-999ex.md)",
   "688": "withdrawn 2026-12-24: a second piece on the Phase Linear 700, whose only photo was a Carver amplifier; 496 stays (draft kept in src/content/drafts/phase-linear-700-owners.md)",
-  "697": "withdrawn 2026-12-24: no photograph of the speaker, only a decorative picture (draft kept in src/content/drafts/aether-audio-spirit-1se.md)"
+  "697": "withdrawn 2026-12-24: no photograph of the speaker, only a decorative picture (draft kept in src/content/drafts/aether-audio-spirit-1se.md)",
+  "770": "withdrawn 2026-12-24: a third piece on the Reimyo DAP-999EX, with no photo of the machine; reimyo-dap-999ex is kept (draft kept in src/content/drafts/harmonix-reimyo-dap-999ex.md)"
  }
 }
