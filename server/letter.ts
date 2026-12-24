@@ -27,7 +27,7 @@ function frame(c: Common, m: { subject: string; preview: string; opening: string
 <div style="display:none;max-height:0;overflow:hidden">${esc(preview)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ddd8cf"><tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#f7f4ef">
-<tr><td class="pad" align="center" bgcolor="#121315" style="padding:34px 44px 30px"><a href="${origin}/" style="font:600 34px/36px ${SERIF};letter-spacing:6px;color:#efece6;text-decoration:none">REVEAL</a><div style="font:400 12px/18px ${SANS};color:#b9b4aa;padding-top:8px">Hi-End &amp; Ultra Hi-End Magazine</div></td></tr>
+<tr><td class="pad" align="center" bgcolor="#121315" style="padding:34px 44px 30px"><a href="${origin}/" style="font:600 34px/36px ${SERIF};letter-spacing:6px;color:#efece6;text-decoration:none">REVEAL</a><div style="font:400 12px/18px ${SANS};color:#b9b4aa;padding-top:8px">Journal of Acoustic &amp; Reference Audio</div></td></tr>
 <tr><td class="pad" style="padding:40px 44px 8px">
 ${p('Dear reader,')}
 ${p(m.opening)}
@@ -43,7 +43,7 @@ ${p(m.closing)}
 <p style="margin:0;font:400 12px/19px ${SANS};color:#5a564f">For reference only. All prices are reference prices. Reveal Magazine Team${postal ? `, ${esc(postal)}` : ''}</p></td></tr>
 </table></td></tr></table></body></html>`;
   const text = `REVEAL
-Hi-End & Ultra Hi-End Magazine
+Journal of Acoustic & Reference Audio
 
 Dear reader,
 
