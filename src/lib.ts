@@ -2,7 +2,7 @@ import brandList from './data/brands.json';
 import { tr, LOCALE } from './i18n';
 export { tr, LANG } from './i18n';
 export const SITE_NAME = 'Reveal';
-export const TAGLINE = tr('Journal of Acoustic & Reference Audio');
+export const TAGLINE = tr('Acoustic & Reference Journal');
 // main: shown in the navigation and on the home page. Headphones were dropped as a section (2026-12-19).
 export const CATS = {
   loudspeakers: { name: tr('Loudspeakers'), art: 'spk', main: true, dek: tr('The last link in the chain, and the first thing you see. Floorstanders and stand-mounts that turn a room into a concert hall.') },
