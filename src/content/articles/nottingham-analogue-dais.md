@@ -21,8 +21,8 @@ pros: ["Dynamic, and quiet between tracks", "Separates instruments clearly"]
 cons: ["No ordinary on/off switch", "Any fault in the bearing will show"]
 pull: "The whole arrangement depends on the platter losing as little energy as possible, which makes a weak motor an unforgiving inspector of bearings."
 sources: [{"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/176025-nottingham-analogue-studio-dais-und-groovemaster-12/&postID=2836930#post2836930"}, {"label": "Hifisentralen (Norway): i sherwoodskogen nottingham analogue studios venner", "url": "https://www.hifisentralen.no/forumet/threads/i-sherwoodskogen-nottingham-analogue-studios-venner.79664/page-2#post-2226209"}, {"label": "Audiogon: nottingham analogue dais turntables", "url": "https://www.audiogon.com/listings/lisaid16-nottingham-analogue-dais-turntables"}, {"label": "Audiogon: looking for thoughts from nottingham analog table owners", "url": "https://forum.audiogon.com/discussions/looking-for-thoughts-from-nottingham-analog-table-owners?sort_order=asc"}, {"label": "audioperfect.at", "url": "https://audioperfect.at/nottingham"}, {"label": "decoaudioshop.co.uk: nottingham analogue dais turntable", "url": "https://decoaudioshop.co.uk/products/nottingham-analogue-dais-turntable"}, {"label": "Analogue Seduction", "url": "https://www.analogueseduction.net/turntables/nottingham-analogue-dais-turntable.html"}]
-image: {"src": "../../assets/photos/fade-nottingham-analogue-dais-2.webp", "alt": "The Dais with its silver-ringed platter and black chassis; in front, the separate ribbed power box with its black knob and red LED.", "fit": "cover", "tone": "graphite", "credit": "trendaudio.ch"}
-thumb: {"src": "../../assets/photos/fade-nottingham-analogue-dais-2.webp", "alt": "The Dais with its silver-ringed platter and black chassis; in front, the separate ribbed power box with its black knob and red LED.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-nottingham-analogue-dais-whole.webp", "alt": "The Nottingham Analogue Dais whole: a deep ribbed platter on a gloss black plinth, tonearm at right and the separate power box behind", "fit": "contain", "tone": "studio", "credit": "TMR Audio"}
+thumb: {"src": "../../assets/photos/cut-nottingham-analogue-dais-whole.webp", "alt": "The Nottingham Analogue Dais whole: a deep ribbed platter on a gloss black plinth, tonearm at right and the separate power box behind", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -52,9 +52,9 @@ This is the real drive system. The belt and motor keep it topped up.
 
 The consequence one would hope to hear lies in pitch and in timing. A sustained organ pedal, the long tail of a struck piano chord or a singer holding a note without vibrato will expose any hurrying and dragging with some cruelty, and a heavy flywheel, gently fed, is a rational way of refusing to do either. It also explains why the motor can afford to be so feeble. Its small irregularities have great difficulty persuading fifty pounds of iron to do anything at short notice.
 
-![The numbered parts of the turntable, among them the silver platter, black mat, black sub-platter, marble-look plinth, arm and motor unit, and power box.](../../assets/photos/fade-nottingham-analogue-dais-1.webp)
+![The separate ribbed power box with its black knob and red LED, the ringed platter behind it](../../assets/photos/fade-nottingham-analogue-dais-2.webp)
 
-*The numbered parts of the turntable, among them the silver platter, black mat, black sub-platter, marble-look plinth, arm and motor unit, and power box. Photo: decoaudioshop.co.uk.*
+*The separate power box, with its one knob and one red light, beside the ringed platter. Photo: trendaudio.ch.*
 
 Iron brings its own liability: a large metal disc, struck, would like to ring. Four damping rings around the perimeter are there to discourage it, and on top sits a 25 mm graphite mat, so the record rests on a material quite unlike the metal below. Energy that the stylus puts into the vinyl, or that arrives from the room, should then have less chance to linger and be handed back a moment late.
 

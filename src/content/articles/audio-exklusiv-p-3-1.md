@@ -21,8 +21,8 @@ pros: ["One membrane covers the whole range, with no crossover", "Reaches 37Hz, 
 cons: ["Limited bass quantity in a large room", "Amplifiers must be chosen with care", "Left and right panels must not be swapped"]
 pull: "It would have been easy to make this loudspeaker less vulnerable to criticism."
 sources: [{"label": "Audio Exklusiv: P 3.1", "url": "https://audio-exklusiv.de/en/classic-line/95/electrostatic-p31"}, {"label": "6moons: Audio Exklusiv review", "url": "https://6moons.com/audioreview_articles/audioexklusiv/"}, {"label": "diyAudio: P 6.1 review, translated (PDF)", "url": "https://www.diyaudio.com/community/attachments/audio-exklusiv-p-6p1-translate-pdf.645119/"}, {"label": "Analog Forum (Germany): panel loudspeakers, for and against", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125746-fl%C3%A4chenstrahler-keine-hybride-vor-und-nachteile/&postID=1576230#post1576230"}, {"label": "Analog Forum (Germany): panel loudspeakers, for and against", "url": "https://www.analog-forum.de/wbboard/index.php?thread/125746-fl%C3%A4chenstrahler-keine-hybride-vor-und-nachteile/&postID=1575967#post1575967"}, {"label": "Charisma Audio: Audio Exklusiv", "url": "http://www.charismaaudio.com/?page_id=350"}, {"label": "Connect (Germany): P 3.1 review", "url": "https://www.connect.de/testbericht/dipolstrahler-audio-exklusiv-p-3-1-1078714.html"}]
-image: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-plate.webp", "alt": "Rear connection panel in dark grey metal: binding posts marked R, red and black terminals under a clear cover, and the IEC mains inlet with its power switch.", "fit": "cover", "tone": "graphite", "credit": "connect.de"}
-thumb: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-plate.webp", "alt": "Rear connection panel in dark grey metal: binding posts marked R, red and black terminals under a clear cover, and the IEC mains inlet with its power switch.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-pair.webp", "alt": "A pair of Audio Exklusiv P 3.1 panels: tall, slim, black-clothed loudspeakers with red gloss sides in a listening room", "fit": "contain", "tone": "graphite", "credit": "Dagogo"}
+thumb: {"src": "../../assets/photos/fade-audio-exklusiv-p-3-1-pair.webp", "alt": "A pair of Audio Exklusiv P 3.1 panels: tall, slim, black-clothed loudspeakers with red gloss sides in a listening room", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -69,6 +69,10 @@ Those verdicts are easier to reconcile than they look. A light membrane with no 
 A big room exposes this without mercy. Dagogo's reviewer set up the P 3.1 in a space of 18 by 38 feet, roughly 64 square metres, under a cathedral ceiling. The panels could not deliver the sound pressure he wanted, and they vibrated excessively when cranked. Moving them close to the side walls with slight toe-in brought the low-to-mid frequencies forward, but opened a hole in the stereo image. He had bought weight with the centre of the stage.
 
 He also compared the P 3.1 with MartinLogan's CLX Art, another full-range panel. The German speaker, he reckoned, was probably the smallest full-range panel ever made. It was lighter and less expensive than the American one and reached lower, to 37 Hz against 56 Hz. It still could not fill his room. Depth of bass and quantity of bass are separate properties, and the P 3.1 has more of the first than of the second.
+
+![Rear connection panel in dark grey metal: binding posts marked R, terminals under a clear cover, and the mains inlet with its power switch](../../assets/photos/fade-audio-exklusiv-p-3-1-plate.webp)
+
+*The panel at the back, with a mains inlet beside the terminals: the foil needs its own supply. Photo: connect.de.*
 
 ## The room it suits
 

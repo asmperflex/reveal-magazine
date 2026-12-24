@@ -21,8 +21,8 @@ pros: ["Warm and smooth", "Free of glare"]
 cons: ["Smaller, more distant stage in one comparison", "Wind instruments slightly dull"]
 pull: "He found the Ecosse warmer and smoother."
 sources: [{"label": "Ecosse: The Legend (PDF)", "url": "http://ecossecables.co.uk/images/pdf/ecosse-legend.pdf"}, {"label": "Ecosse: US2 Ultima (PDF)", "url": "https://www.ecossecables.co.uk/images/pdf/ecosse-us2-ultima.pdf"}, {"label": "Stone Audio: The Legend SE MkII", "url": "https://www.stoneaudio.co.uk/products/ecosse-the-legend-se-mkii"}, {"label": "Parmenter Sound: Ecosse Legend", "url": "https://www.parmentersound.com/ecosse-legend-interconnect-cable"}, {"label": "Analogue Seduction: The Legend MkII SE", "url": "https://www.analogueseduction.net/ecosse-reference/ecosse-the-legend-mkii-se-interconnects.html"}]
-image: {"src": "../../assets/photos/fade-ecosse-the-legend-coil.webp", "alt": "A coiled pair of black Ecosse Legend interconnects with dark RCA plugs lying on the maker's blue box", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-ecosse-the-legend-coil.webp", "alt": "A coiled pair of black Ecosse Legend interconnects with dark RCA plugs lying on the maker's blue box", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-ecosse-the-legend-plug.webp", "alt": "Two dark metal RCA plugs of the Ecosse Legend interconnect, their striped black cables running up past the maker’s blue box", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
+thumb: {"src": "../../assets/photos/fade-ecosse-the-legend-plug.webp", "alt": "Two dark metal RCA plugs of the Ecosse Legend interconnect, their striped black cables running up past the maker’s blue box", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -101,9 +101,9 @@ The same owner's word "flavour" cuts deepest of all. It places the character in 
 
 There is substantial praise to set against this. Hi-Fi News gave the original its annual award and judged The Legend perversely good value against high-end interconnects costing twice as much. An official Chinese-language introduction goes further, claiming its advantages become apparent against rivals costing over ¥10,000, though that is the seller's voice and should be weighed as such. None of this contradicts the owners. A reviewer may prefer a smooth cable, reward it, and mean by "agreeable" exactly what another listener means by "polite".
 
-![Dark metal RCA plugs in front of a blue box whose silver label reads The Legend SE MKII Monocrystal Interconnect](../../assets/photos/fade-ecosse-the-legend-plugs.webp)
+![A coiled pair of black Ecosse Legend interconnects with dark RCA plugs lying on the maker’s blue box](../../assets/photos/fade-ecosse-the-legend-coil.webp)
 
-*One easy check: the label on the end of the box names the version, here the SE MkII. Photo: audiog.com.*
+*The pair with its box. One easy check: a label on the end of the box names the version, here the SE MkII. Photo: audiog.com.*
 
 ## The other cable
 

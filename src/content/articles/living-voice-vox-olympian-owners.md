@@ -21,8 +21,8 @@ pros: ["Great dynamic contrast from little power", "Superb woodwork"]
 cons: ["Too sweet for one listener at Munich", "Deep electronic bass remains a question"]
 pull: "A valve stage with room to spare is less likely to flatten a sudden orchestral entry, or to harden when a soprano leans into a high note."
 sources: [{"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=6844"}, {"label": "Hi-Fi+: the sound of seven million", "url": "https://hifiplus.com/articles/the-sound-of-seven-million/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/taxonomy/term-a/769?page=1"}, {"label": "diyAudio: smallest footprint horn and driver that can reach 500 hz", "url": "https://www.diyaudio.com/community/threads/smallest-footprint-horn-and-driver-that-can-reach-500-hz.321521/page-9"}, {"label": "What's Best Forum: what are the top horn speakers in the world today vox olympian vs avantgarde", "url": "https://www.whatsbestforum.com/threads/what-are-the-top-horn-speakers-in-the-world-today-vox-olympian-vs-avantgarde-trio-vs.35006/page-25#post-992247"}, {"label": "hifivision.com: interesting stereophiles best of year", "url": "https://www.hifivision.com/threads/interesting-stereophiles-best-of-year.22386/page-3"}, {"label": "livingvoice.co.uk: vox olympian horn loudspeaker", "url": "https://www.livingvoice.co.uk/vox-olympian-horn-loudspeaker.html"}, {"label": "soundandvision.com: living voice vox olympian speaker", "url": "https://www.soundandvision.com/content/living-voice-vox-olympian-speaker"}]
-image: {"src": "../../assets/photos/fade-living-voice-vox-olympian-owners-1.webp", "alt": "The Vox Olympian from the front: dark macassar-style veneer at high gloss, a brass-coloured horn flare, curved interior panels of light wood and burl, and a light wooden plinth beneath.", "fit": "cover", "tone": "graphite", "credit": "the-ear.net"}
-thumb: {"src": "../../assets/photos/fade-living-voice-vox-olympian-owners-1.webp", "alt": "The Vox Olympian from the front: dark macassar-style veneer at high gloss, a brass-coloured horn flare, curved interior panels of light wood and burl, and a light wooden plinth beneath.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-living-voice-vox-olympian-owners-open.webp", "alt": "The Vox Olympian whole: a brass horn above burr-wood horn chambers and a dark ebony-veneer cabinet on a pale stone-like base", "fit": "contain", "tone": "studio", "credit": "livingvoice.co.uk"}
+thumb: {"src": "../../assets/photos/cut-living-voice-vox-olympian-owners-open.webp", "alt": "The Vox Olympian whole: a brass horn above burr-wood horn chambers and a dark ebony-veneer cabinet on a pale stone-like base", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -54,9 +54,9 @@ The bass horn is made by hand from laminated solid beech, 30 millimetres thick. 
 
 The midrange belongs to a Vitavox S2 compression driver with a three-inch diaphragm, an AlNiCo magnet and a custom suspension, which reaches its radial exponential beech horn through a manifold of cast bronze. The horn takes over from 300Hz. Much of the body of a voice, and most of what we recognise as the character of a violin or a clarinet, therefore falls to a diaphragm that need move only a very little. Small movements are one route to a clarinet that keeps its woody hollowness when the orchestra swells around it.
 
-![The Vox Olympian opened to view: burr-wood horn chambers in cutaway, a brass horn set above the dark ebony-veneer cabinet, and a pale stone-like base.](../../assets/photos/cut-living-voice-vox-olympian-owners-2.webp)
+![The Vox Olympian from the front: a brass-coloured horn flare, curved interior panels of light wood and burl, and a light plinth beneath](../../assets/photos/fade-living-voice-vox-olympian-owners-1.webp)
 
-*The Vox Olympian opened to view: burr-wood horn chambers in cutaway, a brass horn set above the dark ebony-veneer cabinet, and a pale stone-like base. Photo: livingvoice.co.uk.*
+*Head-on, the cabinet closes round its own curves: light wood and burl within, dark gloss veneer without. Photo: the-ear.net.*
 
 The high-frequency horn is where the material choices become most particular. A TAD 2002 compression driver, its diaphragm and former made of vacuum-deposited beryllium, feeds a modified exponential horn assembled from seven threaded sections of cast LG2 bronze. Gaskets of paper and Sylomer damp the structure. The inner surface carries a rippled relief.
 

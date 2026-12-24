@@ -21,8 +21,8 @@ pros: ["Detailed and natural beside an Acurus", "Large transformer for the money
 cons: ["Several failures are reported", "One listener heard a poor treble"]
 pull: "It is also heavy and expensive, and in a thousand-dollar product every dollar spent on it is unavailable for something else."
 sources: [{"label": "Audiogon: what used speakers to buy for 650", "url": "https://forum.audiogon.com/discussions/what-used-speakers-to-buy-for-650?sort_order=desc"}, {"label": "AudioKarma: to bi amp or not to bi amp", "url": "https://audiokarma.org/forums/threads/to-bi-amp-or-not-to-bi-amp.483149/#post-6253470"}, {"label": "Audiogon: chiro c 200 stereo power amplifier solid state", "url": "https://www.audiogon.com/listings/lisaiff8-chiro-c-200-stereo-power-amplifier-solid-state"}, {"label": "diyAudio: new member kinergetics research chiro c200", "url": "https://www.diyaudio.com/community/threads/new-member-kinergetics-research-chiro-c200.347012/#post-6017964"}, {"label": "audioreview.com", "url": "http://www.audioreview.com/product/amplification/amplifiers/chiro/c-200.html?p=2"}, {"label": "therevolverclub.com", "url": "https://www.therevolverclub.com/collections/all/products/chiro-c-200-c800"}]
-image: {"src": "../../assets/photos/fade-chiro-c-200-1.webp", "alt": "Chiro C-200 power amplifier, below, with its companion C-800 preamplifier stacked on top: black front panels, Chiro logos and standby buttons.", "fit": "cover", "tone": "graphite", "credit": "therevolverclub.com"}
-thumb: {"src": "../../assets/photos/fade-chiro-c-200-1.webp", "alt": "Chiro C-200 power amplifier, below, with its companion C-800 preamplifier stacked on top: black front panels, Chiro logos and standby buttons.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-chiro-c-200-amplifier.webp", "alt": "The Chiro C-200 power amplifier: a black front panel with the Chiro logo, a standby button and the model name", "fit": "cover", "tone": "graphite", "pos": "72% 50%", "credit": "therevolverclub.com"}
+thumb: {"src": "../../assets/photos/fade-chiro-c-200-amplifier.webp", "alt": "The Chiro C-200 power amplifier: a black front panel with the Chiro logo, a standby button and the model name", "fit": "cover", "tone": "graphite", "pos": "72% 50%"}
 pen: "The Ledger"
 ---
 
@@ -85,10 +85,6 @@ One owner would have none of this. The sound, in this account, was "squeezed out
 The choice of preamplifier matters. The C-200 needs one, as an owner plainly observed, and its input impedance is a lowish 25 kOhms, per the owner's manual. Anyone contemplating a valve model should check that its output is comfortable with that load. We have no gain or sensitivity figure to offer, so a prospective buyer would do well to try the combination and see where the volume control ends up.
 
 Valves can evidently be made to work. One owner paired the amplifier with a Sonic Frontiers SFL-1, fitted with new-old-stock Telefunken 12AX7s, and a pair of Totem 1 speakers. It is an appealing arrangement on its face: tubes chosen with care at the front, a small stand-mounted speaker at the end, and between them an amplifier with far more supply behind it than the price would lead one to expect. Other owners stayed in the family with the matching C-800 preamplifier. Another used a Rotel.
-
-![The back of the companion C-800 preamplifier, not of the C-200: rows of gold RCA jacks, video inputs, a zone 2 output and a barcode serial label.](../../assets/photos/fade-chiro-c-200-2.webp)
-
-*The back of the companion C-800 preamplifier, not of the C-200: rows of gold RCA jacks, video inputs, a zone 2 output and a barcode serial label. Photo: therevolverclub.com.*
 
 ## What the Used Price Knows
 

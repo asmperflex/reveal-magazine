@@ -48,9 +48,9 @@ Kyron's answer is a massive steel arm that reaches to the rear plates of the bas
 
 The upper and lower baffles are kept apart as well. A gap of two to three millimetres separates the section carrying the tweeters and midrange from the section carrying the woofers, with rubber pads to decouple them. The reasoning is easy to follow. Two 12-inch drivers working hard make a restless neighbour, and a midrange cone trying to render the breath before a sung phrase should not be riding on their motion. Below it all sits a substantial outrigger with adjustable spikes and protective pucks, which gives a tall, open structure a wide footing.
 
-![In a sunlit room with a rug, a dark grey gloss Kronos stands at centre among other floorstanders with wood-coloured tops](../../assets/photos/fade-kyron-audio-kronos-room.webp)
+![A sunlit room with a rug: the wood-crowned Kronos stand at the left edge and the right rear, with a pair of large grey loudspeakers of another make between them](../../assets/photos/fade-kyron-audio-kronos-room.webp)
 
-*In a sunlit room with a rug, a dark grey gloss Kronos stands at centre among other floorstanders with wood-coloured tops. Photo: 6moons.com.*
+*The Kronos are the tall pair crowned in wood, at the left edge and the right rear. The large grey loudspeakers between them are another maker’s. Photo: 6moons.com.*
 
 The box has gone, then, but its duties have been handed out: rigidity to the steel, isolation to the gap and the pads, stability to the outrigger. Steel has resonances of its own. A damped sandwich is a sensible way to subdue them, and "subdue" is the honest word for what any mechanical structure can do. Suter has exchanged one set of problems for another that he evidently preferred to solve.
 
