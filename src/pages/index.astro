@@ -6,7 +6,7 @@ import Stage from '../components/Stage.astro';
 import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, dayOfYear, fmtDay, tr, LANG } from '../lib';
 import { LOCALE } from '../i18n';
 import site from '../data/site.json';
-// The front page is reserved for ultra high-end components; high-end pieces live in their sections and brand pages.
+// The cover and the large cards are reserved for ultra high-end components; The brief takes the newest pieces of any tier.
 const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra' && e.data.kind !== 'profile')).sort(byDate);
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
 const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
@@ -28,7 +28,8 @@ const monthName = TODAY.toLocaleDateString(LOCALE, { month: 'long', timeZone: 'A
 const lead = pool.find((e) => e.data.category === 'loudspeakers') ?? pool[0];
 const rest = pool.filter((e) => e.id !== lead.id);
 const seconds = rest.slice(0, 2);
-const brief = rest.slice(2, 8);
+const shown = new Set([cover, vs, lead, ...seconds].map((e) => e?.id));
+const brief = everything.filter((e) => !shown.has(e.id) && !['profile', 'segment'].includes(e.data.kind)).sort(byDate).slice(0, 6);
 const picks = all.filter((e) => e.data.kind === 'review').sort((a, b) => (b.data.score ?? 0) - (a.data.score ?? 0));
 // Where coverage of NEW components begins: name, where the band opens on the bar (%), reference price.
 const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['Amplification', 25, '$5,000'], ['Digital', 15, '$3,000'], ['Analogue', 15, '$3,000']];
@@ -51,7 +52,7 @@ const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['A
   <div class="ticker"><div class="wrap scroll"><b>{tr('LATEST')}</b>{all.slice(0, 6).map((e) => <a href={url(e)}>{e.data.title}</a>)}</div></div>
   <section class="band" style="padding-top:clamp(36px,4vw,56px)">
     <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('Today’s edition')} · {fmtDay(TODAY)}</span><h2>{tr('The summit, this morning')}</h2><p>{tr('Only the rarest components reach the front page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art.')}</p></div><a class="more" href="/daily/">{tr('The daily archive')}</a></div>
+      <div class="sh"><div><span class="kick">{tr('Today’s edition')} · {fmtDay(TODAY)}</span><h2>{tr('The summit, this morning')}</h2><p>{tr('The rarest components lead the page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art. The brief brings the newest pieces of every class.')}</p></div><a class="more" href="/daily/">{tr('The daily archive')}</a></div>
       <div class="front">
         <Card e={lead} class="lead" hero sizes="(max-width: 700px) 100vw, 45vw" />
         <div class="seconds">{seconds.map((e) => <Card e={e} />)}</div>

@@ -2,7 +2,7 @@
 export const LANG = (process.env.REVEAL_LANG === 'vi' ? 'vi' : 'en') as 'en' | 'vi';
 export const LOCALE = LANG === 'vi' ? 'vi-VN' : 'en-GB';
 export const VI: Record<string, string> = {
-  'Journal of Acoustic & Reference Audio': 'Tạp chí Hi-End & Ultra Hi-End',
+  'Acoustic & Reference Journal': 'Tạp chí Hi-End & Ultra Hi-End',
   // categories
   'Loudspeakers': 'Loa', 'Amplification': 'Ampli', 'Digital': 'Âm thanh số', 'Analogue': 'Analog', 'Cables': 'Dây dẫn', 'Rooms & power': 'Phòng nghe & nguồn điện', 'Headphones': 'Tai nghe',
   'The last link in the chain, and the first thing you see. Floorstanders and stand-mounts that turn a room into a concert hall.': 'Mắt xích cuối cùng của hệ thống, và là thứ bạn nhìn thấy đầu tiên. Loa cây và loa bookshelf biến căn phòng thành phòng hòa nhạc.',
@@ -28,7 +28,7 @@ export const VI: Record<string, string> = {
   // home
   'Cover story': 'Bài trang bìa', 'Ultra high-end': 'Ultra hi-end', 'High-end': 'Hi-end', 'The Reveal panel': 'Ban biên tập Reveal', 'min read': 'phút đọc', 'Read the review': 'Đọc bài đánh giá', 'LATEST': 'MỚI NHẤT',
   'Today’s edition': 'Số hôm nay', 'The summit, this morning': 'Đỉnh cao, sáng nay',
-  'Only the rarest components reach the front page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art.': 'Chỉ những thiết bị hiếm nhất mới lên trang nhất: loa, ampli và nguồn phát tuyên ngôn từ những nhà đứng ở đỉnh cao của nghề.',
+  'The rarest components lead the page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art. The brief brings the newest pieces of every class.': 'Những thiết bị hiếm nhất dẫn đầu trang: loa, ampli và nguồn phát tuyên ngôn từ những nhà đứng ở đỉnh cao. Điểm tin mang tới các bài mới nhất ở mọi hạng.',
   'The brief': 'Điểm tin', 'Sample copy for layout review. Consensus scores are placeholders.': 'Nội dung mẫu để duyệt bố cục. Điểm đồng thuận là số tạm.',
   'Open the comparison': 'Mở bài so sánh', 'Compare side by side': 'So sánh cạnh nhau',
   'The theme of': 'Chủ đề tháng', 'Read the essay': 'Đọc bài luận', 'Each month, Reveal follows a family of houses and the beliefs that shape their sound.': 'Mỗi tháng, Reveal theo chân một nhóm nhà sản xuất và những niềm tin định hình âm thanh của họ.',
