@@ -20,8 +20,8 @@ pros: ["Dynamic without aggression", "Praised for its low notes"]
 cons: ["Original crossover can be a hard load", "Old wiring and joints need attention"]
 pull: "A horn that reaches low must be long and must end in a large mouth, and neither requirement sits comfortably in a British sitting room."
 sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/showthread.php?5828-Impulse-speakers"}, {"label": "Hifisentralen (Norway): impulse h2 et forsk p en trdavlegger", "url": "https://www.hifisentralen.no/forumet/threads/impulse-h2-et-fors%C3%B8k-p%C3%A5-en-tr%C3%A5davlegger.22087/#post-557412"}, {"label": "AudioKarma: original rel monochord subwoofer help please", "url": "https://audiokarma.org/forums/threads/original-rel-monochord-subwoofer-help-please.738147/#post-10000506"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/printthread.php?t=62162&pp=10"}]
-image: {"src": "../../assets/photos/cut-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer framed by a curved black panel: the tall H2 cabinet seen from the side", "fit": "contain", "tone": "graphite", "credit": "audioabattoir.com"}
-thumb: {"src": "../../assets/photos/cut-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer framed by a curved black panel: the tall H2 cabinet seen from the side", "fit": "contain", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer framed by a curved black panel: the tall H2 cabinet seen from the side", "fit": "contain", "tone": "studio", "credit": "audioabattoir.com"}
+thumb: {"src": "../../assets/photos/cut-impulse-h2-2.webp", "alt": "Dark reddish-brown veneer framed by a curved black panel: the tall H2 cabinet seen from the side", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 

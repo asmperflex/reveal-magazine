@@ -20,8 +20,8 @@ pros: ["Controls almost any loudspeaker, a dealer says", "Generous power supply"
 cons: ["Weighs a good deal for one box", "Rated output falls just short of doubling into low loads"]
 pull: "A generous supply is a way of declining to choose."
 sources: [{"label": "atoll-electronique.com: audiophile review videos", "url": "http://www.atoll-electronique.com/en/supports/audiophile-review-videos/"}, {"label": "atoll-electronique.com", "url": "http://www.atoll-electronique.com/infos/actualites-2026/"}, {"label": "rapalloav.co.nz: atoll electronique in400se integrated amplifier", "url": "https://www.rapalloav.co.nz/product/atoll-electronique-in400se-integrated-amplifier/"}, {"label": "manualslib.de: Atoll Electronique In400 Se", "url": "https://www.manualslib.de/manual/1053472/Atoll-Electronique-In400-Se.html"}]
-image: {"src": "../../assets/photos/cut-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "contain", "tone": "graphite", "credit": "rapalloav.co.nz"}
-thumb: {"src": "../../assets/photos/cut-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "contain", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "contain", "tone": "studio", "credit": "rapalloav.co.nz"}
+thumb: {"src": "../../assets/photos/cut-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 

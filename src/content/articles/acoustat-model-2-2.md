@@ -21,8 +21,8 @@ pros: ["Low distortion and an even treble as you stand or sit", "Superb with the
 cons: ["Too tall for many rooms", "Less clear than an ESS for one owner"]
 pull: "An owner can shift the balance with an amplifier, a few degrees of toe-in or a small knob at the back, but cannot have one without the other."
 sources: [{"label": "diyAudio: acoustat 1 1 1 1 2 2 with one pair 121b interfaces", "url": "https://www.diyaudio.com/community/threads/acoustat-1-1-1-1-2-2-with-one-pair-121b-interfaces.269681/"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-15#post-3156190"}, {"label": "diyAudio: capacity of acoustat monitor 4 single cell", "url": "https://www.diyaudio.com/community/threads/capacity-of-acoustat-monitor-4-single-cell.376269/"}, {"label": "diyAudio: acoustat answer man is here", "url": "https://www.diyaudio.com/community/threads/acoustat-answer-man-is-here.183168/page-46"}, {"label": "Audiogon: the question quot the acoustat delema quot", "url": "https://forum.audiogon.com/discussions/the-question-quot-the-acoustat-delema-quot/post?postid=1073093#1073093"}, {"label": "audioshark.org: acoustat owners", "url": "https://www.audioshark.org/threads/acoustat-owners.4379/"}, {"label": "Stereophile: Acoustat 2+2 loudspeaker specifications", "url": "https://www.stereophile.com/content/acoustat-22-loudspeaker-specifications"}, {"label": "Audio, October 1985 equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/80s/Audio-1985-10.pdf"}]
-image: {"src": "../../assets/photos/fade-acoustat-model-2-2-room.webp", "alt": "Four tall, dark-framed panels on red carpet, the wide 2+2s to the outside and a narrower pair within, with electronics on wooden shelves and records below.", "fit": "cover", "tone": "graphite", "credit": "diyaudio.com"}
-thumb: {"src": "../../assets/photos/fade-acoustat-model-2-2-room.webp", "alt": "Four tall, dark-framed panels on red carpet, the wide 2+2s to the outside and a narrower pair within, with electronics on wooden shelves and records below.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-acoustat-model-2-2.webp", "alt": "The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths.", "fit": "cover", "tone": "graphite", "credit": "wenwaudio.nl"}
+thumb: {"src": "../../assets/photos/fade-acoustat-model-2-2.webp", "alt": "The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -86,9 +86,9 @@ Other pairings fill in the picture. One owner uses a Jeff Rowland Model 5 with t
 
 There is also a dissenter. Driving his 2+2s from an Adcom 5800 and a mixer, he found they lacked the clarity of his ESS AMT speaker. It is one system and one opinion, but it is useful ballast. A speaker described by another long-term owner as very revealing of its source, CD or analog, will be equally frank about whatever else stands in the chain.
 
-![The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths.](../../assets/photos/fade-acoustat-model-2-2.webp)
+![Four tall, dark-framed panels on red carpet, the wide 2+2s to the outside and a narrower pair within, with electronics on wooden shelves and records below.](../../assets/photos/fade-acoustat-model-2-2-room.webp)
 
-*The Model 2+2 in a showroom: glossy black frames, beige perforated fronts and black plinths. Photo: wenwaudio.nl.*
+*Four tall, dark-framed panels on red carpet, the wide 2+2s to the outside and a narrower pair within, with electronics on wooden shelves and records below. Photo: diyaudio.com.*
 
 ## Living With Ninety-Four Inches
 
