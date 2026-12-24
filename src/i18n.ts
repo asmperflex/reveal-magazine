@@ -2,7 +2,7 @@
 export const LANG = (process.env.REVEAL_LANG === 'vi' ? 'vi' : 'en') as 'en' | 'vi';
 export const LOCALE = LANG === 'vi' ? 'vi-VN' : 'en-GB';
 export const VI: Record<string, string> = {
-  'Hi-End & Ultra Hi-End Magazine': 'Tạp chí Hi-End & Ultra Hi-End',
+  'Journal of Acoustic & Reference Audio': 'Tạp chí Hi-End & Ultra Hi-End',
   // categories
   'Loudspeakers': 'Loa', 'Amplification': 'Ampli', 'Digital': 'Âm thanh số', 'Analogue': 'Analog', 'Cables': 'Dây dẫn', 'Rooms & power': 'Phòng nghe & nguồn điện', 'Headphones': 'Tai nghe',
   'The last link in the chain, and the first thing you see. Floorstanders and stand-mounts that turn a room into a concert hall.': 'Mắt xích cuối cùng của hệ thống, và là thứ bạn nhìn thấy đầu tiên. Loa cây và loa bookshelf biến căn phòng thành phòng hòa nhạc.',

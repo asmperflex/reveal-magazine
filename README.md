@@ -12,7 +12,7 @@ Static site built with Astro. English content lives in `src/content/articles/*.m
 
 `.github/workflows/deploy.yml` builds the site and checks links once per pull request (a branch without one builds nothing). A push to `main` (or a manual run in the Actions tab) deploys:
 
-- English: https://reveal-magazine.pages.dev (Cloudflare Pages project `reveal-magazine`, production)
+- English: https://revealacoustic.com (also at https://reveal-magazine.pages.dev; Cloudflare Pages project `reveal-magazine`, production)
 - Vietnamese: https://vi.reveal-magazine.pages.dev (branch alias `vi` of the same project)
 
 and tags the commit `release-YYYY-MM-DD-HHMM` (Vietnam time), so every published version stays in git. Cloudflare also keeps every deployment (Pages > reveal-magazine > Deployments > Rollback).

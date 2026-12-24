@@ -13,7 +13,7 @@ where = {}
 for f in files:
     for u in re.findall(r'https?://[^\s"\)\]<>]+', open(f, encoding='utf-8').read()):
         u = u.rstrip('.,;')
-        if 'reveal-magazine.pages.dev' in u: continue
+        if 'reveal-magazine.pages.dev' in u or 'revealacoustic.com' in u: continue
         where.setdefault(u, set()).add(f.split('/')[-1])
 
 def check(u):
