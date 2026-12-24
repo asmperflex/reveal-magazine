@@ -1,5 +1,5 @@
 // The one way an address enters Reveal, shared by the PDF copy (functions/api/pdf.ts) and the reading gate (functions/api/join.ts).
-import { DAY, json, keyedHash, mask, token, type Context, type Env } from './env';
+import { DAY, json, keyedHash, mask, publicOrigin, token, type Context, type Env } from './env';
 import type { Mail } from './letter';
 import { deliver } from './smtp';
 
@@ -58,7 +58,7 @@ export async function post(env: Env, id: string, reader: any, origin: string, ma
   try {
     const file = attachment && (await env.ASSETS.fetch(new URL(attachment.asset, origin)));
     if (file && (!file.ok || !file.body)) throw new Error(`no ${attachment!.asset}`);
-    await deliver(env, { id, to: reader.email, mail, headers: { 'List-Unsubscribe': `<${origin}/api/letters?t=${reader.mail_token}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
+    await deliver(env, { id, to: reader.email, mail, headers: { 'List-Unsubscribe': `<${publicOrigin(origin)}/api/letters?t=${reader.mail_token}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
       attachment: file ? { filename: attachment!.filename, body: file.body! } : undefined });
     return true;
   } catch (e) {

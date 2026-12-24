@@ -6,7 +6,7 @@ import { MAIN, url } from '../lib';
 import { archive } from '../lib-archive';
 
 export const GET: APIRoute = async ({ site }) => {
-  const base = (site?.href ?? 'https://reveal-magazine.pages.dev/').replace(/\/$/, '');
+  const base = (site?.href ?? 'https://revealacoustic.com/').replace(/\/$/, '');
   const arts = await getCollection('articles');
   const brands = await getCollection('brands');
   const months = [...(await archive()).months.keys()].sort().reverse();

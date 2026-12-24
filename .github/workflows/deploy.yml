@@ -3,7 +3,7 @@ name: Build & deploy (Cloudflare Pages)
 # A pull request builds the site once (English only) and checks internal links; it prints only the PDFs of the pieces it changes.
 # A branch without a pull request builds nothing: private repositories have a monthly allowance of build minutes.
 # Pushes to main (or a manual run) print every PDF and also deploy:
-#   English    -> https://reveal-magazine.pages.dev      (production)
+#   English    -> https://revealacoustic.com      (production)
 #   The old Vietnamese alias https://vi.reveal-magazine.pages.dev now redirects to English
 #   (edition retired 2026-12-19; content kept in archive/vi, not built).
 # and tag the commit release-YYYY-MM-DD-HHMM so every published version is kept.
@@ -94,7 +94,7 @@ jobs:
       actions: write # to clear the site from the cache once it is live
     environment:
       name: production
-      url: https://reveal-magazine.pages.dev
+      url: https://revealacoustic.com
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
@@ -128,18 +128,18 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           mkdir -p vi-retired
-          printf '/* https://reveal-magazine.pages.dev/:splat 301\n' > vi-retired/_redirects
-          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=https://reveal-magazine.pages.dev/"><link rel="canonical" href="https://reveal-magazine.pages.dev/"><title>Reveal</title>\n' > vi-retired/index.html
+          printf '/* https://revealacoustic.com/:splat 301\n' > vi-retired/_redirects
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=https://revealacoustic.com/"><link rel="canonical" href="https://revealacoustic.com/"><title>Reveal</title>\n' > vi-retired/index.html
           npx --yes wrangler@4 pages deploy vi-retired --project-name "$PAGES_PROJECT" --branch vi --commit-hash "$GITHUB_SHA" --commit-dirty=true
       - name: Smoke test live sites
         run: |
-          for u in https://reveal-magazine.pages.dev/ https://reveal-magazine.pages.dev/compare/ https://reveal-magazine.pages.dev/search-index.json https://reveal-magazine.pages.dev/sitemap.xml https://reveal-magazine.pages.dev/sitemap/; do
+          for u in https://revealacoustic.com/ https://revealacoustic.com/compare/ https://revealacoustic.com/search-index.json https://revealacoustic.com/sitemap.xml https://revealacoustic.com/sitemap/; do
             ok=; for i in 1 2 3 4 5 6; do
               code=$(curl -s -o /dev/null -w '%{http_code}' "$u"); [ "$code" = 200 ] && ok=1 && break; sleep 10; done
             echo "$u -> $code" | tee -a "$GITHUB_STEP_SUMMARY"; [ -n "$ok" ] || exit 1
           done
           if [ "$MAIL_ON" = true ]; then # answers 401 (who are you?) only when the function, the database and the key are all there
-            for i in 1 2 3 4 5 6; do code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Origin: https://reveal-magazine.pages.dev' -H 'Content-Type: application/json' -d '{}' https://reveal-magazine.pages.dev/api/join); [ "$code" = 401 ] && break; sleep 10; done
+            for i in 1 2 3 4 5 6; do code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Origin: https://revealacoustic.com' -H 'Content-Type: application/json' -d '{}' https://revealacoustic.com/api/join); [ "$code" = 401 ] && break; sleep 10; done
             echo "mail desk -> $code (expect 401)" | tee -a "$GITHUB_STEP_SUMMARY"; [ "$code" = 401 ] || exit 1
           fi
           code=; for i in 1 2 3 4 5 6; do
@@ -150,7 +150,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          code=$(curl -s -o answer.json -w '%{http_code}' -X POST -H 'Origin: https://reveal-magazine.pages.dev' -H 'Content-Type: application/json' -d "{\"slug\":\"dartzeel-nhb-468\",\"email\":\"$SMTP_USER\"}" https://reveal-magazine.pages.dev/api/pdf)
+          code=$(curl -s -o answer.json -w '%{http_code}' -X POST -H 'Origin: https://revealacoustic.com' -H 'Content-Type: application/json' -d "{\"slug\":\"dartzeel-nhb-468\",\"email\":\"$SMTP_USER\"}" https://revealacoustic.com/api/pdf)
           echo "::notice title=Test letter::$code $(head -c 300 answer.json)"
           rows=$(npx --yes wrangler@4 d1 execute reveal-readers --remote --json --command "SELECT (SELECT COUNT(*) FROM readers WHERE email = '$SMTP_USER') AS saved, (SELECT COUNT(*) FROM sends WHERE slug = 'dartzeel-nhb-468') AS sent" | jq -c '.[0].results[0]')
           echo "::notice title=Address book::$rows"

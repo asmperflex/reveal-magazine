@@ -76,6 +76,8 @@ const worker = async () => {
     await page.evaluate(async () => { document.querySelectorAll('img').forEach((i) => (i.loading = 'eager')); await Promise.all([...document.images].map((i) => i.decode().catch(() => {}))); await document.fonts.ready; });
     await page.evaluate(bleed);
     const piece = JSON.parse(await page.locator('#piece').textContent());
+    // Links to other pieces lead to the magazine, not to the little server this page is printed from.
+    await page.evaluate((site) => document.querySelectorAll('a[href^="/"]').forEach((a) => (a.href = site + a.getAttribute('href'))), piece.site);
     const broken = await page.evaluate(() => [...document.images].filter((i) => !i.naturalWidth).length);
     if (bad.length || broken) problems.push(`${slug}: ${broken} broken images, missing ${bad.join(', ')}`);
     // A fixed date keeps an unchanged piece byte-identical, so a deploy only uploads what changed.

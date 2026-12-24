@@ -1,6 +1,6 @@
 // POST /api/join { email, letters?, consent?, page, website? }   the reading gate: enters the reader and opens every piece on this browser.
 // A letter goes out only to those who ticked the box, to confirm it.
-import { json, type Context } from '../../server/env';
+import { json, publicOrigin, type Context } from '../../server/env';
 import { joinLetter } from '../../server/letter';
 import { admit, book, closed, CLOSED, post, remember, sameSite, tidy } from '../../server/readers';
 
@@ -17,6 +17,6 @@ export const onRequestPost = async (ctx: Context) => {
   const { reader, ip, now, full } = seat, ask = body.letters === true && reader.letters === 'pending' && !full;
   const id = await book(env, reader, ask ? 'letter' : '', ip, now);
   // The piece opens whether or not the post goes out: a reader never waits on our mail.
-  ctx.waitUntil(Promise.all([tidy(env, reader, now), ask && post(env, id, reader, origin, joinLetter({ origin, page, token: reader.mail_token, replies: !!env.MAIL_REPLY_TO, postal: env.MAIL_POSTAL }))]));
+  ctx.waitUntil(Promise.all([tidy(env, reader, now), ask && post(env, id, reader, origin, joinLetter({ origin: publicOrigin(origin), page, token: reader.mail_token, replies: !!env.MAIL_REPLY_TO, postal: env.MAIL_POSTAL }))]));
   return remember(reader, { letters: body.letters === true ? reader.letters : undefined });
 };

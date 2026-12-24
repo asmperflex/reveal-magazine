@@ -16,6 +16,9 @@ export interface Env {
 export interface Context { request: Request; env: Env; params: Record<string, string>; waitUntil(p: Promise<unknown>): void }
 
 export const DAY = 864e5;
+// Letters and the links in them always carry the magazine's own address, whichever one the reader came by.
+const HOME = 'https://revealacoustic.com', ALIASES = ['https://reveal-magazine.pages.dev', 'https://www.revealacoustic.com'];
+export const publicOrigin = (origin: string) => (ALIASES.includes(origin) ? HOME : origin);
 export const token = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b.toString(16).padStart(2, '0')).join('');
 export const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...headers } });

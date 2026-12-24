@@ -3,7 +3,7 @@
 Một cơ chế duy nhất: khách để lại email ở **cổng đọc** hoặc ở **nút PDF**, máy chủ ghi vào cùng một bảng, trình duyệt nhớ 400 ngày (tự gia hạn mỗi lần dùng). Sau đó mọi bài mở hết và nút PDF chỉ cần một lần bấm.
 
 ## Bật lên (làm một lần)
-Khi chưa có mật khẩu gửi thư, trang chạy như cũ: không cổng, không nút. Không cần tên miền riêng: chạy được ngay trên địa chỉ pages.dev, và đổi tên miền sau không phải sửa gì ở phần này.
+Khi chưa có mật khẩu gửi thư, trang chạy như cũ: không cổng, không nút. Không cần tên miền riêng: chạy được cả trên địa chỉ pages.dev. Thư và link trong thư luôn ghi tên miền chính https://revealacoustic.com (`HOME` trong `server/env.ts`); đổi tên miền thì sửa ở đó và ở `astro.config.mjs`.
 
 1. **Mật khẩu ứng dụng của Gmail.** Bật xác minh 2 bước cho hộp thư gửi, rồi tạo tại https://myaccount.google.com/apppasswords. Lưu vào GitHub > Settings > Secrets and variables > Actions > New repository secret, tên `SMTP_PASSWORD`.
 2. **Quyền D1.** Cloudflare > My Profile > API Tokens > token đang dùng > Edit > Add more: `Account`, `D1`, `Edit` > lưu. Mã token không đổi.

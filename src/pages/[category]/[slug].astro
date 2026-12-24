@@ -18,7 +18,7 @@ const d = e.data;
 const { Content, headings } = await render(e);
 const c = CATS[d.category];
 // Distinct outlets behind the piece, named honestly (no claim of owner forums unless one is cited).
-const OUTLETS: Record<string, string> = { 'stereophile.com': 'Stereophile', 'theabsolutesound.com': 'The Absolute Sound', 'hifinews.com': 'Hi-Fi News', 'whathifi.com': 'What Hi-Fi?', 'soundstageultra.com': 'SoundStage! Ultra', 'ecoustics.com': 'eCoustics', 'theaudiobeat.com': 'The Audio Beat', 'hifiplus.com': 'Hi-Fi+', 'stereonet.com': 'StereoNET', 'hifireport.com': 'HiFi Report', 'reveal-magazine.pages.dev': 'Reveal' };
+const OUTLETS: Record<string, string> = { 'stereophile.com': 'Stereophile', 'theabsolutesound.com': 'The Absolute Sound', 'hifinews.com': 'Hi-Fi News', 'whathifi.com': 'What Hi-Fi?', 'soundstageultra.com': 'SoundStage! Ultra', 'ecoustics.com': 'eCoustics', 'theaudiobeat.com': 'The Audio Beat', 'hifiplus.com': 'Hi-Fi+', 'stereonet.com': 'StereoNET', 'hifireport.com': 'HiFi Report', 'reveal-magazine.pages.dev': 'Reveal', 'revealacoustic.com': 'Reveal' };
 const outlets = [...new Set(d.sources.map((s) => { try { const h = new URL(s.url).hostname.replace(/^www\./, ''); return OUTLETS[h] ?? (s.label.split(':')[0].trim()); } catch { return s.label.split(':')[0].trim(); } }))];
 const rivals = d.rivals ? await getEntry('articles', d.rivals) : undefined;
 const bmap = Object.fromEntries((await getCollection('brands')).map((b) => [b.id, b.data.name]));
