@@ -10,7 +10,7 @@ Static site built with Astro. English content lives in `src/content/articles/*.m
 
 ## Deploy (test hosting)
 
-`.github/workflows/deploy.yml` builds both editions and checks links on every push. A push to `main` (or a manual run in the Actions tab) deploys:
+`.github/workflows/deploy.yml` builds the site and checks links once per pull request (a branch without one builds nothing). A push to `main` (or a manual run in the Actions tab) deploys:
 
 - English: https://reveal-magazine.pages.dev (Cloudflare Pages project `reveal-magazine`, production)
 - Vietnamese: https://vi.reveal-magazine.pages.dev (branch alias `vi` of the same project)

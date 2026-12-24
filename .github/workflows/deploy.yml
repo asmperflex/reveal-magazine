@@ -1,7 +1,8 @@
 name: Build & deploy (Cloudflare Pages)
 
-# Every push builds the site (English only) and checks internal links.
-# Pushes to main (or a manual run) also deploy:
+# A pull request builds the site once (English only) and checks internal links; it prints only the PDFs of the pieces it changes.
+# A branch without a pull request builds nothing: private repositories have a monthly allowance of build minutes.
+# Pushes to main (or a manual run) print every PDF and also deploy:
 #   English    -> https://reveal-magazine.pages.dev      (production)
 #   The old Vietnamese alias https://vi.reveal-magazine.pages.dev now redirects to English
 #   (edition retired 2026-12-19; content kept in archive/vi, not built).
@@ -10,13 +11,15 @@ name: Build & deploy (Cloudflare Pages)
 
 on:
   push:
-    branches: ['**']
+    branches: [main]
+    paths-ignore: ['docs/**', 'archive/**', 'README.md']
   pull_request:
+    paths-ignore: ['docs/**', 'archive/**', 'README.md']
   workflow_dispatch:
 
 concurrency:
   group: deploy-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }} # a newer push replaces the build; a deploy is never cut short
 
 env:
   CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
@@ -34,22 +37,33 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     env:
       MAIL_ON: ${{ secrets.SMTP_PASSWORD != '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2 # the pull request's base, to see which pieces changed
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Editorial gate (docs/editorial/STYLEBOOK.md)
         run: python3 tools/editorial_gate.py
       - run: npm ci
+      - name: Which PDFs to print (all of them, unless a pull request leaves the PDF edition alone)
+        if: github.event_name == 'pull_request'
+        run: |
+          git diff --name-only --diff-filter=d HEAD^1 HEAD > changed.txt
+          if grep -qE '^(tools/pdf/|src/pages/print/|src/styles/(print|fonts)\.css|package(-lock)?\.json)' changed.txt; then exit 0; fi
+          # The first four are the pieces tools/mail/test.mjs reads.
+          PIECES=$({ printf '%s\n' dartzeel-nhb-468 dartzeel-vs-ch-precision magico-m9 magico-a5
+            sed -nE 's#^src/content/articles/(.+)\.md$#\1#p' changed.txt; } | sort -u | tr '\n' ' ')
+          echo "PDF_PIECES=$PIECES" >> "$GITHUB_ENV"
       - name: Build with the PDF edition, the reading gate and the PDF mail
-        run: npm run pdf
+        run: npm run pdf -- dist $PDF_PIECES
         env:
           REVEAL_MAIL: '1'
       - name: QA - reading gate and PDF mail, end to end
@@ -70,12 +84,14 @@ jobs:
 
   deploy:
     needs: build
+    timeout-minutes: 45
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     env:
       MAIL_ON: ${{ secrets.SMTP_PASSWORD != '' }}
     permissions:
       contents: write
+      actions: write # to clear the site from the cache once it is live
     environment:
       name: production
       url: https://reveal-magazine.pages.dev
@@ -145,3 +161,8 @@ jobs:
           git tag "$TAG" "$GITHUB_SHA"
           git push origin "$TAG"
           echo "Tagged $TAG" >> "$GITHUB_STEP_SUMMARY"
+      - name: Clear the site from the cache (2 GB; kept after a failure so the deploy can be run again)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh cache delete "site-$GITHUB_RUN_ID"
