@@ -14,8 +14,8 @@ summary: "One admirer calls the Citation XX \"the arc-welder,\" and it is a good
 date: "2026-04-11"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,200 / 1982"
-priceUsd: 1200
+price: "DM 19,000 / Germany, 1983 (about $7,500 then)"
+priceUsd: 7500
 type: "Power Amplifier"
 pros: ["Ranked by some among the best ever made", "Low feedback by design"]
 cons: ["Less reliable than a McIntosh", "Capacitors age"]
@@ -70,7 +70,7 @@ Construction was by Shin Shirasuna in Japan, and it is dense. One observer repor
 
 The paper trail around this amplifier is a muddle, and it is better to lay it out than to pick favourites.
 
-Take the price. One enthusiast gives $7,500 in 1982. Another cites $15,800 in Australia. A vintage archive states a verified list price of $1,200 in 1982. Currency alone does not obviously explain the spread. The amplifier is remembered as extremely expensive, which makes the lowest figure the odd one out, but memory is not a price list.
+Take the price. One enthusiast gives $7,500 in 1982. Another cites $15,800 in Australia. A vintage archive states a list price of $1,200 in 1982. The German price of the day, 19,000 Deutschmarks, was worth about $7,500, which supports the first figure and leaves the lowest as the odd one out. It also agrees with memory, in which the amplifier was extremely expensive.
 
 Current is simpler. Harman's own technical note says 100 amperes peak; one enthusiast's account says 200. The manufacturer's figure is the one to hold on to. In a related puzzle, a reader of the owner's manual went looking for a figure of 200 per channel, quoted as volts, and could not find it.
 

@@ -21,8 +21,8 @@ pros: ["Dead quiet in one owner's system", "Two flexible phono inputs"]
 cons: ["One ageing part fails often", "Plain appearance"]
 pull: "It was meant to be the whole control centre of a stereo system, and the word whole should be taken literally."
 sources: [{"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/apt-holman-preamplifier-review-vintage-audio.28310/"}, {"label": "diyAudio: apt holman preamps and relay repair", "url": "https://www.diyaudio.com/community/threads/apt-holman-preamps-and-relay-repair.395279/#post-7293841"}, {"label": "AudioKarma: fuses on apt holman preamp", "url": "https://audiokarma.org/forums/threads/fuses-on-apt-holman-preamp.666314/"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/is-the-preamp-solved.69096/page-5"}, {"label": "worthpoint.com: apt corporation holman preamplifier 162311059", "url": "https://www.worthpoint.com/worthopedia/apt-corporation-holman-preamplifier-162311059"}, {"label": "ebth.com: two apt corporation amplifiers", "url": "https://www.ebth.com/items/9589425-two-apt-corporation-amplifiers"}]
-image: {"src": "../../assets/photos/fade-apt-holman-preamplifier-1.webp", "alt": "Black faceplate beneath a silver lid: large phono, volume and balance knobs, and a single red power button.", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-apt-holman-preamplifier-1.webp", "alt": "Black faceplate beneath a silver lid: large phono, volume and balance knobs, and a single red power button.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-apt-holman-preamplifier-1.webp", "alt": "Black faceplate beneath a silver lid: large phono, volume and balance knobs, and a single red power button.", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/cut-apt-holman-preamplifier-1.webp", "alt": "Black faceplate beneath a silver lid: large phono, volume and balance knobs, and a single red power button.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -58,7 +58,7 @@ The phono stage asks for a more qualified sentence. Its RIAA equalisation is rat
 
 One further condition attaches to the measurements, and it is easily overlooked. The line output performed at its best at about 0.4 volts, well under the 2 volts of the rating. The sensible partner is a power amplifier that delivers most of its power from an input near that level; one that wants much more will draw the preamplifier away from its best point. This is a quiet requirement. It should still be met.
 
-![Seen at an angle, the black face sets out volume, balance, bass and treble, with nothing hidden behind a door.](../../assets/photos/fade-apt-holman-preamplifier-2.webp)
+![Seen at an angle, the black face sets out volume, balance, bass and treble, with nothing hidden behind a door.](../../assets/photos/cut-apt-holman-preamplifier-2.webp)
 
 *Seen at an angle, the black face sets out volume, balance, bass and treble, with nothing hidden behind a door. Photo: auralhifi.com.*
 

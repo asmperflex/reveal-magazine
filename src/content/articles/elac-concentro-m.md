@@ -14,15 +14,15 @@ summary: "A loudspeaker leaves the factory with its dispersion decided. The room
 date: "2026-06-10"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$45,000 / pair"
+price: "$45,000 / pair, M 807"
 priceUsd: 45000
 type: "Floorstanding Speaker"
 pros: ["Dispersion can be set in twenty-five ways", "Settings stayed coherent in practice"]
 cons: ["Setting up takes patience", "Placement still has to be judged by ear"]
 pull: "A speaker beside bare plaster need not radiate like its partner beside a heavy curtain or an open doorway."
 sources: [{"label": "w.elac.com", "url": "https://w.elac.com/concentro-m"}, {"label": "elac.com", "url": "https://elac.com/de/concentro-m"}, {"label": "elac.com", "url": "https://elac.com/de/m807"}, {"label": "Hi-Fi+: elac concentro m 807", "url": "https://hifiplus.com/articles/elac-concentro-m-807/"}, {"label": "monoandstereo.com", "url": "https://www.monoandstereo.com/?p=5224"}, {"label": "Hi-Fi+", "url": "https://hifiplus.com/articles/page/18/?page=216"}, {"label": "What's Best Forum: does anyone understand the elac speaker designs that make them sound so", "url": "https://www.whatsbestforum.com/threads/does-anyone-understand-the-elac-speaker-designs-that-make-them-sound-so-competitive-to-wilsons-and-magicos-and-even-better-than-these-at-shows.30894/#post-656404"}, {"label": "Hifisentralen (Norway): audiophile no", "url": "https://www.hifisentralen.no/forumet/hi-fi/butikker/audiophile-no.32351/page-68"}, {"label": "Audiogon: afterdark netone ethernet sfp switch ext clk transports", "url": "https://www.audiogon.com/listings/lisbj5h7-afterdark-netone-ethernet-sfp-switch-ext-clk-transports"}, {"label": "Hifisentralen (Norway): concentro s 509  ny modell i elac sin flaggskipserie", "url": "https://www.hifisentralen.no/forumet/threads/concentro-s-509-%E2%80%93-ny-modell-i-elac-sin-flaggskipserie.98972/"}, {"label": "elac-china.com", "url": "https://elac-china.com/concentro-m-2"}, {"label": "elacsound.nl", "url": "https://elacsound.nl/series/concentro-m/"}]
-image: {"src": "../../assets/photos/fade-elac-concentro-m-1.webp", "alt": "The Elac Concentro M in gloss black, standing on its silver spiked base, with a woofer mounted on the flank", "fit": "cover", "tone": "graphite", "credit": "elacsound.nl"}
-thumb: {"src": "../../assets/photos/fade-elac-concentro-m-1.webp", "alt": "The Elac Concentro M in gloss black, standing on its silver spiked base, with a woofer mounted on the flank", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-elac-concentro-m-1.webp", "alt": "The Concentro M 807 in gloss black, standing on its silver base, with a woofer mounted on the flank", "fit": "contain", "tone": "studio", "credit": "elacsound.nl"}
+thumb: {"src": "../../assets/photos/cut-elac-concentro-m-1.webp", "alt": "The Concentro M 807 in gloss black, standing on its silver base, with a woofer mounted on the flank", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -48,9 +48,9 @@ That was the fixed answer. The original was later succeeded by the Concentro M.2
 
 The M 807 keeps the idea of a centre and rebuilds everything around it. A JET 6c planar tweeter sits in the middle of a circle of six 40 mm A-XR high-midrange drivers, the arrangement Elac calls VXe. Two 115 mm AS-XR units handle the lower midrange, and two 250 mm AS cone woofers fire from the sides. That makes eleven drivers in a four-way system, priced at £37,000, €44,000 or $45,000 per pair.
 
-![A later version of the Concentro M: six small drivers circle a yellow-slatted centre, with a large woofer below](../../assets/photos/fade-elac-concentro-m-2.webp)
+![The Concentro M 807 up close: six small drivers circle the yellow-slatted JET tweeter, with a midrange cone below](../../assets/photos/fade-elac-concentro-m-2.webp)
 
-*A later version of the Concentro M: six small drivers circle a yellow-slatted centre, with a large woofer below. Photo: Elac.*
+*The Concentro M 807 up close: six small drivers circle the yellow-slatted JET tweeter, with a midrange cone below. Photo: Elac.*
 
 The new division falls at 650 Hz. With crossovers at 150, 650 and 2650 Hz, the span that one ring radiator largely managed in the original is now shared, each section covering roughly two octaves. The small drivers of the array are relieved of the long excursions that lower frequencies require. The 115 mm pair, in turn, is spared the upper region, where cones of that size begin to narrow their output. The price of this specialisation is one more transition, placed in the thick of the vocal range, where the ear is unforgiving about changes of texture. A baritone's chest tone and the consonants that ride above it now come from different cones, and they must still sound like one man.
 
@@ -69,10 +69,6 @@ The M 807 weighs 62 kg against the original's 90. It is 110 mm shorter at 1340 m
 Yet the quoted bandwidth is the same, 24 Hz to 50 kHz, and so is the sensitivity of 88 dB. A shared lower limit is no guarantee of equal ease when an organ pedal is held at high level, since less cone area must travel further to move the same air. Buyers with large rooms and a taste for sustained low bass should make that their first audition question. The push-push principle carries over, with the opposed woofers setting their reaction forces against each other, and placing them on the flanks leaves the front baffle to the array and the lower midrange.
 
 The reflex port fires downward. Its output meets the floor at a distance largely fixed by the design, which should make its loading less dependent on what stands behind the cabinet. The side woofers remain very much the room's business. Nearby walls or furniture deserve attention, because a dispersion switch is no cure for a corner that booms.
-
-![A later version of the Concentro M in gloss black on its silver base, with the side woofer in view alongside the central driver cluster](../../assets/photos/fade-elac-concentro-m-3.webp)
-
-*A later version of the Concentro M in gloss black on its silver base, with the side woofer in view alongside the central driver cluster. Photo: Elac.*
 
 Inside, the walls are non-parallel, which discourages the orderly standing waves that form between facing surfaces, and six-axis milled bracing divides large panels into stiffer, smaller ones. The extensive crossover uses film capacitors, air-core coils and MOX resistors, with Van den Hul internal wiring. Air-core coils have no magnetic core to saturate when current rises, though they need more copper for a given inductance. The finishes include high-gloss black or white, with decorative rings in black or grey.
 

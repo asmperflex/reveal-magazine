@@ -14,13 +14,14 @@ summary: "The right channel of this amplifier runs upside down. Its input is wir
 date: "2026-06-16"
 updated: "2026-12-23"
 readMinutes: 10
+price: "£18,650 / Hi-Fi+"
 type: "Integrated Amplifier"
 pros: ["250 watts into eight ohms", "Extra gain for quiet sources"]
 cons: ["Slightly lean with revealing speakers", "Valve sources need checking for DC"]
 pull: "The obvious route to a powerful linear amplifier is heavy and hot."
 sources: [{"label": "analogdomain.eu", "url": "https://www.analogdomain.eu/index.php?option=com_content&view=article&id=29&Itemid=30"}, {"label": "analogdomain.eu: isis m75dmk2", "url": "https://www.analogdomain.eu/images/stories/isis_m75dmk2.pdf"}, {"label": "monoandstereo.com: analog domain isis interview with angel despotov", "url": "https://www.monoandstereo.com/analog-domain-isis-interview-with-angel-despotov/"}, {"label": "Hi-Fi+: analog domain the isis m75d integrated amplifier", "url": "https://test.hifiplus.com/articles/analog-domain-the-isis-m75d-integrated-amplifier/"}, {"label": "Hi-Fi Advice: integrated amplifier reviews", "url": "https://www.hifi-advice.com/blog/amplifier-reviews/integrated-amplifier-reviews/analog-domain-m75d-and-m75p/"}, {"label": "What's Best Forum: analog domain the isis", "url": "https://www.whatsbestforum.com/threads/analog-domain-the-isis.13162/"}, {"label": "diyAudio: 4kw amp and it aint no class d", "url": "https://www.diyaudio.com/community/threads/4kw-amp-and-it-aint-no-class-d.295443/"}, {"label": "Audiogon: solid state 2017 09 12 amplifiers", "url": "https://www.audiogon.com/listings/solid-state-2017-09-12-amplifiers"}, {"label": "Audiogon: gryphon diablo 300 at the top of integrated amps", "url": "https://forum.audiogon.com/discussions/gryphon-diablo-300-at-the-top-of-integrated-amps/post?postid=1455665"}, {"label": "soundglory.com: analog domain isis m75p mk3 power amplifier250w", "url": "https://soundglory.com/en/product/analog-domain-isis-m75p-mk3-power-amplifier%ef%bc%88250w%ef%bc%89/"}, {"label": "concertoaudio.co.uk", "url": "https://concertoaudio.co.uk/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=27&Itemid=55&vmcchk=1&Itemid=55"}]
-image: {"src": "../../assets/photos/fade-analog-domain-the-isis-1.webp", "alt": "Silver above, black in front: two red displays flank the silver rotary control, with four buttons to each side.", "fit": "cover", "tone": "graphite", "credit": "Analog Domain"}
-thumb: {"src": "../../assets/photos/fade-analog-domain-the-isis-1.webp", "alt": "Silver above, black in front: two red displays flank the silver rotary control, with four buttons to each side.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-analog-domain-the-isis-1.webp", "alt": "Silver above, black in front: two red displays flank the silver rotary control, with four buttons to each side.", "fit": "contain", "tone": "studio", "credit": "Analog Domain"}
+thumb: {"src": "../../assets/photos/cut-analog-domain-the-isis-1.webp", "alt": "Silver above, black in front: two red displays flank the silver rotary control, with four buttons to each side.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -42,7 +43,7 @@ The clearance rule is plainer. There is no fan. Heat leaves by convection, and a
 
 The warning about valve sources concerns direct current, which can cook a voice coil. The Isis has DC protection, along with circuits that watch for short circuits, excess temperature, clipping and sustained overload, but the manual would clearly prefer that the problem never reached them. Another precaution needs no attention from the owner. A subsonic filter at 7 Hz keeps infrasonic energy, the slow heaving of a warped record for instance, away from the loudspeakers.
 
-![From this angle the vented heatsink fins come into view behind the black fascia, a reminder that cooling here depends on open air.](../../assets/photos/fade-analog-domain-the-isis-2.webp)
+![From this angle the vented heatsink fins come into view behind the black fascia, a reminder that cooling here depends on open air.](../../assets/photos/cut-analog-domain-the-isis-2.webp)
 
 *From this angle the vented heatsink fins come into view behind the black fascia, a reminder that cooling here depends on open air. Photo: Analog Domain.*
 
@@ -62,7 +63,7 @@ One owner who had been living with large Krell monoblocks heard something consis
 
 The casework follows a similar line of thought. The top and bottom plates are machined on their inner faces into a latticework, a structure chosen for rigidity and low resonance, and the chassis is finished in a latex coating.
 
-![The matte black version on its four dark feet, with the two red displays, central volume control and row of illuminated buttons.](../../assets/photos/fade-analog-domain-the-isis-3.webp)
+![The matte black version on its four dark feet, with the two red displays, central volume control and row of illuminated buttons.](../../assets/photos/cut-analog-domain-the-isis-3.webp)
 
 *The matte black version on its four dark feet, with the two red displays, central volume control and row of illuminated buttons. Photo: Analog Domain.*
 

@@ -14,13 +14,15 @@ summary: "Why would a transistor amplifier keep a capacitor at its output when n
 date: "2026-04-07"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£1,290 / 2012"
+priceUsd: 2000
 type: "Integrated Amplifier"
 pros: ["Dynamic sound with small loudspeakers", "Upgradeable with internal modules"]
 cons: ["Hum from the phono module in quiet rooms", "Bass control could be firmer"]
 pull: "Heed wants the overload manners it associates with tubes while keeping the noise and control figures of a competent transistor design."
 sources: [{"label": "heedaudio.com: Heed Obelisk Si manual 1.1 EN", "url": "http://heedaudio.com/downloads/Heed_Obelisk_Si_manual_1.1_EN.pdf"}, {"label": "heedaudio.com: Heed Obelisk PRE manual 1.1 EN", "url": "http://heedaudio.com/downloads/Heed_Obelisk_PRE_manual_1.1_EN.pdf"}, {"label": "heedaudio.com", "url": "https://heedaudio.com/"}, {"label": "High Fidelity (Poland): @nowosci 1308", "url": "https://www.highfidelity.pl/@nowosci-1308&lang="}, {"label": "6moons: system 2", "url": "https://www.6moons.com/audioreviews/systemreview2/system_2.html"}, {"label": "Audiogon: heed obelisk si stereo integrated amplifier x2 power supply 21912 solid state", "url": "https://www.audiogon.com/listings/lis9ii6a-heed-obelisk-si-stereo-integrated-amplifier-x2-power-supply-21912-solid-state"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/124246-phonoteil-f%C3%BCr-heed-obelisk/&postID=1555012#post1555012"}, {"label": "Naim Audio Community: super integrated", "url": "https://community.naimaudio.com/t/super-integrated/46389/59"}, {"label": "Hifisentralen (Norway): heeds venner", "url": "https://www.hifisentralen.no/forumet/threads/heeds-venner.65478/page-4"}, {"label": "hautefidelite-hifi.com: heed obelisk si 30 anniversaire alimentation x2 30", "url": "https://www.hautefidelite-hifi.com/bancs-essais/heed-obelisk-si-30-anniversaire-alimentation-x2-30"}, {"label": "techradar.com: heed obelisk si 287825", "url": "https://www.techradar.com/reviews/audio-visual/hi-fi-and-audio/amplifiers/heed-obelisk-si-287825/review"}]
-image: {"src": "../../assets/photos/fade-heed-audio-obelisk-si-1.webp", "alt": "A later version of the Obelisk Si in black, with two large knobs, a small display window and a power supply stacked beneath. The left knob carries a scale from 1 to 5.", "fit": "cover", "tone": "graphite", "credit": "hautefidelite-hifi.com"}
-thumb: {"src": "../../assets/photos/fade-heed-audio-obelisk-si-1.webp", "alt": "A later version of the Obelisk Si in black, with two large knobs, a small display window and a power supply stacked beneath. The left knob carries a scale from 1 to 5.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-heed-audio-obelisk-si-2.webp", "alt": "The Obelisk Si III with its black front panel, two large silver knobs with numbered scales and blue indicator lights", "fit": "contain", "tone": "studio", "credit": "hifi.co.nz"}
+thumb: {"src": "../../assets/photos/cut-heed-audio-obelisk-si-2.webp", "alt": "The Obelisk Si III with its black front panel, two large silver knobs with numbered scales and blue indicator lights", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -76,9 +78,9 @@ Loudspeaker choices complicate the picture further. An owner running Salk Archos
 
 The Totem Rainmaker, quoted at 87.5 dB into 4 ohms, is a harder case. A would-be buyer weighing that match took comfort in reviews that credit Heed amplifiers with doing more than their modest ratings suggest. Reputation is thin insurance for a particular speaker in a particular room. The sensible course is to hear the two together, at the levels intended, before counting on 65 watts or paying for 80.
 
-![A later version of the model seen with its black front panel, two large silver knobs with numbered scales, blue indicator lights and vented black top cover.](../../assets/photos/fade-heed-audio-obelisk-si-2.webp)
+![The 30th Anniversary limited edition in black, stacked on its separate power supply](../../assets/photos/fade-heed-audio-obelisk-si-1.webp)
 
-*A later version of the model seen with its black front panel, two large silver knobs with numbered scales, blue indicator lights and vented black top cover. Photo: hifi.co.nz.*
+*The 30th Anniversary limited edition in black, stacked on its separate power supply. Photo: hautefidelite-hifi.com.*
 
 The second box also needs somewhere to sit. One owner found that amplifier and X-2 together took up too much of a bedroom shelf and put the unit up for sale. It is easy to smile at this and wrong to dismiss it. Compactness is one of the design's main arguments, and doubling the boxes weakens it, however good the dual-mono supply may be.
 

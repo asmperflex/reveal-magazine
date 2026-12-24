@@ -14,6 +14,8 @@ summary: "With nothing playing, a Sumo Nine is already hot. Its fan is turning, 
 date: "2026-06-20"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$779 / 1983"
+priceUsd: 779
 type: "Power Amplifier"
 pros: ["Delicate and detailed, close to a Levinson ML-2 for one owner", "Preferred to Sumo's own Andromeda"]
 cons: ["Heat and a running fan", "Limited power for difficult panels"]

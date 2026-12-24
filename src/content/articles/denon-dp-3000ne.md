@@ -21,8 +21,8 @@ pros: ["Smooth cueing and solid build", "Attractive with a Dynavector cartridge"
 cons: ["Motor design divides critics", "Less detail than a Rega P3 for one listener"]
 pull: "It also helps to explain why listeners disagree so thoroughly about this turntable."
 sources: [{"label": "denon.com", "url": "https://www.denon.com/fr-ca/product/turntables/dp-3000ne/300768.html"}, {"label": "denon.com", "url": "https://www.denon.com/en-us/product/turntables/dp-3000ne/300768-18-00-204.html?gad_source=1&gad_campaignid=17178168180&gbraid=0AAAAADFPRkTMUCE-hdaPhy_Hf4oaoavrR&gclid=EAIaIQobChMI1ZLfgtSbjQMVrEb_AR0Cti_IEAQYBCABEgLvIPD_BwE"}, {"label": "denon.com", "url": "https://www.denon.com/product/component/dp-3000ne/300768.html"}, {"label": "Secrets of Home Theater and High Fidelity: denon dp 3000ne turntable review", "url": "https://hometheaterhifi.com/reviews/vinyl/turntables/denon-dp-3000ne-turntable-review/"}, {"label": "Hi-Fi News: denon dp 3000ne turntable page 2", "url": "https://hifinews.com/content/denon-dp-3000ne-turntable-page-2?qt-related_posts=1#qt-related_posts"}, {"label": "Hi-Fi News: denon dp 3000ne turntable", "url": "https://www.hifinews.com/content/denon-dp-3000ne-turntable"}, {"label": "Steve Hoffman Music Forums: denon dp 3000ne worthwhile upgrade", "url": "https://forums.stevehoffman.tv/threads/denon-dp-3000ne-worthwhile-upgrade.1216535/page-3#navigation"}, {"label": "Naim Audio Community: direct drive turntables", "url": "https://community.naimaudio.com/t/direct-drive-turntables/42667/5"}, {"label": "Audiogon: the new denon turntable dp 3000ne any owners out there", "url": "https://forum.audiogon.com/discussions/the-new-denon-turntable-dp-3000ne-any-owners-out-there/post?postid=2741598"}, {"label": "AudioKarma: denon dp 3000ne advice", "url": "https://audiokarma.org/forums/threads/denon-dp-3000ne-advice.1069292/"}, {"label": "sfcc-prod-denon.soundunited.com", "url": "https://sfcc-prod-denon.soundunited.com/en-us/product/turntables/dp-3000ne/300768.html?yoReviewsPage=2"}, {"label": "red-dot.org: denon dp 3000ne 70620", "url": "https://www.red-dot.org/zh/project/denon-dp-3000ne-70620"}]
-image: {"src": "../../assets/photos/fade-denon-dp-3000ne-1.webp", "alt": "Dark wood-finish plinth, four silver feet and an S-shaped arm whose joint is meant to yield", "fit": "cover", "tone": "graphite", "credit": "Denon"}
-thumb: {"src": "../../assets/photos/fade-denon-dp-3000ne-1.webp", "alt": "Dark wood-finish plinth, four silver feet and an S-shaped arm whose joint is meant to yield", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-denon-dp-3000ne-1.webp", "alt": "Dark wood-finish plinth, four silver feet and an S-shaped arm whose joint is meant to yield", "fit": "contain", "tone": "studio", "credit": "Denon"}
+thumb: {"src": "../../assets/photos/cut-denon-dp-3000ne-1.webp", "alt": "Dark wood-finish plinth, four silver feet and an S-shaped arm whose joint is meant to yield", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -50,7 +50,7 @@ If the arm is a study in yielding, the drive is the opposite. The motor is a bru
 
 Control is by Space Vector Pulse Width Modulation with quartz lock. SVPWM shapes the current in the coils so that the rotating field advances smoothly, where cruder switching would nudge it round in steps. Denon claims fewer harmonics and less rotational distortion as a result, which matters most at the very low speeds a direct-drive motor has to run.
 
-![Brushed platter ring, black rubber mat and silver arm: precise rotation on one side, deliberate give on the other](../../assets/photos/fade-denon-dp-3000ne-4.webp)
+![Brushed platter ring, black rubber mat and silver arm: precise rotation on one side, deliberate give on the other](../../assets/photos/cut-denon-dp-3000ne-4.webp)
 
 *Brushed platter ring, black rubber mat and silver arm: precise rotation on one side, deliberate give on the other. Photo: Denon.*
 
@@ -78,7 +78,7 @@ The supplied headshell is short, with a front lip that limits how far forward a 
 
 Mass deserves more thought. Denon customer support has reportedly put the arm's effective mass at 20 to 30 g with the supplied headshell. That is heavy by general standards and, all else being equal, favours cartridges of low to moderate compliance, whatever the coupling does to widen the choice. The official cartridge weight range is 4 to 16 g without the screw-in sub-counterweight and 14 to 26 g with it. Counting the headshell as well, one review gives 15 to 27 g and 25 to 37 g. Each turn of the main weight covers 2.5 g of stylus force, and the magnetic anti-skate runs from 0 to 3 g.
 
-![The rear panel, with phono outputs, ground terminal and IEC mains inlet: both cables can be changed](../../assets/photos/fade-denon-dp-3000ne-2.webp)
+![The rear panel, with phono outputs, ground terminal and IEC mains inlet: both cables can be changed](../../assets/photos/cut-denon-dp-3000ne-2.webp)
 
 *The rear panel, with phono outputs, ground terminal and IEC mains inlet: both cables can be changed. Photo: Denon.*
 
@@ -104,7 +104,7 @@ The stock mat is thick and, in one reviewer's judgement, resonant. With it in pl
 
 The lesson sits oddly beside the arm. Rubber in one place is the central idea of the design; rubber in another may be the first thing to replace. Loss is useful only where it has been put to a purpose, and in the right amount.
 
-![Silver platter rim and black stock mat, the part one reviewer was happiest to change](../../assets/photos/fade-denon-dp-3000ne-3.webp)
+![Silver platter rim and black stock mat, the part one reviewer was happiest to change](../../assets/photos/cut-denon-dp-3000ne-3.webp)
 
 *Silver platter rim and black stock mat, the part one reviewer was happiest to change. Photo: Denon.*
 

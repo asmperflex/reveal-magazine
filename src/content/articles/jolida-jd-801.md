@@ -14,13 +14,15 @@ summary: "Somebody on Audiogon owned a Jadis and had a view on Jolida. The tube 
 date: "2026-05-14"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$750 / used"
+priceUsd: 750
 type: "Integrated Amplifier"
 pros: ["Real value for a valve amplifier", "Seventy watts a side"]
 cons: ["Hum in one owner's system", "Repeated repairs for another"]
 pull: "It is still the clearest statement of the terms on which the house was received."
-sources: [{"label": "Audiogon: any love for jolida integrates", "url": "https://forum.audiogon.com/discussions/any-love-for-jolida-integrates?sort_order=desc"}, {"label": "Audiogon: tube jolida fusion 801 integrated amplifier 2017 02 14 integrateds 52806", "url": "https://www.audiogon.com/listings/tube-jolida-fusion-801-integrated-amplifier-2017-02-14-integrateds-52806-davenport-ia?refsource=hifishark"}, {"label": "AudioKarma: kt120 or kt150s cant decide", "url": "https://audiokarma.org/forums/threads/kt120-or-kt150s-cant-decide.588785/#post-7750866"}, {"label": "Audiogon: speakers hum and buzz when rr and dbx installed", "url": "https://forum.audiogon.com/discussions/speakers-hum-and-buzz-when-rr-and-dbx-installed"}, {"label": "Audio Asylum", "url": "https://www.audioasylum.com/cgi/t.mpl?f=mug&m=85275"}, {"label": "Audio Asylum", "url": "https://www.audioasylum.com/cgi/vt.mpl?f=amp&m=238992&VT=T"}]
-image: {"src": "../../assets/photos/fade-jolida-jd-801-1.webp", "alt": "From the wider Jolida range, not the JD 801: a family likeness is no substitute for an audition.", "fit": "cover", "tone": "graphite", "credit": "usatubeaudio.com"}
-thumb: {"src": "../../assets/photos/fade-jolida-jd-801-1.webp", "alt": "From the wider Jolida range, not the JD 801: a family likeness is no substitute for an audition.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: any love for jolida integrates", "url": "https://forum.audiogon.com/discussions/any-love-for-jolida-integrates"}, {"label": "Audiogon: tube jolida fusion 801 integrated amplifier 2017 02 14 integrateds 52806", "url": "https://www.audiogon.com/listings/tube-jolida-fusion-801-integrated-amplifier-2017-02-14-integrateds-52806-davenport-ia?refsource=hifishark"}, {"label": "AudioKarma: kt120 or kt150s cant decide", "url": "https://audiokarma.org/forums/threads/kt120-or-kt150s-cant-decide.588785/#post-7750866"}, {"label": "Audiogon: speakers hum and buzz when rr and dbx installed", "url": "https://forum.audiogon.com/discussions/speakers-hum-and-buzz-when-rr-and-dbx-installed"}, {"label": "Audio Asylum", "url": "https://www.audioasylum.com/cgi/t.mpl?f=mug&m=85275"}, {"label": "Audio Asylum", "url": "https://www.audioasylum.com/cgi/vt.mpl?f=amp&m=238992&VT=T"}]
+image: {"src": "../../assets/photos/fade-jolida-jd-801-front.webp", "alt": "The JD 801A from the front, under the S.G. JoLida badge: four large output valves on the deck, transformers behind", "fit": "cover", "tone": "graphite", "credit": "usatubeaudio.com"}
+thumb: {"src": "../../assets/photos/fade-jolida-jd-801-front.webp", "alt": "The JD 801A from the front, under the S.G. JoLida badge: four large output valves on the deck, transformers behind", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -38,7 +40,7 @@ The Rogue comparisons need more care, because neither puts the 801 on the bench.
 
 The most pointed judgement in the 801's favour has a name attached. A 2005 post on Audio Asylum reported that Bill Baker of Response Audio considered the JD 801 Jolida's best model at the time. The last three words matter. This was a ranking within one maker's catalogue, on one date, relayed by a third party.
 
-Dealers were warmer, as dealers may be. One, in an Audiogon thread, called the 801, later the 6802, a strong performer, very clear and strong in the highs, mids and bass, and reported no customer complaints. Jolida equipment was described as great value, offering about the best sound for the money. The official listing went further, claiming sonic quality and reliability second to none, with resolution, soundstage and a warm, lush sound. "Clear" and "lush" are not natural companions: one suggests an exposed treble, the other a generous midrange. The circuit offers some clues as to how both words came to be used.
+Dealers were warmer, as dealers may be. One, in an Audiogon thread, called the 801, later the 6802, a strong performer, very clear and strong in the highs, mids and bass, and reported no customer complaints. Jolida equipment was described as great value, offering about the best sound for the money. The official listing went further, claiming class-leading sonic quality and reliability, with resolution, soundstage and a warm, lush sound. "Clear" and "lush" are not natural companions: one suggests an exposed treble, the other a generous midrange. The circuit offers some clues as to how both words came to be used.
 
 ## Under Five Decibels
 
@@ -59,6 +61,10 @@ The published bandwidth offers firmer ground. At 1 watt into 8 ohms, the listing
 The remaining numbers reward a second look. Total harmonic distortion plus noise is below 1 per cent at 11 volts output, from 49 Hz to 20 kHz, into 8 ohms. Eleven volts is roughly 15 watts, so the figure does not describe behaviour at the rated maximum. Noise and hum sit 70 dB below rated output, or about 7 microwatts. That is a respectable result, but one that an efficient horn will expose sooner than a planar panel. The amplifier draws 250 watts in standby and up to 500 watts at most, which will be felt in a small room in summer.
 
 The chassis measures 18.25 by 13.5 by 8.5 inches, with round transformer covers and a quarter-inch aluminium front panel in black or silver. As is usual with valve amplifiers, much of the 53 pounds can be expected to lie in the transformers. The warranty covered parts and labour for two years, and Jolida's tubes for one year or 3,000 hours.
+
+![An owner's JD 801A at rest: gilt fascia, black deck and round transformer cans](../../assets/photos/fade-jolida-jd-801-room.webp)
+
+*An owner's JD 801A at rest: gilt fascia, black deck and round transformer cans. Photo: Audiogon listing.*
 
 ## What Owners Wrote
 

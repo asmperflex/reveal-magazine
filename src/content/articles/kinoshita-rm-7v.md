@@ -10,7 +10,7 @@ tier: "high"
 category: "loudspeakers"
 product: "Kinoshita RM-7V"
 dek: "A studio monitor of 250 kilograms photographed beside a sofa."
-summary: "A red sofa sits in front of a pair of Kinoshita RM-7Vs in the photograph below, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console."
+summary: "A red sofa sits in front of a pair of Kinoshita RM-7Vs in one owner's photograph, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console."
 date: "2026-04-06"
 updated: "2026-12-23"
 readMinutes: 9
@@ -18,13 +18,13 @@ type: "Floorstanding Speaker"
 pros: ["Coherent for its size", "Admired by professionals"]
 cons: ["Dull, heavy bass for one listener", "Too large for most homes"]
 pull: "A control room asks a monitor to report what is on the tape, however unwelcome the news."
-sources: [{"label": "Audiogon: horn based loudspeakers why the controversy", "url": "https://forum.audiogon.com/discussions/horn-based-loudspeakers-why-the-controversy/post?postid=1485175#1485175"}, {"label": "What's Best Forum: if money and and real estate werent a concern what speaker would you select", "url": "https://www.whatsbestforum.com/threads/if-money-and-and-real-estate-werent-a-concern-what-speaker-would-you-select.13676/page-4#post-263094"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/noromance/posts?page=659"}, {"label": "reyaudio.com", "url": "http://www.reyaudio.com/download/tw2ga-e.pdf"}, {"label": "tubebbs.com", "url": "http://tubebbs.com/viewthread.php?action=printable&tid=180167"}]
+sources: [{"label": "Audiogon: horn based loudspeakers why the controversy", "url": "https://forum.audiogon.com/discussions/horn-based-loudspeakers-why-the-controversy/post?postid=1485175#1485175"}, {"label": "What's Best Forum: if money and and real estate werent a concern what speaker would you select", "url": "https://www.whatsbestforum.com/threads/if-money-and-and-real-estate-werent-a-concern-what-speaker-would-you-select.13676/page-4#post-263094"}, {"label": "reyaudio.com", "url": "http://www.reyaudio.com/download/tw2ga-e.pdf"}, {"label": "tubebbs.com", "url": "http://tubebbs.com/viewthread.php?action=printable&tid=180167"}]
 image: {"src": "../../assets/photos/fade-kinoshita-rm-7v-1.webp", "alt": "Built for the control room, photographed with a sofa: a pair of Kinoshita RM-7Vs in wood cabinets, each with two woofers and a horn tweeter.", "fit": "cover", "tone": "graphite", "credit": "m.blog.naver.com"}
 thumb: {"src": "../../assets/photos/fade-kinoshita-rm-7v-1.webp", "alt": "Built for the control room, photographed with a sofa: a pair of Kinoshita RM-7Vs in wood cabinets, each with two woofers and a horn tweeter.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
-A red sofa sits in front of a pair of Kinoshita RM-7Vs in the photograph below, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console. Rey Audio, Shozo Kinoshita's company, introduced them in 1986, and the first installation was at Studio Pan in Yokohama. Masterfonics in Nashville, Studio Des Dames in Paris and Noms in London followed soon after. Only later did the model find its way to a museum and into the rooms of private owners, where the sofas are.
+A red sofa sits in front of a pair of Kinoshita RM-7Vs in one owner's photograph, and it looks faintly like a trespasser. These loudspeakers were built to face a mixing console. Rey Audio, Shozo Kinoshita's company, introduced them in 1986, and the first installation was at Studio Pan in Yokohama. Masterfonics in Nashville, Studio Des Dames in Paris and Noms in London followed soon after. Only later did the model find its way to a museum and into the rooms of private owners, where the sofas are.
 
 The studio bought a tool; the collector may see a trophy. A control room asks a monitor to report what is on the tape, however unwelcome the news. A living room usually asks a loudspeaker to make an evening agreeable. Kinoshita designed for the first request, and much of the argument about the RM-7V since then has come from people making the second.
 

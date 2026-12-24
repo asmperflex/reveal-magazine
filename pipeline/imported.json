@@ -604,7 +604,6 @@
   "616": "vivid-audio-giya-g1-spirit",
   "617": "avalon-acoustics-ascendant",
   "618": "sound-lab-ultimate-u-1px",
-  "619": "candeias-modelo-ii-d-a",
   "620": "simaudio-moon-888",
   "621": "dodd-audio-battery-powered-tube-preamp",
   "622": "audiovalve-assistent-50",
@@ -665,14 +664,12 @@
   "678": "dc10-audio-berlin",
   "679": "grundig-fine-arts-t-9000",
   "680": "black-rhodium-cantata",
-  "681": "combak-reimyo-dap-999ex",
   "682": "manley-laboratories-neo-classic-300b-preamplifier",
   "683": "core-audio-daido-reference",
   "684": "audio-tekne-tea-9501",
   "685": "sonics-allegra",
   "686": "crown-dc-300a",
   "687": "butler-audio-tube-driver-blue",
-  "688": "phase-linear-700-owners",
   "689": "chapman-t-7",
   "690": "kyocera-da-01",
   "691": "berendsen-cd-1",
@@ -681,7 +678,6 @@
   "694": "odyssey-audio-stratos",
   "695": "audio-innovations-series-500",
   "696": "psb-speakers-synchrony-one",
-  "697": "aether-audio-spirit-1se",
   "698": "onkyo-grand-integra-m-510",
   "699": "sme-model-30-12-owners",
   "700": "fezz-audio-titania",
@@ -752,7 +748,6 @@
   "767": "anthem-str-preamplifier",
   "768": "fischer-fischer-sn-470",
   "769": "rogers-ls3-5a",
-  "770": "harmonix-reimyo-dap-999ex",
   "771": "b-m-c-audio-bd1",
   "772": "metrum-acoustics-adagio",
   "773": "energy-veritas-2-8",
@@ -776,6 +771,7 @@
  },
  "skipped": {
   "9": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/final-d8000-pro.md)",
+  "770": "withdrawn 2026-12-24: a third piece on the Reimyo DAP-999EX, with no photo of the machine; reimyo-dap-999ex is kept (draft kept in src/content/drafts/harmonix-reimyo-dap-999ex.md)",
   "34": "withdrawn 2026-12-23: a one-off amplifier with no photo and no price (draft kept in src/content/drafts/beard-audio-p1000.md)",
   "102": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/audio-technica-ath-adx5000.md)",
   "155": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/etymotic-er-4s.md)",
@@ -783,6 +779,10 @@
   "397": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/stax-sr-009.md)",
   "437": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/fostex-th900mk2.md)",
   "478": "withdrawn 2026-12-23: headphones, which Reveal does not cover (draft kept in src/content/drafts/ergo-amt.md)",
-  "560": "not imported 2026-12-23: in-ear headphones (EarSonics EM10), which Reveal does not cover"
+  "560": "not imported 2026-12-23: in-ear headphones (EarSonics EM10), which Reveal does not cover",
+  "619": "withdrawn 2026-12-23: no usable photo of the machine could be found (draft kept in src/content/drafts/candeias-modelo-ii-d-a.md)",
+  "681": "withdrawn 2026-12-24: the third piece on the Reimyo DAP-999EX, with no photo; 665 stays (draft kept in src/content/drafts/combak-reimyo-dap-999ex.md)",
+  "688": "withdrawn 2026-12-24: a second piece on the Phase Linear 700, whose only photo was a Carver amplifier; 496 stays (draft kept in src/content/drafts/phase-linear-700-owners.md)",
+  "697": "withdrawn 2026-12-24: no photograph of the speaker, only a decorative picture (draft kept in src/content/drafts/aether-audio-spirit-1se.md)"
  }
 }

@@ -5,7 +5,7 @@ brand: "engstrom"
 kind: "review"
 layout: "noir"
 ending: "night"
-next: "feature"
+next: "cards"
 tier: "high"
 category: "amplification"
 product: "Engström The Lars"
@@ -19,9 +19,9 @@ type: "Power Amplifier"
 pros: ["Low distortion for a triode design", "No loop feedback"]
 cons: ["Faint hum with 108 dB horns", "Warm-running and costly"]
 pull: "Anyone who buys a 300B amplifier hoping for a thickened lower midrange and a halo around voices has been warned by the topology."
-sources: [{"label": "engstromsound.com", "url": "https://www.engstromsound.com/lars"}, {"label": "engstromsound.com", "url": "https://www.engstromsound.com/reference"}, {"label": "engstromsound.com: read roy gregorys review of monica lars on the audio beat", "url": "https://engstromsound.com/news-archive/read-roy-gregorys-review-of-monica-lars-on-the-audio-beat/"}, {"label": "Hi-Fi News: engstrm eric encore mono power amplifers lars engstrm", "url": "https://www.hifinews.com/content/engstr%C3%B6m-eric-encore-mono-power-amplifers-lars-engstr%C3%B6m?qt-related_posts=0#qt-related_posts"}, {"label": "Hifisentralen (Norway): the lars hvem er frste til  gi en anmeldelse", "url": "https://www.hifisentralen.no/forumet/threads/the-lars-hvem-er-f%C3%B8rste-til-%C3%A5-gi-en-anmeldelse.19970/"}, {"label": "Hifisentralen (Norway): acoustic tuning as lanserer nytt merke", "url": "https://www.hifisentralen.no/forumet/threads/acoustic-tuning-as-lanserer-nytt-merke.91002/?mode=hybrid"}, {"label": "What's Best Forum: lamm ml3 ll1 at last", "url": "https://www.whatsbestforum.com/threads/lamm-ml3-ll1-at-last.26525/page-10"}, {"label": "What's Best Forum: recent content", "url": "https://whatsbestforum.com/members/guillaumeb.5398/recent-content"}, {"label": "soundandvision.com: engstr246m engstr246m lars amplifier", "url": "https://www.soundandvision.com/content/engstr246m-engstr246m-lars-amplifier?qt-related_posts=0#qt-related_posts"}, {"label": "SoundStage!: engstroem july 28 2026", "url": "https://soundstageglobal.com/index.php/company-tours/engstroem-july-28-2026"}]
-image: {"src": "../../assets/photos/fade-engstrom-the-lars-1.webp", "alt": "Engström design from the wider range, not The Lars", "fit": "cover", "tone": "graphite", "credit": "nirvanasound.com"}
-thumb: {"src": "../../assets/photos/fade-engstrom-the-lars-1.webp", "alt": "Engström design from the wider range, not The Lars", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "engstromsound.com", "url": "https://www.engstromsound.com/lars"}, {"label": "engstromsound.com", "url": "https://www.engstromsound.com/reference"}, {"label": "engstromsound.com: read roy gregorys review of monica lars on the audio beat", "url": "https://engstromsound.com/news-archive/read-roy-gregorys-review-of-monica-lars-on-the-audio-beat/"}, {"label": "Hi-Fi News: engstrm eric encore mono power amplifers lars engstrm", "url": "https://www.hifinews.com/content/engstr%C3%B6m-eric-encore-mono-power-amplifers-lars-engstr%C3%B6m"}, {"label": "Hifisentralen (Norway): the lars hvem er frste til  gi en anmeldelse", "url": "https://www.hifisentralen.no/forumet/threads/the-lars-hvem-er-f%C3%B8rste-til-%C3%A5-gi-en-anmeldelse.19970/"}, {"label": "Hifisentralen (Norway): acoustic tuning as lanserer nytt merke", "url": "https://www.hifisentralen.no/forumet/threads/acoustic-tuning-as-lanserer-nytt-merke.91002/?mode=hybrid"}, {"label": "What's Best Forum: lamm ml3 ll1 at last", "url": "https://www.whatsbestforum.com/threads/lamm-ml3-ll1-at-last.26525/page-10"}, {"label": "soundandvision.com: engstr246m engstr246m lars amplifier", "url": "https://www.soundandvision.com/content/engstr246m-engstr246m-lars-amplifier"}, {"label": "SoundStage!: engstroem july 28 2026", "url": "https://soundstageglobal.com/index.php/company-tours/engstroem-july-28-2026"}]
+image: {"src": "../../assets/photos/fade-engstrom-the-lars-1.webp", "alt": "A pair of Lars monoblocks under their glass covers: white chassis, clear valves and a small engraved name plate", "fit": "cover", "tone": "graphite", "credit": "nirvanasound.com"}
+thumb: {"src": "../../assets/photos/fade-engstrom-the-lars-1.webp", "alt": "A pair of Lars monoblocks under their glass covers: white chassis, clear valves and a small engraved name plate", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 

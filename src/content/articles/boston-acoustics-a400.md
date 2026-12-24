@@ -3,7 +3,7 @@ title: "The A400 Stands Seven and a Quarter Inches Deep"
 seoTitle: "Boston Acoustics A400 review: owners' reports"
 brand: "boston-acoustics"
 kind: "review"
-layout: "poster"
+layout: "split"
 ending: "balance"
 next: "cards"
 tier: "high"
@@ -12,15 +12,17 @@ product: "Boston Acoustics A400"
 dek: "A very shallow American flagship that hides two eight-inch woofers in seven inches."
 summary: "Seven and a quarter inches. It looks like a misprint, as if somebody had dropped a digit, because a floorstanding flagship with two woofers ought to be deeper than that."
 date: "2026-04-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 8
+price: "$900 / pair, US, 1985"
+priceUsd: 900
 type: "Floorstanding Speaker"
 pros: ["Detailed, with a good soundstage", "Sealed bass from a slim box"]
 cons: ["Needs strong current", "Weak bass or harsh treble in some reviews"]
 pull: "A listener meeting an unrestored pair cannot easily tell the design from the damage."
-sources: [{"label": "AudioKarma: boston acoustics a400 general help info", "url": "https://audiokarma.org/forums/threads/boston-acoustics-a400-general-help-info.801722/#post-11134776"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/monkey-coffins-box-speakers-and-resonances.30710/page-2"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/wig/posts?page=65"}, {"label": "AudioKarma: my boston a400 rebuild", "url": "https://audiokarma.org/forums/threads/my-boston-a400-rebuild.437320/page-2#post-5684929"}, {"label": "surplus.gov.ab.ca", "url": "https://www.surplus.gov.ab.ca/OA/ItemDetail.aspx?AuctionID=46210"}, {"label": "Audiogon: boston acoustics a400 s anyone remember", "url": "http://forum.audiogonstaging.com/discussions/boston-acoustics-a400-s-anyone-remember/#masthead"}]
-image: {"src": "../../assets/photos/fade-boston-acoustics-a400-1.webp", "alt": "Two Boston Acoustics A400s face forward, each black baffle carrying a dome tweeter and three cones between light wood-veneer sides.", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
-thumb: {"src": "../../assets/photos/fade-boston-acoustics-a400-1.webp", "alt": "Two Boston Acoustics A400s face forward, each black baffle carrying a dome tweeter and three cones between light wood-veneer sides.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: boston acoustics a400 general help info", "url": "https://audiokarma.org/forums/threads/boston-acoustics-a400-general-help-info.801722/#post-11134776"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/monkey-coffins-box-speakers-and-resonances.30710/page-2"}, {"label": "AudioKarma: my boston a400 rebuild", "url": "https://audiokarma.org/forums/threads/my-boston-a400-rebuild.437320/page-2#post-5684929"}, {"label": "surplus.gov.ab.ca", "url": "https://www.surplus.gov.ab.ca/OA/ItemDetail.aspx?AuctionID=46210"}, {"label": "Audiogon: boston acoustics a400 s anyone remember", "url": "https://forum.audiogon.com/discussions/boston-acoustics-a400-s-anyone-remember/#masthead"}, {"label": "Audio, October 1985 equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/80s/Audio-1985-10.pdf"}]
+image: {"src": "../../assets/photos/fade-boston-acoustics-a400.webp", "alt": "Two Boston Acoustics A400s face forward, each black baffle carrying a dome tweeter and three cones between light wood-veneer sides.", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
+thumb: {"src": "../../assets/photos/fade-boston-acoustics-a400.webp", "alt": "Two Boston Acoustics A400s face forward, each black baffle carrying a dome tweeter and three cones between light wood-veneer sides.", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -58,7 +60,7 @@ Wattage does not close the matter. The NAD 3020 is one owner's favorite partner,
 
 At the back, each speaker offers separate input jacks joined by a factory jumper. Remove the jumper and the woofers can be driven by one amplifier and the midrange and tweeter by another. The internal crossover is divided along the same line, one board for the low drivers and one for the upper pair, so the arrangement has a clear physical basis. The passive networks remain in the circuit, and bi-amping of this kind does not turn the A400 into an active speaker. It does mean that an amplifier straining over a bass line is no longer the one carrying the voice.
 
-![One speaker shows its drivers, the other its bare rear panel and terminals, where the choice between single and bi-amplification is made.](../../assets/photos/fade-boston-acoustics-a400-2.webp)
+![One speaker shows its drivers, the other its bare rear panel and terminals, where the choice between single and bi-amplification is made.](../../assets/photos/fade-boston-acoustics-a400-rear.webp)
 
 *One speaker shows its drivers, the other its bare rear panel and terminals, where the choice between single and bi-amplification is made. Photo: stereonet.com.*
 
@@ -72,7 +74,7 @@ The foam surrounds rot. This is expected, and refoaming is the remedy, but the r
 
 The ferrofluid ages too. In the tweeters, one owner observes, it is usually dried and gummy by now and worth replacing. Thickened fluid adds drag to a very light moving part, and one would expect cymbals to lose some of their shimmer first. The midrange fluid has been found still liquid, and one restorer renewed the tweeters while leaving the mids alone because they sounded fine. Whether that restraint is wisdom or merely postponement is still argued.
 
-The crossover boards are fixed inside the cabinet with hot glue, which makes replacing capacitors an awkward job, and the crimp connectors can break when disturbed. Midranges have failed: one account counts three blown across two pairs. Boston Acoustics no longer supplies parts for the A-series, and replacement drivers are scarce and expensive. A cheap pair with a dead midrange may not be cheap for long.
+The crossover boards are fixed inside the cabinet with hot glue, which makes replacing capacitors an awkward job, and the crimp connectors can break when disturbed. Midranges have failed: one account counts three blown across two pairs. Boston Acoustics no longer supplies parts for the A-series, and replacement drivers are scarce and expensive. A cheap pair with a dead midrange may not be cheap for long. For scale, *Audio* listed the A400 at $450 each, $900 a pair, in its October 1985 directory.
 
 Even the woofers have two histories. The originals were paper; later official replacements reportedly used poly cones. It is sensible, then, to confirm that all four match, since a mixed set may not share the same resonance or output. There is also a disagreement about how they are connected. One owner recalls series wiring, while others say the factory joined them in parallel. The difference changes the load the amplifier sees, and the safe course is to trace the leads and measure before altering anything.
 

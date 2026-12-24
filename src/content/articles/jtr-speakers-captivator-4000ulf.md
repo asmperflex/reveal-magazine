@@ -14,6 +14,8 @@ summary: "One owner of the Captivator 4000ULF reported that, at 15 and 10 Hz, th
 date: "2026-06-20"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$5,699 / each"
+priceUsd: 5699
 type: "Subwoofer"
 pros: ["Output that shakes a microphone stand at 10 Hz", "Built-in processing and continuous controls"]
 cons: ["265 pounds to place", "Several seats may still need outside equalisation"]
@@ -50,7 +52,7 @@ The reasoning is simple. A closed room adds pressure of its own as the frequency
 
 It is an admission, too, and a welcome one: the right amount of ten hertz cannot be fixed at the factory.
 
-![With its drivers stacked vertically above two rectangular ports, the cabinet gives little outward hint of the LF adjustment that fits its response to the room.](../../assets/photos/fade-jtr-speakers-captivator-4000ulf-2.webp)
+![With its drivers stacked vertically above two rectangular ports, the cabinet gives little outward hint of the LF adjustment that fits its response to the room.](../../assets/photos/cut-jtr-speakers-captivator-4000ulf-2.webp)
 
 *With its drivers stacked vertically above two rectangular ports, the cabinet gives little outward hint of the LF adjustment that fits its response to the room. Photo: JTR Speakers.*
 
@@ -66,7 +68,7 @@ Air in quantity requires a container in proportion. The 4000ULF weighs 265 pound
 
 The enclosure is built from 18-millimetre, 13-ply, void-free Baltic birch, a sensible choice where internal pressures are high and a hidden gap in a lamination could become a source of buzz. It is painted matte black, with custom finishes available. One forum member has remarked that JTR's subwoofers are not as nicely finished as Rythmik's, and in a room that doubles as a living space this is a fair thing to weigh. A large black volume is looked at for many more hours than it is played.
 
-![Matte black on a white ground, with drivers side by side and ports at the lower corners: the standard finish is plain, and custom options are offered.](../../assets/photos/fade-jtr-speakers-captivator-4000ulf-3.webp)
+![Matte black on a white ground, with drivers side by side and ports at the lower corners: the standard finish is plain, and custom options are offered.](../../assets/photos/melt-jtr-speakers-captivator-4000ulf-3.webp)
 
 *Matte black on a white ground, with drivers side by side and ports at the lower corners: the standard finish is plain, and custom options are offered. Photo: JTR Speakers.*
 

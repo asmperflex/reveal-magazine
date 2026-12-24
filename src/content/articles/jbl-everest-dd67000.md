@@ -3,7 +3,7 @@ title: "The Everest DD67000 Would Rather Not Whisper"
 seoTitle: "JBL Everest DD67000 review: owners' reports and price"
 brand: "jbl"
 kind: "review"
-layout: "noir"
+layout: "classic"
 ending: "columns"
 next: "house"
 tier: "high"
@@ -56,7 +56,7 @@ Above 850 Hz a 4-inch compression driver takes over, with a pure-beryllium diaph
 
 This arrangement protects the most exposed part of the spectrum. From 850 Hz to 20 kHz, a single driver handles the upper reaches of the voice, the rasp of brass and the splash of a cymbal, with no crossover in between. If the midrange really is hollow, as the unconvinced critic suspects, this is where to look for the fault. If it holds together, this is a large part of the reason.
 
-![A glossy red pair, one wearing its black grille and one without, the second exposing both woofers and the horn](../../assets/photos/fade-jbl-everest-dd67000-2.webp)
+![A glossy red pair, one wearing its black grille and one without, the second exposing both woofers and the horn](../../assets/photos/cut-jbl-everest-dd67000-2.webp)
 
 *A glossy red pair, one wearing its black grille and one without, the second exposing both woofers and the horn. Photo: usatubeaudio.com.*
 
@@ -76,7 +76,7 @@ The difficulty lies in what 2.83 volts means. Into 8 ohms it is one watt; into 4
 
 The official recommendation is 100 to 500 watts. Some owners hold that at least 60 are needed to avoid clipping in a typical American room of 15 by 19 feet. Another observes that the DD66000, rated at 250 watts, could take peaks above 500. None of this describes a loudspeaker content to sip a few watts from a glowing bottle.
 
-One listener is firm on the point: the DD67000 is best served with power, from either an OTL valve amplifier or a low-distortion solid-state design, and single-ended triodes are the wrong tool. An experienced hand who signs himself david goes further and names Lamm as the only match. "Only" is a large word, and I leave it in his keeping. A third enthusiast planned a modified Krell 700cx for an Everest and expected a great increase in dynamic force. An expectation is not yet a result.
+One listener is firm on the point: the DD67000 is best served with power, from either an OTL valve amplifier or a low-distortion solid-state design, and single-ended triodes are the wrong tool. An experienced hand goes further and names Lamm as the only match. "Only" is a large word, and I leave it in his keeping. A third enthusiast planned a modified Krell 700cx for an Everest and expected a great increase in dynamic force. An expectation is not yet a result.
 
 A more radical answer is to take the speaker apart, electrically speaking. One account describes a preferred configuration in which the DD67000 is modified for active low frequencies, with valves retained for the upper range. The logic is sound: give the woofers an amplifier chosen for current and control, and let the horn section have whatever character the owner favours. It is also an admission that the passive flagship may leave something for the customer to finish.
 

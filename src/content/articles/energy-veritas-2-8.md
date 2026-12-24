@@ -12,25 +12,25 @@ product: "Energy Veritas 2.8"
 dek: "A large Canadian loudspeaker with a braced cabinet and a need for real power."
 summary: "Every woofer shakes the box it lives in. The cone pushes air one way, the motor and frame are pushed the other, and that second force has to go somewhere."
 date: "2026-03-25"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$6,000 / pair, US, 1994"
+priceUsd: 6000
 type: "Floorstanding Speaker"
 pros: ["Fills a big room with ease", "Lively and dynamic"]
 cons: ["Bright and steely for one listener", "At risk with a small amplifier"]
 pull: "One owner describes a slightly warm presentation, left of neutral, that energises a big room."
-sources: [{"label": "AudioKarma: need help with energy veritas 2 8 ferro fluid", "url": "https://audiokarma.org/forums/threads/need-help-with-energy-veritas-2-8-ferro-fluid.1108871/#post-18388270"}, {"label": "Audiogon: energy veritas 2 8 speaker best paired to which amp and preamp", "url": "https://forum.audiogon.com/discussions/energy-veritas-2-8-speaker-best-paired-to-which-amp-and-preamp"}, {"label": "Audiogon", "url": "https://www.audiogon.com/bluebook/brands/energy?category=speakers-full-range"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=200296&sid=58751b979fd778280f544d19fb707dbe#p200296"}, {"label": "hifihaven.org", "url": "https://hifihaven.org/index.php?threads/energy-veritas-2-8-a-high-point-in-canadian-speaker-design.6944/page-3"}, {"label": "d2dve11u4nyc18.cloudfront.net: energy veritas 2 8 and 1 8 heard like", "url": "https://d2dve11u4nyc18.cloudfront.net/discussions/energy-veritas-2-8-and-1-8-heard-like?sort_order=asc"}]
-image: {"src": "../../assets/photos/fade-energy-veritas-2-8-1.webp", "alt": "Two gloss-black Veritas 2.8 towers flank an equipment rack and a set of red-finished speakers.", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
-thumb: {"src": "../../assets/photos/fade-energy-veritas-2-8-1.webp", "alt": "Two gloss-black Veritas 2.8 towers flank an equipment rack and a set of red-finished speakers.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: need help with energy veritas 2 8 ferro fluid", "url": "https://audiokarma.org/forums/threads/need-help-with-energy-veritas-2-8-ferro-fluid.1108871/#post-18388270"}, {"label": "Audiogon: energy veritas 2 8 speaker best paired to which amp and preamp", "url": "https://forum.audiogon.com/discussions/energy-veritas-2-8-speaker-best-paired-to-which-amp-and-preamp"}, {"label": "Audiogon", "url": "https://www.audiogon.com/bluebook/brands/energy?category=speakers-full-range"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=200296#p200296"}, {"label": "hifihaven.org", "url": "https://hifihaven.org/index.php?threads/energy-veritas-2-8-a-high-point-in-canadian-speaker-design.6944/page-3"}, {"label": "Audiogon: energy veritas 2 8 and 1 8 heard like", "url": "https://forum.audiogon.com/discussions/energy-veritas-2-8-and-1-8-heard-like?sort_order=asc"}, {"label": "Stereophile: Energy Veritas v2.8 specifications", "url": "https://www.stereophile.com/content/energy-veritas-v28-loudspeaker-specifications"}]
+image: {"src": "../../assets/photos/fade-energy-veritas-2-8.webp", "alt": "Two gloss-black Veritas 2.8 towers flank an equipment rack and a set of red-finished speakers.", "fit": "cover", "tone": "graphite", "credit": "stereonet.com"}
+thumb: {"src": "../../assets/photos/fade-energy-veritas-2-8.webp", "alt": "Two gloss-black Veritas 2.8 towers flank an equipment rack and a set of red-finished speakers.", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
-
-### Energy Veritas 2.8
 
 Every woofer shakes the box it lives in. The cone pushes air one way, the motor and frame are pushed the other, and that second force has to go somewhere. Usually it goes into the front baffle, and a brace is glued in elsewhere to calm the consequences. Energy asked the culprit to help. In the Veritas 2.8, according to owners quoting the manual and a *Stereophile* review, the woofer is bolted to the panel behind it, so the component that disturbs the enclosure is also enlisted to hold it steady.
 
 Energy's stated aims, as quoted from that review, were flat on-axis response with wide bandwidth, dispersion that stays wide and constant at all frequencies, and low distortion and resonance. The first two concern what a loudspeaker ought to say, and to whom. The third concerns what it ought to keep to itself. A ringing cabinet adds a remark nobody recorded, late and coloured by its own walls. No enclosure is perfectly still, so the designer must decide where to spend effort in getting closer, and what that effort will cost later.
 
-The 2.8 is a three-way floorstander with two 8-inch woofers, a Canadian design from Energy's top Veritas line. The manual, as quoted by owners, gives its size as 50¼ inches tall, 12⅛ wide and 14⅜ deep, at 100 pounds each. A dealer's bluebook lists 240 pounds per pair. The figures conflict, and either way a second pair of hands is wise. One German forum post puts the original price at roughly €16,000.
+The 2.8 is a three-way floorstander with two 8-inch woofers, a Canadian design from Energy's top Veritas line. The manual, as quoted by owners, gives its size as 50¼ inches tall, 12⅛ wide and 14⅜ deep, at 100 pounds each. A dealer's bluebook lists 240 pounds per pair. The figures conflict, and either way a second pair of hands is wise. *Stereophile* gave the price as $6,000 a pair in 1994; one German forum post remembers a much larger sum, roughly €16,000.
 
 ## The driver as beam
 
@@ -54,7 +54,7 @@ The amplifiers owners choose are therefore worth reading as testimony about load
 
 A Classé CA-300 struck its owner as a very good power match, if slightly warm. The CA-2300 has been weighed against the CA-2200 for its extra headroom. A 1990s Mark Levinson chain, with No. 23.5 amplifier, 380S preamplifier, 37 transport and 360S converter, kept one listener happy for about six years. JBL's S800 monoblocks, rated at 800 watts into 8 ohms, are said by another to mate well. That rating is twice the top of the loudspeaker's recommended range, so the volume control deserves respect.
 
-![Three pairs of gold binding posts, labelled low, mid and high, bridged by blue, copper and white jumper wires on the gloss-black rear panel.](../../assets/photos/fade-energy-veritas-2-8-2.webp)
+![Three pairs of gold binding posts, labelled low, mid and high, bridged by blue, copper and white jumper wires on the gloss-black rear panel.](../../assets/photos/fade-energy-veritas-2-8-rear.webp)
 
 *Three pairs of gold binding posts, labelled low, mid and high, bridged by blue, copper and white jumper wires on the gloss-black rear panel. Photo: stereonet.com.*
 

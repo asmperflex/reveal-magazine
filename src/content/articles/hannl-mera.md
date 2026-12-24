@@ -12,17 +12,17 @@ product: "Hannl Mera"
 dek: "A German record cleaner that knows the difference between wet and clean."
 summary: "Once you have put fluid on a record, how do you get all of it off again? It must first be spread, then worked down into a groove far finer than any bristle one cares to picture, then persuaded to surrender whatever it has loosened."
 date: "2026-04-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$2,499 / 2008"
+price: "$2,499 / US, 2008"
 priceUsd: 2499
 type: "Record Cleaning Machine"
 pros: ["Much quieter than a VPI", "Variable speed"]
 cons: ["A good deal dearer", "Used wrongly, it can leave records dull"]
 pull: "A trace of moisture too slight to catch the light may still be large in relation to the finest detail cut there."
-sources: [{"label": "The Absolute Sound: transfiguration phoenix moving coil cartridge and hannl mera record cleaning", "url": "https://www.theabsolutesound.com/articles/transfiguration-phoenix-moving-coil-cartridge-and-hannl-mera-record-cleaning-machine-1/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/147339-nach-w%C3%A4sche-hannl-mera-x-tech-bzw-x2000-vi3c-klingt-vinyl-verhangen-dumpf-dunkel/&postID=1984946#post1984946"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=1982&sid=d4c0c19fdf3bd0d1e8cfc9d8acb4508a#p1982"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/150186-frage-an-hannl-user/&postID=2478245#post2478245"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/42966-pwm-hannl-mera-neueste-version/&postID=531312#post531312"}, {"label": "audiounion.jp", "url": "https://www.audiounion.jp/shop/p/pP32906/"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=2893"}]
-image: {"src": "../../assets/photos/fade-hannl-mera-2.webp", "alt": "The controls in plain English: knobs marked Liquid, Vacuum, Speed and Power, with a dark cleaning pad on the spindle and a silver rim to the platter.", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
-thumb: {"src": "../../assets/photos/fade-hannl-mera-2.webp", "alt": "The controls in plain English: knobs marked Liquid, Vacuum, Speed and Power, with a dark cleaning pad on the spindle and a silver rim to the platter.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: transfiguration phoenix moving coil cartridge and hannl mera record cleaning", "url": "https://www.theabsolutesound.com/articles/transfiguration-phoenix-moving-coil-cartridge-and-hannl-mera-record-cleaning-machine-1/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/147339-nach-w%C3%A4sche-hannl-mera-x-tech-bzw-x2000-vi3c-klingt-vinyl-verhangen-dumpf-dunkel/&postID=1984946#post1984946"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=1982#p1982"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/150186-frage-an-hannl-user/&postID=2478245#post2478245"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/42966-pwm-hannl-mera-neueste-version/&postID=531312#post531312"}, {"label": "audiounion.jp", "url": "https://www.audiounion.jp/shop/p/pP32906/"}, {"label": "audioht.co.kr", "url": "https://www.audioht.co.kr/news/articleView.html?idxno=2893"}]
+image: {"src": "../../assets/photos/fade-hannl-mera-elb.webp", "alt": "The controls of the Mera ELB, a sister model of the Mera: knobs marked Liquid, Vacuum, Speed and Power, with a dark cleaning pad on the spindle and a silver rim to the platter.", "fit": "cover", "tone": "graphite", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/fade-hannl-mera-elb.webp", "alt": "The controls of the Mera ELB, a sister model of the Mera: knobs marked Liquid, Vacuum, Speed and Power, with a dark cleaning pad on the spindle and a silver rim to the platter.", "fit": "cover", "tone": "graphite"}
 pen: "Owners' Dossier"
 ---
 
@@ -52,7 +52,7 @@ The Mera EL managed with two arms. The ELB gives fluid application, brushing and
 
 Suction is infinitely variable in the Mera's general scheme, while the ELB offers five programmable levels. Five is a sensible number. It is enough to treat a lightly soiled disc differently from a grubby one, and few enough that you may actually remember which setting you used last time.
 
-![Front panel duty roster: chrome knobs labelled for plate, turbine, pump and brush, a black fascia between white side panels, and four feet beneath.](../../assets/photos/fade-hannl-mera-1.webp)
+![Front panel duty roster: chrome knobs labelled for plate, turbine, pump and brush, a black fascia between white side panels, and four feet beneath.](../../assets/photos/cut-hannl-mera-front.webp)
 
 *Front panel duty roster: chrome knobs labelled for plate, turbine, pump and brush, a black fascia between white side panels, and four feet beneath. Photo: listening-sessions.com.*
 

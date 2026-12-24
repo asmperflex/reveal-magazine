@@ -12,15 +12,17 @@ product: "Shelter Model 501 II"
 dek: "A warm Japanese moving coil that wants a quiet preamplifier and time to settle."
 summary: "Four-tenths of a millivolt is not much to argue over, but owners of the Shelter 501 II have managed it. That is the output of the cartridge's coil at 1 kHz and a recorded velocity of 5 cm per second."
 date: "2026-03-30"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$650 / from, 2002"
+priceUsd: 650
 type: "Phono Cartridge"
 pros: ["Warm, extended bass and a sweet top", "Rivals cartridges at several times the price, a dealer says"]
 cons: ["Soft with too little gain", "Gives up some fine detail"]
 pull: "It is a modest ambition, and I find it a likeable one."
-sources: [{"label": "shelter-audio.co.jp", "url": "http://shelter-audio.co.jp/history.html"}, {"label": "Audiogon: shelter 501 ii owners how long is the break in", "url": "https://forum.audiogon.com/discussions/shelter-501-ii-owners-how-long-is-the-break-in/#masthead"}, {"label": "stereo.ru: f66h9 sravnenie dvuh igolok benz micro ace sl i shelter model 501 ii v tsenovoy", "url": "https://stereo.ru/p/f66h9-sravnenie-dvuh-igolok-benz-micro-ace-sl-i-shelter-model-501-ii-v-tsenovoy#reactions"}, {"label": "audiocostruzioni.com: shelter model 501 ii mc", "url": "https://audiocostruzioni.com/nl/prodotto/shelter-model-501-ii-mc/#content"}, {"label": "disk-audiophile.jp", "url": "http://disk-audiophile.jp/blog/?cat=5&paged=11"}, {"label": "limar.hu: amit a shelterrol tudni kell", "url": "https://limar.hu/index.php/proba/hangszedo/item/588-amit-a-shelterrol-tudni-kell#startOfPageId588"}, {"label": "homecinesolutions.fr: shelter model 501 ii", "url": "https://www.homecinesolutions.fr/p/6530-shelter-model-501-ii"}, {"label": "beatles.ru", "url": "https://www.beatles.ru/fleamarket/flea.asp?id=339297&cfrom=28&categ_id=&fleamarket_type="}]
-image: {"src": "../../assets/photos/fade-shelter-model-501-ii-1.webp", "alt": "A later version of the Shelter 501 II, showing the black body, the gold terminal pins and the gold stylus assembly below", "fit": "cover", "tone": "graphite", "credit": "kronosav.com"}
-thumb: {"src": "../../assets/photos/fade-shelter-model-501-ii-1.webp", "alt": "A later version of the Shelter 501 II, showing the black body, the gold terminal pins and the gold stylus assembly below", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "shelter-audio.co.jp", "url": "http://shelter-audio.co.jp/history.html"}, {"label": "Audiogon: shelter 501 ii owners how long is the break in", "url": "https://forum.audiogon.com/discussions/shelter-501-ii-owners-how-long-is-the-break-in/#masthead"}, {"label": "stereo.ru: f66h9 sravnenie dvuh igolok benz micro ace sl i shelter model 501 ii v tsenovoy", "url": "https://stereo.ru/p/f66h9-sravnenie-dvuh-igolok-benz-micro-ace-sl-i-shelter-model-501-ii-v-tsenovoy#reactions"}, {"label": "audiocostruzioni.com: shelter model 501 ii mc", "url": "https://audiocostruzioni.com/nl/prodotto/shelter-model-501-ii-mc/#content"}, {"label": "disk-audiophile.jp", "url": "http://disk-audiophile.jp/blog/?cat=5&paged=11"}, {"label": "limar.hu: amit a shelterrol tudni kell", "url": "https://limar.hu/index.php/proba/hangszedo/item/588-amit-a-shelterrol-tudni-kell#startOfPageId588"}, {"label": "homecinesolutions.fr: shelter model 501 ii", "url": "https://www.homecinesolutions.fr/p/6530-shelter-model-501-ii"}, {"label": "beatles.ru", "url": "https://www.beatles.ru/fleamarket/flea.asp?id=339297&cfrom=28&categ_id=&fleamarket_type="}, {"label": "TMR Audio: Shelter 501 II, with data sheet", "url": "https://tmraudio.com/products/shelter-501-ii-mc-phono-cartridge"}, {"label": "TNT-Audio: Shelter 501 II", "url": "https://tnt-audio.com/sorgenti/shelter_501ii_e.html"}]
+image: {"src": "../../assets/photos/cut-shelter-model-501-ii.webp", "alt": "The Shelter 501 II, with MODEL 501 and JAPAN lettered in gold on its black body and the stylus visible at the front", "fit": "contain", "tone": "studio", "credit": "audioselect.de"}
+thumb: {"src": "../../assets/photos/cut-shelter-model-501-ii.webp", "alt": "The Shelter 501 II, with MODEL 501 and JAPAN lettered in gold on its black body and the stylus visible at the front", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -42,7 +44,7 @@ What does such a recipe sound like? Owners speak of a low end that is warm, exte
 
 The rest is harder to assign to any single part. A cartridge is a small system of spring, mass, damping and magnetism, and its tone belongs to the whole of it. The published response, a dealer's figure, is 20 Hz to 20 kHz within 2 dB either way. That is sensible enough, and it tells you nothing about the warmth.
 
-The conventional construction has one further attraction: it leaves plenty of room for tuning. Tracking force, loading, headshell, arm and step-up device each give you something to adjust. On the first of these the dealers differ a little, one recommending 1.4 to 1.8 grams and another 1.5 to 2.0. The overlap, from 1.5 to 1.8, is a reasonable place to begin. Move in small steps, and listen for bass notes that start and stop more distinctly, and for sibilants that stay clean towards the end of a side.
+The conventional construction has one further attraction: it leaves plenty of room for tuning. Tracking force, loading, headshell, arm and step-up device each give you something to adjust. On the first of these the dealers differ a little, one recommending 1.4 to 1.8 grams and another 1.5 to 2.0. The overlap, from 1.5 to 1.8, is a reasonable place to begin. Shelter's own data sheet is wider than either, at 1.4 to 2.0 grams. Move in small steps, and listen for bass notes that start and stop more distinctly, and for sibilants that stay clean towards the end of a side.
 
 <!-- cut -->
 
@@ -60,13 +62,13 @@ Both positions can be held honestly. Whether 60 dB will do depends on the sensit
 
 The recommended load is 100 ohms, again a dealer's figure. It is the obvious starting point for anyone with an active moving-coil input and a choice of settings.
 
-There is also the matter of transformers. One dealer listing states flatly that the cartridge must be used with one, and offers the Shelter 411 as its example. "Must" is strong, given that the other dealer was content with 60 dB of suitably quiet gain, but the suggestion has sense in it. A step-up transformer raises the voltage before the first active stage, and can let a good moving-magnet input do the rest.
+There is also the matter of transformers. One dealer listing states flatly that the cartridge must be used with one, and offers the Shelter 411 as its example. Shelter's data sheet recommends its own 411 II as well, without insisting. "Must" is strong, given that the other dealer was content with 60 dB of suitably quiet gain, but the suggestion has sense in it. A step-up transformer raises the voltage before the first active stage, and can let a good moving-magnet input do the rest.
 
 It also sets the load the cartridge sees, according to the square of its turns ratio and the resistance that follows. A 1:20 transformer into the usual 47,000-ohm input, for instance, presents roughly 118 ohms and adds 26 dB. Double the ratio and the cartridge sees only about 29 ohms, a long way from the recommendation. Choose with the load in mind as well as the gain.
 
-![A later version of the 501 II, with MODEL 501 and JAPAN lettered in gold on its black body and the stylus visible at the front](../../assets/photos/fade-shelter-model-501-ii-2.webp)
+![The top of another 501 II, with the maker's lettering in gold on the black body](../../assets/photos/cut-shelter-model-501-ii-name.webp)
 
-*A later version of the 501 II, with MODEL 501 and JAPAN lettered in gold on its black body and the stylus visible at the front. Photo: audioselect.de.*
+*The top of another 501 II, with the maker's lettering in gold on the black body. Photo: TMR Audio.*
 
 ## The First Hundred Hours
 
@@ -90,7 +92,7 @@ The upgrade from the DL-103R is one person's step, taken before the cartridge ha
 
 A Russian comparison with the Benz-Micro ACE SL judged the Benz the more detailed of the two, on account of its more complex stylus profile, while finding both generally balanced. This is just what the plain elliptical tip would lead you to suppose. If your pleasure lies in the last faint traces of a hall emptying of sound, or in the separate grains of a brushed cymbal, look hard at that difference.
 
-Within Shelter's own house, the Model 901 is described as offering higher resolution, an improved sense of silence and more dynamic playback. Further up the price scale, one owner named the ZYX Airy 2 and the cartridges of Jan Allaerts as worth considering. One dealer, for his part, says owners find that the 501 II easily fills the shoes of cartridges costing two or three times as much. That is a seller speaking, and should be weighed accordingly.
+Within Shelter's own house, the Model 901 is described as offering higher resolution, an improved sense of silence and more dynamic playback. Further up the price scale, one owner named the ZYX Airy 2 and the cartridges of Jan Allaerts as worth considering. One dealer, for his part, says owners find that the 501 II easily fills the shoes of cartridges costing two or three times as much. That is a seller speaking, and should be weighed accordingly. TNT-Audio found the 501 II on sale from about 650 dollars or euros in 2002.
 
 As for the company it keeps, one owner fitted it to an Amadeus turntable and called it fantastic. Another put it on an MM7 and found it a large improvement on the Goldring that came with the deck. It has also turned up in a Russian classified advertisement, mounted in a Vector Model 3 arm on a Basis Audio 2001 Signature, so somebody thought it fit for rather serious surroundings.
 

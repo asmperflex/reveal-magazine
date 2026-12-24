@@ -3,8 +3,8 @@ title: "Equal Energy in Every Register: Atoll IN400 SE"
 seoTitle: "Atoll Electronique IN400 SE review: owners' reports and price"
 brand: "atoll-electronique"
 kind: "review"
-layout: "poster"
-ending: "night"
+layout: "classic"
+ending: "columns"
 next: "index"
 tier: "high"
 category: "amplification"
@@ -19,9 +19,9 @@ type: "Integrated Amplifier"
 pros: ["Controls almost any loudspeaker, a dealer says", "Generous power supply"]
 cons: ["Weighs a good deal for one box", "Rated output falls just short of doubling into low loads"]
 pull: "A generous supply is a way of declining to choose."
-sources: [{"label": "atoll-electronique.com: audiophile review videos", "url": "http://www.atoll-electronique.com/en/supports/audiophile-review-videos/"}, {"label": "atoll-electronique.com", "url": "http://www.atoll-electronique.com/infos/actualites-2026/#content"}, {"label": "rapalloav.co.nz: atoll electronique in400se integrated amplifier", "url": "https://www.rapalloav.co.nz/product/atoll-electronique-in400se-integrated-amplifier/"}, {"label": "manualslib.de: Atoll Electronique In400 Se", "url": "https://www.manualslib.de/manual/1053472/Atoll-Electronique-In400-Se.html"}]
-image: {"src": "../../assets/photos/fade-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "cover", "tone": "graphite", "credit": "rapalloav.co.nz"}
-thumb: {"src": "../../assets/photos/fade-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "atoll-electronique.com: audiophile review videos", "url": "http://www.atoll-electronique.com/en/supports/audiophile-review-videos/"}, {"label": "atoll-electronique.com", "url": "http://www.atoll-electronique.com/infos/actualites-2026/"}, {"label": "rapalloav.co.nz: atoll electronique in400se integrated amplifier", "url": "https://www.rapalloav.co.nz/product/atoll-electronique-in400se-integrated-amplifier/"}, {"label": "manualslib.de: Atoll Electronique In400 Se", "url": "https://www.manualslib.de/manual/1053472/Atoll-Electronique-In400-Se.html"}]
+image: {"src": "../../assets/photos/cut-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "contain", "tone": "studio", "credit": "rapalloav.co.nz"}
+thumb: {"src": "../../assets/photos/cut-atoll-electronique-in400-se-1.webp", "alt": "The IN400 SE from the front: a brushed silver panel, two grey knobs ringed in blue, a blue display reading CD 22 and a small headphone jack.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -81,7 +81,7 @@ Atoll also names natural harmonic richness among its aims, and here the distorti
 
 One might suppose that a flagship should contain everything. This one, the senior integrated of Atoll's pre-Evolution 400 series, is more reticent at its margins. Its built-in USB-B converter works asynchronously, so that the converter's own clock, and not the computer's, sets the pace of the data. It accepts material up to 24-bit/96 kHz. That covers CD and a good deal of high-resolution listening, but anyone with a library of 192 kHz files will want a separate converter, or will have to let the computer downsample.
 
-![Around the back: gold RCA sockets for sources, tape, bypass and pre-out, a pair of XLR inputs, a USB port, the IEC power inlet and finned heatsinks at the sides.](../../assets/photos/fade-atoll-electronique-in400-se-2.webp)
+![Around the back: gold RCA sockets for sources, tape, bypass and pre-out, a pair of XLR inputs, a USB port, the IEC power inlet and finned heatsinks at the sides.](../../assets/photos/cut-atoll-electronique-in400-se-2.webp)
 
 *Around the back: gold RCA sockets for sources, tape, bypass and pre-out, a pair of XLR inputs, a USB port, the IEC power inlet and finned heatsinks at the sides. Photo: rapalloav.co.nz.*
 

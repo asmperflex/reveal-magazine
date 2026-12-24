@@ -20,9 +20,9 @@ type: "Monitor Loudspeaker"
 pros: ["Very little sound from the cabinet", "Precise, controlled treble"]
 cons: ["Less deep bass than a tower", "77 pounds each"]
 pull: "From the front this is a modest monitor; walk round to the side and it becomes a substantial one."
-sources: [{"label": "Enjoy the Music: aad 7001i", "url": "https://www.enjoythemusic.com/superioraudio/equipment/1207/aad_7001i.htm#:~:text=It%20ain't%20cheap%20at,will%20not%20mind%20the%20price."}, {"label": "Enjoy the Music: Enjoy The Music 20 20 Award Loudspeakers", "url": "https://enjoythemusic.com/20_20_Awards/Enjoy_The_Music_20_20_Award_Loudspeakers.htm"}, {"label": "audiostereo.pl: monitory wszechczaswtop 20", "url": "https://www.audiostereo.pl/topic/122022-monitory-wszechczas%C3%B3wtop-20/page/64/#comment-4628062"}, {"label": "soundandvision.com", "url": "https://www.soundandvision.com/ces2007/011207aad/index.html?qt-related_posts=3"}]
-image: {"src": "../../assets/photos/fade-aad-7001i-owners-1.webp", "alt": "The 7001i on its metal stand: brushed-metal baffle forward, gloss black flank, tweeter over woofer", "fit": "cover", "tone": "graphite", "credit": "airpulsepro.com"}
-thumb: {"src": "../../assets/photos/fade-aad-7001i-owners-1.webp", "alt": "The 7001i on its metal stand: brushed-metal baffle forward, gloss black flank, tweeter over woofer", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Enjoy the Music: aad 7001i", "url": "https://www.enjoythemusic.com/superioraudio/equipment/1207/aad_7001i.htm"}, {"label": "Enjoy the Music: Enjoy The Music 20 20 Award Loudspeakers", "url": "https://enjoythemusic.com/20_20_Awards/Enjoy_The_Music_20_20_Award_Loudspeakers.htm"}, {"label": "audiostereo.pl: monitory wszechczaswtop 20", "url": "https://www.audiostereo.pl/topic/122022-monitory-wszechczas%C3%B3wtop-20/page/64/#comment-4628062"}, {"label": "soundandvision.com", "url": "https://www.soundandvision.com/ces2007/011207aad/index.html"}]
+image: {"src": "../../assets/photos/cut-aad-7001i-owners-1.webp", "alt": "The 7001i: brushed-metal baffle forward, gloss black flank, square horn tweeter over woofer", "fit": "contain", "tone": "graphite", "credit": "airpulsepro.com"}
+thumb: {"src": "../../assets/photos/cut-aad-7001i-owners-1.webp", "alt": "The 7001i: brushed-metal baffle forward, gloss black flank, square horn tweeter over woofer", "fit": "contain", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -49,10 +49,6 @@ Stands are included: AAD's own, in aluminium, 21 inches high and fillable with s
 **Tweeter.** The ribbon uses neodymium magnets and fires through a horn. Its diaphragm is very light and is driven across much of its surface, where a dome is pushed at its edge by a coil. The horn improves the coupling between that small moving element and the air, so the element has less work to do for a given level. The factory rates response to 60kHz.
 
 John Gatski, who reviewed the speaker, found the top end free of the grit he sometimes hears from dome tweeters, titanium domes in particular. There is a plausible mechanism. Metal domes have breakup resonances, and a ribbon has no dome to break up in that manner. It has habits of its own, though, and they dictate where the listener sits.
-
-![Detail of the square horn tweeter behind its mesh, four flange screws in view and the woofer's edge below](../../assets/photos/fade-aad-7001i-owners-3.webp)
-
-*Detail of the square horn tweeter behind its mesh, four flange screws in view and the woofer's edge below. Photo: airpulsepro.com.*
 
 **Woofer.** The 5.25-inch aluminium cone is driven by a neodymium magnet and a 50mm voice coil. That coil is about two inches across, which is large for a cone of this size. It offers more area from which to shed heat and a broad ring through which to drive the metal, both useful in a small driver that is asked to accept serious power.
 
@@ -86,9 +82,9 @@ The F3 is the interesting entry. Seven watts into this load calculates to roughl
 
 **Domestic layout.** At home the pair stood free of the walls, about seven feet apart and angled in slightly, with the sweet spot at ear level. Modest toe-in keeps the tweeters' output directed toward the seat. The instruction is short and costs nothing to follow, which makes it the cheapest thing about owning a 7001i.
 
-![Black cabinet, horn tweeter and silver-capped woofer, with a silver turntable alongside](../../assets/photos/fade-aad-7001i-owners-2.webp)
+![The 7001i on the metal stand supplied with it, a support made to be filled with sand](../../assets/photos/fade-aad-7001i-stand.webp)
 
-*Black cabinet, horn tweeter and silver-capped woofer, with a silver turntable alongside. Photo: airpulsepro.com.*
+*The 7001i on the metal stand supplied with it, a support made to be filled with sand. Photo: airpulsepro.com.*
 
 ## The Bill, and the Neighbours
 

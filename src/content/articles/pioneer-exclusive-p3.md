@@ -15,13 +15,14 @@ date: "2026-04-13"
 updated: "2026-12-23"
 readMinutes: 8
 price: "¥530,000 / 1978"
+priceUsd: 2500
 type: "Turntable"
 pros: ["Wide dynamics and strong bass", "Everything designed to work together"]
 cons: ["The arm is its weak point, one owner says", "Imported examples hide faults"]
 pull: "The wager was that a maker who controls every element can make each one answer to the others."
 sources: [{"label": "Audiogon: anyone own a pioneer exclusive p3", "url": "https://forum.audiogon.com/discussions/anyone-own-a-pioneer-exclusive-p3?sort_order=desc"}, {"label": "Audiogon: pioneer exclusive p3 turntables", "url": "https://www.audiogon.com/listings/lisbiegf-pioneer-exclusive-p3-turntables"}, {"label": "What's Best Forum: exclusive find", "url": "https://www.whatsbestforum.com/threads/exclusive-find.32160/#post-696169"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/100224-pioneer-exclusive-p3-vollrestauration/&postID=1255695#post1255695"}, {"label": "thevintageknob.org: pioneer Exclusive P3", "url": "https://thevintageknob.org/pioneer-Exclusive_P3.html?__cf_chl_tk=QSQQLoA32K0PHJVwOD66FKmKqkmJWhqObIaDRUtVtY4-1784462044-1.0.1.1-1o_y4ClMuGXZ8RGIgfh0I4z1kD79bStE7EzasuOlCZI"}, {"label": "StereoNET: pioneer exclusive p3 1980s rosewood", "url": "https://radar.stereonet.com/listing/151868-pioneer-exclusive-p3-1980s-rosewood"}]
-image: {"src": "../../assets/photos/fade-pioneer-exclusive-p3-1.webp", "alt": "Pioneer's Exclusive P3 with its dust cover in place over the platter; four round controls sit at the front left of the dark wood-grain cabinet.", "fit": "cover", "tone": "graphite", "credit": "radar.stereonet.com"}
-thumb: {"src": "../../assets/photos/fade-pioneer-exclusive-p3-1.webp", "alt": "Pioneer's Exclusive P3 with its dust cover in place over the platter; four round controls sit at the front left of the dark wood-grain cabinet.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-pioneer-exclusive-p3-1.webp", "alt": "Pioneer's Exclusive P3 with its glass cover raised: silver platter rim, pillar-mounted arm and a deep rosewood plinth", "fit": "contain", "tone": "studio", "credit": "audio-database.com"}
+thumb: {"src": "../../assets/photos/cut-pioneer-exclusive-p3-1.webp", "alt": "Pioneer's Exclusive P3 with its glass cover raised: silver platter rim, pillar-mounted arm and a deep rosewood plinth", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 

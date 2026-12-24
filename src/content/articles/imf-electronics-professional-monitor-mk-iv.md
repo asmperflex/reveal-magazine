@@ -14,13 +14,15 @@ summary: "Push almost any loudspeaker into a corner and the bass swells, because
 date: "2026-06-24"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$1,195 / each, RSPM, US, 1977"
+priceUsd: 1195
 type: "Floorstanding Speaker"
 pros: ["Deep bass reach without a corner", "Modest, precise tonal controls"]
 cons: ["Hard to source and dear when found", "Placement and listening position matter"]
 pull: "A slightly bright control room, or a cartridge with a forward upper register, can be answered without redrawing the programme."
-sources: [{"label": "AudioKarma: imf speaker technical details crossover schematics rebuild assistance", "url": "https://audiokarma.org/forums/threads/imf-speaker-technical-details-crossover-schematics-rebuild-assistance.704345/#post-9447068"}, {"label": "Hifisentralen (Norway): imf electronics reference standard professional monitor mk iv", "url": "https://www.hifisentralen.no/forumet/threads/imf-electronics-reference-standard-professional-monitor-mk-iv.96743/?mode=threaded"}, {"label": "AudioKarma: my mancave vintage new", "url": "https://audiokarma.org/forums/threads/my-mancave-vintage-new.1086087/#post-17787510"}, {"label": "Hifisentralen (Norway): ett lytterom i potetkeren", "url": "https://www.hifisentralen.no/forumet/threads/ett-lytterom-i-potet%C3%A5keren.103397/#post-3429214"}, {"label": "lydogbillede.dk: satte ny standard for dybbas", "url": "https://www.lydogbillede.dk/guide/satte-ny-standard-for-dybbas/"}, {"label": "StereoNET: imf electronics reference standard professional monitor mk iv", "url": "https://radar.stereonet.com/listing/206137-imf-electronics-reference-standard-professional-monitor-mk-iv"}]
-image: {"src": "../../assets/photos/fade-imf-electronics-professional-monitor-mk-iv-1.webp", "alt": "A relative from the wider I.M.F. range, not the Professional Monitor Mk IV itself", "fit": "cover", "tone": "graphite", "credit": "tasteforaudio.com"}
-thumb: {"src": "../../assets/photos/fade-imf-electronics-professional-monitor-mk-iv-1.webp", "alt": "A relative from the wider I.M.F. range, not the Professional Monitor Mk IV itself", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Rehifi (Sweden): IMF Reference Standard Professional MkIV", "url": "https://www.rehifi.se/product/imf-reference-standard-professional-mkiv"}, {"label": "AudioKarma: imf speaker technical details crossover schematics rebuild assistance", "url": "https://audiokarma.org/forums/threads/imf-speaker-technical-details-crossover-schematics-rebuild-assistance.704345/#post-9447068"}, {"label": "Hifisentralen (Norway): imf electronics reference standard professional monitor mk iv", "url": "https://www.hifisentralen.no/forumet/threads/imf-electronics-reference-standard-professional-monitor-mk-iv.96743/?mode=threaded"}, {"label": "AudioKarma: my mancave vintage new", "url": "https://audiokarma.org/forums/threads/my-mancave-vintage-new.1086087/#post-17787510"}, {"label": "Hifisentralen (Norway): ett lytterom i potetkeren", "url": "https://www.hifisentralen.no/forumet/threads/ett-lytterom-i-potet%C3%A5keren.103397/#post-3429214"}, {"label": "lydogbillede.dk: satte ny standard for dybbas", "url": "https://www.lydogbillede.dk/guide/satte-ny-standard-for-dybbas/"}, {"label": "StereoNET: imf electronics reference standard professional monitor mk iv", "url": "https://radar.stereonet.com/listing/206137-imf-electronics-reference-standard-professional-monitor-mk-iv"}]
+image: {"src": "../../assets/photos/cut-imf-electronics-professional-monitor-mk-iv.webp", "alt": "A mirrored pair of the Reference Standard Professional Monitor Mk IV on its stands, grilles off: the flat oval bass unit, three smaller drivers and the twin mouths of the line", "fit": "contain", "tone": "studio", "credit": "rehifi.se"}
+thumb: {"src": "../../assets/photos/cut-imf-electronics-professional-monitor-mk-iv.webp", "alt": "A mirrored pair of the Reference Standard Professional Monitor Mk IV on its stands, grilles off: the flat oval bass unit, three smaller drivers and the twin mouths of the line", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -53,6 +55,10 @@ The controls are modest in range and exact in purpose. TILT offers plus or minus
 One decibel is a small quantity, but spread across several octaves it is audible as a change of balance. A slightly bright control room, or a cartridge with a forward upper register, can be answered without redrawing the programme. The stated aim was a loudspeaker of low colouration and coherent phase, so that a professional could judge a recording, or a piece of ancillary equipment, without first subtracting the habits of the monitor. The dials reconcile the instrument with its surroundings. They are too gentle to disguise a bad room.
 
 The cabinets are supplied as a mirrored pair. In each, the drive units are clustered towards the inner edge, giving a skewed polar distribution that treats left and right as complementary halves. Exchange the two and the geometry is defeated. Correctly handed, the arrangement is meant to fix a singer midway between the cabinets and keep the players on either side in their proper order.
+
+![The same pair with grilles on, tilted back by the original stands.](../../assets/photos/cut-imf-electronics-professional-monitor-mk-iv-grilles.webp)
+
+*The same pair with grilles on, tilted back by the original stands. Photo: rehifi.se.*
 
 The stands belong to the design as much as the crossover does. Each weighs 8 kg, tilts its cabinet back and lifts it until the drivers address a seated ear, bringing the overall height to 117 cm. One enthusiast calls the originals essential, and the engineering gives him good grounds. Height and rake determine the angle at which four separate radiators present themselves, and therefore how their outputs sum at the chair. A crossover designed around one vantage point cannot be expected to behave identically from another.
 

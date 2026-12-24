@@ -12,15 +12,17 @@ product: "Audible Illusions Modulus 3A"
 dek: "A two-box valve preamplifier defined by the stages it leaves out."
 summary: "Most preamplifiers are sold on what has been put into them. The Audible Illusions Modulus 3A makes its case with what was left out: no buffer stage, no cathode follower, no feedback in the line section, no cascode in the phono."
 date: "2026-03-29"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$1,895 / with MM stage, US, 1996"
+priceUsd: 1895
 type: "Tube Preamplifier"
 pros: ["Clear transients and a deep stage", "Few valves to replace"]
 cons: ["Too much gain for some systems", "Thin into low-impedance amplifiers"]
 pull: "Identify a used example before judging it: two units can share a name and differ in precisely the details owners argue about."
-sources: [{"label": "audibleillusions.com", "url": "https://www.audibleillusions.com/news/"}, {"label": "audibleillusions.com", "url": "https://www.audibleillusions.com/technical/"}, {"label": "audibleillusions.com", "url": "https://www.audibleillusions.com/reviews/"}, {"label": "Stereophile: audible illusions modulus 3a preamplifier page 5", "url": "https://stereophile.com/content/audible-illusions-modulus-3a-preamplifier-page-5"}, {"label": "The Absolute Sound: tas legacy audible illusions modulus preamplifier", "url": "https://test.theabsolutesound.com/articles/tas-legacy-audible-illusions-modulus-preamplifier/"}, {"label": "Stereophile: audible illusions modulus 3a preamplifier measurements", "url": "https://stereophile.com/content/audible-illusions-modulus-3a-preamplifier-measurements"}, {"label": "diyAudio: audible illusions modulus 3a faulty", "url": "https://www.diyaudio.com/community/threads/audible-illusions-modulus-3a-faulty.434213/page-2"}, {"label": "Audiogon: audible illusions modulus 3a noise", "url": "https://forum.audiogon.com/discussions/audible-illusions-modulus-3a-noise/by_member?username=stereo5"}, {"label": "AudioKarma: audible illusions modulus 3a stereo mono switch confusion", "url": "https://audiokarma.org/forums/threads/audible-illusions-modulus-3a-stereo-mono-switch-confusion.1095136/#post-18013795"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/audible-illusions-modulus.57156/page-4"}, {"label": "TMR Audio: audible illusions modulus 3a review a tube preamplifier with exceptional", "url": "https://tmraudio.com/blog/audible-illusions-modulus-3a-review-a-tube-preamplifier-with-exceptional-lowvolume-dynamics/"}, {"label": "audiog.com", "url": "https://www.audiog.com/en/item.aspx?item=20690"}]
-image: {"src": "../../assets/photos/fade-audible-illusions-modulus-3a-1.webp", "alt": "Plan and elevation: the signal chassis with its three top vent grilles, four front knobs and two small switches, the power supply standing apart at right.", "fit": "cover", "tone": "graphite", "credit": "audiog.com"}
-thumb: {"src": "../../assets/photos/fade-audible-illusions-modulus-3a-1.webp", "alt": "Plan and elevation: the signal chassis with its three top vent grilles, four front knobs and two small switches, the power supply standing apart at right.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "audibleillusions.com", "url": "https://www.audibleillusions.com/news/"}, {"label": "audibleillusions.com", "url": "https://www.audibleillusions.com/technical/"}, {"label": "audibleillusions.com", "url": "https://www.audibleillusions.com/reviews/"}, {"label": "Stereophile: audible illusions modulus 3a preamplifier page 5", "url": "https://stereophile.com/content/audible-illusions-modulus-3a-preamplifier-page-5"}, {"label": "The Absolute Sound: tas legacy audible illusions modulus preamplifier", "url": "https://test.theabsolutesound.com/articles/tas-legacy-audible-illusions-modulus-preamplifier/"}, {"label": "Stereophile: audible illusions modulus 3a preamplifier measurements", "url": "https://stereophile.com/content/audible-illusions-modulus-3a-preamplifier-measurements"}, {"label": "diyAudio: audible illusions modulus 3a faulty", "url": "https://www.diyaudio.com/community/threads/audible-illusions-modulus-3a-faulty.434213/page-2"}, {"label": "Audiogon: audible illusions modulus 3a noise", "url": "https://forum.audiogon.com/discussions/audible-illusions-modulus-3a-noise"}, {"label": "AudioKarma: audible illusions modulus 3a stereo mono switch confusion", "url": "https://audiokarma.org/forums/threads/audible-illusions-modulus-3a-stereo-mono-switch-confusion.1095136/#post-18013795"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/audible-illusions-modulus.57156/page-4"}, {"label": "TMR Audio: audible illusions modulus 3a review a tube preamplifier with exceptional", "url": "https://tmraudio.com/blog/audible-illusions-modulus-3a-review-a-tube-preamplifier-with-exceptional-lowvolume-dynamics/"}, {"label": "audiog.com", "url": "https://www.audiog.com/en/item.aspx?item=20690"}]
+image: {"src": "../../assets/photos/cut-audible-illusions-modulus-3a.webp", "alt": "Plan and elevation: the signal chassis with its three top vent grilles, four front knobs and two small switches, the power supply standing apart at right.", "fit": "contain", "tone": "studio", "credit": "audiog.com"}
+thumb: {"src": "../../assets/photos/cut-audible-illusions-modulus-3a.webp", "alt": "Plan and elevation: the signal chassis with its three top vent grilles, four front knobs and two small switches, the power supply standing apart at right.", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -44,7 +46,7 @@ The aim was to bring high-calibre tube sound within reach of an ordinary budget,
 
 Nor did development stop at the first drawing. Later 3A versions gained stepped attenuators, lower-impedance circuitry, and specialised parts and capacitors. Some have DIP switches that bypass coupling capacitors, and some have separate high and low gain switches. Identify a used example before judging it: two units can share a name and differ in precisely the details owners argue about.
 
-![Three vented panels in a brushed top, a gold script logo, four black knobs. The separate black box at right holds the power supply.](../../assets/photos/fade-audible-illusions-modulus-3a-3.webp)
+![Three vented panels in a brushed top, a gold script logo, four black knobs. The separate black box at right holds the power supply.](../../assets/photos/fade-audible-illusions-modulus-3a-top.webp)
 
 *Three vented panels in a brushed top, a gold script logo, four black knobs. The separate black box at right holds the power supply. Photo: audiog.com.*
 
@@ -84,7 +86,7 @@ Excess gain is the opposite problem. One 3A owner lists it as a weakness. A Modu
 
 Two smaller tips come from the same quarter. One owner prefers the Auxiliary input, reporting that an inline resistor on the CD input rolls off the response; it is a single claim, and easily tried. Another sets the capacitor bypass switches to "out" for more extension and air at the top. Consult the manual for the particular unit, and remember the DC offset, before following suit.
 
-For moving-coil users, the Curl gold board fits into the RIAA section and adds 22 to 30dB of gain. The amount is adjusted at the factory, so a buyer ordering one should name the cartridge, and a buyer inheriting one should ask how it was set.
+For moving-coil users, the Curl gold board fits into the RIAA section and adds 22 to 30dB of gain. In 1996 *Stereophile* gave the preamplifier as $1,895 with its moving-magnet stage and the board as $500 more. The amount is adjusted at the factory, so a buyer ordering one should name the cartridge, and a buyer inheriting one should ask how it was set.
 
 Tubes will be a running expense. Audible Illusions recommends "mil-spec, low-noise" 6922, 6DJ8, 7308 or European E88CC types. One owner favours matched 6H23NEB "Vostok Rockets," or tubes bought directly from the company. Electro-Harmonix samples are reported to have turned microphonic after three months, where 6H23NEBs ran quietly for three years; another user heard static build on one side after about ten hours and suspected an Electro-Harmonix tube there too. The tubes run hot, and these preamplifiers have a name for being hard on them. With only one per channel in each stage, a poor specimen has nowhere to hide. Budget for spares.
 
@@ -92,7 +94,7 @@ Age brings other chores. Volume pots and stepped attenuators can grow scratchy, 
 
 Then find out who will do the repairs. Complaints about factory turnaround recur: one owner describes waits of six months or more and difficulty making contact, and another mentions units sent in that never came back. Anyone shopping on the used market should locate a competent independent technician before locating a Modulus.
 
-![Four black knobs, a small toggle, gold-coloured screws and open ventilation slots: the working face of a circuit that asks its tubes to run hot.](../../assets/photos/fade-audible-illusions-modulus-3a-2.webp)
+![Four black knobs, a small toggle, gold-coloured screws and open ventilation slots: the working face of a circuit that asks its tubes to run hot.](../../assets/photos/fade-audible-illusions-modulus-3a-knobs.webp)
 
 *Four black knobs, a small toggle, gold-coloured screws and open ventilation slots: the working face of a circuit that asks its tubes to run hot. Photo: audiog.com.*
 

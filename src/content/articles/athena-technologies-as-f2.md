@@ -21,8 +21,8 @@ pros: ["Natural string tone", "Convincing organ pedals for the money"]
 cons: ["Cabinet not fully silent", "Deep bass still needs a subwoofer for some"]
 pull: "\"Flagship\" is an accurate word for it, though this was a flagship that cost less than many people's amplifiers."
 sources: [{"label": "Stereophile: athena technologies f2 loudspeaker", "url": "https://stereophile.com/content/athena-technologies-f2-loudspeaker?__cf_chl_rt_tk=CoecDJG508ADdfiLsBgpwcpGZ70aHQIV18eABaRkTcASdhEmZUsu9mVps36D3JQ5F7xtszAH53f_PnrC1rlxyX97CCC9Wp5mq0wVsVon7UMx3aSvbjBeJVWxd_waGNveBL4MUFAvrtgGV3AtrtGr0QdG5KNfJA"}, {"label": "Stereophile", "url": "https://www.stereophile.com/taxonomy/term-p/141?page=28"}, {"label": "Stereophile", "url": "https://stereophile.com/taxonomy/term-a/108?page=3"}, {"label": "Audiogon: athena technologies audition series tower speakers full range", "url": "https://www.audiogon.com/listings/lisb5eif-athena-technologies-audition-series-tower-speakers-full-range"}, {"label": "AudioKarma: athena technologies floorstanders", "url": "https://audiokarma.org/forums/threads/athena-technologies-floorstanders.933496/page-2#post-14255750"}, {"label": "Naim Audio Community: now i listen music", "url": "https://community.naimaudio.com/t/now-i-listen-music/45078/22"}, {"label": "AudioKarma: bookshelf speakers athenas vs bose", "url": "https://audiokarma.org/forums/threads/bookshelf-speakers-athena%E2%80%99s-vs-bose.879429/#post-12957995"}, {"label": "World Radio History: magazine archive: Stereophile 2002 08 IDX 65", "url": "https://www.worldradiohistory.com/hd2/IDX-Audio/Stereophile-IDX/IDX/00s/Stereophile-2002-08-IDX-65.pdf"}, {"label": "AVS Forum: athena audition towers", "url": "https://www.avsforum.com/threads/athena-audition-towers.2929778/?sortby=newest#replies"}]
-image: {"src": "../../assets/photos/fade-athena-technologies-as-f2-1.webp", "alt": "A decorative illustration to accompany a story from 2002, when $599 bought a pair of Athena's largest Audition floorstanders", "fit": "cover", "tone": "graphite", "credit": "Illustration, not the product"}
-thumb: {"src": "../../assets/photos/fade-athena-technologies-as-f2-1.webp", "alt": "A decorative illustration to accompany a story from 2002, when $599 bought a pair of Athena's largest Audition floorstanders", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-athena-technologies-as-f2-1.webp", "alt": "The Athena AS-F2 up close: a slim tower with a dome tweeter above two 8-inch woofers", "fit": "contain", "tone": "studio", "credit": "reverb.com"}
+thumb: {"src": "../../assets/photos/cut-athena-technologies-as-f2-1.webp", "alt": "The Athena AS-F2 up close: a slim tower with a dome tweeter above two 8-inch woofers", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -39,6 +39,10 @@ The AS-F2 sat at the top of Athena Technologies' Audition series, a family of fi
 And it was large. The cabinet stands three and a half feet tall and weighs 51 pounds; in metric terms, it is 1054mm high, 241mm wide and 394mm deep, at 23kg. The finish was black ash vinyl woodgrain, set off by a matte-silver front baffle. Nobody was going to mistake the vinyl for veneer, and at $599 nobody was asked to.
 
 The money went elsewhere. Each cabinet carries two 8-inch woofers with injection-molded cones, rubber surrounds and 1-inch voice coils. They are partnered by a 1-inch dome tweeter of Teteron, a man-made silk, with a 70mm ferrite magnet. The layout is a two-way, reflex-loaded design with a front port, shielded, standing on composite spiked feet of the company's own design. The drivers are mounted on a baffle an inch thick, and the braced enclosure behind it uses three-quarter-inch panels. It reads like the work of people who had decided, item by item, which economies a buyer would forgive.
+
+![A pair in a living room with the full-length grilles in place, hiding what the money bought](../../assets/photos/fade-athena-technologies-as-f2-2.webp)
+
+*A pair in a living room with the full-length grilles in place, hiding what the money bought. Photo: audiogon.com.*
 
 One owner has since called the AS-F2 "the Large Advents of their day." The comparison is more useful than most praise, because it places the speaker in a lineage. The Large Advent is remembered as a loudspeaker for people who wanted real bass and a sensible tonal balance in an ordinary room, on an ordinary income. It belonged to students, first apartments and family living rooms. To invoke it is to say that the AS-F2 did the same civic job a generation or so later. The same owner spoke of an incredible soundstage and a nice tonal balance, and added that the speaker is "a little frisky on placement," rewarding the person who persists until it is positioned correctly.
 
@@ -77,6 +81,10 @@ Not every report from the field is so content. One Russian user praised the midb
 ## What Came After, and What It Does Better
 
 Anyone shopping the used market should know that the name covers more than one object. Audiokarma members describe the later version 2 cabinets as thinner and cheaper-looking, with different silver drivers and a different tweeter magnet, and consider them less desirable than the first. Given what the original cabinet's panels were already doing, a thinner one is not an inviting prospect, although Stereophile's 2002 measurements cannot tell a buyer how the revision behaves.
+
+![The rear label settles which one you are looking at: this cabinet is marked AS-F2.1](../../assets/photos/fade-athena-technologies-as-f2-3.webp)
+
+*The rear label settles which one you are looking at: this cabinet is marked AS-F2.1. Photo: audiogon.com.*
 
 There is also the matter of age. One owner of a used pair of AS-F2.2 speakers reported bass distortion at moderate volume through an older Denon DRA-550 receiver. The cause was never established. It may have been damage from an earlier life, and it would be unfair to convict the design on that evidence. It remains a good reason to listen to any secondhand pair at more than a murmur before paying for it.
 

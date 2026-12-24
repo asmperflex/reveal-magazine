@@ -3,8 +3,8 @@ title: "The Audio Innovations Series 500 Would Like Some Air"
 seoTitle: "Audio Innovations Series 500 review: owners' reports"
 brand: "audio-innovations"
 kind: "review"
-layout: "poster"
-ending: "checklist"
+layout: "gallery"
+ending: "brief"
 next: "cards"
 tier: "high"
 category: "amplification"
@@ -19,8 +19,8 @@ pros: ["Sweet, easy manner for its admirers", "Simple to live with once it has a
 cons: ["Can fail in a closed cabinet", "Too soft and hazy for its critics"]
 pull: "The heat is no passing mood brought on by a demanding record."
 sources: [{"label": "AudioKarma: audio innovations series 500", "url": "https://audiokarma.org/forums/threads/audio-innovations-series-500.849796/#post-12288197"}, {"label": "Audiogon: soundstage depth and width", "url": "https://forum.audiogon.com/discussions/soundstage-depth-and-width/post?postid=1015789#masthead"}, {"label": "diyAudio: change from 240v to 120v", "url": "https://www.diyaudio.com/community/threads/change-from-240v-to-120v.364602/#_xfUid-1-1778821561"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?19549-FS-Edison-12-Valve-power-amp-Rare-amp-at-a-bargain-price&p=350958#post350958"}, {"label": "the-saleroom.com: lot f820da8f d9d2 4e57 9db6 ad5100961e0b", "url": "https://www.the-saleroom.com/en-gb/auction-catalogues/richard-winterton-auctioneers/catalogue-id-srric10257/lot-f820da8f-d9d2-4e57-9db6-ad5100961e0b"}, {"label": "StereoNET: audio innovations series 500 25w class a 2 channel integrated valve", "url": "https://radar.stereonet.com/listing/255231-audio-innovations-series-500-25w-class-a-2-channel-integrated-valve"}]
-image: {"src": "../../assets/photos/fade-audio-innovations-series-500-1.webp", "alt": "Four chrome domes, six red speaker posts and an IEC mains inlet: the rear of the Series 500, where the room's wiring meets the black chassis and its aluminium side panel.", "fit": "cover", "tone": "graphite", "credit": "auralhifi.com"}
-thumb: {"src": "../../assets/photos/fade-audio-innovations-series-500-1.webp", "alt": "Four chrome domes, six red speaker posts and an IEC mains inlet: the rear of the Series 500, where the room's wiring meets the black chassis and its aluminium side panel.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-audio-innovations-series-500-1.webp", "alt": "Four chrome domes, six red speaker posts and an IEC mains inlet: the rear of the Series 500, where the room's wiring meets the black chassis and its aluminium side panel.", "fit": "contain", "tone": "studio", "credit": "auralhifi.com"}
+thumb: {"src": "../../assets/photos/cut-audio-innovations-series-500-1.webp", "alt": "Four chrome domes, six red speaker posts and an IEC mains inlet: the rear of the Series 500, where the room's wiring meets the black chassis and its aluminium side panel.", "fit": "contain", "tone": "studio"}
 pen: "Crossfire"
 ---
 
@@ -36,7 +36,7 @@ One can understand the decision while regretting its consequences. A valve ampli
 
 One enthusiast recalls that the rate of returns to the factory at one point exceeded one hundred per cent, and a second confirms it. No ledger comes with the figure, though arithmetic allows it if enough amplifiers went back more than once. Either way, it tells you how the early days felt to people who remember them.
 
-![Black casework, four black knobs and an acrylic top plate, with four large and four smaller chrome-capped glass envelopes in view: the styling that won the argument.](../../assets/photos/fade-audio-innovations-series-500-2.webp)
+![Black casework, four black knobs and an acrylic top plate, with four large and four smaller chrome-capped glass envelopes in view: the styling that won the argument.](../../assets/photos/cut-audio-innovations-series-500-2.webp)
 
 *Black casework, four black knobs and an acrylic top plate, with four large and four smaller chrome-capped glass envelopes in view: the styling that won the argument. Photo: auralhifi.com.*
 
@@ -62,7 +62,7 @@ Here owners have been inventive. One uses 6L6GCs and likes them, another runs Ge
 
 Valves that share a socket do not necessarily share every electrical requirement, so before any substitution it is sensible to have someone who knows the circuit confirm that the wiring and operating conditions suit the newcomer. That advice costs very little beside a damaged transformer.
 
-![A clear acrylic top over the valve section, chrome-capped glass showing, a dark knob at the right-hand end and four feet beneath, which would like a firm shelf and air around them.](../../assets/photos/fade-audio-innovations-series-500-3.webp)
+![A clear acrylic top over the valve section, chrome-capped glass showing, a dark knob at the right-hand end and four feet beneath, which would like a firm shelf and air around them.](../../assets/photos/cut-audio-innovations-series-500-3.webp)
 
 *A clear acrylic top over the valve section, chrome-capped glass showing, a dark knob at the right-hand end and four feet beneath, which would like a firm shelf and air around them. Photo: auralhifi.com.*
 

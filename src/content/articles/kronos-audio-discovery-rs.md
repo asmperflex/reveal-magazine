@@ -3,7 +3,7 @@ title: "Rigid, Yet Glued with Give"
 seoTitle: "Kronos Audio Discovery RS review: owners' reports and price"
 brand: "kronos-audio"
 kind: "review"
-layout: "poster"
+layout: "gallery"
 ending: "brief"
 next: "house"
 tier: "high"
@@ -54,7 +54,7 @@ Azimuth itself is set with a pair of outrigger counterweights on a self-locking 
 
 The fine adjustments are treated as part of the design. Mounting screws are tightened to 0.16 N·m with a supplied torque screwdriver. VTA has coarse and fine adjustment over a range of up to an inch, alignment is fully adjustable, and the hydraulically damped lift can be set for height. Shipping weight is 10 kilograms.
 
-The geometry comprises a pivot-to-spindle distance of 292 millimetres, an overhang of 13.2 millimetres and a maximum tracking error quoted as 0.125. One small item deserves a pencil mark. An effective length of 306 millimetres less a mounting distance of 292 leaves 14 millimetres, where the stated overhang is 13.2. Rounding may explain it. An installer should still confirm the intended figures with Kronos or its dealer before drilling an armboard.
+The geometry comprises a pivot-to-spindle distance of 292 millimetres, an overhang of 13.2 millimetres and a maximum tracking error quoted as 0.125, with no unit given. One small item deserves a pencil mark. An effective length of 306 millimetres less a mounting distance of 292 leaves 14 millimetres, where the stated overhang is 13.2. Rounding may explain it. An installer should still confirm the intended figures with Kronos or its dealer before drilling an armboard.
 
 ## What the Money Buys Over Fourteen Thousand
 

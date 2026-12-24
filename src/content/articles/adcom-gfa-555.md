@@ -12,17 +12,17 @@ product: "Adcom GFA-555"
 dek: "A powerful American amplifier with two fuses standing guard over the loudspeaker."
 summary: "Six volts of direct current makes no tune. It pushes a woofer cone to one side, holds it there, and heats the voice coil until something gives."
 date: "2026-03-29"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$1,400–1,899"
-priceUsd: 1400
+price: "$600 / US, 1985"
+priceUsd: 600
 type: "Power Amplifier"
 pros: ["Strong, well-supplied bass", "Very low distortion"]
 cons: ["Repairs can exceed its value", "Lean bass in one owner's system"]
 pull: "It holds the speaker disconnected while the supplies settle, releases it, and opens again if something goes wrong."
-sources: [{"label": "adcom.com: gfa 555se", "url": "http://adcom.com/product/gfa-555se/"}, {"label": "adcom.com", "url": "https://adcom.com/aboutus/?srsltid=AfmBOooVtBEbifRfM6zKdfF3HERX4C-XaT8Q2JPFszfh7bk56E4Wha66"}, {"label": "Secrets of Home Theater and High Fidelity: adcom gfa 555se amplifier", "url": "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/adcom-gfa-555se-amplifier/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/writer/all?page=2171"}, {"label": "Stereophile", "url": "https://www.stereophile.com/comment/552752#comment-552752"}, {"label": "diyAudio: hfe adcom gfa 555 service en alt scan pdf", "url": "https://www.diyaudio.com/community/attachments/hfe_adcom_gfa-555_service_en_alt_scan-pdf.1418612/"}, {"label": "AudioKarma: adcom amp to fix or not", "url": "https://audiokarma.org/forums/threads/adcom-amp-to-fix-or-not.1082949/#post-17712689"}, {"label": "Audiogon: which adcom sounds best", "url": "https://forum.audiogon.com/discussions/which-adcom-sounds-best"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/class-d-hypex-nilai-amp-for-4-2ohm-nominal-stand-mount-speakers.74729/#post-2730845"}, {"label": "archive.org: lost manuals Adcom GFA 555 service ID5714", "url": "https://archive.org/stream/lost_manuals_Adcom--GFA-555--service--ID5714/Adcom--GFA-555--service--ID5714_djvu.txt"}, {"label": "audioholics.com: amplifier reviews", "url": "https://www.audioholics.com/amplifier-reviews/adcom-amps"}]
-image: {"src": "../../assets/photos/fade-adcom-gfa-555-2.webp", "alt": "The GFA-555 badge above a horizontally ribbed heatsink, with a distortion indicator for each channel", "fit": "cover", "tone": "graphite", "credit": "turntablestrails.com"}
-thumb: {"src": "../../assets/photos/fade-adcom-gfa-555-2.webp", "alt": "The GFA-555 badge above a horizontally ribbed heatsink, with a distortion indicator for each channel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "adcom.com: gfa 555se", "url": "http://adcom.com/product/gfa-555se/"}, {"label": "adcom.com", "url": "https://adcom.com/aboutus/?srsltid=AfmBOooVtBEbifRfM6zKdfF3HERX4C-XaT8Q2JPFszfh7bk56E4Wha66"}, {"label": "Secrets of Home Theater and High Fidelity: adcom gfa 555se amplifier", "url": "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/adcom-gfa-555se-amplifier/"}, {"label": "Stereophile", "url": "https://www.stereophile.com/writer/all?page=2171"}, {"label": "Stereophile", "url": "https://www.stereophile.com/comment/552752#comment-552752"}, {"label": "diyAudio: hfe adcom gfa 555 service en alt scan pdf", "url": "https://www.diyaudio.com/community/attachments/hfe_adcom_gfa-555_service_en_alt_scan-pdf.1418612/"}, {"label": "AudioKarma: adcom amp to fix or not", "url": "https://audiokarma.org/forums/threads/adcom-amp-to-fix-or-not.1082949/#post-17712689"}, {"label": "Audiogon: which adcom sounds best", "url": "https://forum.audiogon.com/discussions/which-adcom-sounds-best"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/class-d-hypex-nilai-amp-for-4-2ohm-nominal-stand-mount-speakers.74729/#post-2730845"}, {"label": "archive.org: lost manuals Adcom GFA 555 service ID5714", "url": "https://archive.org/stream/lost_manuals_Adcom--GFA-555--service--ID5714/Adcom--GFA-555--service--ID5714_djvu.txt"}, {"label": "audioholics.com: amplifier reviews", "url": "https://www.audioholics.com/amplifier-reviews/adcom-amps"}, {"label": "Audio, October 1985 equipment directory", "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-Audio/80s/Audio-1985-10.pdf"}]
+image: {"src": "../../assets/photos/cut-adcom-gfa-555.webp", "alt": "The GFA-555 badge above a horizontally ribbed heatsink, with a distortion indicator for each channel", "fit": "contain", "tone": "studio", "credit": "turntablestrails.com"}
+thumb: {"src": "../../assets/photos/cut-adcom-gfa-555.webp", "alt": "The GFA-555 badge above a horizontally ribbed heatsink, with a distortion indicator for each channel", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -82,9 +82,9 @@ A bench fee alone is often $150 or more, and repair can cost more than the ampli
 
 ## The same chassis, later
 
-The original was followed by the GFA-555 II and, later, by the GFA-555se. The se keeps the footprint and front panel of the first. It measures 7½ by 12½ by 17 inches and weighs 36 pounds. Inside are UL-approved FR-4 boards, ultra-low-ESR electrolytics, precision-matched devices and changes made to meet modern safety and emissions standards. It adds switch-selectable XLR and RCA inputs, the balanced pair described by factory engineers as truly differential, and offers bridged mono operation. Its price has been quoted between $1,400 and $1,899, depending on source and date.
+The original was followed by the GFA-555 II and, later, by the GFA-555se. The se keeps the footprint and front panel of the first. It measures 7½ by 12½ by 17 inches and weighs 36 pounds. Inside are UL-approved FR-4 boards, ultra-low-ESR electrolytics, precision-matched devices and changes made to meet modern safety and emissions standards. It adds switch-selectable XLR and RCA inputs, the balanced pair described by factory engineers as truly differential, and offers bridged mono operation. Its price has been quoted between $1,400 and $1,899, depending on source and date. The original was listed at $599.95 in 1985.
 
-![A later version of the model: the black front panel of a GFA-555ms, with its large power switch and red power LED](../../assets/photos/fade-adcom-gfa-555-1.webp)
+![A later version of the model: the black front panel of a GFA-555ms, with its large power switch and red power LED](../../assets/photos/cut-adcom-gfa-555ms.webp)
 
 *A later version of the model: the black front panel of a GFA-555ms, with its large power switch and red power LED. Photo: futureaudiophile.com.*
 

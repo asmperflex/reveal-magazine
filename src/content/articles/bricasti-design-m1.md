@@ -3,8 +3,8 @@ title: "Bricasti Removed Nearly Everything, Then Offered Fifteen Filters"
 seoTitle: "Bricasti Design M1 review: owners' reports and price"
 brand: "bricasti-design"
 kind: "review"
-layout: "split"
-ending: "checklist"
+layout: "gallery"
+ending: "columns"
 next: "feature"
 tier: "high"
 category: "digital"
@@ -12,17 +12,17 @@ product: "Bricasti Design M1"
 dek: "A converter that began with nearly nothing on it and grew fifteen filters."
 summary: "The first Bricasti M1 had no volume control, no headphone jack and no remote. It performed no sample-rate conversion, and said so with some pride."
 date: "2026-04-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$7,995 / Stereophile"
+price: "$7,995 / US, 2012"
 priceUsd: 7995
 type: "Reference DAC"
 pros: ["Large gains in stage and timbre for one listener", "Fast, open and revealing"]
 cons: ["Filter choice divides everyone", "Useful extras are paid upgrades"]
 pull: "A volume control is a part, and so is a headphone amplifier."
 sources: [{"label": "bricasti.com", "url": "https://www.bricasti.com/en/consumer/m1.php"}, {"label": "bricasti.com: vumetre6 Bricasti", "url": "https://www.bricasti.com/reviews/vumetre6_Bricasti.pdf"}, {"label": "bricasti.com: stereophile review", "url": "https://www.bricasti.com/images/stereophile_review.pdf"}, {"label": "Stereophile: bricasti design m1 da converter", "url": "https://stereophile.com/content/bricasti-design-m1-da-converter"}, {"label": "The Absolute Sound", "url": "https://test.theabsolutesound.com/tag/bricasti/"}, {"label": "Hi-Fi News: bricasti design m1 6500", "url": "https://www.hifinews.com/content/bricasti-design-m1-%C2%A36500"}, {"label": "Audiogon: bricasti happiness", "url": "https://forum.audiogon.com/discussions/bricasti-happiness"}, {"label": "Audiogon: bricasti m1 da converters", "url": "https://www.audiogon.com/listings/lisb9d6j-bricasti-m1-da-converters"}, {"label": "What's Best Forum: bricasti design ltd dac", "url": "https://www.whatsbestforum.com/threads/bricasti-design-ltd-dac.4155/#post-244192"}, {"label": "Head-Fi: bricasti m1 versions upgrades and impressions 2011 2018", "url": "https://www.head-fi.org/threads/bricasti-m1-versions-upgrades-and-impressions-2011-2018.879983/"}, {"label": "bricasti.jp: m1SE dac jp v132 editorial 20170807", "url": "https://www.bricasti.jp/wp-content/uploads/2017/08/m1SE_dac_jp_v132_editorial_20170807.pdf"}, {"label": "bricasti.it: bricasti m1 classic", "url": "https://www.bricasti.it/bricasti-m1-classic/"}]
-image: {"src": "../../assets/photos/fade-bricasti-design-m1-1.webp", "alt": "A later version of the M1, with blue-lettered display and silver volume knob. Some of what was left out eventually came back.", "fit": "cover", "tone": "graphite", "credit": "bricasti.it"}
-thumb: {"src": "../../assets/photos/fade-bricasti-design-m1-1.webp", "alt": "A later version of the M1, with blue-lettered display and silver volume knob. Some of what was left out eventually came back.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-bricasti-design-m1.webp", "alt": "A later version of the M1, with blue-lettered display and silver volume knob. Some of what was left out eventually came back.", "fit": "contain", "tone": "studio", "credit": "bricasti.it"}
+thumb: {"src": "../../assets/photos/cut-bricasti-design-m1.webp", "alt": "A later version of the M1, with blue-lettered display and silver volume knob. Some of what was left out eventually came back.", "fit": "contain", "tone": "studio"}
 pen: "The Column"
 ---
 
@@ -66,7 +66,7 @@ Output impedance is quoted as 40 ohms for both outputs, where *Stereophile* meas
 
 The outside of the box is less settled than its clocks. Published heights range from about 63 mm to 114 mm, and weights from 5.4 to 6.8 kg. Measure the shelf, and be generous.
 
-![Black front, silver top cover, three vent grilles. The openings have work to do.](../../assets/photos/fade-bricasti-design-m1-2.webp)
+![Black front, silver top cover, three vent grilles. The openings have work to do.](../../assets/photos/cut-bricasti-design-m1-top.webp)
 
 *Black front, silver top cover, three vent grilles. The openings have work to do. Photo: Bricasti Design.*
 
@@ -100,7 +100,7 @@ USB, first. *Hi-Fi News* placed the M1 clearly in the same league as the dCS Deb
 
 Bricasti has since filled most of the gaps. USB arrived, eventually taking PCM to 384 kHz and DSD to DSD256. The MDx processor, from March 2020, replaced the original digital processing, added native DSD256 and improved master clock synchronization. The Special Edition brought Stillpoints feet, point-to-point wiring and larger power capacitors. The Limited Gold paired the same feet with 40-micron gold plating.
 
-![Display, rotary knob and standby button, with a red LED showing through the side vents. The exterior says little about which upgrades are inside.](../../assets/photos/fade-bricasti-design-m1-3.webp)
+![Display, rotary knob and standby button, with a red LED showing through the side vents. The exterior says little about which upgrades are inside.](../../assets/photos/cut-bricasti-design-m1-side.webp)
 
 *Display, rotary knob and standby button, with a red LED showing through the side vents. The exterior says little about which upgrades are inside. Photo: Bricasti Design.*
 

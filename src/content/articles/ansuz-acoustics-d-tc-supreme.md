@@ -21,8 +21,8 @@ pros: ["Clearer and more dynamic, one report says", "Nothing for the owner to ad
 cons: ["Claims are hard to test", "Generic switches cost about $100"]
 pull: "It also places the burden of proof on measurement or controlled listening, because a listener who hears no noise has nothing to point to."
 sources: [{"label": "Audiogon: ansuz acoustics powerswitch d tc supreme ethernet switch tweaks", "url": "https://www.audiogon.com/listings/lisajjef-ansuz-acoustics-powerswitch-d-tc-supreme-ethernet-switch-tweaks"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/is-mono-the-new-advancement-in-sound-from-cookies-corner.68234/page-2#post-2474096"}, {"label": "What's Best Forum: state of the art recordings of classical works sacds", "url": "https://www.whatsbestforum.com/threads/state-of-the-art-recordings-of-classical-works-sacds.36356/#post-857618"}, {"label": "Audiogon: buddy can you spare a dime for a 12 000 ethernet cable", "url": "https://forum.audiogon.com/discussions/buddy-can-you-spare-a-dime-for-a-12-000-ethernet-cable?highlight=ansuz%2Bacoustics"}, {"label": "hificlub.co.kr: product accessory", "url": "https://www.hificlub.co.kr/product-accessory/?idx=302"}, {"label": "hifi-bamberg.de: Ansuz PowerSwitch D TC3 SUPREME Netzwerkswitch", "url": "https://www.hifi-bamberg.de/Ansuz-PowerSwitch-D-TC3-SUPREME-Netzwerkswitch/MM10656"}]
-image: {"src": "../../assets/photos/fade-ansuz-acoustics-d-tc-supreme-1.webp", "alt": "The working face: eight RJ45 ports, an IEC mains inlet and a group of round jacks share the black rear panel", "fit": "cover", "tone": "graphite", "credit": "fidelity-magazine.com"}
-thumb: {"src": "../../assets/photos/fade-ansuz-acoustics-d-tc-supreme-1.webp", "alt": "The working face: eight RJ45 ports, an IEC mains inlet and a group of round jacks share the black rear panel", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-ansuz-acoustics-d-tc-supreme-1.webp", "alt": "The working face: eight RJ45 ports, an IEC mains inlet and a group of round jacks share the black rear panel", "fit": "contain", "tone": "studio", "credit": "fidelity-magazine.com"}
+thumb: {"src": "../../assets/photos/cut-ansuz-acoustics-d-tc-supreme-1.webp", "alt": "The working face: eight RJ45 ports, an IEC mains inlet and a group of round jacks share the black rear panel", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -52,7 +52,7 @@ High-end audio has a house material, and it is machined aluminium. It takes a fi
 
 This is the most legible decision in the whole object. A predominantly metal shell is conductive and can carry induced currents. A composite changes that electrical environment, and it responds to vibration differently too. Ansuz frames the choice around resonance and hysteresis, which in mechanical terms suggests a wish for less energy stored in the structure and handed back late. Whether that matters to a device moving packets of data is open to argument, but it follows from the company's premise. If you believe small disturbances travel from this box into the system, you will not want the box itself to ring.
 
-![The dark textured lid and its grey ring, raised on four small feet, carry the design with no readable text](../../assets/photos/fade-ansuz-acoustics-d-tc-supreme-2.webp)
+![The dark textured lid and its grey ring, raised on four small feet, carry the design with no readable text](../../assets/photos/cut-ansuz-acoustics-d-tc-supreme-2.webp)
 
 *The dark textured lid and its grey ring, raised on four small feet, carry the design with no readable text. Photo: hifi-bamberg.de.*
 
@@ -68,7 +68,7 @@ It also invites an obvious question. Music passes through a network switch as da
 
 In use, the thing could hardly be simpler. A cable comes from the router, another leaves for the streamer, and a power cord completes the arrangement. The switch is unmanaged, so there are no settings to learn and none to get wrong. Its complexity is sealed inside and requires nothing of the owner.
 
-![Connected and lit: green port indicators, a braided cable and a power cord give the box its only signs of work](../../assets/photos/fade-ansuz-acoustics-d-tc-supreme-3.webp)
+![Connected and lit: green port indicators, a braided cable and a power cord give the box its only signs of work](../../assets/photos/cut-ansuz-acoustics-d-tc-supreme-3.webp)
 
 *Connected and lit: green port indicators, a braided cable and a power cord give the box its only signs of work. Photo: fidelity-magazine.com.*
 

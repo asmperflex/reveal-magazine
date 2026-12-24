@@ -14,11 +14,13 @@ summary: "In 1983, a Swedish buyer of the Carlsson OA-51 could pay 500 kronor ex
 date: "2026-04-09"
 updated: "2026-12-23"
 readMinutes: 9
+price: "SEK 6,000 / pair, 1984"
+priceUsd: 725
 type: "Wall-Mounted Speaker"
 pros: ["Room-filling sound from a small box", "Sounds well with simple amplifiers"]
 cons: ["Placement is critical", "Not to everyone's eye"]
 pull: "When reflected sound is part of the design, the impression of space comes from the whole room as well as from the two small sources on the wall."
-sources: [{"label": "diyAudio: larsen speakers clone", "url": "https://www.diyaudio.com/community/threads/larsen-speakers-clone.322270/#post-5424932"}, {"label": "Hifisentralen (Norway): verdens beste carlsson", "url": "https://www.hifisentralen.no/forumet/threads/verdens-beste-carlsson.13135/?mode=threaded"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?37435-greetings-from-Sweden&s=dafc069b50616f977197a29b49f310cc&p=629841&mode=threaded#post629841"}, {"label": "AudioKarma: what set of speakers under 10 000 do you think has the best soundstage and", "url": "https://audiokarma.org/forums/threads/what-set-of-speakers-under-10-000-do-you-think-has-the-best-soundstage-and-iimaging.628138/page-3#post-8320230"}, {"label": "hifikit.se", "url": "https://www.hifikit.se/komponenter/hogtalarelement/hifi/oa-51-uppgraderingskit.html"}, {"label": "auctionet.com: vagghogtalare ett par carlsson oa 51 vitlackerade", "url": "https://auctionet.com/sv/3181670-vagghogtalare-ett-par-carlsson-oa-51-vitlackerade"}]
+sources: [{"label": "diyAudio: larsen speakers clone", "url": "https://www.diyaudio.com/community/threads/larsen-speakers-clone.322270/#post-5424932"}, {"label": "Hifisentralen (Norway): verdens beste carlsson", "url": "https://www.hifisentralen.no/forumet/threads/verdens-beste-carlsson.13135/?mode=threaded"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?37435-greetings-from-Sweden&s=dafc069b50616f977197a29b49f310cc&p=629841&mode=threaded#post629841"}, {"label": "AudioKarma: what set of speakers under 10 000 do you think has the best soundstage and", "url": "https://audiokarma.org/forums/threads/what-set-of-speakers-under-10-000-do-you-think-has-the-best-soundstage-and-iimaging.628138/page-3#post-8320230"}, {"label": "hifikit.se", "url": "https://www.hifikit.se/komponenter/hogtalarelement/hifi/oa-51-uppgraderingskit.html"}, {"label": "auctionet.com: vagghogtalare ett par carlsson oa 51 vitlackerade", "url": "https://auctionet.com/sv/3181670-vagghogtalare-ett-par-carlsson-oa-51-vitlackerade"}, {"label": "Carlsson Planet: OA-51", "url": "https://carlssonplanet.com/en/speakers/produced/carlsson-oa-51/"}]
 image: {"src": "../../assets/photos/fade-carlsson-oa-51-1.webp", "alt": "The white-lacquered OA-51: a pair of angular cabinets, each with one woofer and one tweeter on a black plate", "fit": "cover", "tone": "graphite", "credit": "auctionet.com"}
 thumb: {"src": "../../assets/photos/fade-carlsson-oa-51-1.webp", "alt": "The white-lacquered OA-51: a pair of angular cabinets, each with one woofer and one tweeter on a black plate", "fit": "cover", "tone": "graphite"}
 pen: "Letter from the Forums"
@@ -52,7 +54,7 @@ The consequences can be reasoned out before anyone plays a note. When reflected 
 
 <!-- cut -->
 
-![White lacquer and black metal panel: the dome tweeter, the black-rimmed woofer with its grey cone, and the legend Carlsson Ortho-Acoustic System](../../assets/photos/fade-carlsson-oa-51-3.webp)
+![White lacquer and black metal panel: the dome tweeter, the black-rimmed woofer with its grey cone, and the legend Carlsson Ortho-Acoustic System](../../assets/photos/cut-carlsson-oa-51-3.webp)
 
 *White lacquer and black metal panel: the dome tweeter, the black-rimmed woofer with its grey cone, and the legend Carlsson Ortho-Acoustic System. Photo: auctionet.com.*
 

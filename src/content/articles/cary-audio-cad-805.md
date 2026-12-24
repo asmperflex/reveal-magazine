@@ -4,8 +4,8 @@ seoTitle: "Cary Audio CAD-805 review: owners' reports and price"
 brand: "cary-audio"
 kind: "review"
 layout: "poster"
-ending: "brief"
-next: "price"
+ending: "columns"
+next: "cards"
 tier: "high"
 category: "amplification"
 product: "Cary Audio CAD-805"
@@ -20,7 +20,7 @@ type: "Monoblock Power Amplifier"
 pros: ["No noise and full reliability, for one long-term owner", "Character can be changed with the valves"]
 cons: ["Dull into one electrostatic", "Very high voltages inside"]
 pull: "Because that harmonic lies an octave above the note, a modest amount can thicken a voice or a cello without sounding like an obvious error."
-sources: [{"label": "caryaudio.com: power amp", "url": "https://caryaudio.com/tag/power-amp"}, {"label": "caryaudio.com: power amplifier", "url": "https://caryaudio.com/tag/power-amplifier/"}, {"label": "caryaudio.com", "url": "https://caryaudio.com/tag/tubes/"}, {"label": "Audiogon: cary 805 vs v12", "url": "https://forum.audiogon.com/discussions/cary-805-vs-v12?sort_order=desc"}, {"label": "Audiogon: tube anniversary tube mono blocks stereophile recommended 2018 01 13 amplifiers", "url": "https://www.audiogon.com/listings/tube-anniversary-tube-mono-blocks-stereophile-recommended-2018-01-13-amplifiers"}, {"label": "Steve Hoffman Music Forums: willsenton r8 and r800i 805 or 845 news and views", "url": "https://forums.stevehoffman.tv/threads/willsenton-r8-and-r800i-805-or-845-news-and-views.1107931/page-79"}, {"label": "What's Best Forum: your top 10 favorite amps inspired by ll21s post", "url": "https://www.whatsbestforum.com/threads/your-top-10-favorite-amps-inspired-by-ll21s-post.16440/page-6#post-537242"}, {"label": "cepro.com: cary audio celebrates 30 years in business", "url": "https://www.cepro.com/briefs/cary-audio-celebrates-30-years-in-business/13776/"}, {"label": "stella.catalogue.tcd.ie: C SStarsandstellarsystemsseriesSMCLNvol.9 O date X0", "url": "https://stella.catalogue.tcd.ie/iii/encore/plus/C__SStars%20and%20stellar%20systems%20series%20SMCLN%20vol.9__O-date__X0?lang=eng&suite=cobalt&ivts=AKb8RTTp2OvB0UppFaMiwg%3D%3D&casts=kQR294PDUBTBAC9wH1h5Tg%3D%3D"}]
+sources: [{"label": "caryaudio.com: power amp", "url": "https://caryaudio.com/tag/power-amp"}, {"label": "caryaudio.com: power amplifier", "url": "https://caryaudio.com/tag/power-amplifier/"}, {"label": "caryaudio.com", "url": "https://caryaudio.com/tag/tubes/"}, {"label": "Audiogon: cary 805 vs v12", "url": "https://forum.audiogon.com/discussions/cary-805-vs-v12?sort_order=desc"}, {"label": "Audiogon: tube anniversary tube mono blocks stereophile recommended 2018 01 13 amplifiers", "url": "https://www.audiogon.com/listings/tube-anniversary-tube-mono-blocks-stereophile-recommended-2018-01-13-amplifiers"}, {"label": "Steve Hoffman Music Forums: willsenton r8 and r800i 805 or 845 news and views", "url": "https://forums.stevehoffman.tv/threads/willsenton-r8-and-r800i-805-or-845-news-and-views.1107931/page-79"}, {"label": "What's Best Forum: your top 10 favorite amps inspired by ll21s post", "url": "https://www.whatsbestforum.com/threads/your-top-10-favorite-amps-inspired-by-ll21s-post.16440/page-6#post-537242"}, {"label": "cepro.com: cary audio celebrates 30 years in business", "url": "https://www.cepro.com/briefs/cary-audio-celebrates-30-years-in-business/13776/"}, {"label": "Stereophile: CAD-805 specifications", "url": "https://www.stereophile.com/content/cary-audio-design-cad-805-monoblock-power-amplifier-specifications"}]
 image: {"src": "../../assets/photos/fade-cary-audio-cad-805-1.webp", "alt": "Gold faceplate, green pilot lamp and, behind them, a single large glass triode marked 300B: the CAD-805 seen head-on.", "fit": "cover", "tone": "graphite", "credit": "skyfiaudio.com"}
 thumb: {"src": "../../assets/photos/fade-cary-audio-cad-805-1.webp", "alt": "Gold faceplate, green pilot lamp and, behind them, a single large glass triode marked 300B: the CAD-805 seen head-on.", "fit": "cover", "tone": "graphite"}
 pen: "The Bench"
@@ -62,13 +62,13 @@ Discussion of the service manual also points to an SRPP stage, in which two trio
 
 The iron is specified for continuous work. Both the EI-laminate power transformer and the air-gapped EI-laminate output transformer carry a 200% duty-cycle rating, and the latter offers 4, 8 and 16 ohm taps. Four 1500 µF, 450 VDC capacitors serve the supply. Resistors are 1% metal film, the film capacitors are polypropylene, and the terminals are hand-soldered copper, with upgraded parts available as options.
 
-![Two large glass tubes and one small one stand in the open beside black transformer covers and two black capacitors, on a black chassis with a gold face.](../../assets/photos/fade-cary-audio-cad-805-3.webp)
+![Two large glass tubes and one small one stand in the open beside black transformer covers and two black capacitors, on a black chassis with a gold face.](../../assets/photos/cut-cary-audio-cad-805-3.webp)
 
 *Two large glass tubes and one small one stand in the open beside black transformer covers and two black capacitors, on a black chassis with a gold face. Photo: skyfiaudio.com.*
 
 Cary took an indirect route to this layout. The prototype shown at CES in 1991 used the 805 output tube, driven by an EL34 with a 6SL7 at the input. It ran at 900 VDC, a figure that has prompted safety warnings since. By the time the amplifier reached production it had a 211 in the output socket. The 300B driver came later, as did the choice of 845 or 211.
 
-Power ratings moved as well. The version on Stereophile's cover in 1994 was rated at 27 W; Cary lists 50 W for the AE. One owner credits his with 70 W in pure Class A using 211s and 50 W using 845s. Treat the larger number as his, since the maker does not claim it. Even taken at face value, the step from 50 to 70 W is worth only about 1.5 dB, so choose between the tubes for their sound.
+Power ratings moved as well. The version Stereophile reviewed in 1994, at $7,495 a pair, was specified at 25 W in Class A1 and 50 W in A2; Cary lists 50 W for the AE. One owner credits his with 70 W in pure Class A using 211s and 50 W using 845s. The figures for the later RS agree with him once the amplifier moves into A2: 50 W with the 845, 70 W with the 211. Even taken at face value, the step from 50 to 70 W is worth only about 1.5 dB, so choose between the tubes for their sound.
 
 The AE needs 1.0 V at its input for full output and presents 150 kΩ to the preamplifier, an easy load for almost any source. Connection is by single-ended RCA, with balanced XLR optional. Noise and hum are specified at 80 dB below full output. For 50 W into 8 ohms that is about 2 mV, which a 93 dB speaker would turn into roughly 30 dB SPL at one meter. The sensitive speaker that makes the most of the Cary's watts will also reveal more of its hum, so listen with the music stopped and the room quiet. One long-term owner reports no noise at all, and complete reliability.
 
@@ -100,9 +100,9 @@ Biasing calls for restraint. A trimmer reportedly exists for the 300B but not fo
 
 The output taps cost nothing to explore. Start with the one nearest the speaker's actual impedance through the bass and midrange, where most of the power goes, even if the label on the back suggests another. Then try its neighbor, within the maker's guidance, and listen for the point at which bass notes stop cleanly.
 
-![A later version of the CAD-805: two black perforated-metal monoblocks, one with a silver front plate and one with black, each with a blue-lit center window.](../../assets/photos/fade-cary-audio-cad-805-2.webp)
+![The CAD-805 in current form: two black perforated-metal monoblocks, one with a silver front plate and one with black, each with a blue-lit center window.](../../assets/photos/cut-cary-audio-cad-805-2.webp)
 
-*A later version of the CAD-805: two black perforated-metal monoblocks, one with a silver front plate and one with black, each with a blue-lit center window. Photo: mgy-europe.com.*
+*The CAD-805 in current form: two black perforated-metal monoblocks, one with a silver front plate and one with black, each with a blue-lit center window. Photo: mgy-europe.com.*
 
 As for partners, one customer's system feeds the CAD-805AE from Cary's SLP-05 preamplifier, fitted with its ultimate upgrade, and a DMS-600 network player. A seller says that nine-foot silver speaker cables "sound really good with these amps." Neither suggestion should be settled before the loudspeaker is.
 

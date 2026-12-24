@@ -14,6 +14,7 @@ summary: "Three slips of phenolic, a workaday resin, hold the cone of the Goodma
 date: "2026-05-20"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£17 10s / each, plus tax, 1959"
 type: "Full-Range Loudspeaker Driver"
 pros: ["Natural voices and chamber music", "Preferred to Lowther systems by one listener"]
 cons: ["Suspension tires with age", "Not for loud rock"]

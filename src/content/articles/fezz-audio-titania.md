@@ -3,8 +3,8 @@ title: "The Titania Takes Its Voice from Your Loudspeakers"
 seoTitle: "Fezz Audio Titania review: owners' reports"
 brand: "fezz-audio"
 kind: "review"
-layout: "poster"
-ending: "debate"
+layout: "classic"
+ending: "brief"
 next: "feature"
 tier: "high"
 category: "amplification"
@@ -14,13 +14,15 @@ summary: "On paper, the Fezz Audio Titania is too light, too thinly driven and t
 date: "2026-04-19"
 updated: "2026-12-23"
 readMinutes: 9
+price: "£3,495 / UK, current version"
+priceUsd: 4600
 type: "Integrated Amplifier"
 pros: ["Quiet and free of fatigue", "Preferred by one listener to a Benchmark"]
 cons: ["Performance varies with the load", "Service documents are hard to obtain"]
 pull: "A listener's description of its warmth is therefore also, unavoidably, a description of what was on the other end of the cable."
-sources: [{"label": "fezzaudio.com: fezz titaniapa mk 2", "url": "https://fezzaudio.com/en/produkt/fezz-titaniapa-mk-2/"}, {"label": "fezzaudio.com: fezz titania mk2 pa", "url": "http://fezzaudio.com/produkt/fezz-titania-mk2-pa/"}, {"label": "fezzaudio.com: fezz titania", "url": "http://fezzaudio.com/en/produkt/fezz-titania/"}, {"label": "Hi-Fi News", "url": "https://hifinews.com/index.html?simple=True&page=54"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-701&lang=en"}, {"label": "Hi-Fi News", "url": "https://hifinews.com/taxonomy/term-p/718?page=1"}, {"label": "AudioKarma: fezz titania bias specs", "url": "https://audiokarma.org/forums/threads/fezz-titania-bias-specs.1106376/"}, {"label": "Naim Audio Community: finally upgraded but not what i thought at first", "url": "https://community.naimaudio.com/t/finally-upgraded-but-not-what-i-thought-at-first/27290/7"}, {"label": "Hifisentralen (Norway): fezz titania mkll eisa award vinner n i demo", "url": "https://www.hifisentralen.no/forumet/threads/fezz-titania-mkll-eisa-award-vinner-n%C3%85-i-demo.113094/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/146144-eure-meinung-erfahrung-mit-fezz-r%C3%B6hrenamps/&postID=1949125#post1949125"}, {"label": "TMR Audio: fezz audio titania mk2 integrated amplifier", "url": "https://tmraudio.com/products/fezz-audio-titania-mk2-integrated-amplifier"}, {"label": "fezzaudio.ru: titania lampoviy usilitel moschnosti", "url": "http://www.fezzaudio.ru/titania-lampoviy-usilitel-moschnosti"}]
-image: {"src": "../../assets/photos/fade-fezz-audio-titania-1.webp", "alt": "Exhibit A: the champagne-gold front, two large silver knobs, and above them four large output valves attended by just two small ones.", "fit": "cover", "tone": "graphite", "credit": "Fezz Audio"}
-thumb: {"src": "../../assets/photos/fade-fezz-audio-titania-1.webp", "alt": "Exhibit A: the champagne-gold front, two large silver knobs, and above them four large output valves attended by just two small ones.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "fezzaudio.com: fezz titaniapa mk 2", "url": "https://fezzaudio.com/en/produkt/fezz-titaniapa-mk-2/"}, {"label": "fezzaudio.com: fezz titania mk2 pa", "url": "http://fezzaudio.com/produkt/fezz-titania-mk2-pa/"}, {"label": "fezzaudio.com: fezz titania", "url": "http://fezzaudio.com/en/produkt/fezz-titania/"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-701&lang=en"}, {"label": "AudioKarma: fezz titania bias specs", "url": "https://audiokarma.org/forums/threads/fezz-titania-bias-specs.1106376/"}, {"label": "Naim Audio Community: finally upgraded but not what i thought at first", "url": "https://community.naimaudio.com/t/finally-upgraded-but-not-what-i-thought-at-first/27290/7"}, {"label": "Hifisentralen (Norway): fezz titania mkll eisa award vinner n i demo", "url": "https://www.hifisentralen.no/forumet/threads/fezz-titania-mkll-eisa-award-vinner-n%C3%85-i-demo.113094/"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/146144-eure-meinung-erfahrung-mit-fezz-r%C3%B6hrenamps/&postID=1949125#post1949125"}, {"label": "TMR Audio: fezz audio titania mk2 integrated amplifier", "url": "https://tmraudio.com/products/fezz-audio-titania-mk2-integrated-amplifier"}, {"label": "fezzaudio.ru: titania lampoviy usilitel moschnosti", "url": "http://www.fezzaudio.ru/titania-lampoviy-usilitel-moschnosti"}, {"label": "Hi-Fi News: Sagita Prestige and Titania", "url": "https://www.hifinews.com/content/fezz-audio-sagita-prestigetitania"}, {"label": "Hifi Pig: Titania", "url": "https://www.hifipig.com/?p=206803"}]
+image: {"src": "../../assets/photos/cut-fezz-audio-titania-1.webp", "alt": "Exhibit A: the champagne-gold front, two large silver knobs, and above them four large output valves attended by just two small ones.", "fit": "contain", "tone": "studio", "credit": "Fezz Audio"}
+thumb: {"src": "../../assets/photos/cut-fezz-audio-titania-1.webp", "alt": "Exhibit A: the champagne-gold front, two large silver knobs, and above them four large output valves attended by just two small ones.", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -52,7 +54,7 @@ The rest of the circuit is conventional in a reassuring way. The power supply is
 
 The factory says it was after power and control for demanding loudspeakers together with valve tonal colour, and describes the intended result as open, airy and neutral, with textured bass and precisely placed phantom images. One can see where each of those hopes is supposed to come from: air from the extended treble bandwidth, stable image placement from channels closely matched in gain, bass texture from a choke-smoothed supply and transformers rated down to 18 Hz. Whether they are realised depends on something the factory does not control.
 
-![The view from behind: a black rear panel, gold-trimmed side plates, red and black binding posts and the power switch.](../../assets/photos/fade-fezz-audio-titania-2.webp)
+![The view from behind: a black rear panel, gold-trimmed side plates, red and black binding posts and the power switch.](../../assets/photos/cut-fezz-audio-titania-2.webp)
 
 *The view from behind: a black rear panel, gold-trimmed side plates, red and black binding posts and the power switch. Photo: moon-audio.com.*
 
@@ -76,7 +78,7 @@ Within the family the ranking is clearer. A professional reviewer judged the Tit
 
 One statement I cannot set aside so comfortably. A poster reported a left-channel failure, with shorted KT88s and capacitors, and said it was difficult to obtain bias specifications or schematics from the manufacturer. A single failure establishes no rate. The second complaint matters regardless, because whoever repairs a valve amplifier years from now will want those documents. A buyer would be prudent to ask about service support before paying, and to get the answer in writing.
 
-![In black: four large chrome-topped valves, two small ones, four black cylindrical covers and a pair of silver knobs.](../../assets/photos/fade-fezz-audio-titania-3.webp)
+![In black: four large chrome-topped valves, two small ones, four black cylindrical covers and a pair of silver knobs.](../../assets/photos/cut-fezz-audio-titania-3.webp)
 
 *In black: four large chrome-topped valves, two small ones, four black cylindrical covers and a pair of silver knobs. Photo: moon-audio.com.*
 

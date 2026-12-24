@@ -14,7 +14,8 @@ summary: "The DAIDO Reference runs Windows 11. Core Audio has built a 34kg, thre
 date: "2026-04-25"
 updated: "2026-12-23"
 readMinutes: 9
-price: "€34,000"
+price: "€34,000 / about $37,000"
+priceUsd: 37000
 type: "Music Server"
 pros: ["Separate supplies for every stage", "Three voicings to choose from"]
 cons: ["Needs 230-volt mains", "€20,000 more than the simpler model"]
@@ -67,9 +68,9 @@ What should a listener expect of all this? The design aims at steadier timing an
 
 *Margin: a converter with thorough input isolation and its own reclocking leaves the source less to influence. The better the DAC is at defending itself, the harder this server must work to be heard.*
 
-![Inside the open silver chassis: black circuit boards, a linear power supply board, a graphics card, a copper heatsink and yellow cabling, with one small board outlined in red](../../assets/photos/fade-core-audio-daido-reference-2.webp)
+![Inside a Core Audio music computer, as an owner showed it on a forum: circuit boards, copper heatpipes and yellow cabling, with one of the maker's own boards ringed in red](../../assets/photos/fade-core-audio-daido-reference-2.webp)
 
-*Inside the open silver chassis: black circuit boards, a linear power supply board, a graphics card, a copper heatsink and yellow cabling, with one small board outlined in red. Photo: audiophilestyle.com.*
+*Inside a Core Audio music computer, as an owner showed it on a forum: circuit boards, copper heatpipes and yellow cabling, with one of the maker's own boards ringed in red. Photo: audiophilestyle.com.*
 
 ## The Machine That Forgets Its Disks
 

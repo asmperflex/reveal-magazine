@@ -14,6 +14,7 @@ summary: "Start at the repro head, under a good lamp, with the tape lifted clear
 date: "2026-06-19"
 updated: "2026-12-23"
 readMinutes: 9
+price: "CHF 13,500 / full-track mono, 1976"
 type: "Tape Recorder"
 pros: ["Plug-in electronics that can be serviced", "Very stable tape transport"]
 cons: ["Capstan motor costs about 1,000 euros to refurbish", "Head wear has to be checked"]

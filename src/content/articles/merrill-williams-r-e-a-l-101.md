@@ -12,17 +12,17 @@ product: "Merrill-Williams R.E.A.L. 101"
 dek: "A turntable with no springs, no magnets and no air, only fourteen pounds of rubber."
 summary: "The Merrill-Williams R.E.A.L. 101 employs no magnetic drive, rides on no air-bearing platter, rests on no self-adjusting stand, and hangs from no springs. When this list of refusals was set before the public in 2011, it had a lineage to answer to."
 date: "2026-03-29"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$5,995 / original price"
+price: "$5,995 / US, 2011"
 priceUsd: 5995
 type: "Turntable"
 pros: ["Easy to live with", "Quiet, well-damped sound"]
 cons: ["Some loss of dynamics", "Oversized spindle holds on to records"]
 pull: "A compliant hemisphere asks for less ceremony, though it also offers the owner less to adjust."
-sources: [{"label": "The Absolute Sound: merrill williams r e a l 101 turntable", "url": "https://www.theabsolutesound.com/articles/merrill-williams-r-e-a-l-101-turntable/"}, {"label": "Stereophile: merrill williams real 1013 turntable", "url": "https://stereophile.com/content/merrill-williams-real-1013-turntable"}, {"label": "Dagogo: an interview with george merrill of merrill williams audio", "url": "https://www.dagogo.com/an-interview-with-george-merrill-of-merrill-williams-audio/#footer-links"}, {"label": "Audiogon: any new turntable brands we should pay attention to", "url": "https://forum.audiogon.com/discussions/any-new-turntable-brands-we-should-pay-attention-to/post?postid=1463837#1463837"}, {"label": "Audiogon: gem george e merrill dandy polytable turntable w sa 750d tonearm turntables", "url": "https://www.audiogon.com/listings/lis8e64j-gem-george-e-merrill-dandy-polytable-turntable-w-sa-750d-tonearm-turntables"}, {"label": "Audiogon", "url": "https://www.audiogon.com/stores/avsolutions?__cf_chl_f_tk=DlhFIjdNqs4CNpJnqw1z4UJuPMJFILIi7uccVD_7gQQ-1783404464-1.0.1.1-fr4HWa9ffWtNZTyWleED1s99PVgUTTQRsn3.Zt.e7LM"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/spindoctor0470/posts?page=2"}, {"label": "analogplanet.com: merrill williams audio announces real 1013 turntable", "url": "https://www.analogplanet.com/content/merrill-williams-audio-announces-real-1013-turntable#comments-link"}, {"label": "audioshark.org: merrill williams r e a l", "url": "https://www.audioshark.org/threads/merrill-williams-r-e-a-l.699/?s=5d40be9ae38c644732254ef7e276f5ba&pda=1"}]
-image: {"src": "../../assets/photos/fade-merrill-williams-r-e-a-l-101-1.webp", "alt": "A later version of the R.E.A.L. 101: black platter and mat, a black tonearm with cartridge at right, and the silver-finished isolation feet on which the argument rests.", "fit": "cover", "tone": "graphite", "credit": "dagogo.com"}
-thumb: {"src": "../../assets/photos/fade-merrill-williams-r-e-a-l-101-1.webp", "alt": "A later version of the R.E.A.L. 101: black platter and mat, a black tonearm with cartridge at right, and the silver-finished isolation feet on which the argument rests.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "The Absolute Sound: merrill williams r e a l 101 turntable", "url": "https://www.theabsolutesound.com/articles/merrill-williams-r-e-a-l-101-turntable/"}, {"label": "Stereophile: merrill williams real 1013 turntable", "url": "https://stereophile.com/content/merrill-williams-real-1013-turntable"}, {"label": "Dagogo: an interview with george merrill of merrill williams audio", "url": "https://www.dagogo.com/an-interview-with-george-merrill-of-merrill-williams-audio/#footer-links"}, {"label": "Audiogon: any new turntable brands we should pay attention to", "url": "https://forum.audiogon.com/discussions/any-new-turntable-brands-we-should-pay-attention-to/post?postid=1463837#1463837"}, {"label": "Audiogon: gem george e merrill dandy polytable turntable w sa 750d tonearm turntables", "url": "https://www.audiogon.com/listings/lis8e64j-gem-george-e-merrill-dandy-polytable-turntable-w-sa-750d-tonearm-turntables"}, {"label": "Audiogon", "url": "https://www.audiogon.com/stores/avsolutions"}, {"label": "analogplanet.com: merrill williams audio announces real 1013 turntable", "url": "https://www.analogplanet.com/content/merrill-williams-audio-announces-real-1013-turntable#comments-link"}, {"label": "audioshark.org: merrill williams r e a l", "url": "https://www.audioshark.org/threads/merrill-williams-r-e-a-l.699/"}]
+image: {"src": "../../assets/photos/fade-merrill-williams-r-e-a-l-101.webp", "alt": "The R.E.A.L. 101: black platter and mat, a black tonearm with cartridge at right, and the silver-finished isolation feet on which the argument rests.", "fit": "cover", "tone": "graphite", "credit": "dagogo.com"}
+thumb: {"src": "../../assets/photos/fade-merrill-williams-r-e-a-l-101.webp", "alt": "The R.E.A.L. 101: black platter and mat, a black tonearm with cartridge at right, and the silver-finished isolation feet on which the argument rests.", "fit": "cover", "tone": "graphite"}
 pen: "The Column"
 ---
 
@@ -54,7 +54,7 @@ The platter began in Bakelite, that venerable synthetic of the early twentieth c
 
 Below the platter the workmanship turns from the soft to the hard. A stainless-steel spindle, a generous 0.75 inch in diameter, runs with a hardened thrust ball in an oil well machined from nylon impregnated with MDS, or molybdenum disulphide, a solid lubricant. The well measures 2 inches across. A shaft, a ball and a little oil: the arrangement is an ancient one, executed in materials that any toolmaker would recognise.
 
-![Dark grey metal plinth with engraved Merrill Williams lettering, a large platter in black and cork crowned by a black knob, and two headshells with cartridges waiting their turn in the foreground.](../../assets/photos/fade-merrill-williams-r-e-a-l-101-2.webp)
+![Dark grey metal plinth with engraved Merrill Williams lettering, a large platter in black and cork crowned by a black knob, and two headshells with cartridges waiting their turn in the foreground.](../../assets/photos/fade-merrill-williams-r-e-a-l-101-owner.webp)
 
 *Dark grey metal plinth with engraved Merrill Williams lettering, a large platter in black and cork crowned by a black knob, and two headshells with cartridges waiting their turn in the foreground. Photo: dagogo.com.*
 
@@ -84,9 +84,9 @@ The second witness came from an older branch of the trade. The Garrard 301 is an
 
 A show demonstration with Quad electronics and Quad's ESL-2805 electrostatic loudspeakers also drew praise. Quad's electrostatics have long been valued for their clarity with voices, so the pairing put the table's chief claim where it could be examined, although a show permits only a short examination. One dealer went much further, calling it the best turntable they had found in thirty years of professional audio design and sales, and one enthusiast put it forward to a person with $10,000 to $15,000 to spend. A dealer has an interest in what is sold. Thirty years is nonetheless a long bench from which to judge.
 
-![A later version of the model, seen with chrome tonearm, silver headshell and cartridge above a black mat, its silver footers bright against the black body.](../../assets/photos/fade-merrill-williams-r-e-a-l-101-3.webp)
+![Another R.E.A.L. 101, seen with chrome tonearm, silver headshell and cartridge above a black mat, its silver footers bright against the black body.](../../assets/photos/fade-merrill-williams-r-e-a-l-101-arm.webp)
 
-*A later version of the model, seen with chrome tonearm, silver headshell and cartridge above a black mat, its silver footers bright against the black body. Photo: dagogo.com.*
+*Another R.E.A.L. 101, seen with chrome tonearm, silver headshell and cartridge above a black mat, its silver footers bright against the black body. Photo: dagogo.com.*
 
 The indignities remain to be entered. Records can be awkward to lift from the platter, the reviewer found, because of a slightly oversized spindle and the form of the platter's edge. Anyone who changes sides a dozen times in an evening will meet that irritation a dozen times.
 

@@ -5,7 +5,7 @@ brand: "onkyo"
 kind: "review"
 layout: "ledger"
 ending: "debate"
-next: "index"
+next: "price"
 tier: "high"
 category: "amplification"
 product: "Onkyo Grand Integra M-510"
@@ -80,11 +80,11 @@ The rear panel is plain about its period. Inputs are single-ended RCA only, so a
 
 ## Delicacy, Disputed
 
-The dissenting owner, writing as michael w, has no quarrel with the amplifier's reach. The high end was extended, he found, but hard and wiry, and fatiguing to the point of being borderline unlistenable. The performers were the pancakes, without dimension. No other account of the M-510 is as severe, and it strikes exactly where Onkyo had aimed, since damage to the stereo image was the fault the Real Phase supply was meant to prevent.
+The dissenting owner has no quarrel with the amplifier's reach. The high end was extended, he found, but hard and wiry, and fatiguing to the point of being borderline unlistenable. The performers were the pancakes, without dimension. No other account of the M-510 is as severe, and it strikes exactly where Onkyo had aimed, since damage to the stereo image was the fault the Real Phase supply was meant to prevent.
 
 Another owner disputed the charge of harshness. Neither man's loudspeakers, source or room are known, nor the condition of their amplifiers, and a buyer should remember that before siding with one or the other.
 
-Still, michael w cannot be waved away, because Hifimaailma's reviewer heard something related. In that account the treble was detailed but slightly rough and sibilant, with a hard, mechanical quality that could tire the listener over long sessions, especially through revealing loudspeakers. The language is milder and the complaint narrower, confined to the top of the range. But the two accounts share a word: hard. The specifications offer no explanation. A response extending to 100 kHz and distortion of 0.002 per cent describe bandwidth and linearity under test; they do not predict how the consonants of a closely miked singer will sound through a particular tweeter.
+Still, the complaint cannot be waved away, because Hifimaailma's reviewer heard something related. In that account the treble was detailed but slightly rough and sibilant, with a hard, mechanical quality that could tire the listener over long sessions, especially through revealing loudspeakers. The language is milder and the complaint narrower, confined to the top of the range. But the two accounts share a word: hard. The specifications offer no explanation. A response extending to 100 kHz and distortion of 0.002 per cent describe bandwidth and linearity under test; they do not predict how the consonants of a closely miked singer will sound through a particular tweeter.
 
 About the bass, the same review had no such reservations. Through Yamaha NS-1000 loudspeakers the Onkyo exercised tight control, and the low end was extended. That is consistent with separate transformers, large reservoirs and an output stage with current in hand. Set beside contemporaries from Accuphase and Luxman, the M-510 struck the reviewer as tighter and more oriented toward rock. It also compared favourably with modern Class D monoblocks for power and control, no small thing for a design from 1984.
 
@@ -104,4 +104,4 @@ That idle chassis is worth picturing before any money changes hands. Reported pr
 
 Some will accept the risk for the reason Onkyo gave in the first place: the wish for an amplifier that keeps its composure when the loudspeaker turns difficult. On that point one owner's experience is especially pointed. The MBL 101-E is a 4-ohm loudspeaker with a sensitivity of 81 dB and a rating of 320 to 500 watts RMS. It asks for a great deal of current and returns comparatively little sound for each watt. The M-510, he reported, drove it with the utmost of ease, and the soundstage had tremendous depth.
 
-Depth, of all things. It is the very quality michael w could not find, and the one Onkyo's engineers had built two power supplies to defend. Perhaps they were right about the problem and only partly in command of the answer, so that the amplifier gives one listener a stage to look into and another a row of cut-outs. Four decades on, the M-510 still poses the question its designers began with: how much of what we hear belongs to the amplifier, and how much to the loudspeaker it has been asked to master?
+Depth, of all things. It is the very quality the dissenting owner could not find, and the one Onkyo's engineers had built two power supplies to defend. Perhaps they were right about the problem and only partly in command of the answer, so that the amplifier gives one listener a stage to look into and another a row of cut-outs. Four decades on, the M-510 still poses the question its designers began with: how much of what we hear belongs to the amplifier, and how much to the loudspeaker it has been asked to master?

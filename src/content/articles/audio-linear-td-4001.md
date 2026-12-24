@@ -12,15 +12,15 @@ product: "Audio Linear TD 4001"
 dek: "A turntable whose pitch depends on half a millimetre of rubber."
 summary: "A belt 1.5 millimetres across, plain black and circular in section, decides what key the music is in. It meets the motor pulley, turns about it and leaves again towards the platter."
 date: "2026-03-24"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 type: "Turntable"
 pros: ["A joy once adjusted, one owner says", "Parts can be made again"]
 cons: ["No speed adjustment", "Bearing wear and noise in some units"]
 pull: "Increase the section to two millimetres and the platter turns too fast."
-sources: [{"label": "Audiogon: audio linear turntable td 4001 turntables", "url": "https://www.audiogon.com/listings/lis9h2de-audio-linear-turntable-td-4001-turntables"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/1172-audio-linear-td-4001/&postID=126989#post126989"}, {"label": "What's Best Forum: visit to audiophile bill to hear his horns project", "url": "https://www.whatsbestforum.com/threads/visit-to-audiophile-bill-to-hear-his-horns-project.31032/page-8#post-662059"}, {"label": "diyAudio: full range 5 way horn project", "url": "https://www.diyaudio.com/community/threads/full-range-5-way-horn-project.266064/page-6"}, {"label": "plattenspieler-forum.de", "url": "https://plattenspieler-forum.de/showthread.php?tid=3270&pid=152095#pid152095"}, {"label": "audiovintage.fr", "url": "http://www.audiovintage.fr/leforum/viewtopic.php?p=557695&sid=7a9950dcf7e8905645262677b6135656#p557695"}]
-image: {"src": "../../assets/photos/fade-audio-linear-td-4001-1.webp", "alt": "A black acrylic plinth on four silver cylindrical feet, the clear cover raised over a silver platter with black mats and a silver tonearm at the right", "fit": "cover", "tone": "graphite", "credit": "hark.paris"}
-thumb: {"src": "../../assets/photos/fade-audio-linear-td-4001-1.webp", "alt": "A black acrylic plinth on four silver cylindrical feet, the clear cover raised over a silver platter with black mats and a silver tonearm at the right", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: audio linear turntable td 4001 turntables", "url": "https://www.audiogon.com/listings/lis9h2de-audio-linear-turntable-td-4001-turntables"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/1172-audio-linear-td-4001/&postID=126989#post126989"}, {"label": "What's Best Forum: visit to audiophile bill to hear his horns project", "url": "https://www.whatsbestforum.com/threads/visit-to-audiophile-bill-to-hear-his-horns-project.31032/page-8#post-662059"}, {"label": "diyAudio: full range 5 way horn project", "url": "https://www.diyaudio.com/community/threads/full-range-5-way-horn-project.266064/page-6"}, {"label": "plattenspieler-forum.de", "url": "https://plattenspieler-forum.de/showthread.php?tid=3270&pid=152095#pid152095"}, {"label": "audiovintage.fr", "url": "http://www.audiovintage.fr/leforum/viewtopic.php?p=557695#p557695"}]
+image: {"src": "../../assets/photos/cut-audio-linear-td-4001.webp", "alt": "Gloss black acrylic on silver metal feet, with five damping mats on the silver platter and a chrome S-shaped arm and headshell alongside", "fit": "contain", "tone": "studio", "credit": "springair.de"}
+thumb: {"src": "../../assets/photos/cut-audio-linear-td-4001.webp", "alt": "Gloss black acrylic on silver metal feet, with five damping mats on the silver platter and a chrome S-shaped arm and headshell alongside", "fit": "contain", "tone": "studio"}
 pen: "The Ledger"
 ---
 
@@ -38,9 +38,9 @@ The proportions are moderate. With the lid closed the deck measures 450 by 365 b
 
 The arm was usually part of the package. Most often it was an SME 3009, factory fitted in II S, III S or III form and widely praised by those who have used it. Other combinations exist. One example was offered for sale with a Grace 707 arm and an original Grace F9 cartridge, a pairing its seller preferred to keep intact, while another seller reported that Grace, Black Widow and SME arms all worked wonderfully with the table. There is a practical case for leaving such partnerships alone. An arm that has stayed with its deck has a mounting already cut and a geometry already established, and both can be checked in place.
 
-![Gloss black acrylic on silver metal feet, with five damping mats on the silver platter and a chrome S-shaped arm and headshell alongside](../../assets/photos/fade-audio-linear-td-4001-2.webp)
+![A black acrylic plinth on four silver cylindrical feet, the clear cover raised over a silver platter with black mats and a silver tonearm at the right](../../assets/photos/fade-audio-linear-td-4001-lid.webp)
 
-*Gloss black acrylic on silver metal feet, with five damping mats on the silver platter and a chrome S-shaped arm and headshell alongside. Photo: springair.de.*
+*A black acrylic plinth on four silver cylindrical feet, the clear cover raised over a silver platter with black mats and a silver tonearm at the right. Photo: hark.paris.*
 
 <!-- cut -->
 

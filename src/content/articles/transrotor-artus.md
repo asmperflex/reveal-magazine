@@ -15,13 +15,14 @@ date: "2026-04-28"
 updated: "2026-12-23"
 readMinutes: 9
 price: "€130,000 / 2013"
+priceUsd: 172000
 type: "Turntable"
 pros: ["Very steady speed", "Installed at the owner's home"]
 cons: ["Extremely heavy", "A sculpture that needs space"]
 pull: "A platter with a large moment of inertia resists changes of speed, so a brief disturbance has less chance of registering as a waver in pitch."
 sources: [{"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-361&lang=en"}, {"label": "High Fidelity (Poland): main 1592lang", "url": "https://www.highfidelity.pl/%40main-1592%26lang%3d"}, {"label": "High Fidelity (Poland)", "url": "https://highfidelity.pl/@main-1711&lang="}, {"label": "Audiogon: transrotor artus fmd private collection turntables", "url": "https://www.audiogon.com/listings/lisa07fe-transrotor-artus-fmd-private-collection-turntables"}, {"label": "What's Best Forum: full limited edition aries cerat system build and world exclusive legend series", "url": "https://www.whatsbestforum.com/threads/full-limited-edition-aries-cerat-system-build-and-world-exclusive-legend-series.24341/page-5"}, {"label": "Analog Forum (Germany)", "url": "https://www.analog-forum.de/wbboard/index.php?thread/30180-da-kommt-was-gro%C3%9Fes-auf-uns-zu/&postID=356528#post356528"}, {"label": "Hifisentralen (Norway): verdens dyreste platespiller", "url": "https://www.hifisentralen.no/forumet/threads/verdens-dyreste-platespiller.4207/#post-83505"}, {"label": "hificlub.co.kr", "url": "https://hificlub.co.kr/web2022/board/view.asp?table=brd_10281&pid=18146&brdcat=110"}, {"label": "audiounion.jp", "url": "https://www.audiounion.jp/ct/search?search_new=1&option=1&maker=ITRROT&genre=A7&q=Artus"}]
-image: {"src": "../../assets/photos/fade-transrotor-artus-1.webp", "alt": "Two tonearms flank the layered platter in polished chrome and black, raised on chrome cylindrical feet: a later version of the Artus.", "fit": "cover", "tone": "graphite", "credit": "concertoaudio.com"}
-thumb: {"src": "../../assets/photos/fade-transrotor-artus-1.webp", "alt": "Two tonearms flank the layered platter in polished chrome and black, raised on chrome cylindrical feet: a later version of the Artus.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-transrotor-artus-1.webp", "alt": "Two tonearms flank the layered platter in polished chrome and black, raised on chrome cylindrical feet.", "fit": "contain", "tone": "studio", "credit": "concertoaudio.com"}
+thumb: {"src": "../../assets/photos/cut-transrotor-artus-1.webp", "alt": "Two tonearms flank the layered platter in polished chrome and black, raised on chrome cylindrical feet.", "fit": "contain", "tone": "studio"}
 pen: "Letter from the Forums"
 ---
 
@@ -67,7 +68,7 @@ Seventeen were sold worldwide. Three went to Europe, one is in Poland, and most 
 
 It is also difficult to price with any single figure. A 2013 review in *High Fidelity* gave 130,000 euros. A German press release said 118,000. A *Handelsblatt* excerpt went as high as 150,000, a Japanese retail listing asked ¥64,130,000, and used examples have appeared at around $60,000 to $75,000. These come from different dates and markets, and averaging them would produce a number that nobody ever paid. The turntable is sold without tonearm or cartridge, so the sum on the invoice is only where the spending starts.
 
-![Tall chrome legs and black rings carry twin tonearms, while the separate silver power supply, with finned heatsink and knob, sits below.](../../assets/photos/fade-transrotor-artus-3.webp)
+![Tall chrome legs and black rings carry twin tonearms, while the separate silver power supply, with finned heatsink and knob, sits below.](../../assets/photos/melt-transrotor-artus-3.webp)
 
 *Tall chrome legs and black rings carry twin tonearms, while the separate silver power supply, with finned heatsink and knob, sits below. Photo: trendaudio.ch.*
 

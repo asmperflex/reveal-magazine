@@ -14,15 +14,15 @@ summary: "The disc goes in label-outward, pushed fully home into a door that has
 date: "2026-04-23"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$1,050 / 1983"
+price: "$1,050 / US, 1983"
 priceUsd: 1050
 type: "CD Player"
 pros: ["Output level can be adjusted", "Made when nobody had settled what a player should be"]
 cons: ["Unmarked controls puzzle owners", "Repair may need a donor machine"]
 pull: "An unmarked control on a machine of this age is a question to put to a technician."
-sources: [{"label": "AudioKarma: kyocera da 01", "url": "https://audiokarma.org/forums/threads/kyocera-da-01.123968/#post-1825137"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/camera/kyocera/da-01/"}, {"label": "hanmyviet.vn", "url": "https://hanmyviet.vn/images/img/files/WJ-C1N_NT959X.pdf"}, {"label": "gammaelectronics.xyz: audio 08 1983 kyocera", "url": "http://www.gammaelectronics.xyz/audio_08-1983_kyocera.html"}, {"label": "vintage-audio-laser.com: Audioanalyse ADD 200", "url": "https://vintage-audio-laser.com/Audioanalyse-ADD-200"}, {"label": "darlingpointsociety.com", "url": "https://www.darlingpointsociety.com/_files/ugd/ca655a_af7363f08fdb4b47945fe97b5d07d898.pdf"}, {"label": "jlcpcb.com: Zhongdi DA01", "url": "https://jlcpcb.com/partdetail/Zhongdi-DA01/C52177965/C52177965"}]
-image: {"src": "../../assets/photos/fade-kyocera-da-01-1.webp", "alt": "The DA-01 with its disc in view, the display window and rows of keys set into the black front panel", "fit": "cover", "tone": "graphite", "credit": "hifi-wiki.com"}
-thumb: {"src": "../../assets/photos/fade-kyocera-da-01-1.webp", "alt": "The DA-01 with its disc in view, the display window and rows of keys set into the black front panel", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "AudioKarma: kyocera da 01", "url": "https://audiokarma.org/forums/threads/kyocera-da-01.123968/#post-1825137"}, {"label": "vintagetechnologyarchive.com", "url": "https://vintagetechnologyarchive.com/camera/kyocera/da-01/"}, {"label": "gammaelectronics.xyz: audio 08 1983 kyocera", "url": "http://www.gammaelectronics.xyz/audio_08-1983_kyocera.html"}]
+image: {"src": "../../assets/photos/cut-kyocera-da-01-1.webp", "alt": "The DA-01 with its disc in view, the display window and rows of keys set into the black front panel", "fit": "contain", "tone": "studio", "credit": "hifi-wiki.com"}
+thumb: {"src": "../../assets/photos/cut-kyocera-da-01-1.webp", "alt": "The DA-01 with its disc in view, the display window and rows of keys set into the black front panel", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 

@@ -12,15 +12,17 @@ product: "Grace F9 Series"
 dek: "A light Japanese moving magnet with one body and a drawer full of styli."
 summary: "\"Nothing special.\" That is one collector's verdict on the Grace F9E, and the cartridge's place in the catalogue seems to support him. Grace introduced the F9 in the 1970s as its entry-level moving-magnet line; the F12, F14 and LEVEL II came later and sat above it."
 date: "2026-03-20"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$300 / F-9E Ruby, US, 1983"
+priceUsd: 300
 type: "Phono Cartridge"
 pros: ["Many styli fit the same body", "Suits light tonearms"]
 cons: ["Loading divides its owners", "Old styli carry unknown wear"]
 pull: "There are those who find 100 kΩ too shrill and those who find 47 kΩ too dark."
-sources: [{"label": "Audiogon: grace f9 question", "url": "https://forum.audiogon.com/discussions/grace-f9-question?sort_order=asc"}, {"label": "Audiogon: nos grace f9e question", "url": "https://forum.audiogon.com/discussions/nos-grace-f9e-question/by_member?username=chakster"}, {"label": "Audiogon: grace 707 mkii with a grace platinum 3", "url": "https://forum.audiogon.com/discussions/grace-707-mkii-with-a-grace-platinum-3"}, {"label": "Audiogon: is a grace f9 l stylus usable on a f9 e cartridge", "url": "https://forum.audiogon.com/discussions/is-a-grace-f9-l-stylus-usable-on-a-f9-e-cartridge?sort_order=desc"}, {"label": "ag-forum.herokuapp.com: grace f9 f8 f 9 f 8 andante f9 f 9 h s sumiko pearl supex phono stylu", "url": "https://ag-forum.herokuapp.com/discussions/grace-f9-f8-f-9-f-8-andante-f9-f-9-h-s-sumiko-pearl-supex-phono-stylu/post?postid=1296665#1296665"}, {"label": "Vinyl Engine: turntable forum", "url": "https://www.vinylengine.com/turntable_forum/viewtopic.php?p=372069&sid=e5722c19eee246827fde31613eea5c3b#p372069"}]
-image: {"src": "../../assets/photos/fade-grace-f9-series-1.webp", "alt": "Two halves, one cartridge: the black body with its silver Grace badge and the red ruby stylus, at rest on a record near the label.", "fit": "cover", "tone": "graphite", "credit": "sound-smith.com"}
-thumb: {"src": "../../assets/photos/fade-grace-f9-series-1.webp", "alt": "Two halves, one cartridge: the black body with its silver Grace badge and the red ruby stylus, at rest on a record near the label.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "Audiogon: grace f9 question", "url": "https://forum.audiogon.com/discussions/grace-f9-question?sort_order=asc"}, {"label": "Audiogon: nos grace f9e question", "url": "https://forum.audiogon.com/discussions/nos-grace-f9e-question"}, {"label": "Audiogon: grace 707 mkii with a grace platinum 3", "url": "https://forum.audiogon.com/discussions/grace-707-mkii-with-a-grace-platinum-3"}, {"label": "Audiogon: is a grace f9 l stylus usable on a f9 e cartridge", "url": "https://forum.audiogon.com/discussions/is-a-grace-f9-l-stylus-usable-on-a-f9-e-cartridge?sort_order=desc"}, {"label": "Audiogon: grace f9 f8 f 9 f 8 andante f9 f 9 h s sumiko pearl supex phono stylu", "url": "https://forum.audiogon.com/discussions/grace-f9-f8-f-9-f-8-andante-f9-f-9-h-s-sumiko-pearl-supex-phono-stylu/post?postid=1296665#1296665"}, {"label": "Vinyl Engine: turntable forum", "url": "https://www.vinylengine.com/turntable_forum/viewtopic.php?p=372069#p372069"}, {"label": "Audio, July 1983: Grace F-9E Ruby", "url": "https://gammaelectronics.xyz/audio_07-1983_grace.html"}]
+image: {"src": "../../assets/photos/fade-grace-f9-series.webp", "alt": "Two halves, one cartridge: the black body with its silver Grace badge and the red ruby stylus, at rest on a record near the label.", "fit": "cover", "tone": "graphite", "credit": "sound-smith.com"}
+thumb: {"src": "../../assets/photos/fade-grace-f9-series.webp", "alt": "Two halves, one cartridge: the black body with its silver Grace badge and the red ruby stylus, at rest on a record near the label.", "fit": "cover", "tone": "graphite"}
 pen: "Crossfire"
 ---
 
@@ -40,7 +42,7 @@ The F9L and F9 Gold are listed at 5.5 mV, roughly 4 dB more, and owners are unsu
 
 Channel separation is given as 30 dB at 1 kHz and channel balance as 0.5 dB. Those are single figures for a family with several members. Read them as published values, not as a promise about a decades-old sample whose stylus has an unknown history.
 
-Who built the F9 is also disputed. Some sources credit Shinagawa Musen; others point to Supex or Sumiko. A badge is good evidence of who sold a thing and rather weaker evidence of who wound it.
+Who built the F9 is argued over on forums, where Supex and Sumiko are both proposed. *Audio*, reviewing the $300 F-9E Ruby in July 1983, was plain about it: Shinagawa Musen of Tokyo made the cartridge and Sumiko sold it in the United States. A badge is good evidence of who sold a thing and rather weaker evidence of who wound it.
 
 One collector who places the F9 below the F12, F14 and LEVEL II gives his reasons: coil wire, pins, cantilever and stylus quality. Notice how the list divides. The first two belong to the body, and the last two leave with the stylus. His case against the constant half is therefore narrow and specific. The later models, in his judgement, were better wound and better terminated. The rest of his complaint concerns parts that can be changed in a few seconds.
 
@@ -74,7 +76,7 @@ Supply is the real constraint. Original styli are described as rare. Retipping i
 
 ## Two Documents, Two Numbers
 
-Tracking force first. The official manual recommends 1.2 g and gives no range. Other published listings offer 0.5 to 2.0 g. The F9P is listed at 2.5 g, outside even that wider window, which makes sense for the stiffest member of the family.
+Tracking force first. The official manual recommends 1.2 g and gives no range. Sumiko told *Audio* in 1983 that the figure was an error and that its own tests were run at 1.5 g; the magazine's reviewer settled on 1.7 g. Other published listings offer 0.5 to 2.0 g. The F9P is listed at 2.5 g, outside even that wider window, which makes sense for the stiffest member of the family.
 
 These sources need not be equally useful. A manual gives a setting; a brochure range is a claim about tolerance. Experienced owners regard 0.5 g as too low and a risk for damage, and treat 1.0 to 1.2 g as the practical region. The mechanism is ordinary. A tip with too little downforce loses the groove wall on heavy modulation, then strikes it on the way back. The ear hears a rasp on the loudest notes, and the vinyl keeps it. Lighter is not automatically kinder.
 
@@ -84,7 +86,7 @@ Loading is less tidy. Dealer literature states 47 kΩ for the F9E and F9E Ruby, 
 
 The disagreement among listeners is more instructive. Some prefer 47 kΩ, some settle on 62 kΩ as a compromise, and some run the extended-frequency models at 100 kΩ. There are those who find 100 kΩ too shrill and those who find 47 kΩ too dark.
 
-Any moving magnet invites this argument. The inductance of its coils and the capacitance of the cable and phono input form a resonant circuit, which the load resistor damps. Raise the resistance and the damping falls, usually leaving more energy toward the top of the band; lower it and the treble is restrained. Grace's inductance and preferred capacitance are not among the commonly published F9 figures, so a buyer cannot predict the result from the resistor value alone and should plan to experiment. Two owners with the same stylus and different cables may each be describing their cables accurately.
+Any moving magnet invites this argument. The inductance of its coils and the capacitance of the cable and phono input form a resonant circuit, which the load resistor damps. Raise the resistance and the damping falls, usually leaving more energy toward the top of the band; lower it and the treble is restrained. For the F-9E Ruby the maker recommended 47 kΩ with 220 pF, yet *Audio*'s reviewer found it at its best with nearly twice that capacitance, 410 pF. A buyer cannot predict the result from the resistor value alone and should plan to experiment. Two owners with the same stylus and different cables may each be describing their cables accurately.
 
 One owner of an original-equipment Ruby praised a Silvaweld phono stage fitted with 100 kΩ load resistors. A collector also mentions Gold Note PH-10 and JLTi stages. The first is a pairing with a stated load, and therefore a starting point. The second is closer to an inventory.
 
@@ -106,7 +108,7 @@ For the prospective owner, the practical advice follows from that division:
 
 - **Match the arm to the compliance.** High-compliance versions belong on a low-mass arm, the Grace 707 being the established example.
 
-- **Set the force with care.** For the original high-compliance types, begin at the manual's 1.2 g. The F9P and any replacement stylus should follow their own figures.
+- **Set the force with care.** For the original high-compliance types, begin between the manual's 1.2 g and the 1.5 g Sumiko used. The F9P and any replacement stylus should follow their own figures.
 
 - **Start at 47 kΩ,** then try 62 or 100 if the treble seems closed in.
 

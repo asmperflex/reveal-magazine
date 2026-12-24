@@ -14,13 +14,15 @@ summary: "Feed a digital source into the Lyngdorf TDAI-3400 and it remains a str
 date: "2026-06-03"
 updated: "2026-12-23"
 readMinutes: 9
+price: "$6,499 / US, $7,199 with both modules"
+priceUsd: 6499
 type: "Integrated Amplifier"
 pros: ["Clear equalisation that is easy to use", "More headroom than its smaller brother"]
 cons: ["Room correction has limits", "Small display"]
 pull: "Correction addresses the system in its room; a voicing expresses a preference, or makes peace with a recording."
-sources: [{"label": "lyngdorf.com: Lyngdorf TDAI 3400 Fact Sheet old", "url": "http://lyngdorf.com/wp-content/uploads/2018/06/Lyngdorf-TDAI-3400-Fact-Sheet_old.pdf"}, {"label": "High Fidelity (Poland): lyngdorf audio mqa", "url": "https://highfidelity.pl/news/lyngdorf-audio-mqa/"}, {"label": "What's Best Forum: lyngdorf tdai 3400", "url": "https://www.whatsbestforum.com/threads/lyngdorf-tdai-3400.39313/page-3#post-1038623"}, {"label": "Audiogon: lyngdorf audio tdai 3400 solid state", "url": "https://www.audiogon.com/listings/lisbgjib-lyngdorf-audio-tdai-3400-solid-state"}, {"label": "diyAudio: need advice on pairing speakers to lyngdorf tdai 3400 dac amp", "url": "https://www.diyaudio.com/community/threads/need-advice-on-pairing-speakers-to-lyngdorf-tdai-3400-dac-amp.434505/#post-8163202"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/ravimaui/posts"}, {"label": "lyngdorf.steinwaylyngdorf.com: shane lee reviews the lyngdorf tdai 3400", "url": "https://lyngdorf.steinwaylyngdorf.com/shane-lee-reviews-the-lyngdorf-tdai-3400/?lang=pl"}, {"label": "dali-speaker.cn: TDAI 3400 Owners Manual June 2018 Chinese", "url": "https://www.dali-speaker.cn/pdf/TDAI-3400-Owners-Manual-June-2018-Chinese.pdf"}]
-image: {"src": "../../assets/photos/fade-lyngdorf-audio-tdai-3400-2.webp", "alt": "The route begins and ends here: speaker binding posts share the black rear panel with HDMI, USB, Ethernet, RS232, digital and analogue inputs and the mains inlet.", "fit": "cover", "tone": "graphite", "credit": "audioadvice.com"}
-thumb: {"src": "../../assets/photos/fade-lyngdorf-audio-tdai-3400-2.webp", "alt": "The route begins and ends here: speaker binding posts share the black rear panel with HDMI, USB, Ethernet, RS232, digital and analogue inputs and the mains inlet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "lyngdorf.com: Lyngdorf TDAI 3400 Fact Sheet old", "url": "http://lyngdorf.com/wp-content/uploads/2018/06/Lyngdorf-TDAI-3400-Fact-Sheet_old.pdf"}, {"label": "High Fidelity (Poland): lyngdorf audio mqa", "url": "https://highfidelity.pl/news/lyngdorf-audio-mqa/"}, {"label": "What's Best Forum: lyngdorf tdai 3400", "url": "https://www.whatsbestforum.com/threads/lyngdorf-tdai-3400.39313/page-3#post-1038623"}, {"label": "Audiogon: lyngdorf audio tdai 3400 solid state", "url": "https://www.audiogon.com/listings/lisbgjib-lyngdorf-audio-tdai-3400-solid-state"}, {"label": "diyAudio: need advice on pairing speakers to lyngdorf tdai 3400 dac amp", "url": "https://www.diyaudio.com/community/threads/need-advice-on-pairing-speakers-to-lyngdorf-tdai-3400-dac-amp.434505/#post-8163202"}, {"label": "lyngdorf.steinwaylyngdorf.com: shane lee reviews the lyngdorf tdai 3400", "url": "https://lyngdorf.steinwaylyngdorf.com/shane-lee-reviews-the-lyngdorf-tdai-3400/?lang=pl"}, {"label": "dali-speaker.cn: TDAI 3400 Owners Manual June 2018 Chinese", "url": "https://www.dali-speaker.cn/pdf/TDAI-3400-Owners-Manual-June-2018-Chinese.pdf"}, {"label": "SoundStage! Hi-Fi", "url": "https://soundstagehifi.com/index.php/equipment-reviews/1417-lyngdorf-audio-tdai-3400-integrated-amplifier-dac"}]
+image: {"src": "../../assets/photos/cut-lyngdorf-audio-tdai-3400-2.webp", "alt": "The route begins and ends here: speaker binding posts share the black rear panel with HDMI, USB, Ethernet, RS232, digital and analogue inputs and the mains inlet.", "fit": "contain", "tone": "studio", "credit": "audioadvice.com"}
+thumb: {"src": "../../assets/photos/cut-lyngdorf-audio-tdai-3400-2.webp", "alt": "The route begins and ends here: speaker binding posts share the black rear panel with HDMI, USB, Ethernet, RS232, digital and analogue inputs and the mains inlet.", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -38,7 +40,7 @@ Maximum output current is given as 40 amperes. Some arithmetic puts that in prop
 
 The published measurements are sober. Frequency response is 20 Hz to 20 kHz within ±0.5 dB. THD is 0.05 percent maximum across the same band, and THD+N at one watt is 0.04 percent into either 8 or 4 ohms. Nobody chasing the last decimal place will be excited. The figures describe a level, competent output stage, and Lyngdorf has spent its ambition further upstream, on what happens to the data beforehand.
 
-![Dark grey fascia, black display and one large rotary knob, with USB, microphone and headphone jacks. A second unit sits beneath.](../../assets/photos/fade-lyngdorf-audio-tdai-3400-1.webp)
+![Dark grey fascia, black display and one large rotary knob, with USB, microphone and headphone jacks. A second unit sits beneath.](../../assets/photos/cut-lyngdorf-audio-tdai-3400-1.webp)
 
 *Dark grey fascia, black display and one large rotary knob, with USB, microphone and headphone jacks. A second unit sits beneath. Photo: audioadvice.com.*
 
@@ -74,7 +76,7 @@ One holds that RoomPerfect and the voicings load the power supply and DSP enough
 
 Another account goes further. Its author hears a benefit from switching off whatever is not in use, including ICC, volume levelling, Bluetooth and idle inputs, and from using deep sleep. He infers that the supply is sensitive to DSP load. Treat that as a hunch, but a cheap one to investigate, since the experiment costs nothing and can be reversed in a minute.
 
-![Lid off and seen from above: green circuit boards, large toroidal transformers, rows of black capacitors and ribbon cables, with four RCA-style connectors at top left.](../../assets/photos/fade-lyngdorf-audio-tdai-3400-3.webp)
+![Lid off and seen from above: green circuit boards, large toroidal transformers, rows of black capacitors and ribbon cables, with four RCA-style connectors at top left.](../../assets/photos/cut-lyngdorf-audio-tdai-3400-3.webp)
 
 *Lid off and seen from above: green circuit boards, large toroidal transformers, rows of black capacitors and ribbon cables, with four RCA-style connectors at top left. Photo: the-ear.net.*
 

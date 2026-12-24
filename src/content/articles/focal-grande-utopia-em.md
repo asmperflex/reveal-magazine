@@ -21,8 +21,8 @@ pros: ["Bass adjustable to the room", "Preferred by owners to Wilson's Alexandri
 cons: ["Setting it up is a juggling act", "Voices imaged too large for one listener"]
 pull: "That is a sensible result, and a warning against treating either end of the dial as a destination."
 sources: [{"label": "focal.com: grande utopia em evo", "url": "https://www.focal.com/de/produkte/grande-utopia-em-evo"}, {"label": "focal.com: focus time", "url": "https://www.focal.com/fr/technologies/focus-time"}, {"label": "focal.com: grande utopia em evo", "url": "https://www.focal.com/products/grande-utopia-em-evo"}, {"label": "Stereophile: best speaker world 0", "url": "https://stereophile.com/content/best-speaker-world-0"}, {"label": "Hi-Fi News: focal grande utopia em evo loudspeaker", "url": "https://hifinews.com/content/focal-grande-utopia-em-evo-loudspeaker?utm_source=hifihub&utm_medium=referral&utm_campaign=product_detail_page&qt-related_posts=1#qt-related_posts"}, {"label": "Stereophile", "url": "http://stereophile.com/taxonomy/term-a/564"}, {"label": "What's Best Forum: jm lab grande utopia first generation", "url": "https://www.whatsbestforum.com/threads/jm-lab-grande-utopia-first-generation.32313/"}, {"label": "Audiogon: focal grande utopia em recent build in white and stunning condition full range", "url": "https://www.audiogon.com/listings/lis9730f-focal-grande-utopia-em-recent-build-in-white-and-stunning-condition-full-range"}, {"label": "Audiogon: anyone heard the new focal grande utopia em", "url": "https://forum.audiogon.com/discussions/anyone-heard-the-new-focal-grande-utopia-em?sort_order=desc"}, {"label": "Naim Audio Community: naim statement", "url": "https://community.naimaudio.com/t/naim-statement/14266/163"}, {"label": "focal.cn: focus time", "url": "https://www.focal.cn/it/tecnologie/focus-time"}, {"label": "focal.ru: grande utopia em evo metallic blue", "url": "https://focal.ru/catalog/acustic_sistem/grande-utopia-em-evo-metallic-blue"}]
-image: {"src": "../../assets/photos/fade-focal-grande-utopia-em-1.webp", "alt": "A later version of the Grande Utopia EM in gloss white: the large woofer sits at the bottom, above a black plinth, with the Focal badge on the black front band.", "fit": "cover", "tone": "graphite", "credit": "Focal"}
-thumb: {"src": "../../assets/photos/fade-focal-grande-utopia-em-1.webp", "alt": "A later version of the Grande Utopia EM in gloss white: the large woofer sits at the bottom, above a black plinth, with the Focal badge on the black front band.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/melt-focal-grande-utopia-em-1.webp", "alt": "A later version of the Grande Utopia EM in gloss white: the large woofer sits at the bottom, above a black plinth, with the Focal badge on the black front band.", "fit": "contain", "tone": "studio", "credit": "Focal"}
+thumb: {"src": "../../assets/photos/melt-focal-grande-utopia-em-1.webp", "alt": "A later version of the Grande Utopia EM in gloss white: the large woofer sits at the bottom, above a black plinth, with the Focal badge on the black front band.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -68,7 +68,7 @@ The Evo's alterations are on firmer ground. It adds Tuned Mass Damper rings to t
 
 Prices depend on the version and the date. Stereophile reported $180,000 per pair, a 2015 show report listed $195,000, and Hi-Fi News gave £160,000 for the EM Evo.
 
-![A later version of the Grande Utopia EM, seen from the front: gloss white cabinet, black front strip and black base.](../../assets/photos/fade-focal-grande-utopia-em-2.webp)
+![A later version of the Grande Utopia EM, seen from the front: gloss white cabinet, black front strip and black base.](../../assets/photos/melt-focal-grande-utopia-em-2.webp)
 
 *A later version of the Grande Utopia EM, seen from the front: gloss white cabinet, black front strip and black base. Photo: Focal.*
 

@@ -15,13 +15,14 @@ date: "2026-04-16"
 updated: "2026-12-23"
 readMinutes: 9
 price: "£1,295 / later £1,500"
+priceUsd: 2000
 type: "Integrated Amplifier"
 pros: ["Deep, powerful bass and a warm sound", "Separate supplies for the two channels"]
 cons: ["Heavy for its size", "Runs warm like the valves it replaces"]
 pull: "Perhaps the warmth so many listeners seek was never a property of the valve alone."
 sources: [{"label": "The Art of Sound", "url": "https://www.theartofsound.net/forum/showthread.php?54662-Clef-Audio-Soloist-50-Amplifier&mode=threaded&p=912278"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/archive/index.php/t-65649.html"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?65649-Clef-Audio-Soloist-50-Integrated-Amplifier&mode=hybrid"}, {"label": "The Art of Sound", "url": "https://theartofsound.net/forum/showthread.php?65649-Clef-Audio-Soloist-50-Integrated-Amplifier&p=1117019&mode=threaded#top"}, {"label": "whatgroupmag.com: clef audio soloist 50", "url": "https://www.whatgroupmag.com/clef-audio-soloist-50/#respond"}, {"label": "audioinfluence.com.au", "url": "https://audioinfluence.com.au/products/soloist-50?pr_prod_strat=similar&pr_rec_id=e68834c42&pr_rec_pid=3489939226647&pr_ref_pid=6775430185027&pr_seq=uniform"}]
-image: {"src": "../../assets/photos/fade-clef-audio-soloist-50-1.webp", "alt": "The face the Soloist-50 shows the room: a silver front plate, a round silver volume knob and a blue display", "fit": "cover", "tone": "graphite", "credit": "audioinfluence.com.au"}
-thumb: {"src": "../../assets/photos/fade-clef-audio-soloist-50-1.webp", "alt": "The face the Soloist-50 shows the room: a silver front plate, a round silver volume knob and a blue display", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-clef-audio-soloist-50-1.webp", "alt": "The face the Soloist-50 shows the room: a silver front plate, a round silver volume knob and a blue display", "fit": "contain", "tone": "studio", "credit": "audioinfluence.com.au"}
+thumb: {"src": "../../assets/photos/cut-clef-audio-soloist-50-1.webp", "alt": "The face the Soloist-50 shows the room: a silver front plate, a round silver volume knob and a blue display", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -39,7 +40,7 @@ The preamplifier section makes no such bargain. It runs in pure Class A at every
 
 How far do ten watts go? Arithmetic helps. A loudspeaker rated at 90 dB for one watt at one metre would, in principle, reach about 100 dB at that distance on ten watts. Even five watts would take it to about 97. Rooms, distance and the peaks of a recording complicate the sum, but its direction is clear. A Thai review advises that the amplifier can give its full Class A quality if the listener does not play loudly, or partners it with speakers of 90 dB sensitivity and above. One owner puts it more broadly: it operates almost entirely in Class A unless the speakers are really inefficient and the amplifier is really stoked up.
 
-Hugo, who bought one, supplies the domestic evidence. What struck him was a luscious Class A character, with plenty of depth even at low volumes. He found that it did not need to be cranked up to sound good. That is a modest observation, and I think it the most useful in the amplifier's file of praise. Many of us listen late, or with neighbours, or without any wish to be overwhelmed. Plenty of systems turn thin and flat at such levels, and the hand drifts back to the volume knob in search of the missing body. An amplifier that leaves the hand where it is has understood something about how people live. The topology offers a reasonable account of it, too, since quiet listening sits well inside the Class A region under either figure.
+One buyer supplies the domestic evidence. What struck him was a luscious Class A character, with plenty of depth even at low volumes. He found that it did not need to be cranked up to sound good. That is a modest observation, and I think it the most useful in the amplifier's file of praise. Many of us listen late, or with neighbours, or without any wish to be overwhelmed. Plenty of systems turn thin and flat at such levels, and the hand drifts back to the volume knob in search of the missing body. An amplifier that leaves the hand where it is has understood something about how people live. The topology offers a reasonable account of it, too, since quiet listening sits well inside the Class A region under either figure.
 
 <!-- cut -->
 
@@ -69,7 +70,7 @@ Both halves of that finding deserve full value. It is tempting, when an amplifie
 
 The bass has impressed in other company as well. A reviewer who paired the Clef with KEF's LS50 reported low frequencies so deep and powerful that the speakers seemed to be backed by a beefy subwoofer. No amplifier changes the size of a loudspeaker's cabinet. What it can do is keep a firm supply behind the cone when the signal is demanding, and here the twin transformers and large capacitance are the obvious place to look. The report also tempers the advice about sensitivity. A speaker chosen for other virtues may still get along very well with this amplifier, even if it pushes the output stage out of Class A more often.
 
-What of the warmth itself? It would be too neat to assign it wholly to Class A. A valve-like sound, free of grain, was the maker's aim before it was any listener's verdict, and tone emerges from a whole circuit. Still, Hugo's depth at low level and the Thai review's advice agree with the engineering in one respect: the character people value appears where the output devices never switch off.
+What of the warmth itself? It would be too neat to assign it wholly to Class A. A valve-like sound, free of grain, was the maker's aim before it was any listener's verdict, and tone emerges from a whole circuit. Still, that buyer's depth at low level and the Thai review's advice agree with the engineering in one respect: the character people value appears where the output devices never switch off.
 
 TNT Audio judged the Soloist-50 a clear step up from mid-range amplifiers and almost impossible to criticise at its price. The last three words are the honest part. They place the praise in a world where money is counted, which is the world most of us inhabit.
 
@@ -79,11 +80,11 @@ The valve amplifier is loved by people who know that it runs hot, consumes freel
 
 The quoted consumption is 200 watts at idle and 300 at maximum. One reviewer noted a lower idle figure in practice, around 170 watts, and remarked that this was not exactly green but better than most valve amps. Consider what idle means. The music has stopped, and the amplifier is still drawing nearly as much as three old 60-watt light bulbs. At 170 watts, four hours of daily use comes to roughly 250 kilowatt-hours over a year. That is a choice, and it should be made knowingly. Switch it off when you leave the room.
 
-The power becomes heat. Hugo observed that the amplifier runs quite hot, as something at least partly Class A will. The heatsinks are inside, shrouded within a thick aluminium chassis, and the Thai review recommends at least one hand-span of clear space above the top panel. Please take that literally. A closed cabinet or a stack of other components is the wrong home for it.
+The power becomes heat. The same buyer observed that the amplifier runs quite hot, as something at least partly Class A will. The heatsinks are inside, shrouded within a thick aluminium chassis, and the Thai review recommends at least one hand-span of clear space above the top panel. Please take that literally. A closed cabinet or a stack of other components is the wrong home for it.
 
-Moving day brings its own reckoning. The shipping weight is 18 kg, for a case 432 mm wide, 112 mm high and 400 mm deep. Hugo calls it quite a heavy beast, and TNT Audio warns you to watch your back when lifting. A pair of transformers does nothing to lighten the load. The vibration-damping feet will do their work once it is down, but someone has to put it there.
+Moving day brings its own reckoning. The shipping weight is 18 kg, for a case 432 mm wide, 112 mm high and 400 mm deep. He calls it quite a heavy beast, and TNT Audio warns you to watch your back when lifting. A pair of transformers does nothing to lighten the load. The vibration-damping feet will do their work once it is down, but someone has to put it there.
 
-![A dark top panel offers a view of the toroidal transformers and circuit boards, with the blue segmented display below](../../assets/photos/fade-clef-audio-soloist-50-3.webp)
+![A dark top panel offers a view of the toroidal transformers and circuit boards, with the blue segmented display below](../../assets/photos/cut-clef-audio-soloist-50-3.webp)
 
 *A dark top panel offers a view of the toroidal transformers and circuit boards, with the blue segmented display below. Photo: audioinfluence.com.au.*
 

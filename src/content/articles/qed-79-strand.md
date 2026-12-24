@@ -14,13 +14,14 @@ summary: "Photographers know the 50mm lens as the plain one. It is usually cheap
 date: "2026-06-13"
 updated: "2026-12-23"
 readMinutes: 8
+price: "£3.10 / metre, UK, 2026"
 type: "Speaker Cable"
 pros: ["Low resistance for longer runs", "Deeper bass than bell wire, a retailer says"]
 cons: ["One owner preferred Chord and changed back", "Hard to find in the United States"]
 pull: "In bad cases, a thin wire acts as a faint, unrequested tone control."
-sources: [{"label": "support.qed.co.uk", "url": "https://support.qed.co.uk/portal/en/kb/tags/airloc%20technology"}, {"label": "AudioKarma: oh my goodness i think im a believer", "url": "https://audiokarma.org/forums/threads/oh-my-goodness-i-think-im-a-believer.385534/"}, {"label": "Naim Audio Community: lowther speakers and naim kit", "url": "https://community.naimaudio.com/t/lowther-speakers-and-naim-kit/33209"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/users/zavato/posts?page=85"}, {"label": "hifivision.com: what extra accessories do we need apart from avr and speakers", "url": "https://www.hifivision.com/threads/what-extra-accessories-do-we-need-apart-from-avr-and-speakers.32146/"}, {"label": "audiotrends.com.au: qed profile 79 strand speaker cable per metre", "url": "https://www.audiotrends.com.au/products/qed-profile-79-strand-speaker-cable-per-metre?ref_product=wharfedale-diamond-12-3-floorstanding-speakers"}, {"label": "richersounds.com: qed profile 79 strand 1m white", "url": "https://www.richersounds.com/qed-profile-79-strand-1m-white/"}]
-image: {"src": "../../assets/photos/fade-qed-79-strand-1.webp", "alt": "Two white-jacketed conductors, lying parallel, with the ends stripped back to the stranded copper that gives the cable its name.", "fit": "cover", "tone": "graphite", "credit": "audiotrends.com.au"}
-thumb: {"src": "../../assets/photos/fade-qed-79-strand-1.webp", "alt": "Two white-jacketed conductors, lying parallel, with the ends stripped back to the stranded copper that gives the cable its name.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "support.qed.co.uk", "url": "https://support.qed.co.uk/portal/en/kb/tags/airloc%20technology"}, {"label": "AudioKarma: oh my goodness i think im a believer", "url": "https://audiokarma.org/forums/threads/oh-my-goodness-i-think-im-a-believer.385534/"}, {"label": "Naim Audio Community: lowther speakers and naim kit", "url": "https://community.naimaudio.com/t/lowther-speakers-and-naim-kit/33209"}, {"label": "Audiogon", "url": "https://forum.audiogon.com/"}, {"label": "hifivision.com: what extra accessories do we need apart from avr and speakers", "url": "https://www.hifivision.com/threads/what-extra-accessories-do-we-need-apart-from-avr-and-speakers.32146/"}, {"label": "audiotrends.com.au: qed profile 79 strand speaker cable per metre", "url": "https://www.audiotrends.com.au/products/qed-profile-79-strand-speaker-cable-per-metre?ref_product=wharfedale-diamond-12-3-floorstanding-speakers"}, {"label": "richersounds.com: qed profile 79 strand 1m white", "url": "https://www.richersounds.com/qed-profile-79-strand-1m-white/"}]
+image: {"src": "../../assets/photos/cut-qed-79-strand-2.webp", "alt": "The black version of QED 79 Strand: two conductors lying parallel, their ends stripped back to bright copper", "fit": "contain", "tone": "studio", "credit": "audiotrends.com.au"}
+thumb: {"src": "../../assets/photos/cut-qed-79-strand-2.webp", "alt": "The black version of QED 79 Strand: two conductors lying parallel, their ends stripped back to bright copper", "fit": "contain", "tone": "studio"}
 pen: "Owners' Dossier"
 ---
 
@@ -74,9 +75,9 @@ The electrical side is secondary but favourable. Into a nominal 15 ohms, a given
 
 Another owner reduced the problem almost to nothing. Monoblock power amplifiers sit directly behind each loudspeaker, joined to them by 1 metre of 79 Strand. Here the cable has very little to do, because there is little of it in which resistance, capacitance and inductance can accumulate. The effort has gone into placement, the speaker lead has been kept short, and the bill for cable must have been the smallest in the system. It is a sound order of priorities.
 
-![The black version, parallel-laid and stripped at the ends. A short run needs little more than this.](../../assets/photos/fade-qed-79-strand-2.webp)
+![The white version of QED 79 Strand with its ends stripped to the stranded copper](../../assets/photos/melt-qed-79-strand-1.webp)
 
-*The black version, parallel-laid and stripped at the ends. A short run needs little more than this. Photo: audiotrends.com.au.*
+*The white version, parallel-laid and stripped at the ends. A short run needs little more than this. Photo: audiotrends.com.au.*
 
 The 79 Strand has also found work connecting REL subwoofers, a job for which forum users recommend it as a cheap reference cable. "Reference" is used in the working sense: a known, inexpensive quantity against which something else can be tried. REL's high-level connection takes its signal from the power amplifier's speaker outputs into an input of high impedance. It draws very little current, so conductor size is under far less strain than on a main loudspeaker run, and the useful quality is a willingness to be led round furniture and along skirting. That connection uses more than a simple pair of conductors, so the installer should read the REL instructions and plan accordingly. The choice is not unanimous, either. Another owner uses Chord Sarsen for the same duty.
 

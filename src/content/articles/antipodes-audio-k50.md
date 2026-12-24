@@ -21,8 +21,8 @@ pros: ["Preferred to two well-known rivals by one owner", "Storage is easy to ad
 cons: ["The best-sounding software is the least friendly", "Does nothing alone"]
 pull: "Measure your shelf with care, because the published dimensions disagree."
 sources: [{"label": "antipodes.audio", "url": "https://antipodes.audio/k50.php"}, {"label": "antipodes.audio", "url": "https://antipodes.audio/guide.php"}, {"label": "Stereophile: recommended components 2025 edition disc file players", "url": "https://www.stereophile.com/content/recommended-components-2025-edition-disc-file-players?qt-related_posts=1#qt-related_posts"}, {"label": "6moons: audioreview articles", "url": "https://6moons.com/audioreview_articles/antipodes3/5/"}, {"label": "Stereophile: antipodes audio k50 music server specifications", "url": "https://stereophile.com/content/antipodes-audio-k50-music-server-specifications"}, {"label": "Aktives Hören (Germany)", "url": "https://www.aktives-hoeren.de/viewtopic.php?p=191522&sid=612ee90a5820d89686ca3928e8ea9583#p191522"}, {"label": "What's Best Forum: antipodes k50 set up help", "url": "https://www.whatsbestforum.com/threads/antipodes-k50-set-up-help.38400/#post-951640"}, {"label": "Naim Audio Community: show us your atcs", "url": "https://community.naimaudio.com/t/show-us-your-atcs/25140/2045"}, {"label": "Head-Fi: cx ex k s oladra antipodes owners unite", "url": "https://www.head-fi.org/threads/cx-ex-k-s-oladra-antipodes-owners-unite.932942/page-173"}, {"label": "fairaudio.de: antipodes s30 und k50 musikserver", "url": "https://www.fairaudio.de/test/antipodes-s30-und-k50-musikserver/fazit/"}, {"label": "news.u-audio.com.tw", "url": "https://news.u-audio.com.tw/newsdetail.asp?newsid=7261"}]
-image: {"src": "../../assets/photos/fade-antipodes-audio-k50-1.webp", "alt": "The K50 beneath a smaller Antipodes S30, both in black, with Ready/Standby display and round power button", "fit": "cover", "tone": "graphite", "credit": "fairaudio.de"}
-thumb: {"src": "../../assets/photos/fade-antipodes-audio-k50-1.webp", "alt": "The K50 beneath a smaller Antipodes S30, both in black, with Ready/Standby display and round power button", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-antipodes-audio-k50-2.webp", "alt": "The K50 alone: finned aluminium across the top and sides, a round power button and Ready/Standby indicators in front", "fit": "contain", "tone": "studio", "credit": "fairaudio.de"}
+thumb: {"src": "../../assets/photos/cut-antipodes-audio-k50-2.webp", "alt": "The K50 alone: finned aluminium across the top and sides, a round power button and Ready/Standby indicators in front", "fit": "contain", "tone": "studio"}
 pen: "Portrait"
 ---
 
@@ -78,9 +78,9 @@ One owner reported MPD and MinimServer, used with the jPlay app, as a step up fr
 
 Nor was every early encounter smooth. *Stereophile*'s review was made harder by bugs in beta software and by the want of a manual, and the unit occasionally reported the wrong resolution for the file it was playing. That is a small fault, but an awkward one in a machine whose owners are likely to care about exactly that number. One owner had persistent trouble getting SSDs and USB drives recognised, and sent the unit back.
 
-![Finned aluminium panels across the top and sides of the passively cooled K50, with round power button and Ready/Standby indicators in front](../../assets/photos/fade-antipodes-audio-k50-2.webp)
+![The K50 beneath a smaller Antipodes S30, both in black, with Ready/Standby display and round power button](../../assets/photos/fade-antipodes-audio-k50-1.webp)
 
-*Finned aluminium panels across the top and sides of the passively cooled K50, with round power button and Ready/Standby indicators in front. Photo: fairaudio.de.*
+*The K50 beneath a smaller Antipodes S30, both in black, with Ready/Standby display and round power button. Photo: fairaudio.de.*
 
 ## The Cost of Staying On
 

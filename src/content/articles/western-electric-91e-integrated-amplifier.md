@@ -3,7 +3,7 @@ title: "Who Is Actually Supplying the Current in the 91E?"
 seoTitle: "Western Electric 91E Integrated Amplifier review: owners' reports and price"
 brand: "western-electric"
 kind: "review"
-layout: "gallery"
+layout: "split"
 ending: "night"
 next: "house"
 tier: "high"
@@ -12,17 +12,17 @@ product: "Western Electric 91E Integrated Amplifier"
 dek: "A new 300B integrated in which something other than the valve supplies the current."
 summary: "Put a probe on the plate of the 300B and follow the signal out. The triode swings its voltage, and a capacitor passes that swing to an output transformer whose core has no air gap, because no standing current flows through its primary."
 date: "2026-03-19"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
-price: "$15,000–17,000"
-priceUsd: 15000
+price: "$14,999 / US"
+priceUsd: 14999
 type: "Integrated Amplifier"
 pros: ["More power than a 300B usually gives", "Unlike its kind, in the best way for one critic"]
 cons: ["Volume steps uneven at low settings", "Measured power falls short of the claim"]
 pull: "A constant current source is scenery: it holds its value and leaves the signal to the triode."
-sources: [{"label": "westernelectric.com", "url": "https://www.westernelectric.com/91e"}, {"label": "westernelectric.com: audiotechnique 91e review june 2022", "url": "https://www.westernelectric.com/blog/audiotechnique-91e-review-june-2022"}, {"label": "westernelectric.com: fidelity reviews 91e 2023", "url": "https://www.westernelectric.com/blog/fidelity-reviews-91e-2023"}, {"label": "Hi-Fi News: western electric type 91e integrated amplifier lab report", "url": "https://www.hifinews.com/content/western-electric-type-91e-integrated-amplifier-lab-report?qt-related_posts=1#qt-related_posts"}, {"label": "The Absolute Sound: western electric 91e integrated amplifier and 300b tube", "url": "https://www.theabsolutesound.com/articles/western-electric-91e-integrated-amplifier-and-300b-tube/"}, {"label": "Stereophile: western electric type no91e integrated amplifier page 2", "url": "https://stereophile.com/content/western-electric-type-no91e-integrated-amplifier-page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/is-western-electric-selling-a-push-pull-amplifier-91e-as-a-singlended.36397/"}, {"label": "What's Best Forum: new western electric we91e 300b integrated with over 20 watts per channel", "url": "https://www.whatsbestforum.com/threads/new-western-electric-we91e-300b-integrated-with-over-20-watts-per-channel.34715/#post-837308"}, {"label": "Steve Hoffman Music Forums: western electric 91e single ended integrated amplifier", "url": "https://forums.stevehoffman.tv/threads/western-electric-91e-single-ended-integrated-amplifier.1126833/page-4#navigation"}, {"label": "Audiogon: western electric 91e tube", "url": "https://www.audiogon.com/listings/lisbhec8-western-electric-91e-tube"}, {"label": "electori.co.jp", "url": "https://www.electori.co.jp/we/91E.pdf"}, {"label": "ten.absolutesounds.com: product result", "url": "https://ten.absolutesounds.com/product_result.php?productid=2427"}]
-image: {"src": "../../assets/photos/fade-western-electric-91e-integrated-amplifier-1.webp", "alt": "The Western Electric 91E in brushed silver, with its meter, round knob, finned heatsink and tubes above copper-coloured feet.", "fit": "cover", "tone": "graphite", "credit": "Western Electric (Reissue)"}
-thumb: {"src": "../../assets/photos/fade-western-electric-91e-integrated-amplifier-1.webp", "alt": "The Western Electric 91E in brushed silver, with its meter, round knob, finned heatsink and tubes above copper-coloured feet.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "westernelectric.com", "url": "https://www.westernelectric.com/91e"}, {"label": "westernelectric.com: audiotechnique 91e review june 2022", "url": "https://www.westernelectric.com/blog/audiotechnique-91e-review-june-2022"}, {"label": "westernelectric.com: fidelity reviews 91e 2023", "url": "https://www.westernelectric.com/blog/fidelity-reviews-91e-2023"}, {"label": "Hi-Fi News: western electric type 91e integrated amplifier lab report", "url": "https://www.hifinews.com/content/western-electric-type-91e-integrated-amplifier-lab-report#qt-related_posts"}, {"label": "The Absolute Sound: western electric 91e integrated amplifier and 300b tube", "url": "https://www.theabsolutesound.com/articles/western-electric-91e-integrated-amplifier-and-300b-tube/"}, {"label": "Stereophile: western electric type no91e integrated amplifier page 2", "url": "https://stereophile.com/content/western-electric-type-no91e-integrated-amplifier-page-2"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/is-western-electric-selling-a-push-pull-amplifier-91e-as-a-singlended.36397/"}, {"label": "What's Best Forum: new western electric we91e 300b integrated with over 20 watts per channel", "url": "https://www.whatsbestforum.com/threads/new-western-electric-we91e-300b-integrated-with-over-20-watts-per-channel.34715/#post-837308"}, {"label": "Steve Hoffman Music Forums: western electric 91e single ended integrated amplifier", "url": "https://forums.stevehoffman.tv/threads/western-electric-91e-single-ended-integrated-amplifier.1126833/page-4#navigation"}, {"label": "Audiogon: western electric 91e tube", "url": "https://www.audiogon.com/listings/lisbhec8-western-electric-91e-tube"}, {"label": "electori.co.jp", "url": "https://www.electori.co.jp/we/91E.pdf"}, {"label": "ten.absolutesounds.com: product result", "url": "https://ten.absolutesounds.com/product_result.php?productid=2427"}]
+image: {"src": "../../assets/photos/fade-western-electric-91e-integrated-amplifier.webp", "alt": "The Western Electric 91E in brushed silver, with its meter, round knob, finned heatsink and tubes above copper-coloured feet.", "fit": "cover", "tone": "graphite", "credit": "Western Electric (Reissue)"}
+thumb: {"src": "../../assets/photos/fade-western-electric-91e-integrated-amplifier.webp", "alt": "The Western Electric 91E in brushed silver, with its meter, round knob, finned heatsink and tubes above copper-coloured feet.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -62,7 +62,7 @@ The known partners are therefore instructive. Reviewers have used DeVore Fidelit
 
 ## Glass Chimneys and a Raspberry Pi
 
-![The champagne finish, with tubes standing behind clear shields, a round volume knob and a small display reading AUX 2 76.0.](../../assets/photos/fade-western-electric-91e-integrated-amplifier-2.webp)
+![The champagne finish, with tubes standing behind clear shields, a round volume knob and a small display reading AUX 2 76.0.](../../assets/photos/fade-western-electric-91e-integrated-amplifier-tubes.webp)
 
 *The champagne finish, with tubes standing behind clear shields, a round volume knob and a small display reading AUX 2 76.0. Photo: Western Electric (Reissue).*
 
@@ -72,7 +72,7 @@ The front face carries an LCD driven by a Raspberry Pi 3. Wireless input comes t
 
 The hidden modernity is easier to defend. At each power-on, microprocessors sample plate voltage and current and set the grid voltage accordingly, while filament polarity is switched to extend tube life. The owner need do nothing.
 
-![The black rear panel, with gold-coloured RCA inputs, red and black speaker posts, USB and Ethernet ports and the power switch, and tubes visible above.](../../assets/photos/fade-western-electric-91e-integrated-amplifier-3.webp)
+![The black rear panel, with gold-coloured RCA inputs, red and black speaker posts, USB and Ethernet ports and the power switch, and tubes visible above.](../../assets/photos/fade-western-electric-91e-integrated-amplifier-rear.webp)
 
 *The black rear panel, with gold-coloured RCA inputs, red and black speaker posts, USB and Ethernet ports and the power switch, and tubes visible above. Photo: Western Electric (Reissue).*
 

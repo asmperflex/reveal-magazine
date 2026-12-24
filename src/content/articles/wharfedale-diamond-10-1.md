@@ -20,8 +20,8 @@ pros: ["Clear, delicate treble", "Easy for modest amplifiers"]
 cons: ["One owner preferred the older 9.1", "Bass depends on the wall behind"]
 pull: "So the listener's complaint and the maker's intention concern the same decision."
 sources: [{"label": "Stereophile: wharfedale diamond 101 loudspeaker measurements", "url": "https://www.stereophile.com/content/wharfedale-diamond-101-loudspeaker-measurements"}, {"label": "Stereophile: wharfedale diamond 101 loudspeaker", "url": "https://www.stereophile.com/content/wharfedale-diamond-101-loudspeaker?qt-related_posts=1"}, {"label": "Stereophile: wharfedale diamond 101 loudspeaker page 2", "url": "https://stereophile.com/content/wharfedale-diamond-101-loudspeaker-page-2"}, {"label": "AudioKarma: inside the notorious wharfedale diamond 10 1", "url": "https://audiokarma.org/forums/threads/inside-the-notorious-wharfedale-diamond-10-1.650512/#post-8658407"}, {"label": "AudioKarma", "url": "http://mail.audiokarma.org/forums/index.php?threads/wharfedale-diamond-10-1-recommended-power.645294/#post-8594229"}, {"label": "hifivision.com: wharfedale diamond 10 1 versus 9 1", "url": "https://www.hifivision.com/threads/wharfedale-diamond-10-1-versus-9-1.4854/"}, {"label": "diyAudio: inside the wharfedale diamond 10 1", "url": "https://www.diyaudio.com/community/threads/inside-the-wharfedale-diamond-10-1.272143/"}, {"label": "archive.org: GramophoneMagazineAwards djvu.txt", "url": "https://archive.org/stream/Gramophone2009/2009%20Gramophone%20Magazine%20Awards%20_djvu.txt"}, {"label": "desertcart.ae: wharfedale diamond 10 1 rosewood", "url": "https://www.desertcart.ae/products/1168293-wharfedale-diamond-10-1-rosewood"}]
-image: {"src": "../../assets/photos/fade-wharfedale-diamond-10-1-1.webp", "alt": "Walnut-veneer Diamond 10.1s with black front panels and silver trim around the drivers; the right-hand speaker sits on a glass-topped stand", "fit": "cover", "tone": "graphite", "credit": "stereophile.com"}
-thumb: {"src": "../../assets/photos/fade-wharfedale-diamond-10-1-1.webp", "alt": "Walnut-veneer Diamond 10.1s with black front panels and silver trim around the drivers; the right-hand speaker sits on a glass-topped stand", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-wharfedale-diamond-10-1-2.webp", "alt": "One grille off and one on: a pair of walnut-veneer Diamond 10.1s on glass-and-chrome stands", "fit": "contain", "tone": "studio", "credit": "stereophile.com"}
+thumb: {"src": "../../assets/photos/cut-wharfedale-diamond-10-1-2.webp", "alt": "One grille off and one on: a pair of walnut-veneer Diamond 10.1s on glass-and-chrome stands", "fit": "contain", "tone": "studio"}
 pen: "The Bench"
 ---
 
@@ -55,9 +55,9 @@ The results can be read off the instruments. Resonant modes appear at 184, 234 a
 
 The curved, veneered shape also accounts for much of the appeal from across a room. Wharfedale's stated aim was an appearance well above the price, achieved by cutting out middlemen and keeping manufacture in its own hands, in China. In walnut, the thing does look as though someone has made an arithmetical error in the customer's favour.
 
-![One grille off and one on: a pair of walnut-veneer Diamond 10.1s on glass-and-chrome stands](../../assets/photos/fade-wharfedale-diamond-10-1-2.webp)
+![Walnut-veneer Diamond 10.1s with black front panels and silver trim around the drivers; the right-hand speaker sits on a glass-topped stand](../../assets/photos/fade-wharfedale-diamond-10-1-1.webp)
 
-*One grille off and one on: a pair of walnut-veneer Diamond 10.1s on glass-and-chrome stands. Photo: stereophile.com.*
+*Walnut-veneer Diamond 10.1s with black front panels and silver trim around the drivers; the right-hand speaker sits on a glass-topped stand. Photo: stereophile.com.*
 
 ## With the Back Off
 

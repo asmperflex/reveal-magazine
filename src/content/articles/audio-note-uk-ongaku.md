@@ -14,15 +14,15 @@ summary: "Begin at the speaker terminals and walk upstream. First comes the outp
 date: "2026-04-28"
 updated: "2026-12-23"
 readMinutes: 9
-price: "$85,000–127,000"
+price: "$85,000–127,000 / US, by year and version"
 priceUsd: 85000
 type: "Integrated Amplifier"
 pros: ["Rich rewards with sensitive speakers", "Silver transformers made in-house"]
 cons: ["Used demand is weak in some countries", "Noisy controls reported on some units"]
 pull: "One owner states the governing rule: the more efficient the loudspeaker, the more of the Ongaku's advantages can be heard."
 sources: [{"label": "audionote.co.uk", "url": "https://www.audionote.co.uk/ongaku"}, {"label": "audionote.co.uk: ongaku kensei", "url": "https://www.audionote.co.uk/ongaku-kensei"}, {"label": "audionote.co.uk: ONGAKU Manual", "url": "http://www.audionote.co.uk/downloads/ONGAKU_Manual.pdf"}, {"label": "Stereophile: audio note uk tomei kensei power amplifier two audio notes", "url": "https://www.stereophile.com/content/audio-note-uk-tomei-kensei-power-amplifier-two-audio-notes"}, {"label": "Enjoy the Music: audio note uk ongaku", "url": "https://enjoythemusic.com/superioraudio/equipment/0810/audio_note_uk_ongaku.htm"}, {"label": "Positive Feedback: todays fresh catch the audio note uk ongaku 211 set integrated amplifier", "url": "https://jeffsplace.positive-feedback.com/todays-fresh-catch-the-audio-note-uk-ongaku-211-set-integrated-amplifier/"}, {"label": "Audiogon: audio note uk", "url": "https://www.audiogon.com/bluebook/brands/audio-note-uk?page=4"}, {"label": "What's Best Forum: ongaku is it worth the money", "url": "https://www.whatsbestforum.com/threads/ongaku-is-it-worth-the-money.37144/page-4#post-1119442"}, {"label": "Naim Audio Community: hegel 190 impressions compared to sn3 and 282 250", "url": "https://community.naimaudio.com/t/hegel-190-impressions-compared-to-sn3-and-282-250/17147/166"}, {"label": "diyAudio: 18k audio note output transformer", "url": "https://www.diyaudio.com/community/threads/18k-audio-note-output-transformer.193805/#post-2657071"}, {"label": "audionote.su", "url": "https://audionote.su/amplifier/integrated/ongaku-2-2/"}, {"label": "audionote.ae", "url": "https://audionote.ae/products"}]
-image: {"src": "../../assets/photos/fade-audio-note-uk-ongaku-1.webp", "alt": "Copper chassis, black knobs: two large output valves glow beside their smaller companions, the whole amplifier raised on metal feet.", "fit": "cover", "tone": "graphite", "credit": "audionote.su"}
-thumb: {"src": "../../assets/photos/fade-audio-note-uk-ongaku-1.webp", "alt": "Copper chassis, black knobs: two large output valves glow beside their smaller companions, the whole amplifier raised on metal feet.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/cut-audio-note-uk-ongaku-1.webp", "alt": "Copper chassis, black knobs: two large output valves glow beside their smaller companions, the whole amplifier raised on metal feet.", "fit": "contain", "tone": "studio", "credit": "audionote.su"}
+thumb: {"src": "../../assets/photos/cut-audio-note-uk-ongaku-1.webp", "alt": "Copper chassis, black knobs: two large output valves glow beside their smaller companions, the whole amplifier raised on metal feet.", "fit": "contain", "tone": "studio"}
 pen: "The Long Read"
 ---
 
@@ -56,7 +56,7 @@ In decibels, the gap between 18 watts and 27 is under two. That is small beside 
 
 The mains transformer supplies the second discrepancy. The official website lists a copper-wired unit on a UHiB core. The owner's manual, together with some distributor and dealer listings, gives a fully silver-wired HiB double C-core. The audio transformers are silver-wound in every account; the question concerns the one transformer that carries no music and feeds all of it. In an amplifier sold on its silver, that is worth settling. A prospective owner should ask which is fitted to the particular serial number on offer, and should ask for the answer in writing.
 
-![Copper top and front, black flank: four exposed valves, four black transformer covers and two control knobs.](../../assets/photos/fade-audio-note-uk-ongaku-2.webp)
+![Copper top and front, black flank: four exposed valves, four black transformer covers and two control knobs.](../../assets/photos/cut-audio-note-uk-ongaku-2.webp)
 
 *Copper top and front, black flank: four exposed valves, four black transformer covers and two control knobs. Photo: audionote.su.*
 

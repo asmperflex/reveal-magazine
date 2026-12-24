@@ -3,7 +3,7 @@ title: "The AE1 Learns to Do Without Concrete"
 seoTitle: "Acoustic Energy AE1 review: owners' reports and price"
 brand: "acoustic-energy"
 kind: "review"
-layout: "gallery"
+layout: "split"
 ending: "debate"
 next: "index"
 tier: "high"
@@ -20,8 +20,8 @@ pros: ["Quiet cabinet for its size", "Two finishes, both carefully made"]
 cons: ["Wants more than a small valve amplifier", "Softer than the original for those who liked its bluntness"]
 pull: "A moving panel is a second diaphragm, large, poorly controlled and late, still talking after the drive units have finished."
 sources: [{"label": "acoustic-energy.co.uk", "url": "https://www.acoustic-energy.co.uk/products/ae1-anniversary/"}, {"label": "acoustic-energy.co.uk: Acoustic Energy Advance Flyer AE1 Anniversary", "url": "https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE1-Anniversary.pdf"}, {"label": "acoustic-energy.co.uk: acoustic energy announce the ae1 40th anniversary edition loudspeaker", "url": "https://www.acoustic-energy.co.uk/acoustic-energy-announce-the-ae1-40th-anniversary-edition-loudspeaker/#mobile-menu"}, {"label": "Hi-Fi+: acoustic energy ae1 40th anniversary", "url": "https://hifiplus.com/articles/acoustic-energy-ae1-40th-anniversary/#respond"}, {"label": "Stereophile: acoustic energy ae1 loudspeaker page 2", "url": "https://stereophile.com/content/acoustic-energy-ae1-loudspeaker-page-2"}, {"label": "Hi-Fi News: acoustic energy ae1 40th loudspeaker", "url": "https://www.hifinews.com/content/acoustic-energy-ae1-40th-loudspeaker"}, {"label": "Naim Audio Community: acoustic energy ae1 active", "url": "https://community.naimaudio.com/t/acoustic-energy-ae1-active/44373/11"}, {"label": "Audio Science Review", "url": "https://www.audiosciencereview.com/forum/index.php?threads/acoustic-energy-ae1-active-or-genelec-8040.63635/"}, {"label": "Steve Hoffman Music Forums: acoustic energy ae1", "url": "https://forums.stevehoffman.tv/threads/acoustic-energy-ae1.1218763/#navigation"}, {"label": "Audiogon: acoustic energy ae1 signature", "url": "https://forum.audiogon.com/discussions/acoustic-energy-ae1-signature?sort_order=desc"}, {"label": "acoustic-energy.de: hifi review hub martin ist begeistert von der acoustic energy ae1 40th", "url": "https://acoustic-energy.de/hifi-review-hub-martin-ist-begeistert-von-der-acoustic-energy-ae1-40th-anniversary/"}, {"label": "tech.yahoo.com: sibling rivalry listen both acoustic 093000400", "url": "https://tech.yahoo.com/audio/articles/sibling-rivalry-listen-both-acoustic-093000400.html"}]
-image: {"src": "../../assets/photos/fade-acoustic-energy-ae1-1.webp", "alt": "Gloss black, gold screws, a silver cone and two round ports: the compact face of an AE1", "fit": "cover", "tone": "graphite", "credit": "Acoustic Energy"}
-thumb: {"src": "../../assets/photos/fade-acoustic-energy-ae1-1.webp", "alt": "Gloss black, gold screws, a silver cone and two round ports: the compact face of an AE1", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-acoustic-energy-ae1-3.webp", "alt": "The AE1 in glossy walnut: a mesh-guarded tweeter, a metal dust cap, and both ports facing the listener", "fit": "cover", "tone": "graphite", "credit": "Acoustic Energy"}
+thumb: {"src": "../../assets/photos/fade-acoustic-energy-ae1-3.webp", "alt": "The AE1 in glossy walnut: a mesh-guarded tweeter, a metal dust cap, and both ports facing the listener", "fit": "cover", "tone": "graphite"}
 pen: "The Ledger"
 ---
 
@@ -37,9 +37,9 @@ The new cabinet leans on the second and third of these. Its walls measure betwee
 
 Is it the same sound? The question is harder than it looks. Two walls can be equally quiet by different means and still leave different small residues behind, and the Anniversary changes so much besides the wall that no listener could isolate its contribution. Comparisons with the original do report that the region below 100Hz has become clearer and more detailed, which is what one would hope of a box that stores and returns less energy, though revised drive units and a new crossover have their own claim on the credit. The designers did not try to preserve the object. They tried to preserve what the object did.
 
-![Walnut veneer under gloss, a mesh-guarded tweeter and a metal dust cap, with both ports facing the listener](../../assets/photos/fade-acoustic-energy-ae1-3.webp)
+![Gloss black, gold screws and two round ports: the 40th Anniversary edition, named on its own tweeter plate](../../assets/photos/cut-acoustic-energy-ae1-1.webp)
 
-*Walnut veneer under gloss, a mesh-guarded tweeter and a metal dust cap, with both ports facing the listener. Photo: Acoustic Energy.*
+*Gloss black, gold screws and two round ports: the 40th Anniversary edition, named on its own tweeter plate. Photo: Acoustic Energy.*
 
 <!-- cut -->
 
@@ -69,9 +69,9 @@ Materials, meanwhile, keep their own calendar. One owner of an original pair fou
 
 A different branch of the family should be kept apart from all this. Complaints of a coloured or overbright treble have attached themselves to the AE1 Active, a related but distinct design, and they should not be carried across to the passive Anniversary, whose dome and filtering are the ones described here.
 
-![A later version of the AE1 in walnut, with its black tweeter panel, mesh-covered dome and gold screws](../../assets/photos/fade-acoustic-energy-ae1-4.webp)
+![The 40th Anniversary edition in walnut, with its black tweeter panel, mesh-covered dome and gold screws](../../assets/photos/fade-acoustic-energy-ae1-4.webp)
 
-*A later version of the AE1 in walnut, with its black tweeter panel, mesh-covered dome and gold screws. Photo: Acoustic Energy.*
+*The 40th Anniversary edition in walnut, with its black tweeter panel, mesh-covered dome and gold screws. Photo: Acoustic Energy.*
 
 ## The Honest Limits
 

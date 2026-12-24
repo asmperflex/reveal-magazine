@@ -45,10 +45,6 @@ What is all this geometry for? A baritone's chest notes and his sibilants should
 
 The off-centre tweeter brings a setup instruction with it. Nubert recommends toe-in toward the listener, with the domes to the inside, so the two cabinets must be placed as a left and a right. Where the speakers cannot be angled, the maker suggests the "Brilliant" treble setting. That can return some of the high-frequency energy lost off axis, but it cannot restore the geometry.
 
-![The white tower without its grille, its drivers arranged up a narrow front.](../../assets/photos/fade-nubert-nuvero-140-2.webp)
-
-*The white tower without its grille, its drivers arranged up a narrow front. Photo: Nubert.*
-
 It is easy to regard the 140 as a slightly smaller nuVero 170, and one owner rightly objects. The 140 is a 3.5-way design; the 170 is a 4-way. A half-way divides labour within a band, whereas a fourth way creates another band with its own drivers and filtering. The two share a family name, but their crossovers solve different problems.
 
 <!-- cut -->
@@ -89,7 +85,7 @@ Those opinions begin at the wall behind the speaker. The bass-reflex ports face 
 
 The height-adjustable disc feet and stainless-steel traverse come supplied, and neither is decorative. The manual warns of sideways tipping if the traverse is left off. One look at the proportions explains why.
 
-![A gloss black base on its plinth, with brushed metal bars and felt-padded spiked feet.](../../assets/photos/fade-nubert-nuvero-140-3.webp)
+![A gloss black base on its plinth, with brushed metal bars and felt-padded spiked feet.](../../assets/photos/cut-nubert-nuvero-140-3.webp)
 
 *A gloss black base on its plinth, with brushed metal bars and felt-padded spiked feet. Photo: Nubert.*
 

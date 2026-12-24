@@ -3,8 +3,8 @@ title: "Where Should an Amplifier Keep Its Power?"
 seoTitle: "Viola Audio Laboratories Bravo II review: owners' reports"
 brand: "viola-audio-laboratories"
 kind: "review"
-layout: "classic"
-ending: "night"
+layout: "ledger"
+ending: "balance"
 next: "cards"
 tier: "high"
 category: "amplification"
@@ -12,15 +12,17 @@ product: "Viola Audio Laboratories Bravo II"
 dek: "An American amplifier that keeps its power supply in another room, or at least another box."
 summary: "The pipes of a church organ do not care who raises the wind, only that it arrives steady. Once a motor had taken over the pumping, organ builders often put the blower in a room of its own, behind a wall or below a floor, where the churn of the fan could go about its business unheard."
 date: "2026-03-21"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
+price: "$58,000 / two-box set, US, 2013"
+priceUsd: 58000
 type: "Stereo Power Amplifier"
 pros: ["Quiet, with great reserves", "Conventional supply, no switching noise"]
 cons: ["Two heavy boxes to place", "Needs clear air"]
 pull: "A large reserve of power is a simple thing to admire and a harder thing to govern."
-sources: [{"label": "sthifi.com", "url": "https://sthifi.com/bbs.php?act=view&id=126957&page=1"}, {"label": "mail.hifi168.com", "url": "http://mail.hifi168.com/bbs/showtopic.aspx?topicid=254309&forumpage=1"}, {"label": "jdbbs.com", "url": "https://www.jdbbs.com/forum.php?mod=viewthread&tid=8607228"}]
-image: {"src": "../../assets/photos/fade-viola-audio-laboratories-bravo-ii-1.webp", "alt": "Two silver chassis, one above the other, their front panels cut with vertical grooves: the Bravo II declares its division of labour before any lid is lifted.", "fit": "cover", "tone": "graphite", "credit": "dealhomeaudio.com"}
-thumb: {"src": "../../assets/photos/fade-viola-audio-laboratories-bravo-ii-1.webp", "alt": "Two silver chassis, one above the other, their front panels cut with vertical grooves: the Bravo II declares its division of labour before any lid is lifted.", "fit": "cover", "tone": "graphite"}
+sources: [{"label": "sthifi.com", "url": "https://sthifi.com/bbs.php?act=view&id=126957&page=1"}, {"label": "mail.hifi168.com", "url": "http://mail.hifi168.com/bbs/showtopic.aspx?topicid=254309&forumpage=1"}, {"label": "jdbbs.com", "url": "https://www.jdbbs.com/forum.php?mod=viewthread&tid=8607228"}, {"label": "Tone Publications: Viola Labs Bravo power amplifier", "url": "https://tonepublications.com/?p=11220"}, {"label": "House of Stereo: Viola Labs Bravo", "url": "https://houseofstereo.com/collections/all/products/viola-labs-bravo"}]
+image: {"src": "../../assets/photos/fade-viola-audio-laboratories-bravo-ii.webp", "alt": "Two silver chassis, one above the other, amplifier and power supply, their pale fronts folded into vertical sections: the Bravo II declares its division of labour before any lid is lifted.", "fit": "cover", "tone": "graphite", "credit": "dealhomeaudio.com"}
+thumb: {"src": "../../assets/photos/fade-viola-audio-laboratories-bravo-ii.webp", "alt": "Two silver chassis, one above the other, amplifier and power supply, their pale fronts folded into vertical sections: the Bravo II declares its division of labour before any lid is lifted.", "fit": "cover", "tone": "graphite"}
 pen: "The Long Read"
 ---
 
@@ -52,9 +54,9 @@ The Bravo II therefore distributes its internal current through large bus bars o
 
 The circuitry occupies a single board, where film capacitors provide high-frequency bypass and keep the impedance of the supply low and consistent throughout the amplifier. The four big capacitors hold the bulk of the charge, but large reservoirs are not at their nimblest at high frequencies. The small film parts, close to the work, answer the quick demands that the reservoir would answer late. They are partners of very unequal size, and neither could do the other's job.
 
-![Pale front panels in folded vertical sections above a wooden base, each unit with its silver-ringed knob set low and to the left.](../../assets/photos/fade-viola-audio-laboratories-bravo-ii-2.webp)
+![The same stack from the corner, each unit with its silver-ringed button set low and to the left.](../../assets/photos/fade-viola-audio-laboratories-bravo-ii-angle.webp)
 
-*Pale front panels in folded vertical sections above a wooden base, each unit with its silver-ringed knob set low and to the left. Photo: dealhomeaudio.com.*
+*The same stack from the corner, each unit with its silver-ringed button set low and to the left. Photo: dealhomeaudio.com.*
 
 From the voltage gain stage onward the signal path is fully balanced. The signal travels as two mirror images, and interference that lands equally upon both can be rejected when the difference between them is taken. This makes a second line of defence, the first having been the removal of the supply to its own enclosure. Balance is no charm against every disturbance, since it depends on the two halves matching and can do little about noise that reaches only one of them. As topology, though, it is a sensible companion to the external supply: one measure keeps the noise at a distance, the other cancels some of what gets through.
 
@@ -76,13 +78,13 @@ A further aim is the minimising of distortion in the low-frequency band, where m
 
 The published output is 350 watts per channel into 8 ohms in stereo and 1,200 watts into 8 ohms bridged. The second figure repays a moment's arithmetic. In bridged operation each channel sees half the load, in effect 4 ohms, and contributes half the power, in effect 600 watts. A perfectly stiff amplifier would double its 350 watts to 700 under the same conditions. The Bravo II's ratings fall somewhat short of that ideal, as those of real amplifiers generally do, but they describe a supply that keeps most of its composure when the demand for current rises.
 
-![Ribbed silver aluminium on a wooden cart, with horizontal slots across the upper unit and no lettering to be seen.](../../assets/photos/fade-viola-audio-laboratories-bravo-ii-3.webp)
+![Ribbed silver aluminium on a wooden cart, with rows of ventilation slots across the upper unit.](../../assets/photos/fade-viola-audio-laboratories-bravo-ii-side.webp)
 
-*Ribbed silver aluminium on a wooden cart, with horizontal slots across the upper unit and no lettering to be seen. Photo: dealhomeaudio.com.*
+*Ribbed silver aluminium on a wooden cart, with rows of ventilation slots across the upper unit. Photo: dealhomeaudio.com.*
 
 ## The Cost of Two Rooms
 
-The organ builder's wall is paid for once, when the building is made, and the organist need never think of it again. The owner of a two-chassis amplifier lives with the arrangement every day. There are two enclosures to place, to ventilate and to connect, and the external supply undeniably makes the Bravo II harder for ordinary users to accommodate. Its luxurious design and materials make it expensive as well. Before committing, a buyer should ask the dealer for the weight and dimensions of both chassis, the gain, and the rated output into loads below 8 ohms, none of which we can confirm here and any of which could settle the matter.
+The organ builder's wall is paid for once, when the building is made, and the organist need never think of it again. The owner of a two-chassis amplifier lives with the arrangement every day. There are two enclosures to place, to ventilate and to connect, and the external supply undeniably makes the Bravo II harder for ordinary users to accommodate. It is expensive as well: *Tone Publications* gave the price of the two-box Bravo as $58,000 in 2013. An American dealer lists each chassis at 44.7 cm wide, 23.5 cm high and 66 cm deep, the amplifier at 39 kg and its supply at 57 kg, with 700 watts a channel into 4 ohms. Before committing, a buyer should confirm those figures for the version on offer and ask for the gain, any of which could settle the matter.
 
 The amplifier has a lineage, being an upgraded version of the original Bravo, which appeared around 2003, and lineage is where a sceptic is entitled to begin. One enthusiast has complained that the brand's name sounds odd coming after Cello, and suspects it of leaning on the older name's reputation. Why, he asks, should anyone choose it over an American house such as Boulder, Mark Levinson or Krell?
 

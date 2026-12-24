@@ -12,17 +12,17 @@ product: "Synergistic Research Galileo SX"
 dek: "A thick speaker cable with carbon cylinders, and a request for four days of patience."
 summary: "Start on your knees, behind the rack, among the dust and the forgotten adaptors. Is there enough bare floor back there for a thick, stiff cable carrying a carbon-fibre cylinder?"
 date: "2026-04-01"
-updated: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 10
-price: "$17,500 / 8 feet"
+price: "$17,500 / 8 ft pair, US"
 priceUsd: 17500
 type: "Speaker Cable"
 pros: ["Quieter than the older set for one owner", "Tone can be tuned with small fittings"]
 cons: ["Stiff, and hard to route", "Poor match for some bright loudspeakers"]
 pull: "The thing that adds richness has a way of taking off the brightness, and the right amount depends on what else is in the pot."
 sources: [{"label": "synergisticresearch.com: galileo sx ic", "url": "https://synergisticresearch.com/galileo-sx/galileo-sx-ic/"}, {"label": "synergisticresearch.com: galileo sx ethernet", "url": "http://www.synergisticresearch.com/cables/galileo-sx-digital/galileo-sx-ethernet/"}, {"label": "synergisticresearch.com: galileo sx ac", "url": "https://synergisticresearch.com/cables/galileo-sx-ac/"}, {"label": "The Absolute Sound: synergistic research srx speaker cables interconnects and power cords", "url": "https://www.theabsolutesound.com/articles/synergistic-research-srx-speaker-cables-interconnects-and-power-cords/?mibextid=Zxz2cZ"}, {"label": "SoundStage!: synergistic research galileo sx interconnects speaker cables and ift jumpers", "url": "https://www.soundstageultra.com/index.php/equipment-menu/876-synergistic-research-galileo-sx-interconnects-speaker-cables-and-ift-jumpers"}, {"label": "SoundStage!", "url": "https://soundstageultra.com/index.php?amp;amp;amp;start=90&hsLang=en&start=360"}, {"label": "Audiogon: synergistic research galileo sx interconnect cables 2 meter xlr interconnects", "url": "https://www.audiogon.com/listings/lisbifdb-synergistic-research-galileo-sx-interconnect-cables-2-meter-xlr-interconnects"}, {"label": "Audiogon: your experience with synergistic research foundation sx speaker cables", "url": "https://forum.audiogon.com/discussions/your-experience-with-synergistic-research-foundation-sx-speaker-cables?sort_order=asc"}, {"label": "What's Best Forum: new flagship synergistic research galileo powercell sx conditioner", "url": "https://www.whatsbestforum.com/threads/new-flagship-synergistic-research-galileo-powercell-sx-conditioner.28331/"}, {"label": "Audiogon: synergistic research galileo sx power cord customer trade in 12 months interes", "url": "https://www.audiogon.com/listings/lisbjf28-synergistic-research-galileo-sx-power-cord-customer-trade-in-12-months-interes-ac-cables"}, {"label": "TMR Audio: synergistic research galileo sx phono interconnects 2m cable pair", "url": "https://tmraudio.com/products/synergistic-research-galileo-sx-phono-interconnects-2m-cable-pair"}, {"label": "kronosav.com: synergistic research galileo sx active ground block mkii", "url": "https://www.kronosav.com/products/synergistic-research-galileo-sx-active-ground-block-mkii"}]
-image: {"src": "../../assets/photos/fade-synergistic-research-galileo-sx-1.webp", "alt": "The long loop: black braided runs, carbon-style sleeves and red-tipped spades against a black ground, a fair picture of how much cable there is to find a home for.", "fit": "cover", "tone": "graphite", "credit": "Synergistic Research"}
-thumb: {"src": "../../assets/photos/fade-synergistic-research-galileo-sx-1.webp", "alt": "The long loop: black braided runs, carbon-style sleeves and red-tipped spades against a black ground, a fair picture of how much cable there is to find a home for.", "fit": "cover", "tone": "graphite"}
+image: {"src": "../../assets/photos/fade-synergistic-research-galileo-sx.webp", "alt": "The long loop: black braided runs, carbon-style sleeves and red-tipped spades against a black ground, a fair picture of how much cable there is to find a home for.", "fit": "cover", "tone": "graphite", "credit": "Synergistic Research"}
+thumb: {"src": "../../assets/photos/fade-synergistic-research-galileo-sx.webp", "alt": "The long loop: black braided runs, carbon-style sleeves and red-tipped spades against a black ground, a fair picture of how much cable there is to find a home for.", "fit": "cover", "tone": "graphite"}
 pen: "Portrait"
 ---
 
@@ -50,7 +50,7 @@ The arrangement is passive. Around the conductors are shields which, in the comp
 
 The next stage invites a raised eyebrow, kindly meant. Every cable is subjected to what Synergistic calls quantum tunneling, at a million volts, with a new sweeping frequency pattern. A second treatment follows, called UEF Blue, which was developed for the company's SR Blue fuses. A million volts is a splendid number, but it describes what was done to the cable, and a buyer is paying for what the cable does afterwards. Enjoy the phrase, keep your own counsel about the physics, and judge the result against something you already know well.
 
-![Seen on white, the dark sparkle of the braid and the glossy black sleeve section stand out, ending in gold-tone and red-and-black terminations.](../../assets/photos/fade-synergistic-research-galileo-sx-2.webp)
+![Seen on white, the dark sparkle of the braid and the glossy black sleeve section stand out, ending in gold-tone and red-and-black terminations.](../../assets/photos/cut-synergistic-research-galileo-sx-loop.webp)
 
 *Seen on white, the dark sparkle of the braid and the glossy black sleeve section stand out, ending in gold-tone and red-and-black terminations. Photo: positive-feedback.com.*
 
@@ -70,7 +70,7 @@ Denney, meanwhile, holds that virtually no system will sound its best with all g
 
 There is still a sensible way to look. Getting a good result has meant a methodical session, working through the system one component at a time. The settling period helps, because by the end of it you have already lived with the third option and have a baseline. Set aside an evening or two. Change one thing, play the same few pieces, write down what you heard before you forget it, and only then change the next. Pick recordings you have known for years. Include one with a solo cello, to show whether the added warmth is filling out the body of the instrument or merely thickening it, and one that is a little hard and bright, because that will tell you quickest when you have gone too far the other way.
 
-![Carbon-fibre weave housings, gold-coloured banana plugs and grey GALILEO SX labels: the hardware an owner gets to know well during an evening of adjustments.](../../assets/photos/fade-synergistic-research-galileo-sx-3.webp)
+![Carbon-fibre weave housings, gold-coloured banana plugs and grey GALILEO SX labels: the hardware an owner gets to know well during an evening of adjustments.](../../assets/photos/cut-synergistic-research-galileo-sx-cell.webp)
 
 *Carbon-fibre weave housings, gold-coloured banana plugs and grey GALILEO SX labels: the hardware an owner gets to know well during an evening of adjustments. Photo: positive-feedback.com.*
 
