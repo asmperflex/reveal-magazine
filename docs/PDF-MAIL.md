@@ -9,7 +9,15 @@ Khi chưa có mật khẩu gửi thư, trang chạy như cũ: không cổng, kh�
 2. **Quyền D1.** Cloudflare > My Profile > API Tokens > token đang dùng > Edit > Add more: `Account`, `D1`, `Edit` > lưu. Mã token không đổi.
 3. Chạy lại workflow **Build & deploy**. Nó đăng nhập thử hộp thư, tự tạo cơ sở dữ liệu D1 `reveal-readers`, bảng và liên kết.
 
-Tùy chọn (GitHub Variables): `SMTP_USER` (mặc định `amsperflex@gmail.com`), `SMTP_HOST` (`smtp.gmail.com`), `SMTP_PORT` (465, TLS ngay từ đầu; cổng 25 bị Cloudflare chặn), `MAIL_FROM`, `MAIL_REPLY_TO`, `MAIL_DAILY_CAP` (400), `MAIL_POSTAL` (địa chỉ bưu chính, cần cho thư quảng cáo gửi sang Mỹ).
+Tùy chọn (GitHub Variables): `SMTP_USER` (tài khoản Gmail dùng để đăng nhập gửi thư, mặc định ghi trong `deploy.yml`), `SMTP_HOST` (`smtp.gmail.com`), `SMTP_PORT` (465, TLS ngay từ đầu; cổng 25 bị Cloudflare chặn), `MAIL_FROM` và `MAIL_REPLY_TO` (đều mặc định `editor@revealacoustic.com`), `MAIL_DAILY_CAP` (400), `MAIL_POSTAL` (địa chỉ bưu chính, cần cho thư quảng cáo gửi sang Mỹ).
+
+## Địa chỉ của tạp chí: editor@revealacoustic.com
+Đây là địa chỉ duy nhất khách nhìn thấy (trang Privacy, trang Legal, người gửi và nơi nhận trả lời của thư PDF).
+
+- **Nhận:** Cloudflare > Email Routing chuyển mọi thư gửi tới editor@ về hộp thư Gmail của tạp chí. Đổi nơi nhận: Email Routing > Routing rules.
+- **Gửi:** thư đi qua chính Gmail đó. Gmail chỉ giữ tên người gửi editor@ khi địa chỉ này đã được thêm và xác minh tại Gmail > Settings > Accounts and Import > Send mail as (máy chủ `smtp.gmail.com`, cổng 465, SSL, đăng nhập bằng địa chỉ Gmail và một mật khẩu ứng dụng). Chưa xác minh thì thư vẫn đi, nhưng Gmail tự đổi người gửi về địa chỉ Gmail; thư trả lời vẫn về editor@.
+- **SPF** của tên miền phải có cả `include:_spf.mx.cloudflare.net` và `include:_spf.google.com`.
+- Muốn bỏ hẳn Gmail khi gửi: Cloudflare Email Sending (cần gói Workers Paid): `SMTP_HOST=smtp.mx.cloudflare.net`, `SMTP_USER=api_token`, `SMTP_PASSWORD` là API token có quyền Email Sending: Edit.
 
 Gmail cá nhân cho khoảng 500 người nhận một ngày và Google có thể chặn đăng nhập từ nơi lạ. Hợp với thư PDF gửi từng người; không dùng để gửi quảng cáo hàng loạt. Đổi sang máy chủ SMTP khác chỉ cần đổi các biến trên, và sửa tên bên gửi thư ở `src/pages/privacy.astro`.
 
