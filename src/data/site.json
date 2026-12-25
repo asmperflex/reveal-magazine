@@ -1,4 +1,6 @@
 {
+ "analytics": "",
+ "_analytics_note": "Google Analytics measurement id (G-XXXXXXXXXX). Empty = nothing is measured. How it behaves: src/scripts/measure.ts.",
  "_note": "Social accounts: fill in each url once the account exists. Empty url = shown as 'coming soon'.",
  "social": [
   {
