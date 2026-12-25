@@ -25,8 +25,8 @@
 3. Tích "Đăng ngay" là bot chạy ngay. Kết quả được bot ghi bình luận dưới PR.
 
 ## Bìa trang nhất
-- Bài ultra (loại review) có ảnh tách nền trong trường `cover` thì được lên bìa. Bài vừa đăng hôm nay hoặc hôm qua lên trước, những ngày khác các bìa thay phiên nhau, mỗi ngày một bài.
-- `.github/workflows/morning.yml` dựng lại `main` lúc 05:20 mỗi sáng, và bỏ qua nếu hôm đó trang đã được dựng. Lịch này chỉ chạy khi `main` là nhánh mặc định (mục 1 bên dưới).
+- Bài ultra (loại review) có ảnh tách nền trong trường `cover` thì được lên bìa. Bài vừa đăng lên bìa ngay hôm đó và hôm sau, những ngày khác các bìa thay phiên nhau, mỗi ngày một bài.
+- Trang tự đổi bìa lúc 0 giờ Việt Nam ngay trong trình duyệt người đọc (`src/pages/index.astro`), không cần dựng lại, không cần lịch GitHub.
 - Trước khi thêm `cover`: xem ảnh trên nền tối, viền phải sạch, máy không chìm vào nền, rộng từ 760 px hoặc cao từ 1000 px. Thử một ngày bất kỳ: `REVEAL_TODAY=2027-01-15 npx astro build`.
 
 ## Cài đặt một lần (chủ repo làm)

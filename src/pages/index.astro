@@ -2,22 +2,25 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
+import Cover from '../components/Cover.astro';
 import Stage from '../components/Stage.astro';
-import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, coverOf, fmtDay, tr, LANG } from '../lib';
+import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, byTurn, dayNumber, fmtDay, tr, LANG } from '../lib';
 import { LOCALE } from '../i18n';
 import site from '../data/site.json';
 // The cover and the large cards are reserved for ultra high-end components; The brief takes the newest pieces of any tier.
 const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra' && e.data.kind !== 'profile')).sort(byDate);
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
 const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
-// The cover changes every morning (.github/workflows/morning.yml rebuilds the site): a new ultra review first, else they take turns.
+// The cover changes every day at midnight, Vietnam time, without a new build: the page carries every cover, and the small
+// script beside it shows the one of the day. A piece takes the cover on the day it comes out and the day after;
+// on all other days the covers take turns.
 // Only cut-out photographs (transparent ground, frontmatter `cover`) go on the graphite cover,
 // so the product floats on the band with no box or frame around it.
-const coverPic = (e: (typeof all)[number]) => e.data.cover;
-const cover = coverOf(all.filter((e) => e.data.kind === 'review' && coverPic(e))) ?? all[0];
+const covers = all.filter((e) => e.data.kind === 'review' && e.data.cover);
+const fresh = covers.find((e) => dayNumber(TODAY) - dayNumber(e.data.date) <= 1);
 const vs = all.find((e) => e.data.kind === 'compare');
 const segs = all.filter((e) => e.data.kind === 'segment');
-const pool = all.filter((e) => e.id !== cover.id && e.id !== vs?.id && e.data.kind !== 'segment');
+const pool = all.filter((e) => e.id !== fresh?.id && e.id !== vs?.id && e.data.kind !== 'segment');
 // The theme of the month: a set of houses and their philosophies.
 const month = site.months.find((m) => m.m === TODAY.getUTCMonth() + 1)!;
 const bAll = await getCollection('brands');
@@ -27,8 +30,17 @@ const monthName = TODAY.toLocaleDateString(LOCALE, { month: 'long', timeZone: 'A
 const lead = pool.find((e) => e.data.category === 'loudspeakers') ?? pool[0];
 const rest = pool.filter((e) => e.id !== lead.id);
 const seconds = rest.slice(0, 2);
-const shown = new Set([cover, vs, lead, ...seconds].map((e) => e?.id));
+const shown = new Set([fresh, vs, lead, ...seconds].map((e) => e?.id));
 const brief = everything.filter((e) => !shown.has(e.id) && !['profile', 'segment'].includes(e.data.kind)).sort(byDate).slice(0, 6);
+// A piece already on the page below sits its turn out, and the piece half a round away stands in (never tomorrow's, which would
+// then stay two days). The turns keep their numbers, so a new build does not change the cover of the day.
+brief.forEach((e) => shown.add(e.id));
+const turns = [...covers].sort(byTurn).map((e) => (shown.has(e.id) ? null : e));
+const freshUntil = fresh ? dayNumber(fresh.data.date) + 1 : 0;
+const turnOf = (day: number) => { const n = turns.length; for (let i = 0; i <= n; i++) { const e = turns[(day + (i && (n >> 1) + i - 1)) % n]; if (e) return e; } };
+const cover = fresh ?? turnOf(dayNumber(TODAY)) ?? all[0];
+const others = turns.filter((e) => e && e.id !== cover.id) as typeof covers;
+const plan = { shown: cover.id, fresh: fresh?.id, until: freshUntil, turns: turns.map((e) => e?.id ?? 0) };
 const picks = all.filter((e) => e.data.kind === 'review').sort((a, b) => (b.data.score ?? 0) - (a.data.score ?? 0));
 // Where coverage of NEW components begins: name, where the band opens on the bar (%), reference price.
 const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['Amplification', 25, '$5,000'], ['Digital', 15, '$3,000'], ['Analogue', 15, '$3,000']];
@@ -36,22 +48,22 @@ const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['A
 <Base title="Reveal" masthead description="Reveal distils the world's finest audio reviews and the long experience of owners into one impartial, beautifully written verdict on high-end and ultra high-end hi-fi."
   jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Reveal', url: Astro.site?.href, potentialAction: { '@type': 'SearchAction', target: new URL('/search/', Astro.site).href + '?q={q}', 'query-input': 'required name=q' } }}>
 
-  <div class="coverband"><section class="wrap cover">
-    <div class="rise">
-      <span class="kick">{tr('Cover story')} · {tr('Ultra high-end')} · {CATS[cover.data.category].name}</span>
-      <h1>{cover.data.title.split(': ')[0]}{cover.data.title.includes(': ') && <em>{cover.data.title.split(': ').slice(1).join(': ')}</em>}</h1>
-      <p class="dek">{cover.data.dek}</p>
-      <div class="by"><b>{tr('The Reveal panel')}</b><span>·</span><span>{cover.data.readMinutes} {tr('min read')}</span>{cover.data.price && <><span>·</span><span>{tr('Ref. price')} {cover.data.price}</span></>}</div>
-      <div class="cta"><a class="btn" href={url(cover)}>{tr('Read the review')}</a>{vs && <a class="btn ghost" href={url(vs)}>{tr('Head to head')}</a>}</div>
-    </div>
-    <Stage img={coverPic(cover)} tone="graphite" seal={cover.data.award} eager credit sizes="(max-width: 860px) 100vw, 50vw" {...plate(cover.data)} />
-  </section>
-
-  </div>
+  <div class="coverband"><section class="wrap cover" id="cover"><Cover e={cover} vs={vs} /></section></div>
+  {others.map((e) => <template data-cover={e.id}><Cover e={e} vs={vs} /></template>)}
+  <script is:inline define:vars={{ plan }}>
+    // Runs before the page is painted, so the reader never sees one cover turn into another.
+    (() => {
+      const day = Math.floor((Date.now() + 7 * 36e5) / 864e5), n = plan.turns.length;
+      let id = plan.fresh && day <= plan.until ? plan.fresh : 0;
+      for (let i = 0; !id && i <= n; i++) id = plan.turns[(day + (i && (n >> 1) + i - 1)) % n]; // as turnOf above
+      const t = id && id !== plan.shown && document.querySelector(`template[data-cover="${id}"]`);
+      if (t) document.getElementById('cover').replaceChildren(t.content.cloneNode(true));
+    })();
+  </script>
   <div class="ticker"><div class="wrap scroll"><b>{tr('LATEST')}</b>{all.slice(0, 6).map((e) => <a href={url(e)}>{e.data.title}</a>)}</div></div>
   <section class="band" style="padding-top:clamp(36px,4vw,56px)">
     <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('Today’s edition')} · {fmtDay(TODAY)}</span><h2>{tr('The summit, this morning')}</h2><p>{tr('The rarest components lead the page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art. The brief brings the newest pieces of every class.')}</p></div><a class="more" href="/daily/">{tr('The daily archive')}</a></div>
+      <div class="sh"><div><span class="kick">{tr('Today’s edition')} · <time id="today">{fmtDay(TODAY)}</time></span><h2>{tr('The summit, this morning')}</h2><p>{tr('The rarest components lead the page: statement loudspeakers, amplifiers and sources from the houses at the very top of the art. The brief brings the newest pieces of every class.')}</p></div><a class="more" href="/daily/">{tr('The daily archive')}</a></div>
       <div class="front">
         <Card e={lead} class="lead" hero sizes="(max-width: 700px) 100vw, 45vw" />
         <div class="seconds">{seconds.map((e) => <Card e={e} />)}</div>
@@ -119,6 +131,7 @@ const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['A
   {/* The morning-email band returns when a mailing service is connected (see docs/editorial: email gate). */}
 </Base>
 <script>
+  document.getElementById('today')!.textContent = new Date().toLocaleDateString(document.documentElement.lang === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Ho_Chi_Minh' });
   const T = new Proxy((window as any).__T || {}, { get: (o, k: string) => o[k] ?? k });
   const rail = document.getElementById('rail')!;
   const step = (d: number) => rail.scrollBy({ left: d * (rail.clientWidth * 0.8), behavior: 'smooth' });
