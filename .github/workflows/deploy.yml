@@ -29,7 +29,9 @@ env:
   SMTP_USER: ${{ vars.SMTP_USER || 'amsperflex@gmail.com' }}
   SMTP_HOST: ${{ vars.SMTP_HOST }}
   SMTP_PORT: ${{ vars.SMTP_PORT }}
-  MAIL_FROM: ${{ vars.MAIL_FROM || 'editor@revealacoustic.com' }}
+  # Empty: letters leave from SMTP_USER. Set it to editor@revealacoustic.com only once Gmail lists that address, verified, under Send mail as:
+  # until then Gmail replaces it with the account's default Send-mail-as address, whatever that is.
+  MAIL_FROM: ${{ vars.MAIL_FROM }}
   MAIL_REPLY_TO: ${{ vars.MAIL_REPLY_TO || 'editor@revealacoustic.com' }}
   MAIL_POSTAL: ${{ vars.MAIL_POSTAL }}
   MAIL_DAILY_CAP: ${{ vars.MAIL_DAILY_CAP }}

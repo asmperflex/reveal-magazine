@@ -9,13 +9,13 @@ Khi chưa có mật khẩu gửi thư, trang chạy như cũ: không cổng, kh�
 2. **Quyền D1.** Cloudflare > My Profile > API Tokens > token đang dùng > Edit > Add more: `Account`, `D1`, `Edit` > lưu. Mã token không đổi.
 3. Chạy lại workflow **Build & deploy**. Nó đăng nhập thử hộp thư, tự tạo cơ sở dữ liệu D1 `reveal-readers`, bảng và liên kết.
 
-Tùy chọn (GitHub Variables): `SMTP_USER` (tài khoản Gmail dùng để đăng nhập gửi thư, mặc định ghi trong `deploy.yml`), `SMTP_HOST` (`smtp.gmail.com`), `SMTP_PORT` (465, TLS ngay từ đầu; cổng 25 bị Cloudflare chặn), `MAIL_FROM` và `MAIL_REPLY_TO` (đều mặc định `editor@revealacoustic.com`), `MAIL_DAILY_CAP` (400), `MAIL_POSTAL` (địa chỉ bưu chính, cần cho thư quảng cáo gửi sang Mỹ).
+Tùy chọn (GitHub Variables): `SMTP_USER` (tài khoản Gmail dùng để đăng nhập gửi thư, mặc định ghi trong `deploy.yml`), `SMTP_HOST` (`smtp.gmail.com`), `SMTP_PORT` (465, TLS ngay từ đầu; cổng 25 bị Cloudflare chặn), `MAIL_FROM` (người gửi, mặc định là `SMTP_USER`), `MAIL_REPLY_TO` (mặc định `editor@revealacoustic.com`), `MAIL_DAILY_CAP` (400), `MAIL_POSTAL` (địa chỉ bưu chính, cần cho thư quảng cáo gửi sang Mỹ).
 
 ## Địa chỉ của tạp chí: editor@revealacoustic.com
-Đây là địa chỉ duy nhất khách nhìn thấy (trang Privacy, trang Legal, người gửi và nơi nhận trả lời của thư PDF).
+Đây là địa chỉ duy nhất khách nhìn thấy (trang Privacy, trang Legal, nơi nhận trả lời của thư PDF; người gửi thì xem mục Gửi).
 
 - **Nhận:** Cloudflare > Email Routing chuyển mọi thư gửi tới editor@ về hộp thư Gmail của tạp chí. Đổi nơi nhận: Email Routing > Routing rules.
-- **Gửi:** thư đi qua chính Gmail đó. Gmail chỉ giữ tên người gửi editor@ khi địa chỉ này đã được thêm và xác minh tại Gmail > Settings > Accounts and Import > Send mail as (máy chủ `smtp.gmail.com`, cổng 465, SSL, đăng nhập bằng địa chỉ Gmail và một mật khẩu ứng dụng). Chưa xác minh thì thư vẫn đi, nhưng Gmail tự đổi người gửi về địa chỉ Gmail; thư trả lời vẫn về editor@.
+- **Gửi:** thư đi qua chính Gmail đó. Gmail chỉ giữ tên người gửi editor@ khi địa chỉ này đã được thêm và xác minh tại Gmail > Settings > Accounts and Import > Send mail as (máy chủ `smtp.gmail.com`, cổng 465, SSL, đăng nhập bằng địa chỉ Gmail và một mật khẩu ứng dụng). Xác minh xong mới đặt biến `MAIL_FROM` = `editor@revealacoustic.com` rồi chạy lại **Build & deploy**. Đặt sớm hơn thì Gmail tự đổi người gửi thành địa chỉ mặc định trong Send mail as, có thể là một địa chỉ không liên quan tới tạp chí. Trong lúc chờ, thư đi từ địa chỉ Gmail và thư trả lời vẫn về editor@.
 - **SPF** của tên miền phải có cả `include:_spf.mx.cloudflare.net` và `include:_spf.google.com`.
 - Muốn bỏ hẳn Gmail khi gửi: Cloudflare Email Sending (cần gói Workers Paid): `SMTP_HOST=smtp.mx.cloudflare.net`, `SMTP_USER=api_token`, `SMTP_PASSWORD` là API token có quyền Email Sending: Edit.
 
