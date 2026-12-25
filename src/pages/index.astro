@@ -3,19 +3,18 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
 import Stage from '../components/Stage.astro';
-import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, dayOfYear, fmtDay, tr, LANG } from '../lib';
+import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, coverOf, fmtDay, tr, LANG } from '../lib';
 import { LOCALE } from '../i18n';
 import site from '../data/site.json';
 // The cover and the large cards are reserved for ultra high-end components; The brief takes the newest pieces of any tier.
 const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra' && e.data.kind !== 'profile')).sort(byDate);
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
 const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
-// The cover changes every morning: the daily build picks one ultra review with a photograph.
+// The cover changes every morning (.github/workflows/morning.yml rebuilds the site): a new ultra review first, else they take turns.
 // Only cut-out photographs (transparent ground, frontmatter `cover`) go on the graphite cover,
 // so the product floats on the band with no box or frame around it.
 const coverPic = (e: (typeof all)[number]) => e.data.cover;
-const covers = all.filter((e) => e.data.kind === 'review' && coverPic(e)).sort((a, b) => a.id.localeCompare(b.id));
-const cover = covers[dayOfYear() % covers.length] ?? all[0];
+const cover = coverOf(all.filter((e) => e.data.kind === 'review' && coverPic(e))) ?? all[0];
 const vs = all.find((e) => e.data.kind === 'compare');
 const segs = all.filter((e) => e.data.kind === 'segment');
 const pool = all.filter((e) => e.id !== cover.id && e.id !== vs?.id && e.data.kind !== 'segment');

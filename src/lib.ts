@@ -37,6 +37,15 @@ export const tierFirst = (a: any, b: any) => (a.data.tier === b.data.tier ? +b.d
 // The build runs every morning; these pick what changes by day and by month.
 // REVEAL_TODAY (YYYY-MM-DD) lets QA build the site as of another day, e.g. to check every rotating cover.
 export const TODAY = process.env.REVEAL_TODAY ? new Date(process.env.REVEAL_TODAY) : new Date();
-export const dayOfYear = (d = TODAY) => Math.floor((+d - Date.UTC(d.getUTCFullYear(), 0, 0)) / 864e5);
+// The calendar day in Vietnam (UTC+7), as a running number: it turns at midnight there, whatever the hour of the build.
+export const dayNumber = (d: Date) => Math.floor((+d + 7 * 36e5) / 864e5);
+// Which cover today. A piece that came out today or yesterday takes it at once; otherwise all covers take turns, one a day.
+// Turns follow a scrambled but fixed order, so that two pieces of one maker (neighbours by name) do not follow each other.
+export function coverOf<T extends { id: string; data: { date: Date } }>(covers: T[], today = TODAY): T | undefined {
+  const now = dayNumber(today);
+  const fresh = covers.filter((e) => now - dayNumber(e.data.date) <= 1).sort((a, b) => byDate(a, b) || a.id.localeCompare(b.id))[0];
+  const mix = (s: string) => [...s].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
+  return fresh ?? [...covers].sort((a, b) => mix(a.id) - mix(b.id))[now % covers.length];
+}
 export const fmtDay = (d: Date) => d.toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Ho_Chi_Minh' });
 export const isComparison = (k: string) => k === 'compare' || k === 'segment';

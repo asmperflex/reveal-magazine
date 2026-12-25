@@ -1,0 +1,32 @@
+name: Morning rebuild (new cover, 05:20 VN)
+
+# The cover, the date line and the theme of the month are chosen when the site is built, so a day without a build keeps
+# yesterday's cover. This starts one build & deploy of main each morning, and none when main was already built today
+# (Vietnam time) or is being built now. GitHub runs schedules only from the workflow file on the repository's DEFAULT branch.
+
+on:
+  schedule:
+    - cron: '20 22 * * *'   # 05:20 Vietnam time; GitHub may start it some minutes late
+  workflow_dispatch:
+
+permissions:
+  actions: write # start deploy.yml
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Build main unless today already has a build
+        run: |
+          midnight=$(date -u -d "$(TZ=Asia/Ho_Chi_Minh date +%F)T00:00:00+07:00" +%Y-%m-%dT%H:%M:%SZ)
+          runs=$(gh api "repos/$GH_REPO/actions/workflows/deploy.yml/runs?branch=main&per_page=50")
+          # A run counts when it is still going, or when it began today and succeeded. A failed one does not.
+          have=$(jq --arg m "$midnight" '[.workflow_runs[] | select(.event != "pull_request")
+            | select(.status != "completed" or (.conclusion == "success" and .run_started_at >= $m))] | length' <<<"$runs")
+          if [ "$have" -gt 0 ]; then echo "main already has a build today: nothing to do" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          gh workflow run deploy.yml --ref main
+          echo "Morning build started" | tee -a "$GITHUB_STEP_SUMMARY"
