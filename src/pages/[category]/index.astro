@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import Stage from '../../components/Stage.astro';
+import { ogOf } from '../../lib-og';
 import { CATS, tierFirst, pic, tr, type Cat } from '../../lib';
 export function getStaticPaths() { return Object.keys(CATS).map((category) => ({ params: { category } })); }
 const cat = Astro.params.category as Cat;
@@ -12,7 +13,7 @@ const inCat = await getCollection('articles', (e) => e.data.category === cat);
 const list = [...inCat.filter((e) => e.data.kind !== 'profile').sort(tierFirst), ...inCat.filter((e) => e.data.kind === 'profile').sort(tierFirst)];
 const hp = list.map((e) => pic(e.data)).find(Boolean);
 ---
-<Base title={c.name} description={`${c.name}: ${c.dek}`} cat={cat}>
+<Base title={c.name} description={`${c.name}: ${c.dek}`} cat={cat} share={ogOf(list.find((e) => pic(e.data)))}>
   <section class="wrap">
     <div class="crumbs"><a href="/">{tr('Home')}</a> / {c.name}</div>
     <div class="lhead" style={hp ? undefined : 'grid-template-columns:minmax(0,1fr)'}>
