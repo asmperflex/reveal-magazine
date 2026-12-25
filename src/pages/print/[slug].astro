@@ -22,7 +22,7 @@ const line = d.products?.filter((p) => p.image) ?? [];
 const group = d.kind === 'compare' && line.length > 1;
 const fx = hero && /\/(cut|fade|melt)-/.exec(hero.src.src)?.[1];
 // What tools/pdf/make.mjs needs to list this piece in /pdf/index.json, which the mailing function reads.
-const meta = { slug: e.id, title: d.title, dek: d.dek, kind: KIND[d.kind], category: cat, minutes: d.readMinutes, path: url(e), site: Astro.site!.href.replace(/\/$/, '') };
+const meta = { slug: e.id, title: d.title, product: d.product, dek: d.dek, kind: KIND[d.kind], category: cat, minutes: d.readMinutes, path: url(e), site: Astro.site!.href.replace(/\/$/, '') };
 const long = d.title.length > 62;
 ---
 <!DOCTYPE html>

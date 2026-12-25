@@ -20,10 +20,13 @@ Tùy chọn (GitHub Variables): `SMTP_USER` (`resend`), `SMTP_HOST` (`smtp.resen
 
 Gói miễn phí của Resend cho 3.000 thư một tháng, 100 thư một ngày. Đổi sang máy chủ SMTP khác chỉ cần đổi các biến trên và khóa, rồi sửa tên bên gửi thư ở `src/pages/privacy.astro`.
 
+## Mẫu thư PDF: viết như thư tay
+Ngày 25/12/2026 gửi thử hai mẫu tới cùng một hộp Gmail: mẫu có băng tên, ảnh bìa, nút và câu mời "offers" vào tab Quảng cáo, mẫu vài dòng chữ vào mục Chính. Vì vậy thư PDF (`pdfLetter`) chỉ có chữ và ba link (PDF, nhận tin, hủy hoặc xóa), không ảnh, không nút, không nhắc ưu đãi, không có tiêu đề `List-Unsubscribe`. Thêm lại những thứ đó dễ đẩy thư về tab Quảng cáo. Thư tin tức và thư xác nhận vẫn phải có `List-Unsubscribe`.
+
 ## Lấy danh sách để gửi quảng cáo
 Cloudflare > D1 > `reveal-readers` > Console: `SELECT * FROM mailing_list;`
 
-Chỉ gửi quảng cáo cho danh sách này: người đã **tự đồng ý** (ô nhỏ ở cổng đọc, hoặc dòng "Yes, please" trong thư gửi PDF) và **bấm xác nhận từ hộp thư của mình**. Bảng `readers` chứa mọi email, nhưng email chưa đồng ý không được dùng cho quảng cáo (trang Privacy cam kết như vậy). Mỗi thư phải có link hủy: `https://<tên miền>/letters/#<mail_token>`.
+Chỉ gửi quảng cáo cho danh sách này: người đã **tự đồng ý** (ô nhỏ ở cổng đọc, hoặc dòng "Yes, please" trong thư gửi PDF, nội dung đầy đủ hiện ở trang xác nhận) và **bấm xác nhận từ hộp thư của mình**. Bảng `readers` chứa mọi email, nhưng email chưa đồng ý không được dùng cho quảng cáo (trang Privacy cam kết như vậy). Mỗi thư phải có link hủy: `https://<tên miền>/letters/#<mail_token>`.
 
 ## Mã nguồn
 | Việc | Tệp |
