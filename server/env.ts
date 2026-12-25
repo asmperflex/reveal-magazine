@@ -3,9 +3,9 @@ interface Statement { bind(...v: unknown[]): Statement; first<T = any>(): Promis
 export interface Env {
   DB?: { prepare(sql: string): Statement; batch(s: Statement[]): Promise<{ results: any[] }[]> };
   ASSETS: { fetch(r: Request | URL | string): Promise<Response> };
-  SMTP_USER?: string;     // the mailbox that sends, and its password (for Gmail an app password)
+  SMTP_USER?: string;     // signs in to send, with its password (for Resend: 'resend' and an API key)
   SMTP_PASSWORD?: string;
-  SMTP_HOST?: string;     // smtp.gmail.com unless set
+  SMTP_HOST?: string;     // smtp.resend.com unless set
   SMTP_PORT?: string;     // 465
   SMTP_PLAIN?: string;    // tests only: no TLS
   MAIL_FROM?: string;     // when the sending address differs from SMTP_USER
