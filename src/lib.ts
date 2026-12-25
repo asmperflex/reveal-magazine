@@ -34,9 +34,13 @@ export function plate(d: any): { top?: string; name: string } {
 export const pic = (d: any) => d.thumb ?? d.image;
 export const tierFirst = (a: any, b: any) => (a.data.tier === b.data.tier ? +b.data.date - +a.data.date : a.data.tier === 'ultra' ? -1 : 1);
 
-// The build runs every morning; these pick what changes by day and by month.
+// What changes by month is chosen at the build; the cover and the date line change by themselves in the reader's browser (index.astro).
 // REVEAL_TODAY (YYYY-MM-DD) lets QA build the site as of another day, e.g. to check every rotating cover.
 export const TODAY = process.env.REVEAL_TODAY ? new Date(process.env.REVEAL_TODAY) : new Date();
-export const dayOfYear = (d = TODAY) => Math.floor((+d - Date.UTC(d.getUTCFullYear(), 0, 0)) / 864e5);
+// The calendar day in Vietnam (UTC+7), as a running number: it turns at midnight there, whatever the hour of the build.
+export const dayNumber = (d: Date) => Math.floor((+d + 7 * 36e5) / 864e5);
+// The order in which covers take turns: scrambled but fixed, so that two pieces of one maker (neighbours by name) do not follow each other.
+const mix = (s: string) => [...s].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
+export const byTurn = (a: { id: string }, b: { id: string }) => mix(a.id) - mix(b.id);
 export const fmtDay = (d: Date) => d.toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Ho_Chi_Minh' });
 export const isComparison = (k: string) => k === 'compare' || k === 'segment';
