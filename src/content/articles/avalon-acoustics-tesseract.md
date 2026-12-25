@@ -67,9 +67,9 @@ A Korean industry report puts the lower limit of the Signature's bass at 16 Hz. 
 
 The same report puts the bass amplification at 3,200 watts per channel, against 2,500 watts in an earlier account of the Tesseract. Sensitivity is quoted at 93.5 dB for the Signature and 92.5 dB in the earlier citation. The Signature is also reported to replace MDF with Avalon's Silent Inert Composite. The change of material speaks to the second of the facets' three jobs: with this much bass energy at work inside, any panel that flexes becomes an extra, uninvited driver. A cabinet meant to go unheard has to begin by keeping still.
 
-![Two dark, faceted Avalon Tesseract loudspeakers, seen from the front and from behind, before an amber close-up of the drivers.](../../assets/photos/cut-avalon-acoustics-tesseract-5.webp)
+![A dark Avalon Tesseract loudspeaker seen whole from the front, flanked by large close views of its faceted cabinet and drivers.](../../assets/photos/cut-avalon-acoustics-tesseract-6.webp)
 
-*Front, back and close to: the drivers climb one face of the cabinet, while the terminals sit on a gilt-edged panel low at the rear. Composite of photographs from Avalon Acoustics, via Mono and Stereo, and whatgroupmag.com. Opening photograph: Avalon Acoustics, via Mono and Stereo.*
+*The whole speaker, with its facets and drivers in close view on either side. Photographs, here and at the opening: Avalon Acoustics, via Mono and Stereo.*
 
 The owner's own amplifier drives the rest. The minimum impedance is cited as 4.6 ohms, a manageable load, and with the deep bass handled by dedicated amplification the partnering unit is relieved of the most demanding work. On paper, the choice should be wide.
 
