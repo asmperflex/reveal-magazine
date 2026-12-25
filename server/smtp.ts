@@ -1,5 +1,5 @@
 // A small SMTP client on Cloudflare's TCP sockets: one letter, one connection, TLS from the first byte (port 465).
-// Works with any mailbox that offers SMTP; Gmail needs an app password (docs/PDF-MAIL.md).
+// Works with any service that offers SMTP; ours is Resend (docs/PDF-MAIL.md).
 // @ts-ignore: provided by the Workers runtime
 import { connect } from 'cloudflare:sockets';
 import type { Env } from './env';
@@ -27,7 +27,7 @@ export function compose(env: Env, l: Letter) {
 }
 
 export async function deliver(env: Env, l: Letter) {
-  const socket = connect({ hostname: env.SMTP_HOST || 'smtp.gmail.com', port: Number(env.SMTP_PORT || 465) }, { secureTransport: env.SMTP_PLAIN === '1' ? 'off' : 'on', allowHalfOpen: false });
+  const socket = connect({ hostname: env.SMTP_HOST || 'smtp.resend.com', port: Number(env.SMTP_PORT || 465) }, { secureTransport: env.SMTP_PLAIN === '1' ? 'off' : 'on', allowHalfOpen: false });
   const talk = async () => {
     const reader = socket.readable.getReader(), out = socket.writable.getWriter();
     let got = '';
@@ -44,7 +44,7 @@ export async function deliver(env: Env, l: Letter) {
     const say = async (line: string, code: string, at = line.split(' ')[0]) => { await out.write(enc.encode(`${line}\r\n`)); await expect(code, at); };
     await expect('220', 'greeting');
     await say(`EHLO ${sender(env).split('@')[1]}`, '250');
-    await say(`AUTH PLAIN ${b64(`\0${env.SMTP_USER}\0${env.SMTP_PASSWORD!.replace(/\s/g, '')}`)}`, '235', 'AUTH'); // Google shows the app password in groups of four
+    await say(`AUTH PLAIN ${b64(`\0${env.SMTP_USER}\0${env.SMTP_PASSWORD!.replace(/\s/g, '')}`)}`, '235', 'AUTH');
     await say(`MAIL FROM:<${sender(env)}>`, '250', 'MAIL FROM');
     await say(`RCPT TO:<${l.to}>`, '25', 'RCPT TO');
     await say('DATA', '354');
