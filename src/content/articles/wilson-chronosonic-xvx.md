@@ -29,6 +29,7 @@ cons: ["Impedance falls to 1.6 Ω at 326 Hz, in the lower midrange", "One owner�
 pull: "“It’s a very musically satisfying loudspeaker. I don’t tire of it.” A five-year XVX owner on What’s Best Forum"
 sources: [{"label": "What's Best Forum: Chronosonic XVX first impressions (owner of an XVX, formerly Alexx)", "url": "https://www.whatsbestforum.com/goto/post?id=694857"}, {"label": "What's Best Forum: thoughts on an XVX system, with a five-year owner's report", "url": "https://whatsbestforum.com/goto/post?id=1000587"}, {"label": "Stereophile: Chronosonic XVX review, Michael Fremer (2021)", "url": "https://stereophile.com/content/wilson-audio-specialties-chronosonic-xvx-loudspeaker"}, {"label": "Stereophile: Chronosonic XVX specifications", "url": "https://stereophile.com/content/wilson-audio-specialties-chronosonic-xvx-loudspeaker-specifications"}]
 image: {"src": "../../assets/photos/cut-wilson-xvx-front.webp", "alt": "Wilson Audio Chronosonic XVX loudspeaker in a gold finish against a dark background", "fit": "contain", "tone": "studio", "credit": "Wilson Audio"}
+cover: {"src": "../../assets/photos/cut-wilson-xvx-front.webp", "alt": "Wilson Audio Chronosonic XVX loudspeaker in a gold finish against a dark background", "fit": "contain", "tone": "graphite", "credit": "Wilson Audio"}
 thumb: {"src": "../../assets/photos/fade-wilson-xvx-gantry.jpg", "alt": "The sculpted gantry of the Chronosonic XVX, lit in blue", "fit": "cover", "tone": "graphite"}
 ---
 

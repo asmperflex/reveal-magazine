@@ -1,0 +1,15 @@
+---
+// The cover story on the front page's graphite band.
+import Stage from './Stage.astro';
+import { CATS, url, plate, tr } from '../lib';
+const { e, vs } = Astro.props;
+const [head, ...rest] = e.data.title.split(': ');
+---
+<div class="rise">
+  <span class="kick">{tr('Cover story')} · {tr('Ultra high-end')} · {CATS[e.data.category as keyof typeof CATS].name}</span>
+  <h1>{head}{rest.length > 0 && <em>{rest.join(': ')}</em>}</h1>
+  <p class="dek">{e.data.dek}</p>
+  <div class="by"><b>{tr('The Reveal panel')}</b><span>·</span><span>{e.data.readMinutes} {tr('min read')}</span>{e.data.price && <><span>·</span><span>{tr('Ref. price')} {e.data.price}</span></>}</div>
+  <div class="cta"><a class="btn" href={url(e)}>{tr('Read the review')}</a>{vs && <a class="btn ghost" href={url(vs)}>{tr('Head to head')}</a>}</div>
+</div>
+<Stage img={e.data.cover} tone="graphite" seal={e.data.award} eager credit sizes="(max-width: 860px) 100vw, 50vw" {...plate(e.data)} />

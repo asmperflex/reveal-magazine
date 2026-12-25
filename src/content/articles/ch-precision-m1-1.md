@@ -30,6 +30,7 @@ cons: ["Mono operation doubles a $54,000 outlay", "Android-only control app, by 
 rivals: "dartzeel-vs-ch-precision"
 sources: [{"label": "Stereophile: Jim Austin on the M1.1 (2024)", "url": "https://stereophile.com/content/ch-precision-m11-power-amplifier-jim-austin-march-2024"}, {"label": "Stereophile: darTZeel NHB-468 review, comparison with the M1.1 (Michael Fremer)", "url": "https://stereophile.com/content/dartzeel-nhb-468-monoblock-power-amplifier-page-2"}, {"label": "What’s Best Forum: CH Precision house sound, owners’ thread", "url": "https://www.whatsbestforum.com/goto/post?id=544535"}, {"label": "What’s Best Forum: CH M1 upgrade to M1.1, owner report", "url": "https://whatsbestforum.com/goto/post?id=549925"}, {"label": "What’s Best Forum: My CH Precision/Magico system", "url": "https://whatsbestforum.com/goto/post?id=761972"}, {"label": "What’s Best Forum: CH Precision L10 & M10, owners’ thread", "url": "https://whatsbestforum.com/goto/post?id=730769"}]
 image: {"src": "../../assets/photos/cut-ch-m11-front.webp", "alt": "CH Precision M1.1 power amplifier in silver, its display reading 0.000 W", "fit": "contain", "tone": "studio", "credit": "CH Precision"}
+cover: {"src": "../../assets/photos/cut-ch-m11-front.webp", "alt": "CH Precision M1.1 power amplifier in silver, its display reading 0.000 W", "fit": "contain", "tone": "graphite", "credit": "CH Precision"}
 thumb: {"src": "../../assets/photos/cut-ch-m11-mono-stack.webp", "alt": "Two CH Precision M1.1 amplifiers stacked for mono operation", "fit": "contain", "tone": "studio"}
 ---
 

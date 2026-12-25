@@ -24,6 +24,11 @@
 2. Mở PR > bấm `...` > *Edit* phần mô tả (hoặc chạm trực tiếp vào ô vuông trên GitHub web), tích ô, lưu.
 3. Tích "Đăng ngay" là bot chạy ngay. Kết quả được bot ghi bình luận dưới PR.
 
+## Bìa trang nhất
+- Bài ultra (loại review) có ảnh tách nền trong trường `cover` thì được lên bìa. Bài vừa đăng lên bìa ngay hôm đó và hôm sau, những ngày khác các bìa thay phiên nhau, mỗi ngày một bài.
+- Trang tự đổi bìa lúc 0 giờ Việt Nam ngay trong trình duyệt người đọc (`src/pages/index.astro`), không cần dựng lại, không cần lịch GitHub.
+- Trước khi thêm `cover`: xem ảnh trên nền tối, viền phải sạch, máy không chìm vào nền, rộng từ 760 px hoặc cao từ 1000 px. Thử một ngày bất kỳ: `REVEAL_TODAY=2027-01-15 npx astro build`.
+
 ## Cài đặt một lần (chủ repo làm)
 
 0. **Bật quy trình** (bước cuối, sau khi làm xong 1-4): thêm variable `REVEAL_DAILY_ENABLED` = `true` ở Settings > Secrets and variables > Actions > Variables.
