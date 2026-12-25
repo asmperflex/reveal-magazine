@@ -8,6 +8,7 @@ import { rhythms } from '../../lib-rhythm';
 import Gate from '../../components/Gate.astro';
 import PdfCopy from '../../components/PdfCopy.astro';
 import Share from '../../components/Share.astro';
+import { ogOf } from '../../lib-og';
 import { CATS, KIND, url, fmtDate, plate, tr } from '../../lib';
 export async function getStaticPaths() {
   const all = await getCollection('articles');
@@ -27,12 +28,13 @@ const r = (await rhythms()).get(e.id)!;
 const lay = r.layout;
 const first = lay === 'poster' || lay === 'gallery'; // the photograph comes before the headline
 const canonical = new URL(url(e), Astro.site).href;
+const share = ogOf(e);
 const iso = d.date.toISOString().slice(0, 10);
 const houses = d.houses ? (await Promise.all(d.houses.map((h) => getEntry('brands', h)))).filter(Boolean) : [];
 const tierLinks = Object.fromEntries((await getCollection('articles')).map((x) => [x.id, { href: url(x), title: x.data.title }]));
 const jsonld = {
   '@context': 'https://schema.org', '@type': d.kind === 'review' ? 'Review' : 'Article',
-  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical,
+  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical, image: new URL(share.path, Astro.site).href,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal editorial panel' },
   // The part behind the reading gate (components/Gate.astro), declared so that search engines index the full text.
   ...(process.env.REVEAL_MAIL === '1' ? { isAccessibleForFree: false, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
@@ -43,7 +45,7 @@ const short = d.products?.map((p) => p.short) ?? [];
 const [priceMain, ...priceRest] = (d.price ?? '').split(' / ');
 const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
 ---
-<Base title={d.seoTitle ?? d.title} description={d.summary} cat={d.category} type="article" jsonld={jsonld} progress={d.kind !== 'compare'} gate>
+<Base title={d.seoTitle ?? d.title} description={d.summary} cat={d.category} type="article" share={share} jsonld={jsonld} progress={d.kind !== 'compare'} gate>
 {d.kind === 'compare' ? (
   <div class={`duel end-${r.ending}`}>
   <section class="night" style="padding-bottom:clamp(48px,6vw,88px)">

@@ -5,12 +5,14 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE_NAME, TAGLINE, LANG } from '../lib';
 import { clientTable } from '../i18n';
+import { OG, OG_HOUSE } from '../lib-og';
 import site from '../data/site.json';
-interface Props { title: string; description: string; cat?: string; masthead?: boolean; type?: 'website' | 'article'; jsonld?: object; progress?: boolean; noindex?: boolean; gate?: boolean }
-const { title, description: rawDesc, cat, masthead = false, type = 'website', jsonld, progress, noindex, gate } = Astro.props;
+interface Props { title: string; description: string; cat?: string; masthead?: boolean; type?: 'website' | 'article'; jsonld?: object; progress?: boolean; noindex?: boolean; gate?: boolean; share?: { path: string; alt: string } }
+const { title, description: rawDesc, cat, masthead = false, type = 'website', jsonld, progress, noindex, gate, share = OG_HOUSE } = Astro.props;
 // Search snippets are cut near 160 characters: end on a whole word.
 const description = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/[\s,;:.\u2013\u2014-]+\S*$/, '') + '…' : rawDesc;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const shareUrl = new URL(share.path, Astro.site).href;
 const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · ${SITE_NAME}`;
 ---
 <!DOCTYPE html>
@@ -20,6 +22,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{full}</title>
 <meta name="description" content={description}>
+{!noindex && <meta name="robots" content="max-image-preview:large">}
 {noindex && <><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"></>}
 <link rel="canonical" href={canonical}>
 <meta name="theme-color" content="#f5f4f1">
@@ -28,6 +31,10 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <meta property="og:title" content={full}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
+<meta property="og:image" content={shareUrl}>
+<meta property="og:image:width" content={String(OG.width)}>
+<meta property="og:image:height" content={String(OG.height)}>
+<meta property="og:image:alt" content={share.alt}>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
