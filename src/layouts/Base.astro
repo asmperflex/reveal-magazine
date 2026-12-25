@@ -16,7 +16,7 @@ const shareUrl = new URL(share.path, Astro.site).href;
 const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · ${SITE_NAME}`;
 ---
 <!DOCTYPE html>
-<html lang={LANG}>
+<html lang={LANG} data-count={!noindex && site.analytics ? site.analytics : undefined}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -51,6 +51,11 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <Header cat={cat} masthead={masthead} />
 <main id="main"><slot /></main>
 <Footer />
+<script>
+  import { begin } from '../scripts/measure';
+  const wait = (window as any).requestIdleCallback ?? ((f: () => void) => setTimeout(f, 600));
+  if (document.readyState === 'complete') wait(begin); else addEventListener('load', () => wait(begin));
+</script>
 <script>
   const run = () => {
     document.querySelectorAll<HTMLElement>('i[data-w]').forEach((i) => (i.style.width = i.dataset.w + '%'));

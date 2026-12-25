@@ -1,6 +1,7 @@
 ---
 // What the PDF copy keeps about a reader. The periods stated here are enforced in functions/api/pdf.ts: change both together.
 import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
 const contact = process.env.REVEAL_CONTACT || 'editor@revealacoustic.com';
 ---
 <Base title="Privacy" description="What Reveal keeps when you leave an email address, why, for how long, and how to have it erased." noindex={process.env.REVEAL_MAIL !== '1'}>
@@ -14,11 +15,25 @@ const contact = process.env.REVEAL_CONTACT || 'editor@revealacoustic.com';
     <p><b>Which PDF copies were sent</b>, for about 30 days, so that the download links work and nobody can flood a mailbox. For the same reason we keep a scrambled form of your network address, cleared with the first letter we send after a day has passed.</p>
     <h2>On your device</h2>
     <p>Once you have given an address, two cookies remember you for up to 400 days: one says which reader you are, the other holds a masked form of the address, such as c•••@example.com. “Change”, beside “PDF copy” at the end of any piece, removes both.</p>
+    {site.analytics && <div id="counting" class="counting">
+      <h2>Counting visits</h2>
+      <p>We use Google Analytics to learn how many people come, from which country and which site, what they read and for how long. It keeps a random number in a cookie for up to 13 months, never your email address, and its advertising features are switched off. In Europe nothing is counted until you say yes.</p>
+      <p><span id="count-now" role="status"></span> <button type="button" id="count-set" hidden></button></p>
+    </div>}
     <h2>Who else handles it</h2>
-    <p>Cloudflare hosts this site and its records and passes on the mail you send us, Resend delivers our letters, and Google (Gmail) keeps the mail you send us. They act for us, and may process data in the United States and other countries. We do not sell your address or give it to partners: any offer comes from us.</p>
+    <p>Cloudflare hosts this site and its records and passes on the mail you send us, Resend delivers our letters, and Google (Gmail) keeps the mail you send us. {site.analytics && 'Google also processes the visit figures described above. '}They act for us, and may process data in the United States and other countries. We do not sell your address or give it to partners: any offer comes from us.</p>
     <h2>For how long</h2>
     <p>An address that has not been used for two years, and has not confirmed our news, is due for erasure.</p>
     <h2>Your choices</h2>
     <p>Every letter from Reveal carries a link to unsubscribe, or to erase your address completely and at once. Depending on where you live you may also ask for a copy of what we hold, have it corrected, or complain to your data protection authority. Write to <a href={`mailto:${contact}`}>{contact}</a>.</p>
   </div></section>
 </Base>
+<script>
+  import { choose, counting } from '../scripts/measure';
+  const now = document.getElementById('count-now'), set = document.getElementById('count-set') as HTMLButtonElement | null;
+  if (now && set) {
+    const show = () => { const on = counting(); now.textContent = on ? 'Your visits are counted on this device.' : 'Your visits are not counted on this device.'; set.textContent = on ? 'Stop counting' : 'Allow counting'; set.hidden = false; };
+    set.addEventListener('click', () => { choose(!counting()); document.querySelector('.countask')?.remove(); show(); });
+    show();
+  }
+</script>

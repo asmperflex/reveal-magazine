@@ -639,6 +639,10 @@ h1,h2{text-wrap:balance}
 .ahead .disc a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .rp{font-size:.78em;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin-right:4px}
 .legalpage{max-width:70ch}.legalpage h1{margin-bottom:24px}.legalpage h2{margin:34px 0 10px}.legalpage p,.legalpage li{line-height:1.7}
+/* Visit counting: a small card in the corner, only for readers whose law asks for a yes first (scripts/measure.ts) */
+.countask{position:fixed;left:20px;bottom:20px;z-index:40;max-width:330px;padding:16px 18px 10px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 12px 34px rgba(0,0,0,.18);font-size:14px;line-height:1.5}.countask p{margin:0}.countask a{color:inherit}
+.countask div{display:flex;gap:26px}.countask button,.counting button{min-height:44px;padding:0;border:0;background:none;color:var(--rose);font:700 15px var(--sans);cursor:pointer}.countask button:hover,.counting button:hover{color:var(--ink)}
+@media(max-width:600px){.countask{left:12px;right:12px;bottom:12px;max-width:none}}@media print{.countask{display:none}}
 .night .ahead .disc{color:rgba(236,231,222,.62)}
 
 /* ---- daily pieces: art direction per piece (rule no. 1: no two pieces look alike) ---- */
