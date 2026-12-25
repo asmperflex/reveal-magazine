@@ -1,0 +1,23 @@
+name: Trial letter (temporary)
+# Sends one trial letter to the owner's own mailbox. Touches neither the site nor the list; removed once sent.
+on:
+  push:
+    branches: [claude/project-thread-yaxyrm]
+    paths: [tools/mail/trial.py]
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python3 tools/mail/trial.py
+        env:
+          READER: '41faa87a2569'
+          CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
