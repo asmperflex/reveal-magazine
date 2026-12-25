@@ -39,7 +39,7 @@ const post = createServer((c) => {
     }
   });
 }).listen(8798);
-const env = { ...process.env, SMTP_USER: 'editors@example.com', SMTP_HOST: '127.0.0.1', SMTP_PORT: '8798', MAIL_FROM: '', MAIL_REPLY_TO: 'editors@example.com', MAIL_DAILY_CAP: '20', WRANGLER_SEND_METRICS: 'false' };
+const env = { ...process.env, SMTP_USER: 'post@example.net', SMTP_HOST: '127.0.0.1', SMTP_PORT: '8798', MAIL_FROM: 'editors@example.com', MAIL_REPLY_TO: 'editors@example.com', MAIL_DAILY_CAP: '20', WRANGLER_SEND_METRICS: 'false' };
 execFileSync('node', ['tools/mail/setup.mjs', '--local'], { env, stdio: 'inherit' });
 const wr = (a, o) => execFileSync('npx', ['--yes', 'wrangler@4', ...a], { env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...o });
 wr(['d1', 'execute', 'reveal-readers', '--local', '--persist-to', state, '--yes', '--file', 'server/schema.sql']);
@@ -102,7 +102,7 @@ try {
 
   step = 'the letter';
   const m = inbox[0];
-  assert.deepEqual([m.to, m.auth, m.from], [['clara@example.com'], '\0editors@example.com\0abcdefgh', 'Reveal Magazine <editors@example.com>']);
+  assert.deepEqual([m.to, m.auth, m.from], [['clara@example.com'], '\0post@example.net\0abcdefgh', 'Reveal Magazine <editors@example.com>']);
   for (const w of ['Dear reader,', 'With kind regards,', 'Reveal Magazine Team', 'Unsubscribe', 'Yes, please']) { assert.ok(m.html.includes(w), w); assert.ok(m.text.includes(w), w); }
   assert.ok(!/undefined|\[object/.test(m.html + m.text));
   const link = m.text.match(/^Open the PDF: (.*)$/m)[1], pdf = await fetch(link), file = Buffer.from(await pdf.clone().arrayBuffer());

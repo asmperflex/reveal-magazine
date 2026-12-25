@@ -25,14 +25,15 @@ env:
   CLOUDFLARE_ACCOUNT_ID: 0879d305680586a29bb9aee634e404d9
   PAGES_PROJECT: reveal-magazine
   # The reading gate and the PDF mail switch themselves on once the secret SMTP_PASSWORD exists (docs/PDF-MAIL.md).
+  # The magazine's one public address is editor@revealacoustic.com. SMTP_USER is only the Gmail account that signs in to send (docs/PDF-MAIL.md).
   SMTP_USER: ${{ vars.SMTP_USER || 'amsperflex@gmail.com' }}
   SMTP_HOST: ${{ vars.SMTP_HOST }}
   SMTP_PORT: ${{ vars.SMTP_PORT }}
-  MAIL_FROM: ${{ vars.MAIL_FROM }}
-  MAIL_REPLY_TO: ${{ vars.MAIL_REPLY_TO || vars.SMTP_USER || 'amsperflex@gmail.com' }}
+  MAIL_FROM: ${{ vars.MAIL_FROM || 'editor@revealacoustic.com' }}
+  MAIL_REPLY_TO: ${{ vars.MAIL_REPLY_TO || 'editor@revealacoustic.com' }}
   MAIL_POSTAL: ${{ vars.MAIL_POSTAL }}
   MAIL_DAILY_CAP: ${{ vars.MAIL_DAILY_CAP }}
-  REVEAL_CONTACT: ${{ vars.MAIL_REPLY_TO || vars.SMTP_USER || 'amsperflex@gmail.com' }}
+  REVEAL_CONTACT: ${{ vars.MAIL_REPLY_TO || 'editor@revealacoustic.com' }}
 
 jobs:
   build:
@@ -145,14 +146,14 @@ jobs:
           code=; for i in 1 2 3 4 5 6; do
             code=$(curl -s -o /dev/null -w '%{http_code}' https://vi.reveal-magazine.pages.dev/legal/); [ "$code" = 301 ] && break; sleep 10; done
           echo "https://vi.reveal-magazine.pages.dev/legal/ -> $code (expect 301 to English)" | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Real letter to our own mailbox (only when the commit message says [test letter])
+      - name: Real letter to our own address, out and back (only when the commit message says [test letter])
         if: env.MAIL_ON == 'true' && contains(github.event.head_commit.message, '[test letter]')
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          code=$(curl -s -o answer.json -w '%{http_code}' -X POST -H 'Origin: https://revealacoustic.com' -H 'Content-Type: application/json' -d "{\"slug\":\"dartzeel-nhb-468\",\"email\":\"$SMTP_USER\"}" https://revealacoustic.com/api/pdf)
+          code=$(curl -s -o answer.json -w '%{http_code}' -X POST -H 'Origin: https://revealacoustic.com' -H 'Content-Type: application/json' -d "{\"slug\":\"dartzeel-nhb-468\",\"email\":\"$MAIL_REPLY_TO\"}" https://revealacoustic.com/api/pdf)
           echo "::notice title=Test letter::$code $(head -c 300 answer.json)"
-          rows=$(npx --yes wrangler@4 d1 execute reveal-readers --remote --json --command "SELECT (SELECT COUNT(*) FROM readers WHERE email = '$SMTP_USER') AS saved, (SELECT COUNT(*) FROM sends WHERE slug = 'dartzeel-nhb-468') AS sent" | jq -c '.[0].results[0]')
+          rows=$(npx --yes wrangler@4 d1 execute reveal-readers --remote --json --command "SELECT (SELECT COUNT(*) FROM readers WHERE email = '$MAIL_REPLY_TO') AS saved, (SELECT COUNT(*) FROM sends WHERE slug = 'dartzeel-nhb-468') AS sent" | jq -c '.[0].results[0]')
           echo "::notice title=Address book::$rows"
           [ "$code" = 200 ] && [ "$(jq .saved <<<"$rows")" = 1 ]
       - name: Tag this release
