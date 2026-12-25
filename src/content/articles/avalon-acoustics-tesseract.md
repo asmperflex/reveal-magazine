@@ -21,7 +21,7 @@ cons: ["Fixed head and complex multi-driver array raise doubts about time cohere
 pull: "Three quarters of a tonne is a strange price to pay for absence."
 sources: [{"label": "Avalon Acoustics: Tesseract Signature product page", "url": "https://www.avalonacoustics.com/models/signature/tesseract/"}, {"label": "WhatsBestForum: Avalon Tesseract thread", "url": "https://www.whatsbestforum.com/threads/avalon-tesseract.8763/page-3"}, {"label": "Aktives-Hoeren: Avalon Tesseract discussion", "url": "https://www.aktives-hoeren.de/viewtopic.php?t=1212&start=510"}, {"label": "Hifisentralen: Avalon Tesseract price thread", "url": "https://www.hifisentralen.no/forumet/threads/nye-avalon-tessaract-til-usd-300k-estimert-pris.67293/#post-1528148"}, {"label": "Analog-Forum: Avalon Acoustics Osiris thread", "url": "https://www.analog-forum.de/wbboard/index.php?thread%2F148416-shakti-vorstellung-avalon-acoustics-osiris-lautsprecher-systems%2F=&postID=2010739"}, {"label": "What Group Mag: Avalon Tesseract feature", "url": "https://www.whatgroupmag.com/avalon-tesseract-a-four-dimensional-hypercube/"}, {"label": "Mono and Stereo: Avalon Acoustics Tesseract pictures", "url": "https://www.monoandstereo.com/avalon-acoustics-tesseract-speakers-high-res-pictures-and-info/"}, {"label": "HiFi Club Korea: Avalon Tesseract news", "url": "https://www.hificlub.co.kr/audio-news/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6ODt9&bmode=view&idx=163407679&t=board"}]
 pen: "The Long Read"
-image: {"src": "../../assets/photos/fade-avalon-acoustics-tesseract-3.webp", "alt": "A pair of tall, dark, faceted Avalon Tesseract loudspeakers standing in a marble-columned hall with a chequered floor.", "fit": "cover", "tone": "graphite", "credit": "Avalon Acoustics, via Mono and Stereo"}
+image: {"src": "../../assets/photos/fade-avalon-acoustics-tesseract-3.webp", "alt": "A pair of tall, dark, faceted Avalon Tesseract loudspeakers standing in a marble-columned hall with a chequered floor.", "fit": "cover", "tone": "graphite", "credit": "", "pos": "50% 66%"}
 thumb: {"src": "../../assets/photos/fade-avalon-acoustics-tesseract-3.webp", "alt": "A pair of tall, dark, faceted Avalon Tesseract loudspeakers standing in a marble-columned hall with a chequered floor.", "fit": "cover", "tone": "graphite"}
 ---
 
@@ -67,9 +67,9 @@ A Korean industry report puts the lower limit of the Signature's bass at 16 Hz. 
 
 The same report puts the bass amplification at 3,200 watts per channel, against 2,500 watts in an earlier account of the Tesseract. Sensitivity is quoted at 93.5 dB for the Signature and 92.5 dB in the earlier citation. The Signature is also reported to replace MDF with Avalon's Silent Inert Composite. The change of material speaks to the second of the facets' three jobs: with this much bass energy at work inside, any panel that flexes becomes an extra, uninvited driver. A cabinet meant to go unheard has to begin by keeping still.
 
-![Two dark, faceted Avalon Tesseract loudspeakers side by side, one seen from the front, the other from behind.](../../assets/photos/cut-avalon-acoustics-tesseract-4.webp)
+![Two dark, faceted Avalon Tesseract loudspeakers, seen from the front and from behind, before an amber close-up of the drivers.](../../assets/photos/cut-avalon-acoustics-tesseract-5.webp)
 
-*Front and back: the drivers climb one face of the cabinet, while the terminals sit on a gilt-edged panel low at the rear. Photo: Avalon Acoustics, via Mono and Stereo.*
+*Front, back and close to: the drivers climb one face of the cabinet, while the terminals sit on a gilt-edged panel low at the rear. Composite of photographs from Avalon Acoustics, via Mono and Stereo, and whatgroupmag.com. Opening photograph: Avalon Acoustics, via Mono and Stereo.*
 
 The owner's own amplifier drives the rest. The minimum impedance is cited as 4.6 ohms, a manageable load, and with the deep bass handled by dedicated amplification the partnering unit is relieved of the most demanding work. On paper, the choice should be wide.
 
