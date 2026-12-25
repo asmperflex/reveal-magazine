@@ -2,11 +2,12 @@
 // Reached from our letters only: /letters/?confirm#<token> to join, /letters/#<token> to leave or erase.
 // The token sits after # so that it never reaches a log; the change is made on a press, never on opening (mail scanners open links).
 import Base from '../layouts/Base.astro';
+import { OFFER } from '../../server/letter';
 ---
 <Base title="Your Reveal letters" description="Confirm, leave or erase: your choices about letters from Reveal." noindex>
   <section><div class="wrap rise legalpage mailpage" style="padding-block:64px;min-height:56vh">
     <span class="kick">Reveal</span>
-    <div id="join" hidden><h1>News from Reveal</h1><p>News and occasional offers from Reveal and its partners, sent to this mailbox. You can leave with one press, from any letter.</p><button class="btn" data-do="confirm">Confirm</button></div>
+    <div id="join" hidden><h1>News from Reveal</h1><p>{OFFER} You can leave with one press, from any letter.</p><button class="btn" data-do="confirm">Confirm</button></div>
     <div id="part" hidden><h1>Your Reveal letters</h1><p>Stop our news and offers and keep your address for PDF copies only, or erase the address from our records altogether.</p><button class="btn" data-do="leave">Unsubscribe</button><button class="btn ghost" data-do="erase">Erase my address</button></div>
     <div id="none"><h1>Your Reveal letters</h1><p>Please open this page from the link at the foot of any letter from Reveal, so that we know which address to look after.</p></div>
     <p role="status"></p>

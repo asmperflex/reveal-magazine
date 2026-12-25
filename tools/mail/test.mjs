@@ -81,7 +81,7 @@ try {
     const c = await browser.newContext(), q = await c.newPage(); await q.goto(`${BASE}/loudspeakers/magico-a5/`);
     await q.fill('#gate-email', 'ines@example.com'); await q.check('.gate [name=letters]'); await q.click('.gate .go'); await q.waitForFunction(() => !document.documentElement.classList.contains('gated'));
     for (let i = 0; i < 30 && !inbox.length; i++) await q.waitForTimeout(100);
-    const w = inbox.pop(); assert.equal(w.subject, 'Please confirm: news from Reveal'); assert.ok(!w.pdf); assert.ok(w.html.includes('Dear reader,') && w.html.includes('With kind regards,'));
+    const w = inbox.pop(); assert.equal(w.subject, 'Please confirm: news from Reveal'); assert.match(w.headers['List-Unsubscribe'], /^<https?:.*\/api\/letters\?t=[0-9a-f]{48}>$/); assert.ok(!w.pdf); assert.ok(w.html.includes('Dear reader,') && w.html.includes('With kind regards,'));
     if (shots) writeFileSync(join(shots, 'join.html'), w.html);
     assert.deepEqual(sql("SELECT letters, consent_page FROM readers WHERE email = 'ines@example.com'")[0], { letters: 'pending', consent_page: '/loudspeakers/magico-a5/' });
     step = 'the gate opens even when our own server fails'; await c.clearCookies(); await q.route('**/api/join', (r) => r.fulfill({ status: 503, body: '{"error":"x"}' }));
@@ -103,10 +103,11 @@ try {
   step = 'the letter';
   const m = inbox[0];
   assert.deepEqual([m.to, m.auth, m.from], [['clara@example.com'], '\0post@example.net\0abcdefgh', 'Reveal Magazine <editors@example.com>']);
-  for (const w of ['Dear reader,', 'With kind regards,', 'Reveal Magazine Team', 'Unsubscribe', 'Yes, please']) { assert.ok(m.html.includes(w), w); assert.ok(m.text.includes(w), w); }
+  for (const w of ['Dear reader,', 'With kind regards,', 'Reveal Magazine Team', 'unsubscribe or erase my address', 'Yes, please']) { assert.ok(m.html.includes(w), w); assert.ok(m.text.includes(w), w); }
   assert.ok(!/undefined|\[object/.test(m.html + m.text));
-  const link = m.text.match(/^Open the PDF: (.*)$/m)[1], pdf = await fetch(link), file = Buffer.from(await pdf.clone().arrayBuffer());
-  assert.ok(m.pdf.data.equals(file), 'the attachment is the PDF, byte for byte'); assert.match(m.pdf.headers['Content-Disposition'], /filename="Reveal - darTZeel NHB-468.*\.pdf"/); assert.match(m.subject, /^Your PDF copy: darTZeel/);
+  assert.ok(!m.headers['List-Unsubscribe'] && !/<(img|table|style)|offers/.test(m.html), 'the letter stays plain'); assert.equal(m.html.match(/<a /g).length, 3);
+  const link = m.text.match(/the same copy is here \((.*?)\)/)[1], pdf = await fetch(link), file = Buffer.from(await pdf.clone().arrayBuffer());
+  assert.ok(m.pdf.data.equals(file), 'the attachment is the PDF, byte for byte'); assert.match(m.pdf.headers['Content-Disposition'], /filename="Reveal - darTZeel NHB-468.*\.pdf"/); assert.match(m.subject, /^The darTZeel NHB-468 piece you asked for$/);
   assert.equal((await fetch(`${BASE}/pdf/${slug}.b64`, { redirect: 'manual' })).status, 302);
   assert.equal(pdf.status, 200); assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0, 5).toString(), '%PDF-');
   assert.equal((await fetch(link.replace(slug, 'magico-m9'), { redirect: 'manual' })).status, 302);
@@ -119,11 +120,11 @@ try {
 
   step = 'the list is joined only from the mailbox';
   assert.equal(sql('SELECT * FROM mailing_list').length, 0);
-  await page.goto(m.text.match(/^Yes, please: (.*)$/m)[1]); await page.click('[data-do=confirm]'); await page.waitForFunction(() => /Thank you/.test(document.querySelector('[role=status]').textContent));
-  const [row] = sql('SELECT * FROM mailing_list'); assert.equal(row.email, 'clara@example.com'); assert.match(sql("SELECT consent_text FROM readers WHERE email = 'clara@example.com'")[0].consent_text, /^Would you like news and occasional offers/);
+  await page.goto(m.text.match(/Yes, please \((.*?)\)/)[1]); await page.click('[data-do=confirm]'); await page.waitForFunction(() => /Thank you/.test(document.querySelector('[role=status]').textContent));
+  const [row] = sql('SELECT * FROM mailing_list'); assert.equal(row.email, 'clara@example.com'); assert.match(sql("SELECT consent_text FROM readers WHERE email = 'clara@example.com'")[0].consent_text, /^News and occasional offers/);
 
-  step = 'one-click unsubscribe from the mail client, and an old confirmation cannot undo it';
-  const leave = m.headers['List-Unsubscribe'].slice(1, -1), t = new URL(leave).searchParams.get('t');
+  step = 'one-click unsubscribe, and an old confirmation cannot undo it';
+  const t = m.text.match(/\/letters\/#([0-9a-f]{48})/)[1], leave = `${BASE}/api/letters?t=${t}`;
   assert.equal((await fetch(leave, { method: 'POST', body: 'List-Unsubscribe=One-Click', headers: { 'Content-Type': 'application/x-www-form-urlencoded' } })).status, 200);
   const act = (action) => fetch(`${BASE}/api/letters`, { method: 'POST', body: JSON.stringify({ t, action }) });
   assert.equal(sql('SELECT * FROM mailing_list').length, 0); assert.equal((await act('confirm')).status, 410);

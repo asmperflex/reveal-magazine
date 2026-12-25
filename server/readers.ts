@@ -58,7 +58,8 @@ export async function post(env: Env, id: string, reader: any, origin: string, ma
   try {
     const file = attachment && (await env.ASSETS.fetch(new URL(attachment.asset, origin)));
     if (file && (!file.ok || !file.body)) throw new Error(`no ${attachment!.asset}`);
-    await deliver(env, { id, to: reader.email, mail, headers: { 'List-Unsubscribe': `<${publicOrigin(origin)}/api/letters?t=${reader.mail_token}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
+    await deliver(env, { id, to: reader.email, mail, // One-click unsubscribe marks a mailing. A PDF copy is an answer to one reader and carries its link in the text instead.
+      headers: attachment ? {} : { 'List-Unsubscribe': `<${publicOrigin(origin)}/api/letters?t=${reader.mail_token}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
       attachment: file ? { filename: attachment!.filename, body: file.body! } : undefined });
     return true;
   } catch (e) {
