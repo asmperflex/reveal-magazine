@@ -61,13 +61,15 @@ try {
   const shot = async (n) => { if (!shots) return; const b = page.locator('.pdfcopy'); await b.scrollIntoViewIfNeeded(); await page.waitForTimeout(700); await page.screenshot({ path: join(shots, `${n}.png`) }); };
   const msg = page.locator('.pdfcopy .msg'), ask = page.locator('.ask-pdf'), go = page.locator('.pdfcopy .go');
 
-  step = 'the gate: closed to a new reader, open for ever once an address is given';
+  step = 'the gate: the piece is open, its sources closed to a new reader, open for ever once an address is given';
   const visitor = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2 }), v = await visitor.newPage();
-  const gated = () => v.evaluate(() => [document.documentElement.classList.contains('gated'), document.querySelector('.held').offsetHeight > 600, !!document.querySelector('.pdfcopy').offsetParent]);
+  const gated = () => v.evaluate(() => [document.documentElement.classList.contains('gated'), !document.querySelector('.held').inert, !!document.querySelector('.pdfcopy').offsetParent]);
   await v.goto(PIECE); assert.deepEqual(await gated(), [true, false, false]);
-  const ld = JSON.parse(await v.locator('script[type="application/ld+json"]').first().textContent()); assert.deepEqual([ld.isAccessibleForFree, ld.hasPart.cssSelector], [false, '.held']);
+  const ld = JSON.parse(await v.locator('script[type="application/ld+json"]').first().textContent()); assert.deepEqual([ld.isAccessibleForFree, ld.hasPart.cssSelector], [true, '.held']);
+  const free = () => v.evaluate(() => { const held = document.querySelector('.held'), text = [...document.querySelectorAll('.prose>p, .prose>h2, .duel>section h2')]; return [held.querySelectorAll('li').length > 0, held.querySelectorAll('h2, p').length, text.length > 5 && text.every((x) => x.offsetHeight > 0)]; });
+  assert.deepEqual(await free(), [true, 0, true]); // everything but the list of sources can be read
   await v.locator('.gate').scrollIntoViewIfNeeded(); if (shots) await v.screenshot({ path: join(shots, '0-gate.png') });
-  await v.click('.toc a[href="#sources"]'); await v.waitForTimeout(900); assert.ok(await v.locator('#gate-email').isVisible());
+  await v.click('.toc a[href="#sources"]'); await v.waitForTimeout(900); assert.ok(await v.locator('#sources').isVisible() && await v.locator('#gate-email').isVisible());
   await v.fill('#gate-email', 'nope'); await v.click('.gate .go'); assert.match(await v.locator('.gate .msg').textContent(), /check the email/);
   await v.fill('#gate-email', 'henri@example.com'); await v.keyboard.press('Enter'); await v.waitForFunction(() => !document.documentElement.classList.contains('gated'));
   assert.deepEqual(await gated(), [false, true, true]); assert.equal(inbox.length, 0); // nothing ticked, nothing sent
