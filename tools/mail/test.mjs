@@ -66,8 +66,8 @@ try {
   const gated = () => v.evaluate(() => [document.documentElement.classList.contains('gated'), !document.querySelector('.held').inert, !!document.querySelector('.pdfcopy').offsetParent]);
   await v.goto(PIECE); assert.deepEqual(await gated(), [true, false, false]);
   const ld = JSON.parse(await v.locator('script[type="application/ld+json"]').first().textContent()); assert.deepEqual([ld.isAccessibleForFree, ld.hasPart.cssSelector], [true, '.held']);
-  const free = () => v.evaluate(() => { const held = document.querySelector('.held'), text = [...document.querySelectorAll('.prose>p, .prose>h2, .duel>section h2')]; return [held.querySelectorAll('li').length > 0, held.querySelectorAll('h2, p').length, text.length > 5 && text.every((x) => x.offsetHeight > 0)]; });
-  assert.deepEqual(await free(), [true, 0, true]); // everything but the list of sources can be read
+  const free = () => v.evaluate(() => { const held = document.querySelector('.held'), text = [...document.querySelectorAll('.prose>p, .prose>h2, .duel>section h2')]; return [held.querySelectorAll('li').length > 0, [...held.querySelectorAll('h2, p')].map((x) => x.id).join(), text.length > 5 && text.every((x) => x.offsetHeight > 0)]; });
+  assert.deepEqual(await free(), [true, 'sources', true]); // everything but the sources can be read
   await v.locator('.gate').scrollIntoViewIfNeeded(); if (shots) await v.screenshot({ path: join(shots, '0-gate.png') });
   await v.click('.toc a[href="#sources"]'); await v.waitForTimeout(900); assert.ok(await v.locator('#sources').isVisible() && await v.locator('#gate-email').isVisible());
   await v.fill('#gate-email', 'nope'); await v.click('.gate .go'); assert.match(await v.locator('.gate .msg').textContent(), /check the email/);
