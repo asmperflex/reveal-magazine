@@ -33,6 +33,7 @@
     "vitus-audio"
    ],
    "dek": "Class A heat and Scandinavian restraint.",
+   "piece": "the-danish-quiet",
    "vi_title": "Dấu ấn Đan Mạch",
    "vi_dek": "Hơi ấm class A và sự tiết chế Bắc Âu."
   },
@@ -45,6 +46,7 @@
     "gobel"
    ],
    "dek": "Loudspeakers that need only a few watts, and loudspeakers that defy the box.",
+   "piece": "avantgarde-trio",
    "vi_title": "Loa kèn hồi sinh",
    "vi_dek": "Những cặp loa chỉ cần vài watt, và những cặp loa thách thức cái thùng."
   },
@@ -57,6 +59,7 @@
     "wadax"
    ],
    "dek": "Three houses that wrote their own converters.",
+   "piece": "ring-ladder-filter",
    "vi_title": "Âm thanh số không cần chip",
    "vi_dek": "Ba nhà tự viết bộ giải mã của riêng mình."
   },
@@ -69,6 +72,7 @@
     "wilson-audio"
    ],
    "dek": "Scale, current and the sound of a live orchestra.",
+   "piece": "american-power",
    "vi_title": "Sức mạnh Mỹ",
    "vi_dek": "Tầm vóc, dòng điện và âm thanh của một dàn nhạc sống."
   },
@@ -80,6 +84,7 @@
     "kronos-audio"
    ],
    "dek": "Air bearings, vacuum hold-down and counter-rotating platters.",
+   "piece": "analogue-across-the-tiers",
    "vi_title": "Đỉnh cao analog",
    "vi_dek": "Ổ trục khí, hút chân không và mâm quay ngược chiều."
   },
@@ -92,6 +97,7 @@
     "rockport"
    ],
    "dek": "Loudspeakers machined to vanish.",
+   "piece": "machined-to-vanish",
    "vi_title": "Kim loại và tĩnh lặng",
    "vi_dek": "Những cặp loa được gia công để biến mất."
   },
@@ -104,6 +110,7 @@
     "shunyata"
    ],
    "dek": "Wire and power, weighed honestly.",
+   "piece": "do-cables-matter-at-this-level",
    "vi_title": "Những thiết bị vô hình",
    "vi_dek": "Dây dẫn và nguồn điện, được cân nhắc trung thực."
   },
@@ -116,6 +123,7 @@
     "gobel"
    ],
    "dek": "Omnidirectional, horn and bending-wave: three German answers.",
+   "piece": "beyond-the-box",
    "vi_title": "Nước Đức trong âm thanh",
    "vi_dek": "Đa hướng, loa kèn và sóng uốn: ba câu trả lời của người Đức."
   },
@@ -141,6 +149,7 @@
     "goldmund"
    ],
    "dek": "Swiss houses that build for decades, not seasons.",
+   "piece": "the-swiss-school",
    "vi_title": "Làm để dùng cả đời",
    "vi_dek": "Những nhà Thụy Sĩ làm cho hàng chục năm, không phải từng mùa."
   },
@@ -154,6 +163,7 @@
     "gobel"
    ],
    "dek": "Names whispered on forums, seldom heard in shops.",
+   "piece": "stenheim-reference-statement",
    "vi_title": "Những nhà hiếm",
    "vi_dek": "Những cái tên được thì thầm trên diễn đàn, hiếm khi nghe trong cửa hàng."
   },
