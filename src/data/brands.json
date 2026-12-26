@@ -7713,5 +7713,15 @@
   "creed": "First in Reveal: the Gato Audio AMP-150.",
   "philosophy": "Reveal's first piece on this house looks at the Gato Audio AMP-150.",
   "hallmarks": []
+ },
+ {
+  "id": "denafrips",
+  "name": "Denafrips",
+  "origin": "China",
+  "dek": "Denafrips makes discrete R-2R digital-to-analogue converters and related hi-fi components.",
+  "tier": "high",
+  "creed": "First in Reveal: the Denafrips Terminator.",
+  "philosophy": "Reveal's first piece on this house looks at the Denafrips Terminator.",
+  "hallmarks": []
  }
 ]
