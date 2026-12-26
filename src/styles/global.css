@@ -855,13 +855,13 @@ aside dd{overflow-wrap:anywhere}
 .pdfcopy{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin:28px 0 0}.pdfcopy form{flex:0 1 360px}.pdfcopy form:not([hidden])~.msg{flex-basis:100%}
 .ask-pdf{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:700 15px var(--sans);cursor:pointer}.ask-pdf:hover{color:var(--rose)}
 .pdfcopy .swap{min-height:44px;padding:0;border:0;background:none;font-family:var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-/* The reading gate: the piece is open, its list of sources fades and is gone; one line stands where it ends. */
+/* The reading gate: the piece is open, its sources fade from their heading on and are gone; one line stands where it ends. */
 .gate{display:none}
 .gated .gate{display:block;margin:4px 0 64px}
 .gate .lead{margin:0 0 4px;font:italic 20px/1.35 var(--display);color:var(--ink)}
 .gate .line{max-width:440px}.gate .go{white-space:nowrap}
 @media(max-width:359px){.gate .line{flex-wrap:wrap}.gate input[type=email]{flex-basis:100%}.gate .go{padding-left:0}}
-.gated .held{position:relative;max-height:380px;overflow:hidden;user-select:none;-webkit-user-select:none;pointer-events:none;-webkit-mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000);mask:linear-gradient(#000,#000b 22%,#0006 52%,#0002 78%,#0000)}
+.gated .held{position:relative;max-height:440px;overflow:hidden;user-select:none;-webkit-user-select:none;pointer-events:none;-webkit-mask:linear-gradient(#000c,#0008 min(110px,45%),#0000);mask:linear-gradient(#000c,#0008 min(110px,45%),#0000)}
 .gated .held::after{content:"";position:absolute;inset:50% 0 0;backdrop-filter:blur(2.5px);-webkit-backdrop-filter:blur(2.5px);-webkit-mask:linear-gradient(#0000,#000 70%);mask:linear-gradient(#0000,#000 70%)}
 .gated .held~.pdfcopy{display:none}
 .duel .d-sources{order:2}.d-sources h2{font-size:clamp(24px,2.4vw,30px);margin:0 0 18px}

@@ -85,7 +85,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
   </section>
   <section class="band d-sources">
     <div class="wrap">
-      {d.sources.length > 0 && <><h2 id="sources">{tr('Sources')}</h2><Gate><ul class="src">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</li>)}</ul></Gate></>}
+      {d.sources.length > 0 && <><Gate><h2 id="sources">{tr('Sources')}</h2><ul class="src">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</li>)}</ul></Gate></>}
       <PdfCopy slug={e.id} title={d.title} />
     </div>
   </section>
@@ -134,7 +134,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
             </div>)}
           <Ending d={d} kind={r.ending} brand={brand} toc={toc} cat={c.name} />
           {d.ask && <p class="ask"><small>{tr('A question to take with you')}</small>{d.ask}</p>}
-          {d.sources.length > 0 && (<><h2 id="sources">{tr('Sources')}</h2><Gate><ul class="src">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</li>)}</ul></Gate></>)}
+          {d.sources.length > 0 && (<><Gate><h2 id="sources">{tr('Sources')}</h2><ul class="src">{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.label}</a> : s.label}</li>)}</ul></Gate></>)}
           <PdfCopy slug={e.id} title={d.title} />
           <div class="share-end"><Share href={canonical} title={d.title} /></div>
           {d.ai && <p class="sample">{tr('This piece was written by Reveal’s AI from the reviews published on this site, then read and approved by the editorial board before publication.')}</p>}

@@ -1,5 +1,5 @@
 ---
-// The reading gate. Every piece reads to its last line; only its list of sources fades, and an address opens the lists here and in every
+// The reading gate. Every piece reads to its last line; only its sources fade, heading included, and an address opens the lists here and in every
 // piece after it. The list stays in the page (search engines read it; without JavaScript nothing is hidden).
 //   <Gate>the sources</Gate>   a PDF copy placed after it waits until the gate is open, so one address is asked for at a time
 // Active only with REVEAL_MAIL=1. Layouts/Base puts the class "gated" on <html> before the first paint, unless the reader is known.
@@ -9,7 +9,7 @@ const on = process.env.REVEAL_MAIL === '1';
 {!on ? <slot /> : <>
   <div class="held"><slot /></div>
   <form class="gate mailform" novalidate>
-    <p class="lead">The full list of sources, and a PDF copy to keep.</p>
+    <p class="lead">We invite you to continue reading.</p>
     <MailFields id="gate-email" send="go" button="Complimentary Access" offers />
     <p class="msg" id="gate-email-msg" role="status"></p>
   </form>
