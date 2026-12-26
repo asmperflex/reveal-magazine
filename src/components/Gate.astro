@@ -9,7 +9,7 @@ const on = process.env.REVEAL_MAIL === '1';
 {!on ? <slot /> : <>
   <div class="held"><slot /></div>
   <form class="gate mailform" novalidate>
-    <p class="lead">The full list of sources, and a PDF copy to keep.</p>
+    <p class="lead">We invite you to continue reading.</p>
     <MailFields id="gate-email" send="go" button="Complimentary Access" offers />
     <p class="msg" id="gate-email-msg" role="status"></p>
   </form>
