@@ -1,6 +1,6 @@
-# Cổng đọc 1/3, nút PDF và danh sách email
+# Cổng ở phần nguồn, nút PDF và danh sách email
 
-Một cơ chế duy nhất: khách để lại email ở **cổng đọc** hoặc ở **nút PDF**, máy chủ ghi vào cùng một bảng, trình duyệt nhớ 400 ngày (tự gia hạn mỗi lần dùng). Sau đó mọi bài mở hết và nút PDF chỉ cần một lần bấm.
+Một cơ chế duy nhất: khách để lại email ở **cổng đọc** hoặc ở **nút PDF**, máy chủ ghi vào cùng một bảng, trình duyệt nhớ 400 ngày (tự gia hạn mỗi lần dùng). Sau đó phần nguồn của mọi bài mở hết và nút PDF chỉ cần một lần bấm.
 
 ## Bật lên (làm một lần)
 Khi chưa có mật khẩu gửi thư, trang chạy như cũ: không cổng, không nút. Không cần tên miền riêng: chạy được cả trên địa chỉ pages.dev. Thư và link trong thư luôn ghi tên miền chính https://revealacoustic.com (`HOME` trong `server/env.ts`); đổi tên miền thì sửa ở đó và ở `astro.config.mjs`.
@@ -37,8 +37,8 @@ Chỉ gửi quảng cáo cho danh sách này: người đã **tự đồng ý** 
 | Quy tắc lưu, giới hạn, mẫu thư | `server/readers.ts`, `server/letter.ts`, `server/smtp.ts`, `server/schema.sql` |
 | Chuẩn bị khi deploy, kiểm thử trọn vòng | `tools/mail/setup.mjs`, `tools/mail/test.mjs` |
 
-- Cổng cắt tại `<!-- cut -->`; bài không có dấu cắt thì cắt sau khoảng 1/3 số chữ.
-- Toàn văn vẫn nằm trong HTML và khai báo `isAccessibleForFree: false`, nên Google đọc đủ. Đây là cổng lịch sự, không phải khóa: người rành kỹ thuật vẫn xem được.
+- Từ 26/12/2026 bài viết đọc được trọn vẹn, chỉ danh sách nguồn (Sources) mờ dần: cổng cắt ở 1/3 bài làm độc giả bỏ đi vì chưa tin. Dấu `<!-- cut -->` trong bài chỉ còn là quy tắc viết, trang không dùng nữa.
+- Danh sách nguồn vẫn nằm trong HTML; bài khai báo `isAccessibleForFree: true`, riêng phần `.held` là `false`. Đây là cổng lịch sự, không phải khóa: người rành kỹ thuật vẫn xem được.
 - Máy chủ lỗi hoặc quá tải thì cổng tự mở, khách không bị kẹt.
 - PDF không mở được bằng cách đoán link; link trong thư sống 30 ngày.
 - Giới hạn một ngày: 10 lượt mỗi khách, 20 lượt và 10 email mới mỗi mạng.

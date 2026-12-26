@@ -1,4 +1,4 @@
-// POST /api/join { email, letters?, consent?, page, website? }   the reading gate: enters the reader and opens every piece on this browser.
+// POST /api/join { email, letters?, consent?, page, website? }   the reading gate: enters the reader and opens the sources of every piece on this browser.
 // A letter goes out only to those who ticked the box, to confirm it.
 import { json, publicOrigin, type Context } from '../../server/env';
 import { joinLetter } from '../../server/letter';
