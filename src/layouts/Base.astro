@@ -43,7 +43,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 <script is:inline set:html={`window.__T=${JSON.stringify(clientTable())}`} />
 <link rel="preload" href="/fonts/BodoniModa-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+{jsonld && [jsonld].flat().map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
 </head>
 <body>
 {progress && <div id="bar" aria-hidden="true"></div>}

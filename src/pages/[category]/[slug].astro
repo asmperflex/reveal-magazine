@@ -9,6 +9,7 @@ import Gate from '../../components/Gate.astro';
 import PdfCopy from '../../components/PdfCopy.astro';
 import Share from '../../components/Share.astro';
 import { ogOf } from '../../lib-og';
+import { productOf } from '../../lib-ld';
 import { CATS, KIND, url, fmtDate, plate, tr } from '../../lib';
 export async function getStaticPaths() {
   const all = await getCollection('articles');
@@ -32,14 +33,17 @@ const share = ogOf(e);
 const iso = d.date.toISOString().slice(0, 10);
 const houses = d.houses ? (await Promise.all(d.houses.map((h) => getEntry('brands', h)))).filter(Boolean) : [];
 const tierLinks = Object.fromEntries((await getCollection('articles')).map((x) => [x.id, { href: url(x), title: x.data.title }]));
-const jsonld = {
-  '@context': 'https://schema.org', '@type': d.kind === 'review' ? 'Review' : 'Article',
-  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical, image: new URL(share.path, Astro.site).href,
+const image = new URL(share.path, Astro.site).href;
+const product = d.kind === 'review' || d.kind === 'profile' ? productOf(d, { canonical, image, iso, brand: brand?.data.name, outlets: outlets.length }) : undefined;
+const article = {
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical, image,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal editorial panel' },
   // The piece is free to read; its list of sources is behind the reading gate (components/Gate.astro), and declared so.
   ...(process.env.REVEAL_MAIL === '1' && d.sources.length ? { isAccessibleForFree: true, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
-  ...((d.kind === 'review' || d.kind === 'profile') && d.product ? { itemReviewed: { '@type': 'Product', name: d.product } } : {}),
+  ...(product ? { about: { '@id': product['@id'] } } : {}),
 };
+const jsonld = product ? [article, product] : article;
 const toc = headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text.replace(/^The verdict$/, 'Verdict') }));
 const short = d.products?.map((p) => p.short) ?? [];
 const [priceMain, ...priceRest] = (d.price ?? '').split(' / ');
