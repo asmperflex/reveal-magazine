@@ -45,6 +45,10 @@ The Bartók Apex sits in two kinds of system. In the first, it is the whole fron
 
 In the second, it is a headphone source. Vance Hiner of The Audio Beat used it both ways, with Wilson Audio Sasha 2 loudspeakers and with HiFiMan headphones, and noted that his rack sat in front of the back wall. The optional headphone amplifier adds $2,000 to the $20,950 base price, according to his May 2023 report; owners of an earlier Bartók 2.0 could upgrade for $9,000, with special pricing for units bought after 15 August 2021.
 
+![The back of the Bartók Apex in silver: balanced and unbalanced outputs at the left, then the digital, clock and network sockets.](../../assets/photos/fade-dcs-bartok-apex-rear.webp)
+
+*The back of the Bartók Apex: balanced and unbalanced outputs at the left, then the digital, clock and network sockets. Photo: dCS, via Moon Audio.*
+
 The Audiogon thread that collects these reports asked a blunt question: does anything at a similar price beat it? Suggestions included the Mola Mola Tambaqui and Chord’s converters. One member judged the Apex a clear advance on its predecessor and would favour it over the Chord.
 
 ## The upgraders’ verdict
