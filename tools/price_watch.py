@@ -4,7 +4,7 @@
 A source with a `page` is a price list that gets replaced: the page always links to the newest file.
 When that file is a new one, both lists are read. The name that carried a component's price in the old list
 is looked for in the new one; the figure that stands beside it now is the new price.
-A name that is missing, doubled, or more than 40% off changes nothing: those are only reported.
+A name that is missing, doubled, or more than 15% off changes nothing: those are only reported.
 
   python3 tools/price_watch.py            report
   python3 tools/price_watch.py --write    report and update catalog.json
@@ -37,15 +37,17 @@ def words(s):
     return [w for w in re.findall(r'[a-z0-9]+', s) if w != 'new']
 
 def lines(doc):
-    """name -> the figures printed after it, in order. Every cell between two figures may be the name; `compare` decides which one is."""
+    """name -> the figures printed after it, in order, each with its distance in cells.
+    Every cell between two figures may be the name; `compare` decides which one is. The distance must stay the same:
+    when a price is missing from its line, the figure of the next column stands further away and is not taken for it."""
     out = defaultdict(list)
     for l in doc.splitlines():
         at = 0
         for m in MONEY.finditer(l):
             # A number inside a name or a description ("Planar 3", "168w", "10XA") is no price: without a sign, comma or decimals it must stand alone.
             if not re.search(r"[£€$,.'’]|CHF", m[0]) and not (re.search(r'\s{2}$', l[:m.start(1)]) and re.match(r'\s{2}|$', l[m.end():])): continue
-            for c in dict.fromkeys(' '.join(words(c)) for c in re.split(r'\s{2,}', l[at:m.start()])):
-                if c: out[c].append(int(re.sub(r'\D', '', m[1])))
+            cells = [c for c in (' '.join(words(c)) for c in re.split(r'\s{2,}', l[at:m.start()])) if c]
+            for n, c in enumerate(cells): out[c].append((int(re.sub(r'\D', '', m[1])), len(cells) - n))
             at = m.end()
     return out
 
@@ -56,16 +58,16 @@ def compare(items, old, new, until=None):
     for i in items:
         name = words(i.get('l') or i['n']); at = [' '.join(name)]; maker = words(i['b'])[:1]
         if at[0] not in a and 'l' not in i: # the name with a few more words, such as "Titan 606 floorstanding loudspeaker"
-            at = sorted((k for k, v in a.items() if i['p'] in v and name in (k.split()[:len(name)], k.split()[1:len(name) + 1] if k.split()[:1] == maker else None) and len(k.split()) <= len(name) + 7), key=lambda k: len(k.split()))
+            at = sorted((k for k, v in a.items() if i['p'] in [x for x, _ in v] and name in (k.split()[:len(name)], k.split()[1:len(name) + 1] if k.split()[:1] == maker else None) and len(k.split()) <= len(name) + 7), key=lambda k: len(k.split()))
             if len(at) > 1 and len(at[0].split()) == len(at[1].split()): at = []
         was = a.get(at[0], []) if at else []
-        if i['p'] not in was: res.append((i, None, 'not found in the old list')); continue
+        if i['p'] not in [x for x, _ in was]: res.append((i, None, 'not found in the old list')); continue
         now = b.get(at[0], [])
-        if len(set(was)) == 1 and len(set(now)) == 1: p = now[0]
+        if len(set(was)) == 1 and len(set(now)) == 1 and was[0][1] == now[0][1]: p = now[0][0]
         # one name with several figures (two finishes): the same place in the row of figures, if there are as many now
-        elif len(now) == len(was) and was.count(i['p']) == 1: p = now[was.index(i['p'])]
+        elif [d for _, d in now] == [d for _, d in was] and [x for x, _ in was].count(i['p']) == 1: p = now[[x for x, _ in was].index(i['p'])][0]
         else: res.append((i, None, 'not found in the new list')); continue
-        if abs(p - i['p']) > .4 * i['p']: res.append((i, None, f'{p} is too far off')); continue
+        if abs(p - i['p']) > .15 * i['p']: res.append((i, None, f'{p} is too far off')); continue
         res.append((i, p, ''))
     return res
 
@@ -98,12 +100,12 @@ def main():
             if why or p != i['p']: print(f"   {i['b']} {i['n']}: {i['p']} -> {p}" if p else f"   {i['b']} {i['n']}: {why}")
         for i, p, _ in moved: i['p'] = p
         if not ok: continue
-        # What was read moves to the new list, so that each price cites the list it stands in. The rest stays with the old one, no longer watched.
+        # What was read moves to the new list, so that each price cites the list it stands in. The rest stays with the old one and is reported on every run.
         y = re.findall(r'20\d\d', url.rsplit('/', 1)[-1])
         fresh = {**src, 'url': url, 'year': int(y[-1]) if y else date.today().year, 'checked': str(date.today())}
         if len(ok) == len(res): src.update(fresh)
         else:
-            name = f"{key.split('-')[0]}-{date.today():%Y%m%d}"; added[name] = fresh; src.pop('page'); src.pop('file', None)
+            name = f"{key.split('-')[0]}-{date.today():%Y%m%d}"; added[name] = fresh
             for i, _, _ in ok: i['s'] = name
     cat['sources'].update(added)
     if write:
