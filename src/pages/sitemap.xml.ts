@@ -19,7 +19,7 @@ export const GET: APIRoute = async ({ site }) => {
     ['/', newest],
     ...MAIN.map(([id]) => [`/${id}/`, newest] as [string, string | undefined]),
     ...arts.sort((a, b) => url(a).localeCompare(url(b))).map((e) => [url(e), day(wentUp(e.data))] as [string, string | undefined]),
-    ['/compare/', newest], ['/brands/', undefined],
+    ['/compare/', newest], ['/prices/', newest], ['/brands/', undefined],
     ...brands.sort((a, b) => a.id.localeCompare(b.id)).map((b) => [`/brands/${b.id}/`, undefined] as [string, string | undefined]),
     ['/daily/', newest], ...months.map((m) => [`/daily/${m}/`, undefined] as [string, string | undefined]),
     ['/search/', undefined], ['/legal/', undefined], ...(process.env.REVEAL_MAIL === '1' ? [['/privacy/', undefined] as [string, undefined]] : []), ['/sitemap/', undefined],

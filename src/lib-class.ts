@@ -3,7 +3,7 @@
 // First match wins. A type that matches nothing is not offered in the comparator.
 export const CLASSES = [
   { id: 'headphones', name: '', test: /^(?!.*amplifier).*(headphone|earphone|in-ear)/i, off: true },
-  { id: 'loudspeakers', name: 'Loudspeakers', one: 'loudspeaker', test: /^(?!.*(cable|filter|stand$|driver|drive unit|management|subwoofer))(.*(loudspeaker|speaker|standmount|floorstand|studio monitor|monitor loudspeaker|line-source).*)$/i },
+  { id: 'loudspeakers', name: 'Loudspeakers', one: 'loudspeaker', test: /^(?!.*(cable|filter|isolation|stand$|driver|drive unit|management|subwoofer))(.*(loudspeaker|speaker|standmount|floorstand|studio monitor|monitor loudspeaker|line-source).*)$/i },
   { id: 'integrated', name: 'Integrated amplifiers', one: 'integrated amplifier', test: /integrated.*(amplifier|$)|receiver/i },
   { id: 'phono', name: 'Phono stages', one: 'phono stage', test: /phono (pre|stage|amp)/i },
   { id: 'headamps', name: 'Headphone amplifiers', one: 'headphone amplifier', test: /headphone amplifier/i },
