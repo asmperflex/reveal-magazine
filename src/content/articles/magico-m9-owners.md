@@ -1,6 +1,6 @@
 ---
 title: "Can a Thousand-Pound Loudspeaker Stand Without Its Forty-Pound Box?"
-seoTitle: "Magico M9 review: owners' reports and price"
+seoTitle: "Magico M9 review: the crossover, the cabinet and the price"
 brand: "magico"
 kind: "review"
 layout: "essay"

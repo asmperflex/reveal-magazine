@@ -873,3 +873,11 @@ aside dd{overflow-wrap:anywhere}
 
 /* A table inside an article scrolls by itself on a phone instead of widening the page. */
 @media (max-width:700px){.prose table{display:block;overflow-x:auto}}
+/* The last line of doors under a piece: components by name */
+.nearby{border-top:1px solid var(--line);padding:clamp(30px,4vw,48px) 0 clamp(36px,5vw,60px)}
+.nearby ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,4vw,56px)}
+.nearby a{display:block;padding:14px 0;color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.nearby b{display:block;font:500 clamp(18px,1.6vw,21px)/1.25 var(--display)}.nearby a span{font-size:13px;color:var(--mute)}
+.nearby a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+@media(max-width:860px){.nearby ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.nearby ul{grid-template-columns:minmax(0,1fr)}.nearby a{padding:11px 0}}

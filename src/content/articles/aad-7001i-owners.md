@@ -1,6 +1,6 @@
 ---
 title: "A Small Box That Was Not Built Lightly"
-seoTitle: "AAD 7001i review: owners' reports and price"
+seoTitle: "AAD 7001i: the cabinet, the drivers and owners' reports"
 brand: "phil-jones"
 kind: "review"
 layout: "gallery"
