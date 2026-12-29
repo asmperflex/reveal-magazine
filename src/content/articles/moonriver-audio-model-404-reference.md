@@ -40,7 +40,7 @@ The remote is the first thing a new owner is likely to resent. A volume control 
 
 The missing headphone output is a simpler matter. Anyone who listens that way needs a separate amplifier, and somewhere to put it. Bluetooth is absent as well.
 
-The options need more thought. The phono board handles moving-magnet and moving-coil cartridges, uses Analog Devices op-amps, and has its MC loading set by hand. Digital buyers choose between a USB module and an SPDIF module, with an ESS Sabre 9000-series chip and PCM support up to 24-bit/192 kHz. At this price some reviewers expected such things in the box, and were disappointed. The counter-argument is that a buyer with a good external converter need not pay for a second one, and that an empty bay can take a board later.
+The options need more thought. The phono board handles moving-magnet and moving-coil cartridges, uses Analog Devices op-amps, and has its MC loading set by hand. Digital buyers choose between a USB module and an SPDIF module, each with an ESS Sabre 9000-series chip. The SPDIF board accepts PCM up to 24-bit/192 kHz, the USB board up to 24-bit/384 kHz and DSD128. At this price some reviewers expected such things in the box, and were disappointed. The counter-argument is that a buyer with a good external converter need not pay for a second one, and that an empty bay can take a board later.
 
 There is a cost in sockets, too. The amplifier has five line-level RCA inputs, but the modules occupy inputs 1 and 4. Fill both positions and three remain for everything else.
 
