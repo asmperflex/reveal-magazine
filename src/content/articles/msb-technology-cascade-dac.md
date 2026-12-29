@@ -37,15 +37,15 @@ First it has to be got indoors. It comes as three boxes of equal size. The Digit
 
 ## Before the first note
 
-The evening begins in Hong Kong with 祖兒, reviewer for 音響技術 (Audiotechnique), who ran the Cascade as both streamer and converter into Dan D'Agostino amplifiers and Dynaudio Evidence Platinum loudspeakers.
+The evening begins in Hong Kong with a reviewer for the Chinese-language magazine Audiotechnique, who ran the Cascade as both streamer and converter into Dan D'Agostino amplifiers and Dynaudio Evidence Platinum loudspeakers.
 
-The record is *Jazz at the Pawnshop*, the track "High Life", and for some seconds nobody plays a note. 祖兒 was in the Stockholm tavern already. Crockery clinked, the cash register went about its business, guests carried on their conversations, and each sound came up out of deep black with no grey haze around it. By the time the band struck up, the listener had as good as found a table.
+The record is *Jazz at the Pawnshop*, the track "High Life", and for some seconds nobody plays a note. The reviewer was in the Stockholm tavern already. Crockery clinked, the cash register went about its business, guests carried on their conversations, and each sound came up out of deep black with no grey haze around it. By the time the band struck up, the listener had as good as found a table.
 
-Then the tavern empties and one woman is singing. On "Birds", Dominique Fils-Aimé's voice stood out from the silence like a figure carved in relief, dense and warm, with a velvet nap to it. The small private noises between phrases had survived too. "The Cascade DAC's noise-floor control is astonishing," 祖兒 wrote, in Chinese; "the pure background reveals the singer's faint breathing dynamics and the moist detail of lips and teeth, flowing naturally with great transparency and nothing masked."
+Then the tavern empties and one woman is singing. On "Birds", Dominique Fils-Aimé's voice stood out from the silence like a figure carved in relief, dense and warm, with a velvet nap to it. The small private noises between phrases had survived too. "The Cascade DAC's noise-floor control is astonishing," the reviewer wrote, in Chinese; "the pure background reveals the singer's faint breathing dynamics and the moist detail of lips and teeth, flowing naturally with great transparency and nothing masked."
 
 Some of that hush may be owed to a strand of glass. The computing box speaks to the converting box in light, along optical fibre, which leaves electrical noise no wire to travel down.
 
-Back in the tavern, with the band now playing, 祖兒 noticed how sounds ended. A vibraphone was struck and its overtones hung in layers, fading slowly, never glassy. A saxophone climbed with all its metal gleaming, yet the edge of the note stayed round. This was a great deal of detail, and none of it seemed to be asking for applause.
+Back in the tavern, with the band now playing, the Hong Kong reviewer noticed how sounds ended. A vibraphone was struck and its overtones hung in layers, fading slowly, never glassy. A saxophone climbed with all its metal gleaming, yet the edge of the note stayed round. This was a great deal of detail, and none of it seemed to be asking for applause.
 
 ## The same records, played again
 
@@ -71,7 +71,7 @@ Our Select II owner was finding much the same. Music flowed more naturally, and 
 
 ## The organ enlarges the room
 
-It is now late enough to annoy the neighbours, so here is Saint-Saëns: the finale of the Third Symphony, with Michael Stern conducting the Kansas City Symphony. The organ comes in, and back in Hong Kong 祖兒 felt the air begin to move. As the pedals went down, the room itself seemed to swell, as if the bass had put its shoulder to the walls. Inside all that weight each long note still had a pitch one could name, a beginning and an end. The orchestra piled on above it and the players stayed where they were.
+It is now late enough to annoy the neighbours, so here is Saint-Saëns: the finale of the Third Symphony, with Michael Stern conducting the Kansas City Symphony. The organ comes in, and back in Hong Kong the reviewer felt the air begin to move. As the pedals went down, the room itself seemed to swell, as if the bass had put its shoulder to the walls. Inside all that weight each long note still had a pitch one could name, a beginning and an end. The orchestra piled on above it and the players stayed where they were.
 
 After that, somebody ought to put the notebook away. One What's Best Forum member, a little over a week in, was looking forward to listening almost every night. Another, who feeds the Cascade from an Antipodes server, posted this:
 
