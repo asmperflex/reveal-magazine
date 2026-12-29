@@ -1,0 +1,149 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tr } from '../../lib';
+import { CLASSES } from '../../lib-class';
+import { priced, BANDS } from '../../lib-prices';
+import { said } from '../../lib-finder';
+// The finder: a kind, a price range, then as many criteria as the reader likes, joined by AND or OR.
+// What an article does not state is never guessed: such components are counted apart and shown only on request.
+const list = await priced();
+const kinds = [...CLASSES, { id: 'other', name: 'Everything else' }].map((c) => ({ id: c.id, name: c.name, n: list.filter((r) => r.k === c.id).length })).filter((c) => c.n);
+const groups = [...BANDS, { name: 'Quoted in other currencies only' }].map(({ name }, i) => ({ name, i, rows: list.filter((r) => r.band === i) })).filter((g) => g.rows.length);
+const tally = new Map<string, number>(); for (const r of list) if (r.facts.from) tally.set(String(r.facts.from), (tally.get(String(r.facts.from)) ?? 0) + 1);
+const countries = [...tally].filter(([, n]) => n > 2).sort((a, b) => b[1] - a[1]).map(([c]) => c);
+const steps = [1000, 2500, 5000, 10000, 20000, 50000, 100000, 250000].map((n) => [n, `$${n.toLocaleString('en-US')}`] as const);
+const enc = (f: Record<string, unknown>) => Object.entries(f).map(([k, v]) => `${k}:${v}`).join('|');
+const tries = [
+  ['Floorstanding, 3-way, from $20,000', 'kind=loudspeakers&from=20000&c=form:Floorstanding,and,ways:3'],
+  ['DACs that take DSD256 and up', 'kind=dacs&c=dsd:256'],
+  ['Valve amplifiers, or anything in Class A', 'kind=integrated&c=tech:Valve,or,cls:Class A'],
+];
+---
+<Base title={tr('Component finder and reference prices')} description={`Find high-end audio by reference price and by what matters to you: ${list.length} components, filtered by type, crossover, sensitivity, power, DSD and more.`} cat="prices">
+  <section class="wrap">
+    <div class="crumbs"><a href="/">{tr('Home')}</a> / {tr('Finder')}</div>
+    <div class="lhead" style="grid-template-columns:minmax(0,1fr);padding-bottom:20px">
+      <div class="rise"><span class="kick">{tr('The finder')}</span><h1>{tr('Find it by what matters')}</h1><p class="dek" style="max-width:48ch;text-wrap:balance;margin:16px 0 0">{list.length} components with their reference prices. Set a price range, then add as many criteria as you like.</p></div>
+    </div>
+  </section>
+  <section class="band" style="padding-top:8px">
+    <div class="wrap">
+      <form id="pg" hidden data-countries={JSON.stringify(countries)}>
+        <div class="pgbar">
+          <label><span>{tr('Kind')}</span><select name="kind"><option value="">{tr('Every kind')}</option>{kinds.map((k) => <option value={k.id}>{k.name} ({k.n})</option>)}</select></label>
+          <label><span>{tr('Ref. price from')}</span><select name="from"><option value="">{tr('Any')}</option>{steps.map(([v, t]) => <option value={v}>{t}</option>)}</select></label>
+          <label><span>{tr('Ref. price up to')}</span><select name="to"><option value="">{tr('Any')}</option>{steps.map(([v, t]) => <option value={v}>{t}</option>)}</select></label>
+          <label><span>{tr('Maker or model')}</span><input type="search" name="q" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
+        </div>
+        <div class="pgc" id="pgc"></div>
+        <div class="pgadd"><button type="button" id="pgadd" aria-expanded="false" aria-controls="pgmenu">{tr('Add a criterion')}</button><button type="button" id="pgclear" hidden>{tr('Clear all')}</button></div>
+        <div class="pgmenu" id="pgmenu" hidden></div>
+        <p class="pgtry" id="pgtry"><span>{tr('For example')}</span>{tries.map(([t, q]) => <a href={`/prices/?${encodeURI(q)}`}>{t}</a>)}</p>
+      </form>
+      <div class="pgsum"><p class="pgn" id="pgn" role="status">{list.length} components</p><button type="button" id="pgmaybe" aria-pressed="false" hidden></button></div>
+      {groups.map((g) => (
+        <section class="pgg">
+          <h2>{g.name}</h2>
+          <div class="pgh" aria-hidden="true"><span>{tr('Component')}</span><span>{tr('Ref. price')}</span></div>
+          <ul>{g.rows.map((r) => <li data-k={r.k} data-usd={r.usd} data-f={enc(r.facts)}><a href={r.u}><span class={`stage ph ${r.f}`}>{r.i && <img src={r.i} alt="" loading="lazy" decoding="async" />}</span><span class="pgw"><b>{r.b && <span>{r.b} </span>}{r.n}</b><small>{[r.kn, ...said(r.facts)].join(' · ')}</small></span></a><p><span class="pgl">{tr('Ref. price')} </span>{r.pr}</p></li>)}</ul>
+        </section>
+      ))}
+      <div id="pgx" class="pgg" hidden><h2>{tr('Nothing fits all of that')}</h2><p>{tr('Remove a criterion, change an AND to OR, or widen the price.')}</p></div>
+      <p class="cite">Prices are for reference only, taken from makers, dealers and published reviews. Many are from the year the component was new or reviewed, so today’s price may differ. They vary by market, tax and finish. The range uses an approximate US dollar figure. Technical details are those stated in our articles, for reference only: consult the manufacturer’s official documentation.</p>
+    </div>
+  </section>
+</Base>
+<script>
+  import { CRITERIA, criterion, type Criterion } from '../../lib-finder';
+  type Pick = { c: Criterion; v: string[]; j: 'and' | 'or' };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const f = $<HTMLFormElement>('pg'), box = $('pgc'), menu = $('pgmenu'), add = $<HTMLButtonElement>('pgadd'), clear = $('pgclear'), more = $<HTMLButtonElement>('pgmaybe'), note = $('pgn');
+  const field = (n: string) => f.elements.namedItem(n) as HTMLSelectElement;
+  const q = f.elements.namedItem('q') as HTMLInputElement, kind = field('kind'), from = field('from'), to = field('to');
+  criterion('from')!.opts = (JSON.parse(f.dataset.countries!) as string[]).map((c) => [c, c]);
+  const el = <K extends keyof HTMLElementTagNameMap>(t: K, cls = '', text = '') => { const e = document.createElement(t); e.className = cls; e.textContent = text; if (t === 'button') (e as HTMLButtonElement).type = 'button'; return e; };
+  const groups = [...document.querySelectorAll<HTMLElement>('section.pgg')].map((g) => ({ g, rows: [...g.querySelectorAll('li')].map((li) => ({
+    li, k: li.dataset.k!, usd: li.dataset.usd ? +li.dataset.usd : undefined, t: li.querySelector('a')!.textContent!.toLowerCase(), f: Object.fromEntries((li.dataset.f ?? '').split('|').map((x) => x.split(/:(.*)/s).slice(0, 2))) as Record<string, string | undefined>,
+  })) }));
+  type Row = (typeof groups)[number]['rows'][number];
+  let picks: Pick[] = [];
+  // true, false, or undefined when the article does not say
+  const meets = (r: Row, p: Pick) => { const v = r.f[p.c.id]; return v === undefined ? undefined : p.c.how === 'min' ? +v >= +p.v[0] : p.v.includes(v); };
+  // AND binds first: criteria joined by AND stand together, each OR starts another set.
+  const sets = (l: Pick[]) => l.reduce<Pick[][]>((a, p, i) => (i && p.j === 'and' ? a[a.length - 1].push(p) : a.push([p]), a), []);
+  const both = (l: (boolean | undefined)[]) => (l.includes(false) ? false : l.includes(undefined) ? undefined : true);
+  const either = (l: (boolean | undefined)[]) => (l.includes(true) ? true : l.includes(undefined) ? undefined : l.length ? false : true);
+
+  const draw = () => {
+    const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean), lo = +from.value || 0, hi = +to.value || Infinity, live = picks.filter((p) => p.v.length), parts = sets(live);
+    let n = 0, maybe = 0; const wide = more.getAttribute('aria-pressed') === 'true';
+    for (const g of groups) {
+      let shown = 0;
+      for (const r of g.rows) {
+        const money = !lo && hi === Infinity ? true : r.usd === undefined ? undefined : r.usd >= lo && r.usd <= hi;
+        const ok = (kind.value && kind.value !== r.k) || !words.every((w) => r.t.includes(w)) ? false : both([money, either(parts.map((s) => both(s.map((p) => meets(r, p)))))]);
+        if (ok) n++; else if (ok === undefined) maybe++;
+        const see = ok || (ok === undefined && wide); r.li.hidden = !see; if (see) shown++;
+        const small = r.li.querySelector('small')!, had = small.querySelector('i'); had?.remove();
+        if (see && !ok) { const miss = [...new Set([...(money === undefined ? ['dollar price'] : []), ...live.filter((p) => meets(r, p) === undefined).map((p) => p.c.label.toLowerCase())])]; small.append(el('i', '', `Not stated: ${miss.join(', ')}`)); }
+      }
+      g.g.hidden = !shown;
+    }
+    note.textContent = `${n} ${n === 1 ? 'component fits' : 'components fit'}`;
+    if (!live.length && !kind.value && !lo && hi === Infinity && !words.length) note.textContent = `${n} components`;
+    more.hidden = !maybe; more.textContent = wide ? 'Hide those with details not stated' : `Show ${maybe} more with details not stated`;
+    $('pgx').hidden = n > 0 || (wide && maybe > 0); clear.hidden = !(picks.length || kind.value || from.value || to.value || q.value); $('pgtry').hidden = !clear.hidden;
+    const u = new URL(location.href), c = live.map((p, i) => `${i ? `${p.j},` : ''}${p.c.id}:${p.v.join('~')}`).join(',');
+    for (const [k, v] of [['kind', kind.value], ['from', from.value], ['to', to.value], ['q', q.value.trim()], ['c', c]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+    history.replaceState(null, '', u);
+  };
+  const open = (on: boolean) => { menu.hidden = !on; add.setAttribute('aria-expanded', String(on)); if (on) offer(); };
+  // What can be added: the criteria of the chosen kind; with no kind yet, the kinds first.
+  const offer = () => {
+    menu.replaceChildren();
+    const row = (title: string, l: HTMLElement[]) => { const d = el('div', 'pgchips'); d.setAttribute('role', 'group'); d.setAttribute('aria-label', title); d.append(...l); menu.append(el('b', '', title), d); };
+    const chip = (c: Criterion) => { const b = el('button', '', c.label); b.onclick = () => { picks.push({ c, v: [], j: 'and' }); open(false); build(); draw(); box.querySelector<HTMLElement>(`[data-p="${picks.length - 1}"] .pgchips button`)?.focus({ preventScroll: true }); }; return b; };
+    const own = CRITERIA.filter((c) => c.kinds?.includes(kind.value));
+    if (!kind.value) row('First, the kind of component', [...new Set(CRITERIA.flatMap((c) => c.kinds ?? []))].map((k) => { const b = el('button', '', [...kind.options].find((o) => o.value === k)!.text.replace(/ \(\d+\)$/, '')); b.onclick = () => { kind.value = k; draw(); offer(); menu.querySelector('button')?.focus(); }; return b; }));
+    row(kind.value ? 'Choose what to add' : 'Or for every kind', [...own, criterion('from')!].map(chip));
+  };
+  const build = () => {
+    box.replaceChildren();
+    let card: HTMLElement | undefined;
+    picks.forEach((p, i) => {
+      if (i) {
+        const j = el('div', `pgj ${p.j}`); j.setAttribute('role', 'group'); j.setAttribute('aria-label', 'How the two criteria combine');
+        for (const [v, t] of [['and', 'AND'], ['or', 'OR']] as const) { const b = el('button', '', t); b.setAttribute('aria-pressed', String(p.j === v)); b.onclick = () => { p.j = v; build(); draw(); box.querySelector<HTMLElement>(`[data-j="${i}"] [aria-pressed=true]`)?.focus({ preventScroll: true }); }; j.append(b); }
+        j.dataset.j = String(i); j.append(el('span', '', p.j === 'and' ? 'must fit both' : 'either will do'));
+        if (p.j === 'or') card = undefined;
+        (card ?? box).append(j);
+      }
+      if (!card) { card = el('div', 'pgset'); box.append(card); }
+      const w = el('div', 'pgcrit'), head = el('p'), x = el('button', 'pgdel', '×'), chips = el('div', 'pgchips');
+      w.dataset.p = String(i); x.setAttribute('aria-label', `Remove ${p.c.label}`); x.onclick = () => { picks.splice(i, 1); build(); draw(); add.focus({ preventScroll: true }); };
+      head.append(el('b', '', p.c.label), x); chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', p.c.label);
+      for (const [v, t] of p.c.opts) {
+        const b = el('button', '', t), val = String(v); b.setAttribute('aria-pressed', String(p.v.includes(val)));
+        b.onclick = () => { p.v = p.v.includes(val) ? p.v.filter((y) => y !== val) : p.c.how === 'min' ? [val] : [...p.v, val]; [...chips.children].forEach((e, k) => e.setAttribute('aria-pressed', String(p.v.includes(String(p.c.opts[k][0]))))); draw(); };
+        chips.append(b);
+      }
+      w.append(head, chips); card.append(w);
+    });
+    add.textContent = picks.length ? 'Add another criterion' : 'Add a criterion';
+  };
+  add.onclick = () => open(menu.hidden);
+  clear.onclick = () => { picks = []; f.reset(); more.setAttribute('aria-pressed', 'false'); open(false); build(); draw(); };
+  more.onclick = () => { more.setAttribute('aria-pressed', String(more.getAttribute('aria-pressed') !== 'true')); draw(); };
+  kind.addEventListener('change', () => { picks = picks.filter((p) => !p.c.kinds || p.c.kinds.includes(kind.value)); build(); if (!menu.hidden) offer(); });
+  const p = new URLSearchParams(location.search);
+  for (const s of [kind, from, to]) { s.value = p.get(s.name) ?? ''; if (s.selectedIndex < 0) s.value = ''; }
+  q.value = p.get('q') ?? ''; let j: Pick['j'] = 'and';
+  for (const part of (p.get('c') ?? '').split(',').filter(Boolean)) {
+    if (part === 'and' || part === 'or') { j = part; continue; }
+    const [id, v = ''] = part.split(/:(.*)/s), c = criterion(id); if (!c || (c.kinds && !c.kinds.includes(kind.value))) continue;
+    const vals = v.split('~').filter((x) => c.opts.some(([o]) => String(o) === x));
+    if (vals.length) picks.push({ c, v: vals, j }); j = 'and';
+  }
+  build(); f.hidden = false; f.addEventListener('input', draw); f.addEventListener('submit', (e) => { e.preventDefault(); q.blur(); });
+  draw();
+</script>
