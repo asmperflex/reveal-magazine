@@ -45,11 +45,14 @@ const tries = [
         <section class="pgg">
           <h2>{g.name}</h2>
           <div class="pgh" aria-hidden="true"><span>{tr('Component')}</span><span>{tr('Ref. price')}</span></div>
-          <ul>{g.rows.map((r) => <li data-k={r.k} data-usd={r.usd} data-f={enc(r.facts)}><a href={r.u}><span class={`stage ph ${r.f}`}>{r.i && <img src={r.i} alt="" loading="lazy" decoding="async" />}</span><span class="pgw"><b>{r.b && <span>{r.b} </span>}{r.n}</b><small>{[r.kn, ...said(r.facts)].join(' · ')}</small></span></a><p><span class="pgl">{tr('Ref. price')} </span>{r.pr}</p></li>)}</ul>
+          <ul>{g.rows.map((r) => {
+            const words = <><b>{r.b && <span>{r.b} </span>}{r.n}</b><small>{[r.kn, ...said(r.facts)].join(' · ')}</small></>;
+            return <li data-k={r.k} data-usd={r.usd} data-f={enc(r.facts)} class:list={[!r.u && 'pgo']}>{r.u ? <a href={r.u}><span class={`stage ph ${r.f}`}>{r.i && <img src={r.i} alt="" loading="lazy" decoding="async" />}</span><span class="pgw">{words}</span></a> : <div class="pgw">{words}</div>}<p><span class="pgl">{tr('Ref. price')} </span>{r.pr}{r.src && <a class="pgs" href={r.src.url} rel="nofollow noopener" target="_blank">{r.src.label}</a>}</p></li>;
+          })}</ul>
         </section>
       ))}
       <div id="pgx" class="pgg" hidden><h2>{tr('Nothing fits all of that')}</h2><p>{tr('Remove a criterion, change an AND to OR, or widen the price.')}</p></div>
-      <p class="cite">Prices are for reference only, taken from makers, dealers and published reviews. Many are from the year the component was new or reviewed, so today’s price may differ. They vary by market, tax and finish. The range uses an approximate US dollar figure. Technical details are those stated in our articles, for reference only: consult the manufacturer’s official documentation.</p>
+      <p class="cite">Prices are for reference only, taken from makers, dealers and published reviews. Many are from the year the component was new or reviewed, so today’s price may differ. They vary by market, tax and finish. The range uses an approximate US dollar figure. Components with a photo have an article here; for the others the price links to its source. Technical details are for reference only: consult the manufacturer’s official documentation.</p>
     </div>
   </section>
 </Base>
@@ -63,7 +66,7 @@ const tries = [
   criterion('from')!.opts = (JSON.parse(f.dataset.countries!) as string[]).map((c) => [c, c]);
   const el = <K extends keyof HTMLElementTagNameMap>(t: K, cls = '', text = '') => { const e = document.createElement(t); e.className = cls; e.textContent = text; if (t === 'button') (e as HTMLButtonElement).type = 'button'; return e; };
   const groups = [...document.querySelectorAll<HTMLElement>('section.pgg')].map((g) => ({ g, rows: [...g.querySelectorAll('li')].map((li) => ({
-    li, k: li.dataset.k!, usd: li.dataset.usd ? +li.dataset.usd : undefined, t: li.querySelector('a')!.textContent!.toLowerCase(), f: Object.fromEntries((li.dataset.f ?? '').split('|').map((x) => x.split(/:(.*)/s).slice(0, 2))) as Record<string, string | undefined>,
+    li, k: li.dataset.k!, usd: li.dataset.usd ? +li.dataset.usd : undefined, t: li.querySelector('.pgw')!.textContent!.toLowerCase(), f: Object.fromEntries((li.dataset.f ?? '').split('|').map((x) => x.split(/:(.*)/s).slice(0, 2))) as Record<string, string | undefined>,
   })) }));
   type Row = (typeof groups)[number]['rows'][number];
   let picks: Pick[] = [];
