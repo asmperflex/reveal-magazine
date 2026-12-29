@@ -2,9 +2,9 @@
 """Keep the catalogue's reference prices current (src/data/catalog.json). Plain text matching: no AI, no paid search.
 
 A source with a `page` is a price list that gets replaced: the page always links to the newest file.
-When that file is a new one, both lists are read. The line that carried a component's price in the old list
-is looked for in the new one, word for word; the figure that stands there now is the new price.
-A line that is missing, doubled, or more than 40% off changes nothing: those are only reported.
+When that file is a new one, both lists are read. The name that carried a component's price in the old list
+is looked for in the new one; the figure that stands beside it now is the new price.
+A name that is missing, doubled, or more than 40% off changes nothing: those are only reported.
 
   python3 tools/price_watch.py            report
   python3 tools/price_watch.py --write    report and update catalog.json
@@ -12,7 +12,7 @@ A line that is missing, doubled, or more than 40% off changes nothing: those are
   --data FILE    another catalog.json
 A list that cannot be reached is skipped.
 """
-import io, json, re, shutil, subprocess, sys, tempfile, unicodedata, urllib.request
+import io, json, re, sys, unicodedata, urllib.request
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
@@ -27,25 +27,25 @@ def get(url):
     return urllib.request.urlopen(r, timeout=20).read()
 
 def text(url):
-    pdf = get(url)
-    if shutil.which('pdftotext'):
-        with tempfile.TemporaryDirectory() as d:
-            f = Path(d, 'list.pdf'); f.write_bytes(pdf)
-            return subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(f), '-'], capture_output=True, timeout=60).stdout.decode('utf-8', 'replace')
+    # pypdf keeps a price on the line of its component; pdftotext shifted whole columns and gave wrong prices.
     from pypdf import PdfReader  # pip install pypdf
-    return '\n'.join(p.extract_text(extraction_mode='layout') for p in PdfReader(io.BytesIO(pdf)).pages)
+    return '\n'.join(p.extract_text(extraction_mode='layout') for p in PdfReader(io.BytesIO(get(url))).pages)
 
 def words(s):
     s = unicodedata.normalize('NFD', s.lower())
     return re.findall(r'[a-z0-9]+', ''.join(c for c in s if not unicodedata.combining(c)))
 
 def lines(doc):
-    """anchor (the line's words without the figure) -> the figures found with it"""
+    """name -> the figures printed after it, in order. A name is the first cell since the previous figure, so columns side by side stay apart."""
     out = defaultdict(list)
     for l in doc.splitlines():
+        at = 0
         for m in MONEY.finditer(l):
-            rest = ' '.join(words(l[:m.start()] + ' # ' + l[m.end():]))
-            if re.search('[a-z]', rest): out[rest].append(int(re.sub(r'\D', '', m[1])))
+            # a number inside a name ("Planar 3", "NAP 250", "Classic 100") is no price: a price stands apart or carries a sign, a comma or decimals
+            if not re.search(r"[£€$,.'’]|CHF", m[0]) and not re.search(r'\s{2}$', l[:m.start(1)]): continue
+            cells = [c for c in re.split(r'\s{2,}', l[at:m.start()]) if re.search('[A-Za-z]', c)]
+            at = m.end()
+            if cells: out[' '.join(w for w in words(cells[0]) if w != 'new')].append(int(re.sub(r'\D', '', m[1])))
     return out
 
 def compare(items, old, new):
@@ -53,16 +53,15 @@ def compare(items, old, new):
     a, b, res = lines(old), lines(new), []
     for i in items:
         need = set(words(i['n']))
-        at = [k for k, v in a.items() if v == [i['p']] and need & set(k.split())]
-        full = [k for k in at if need <= set(k.split())]
-        at = min([full], key=len) if full else at
-        # of several lines, the one with the fewest further words names the component itself
-        at = sorted(at, key=lambda k: len(k.split()))
+        at = sorted((k for k, v in a.items() if i['p'] in v and need <= set(k.split())), key=lambda k: len(k.split()))
+        # of several names, the one with the fewest further words is the component itself
         if not at or (len(at) > 1 and len(at[0].split()) == len(at[1].split())): res.append((i, None, 'not found in the old list')); continue
-        p = b.get(at[0], [])
-        if len(p) != 1: res.append((i, None, 'not found in the new list')); continue
-        if abs(p[0] - i['p']) > .4 * i['p']: res.append((i, None, f'{p[0]} is too far off')); continue
-        res.append((i, p[0], ''))
+        # one name with several figures (two finishes): the same place in the row of figures, if there are as many now
+        was, now = a[at[0]], b.get(at[0], [])
+        if len(now) != len(was) or was.count(i['p']) != 1: res.append((i, None, 'not found in the new list')); continue
+        p = now[was.index(i['p'])]
+        if abs(p - i['p']) > .4 * i['p']: res.append((i, None, f'{p} is too far off')); continue
+        res.append((i, p, ''))
     return res
 
 def newest(src):
