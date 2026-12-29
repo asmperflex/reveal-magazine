@@ -25,6 +25,7 @@ const full = title === SITE_NAME ? `${SITE_NAME} · ${TAGLINE}` : `${title} · $
 {!noindex && <meta name="robots" content={unlisted ? 'noindex, follow' : 'max-image-preview:large'}>}
 {noindex && <><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"></>}
 <link rel="canonical" href={canonical}>
+{masthead && <meta name="msvalidate.01" content={site.bing} />}
 <meta name="theme-color" content="#f5f4f1">
 <meta property="og:site_name" content={SITE_NAME}>
 <meta property="og:type" content={type}>
