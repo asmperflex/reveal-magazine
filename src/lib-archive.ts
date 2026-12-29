@@ -1,19 +1,20 @@
 import { getCollection } from 'astro:content';
-import { byDate, LANG } from './lib';
+import { LANG } from './lib';
+import { wentUp, isoDay, byTrueDay } from './lib-dates';
 import { LOCALE } from './i18n';
 import site from './data/site.json';
 // The archive, month by month: every published piece, grouped by month and then by morning.
 export type Entry = Awaited<ReturnType<typeof getCollection<'articles'>>>[number];
 export async function archive() {
   // Product profiles are the reference library, not daily reading.
-  const all = (await getCollection('articles', (e) => e.data.kind !== 'profile')).sort(byDate);
+  const all = (await getCollection('articles', (e) => e.data.kind !== 'profile')).sort(byTrueDay);
   const months = new Map<string, Entry[]>();
-  all.forEach((e) => { const k = e.data.date.toISOString().slice(0, 7); months.set(k, [...(months.get(k) ?? []), e]); });
+  all.forEach((e) => { const k = isoDay(wentUp(e.data)).slice(0, 7); months.set(k, [...(months.get(k) ?? []), e]); });
   return { all, months };
 }
 export const byDay = (list: Entry[]) => {
   const days = new Map<string, Entry[]>();
-  list.forEach((e) => { const k = e.data.date.toISOString().slice(0, 10); days.set(k, [...(days.get(k) ?? []), e]); });
+  list.forEach((e) => { const k = isoDay(wentUp(e.data)); days.set(k, [...(days.get(k) ?? []), e]); });
   return days;
 };
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);

@@ -12,6 +12,7 @@ product: "Gryphon Audio Designs Diablo 300"
 dek: "A 38.1kg dual-mono integrated rated at 300W into 8 ohms, with a 43-step relay attenuator and no negative feedback."
 summary: "Gryphon's 2015 flagship integrated pairs a true dual-mono, zero-feedback circuit with a 43-step relay volume control and 300W into 8 ohms. Owners' reports point to a long warm-up and, in one case, high idle draw; one owner rates it above the Luxman L-590AXII and Naim 282/250DR. Reported price €12,800, or €17,600 with the DAC module."
 date: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 9
 price: "€12,800 / EU, 2015; €17,600 with DAC module"
 priceUsd: 13900

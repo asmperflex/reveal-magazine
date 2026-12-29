@@ -12,6 +12,7 @@ product: "Avalon Acoustics Tesseract"
 dek: "A 2.21-metre, 375 kg flagship with four powered 15-inch subwoofers per side, built to disappear acoustically."
 summary: "Avalon's flagship floorstander pairs four powered 15-inch subwoofers per side with ceramic and diamond drivers in a faceted cabinet over seven feet tall. European lists put it at roughly €350,000–400,000, and forum critics question its fixed geometry, directivity and looks."
 date: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 10
 price: "€350,000 / pair, Europe, 2015–2021"
 priceUsd: 390000

@@ -1,4 +1,6 @@
 {
+ "bing": "CCD44522FC33A454BDE3BC2F658E7A5C",
+ "_bing_note": "Bing Webmaster Tools reads this on the home page to know the site is ours (magazine's Gmail). Keep it.",
  "analytics": "G-DZGCMK66GL",
  "_analytics_note": "Google Analytics measurement id (G-XXXXXXXXXX). Empty = nothing is measured. How it behaves: src/scripts/measure.ts.",
  "_note": "Social accounts: fill in each url once the account exists. Empty url = shown as 'coming soon'.",

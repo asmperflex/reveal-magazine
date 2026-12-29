@@ -12,6 +12,7 @@ product: "Luxman M-10X"
 dek: "A $19,995 flagship stereo power amplifier whose owners keep talking about the preamp in front of it."
 summary: "Luxman's 2021 flagship stereo power amplifier, rated 150W into 8Ω and 600W bridged, costs $19,995 in the US. Owners describe a refined, revealing sound, though one warns it can border on tiring with the wrong speaker, and the choice of preamp keeps coming up."
 date: "2026-12-23"
+updated: "2026-12-24"
 readMinutes: 10
 price: "$19,995 / US, 2021"
 priceUsd: 19995

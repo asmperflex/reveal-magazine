@@ -30,7 +30,7 @@ export function productOf(d: Piece, a: Around) {
     ...(reads ? {
       review: {
         '@type': 'Review', name: `${d.product} review`, url: a.canonical, datePublished: a.iso,
-        author: { '@type': 'Organization', name: 'Reveal editorial panel' },
+        author: { '@type': 'Organization', name: 'Reveal' },
         positiveNotes: notes(pros), negativeNotes: notes(cons),
       },
     } : {}),

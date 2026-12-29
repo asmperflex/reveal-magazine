@@ -87,7 +87,7 @@ Làm đúng các bước trong [`tools/import/PROMPT.md`](../tools/import/PROMPT
 
 - **Ngày**: bài thêm hàng loạt luôn xếp **sau** bài cũ nhất, ngẫu nhiên 2 đến 4 bài một ngày. Bài đã đăng không đổi ngày, không đổi khung.
 - **Khung trang**: bố cục và khối kết không lặp trong 30 bài liền nhau. `shelve.py` tự chia; không tự gõ `layout`, `ending`, `next`, `updated`.
-- **Không có dòng "Updated"**; người đọc chỉ thấy một ngày.
+- **Không có dòng "Updated"**; người đọc chỉ thấy một ngày, là **ngày bài lên trang thật** (`updated`, do `shelve.py` ghi). `date` chỉ để xếp thứ tự (Cheetah, 29/12/2026).
 - **Ảnh không bao giờ là khung chữ nhật trơn**: tên tệp phải bắt đầu bằng `cut-`, `fade-` hoặc `melt-`.
 - **Giữ ảnh gốc của Cheetah**. Ảnh là đời máy khác thì chú thích nói rõ.
 - Chỉ tiếng Anh, kiểu Anh. Không tên người dùng diễn đàn. Tiêu đề không cùng một khuôn. Giá và người nên mua có ngay ở phần mở.

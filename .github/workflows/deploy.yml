@@ -146,6 +146,9 @@ jobs:
           code=; for i in 1 2 3 4 5 6; do
             code=$(curl -s -o /dev/null -w '%{http_code}' https://vi.reveal-magazine.pages.dev/legal/); [ "$code" = 301 ] && break; sleep 10; done
           echo "https://vi.reveal-magazine.pages.dev/legal/ -> $code (expect 301 to English)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Tell Bing and other IndexNow engines about new pages
+        continue-on-error: true
+        run: python3 tools/indexnow.py
       - name: Real letter to our own address, out and back (only when the commit message says [test letter])
         if: env.MAIL_ON == 'true' && contains(github.event.head_commit.message, '[test letter]')
         env:
