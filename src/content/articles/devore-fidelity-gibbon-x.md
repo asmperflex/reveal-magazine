@@ -1,6 +1,6 @@
 ---
 title: "Easy to Place, They Said: Gibbon X"
-seoTitle: "DeVore Fidelity Gibbon X review: owners' reports and price"
+seoTitle: "DeVore Fidelity Gibbon X review: placement and its critics"
 brand: "devore-fidelity"
 kind: "review"
 layout: "classic"

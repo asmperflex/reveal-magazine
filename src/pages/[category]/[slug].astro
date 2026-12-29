@@ -9,7 +9,10 @@ import Gate from '../../components/Gate.astro';
 import PdfCopy from '../../components/PdfCopy.astro';
 import Share from '../../components/Share.astro';
 import { ogOf } from '../../lib-og';
-import { productOf } from '../../lib-ld';
+import { productOf, trail } from '../../lib-ld';
+import { snippetOf } from '../../lib-snippet';
+import { nearby } from '../../lib-nearby';
+import Nearby from '../../components/Nearby.astro';
 import { CATS, KIND, url, fmtDate, plate, tr } from '../../lib';
 export async function getStaticPaths() {
   const all = await getCollection('articles');
@@ -34,22 +37,26 @@ const iso = d.date.toISOString().slice(0, 10);
 const houses = d.houses ? (await Promise.all(d.houses.map((h) => getEntry('brands', h)))).filter(Boolean) : [];
 const tierLinks = Object.fromEntries((await getCollection('articles')).map((x) => [x.id, { href: url(x), title: x.data.title }]));
 const image = new URL(share.path, Astro.site).href;
-const product = d.kind === 'review' || d.kind === 'profile' ? productOf(d, { canonical, image, iso, brand: brand?.data.name, outlets: outlets.length }) : undefined;
+// What a search result says about the piece: always which component it is about.
+const snippet = snippetOf(d);
+const close = (await nearby()).get(e.id) ?? [];
+const product = d.kind === 'review' || d.kind === 'profile' ? productOf(d, { canonical, image, iso, brand: brand?.data.name, description: snippet, ending: r.ending }) : undefined;
 const article = {
   '@context': 'https://schema.org', '@type': 'Article',
-  headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical, image,
+  headline: d.seoTitle ?? d.title, description: snippet, datePublished: iso, ...(d.updated ? { dateModified: d.updated.toISOString().slice(0, 10) } : {}), mainEntityOfPage: canonical, image,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal editorial panel' },
   // The piece is free to read; its list of sources is behind the reading gate (components/Gate.astro), and declared so.
   ...(process.env.REVEAL_MAIL === '1' && d.sources.length ? { isAccessibleForFree: true, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
   ...(product ? { about: { '@id': product['@id'] } } : {}),
 };
-const jsonld = product ? [article, product] : article;
+const crumbs = trail([[tr('Home'), '/'], [c.name, `/${d.category}/`], [d.product ?? d.title, url(e)]], Astro.site!);
+const jsonld = product ? [article, product, crumbs] : [article, crumbs];
 const toc = headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text.replace(/^The verdict$/, 'Verdict') }));
 const short = d.products?.map((p) => p.short) ?? [];
 const [priceMain, ...priceRest] = (d.price ?? '').split(' / ');
 const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
 ---
-<Base title={d.seoTitle ?? d.title} description={d.summary} cat={d.category} type="article" share={share} jsonld={jsonld} progress={d.kind !== 'compare'} gate>
+<Base title={d.seoTitle ?? d.title} description={snippet} cat={d.category} type="article" share={share} jsonld={jsonld} progress={d.kind !== 'compare'} gate>
 {d.kind === 'compare' ? (
   <div class={`duel end-${r.ending}`}>
   <section class="night" style="padding-bottom:clamp(48px,6vw,88px)">
@@ -97,7 +104,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
 ) : (
   <article class={`lay-${lay}`}>
     <div class="wrap">
-      <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href={`/${d.category}/`}>{c.name}</a> / {KIND[d.kind]}</div>
+      <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href={`/${d.category}/`}>{c.name}</a> / {KIND[d.kind]}{d.product && ` / ${d.product}`}</div>
       {first && <Stage img={d.image ?? d.thumb} tone={d.stage} class={`hero-stage ${lay}-stage`} seal={d.award} eager credit sizes="(max-width: 1400px) 100vw, 1400px" widths={[640, 960, 1400, 1900]} {...plate(d)} />}
       <header class="ahead rise">
         <span class="kick">{KIND[d.kind]} · {c.name}{brand && <> · <a href={`/brands/${brand.id}/`} style="text-decoration:none">{brand.data.name}</a></>}</span>
@@ -155,4 +162,5 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
   </article>
 )}
   <Onward e={e} r={r} brand={brand} />
+  <Nearby list={close} product={d.product} />
 </Base>

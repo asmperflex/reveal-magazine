@@ -1,0 +1,10 @@
+---
+// A quiet last line of doors, by the components' own names: headlines rarely say which component they are about.
+import { url, tr } from '../lib';
+const { list, product } = Astro.props;
+---
+{list.length > 0 && (
+  <nav class="nearby" aria-label={tr('Close to this one')}><div class="wrap">
+    <span class="kick">{tr('Close to this one')}</span>
+    <ul>{list.map((x: any) => <li><a href={url(x)}><b>{x.data.product}</b><span>{x.data.product === product ? tr('Another reading') : x.data.type}</span></a></li>)}</ul>
+  </div></nav>)}

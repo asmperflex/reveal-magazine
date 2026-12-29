@@ -1,6 +1,6 @@
 ---
 title: "Upon a Keystone Nobody Cuts Any More"
-seoTitle: "Harman Kardon Citation XX review: owners' reports"
+seoTitle: "Harman Kardon Citation XX: the high-current amplifier explained"
 brand: "harman-kardon"
 kind: "review"
 layout: "poster"
