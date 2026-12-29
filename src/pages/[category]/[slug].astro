@@ -10,6 +10,7 @@ import PdfCopy from '../../components/PdfCopy.astro';
 import Share from '../../components/Share.astro';
 import { ogOf } from '../../lib-og';
 import { productOf } from '../../lib-ld';
+import { wentUp, isoDay } from '../../lib-dates';
 import { CATS, KIND, url, fmtDate, plate, tr } from '../../lib';
 export async function getStaticPaths() {
   const all = await getCollection('articles');
@@ -30,7 +31,7 @@ const lay = r.layout;
 const first = lay === 'poster' || lay === 'gallery'; // the photograph comes before the headline
 const canonical = new URL(url(e), Astro.site).href;
 const share = ogOf(e);
-const iso = d.date.toISOString().slice(0, 10);
+const iso = isoDay(wentUp(d));
 const houses = d.houses ? (await Promise.all(d.houses.map((h) => getEntry('brands', h)))).filter(Boolean) : [];
 const tierLinks = Object.fromEntries((await getCollection('articles')).map((x) => [x.id, { href: url(x), title: x.data.title }]));
 const image = new URL(share.path, Astro.site).href;
@@ -38,7 +39,7 @@ const product = d.kind === 'review' || d.kind === 'profile' ? productOf(d, { can
 const article = {
   '@context': 'https://schema.org', '@type': 'Article',
   headline: d.seoTitle ?? d.title, description: d.summary, datePublished: iso, mainEntityOfPage: canonical, image,
-  publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal editorial panel' },
+  publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal' },
   // The piece is free to read; its list of sources is behind the reading gate (components/Gate.astro), and declared so.
   ...(process.env.REVEAL_MAIL === '1' && d.sources.length ? { isAccessibleForFree: true, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
   ...(product ? { about: { '@id': product['@id'] } } : {}),
@@ -103,7 +104,7 @@ const priceNote = priceRest.join(' / ').replace(/^pair/, 'per pair');
         <span class="kick">{KIND[d.kind]} · {c.name}{brand && <> · <a href={`/brands/${brand.id}/`} style="text-decoration:none">{brand.data.name}</a></>}</span>
         <h1>{d.title}</h1>
         <p class="dek">{d.dek}</p>
-        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Written for Reveal · refined at the editors’ desk')}</i></b> : d.ai ? <b>{tr('Written for Reveal · refined at the editors’ desk')}</b> : <b>{tr('The Reveal panel')}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(d.date)}</time></span><span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
+        <div class="by">{d.pen ? <b class="pen">{d.pen}<i>{tr('Written for Reveal')}</i></b> : d.ai ? <b>{tr('Written for Reveal')}</b> : <b>{'Reveal'}</b>}<span>·</span><span>{tr('Published')} <time datetime={iso}>{fmtDate(wentUp(d))}</time></span><span>·</span><span>{d.readMinutes} {tr('min read')}</span></div>
         <p class="disc">{tr('For reference only. Specifications, prices and assessments come from manufacturers, the press and owner reports; for official information consult the manufacturer’s documentation. All prices are reference prices.')} <a href="/legal/">{tr('Read the legal notice')}</a></p>
         <Share href={canonical} title={d.title} />
       </header>

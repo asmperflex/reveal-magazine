@@ -5,8 +5,8 @@ day after day, and bulk additions go behind, never in front.
 The site is ordered by date everywhere (front page, archive, sections, RSS). So a batch of pieces added by hand is dated
 onto the shelf: the days before the oldest one, a random two to four to a day. Pieces already on the site keep their date
 and their page frame; the new ones take frames that suit those around them (tools/rhythm.py). Only the daily edition
-(tools/daily/publish.py) puts a piece at the front. The reader sees one date, the day of the calendar; "updated" is for
-the sitemap only.
+(tools/daily/publish.py) puts a piece at the front. This calendar is only the running order. The date
+readers and search engines see is "updated", the day the piece really went up (src/lib-dates.ts; owner's word, 2026-12-29).
 Product profiles are the reference library, not daily reading, and do not count. Nor does a monthly special.
 tools/editorial_gate.py enforces the daily limit, so a build with a crowded day cannot be deployed.
 

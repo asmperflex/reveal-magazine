@@ -3,16 +3,17 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { ogOf } from '../../lib-og';
+import { about, isThin } from '../../lib-brands';
 import { CATS, tierFirst, url, tr } from '../../lib';
 export async function getStaticPaths() {
   return (await getCollection('brands')).map((b) => ({ params: { brand: b.id }, props: { b } }));
 }
 const { b } = Astro.props;
-const arts = (await getCollection('articles', (e) => e.data.brand === b.id || !!e.data.products?.some((p) => p.brand === b.id) || !!e.data.houses?.includes(b.id))).sort(tierFirst);
+const arts = (await getCollection('articles', (e) => about(e, b.id))).sort(tierFirst);
 const pieces = (await getCollection('articles', (e) => e.data.kind === 'philosophy' && !!e.data.houses?.includes(b.id)));
 const groups = Object.entries(CATS).map(([k, c]) => ({ k, c, list: arts.filter((e) => e.data.category === k) })).filter((g) => g.list.length);
 ---
-<Base title={b.data.name} description={`${b.data.name} (${b.data.origin}): ${b.data.creed} ${b.data.dek} Reviews, comparisons and essays in Reveal.`} cat="brands" share={ogOf(arts.find((e) => e.data.brand === b.id))}
+<Base title={b.data.name} description={`${b.data.name} (${b.data.origin}): ${b.data.creed} ${b.data.dek} Reviews, comparisons and essays in Reveal.`} cat="brands" unlisted={isThin(b, arts.length)} share={ogOf(arts.find((e) => e.data.brand === b.id))}
   jsonld={{ '@context': 'https://schema.org', '@type': 'Brand', name: b.data.name }}>
   <section class="wrap">
     <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href="/brands/">{tr('Brands')}</a> / {b.data.name}</div>
