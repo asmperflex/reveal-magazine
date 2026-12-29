@@ -934,12 +934,16 @@ aside dd{overflow-wrap:anywhere}
 .pgg ul{list-style:none;margin:0;padding:0}
 .pgg li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:24px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 112px}
 .pgg li[hidden]{display:none}
-.pgg li a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;align-items:center;color:inherit;text-decoration:none}
+.pgg li>a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;align-items:center;color:inherit;text-decoration:none}
 .pgg li .stage{width:88px;height:88px;aspect-ratio:1;border-radius:3px}
 .pgg li b{display:block;font:500 19px/1.25 var(--display)}
-.pgg li a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.pgg li>a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .pgg li small{display:block;font-size:13px;color:var(--mute);margin-top:3px}
 .pgg li small::first-letter{text-transform:uppercase}
 .pgl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pgg .pgo{contain-intrinsic-size:auto 76px}
+.pgg .pgo .pgw{padding-left:106px}
+.pgs{display:inline-block;margin-left:10px;padding:4px 0;font-size:13px;color:var(--mute);text-underline-offset:3px}
+.pgs:hover{color:var(--ink)}
 .pgg li p{margin:0;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
-@media(max-width:640px){.pgbar{grid-template-columns:1fr 1fr}.pgbar label:is(:first-child,:last-child){grid-column:1/-1}.pgg{margin-top:34px}.pgtry{display:grid;gap:0}.pgh{display:none}.pgg li{grid-template-columns:minmax(0,1fr);gap:0}.pgg li p{padding-left:106px}.pgl{position:static;display:block;width:auto;height:auto;clip:auto;font-size:13px;color:var(--mute)}}
+@media(max-width:640px){.pgs{display:block;width:fit-content;margin-left:0}.pgbar{grid-template-columns:1fr 1fr}.pgbar label:is(:first-child,:last-child){grid-column:1/-1}.pgg{margin-top:34px}.pgtry{display:grid;gap:0}.pgh{display:none}.pgg li{grid-template-columns:minmax(0,1fr);gap:0}.pgg li p{padding-left:106px}.pgl{position:static;display:block;width:auto;height:auto;clip:auto;font-size:13px;color:var(--mute)}}
