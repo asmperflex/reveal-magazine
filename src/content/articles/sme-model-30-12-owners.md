@@ -1,6 +1,6 @@
 ---
 title: "Why Does a Fifty-Kilogram Turntable Hang on Sixty Rubber Rings?"
-seoTitle: "SME Model 30/12 review: owners' reports"
+seoTitle: "SME Model 30/12: damped or dull? What owners report"
 brand: "sme"
 kind: "review"
 layout: "essay"

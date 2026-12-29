@@ -1,6 +1,6 @@
 ---
 title: "Gibbon X Lets Its Bamboo Walls Move"
-seoTitle: "DeVore Fidelity Gibbon X review: owners' reports and price"
+seoTitle: "DeVore Fidelity Gibbon X: owners' reports, measurements and price"
 brand: "devore-fidelity"
 kind: "review"
 layout: "classic"
