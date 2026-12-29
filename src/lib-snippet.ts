@@ -1,6 +1,14 @@
 // The line under a search result. Many pieces open on a scene and name their component late, so the first 160 characters
 // of the summary may not say what the piece is about. Those get a line made of facts the page already carries.
-import { amountOf } from './lib-ld';
+// One plain amount in dollars or euros: "$138,000 / pair, US, 2025". Ranges, other currencies, second-hand prices and
+// prices of long ago (at launch, when new, before 2000) give nothing: nobody can buy at them.
+const PAST = /\b(used|second-hand|pre-owned|discontinued|launch|when new|original(?:ly)?|1[89]\d\ds?)\b/i;
+const AMOUNT = /^(?:(?:about|around|approx\.?|from|c\.)\s+)?(US\$|\$|€)\s?(\d{1,3}(?:[,.]\d{3})+|\d+)(\.\d{2})?(?:\s?(?:USD|EUR))?$/i;
+function amountOf(price = '') {
+  const m = price.split(/ \/ |, | \(/)[0].trim().match(AMOUNT);
+  if (!m || PAST.test(price)) return undefined;
+  return { price: m[2].replace(/[,.]/g, '') + (m[3] ?? ''), priceCurrency: m[1] === '€' ? 'EUR' : 'USD' };
+}
 
 type Piece = { product?: string; summary: string; dek: string; price?: string; pros?: string[]; cons?: string[] };
 const ROOM = 157; // Base.astro cuts there

@@ -10,7 +10,7 @@ import PdfCopy from '../../components/PdfCopy.astro';
 import Share from '../../components/Share.astro';
 import { ogOf } from '../../lib-og';
 import { wentUp, isoDay } from '../../lib-dates';
-import { productOf, trail } from '../../lib-ld';
+import { trail } from '../../lib-ld';
 import { snippetOf } from '../../lib-snippet';
 import { nearby } from '../../lib-nearby';
 import Nearby from '../../components/Nearby.astro';
@@ -41,17 +41,16 @@ const image = new URL(share.path, Astro.site).href;
 // What a search result says about the piece: always which component it is about.
 const snippet = snippetOf(d);
 const close = (await nearby()).get(e.id) ?? [];
-const product = d.kind === 'review' || d.kind === 'profile' ? productOf(d, { canonical, image, iso, brand: brand?.data.name, description: snippet, ending: r.ending }) : undefined;
 const article = {
-  '@context': 'https://schema.org', '@type': 'Article',
+  '@context': 'https://schema.org', '@type': d.kind === 'review' ? 'Review' : 'Article',
   headline: d.seoTitle ?? d.title, description: snippet, datePublished: iso, ...(d.updated ? { dateModified: isoDay(d.updated) } : {}), mainEntityOfPage: canonical, image,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal' },
   // The piece is free to read; its list of sources is behind the reading gate (components/Gate.astro), and declared so.
   ...(process.env.REVEAL_MAIL === '1' && d.sources.length ? { isAccessibleForFree: true, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
-  ...(product ? { about: { '@id': product['@id'] } } : {}),
+  ...((d.kind === 'review' || d.kind === 'profile') && d.product ? { itemReviewed: { '@type': 'Product', name: d.product } } : {}),
 };
 const crumbs = trail([[tr('Home'), '/'], [c.name, `/${d.category}/`], [d.product ?? d.title, url(e)]], Astro.site!);
-const jsonld = product ? [article, product, crumbs] : [article, crumbs];
+const jsonld = [article, crumbs];
 const toc = headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text.replace(/^The verdict$/, 'Verdict') }));
 const short = d.products?.map((p) => p.short) ?? [];
 const [priceMain, ...priceRest] = (d.price ?? '').split(' / ');
