@@ -784,7 +784,6 @@
   "805": "avantgarde-acoustic-zero-1",
   "806": "boulder-amplifiers-2060",
   "807": "msb-technology-cascade-dac",
-  "808": "wadax-studio-dac",
   "809": "goldmund-telos-690"
  },
  "skipped": {
@@ -802,6 +801,7 @@
   "688": "withdrawn 2026-12-24: a second piece on the Phase Linear 700, whose only photo was a Carver amplifier; 496 stays (draft kept in src/content/drafts/phase-linear-700-owners.md)",
   "697": "withdrawn 2026-12-24: no photograph of the speaker, only a decorative picture (draft kept in src/content/drafts/aether-audio-spirit-1se.md)",
   "770": "withdrawn 2026-12-24: a third piece on the Reimyo DAP-999EX, with no photo of the machine; reimyo-dap-999ex is kept (draft kept in src/content/drafts/harmonix-reimyo-dap-999ex.md)",
-  "800": "withdrawn 2026-12-26: không có ảnh nào dùng được (draft kept in src/content/drafts/magico-s5.md)"
+  "800": "withdrawn 2026-12-26: không có ảnh nào dùng được (draft kept in src/content/drafts/magico-s5.md)",
+  "808": "withdrawn 2026-12-29: Cheetah yêu cầu gỡ, quá giống các bài DAC Wadax đã có (draft kept in src/content/drafts/wadax-studio-dac.md)"
  }
 }

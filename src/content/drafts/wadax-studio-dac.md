@@ -23,8 +23,6 @@ cons: ["No USB input, limiting connection of servers such as Aurender", "Full st
 pull: "So, what was meant to be a straightforward 40k all-in-one solution has now expanded into a 200k project."
 sources: [{"label": "Wadax: Studio DAC product page", "url": "https://landing.wadax.eu/studio-dac-prov/"}, {"label": "The Absolute Sound: High End Vienna 2026 digital sources report", "url": "https://www.theabsolutesound.com/articles/high-end-vienna-2026-digital-sources-and-electronics/"}, {"label": "The Absolute Sound: Wadax Studio DAC Collection announcement", "url": "https://www.theabsolutesound.com/articles/wadax-announces-the-new-studio-dac-collection-at-high-end-vienna-2026/"}, {"label": "The Absolute Sound: Wadax Studio DAC review", "url": "https://www.theabsolutesound.com/articles/wadax-studio-dac-review/"}, {"label": "What's Best Forum: Wadax Studio DAC thread", "url": "https://www.whatsbestforum.com/threads/wadax-studio-dac.42504/#post-1134175"}, {"label": "HiFiSentralen: Wadax Studio DAC launch thread", "url": "https://www.hifisentralen.no/forumet/threads/wadax-studio-dac-er-lansert.112762/#post-4359646"}, {"label": "Naim Audio Community: dCS Varese thread", "url": "https://community.naimaudio.com/t/dcs-varese/43219/80"}, {"label": "Audiogon: digital system discussion", "url": "https://forum.audiogon.com/discussions/does-anyone-have-a-digital-system-that-is-as-involving-as-their-analogu/post?postid=2908415"}, {"label": "iavlife: Wadax Studio DAC article", "url": "https://iavlife.com/114302.html"}, {"label": "hfc.com.pl: Wadax Studio DAC news", "url": "https://www.hfc.com.pl/news/6394,wadax-studio-dac.html"}]
 pen: "The Long Read"
-image: {"src": "../../assets/photos/cut-wadax-studio-dac-1.webp", "alt": "Black and silver Wadax digital-to-analogue converter front view with small central display panel.", "fit": "contain", "tone": "studio", "credit": "Wadax"}
-thumb: {"src": "../../assets/photos/cut-wadax-studio-dac-1.webp", "alt": "Black and silver Wadax digital-to-analogue converter front view with small central display panel.", "fit": "contain", "tone": "studio"}
 ---
 
 "So, what was meant to be a straightforward 40k all-in-one solution has now expanded into a 200k project." The sum was posted on the What's Best Forum after High End Vienna 2026, where Wadax had shown its new Studio DAC in company: a transport, a clock, two outboard power supplies and the maker's own Akasa cables to join them up. The DAC itself costs $42,950 before local taxes and duties.
@@ -40,10 +38,6 @@ His colleague Tom Martin had gone further at the start of May, in a piece headed
 Why saw a successful player in half? Javier Guadalajara, Wadax's founder and chief executive, explained when he announced the collection in Madrid. "By separating the DAC and transport into dedicated products and adding our latest know-how and technologies, we give music lovers a new way to experience digital playback with greater precision, realism, and emotional connection." It also lets them build the system in stages, through what Wadax envisages as ten levels of performance.
 
 The engineering case rests on timing. "Most DACs are reactive, trying to fix errors after they occur," the company says. "The Studio DAC is proactive." Its musIC 3 processor is meant to predict where conversion will go astray and correct the signal beforehand, so that a decaying note keeps its natural harmonics and loses its digital edge. That is the maker's claim, and a demonstration is the place to test it.
-
-![Silver-topped black Wadax DAC with small colour display on front, against a dark background.](../../assets/photos/cut-wadax-studio-dac-2.webp)
-
-*Silver top plate, four screws and a small colour display: the one box you are obliged to buy. Photo: Wadax.*
 
 Now for the sum. The Studio Transport is $39,500, so a buyer who still plays discs has nearly doubled the bill, to $82,450 before tax. For the next rungs, the Polish price list is a help. There the DAC is 210,000 złoty, the Studio Clock 140,000 and the Studio PSU 145,000, which makes each of the last two worth about two thirds of a DAC.
 
@@ -63,10 +57,6 @@ The harshest reading of that back panel is that it is a fence. One member accuse
 
 In Wadax's favour is the length of its streaming list, which also takes in UPnP, Audirvana, JPLAY and AirPlay. If your music arrives over the network, you may never miss the socket. If it lives on a server you have spent years filling, have the dealer connect the two and play your largest files before you discuss money.
 
-![Silver-topped black Wadax component with four screws and a small front display on a dark background.](../../assets/photos/cut-wadax-studio-dac-3.webp)
-
-*Brushed silver above, black below, on a bevelled silver base. Photo: Wadax.*
-
 No owner can yet say how this DAC sounds at home. What follows concerns the earlier Studio, a close relation with different conversion inside. The most interesting witness is an Audiogon member who runs a dCS Vivaldi One Apex with an outboard clock. The verdict on that: "good, maybe great, BUT it is not as involving as my analog front end". What is missing is the warmth and ease of a second or third bourbon. The most relaxed converter this listener remembers owning was an old EAD, and there is an honest admission that it may merely have been rolled off, warm and smooth.
 
 The Wadax stood out because it seemed to relax without going soft: "I felt like it was warmer and still had the precision and presence that is closer to analog." There has not been enough time with it for a decision, and the records are staying.
@@ -80,10 +70,6 @@ Software can undo such careful work. After a firmware update in June, one Player
 Upgrades are promises too, and a What's Best Forum member who owns the seven-year-old Reference DAC would like them honoured. Seeing RAXA appear first in a cheaper box, this owner asked: "when might we get our hands on this new RAXA dac technology? in what way? at what cost? will our 100 pound dacs have to travel to Madrid for this?" A report quoted on the forum soon held out an upgrade for both the Reference and the Studio Player, probably in the fourth quarter. A Wadax account later said the new board would be compatible with the pair, and that the Player would go on shipping with the current one. By then one forum guess had slipped to the first quarter of 2027.
 
 Player owners have a gentler version of the same problem. Their DAC modules can be upgraded, at a price not named in Vienna, but there is no trade-in programme for those who would rather have the separate DAC and transport. That conversation is one to have with the dealer.
-
-![Stack of five black units with silver trim, labelled Studio Transport and Studio PSU.](../../assets/photos/cut-wadax-studio-dac-4.webp)
-
-*Front view of a Wadax Studio transport and power supply stack, not the Studio DAC model. Photo: Wadax.*
 
 The Studio DAC makes most sense for a streaming listener who wants one substantial box, prefers natural tone to etched detail, and perhaps has a fussy preamplifier or demanding headphones. It suits a Studio owner with a clock and power supply already on the shelf, too. If you depend on USB, or want a separate Wadax streamer, look elsewhere. Look elsewhere also if an empty rung would keep you awake.
 
