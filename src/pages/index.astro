@@ -67,7 +67,10 @@ const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['A
       <div class="front">
         <Card e={lead} class="lead" hero sizes="(max-width: 700px) 100vw, 45vw" />
         <div class="seconds">{seconds.map((e) => <Card e={e} />)}</div>
-        <div class="brief"><h2>{tr('The brief')}</h2><ol>{brief.map((e) => <li><a href={url(e)}><Stage img={pic(e.data)} sizes="128px" widths={[128, 256]} {...plate(e.data)} /><div><span>{KIND[e.data.kind]} · {CATS[e.data.category].name}</span><h3>{e.data.title}</h3></div></a></li>)}</ol></div>
+        <div class="brief"><h2>{tr('The brief')}</h2><ol>{brief.map((e) => <li><a href={url(e)}><Stage img={pic(e.data)} sizes="128px" widths={[128, 256]} {...plate(e.data)} /><div><span>{KIND[e.data.kind]} · {CATS[e.data.category].name}</span><h3>{e.data.title}</h3></div></a></li>)}</ol>
+          <section class="guide"><h3>{tr('Price guide')}</h3><p>{tr('Find a component by reference price, then by what matters to you.')}</p>
+            <ul><li><a href="/prices/?kind=loudspeakers&from=20000&c=form:Floorstanding">{tr('Floorstanders from $20,000')}</a></li><li><a href="/prices/?kind=dacs&c=dsd:256">{tr('DACs that take DSD256 and up')}</a></li></ul>
+            <a class="more" href="/prices/">{tr('Open the price guide')}</a></section></div>
       </div>
     </div>
   </section>
