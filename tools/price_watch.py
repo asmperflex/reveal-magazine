@@ -33,33 +33,38 @@ def text(url):
 
 def words(s):
     s = unicodedata.normalize('NFD', s.lower())
-    return re.findall(r'[a-z0-9]+', ''.join(c for c in s if not unicodedata.combining(c)))
+    s = re.sub(r'pre[- ]amp', 'preamp', ''.join(c for c in s if not unicodedata.combining(c)))
+    return [w for w in re.findall(r'[a-z0-9]+', s) if w != 'new']
 
 def lines(doc):
-    """name -> the figures printed after it, in order. A name is the first cell since the previous figure, so columns side by side stay apart."""
+    """name -> the figures printed after it, in order. Every cell between two figures may be the name; `compare` decides which one is."""
     out = defaultdict(list)
     for l in doc.splitlines():
         at = 0
         for m in MONEY.finditer(l):
-            # a number inside a name ("Planar 3", "NAP 250", "Classic 100") is no price: a price stands apart or carries a sign, a comma or decimals
-            if not re.search(r"[£€$,.'’]|CHF", m[0]) and not re.search(r'\s{2}$', l[:m.start(1)]): continue
-            cells = [c for c in re.split(r'\s{2,}', l[at:m.start()]) if re.search('[A-Za-z]', c)]
+            # A number inside a name or a description ("Planar 3", "168w", "10XA") is no price: without a sign, comma or decimals it must stand alone.
+            if not re.search(r"[£€$,.'’]|CHF", m[0]) and not (re.search(r'\s{2}$', l[:m.start(1)]) and re.match(r'\s{2}|$', l[m.end():])): continue
+            for c in dict.fromkeys(' '.join(words(c)) for c in re.split(r'\s{2,}', l[at:m.start()])):
+                if c: out[c].append(int(re.sub(r'\D', '', m[1])))
             at = m.end()
-            if cells: out[' '.join(w for w in words(cells[0]) if w != 'new')].append(int(re.sub(r'\D', '', m[1])))
     return out
 
-def compare(items, old, new):
-    """[(item, new price or None, why)]"""
+def compare(items, old, new, until=None):
+    """[(item, new price or None, why)]. A row's `l` is its name as the list prints it, where that differs from ours."""
+    if until: old, new = (re.split(until, d, maxsplit=1, flags=re.I)[0] for d in (old, new))
     a, b, res = lines(old), lines(new), []
     for i in items:
-        need = set(words(i['n']))
-        at = sorted((k for k, v in a.items() if i['p'] in v and need <= set(k.split())), key=lambda k: len(k.split()))
-        # of several names, the one with the fewest further words is the component itself
-        if not at or (len(at) > 1 and len(at[0].split()) == len(at[1].split())): res.append((i, None, 'not found in the old list')); continue
+        name = words(i.get('l') or i['n']); at = [' '.join(name)]; maker = words(i['b'])[:1]
+        if at[0] not in a and 'l' not in i: # the name with a few more words, such as "Titan 606 floorstanding loudspeaker"
+            at = sorted((k for k, v in a.items() if i['p'] in v and name in (k.split()[:len(name)], k.split()[1:len(name) + 1] if k.split()[:1] == maker else None) and len(k.split()) <= len(name) + 7), key=lambda k: len(k.split()))
+            if len(at) > 1 and len(at[0].split()) == len(at[1].split()): at = []
+        was = a.get(at[0], []) if at else []
+        if i['p'] not in was: res.append((i, None, 'not found in the old list')); continue
+        now = b.get(at[0], [])
+        if len(set(was)) == 1 and len(set(now)) == 1: p = now[0]
         # one name with several figures (two finishes): the same place in the row of figures, if there are as many now
-        was, now = a[at[0]], b.get(at[0], [])
-        if len(now) != len(was) or was.count(i['p']) != 1: res.append((i, None, 'not found in the new list')); continue
-        p = now[was.index(i['p'])]
+        elif len(now) == len(was) and was.count(i['p']) == 1: p = now[was.index(i['p'])]
+        else: res.append((i, None, 'not found in the new list')); continue
         if abs(p - i['p']) > .4 * i['p']: res.append((i, None, f'{p} is too far off')); continue
         res.append((i, p, ''))
     return res
@@ -75,7 +80,7 @@ def main():
     raw = DATA.read_text(encoding='utf-8')
     if '--try' in sys.argv:
         key, old = sys.argv[sys.argv.index('--try') + 1:][:2]; a, b = text(old), text(cat['sources'][key]['url'])
-        res = compare([i for i in cat['items'] if i['s'] == key], a, b)
+        res = compare([i for i in cat['items'] if i['s'] == key], a, b, cat['sources'][key].get('until'))
         print(f'{key}: {len(a)} and {len(b)} characters, {sum(1 for r in res if r[1])} of {len(res)} read')
         for i, p, why in res: print(f"   {i['n']}: {i['p']} -> {p} {why}")
         return
@@ -85,7 +90,7 @@ def main():
         try:
             url = newest(src)
             if not url or url == src['url']: print(f"{key}: {'no list found on its page' if not url else 'same list'}"); continue
-            res = compare([i for i in cat['items'] if i['s'] == key], text(src['url']), text(url))
+            res = compare([i for i in cat['items'] if i['s'] == key], text(src['url']), text(url), src.get('until'))
         except Exception as e: print(f'{key}: skipped, {e}'); continue
         ok = [r for r in res if r[1]]; moved = [r for r in ok if r[1] != r[0]['p']]
         print(f"{key}: new list {url}: {len(ok)} of {len(res)} read, {len(moved)} changed")
