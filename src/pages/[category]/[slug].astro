@@ -42,12 +42,12 @@ const image = new URL(share.path, Astro.site).href;
 const snippet = snippetOf(d);
 const close = (await nearby()).get(e.id) ?? [];
 const article = {
-  '@context': 'https://schema.org', '@type': d.kind === 'review' ? 'Review' : 'Article',
+  '@context': 'https://schema.org', '@type': 'Article',
   headline: d.seoTitle ?? d.title, description: snippet, datePublished: iso, ...(d.updated ? { dateModified: isoDay(d.updated) } : {}), mainEntityOfPage: canonical, image,
   publisher: { '@type': 'Organization', name: 'Reveal' }, author: { '@type': 'Organization', name: 'Reveal' },
   // The piece is free to read; its list of sources is behind the reading gate (components/Gate.astro), and declared so.
   ...(process.env.REVEAL_MAIL === '1' && d.sources.length ? { isAccessibleForFree: true, hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.held' } } : {}),
-  ...((d.kind === 'review' || d.kind === 'profile') && d.product ? { itemReviewed: { '@type': 'Product', name: d.product } } : {}),
+  ...((d.kind === 'review' || d.kind === 'profile') && d.product ? { about: { '@type': 'Thing', name: d.product } } : {}),
 };
 const crumbs = trail([[tr('Home'), '/'], [c.name, `/${d.category}/`], [d.product ?? d.title, url(e)]], Astro.site!);
 const jsonld = [article, crumbs];
