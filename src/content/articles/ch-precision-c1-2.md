@@ -12,7 +12,7 @@ product: "CH Precision C1.2"
 stage: "studio"
 dek: "The modular Swiss DAC and controller that grows with its owner, one board and one box at a time."
 summary: "CH Precision’s C1.2, £31,300 in the UK (2025): a dual-mono R-2R DAC with three option slots, an optional analogue input and a hybrid volume control, upgradable with the X1 supply and T1 clock."
-date: "2026-12-01"
+date: "2026-06-08"
 updated: "2026-12-18"
 readMinutes: 2
 price: "£31,300; X1 supply £15,300; T1 clock £22,100, UK (2025)"

@@ -12,7 +12,7 @@ product: "Gryphon Apex"
 stage: "graphite"
 dek: "Denmark’s heaviest argument for class A: 445 lb, a million microfarads, and a touchscreen that decides how much of the music runs in class A."
 summary: "Gryphon’s Apex Stereo: 210 W per channel into 8 Ω and 1,490 W into 1 Ω, three bias modes up to full class A, and a Green Bias link to the Commander preamplifier."
-date: "2026-12-03"
+date: "2026-11-22"
 updated: "2026-12-18"
 readMinutes: 2
 type: "Power amplifier"

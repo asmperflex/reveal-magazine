@@ -12,7 +12,7 @@ product: "Dan D’Agostino Momentum M400 MxV"
 stage: "graphite"
 dek: "Copper heatsinks, a Breguet-style meter and 55 amps on tap: the Momentum monoblock, retuned with circuitry from the Relentless."
 summary: "The Momentum M400 MxV, £90,000 a pair in the UK (2022): rated at 400 W into 8 Ω, measured at 435 W, and deliberately voiced warmer than the M400 it replaced."
-date: "2026-12-02"
+date: "2026-08-22"
 updated: "2026-12-18"
 readMinutes: 2
 price: "£90,000 / pair, UK (2022)"

@@ -3,7 +3,7 @@ title: "143 kilos of silence: is the Acoustic Signature Invictus too heavy for i
 seoTitle: "Acoustic Signature Invictus review: owners, six motors, weight and the NEO"
 brand: "acoustic-signature"
 kind: "review"
-layout: "split"
+layout: "noir"
 ending: "columns"
 next: "cards"
 framePinned: true

@@ -12,7 +12,7 @@ product: "Wilson Audio Alexia V"
 stage: "graphite"
 dek: "The smallest Wilson whose tweeter and midrange can be aimed separately: the time-alignment method in a 129 cm cabinet."
 summary: "The Alexia V, $75,600 a pair in 2026: three modules, a 10-inch and an 8-inch woofer, the Alnico QuadraMag midrange and a separately adjustable tweeter, at 120 kg a side."
-date: "2026-12-03"
+date: "2026-10-18"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$75,600 / pair (standard finish, US, 2026); from £79,998 (UK)"

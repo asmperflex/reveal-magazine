@@ -12,7 +12,7 @@ product: "Focal Maestro Utopia Evo"
 stage: "graphite"
 dek: "The three-way Utopia: two 11-inch woofers, a beryllium tweeter, 93 dB sensitivity and a minimum impedance of 3.1 Ω."
 summary: "Focal’s Maestro Utopia Evo: a 1.47 m, 116 kg bass-reflex column with separate driver cabinets, bi-amp terminals and a Magnetic Damping System on one woofer."
-date: "2026-12-02"
+date: "2026-09-12"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$86,000 / pair (finish-dependent, 2026)"

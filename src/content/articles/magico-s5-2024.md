@@ -12,7 +12,7 @@ product: "Magico S5 (2024)"
 stage: "graphite"
 dek: "The largest of Magico’s curved aluminium S-Series, rebuilt for the company’s 20th anniversary with 31 per cent more cabinet volume."
 summary: "Magico’s 2024 S5: a sealed three-way with two 10-inch Gen 8 woofers, a diamond-coated beryllium tweeter and a curved aluminium cabinet, 88 dB and 4 Ω."
-date: "2026-12-02"
+date: "2026-07-29"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$82,000 / pair Softec; $91,300 gloss (2026)"

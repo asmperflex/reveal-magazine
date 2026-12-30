@@ -12,7 +12,7 @@ product: "Soulution 727"
 stage: "graphite"
 dek: "A switch-mode power supply in a $90,000 preamplifier, and the lowest noise Stereophile’s reviewer had measured: the Swiss case against a cherished prejudice."
 summary: "The Soulution 727, $89,975 in 2026 plus $14,975 for the phono module: a solid-state line preamplifier from Lyssach with a switch-mode supply and exceptionally low measured noise."
-date: "2026-12-02"
+date: "2026-07-06"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$89,975; phono module $14,975 (2026)"

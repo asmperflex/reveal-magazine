@@ -12,7 +12,7 @@ product: "Focal Diva Utopia"
 stage: "studio"
 dek: "A Utopia with its amplifiers inside: Focal’s beryllium tweeter, Naim electronics and a wireless link between the two speakers."
 summary: "The Diva Utopia is Focal’s first active wireless Utopia: three-way bass-reflex, four side-firing 6.5-inch woofers, 400 W of class AB per speaker and streaming built in."
-date: "2026-12-01"
+date: "2026-05-09"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$39,999 / pair (2026)"

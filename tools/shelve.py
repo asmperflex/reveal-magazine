@@ -5,9 +5,9 @@ day after day, and bulk additions go behind, never in front.
 The site is ordered by date everywhere (front page, archive, sections, RSS). So a batch of pieces added by hand is dated
 onto the shelf: the days before the oldest one, a random two to four to a day. Pieces already on the site keep their date
 and their page frame; the new ones take frames that suit those around them (tools/rhythm.py). Only the daily edition
-(tools/daily/publish.py) puts a piece at the front. This calendar is only the running order. The date
-readers and search engines see is "updated", the day the piece really went up (src/lib-dates.ts; owner's word, 2026-12-29).
-Product profiles are the reference library, not daily reading, and do not count. Nor does a monthly special.
+(tools/daily/publish.py) puts a piece at the front. This calendar is the date
+readers see (src/lib-dates.ts; owner's word, 2026-12-30). "updated" keeps the day a batch went on the site, for the sitemap only.
+Every piece counts, product profiles too; only a monthly special does not.
 tools/editorial_gate.py enforces the daily limit, so a build with a crowded day cannot be deployed.
 
 Usage: python3 tools/shelve.py                 check the calendar
@@ -32,12 +32,12 @@ def specials():
 
 
 def days():
-    """{date: [slug, ...]} for everything that counts as daily reading."""
+    """{date: [slug, ...]} for everything but the monthly specials."""
     out, skip = collections.defaultdict(list), specials()
     for f in sorted(os.listdir(ART)):
         if not f.endswith('.md') or f[:-3] in skip: continue
         front = open(os.path.join(ART, f), encoding='utf-8').read().split('\n---', 1)[0]
-        if not re.search(r'^kind: "?profile"?$', front, re.M): out[DATE.search(front)[1]].append(f[:-3])
+        out[DATE.search(front)[1]].append(f[:-3])
     return out
 
 
@@ -53,7 +53,7 @@ def set_date(slug, date):
 
 
 def mark_added(slug, today):
-    """The shelf date is a place in the running order; "updated" keeps the day the piece really went up."""
+    """The shelf date is the one readers see; "updated" keeps the day the piece went on the site."""
     text = open(path(slug), encoding='utf-8').read()
     if not re.search(r'^updated:', text.split('\n---', 1)[0], re.M):
         open(path(slug), 'w', encoding='utf-8').write(DATE.sub(lambda m: f'{m[0]}\nupdated: "{today}"', text, count=1))

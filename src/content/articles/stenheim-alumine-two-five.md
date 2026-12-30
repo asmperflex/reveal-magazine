@@ -12,7 +12,7 @@ product: "Stenheim Alumine Two.Five"
 stage: "studio"
 dek: "An aluminium tower from the Valais with a 93 dB rating and a soft-dome tweeter: high sensitivity without a horn, and what that asks of the room."
 summary: "The Stenheim Alumine Two.Five, $24,900 a pair in 2026: a ported aluminium floorstander with a soft-dome tweeter and two cellulose woofers, measured by Stereophile at about 92 dB sensitivity."
-date: "2026-12-01"
+date: "2026-03-23"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$24,900 / pair (2026)"

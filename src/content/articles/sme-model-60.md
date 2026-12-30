@@ -12,7 +12,7 @@ product: "SME Model 60"
 stage: "graphite"
 dek: "Thirty years after the Model 30, SME kept the platter, inverted the suspension and gave its flagship an arm you cannot buy on its own."
 summary: "The SME Model 60, $75,789 with the Series VA arm in 2026: a two-tier suspended deck with a 7.5 kg platter, a damped bearing, a 24 V AC motor and two external supply boxes."
-date: "2026-12-02"
+date: "2026-07-22"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$75,789 with Model VA tonearm (US, 2026); £49,950 (UK, 2022)"

@@ -12,7 +12,7 @@ product: "Wadax Atlantis Reference DAC"
 stage: "graphite"
 dek: "Seventy-eight kilograms and three boxes to convert a digital signal: Madrid’s answer is to correct the converter’s errors before they happen."
 summary: "The Wadax Atlantis Reference DAC, $145,000: a dual-mono converter with two power supplies and feed-forward error correction."
-date: "2026-12-02"
+date: "2026-06-19"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$145,000"

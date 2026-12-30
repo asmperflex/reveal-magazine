@@ -12,7 +12,7 @@ product: "Accuphase A-300"
 stage: "studio"
 dek: "Yokohama’s 50th-anniversary monoblock: 125 watts of class A into 8 Ω, a thousand watts into 1 Ω, and twenty MOSFETs doing the work."
 summary: "The Accuphase A-300, $51,900 a pair in the US: a MOSFET monoblock whose class A range halves with each halving of load, from 125 W into 8 Ω to 31.25 W into 2 Ω."
-date: "2026-12-01"
+date: "2026-06-23"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$51,900 / pair, US (2023)"

@@ -12,7 +12,7 @@ product: "McIntosh C12000"
 stage: "studio"
 dek: "A valve output and a transistor output in the same preamplifier, chosen per listening session: McIntosh’s answer to an argument it has lived inside since 1949."
 summary: "The McIntosh C12000, $19,000 in 2026: a controller and a preamplifier in separate chassis, with tube and solid-state output stages, two tubed phono inputs and a headphone output."
-date: "2026-12-01"
+date: "2026-04-01"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$19,000 (2026)"

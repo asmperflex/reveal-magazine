@@ -12,7 +12,7 @@ product: "Wilson Audio Sabrina V"
 stage: "studio"
 dek: "Wilson’s smallest floorstander, with drivers from its larger siblings and a new baffle material chosen to sound softer than the one it replaces."
 summary: "The Sabrina V, $28,500 a pair in 2026: a three-way, rear-ported tower with the Alexx V’s CSC tweeter, the XVX’s Alnico QuadraMag midrange, the Sasha V’s 8-inch woofer and a new H-Material baffle."
-date: "2026-12-02"
+date: "2026-08-02"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$28,500 / pair (2026)"

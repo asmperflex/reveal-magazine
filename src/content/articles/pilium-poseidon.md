@@ -4,7 +4,7 @@ seoTitle: "Pilium Audio Poseidon monoblock review: power, weight, gain and price
 brand: "pilium"
 kind: "review"
 layout: "noir"
-ending: "debate"
+ending: "balance"
 next: "price"
 tier: "ultra"
 category: "amplification"
