@@ -196,7 +196,7 @@ p{margin:0 0 1em}
 .step .two .fit-cover img{padding:0}
 
 /* editors' choice scroller */
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,calc((100% - 2*28px)/3));gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rail{overflow-anchor:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,calc((100% - 2*28px)/3));gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail>*{scroll-snap-align:start}
 .railnav{display:flex;gap:8px}

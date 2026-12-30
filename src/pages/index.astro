@@ -60,10 +60,11 @@ const today = dayPlan(dayNumber(TODAY), plan);
 const cover = covers.find((e) => e.id === today.cover) ?? all[0];
 const others = turns.filter((e) => e && e.id !== cover.id) as typeof covers;
 // Runs beside each part before it is painted, so the reader never sees one turn into another.
+// The rail lets go of its snap point while cards move in front: a browser that had already laid it out would stay on the old first card.
 const turnScript = `(()=>{const P=${JSON.stringify(plan).replace(/</g, '\\u003c')},f=${dayPlan.toString()};const t=f(Math.floor((Date.now()+7*36e5)/864e5),P),b=${JSON.stringify(today)};
 const put=(n,i,was)=>{if(i===was)return;const x=document.querySelector('template[data-turn="'+n+'-'+i+'"]'),h=document.querySelector('[data-now="'+n+'"]');if(x&&h)h.replaceChildren(x.content.cloneNode(true))};
 window.__turn={cover:()=>put('cover',t.cover,b.cover),pair:()=>put('pair',t.pair,b.pair),steps:()=>{put('g0',t.guides[0],b.guides[0]);put('g1',t.guides[1],b.guides[1]);put('step',t.step,b.step)},tiles:()=>{for(const c in t.tiles)put('tile-'+c,t.tiles[c],b.tiles[c])},
-rail:()=>{const r=document.getElementById('rail');r.prepend(...t.rail.map(i=>r.querySelector('[data-machine="'+P.picks[i]+'"]')).filter(Boolean))}};__turn.cover()})()`;
+rail:()=>{const r=document.getElementById('rail');r.style.scrollSnapType='none';r.prepend(...t.rail.map(i=>r.querySelector('[data-machine="'+P.picks[i]+'"]')).filter(Boolean));r.scrollLeft=0;requestAnimationFrame(()=>{r.scrollLeft=0;r.style.scrollSnapType=''})}};__turn.cover()})()`;
 // Where coverage of NEW components begins: name, where the band opens on the bar (%), reference price.
 const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['Amplification', 25, '$5,000'], ['Digital', 15, '$3,000'], ['Analogue', 15, '$3,000']];
 ---
