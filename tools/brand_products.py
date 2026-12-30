@@ -26,7 +26,7 @@ def main(folder, mapping):
         rows = pages.setdefault(page, {})
         if re.match(r'https?://[^\s"<>]+$', d.get('site') or ''): sites.setdefault(page, d['site'])
         for p in d.get('products') or []:
-            name, kind = ' '.join((p.get('name') or '').split()), ' '.join((p.get('kind') or '').split())
+            name, kind = re.sub(r' (Lautsprechersystem|Schallplattenspieler)$', '', ' '.join((p.get('name') or '').split())), ' '.join((p.get('kind') or '').split())
             if page in EARS and EARS[page].match(name): dropped.append(f'{page}: {name}'); continue
             if not name or SKIP.search(f'{name} {kind}') and 'amplifier' not in kind.lower(): dropped.append(f"{d['brand']}: {name} ({kind})"); continue
             u = (p.get('url') or '').strip().replace(' ', '%20')
