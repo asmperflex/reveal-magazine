@@ -5,6 +5,12 @@ import { getCollection } from 'astro:content';
 import { MAIN, url } from '../lib';
 import { archive } from '../lib-archive';
 import { wentUp } from '../lib-dates';
+import { listedCount } from '../lib-products';
+
+// Days on which pages really changed after they went up, for search engines only: readers keep the day a piece went up.
+// Google trusts lastmod as long as it is true: a new day here needs a real change to those pages (text, links or structured data).
+const REDECLARED = '2026-12-30'; // reviews and component pieces: no Product in the structured data any more (#94)
+const LISTED = '2026-12-30'; // house pages: the list of models (#91 to #93)
 
 export const GET: APIRoute = async ({ site }) => {
   const base = (site?.href ?? 'https://revealacoustic.com/').replace(/\/$/, '');
@@ -12,13 +18,14 @@ export const GET: APIRoute = async ({ site }) => {
   const brands = await getCollection('brands');
   const months = [...(await archive()).months.keys()].sort().reverse();
   const day = (d?: Date) => (d ? d.toISOString().slice(0, 10) : undefined);
+  const changed = (e: (typeof arts)[number]) => { const up = day(wentUp(e.data))!; return (e.data.kind === 'review' || e.data.product) && up < REDECLARED ? REDECLARED : up; };
   const newest = day(arts.map((e) => wentUp(e.data)).sort((a, b) => +b - +a)[0]);
   const rows: [string, string | undefined][] = [
     ['/', newest],
     ...MAIN.map(([id]) => [`/${id}/`, newest] as [string, string | undefined]),
-    ...arts.sort((a, b) => url(a).localeCompare(url(b))).map((e) => [url(e), day(wentUp(e.data))] as [string, string | undefined]),
+    ...arts.sort((a, b) => url(a).localeCompare(url(b))).map((e) => [url(e), changed(e)] as [string, string | undefined]),
     ['/compare/', newest], ['/prices/', newest], ['/brands/', undefined],
-    ...brands.sort((a, b) => a.id.localeCompare(b.id)).map((b) => [`/brands/${b.id}/`, undefined] as [string, string | undefined]),
+    ...brands.sort((a, b) => a.id.localeCompare(b.id)).map((b) => [`/brands/${b.id}/`, listedCount(b.id) ? LISTED : undefined] as [string, string | undefined]),
     ['/daily/', newest], ...months.map((m) => [`/daily/${m}/`, undefined] as [string, string | undefined]),
     ['/search/', undefined], ['/legal/', undefined], ...(process.env.REVEAL_MAIL === '1' ? [['/privacy/', undefined] as [string, undefined]] : []), ['/sitemap/', undefined],
   ];
