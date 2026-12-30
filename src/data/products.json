@@ -520,6 +520,13 @@
   {"n": "Maestro(A-1012)", "k": "Loudspeaker", "s": 0, "y": 1988, "u": "https://audio-database.com/ADVENT/speaker/a-1012.html"},
   {"n": "Smaller Advent", "k": "Loudspeaker", "s": 0, "y": 1970, "u": "https://audio-database.com/ADVENT/speaker/smalleradvent.html"}
  ]},
+ "aerial-acoustics": {"site": null, "ended": false, "items": [
+  {"n": "10T", "k": "Loudspeaker", "s": 0, "u": "https://stereophile.com/content/aerial-acoustics-10t-loudspeaker-page-3"},
+  {"n": "5T", "k": "Loudspeaker", "u": "https://www.magzter.com/en/stories/Entertainment/Stereophile/Aerial-Acoustics-5T"},
+  {"n": "Model 5B", "k": "Loudspeaker", "u": "https://www.stereophile.com/standloudspeakers/aerial_model_5b_loudspeaker/index.html"},
+  {"n": "Model 7B", "k": "Loudspeaker", "u": "https://www.stereophile.com/content/aerial-acoustics-model-7b-loudspeaker"},
+  {"n": "Model 7T", "k": "Loudspeaker", "u": "https://stereophile.com/content/aerial-acoustics-model-7t-loudspeaker"}
+ ]},
  "aesthetix": {"site": null, "ended": false, "items": [
   {"n": "Mimas", "k": "Integrated amplifier", "u": "https://canadianhifi.com/shop/amplifiers/integrated/aesthetix-audio-mimas-integrated-amplifier/"},
   {"n": "Io Eclipse", "k": "Phono stage", "u": "https://canadianhifi.com/shop/amplifiers/phono-pre/aesthetix-audio-io-eclipse-phono-stage/"},
@@ -856,6 +863,10 @@
   {"n": "Forseti", "k": "Integrated amplifier", "s": 0, "u": "https://audiograde.uk/?p=3371"},
   {"n": "Kraken APD6", "k": "Integrated amplifier", "s": 0, "u": "https://www.stereonet.com/forums/topic/533045-fs-alchemist-kraken-apd6-class-a-integrated-amplifier-2-x-55w/"}
  ]},
+ "alchris-audio": {"site": null, "ended": false, "items": [
+  {"n": "130/4", "k": "Loudspeaker", "u": "https://stereonet.com/news/vinyl-passion-introduces-alchris-audio-loudspeakers-jm-12-reference-turntable"},
+  {"n": "TX-1", "k": "Loudspeaker", "u": "https://www.hifipig.com/alchris-ausio-tx-1-loudspeakers/"}
+ ]},
  "allnic-audio": {"site": null, "ended": false, "items": [
   {"n": "Puritas", "k": "Cartridge", "u": "https://www.dagogo.com/allnic-audio-puritas-moving-coil-phono-cartridge-review/"},
   {"n": "Verito Z", "k": "Cartridge", "u": "https://www.dagogo.com/allnic-verito-z-cartridge-review/"},
@@ -993,7 +1004,8 @@
   {"n": "724A", "k": "Tuner", "s": 0, "y": 1970, "u": "https://audio-database.com/ALTEC/amp/724a.html"}
  ]},
  "altmann-micro-machines": {"site": null, "ended": false, "items": [
-  {"n": "Attraction DAC", "k": "DAC", "s": 0, "u": "https://www.diyaudio.com/community/threads/altmann-attraction-dac.84333/latest"}
+  {"n": "Attraction DAC", "k": "DAC", "s": 0, "u": "https://www.diyaudio.com/community/threads/altmann-attraction-dac.84333/latest"},
+  {"n": "BYOB", "k": "Power amplifier", "u": "https://www.diyaudio.com/community/threads/altmann-byob-amp-and-dac-for-sale.287354"}
  ]},
  "amari-acoustics": {"site": null, "ended": false, "items": [
   {"n": "LP-007s", "k": "Turntable", "u": "https://destiny-audio.com/products/amari-hanss-acoustic-lp007"},
@@ -1011,7 +1023,10 @@
   {"n": "Superslim 1600", "k": "Loudspeaker", "u": "https://www.stereonet.com/forums/topic/60980-ambience-superslim-1600-ribbon-speakers-price-drop/"}
  ]},
  "amc": {"site": null, "ended": false, "items": [
-  {"n": "CVT 3030", "k": "Integrated amplifier", "u": "https://zstereo.co.uk/2018/02/24/amc-cvt3030/"}
+  {"n": "CVT 3030", "k": "Integrated amplifier", "u": "https://zstereo.co.uk/2018/02/24/amc-cvt3030/"},
+  {"n": "CVT-3030 MkII", "k": "Integrated amplifier", "u": "https://theaudioexperts.com.au/products/amc-cvt-3030-mk-ii-integrated-stereo-amplifier"},
+  {"n": "CVT-3100 MkII", "k": "Integrated amplifier", "u": "https://www.hifisound.de/Hifi-Components/AMC-CVT-3100-MK2-Integrated-Valve-Amplifier-Class-A-80W-x-2-with-Phono-Input-Stage.html"},
+  {"n": "CVT-2030", "k": "Power amplifier", "u": "https://www.diyaudio.com/community/threads/amc-cvt-2030-output-transformer.87196/page-2"}
  ]},
  "amphion": {"site": null, "ended": false, "items": [
   {"n": "Argon 0", "k": "Loudspeaker", "u": "https://hometheaterhifi.com/reviews/all-in-one-systems/amphion-argon-0-bookshelf-loudspeakers-with-teac-ai-303-integrated-amplifier-dac-and-pd-301-x-cd-player-and-fm-radio/"},
@@ -1028,7 +1043,9 @@
   {"n": "Mini-T", "k": "Integrated amplifier", "u": "https://www.hifipig.com/?p=482"}
  ]},
  "analog-domain": {"site": null, "ended": false, "items": [
-  {"n": "Isis M75D", "k": "Power amplifier", "u": "https://www.hifireport.com/analog-domain-isis-m75d-integrated-amplifier-review/"}
+  {"n": "DAC1", "k": "DAC", "u": "https://www.monoandstereo.com/?p=14388"},
+  {"n": "Isis M75D", "k": "Power amplifier", "u": "https://www.hifireport.com/analog-domain-isis-m75d-integrated-amplifier-review/"},
+  {"n": "M75P", "k": "Power amplifier", "u": "https://hifi-advice.com/blog/?p=13351"}
  ]},
  "analogue-works": {"site": null, "ended": false, "items": [
   {"n": "The Turntable", "k": "Turntable", "u": "https://test.hifiplus.com/articles/analogue-works-turntable-one-turntable-and-design-build-listen-the-wand-tonearm/"},
@@ -1040,6 +1057,17 @@
   {"n": "Oval 9", "k": "Speaker Cable", "u": "https://forum.audiogon.com/discussions/analysis-plus-oval-9/post?postid=2732081"},
   {"n": "Silver Apex", "k": "Speaker cable", "u": "https://positive-feedback.com/reviews/hardware-reviews/analysis-plus-silver-apex-cables/"}
  ]},
+ "andante-largo": {"site": null, "ended": false, "items": [
+  {"n": "ALT-520 SUB/T", "k": "Accessory", "u": "https://www.phileweb.com/news/audio/200912/22/9627.html"},
+  {"n": "ALT-600 SUB/T", "k": "Accessory", "u": "https://www.phileweb.com/news/audio/200912/22/9627.html"},
+  {"n": "Rigid Table ALT-12", "k": "Accessory", "u": "https://www.phileweb.com/news/audio/200912/22/9627.html"},
+  {"n": "Rigid Table ALT-520T", "k": "Accessory", "y": 2009, "u": "https://www.phileweb.com/news/audio/200912/22/9627.html"},
+  {"n": "Rigid Table ALT-600T", "k": "Accessory", "y": 2009, "u": "https://www.phileweb.com/news/audio/200912/22/9627.html"},
+  {"n": "Silent Mount SM-5FT", "k": "Accessory", "y": 2009, "u": "https://www.phileweb.com/news/audio/200912/22/9627.html"}
+ ]},
+ "angstrom-research": {"site": null, "ended": false, "items": [
+  {"n": "Angstrom 200", "k": "Processor", "s": 0, "u": "https://forum.audiogon.com/discussions/angstrom-200-preamp"}
+ ]},
  "ansuz-acoustics": {"site": null, "ended": false, "items": [
   {"n": "Sortz", "k": "Accessory", "u": "https://www.analogueseduction.net/rca-din-hdmi-connectors-adaptors-couplers-and-attenuators/ansuz-sortz-c3-termination-connector-lan-rj45.html"},
   {"n": "Sparkz", "k": "Accessory", "u": "https://www.analogueseduction.net/rca-din-hdmi-connectors-adaptors-couplers-and-attenuators/ansuz-sparkz-noise-reduction-harmonizer.html"},
@@ -1048,7 +1076,9 @@
   {"n": "PowerSwitch X-TC", "k": "Streamer", "u": "https://www.hifireport.com/ansuz-power-switch-x-tc-network-switch-review/"}
  ]},
  "antelope-audio": {"site": null, "ended": false, "items": [
-  {"n": "Zodiac Platinum", "k": "DAC", "u": "https://hometheaterhifi.com/reviews/dac/antelope-audio-zodiac-platinum-dac-with-10m-rubidium-clock/"}
+  {"n": "Zodiac Gold", "k": "DAC", "u": "https://www.whathifi.com/antelope/zodiac-goldvoltikus/review"},
+  {"n": "Zodiac Platinum", "k": "DAC", "u": "https://hometheaterhifi.com/reviews/dac/antelope-audio-zodiac-platinum-dac-with-10m-rubidium-clock/"},
+  {"n": "Zodiac Platinum DSD", "k": "DAC", "u": "https://vintageking.com/products/antelope-audio-zodiac-platinum-dsd-dac"}
  ]},
  "anthem": {"site": null, "ended": false, "items": [
   {"n": "AVM 50v", "k": "Digital processor", "u": "https://hometheaterhifi.com/reviews/receiver-processor/receivers/anthem-avm50v-audiovideo-processor/"},
@@ -1096,6 +1126,20 @@
   {"n": "Duet", "k": "Audio Interface", "y": 2007, "u": "http://apogeedigital.com/pdf/7010-0063-0160_duet_quickstart_guide-january_2013_final_web.pdf"},
   {"n": "Groove", "k": "DAC", "u": "https://www.likehifi.de/allgemein/sennheiser-hd-800-hd-650-mit-apogee-groove-feinaufgeloeste-klangwunder/"},
   {"n": "ONE", "k": "DAC", "u": "https://hometheaterhifi.com/reviews/audio-player/portable-audio/portable-headphone-dac-amp-roundup-apogee-one-centrance-mini-m8-oppo-ha-2-v-moda-vamp-verza/"}
+ ]},
+ "apollo": {"site": null, "ended": false, "items": [
+  {"n": "A1", "k": "Accessory", "u": "https://www.whathifi.com/apollo/a1/review"},
+  {"n": "Aria", "k": "Accessory", "u": "https://www.worldradiohistory.com/UK/Hi-Fi-World/1994/Hi-Fi-World-1994-09.pdf"},
+  {"n": "AZ5", "k": "Accessory", "u": "https://forums.whathifi.com/threads/are-the-apollo-az-5s-speaker-stands-any-good.16708/latest"},
+  {"n": "Cyclone 5", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-cyclone-5-speaker-stands/"},
+  {"n": "Cyclone 6", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-cyclone-6-speaker-stands/"},
+  {"n": "Cyclone 7", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-cyclone-7-speaker-stands/"},
+  {"n": "Duet 5", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-duet-5-speaker-stands/"},
+  {"n": "Duet 6", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-duet-6-speaker-stands/"},
+  {"n": "Podium 10", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-podium-10-hi-fi-stand-3-tier/"},
+  {"n": "Podium 6", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-podium-6-hi-fi-stand-3-tier/"},
+  {"n": "Storm 10", "k": "Accessory", "u": "https://www.hifix.co.uk/product/apollo-storm-10-hi-fi-stand-3-tier/"},
+  {"n": "Zeus", "k": "Accessory", "u": "https://www.whathifi.com/apollo/zeus/specs"}
  ]},
  "april-music": {"site": null, "ended": false, "items": [
   {"n": "DP1", "k": "DAC", "u": "https://soundstagehifi.com/index.php/equipment-reviews/346-eximus-dp1-digital-to-analog-converterpreamplifierheadphone-amplifier"},
@@ -1234,7 +1278,8 @@
   {"n": "LA-1", "k": "Preamplifier", "u": "https://www.dagogo.com/artemis-labs-la-1-preamplifier-ph-1-phono-preamplifier-review/"}
  ]},
  "artisan-fidelity": {"site": null, "ended": false, "items": [
-  {"n": "Garrard 301 Statement", "k": "Turntable", "u": "https://www.dagogo.com/artisan-fidelity-garrard-301-statement-review/"}
+  {"n": "Garrard 301 Statement", "k": "Turntable", "u": "https://www.dagogo.com/artisan-fidelity-garrard-301-statement-review/"},
+  {"n": "Garrard 301 Statement SE", "k": "Turntable", "u": "https://www.monoandstereo.com/?p=75811"}
  ]},
  "ascend-acoustics": {"site": null, "ended": false, "items": [
   {"n": "Sierra-2", "k": "Loudspeaker", "u": "https://positive-feedback.com/reviews/hardware-reviews/ascend-acoustics-sierra-2-loudspeaker/"},
@@ -1302,6 +1347,10 @@
   {"n": "Mavros", "k": "Speaker cable", "u": "https://www.analogueseduction.net/terminated/atlas-mavros-grun-speaker-cables.html"}
  ]},
  "atma-sphere": {"site": null, "ended": false, "items": [
+  {"n": "Class D Monoblock", "k": "Power amplifier", "u": "https://hifiplus.com/articles/atma-sphere-music-systems-class-d-amplifier/"},
+  {"n": "M-60 Mk 3.3", "k": "Power amplifier", "u": "https://hifiplus.com/articles/atma-sphere-m-60-mk-3-3-otl-monoblock-amplifiers/"},
+  {"n": "M-60 Mk II.2", "k": "Power amplifier", "u": "https://enjoythemusic.com/magazine/equipment/0303/atmaspherem60mkii2.htm"},
+  {"n": "S-30 Mk 3.3", "k": "Power amplifier", "u": "https://www.theabsolutesound.com/articles/atma-sphere-s-30-mk-33-otl-power-amplifier/"},
   {"n": "UV-1", "k": "Preamplifier", "u": "https://positive-feedback.com/reviews/hardware-reviews/the-atma-sphere-ultraviolet-uv-1-preamplifier/"},
   {"n": "MP-1", "k": "Tube Preamplifier", "y": 1989, "u": "http://www.atma-sphere.com/en/mp-1.html"}
  ]},
@@ -1406,6 +1455,14 @@
   {"n": "AC-300C/AC-400C", "k": "Tonearm", "s": 0, "y": 1975, "u": "https://audio-database.com/AUDIOCRAFT/etc/ac-400c.html"},
   {"n": "AR-110", "k": "Turntable", "s": 0, "y": 1983, "u": "https://audio-database.com/AUDIOCRAFT/player/ar-110.html"}
  ]},
+ "audio-developments": {"site": null, "ended": false, "items": [
+  {"n": "AD071", "k": "Mixer", "u": "https://soniccircus.com/product/audio-developments-ad071-mobile-movie-tone-mixer/"},
+  {"n": "AD114", "k": "Mixer", "u": "https://soniccircus.com/product/audio-developments-ad114-mini-edit-mixer/"},
+  {"n": "AD144", "k": "Mixer", "u": "https://soniccircus.com/product/audio-developments-ad144-studio-remote-mixer/"},
+  {"n": "AD145 Pico", "k": "Mixer", "s": 0, "u": "https://reverb.com/item/97967364-audio-developments-ad-145-pico-mixer-original-1970s-vintage-uk-broadcast-mixer-with-power-supply-flight-case"},
+  {"n": "AD149", "k": "Mixer", "u": "https://soniccircus.com/product/audio-developments-ad149-location-film-mixer/"},
+  {"n": "AD256", "k": "Mixer", "u": "https://soniccircus.com/product/audio-developments-ad256-drama-film-location-mixer/"}
+ ]},
  "audio-exklusiv": {"site": null, "ended": false, "items": [
   {"n": "P2", "k": "Preamplifier", "u": "https://www.dagogo.com/audio-exklusiv-p2-phono-preamplifier-review/"},
   {"n": "P3.1", "k": "Preamplifier", "u": "https://www.dagogo.com/audio-exklusiv-electrostatic-p3-1-panels-review/"}
@@ -1434,10 +1491,29 @@
   {"n": "Stealth Mini", "k": "Power", "s": 0, "u": "https://enjoythemusic.com/magazine/equipment/0408/audio_magic_stealth_mini.htm"},
   {"n": "Oracle", "k": "Power Conditioner", "u": "http://6moons.com/audioreviews/audiomagic5/1.html"}
  ]},
+ "audio-matiere": {"site": null, "ended": true, "items": [
+  {"n": "Equilibre", "k": "Power amplifier", "s": 0, "u": "https://ag-forum.herokuapp.com/posts/1042425"},
+  {"n": "Ultima", "k": "Power amplifier", "s": 0, "u": "https://ag-forum.herokuapp.com/posts/1042425"}
+ ]},
  "audio-note-japan": {"site": null, "ended": false, "items": [
+  {"n": "KSL-SFz", "k": "Accessory", "s": 0, "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "IO-XP", "k": "Cartridge", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
   {"n": "Ongaku", "k": "Integrated amplifier", "s": 0, "u": "https://positive-feedback.com/high-fidelity/kondo-ongaku-integrated-amplifier/"},
+  {"n": "Overture II", "k": "Integrated amplifier", "u": "https://parttimeaudiophile.com/2018/05/09/review-kondo-overture-ii-integrated-amplifier-and-ge-1-phono-amplifier/"},
+  {"n": "KSL-LPz", "k": "Interconnect", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "Ls-41", "k": "Interconnect", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "Theme 41", "k": "Interconnect", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
   {"n": "Audio Note Japan Gaku-On", "k": "Monoblock Power Amplifier", "s": 0, "y": 1993, "u": "https://www.soundandvision.com/content/audio-note-gaku-monoblock-power-amp"},
-  {"n": "Kagura", "k": "Preamplifier", "u": "https://www.hifireport.com/kondo-kagura-vacuum-tube-power-amplifier-review/"}
+  {"n": "GE-1", "k": "Phono stage", "u": "https://parttimeaudiophile.com/2018/05/09/review-kondo-overture-ii-integrated-amplifier-and-ge-1-phono-amplifier/"},
+  {"n": "GE-10i", "k": "Phono stage", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "ACz-Avocado", "k": "Power", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "Kagura 2i", "k": "Power amplifier", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "G-1000i", "k": "Preamplifier", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "G-70", "k": "Preamplifier", "u": "https://stereotimes.com/post/audio-note-ongaku-integrated-g70-preamp-and-ge1-phono-stage/"},
+  {"n": "Kagura", "k": "Preamplifier", "u": "https://www.hifireport.com/kondo-kagura-vacuum-tube-power-amplifier-review/"},
+  {"n": "KSL-SPz", "k": "Speaker cable", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "SPs-2.7", "k": "Speaker cable", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"},
+  {"n": "Ginga", "k": "Turntable", "u": "https://stereophile.com/content/glory-and-hallelujah-my-time-kondo-audio-note"}
  ]},
  "audio-note-uk": {"site": null, "ended": false, "items": [
   {"n": "AN-S8", "k": "Accessory", "u": "https://www.dagogo.com/audio-note-an-s8-phono-amplifier-review/"},
@@ -1522,6 +1598,12 @@
   {"n": "Reference 3.1", "k": "Integrated amplifier", "u": "https://www.dagogo.com/audio-space-reference-3-1-integrated-tube-amplifier-review/"},
   {"n": "LS3/5A", "k": "Loudspeaker", "u": "https://www.dagogo.com/audio-space-ls-35a-bookshelf-speakers-review/"}
  ]},
+ "audio-synthesis": {"site": null, "ended": false, "items": [
+  {"n": "DAX", "k": "DAC", "s": 0, "u": "https://forum.audiogon.com/discussions/audio-synthesis-dax-1994"},
+  {"n": "DAX Decade", "k": "DAC", "s": 0, "u": "https://www.hifi-advice.com/blog/?p=9"},
+  {"n": "DAX-2", "k": "DAC", "s": 0, "u": "https://www.hifi-advice.com/blog/?p=9"},
+  {"n": "Passion", "k": "Preamplifier", "s": 0, "u": "http://www.soundstagenetwork.com/tm_01.htm"}
+ ]},
  "audio-technica": {"site": null, "ended": false, "items": [
   {"n": "AT660T/OCC", "k": "Accessory", "s": 0, "y": 1993, "u": "https://audio-database.com/AUDIO-TECHNICA/etc/at660t-occ.html"},
   {"n": "Head shell", "k": "Accessory", "s": 0, "y": 1993, "u": "https://audio-database.com/AUDIO-TECHNICA/etc/headshell.html"},
@@ -1551,7 +1633,12 @@
   {"n": "TFA-9501", "k": "Power amplifier", "u": "https://positive-feedback.com/high-fidelity/audio-tekne-tfa-9501-preamplifier-tm-8801-power-amplifiers-and-tea-8695-phonostage/"}
  ]},
  "audiokinesis": {"site": null, "ended": false, "items": [
-  {"n": "Dream Maker", "k": "Loudspeaker", "u": "https://canadianhifi.com/shop/brochures-and-manuals/audio-kinesis-dream-maker-brochure/"}
+  {"n": "Auditorium Beta", "k": "Loudspeaker", "u": "https://d2dve11u4nyc18.cloudfront.net/discussions/audiokinesis-auditorium-beta-first-impressions"},
+  {"n": "Dream Maker", "k": "Loudspeaker", "u": "https://canadianhifi.com/shop/brochures-and-manuals/audio-kinesis-dream-maker-brochure/"},
+  {"n": "Jazz Module 2.0", "k": "Loudspeaker", "u": "https://app.audiogon.com/listings/full-range-audiokinesis-jazz-module-2-0-front-half-of-dream-maker-lcs-2014-06-05-speakers-84341-logan-ut"},
+  {"n": "Planetarium Beta", "k": "Loudspeaker", "u": "https://forum.audiogon.com/posts/1282901"},
+  {"n": "Zephrin 46", "k": "Loudspeaker", "u": "https://www.audioasylum.com/forums/otl/messages/3/36484.html"},
+  {"n": "Swarm", "k": "Subwoofer", "u": "https://www.theabsolutesound.com/?p=46353"}
  ]},
  "audiomeca": {"site": null, "ended": true, "items": [
   {"n": "Enkianthus", "k": "CD player", "s": 0, "u": "https://www.tnt-audio.com/sorgenti/enkianthus_e.html"},
@@ -2142,6 +2229,15 @@
   {"n": "dps", "k": "Turntable", "s": 0, "u": "https://www.stereophile.com/turntables/bauer_audio_dps_turntable"},
   {"n": "dps 3", "k": "Turntable", "u": "https://www.stereonet.com/forums/classifieds/item/24370-bauer-audio-dps-3-turntable/"}
  ]},
+ "beam-echo": {"site": null, "ended": true, "items": [
+  {"n": "Glyndebourne System", "k": "Accessory", "s": 0, "y": 1957, "u": "https://www.radiomuseum.org/r/beamecho_glyndebourne_system.html"},
+  {"n": "Avantic SL12-21", "k": "Loudspeaker", "s": 0, "u": "https://www.radiomuseum.org/r/beamecho_avantic_sl12_21.html"},
+  {"n": "Avantic DL7-35", "k": "Power amplifier", "s": 0, "y": 1956, "u": "https://www.radiomuseum.org/r/beamecho_avantic_dl7_35dl_73.html"},
+  {"n": "Avantic SPA11", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/beamecho_avantic_stereophonic_amplifier_spa_ii.html"},
+  {"n": "Avantic SP21", "k": "Preamplifier", "s": 0, "u": "https://www.radiomuseum.org/r/beamecho_avantic_stereophonic_pre_amplifier_control_unit.html"},
+  {"n": "SP21/2", "k": "Preamplifier", "s": 0, "u": "https://www.radiomuseum.org/r/beamecho_stereophonic_pre_amplifier_sp_212.html"},
+  {"n": "Avantic BM611", "k": "Tuner", "s": 0, "y": 1960, "u": "https://www.radiomuseum.org/r/beamecho_avantic_amfm_radio_tuner_bm611.html"}
+ ]},
  "beard-audio": {"site": null, "ended": true, "items": [
   {"n": "M70mkII", "k": "Power amplifier", "s": 0, "y": 1988, "u": "https://audio-database.com/BEARD/amp/m70mkii.html"},
   {"n": "P35mkII", "k": "Power amplifier", "s": 0, "y": 1988, "u": "https://audio-database.com/BEARD/amp/p35mkii.html"},
@@ -2187,10 +2283,18 @@
  ]},
  "bergmann": {"site": null, "ended": false, "items": [
   {"n": "Odin", "k": "Tonearm", "u": "https://positive-feedback.com/reviews/hardware-reviews/bergmann-audio-odin-linear-tracking-tonearm/"},
-  {"n": "Galder", "k": "Turntable", "u": "https://positive-feedback.com/hifi-statement/bergmann-audio-galder-record-player/"}
+  {"n": "Galder", "k": "Turntable", "u": "https://positive-feedback.com/hifi-statement/bergmann-audio-galder-record-player/"},
+  {"n": "Magne", "k": "Turntable", "u": "https://www.stereonet.com/reviews/bergmann-audio-magne-turntable-system-review"},
+  {"n": "Sindre", "k": "Turntable", "u": "https://6moons.com/audioreviews/bergmann/sindre.html"},
+  {"n": "Sleipner", "k": "Turntable", "u": "https://analogplanet.com/content/bergmann-audios-sleipner-reference-turntabletonearm-not-horsing-around"}
  ]},
  "berkeley-audio-design": {"site": "https://berkeleyaudiodesign.com/", "ended": false, "items": [
+  {"n": "Alpha USB Series 2", "k": "Accessory", "u": "https://www.theabsolutesound.com/articles/berkeley-audio-design-alpha-usb-series-2-noise-isolation-device/"},
+  {"n": "Alpha DAC Reference Series", "k": "DAC", "s": 0, "u": "https://www.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-reference-series"},
+  {"n": "Alpha DAC Reference Series 2", "k": "DAC", "s": 0, "u": "https://audiophilestyle.com/ca/reviews/berkeley-audio-design-alpha-dac-reference-series-2-review/"},
   {"n": "Alpha DAC Reference Series 3", "k": "DAC", "s": 1, "u": "https://www.berkeleyaudiodesign.com/alpha-dac-series-3"},
+  {"n": "Alpha DAC Reference Series 3P", "k": "DAC", "u": "https://www.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-reference-series-3p-and-alpha-usb-reference-series-noise-isolation-device/"},
+  {"n": "Alpha DAC Series 3", "k": "DAC", "u": "https://www.theabsolutesound.com/articles/berkeley-audio-design-alpha-dac-series-3-digital-to-analog-converter"},
   {"n": "Alpha USB Reference Series", "k": "Digital interface", "s": 1, "u": "https://www.berkeleyaudiodesign.com/alpha-usb-reference-series"}
  ]},
  "bespoke-audio-company": {"site": null, "ended": false, "items": [
@@ -2215,6 +2319,9 @@
   {"n": "Model 7500", "k": "Power Amplifier", "s": 0, "u": "https://www.worldradiohistory.com/Archive-All-BC/Archive-All-Audio/Mix-Magazine/80s/88/Mix-1988-01.pdf"},
   {"n": "Model 410", "k": "Power amplifier", "s": 0, "y": 1978, "u": "https://audio-database.com/BGW/amp/model410.html"},
   {"n": "Model 203", "k": "Preamplifier", "s": 0, "y": 1978, "u": "https://audio-database.com/BGW/amp/model203.html"}
+ ]},
+ "binson": {"site": null, "ended": true, "items": [
+  {"n": "Echorec 2 T7E", "k": "Accessory", "s": 0, "u": "https://radiomuseum.org/r/binson_echorec_2_t7e.html"}
  ]},
  "birdland-audio": {"site": null, "ended": true, "items": [
   {"n": "Odeon-ag", "k": "DAC", "s": 0, "u": "https://6moons.com/audioreviews/birdland/odeon_ag.html"},
@@ -2288,7 +2395,9 @@
   {"n": "Crimson 275", "k": "Tube Power Amplifier", "u": "https://www.audiosciencereview.com/forum/index.php?threads/carver-crimson-275-measurements.29271/page-13"}
  ]},
  "boenicke-audio": {"site": null, "ended": false, "items": [
+  {"n": "W11", "k": "Loudspeaker", "u": "https://hifiknights.com/reviews/speakers/boenicke-audio-w11"},
   {"n": "W5", "k": "Loudspeaker", "u": "https://www.hifireport.com/boenicke-w5-bookshelf-speakers-review/"},
+  {"n": "W5 SE", "k": "Loudspeaker", "u": "https://www.pressreader.com/australia/australian-hifi/20170101/282312499703425"},
   {"n": "W8", "k": "Loudspeaker", "u": "https://www.hifireport.com/boenicke-w8-floorstanding-loudspeaker-review/"},
   {"n": "P1", "k": "Power amplifier", "u": "https://6moons.com/audioreview_articles/boenicke-audio-p1-2nd-opinion/"}
  ]},
@@ -2353,7 +2462,13 @@
  ]},
  "boston-acoustics": {"site": null, "ended": false, "items": [
   {"n": "A400", "k": "Floorstanding Speaker", "u": "https://audiokarma.org/forums/threads/boston-acoustics-a400-general-help-info.801722/#post-11134776"},
-  {"n": "SoundWare", "k": "Loudspeaker", "u": "https://hometheaterhifi.com/press-releases/boston-acoustics-expands-popular-soundware-speaker-line-with-new-larger-commercial-mo/"}
+  {"n": "A25", "k": "Loudspeaker", "s": 0, "u": "https://www.soundandvision.com/content/boston-acoustics-25-speaker-system?qt-related_posts=0"},
+  {"n": "A360", "k": "Loudspeaker", "s": 0, "u": "https://www.techradar.com/reviews/audio-visual/hi-fi-and-audio/hi-fi-and-av-speakers/boston-acoustics-a360-loudspeaker-977740/review"},
+  {"n": "A40", "k": "Loudspeaker", "s": 0, "u": "https://www.stereophile.com/content/boston-acoustics-a40-loudspeaker-specification"},
+  {"n": "A40 Series II", "k": "Loudspeaker", "s": 0, "u": "https://forum.polkaudio.com/discussion/comment/36583/"},
+  {"n": "M350", "k": "Loudspeaker", "s": 0, "u": "https://stereophile.com/content/boston-acoustics-m350-loudspeaker"},
+  {"n": "SoundWare", "k": "Loudspeaker", "u": "https://hometheaterhifi.com/press-releases/boston-acoustics-expands-popular-soundware-speaker-line-with-new-larger-commercial-mo/"},
+  {"n": "VR-M50", "k": "Loudspeaker", "s": 0, "u": "https://audioasylum.com/reviews/Speakers/Boston-Acoustics/VR-M50/speakers/45504.html"}
  ]},
  "boulder": {"site": "https://boulderamp.com/", "ended": false, "items": [
   {"n": "866", "k": "Integrated amplifier", "s": 1, "u": "https://boulderamp.com/products/866-integrated/"},
@@ -2500,6 +2615,20 @@
   {"n": "CES1020", "k": "Preamplifier", "s": 0, "y": 1974, "u": "https://audio-database.com/BRAUN/amp/ces1020.html"},
   {"n": "PS 500", "k": "Turntable", "s": 0, "y": 1968, "u": "https://hifinews.com/content/braun-ps-500-turntable"}
  ]},
+ "brenell": {"site": null, "ended": true, "items": [
+  {"n": "Mark 5 Series 3 Record/Playback Amplifier", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/brennel_recordplayback_amplifier.html"},
+  {"n": "Hi-Fi Tape Link", "k": "Preamplifier", "s": 0, "u": "https://www.radiomuseum.org/r/brennel_hi_fi_tape_link.html"},
+  {"n": "Mark 5", "k": "Tape deck", "s": 0, "y": 1958, "u": "https://www.radiomuseum.org/r/brennel_trmk5_mk_5.html"},
+  {"n": "Mark 5 Series 2", "k": "Tape deck", "s": 0, "y": 1962, "u": "https://www.radiomuseum.org/r/brennel_series_2_mark_5.html"},
+  {"n": "Mark 5 Series 3A", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/brennel_mark_5_series_3a.html"},
+  {"n": "Mark 5 Type M", "k": "Tape deck", "s": 0, "y": 1962, "u": "https://www.radiomuseum.org/r/brennel_type_m_mark_5.html"},
+  {"n": "Mark 5 Type M Series 3", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/brennel_type_m_mark_5_series_3.html"},
+  {"n": "ST200", "k": "Tape deck", "s": 0, "y": 1970, "u": "https://www.radiomuseum.org/r/brennel_st_stereo_st200.html"},
+  {"n": "STB1", "k": "Tape deck", "s": 0, "y": 1963, "u": "https://www.radiomuseum.org/r/brennel_stb1.html"},
+  {"n": "STB2", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/brennel_stbstb.html"},
+  {"n": "Three Star Stereo", "k": "Tape deck", "s": 0, "y": 1959, "u": "https://www.radiomuseum.org/r/brennel_stereo_recorder_three_star.html"},
+  {"n": "TR Mk II", "k": "Tape deck", "s": 0, "y": 1956, "u": "https://www.radiomuseum.org/r/brennel_tape_recorder_tr_mk_ii.html"}
+ ]},
  "bricasti-design": {"site": "https://bricasti.com/", "ended": false, "items": [
   {"n": "M15 Pro", "k": "Power amplifier", "s": 1, "u": "https://www.bricasti.com/en/pro/m15pro.php"},
   {"n": "M25 Pro", "k": "Power amplifier", "s": 1, "u": "https://www.bricasti.com/en/pro/m25pro.php"},
@@ -2539,14 +2668,23 @@
  ]},
  "brodmann": {"site": null, "ended": false, "items": [
   {"n": "F1", "k": "Floorstanding Speaker", "y": 2010, "u": "https://www.audiogon.com/listings/full-range-brodmann-festival-f1-floor-standing-speakers-2017-01-05-speakers-93619-clovis-ca"},
+  {"n": "F2", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/brodmann-f2/"},
   {"n": "VC 1", "k": "Loudspeaker", "u": "https://www.hifireport.com/brodmann-vc-1-floorstanding-speaker-review/"},
-  {"n": "VC 7", "k": "Loudspeaker", "u": "https://www.hifireport.com/brodmann-vc-7-speaker-review/"}
+  {"n": "VC 7", "k": "Loudspeaker", "u": "https://www.hifireport.com/brodmann-vc-7-speaker-review/"},
+  {"n": "VC2", "k": "Loudspeaker", "u": "https://www.stereotimes.com/?p=4340"}
  ]},
  "brook": {"site": null, "ended": true, "items": [
   {"n": "10C3", "k": "Power amplifier", "s": 0, "u": "https://radiomuseum.org/r/brook_high_quality_audio_ampli.html"},
   {"n": "12A3", "k": "Power amplifier", "s": 0, "u": "https://radiomuseum.org/r/brook_12a312_a.html"},
   {"n": "22A2", "k": "Power amplifier", "s": 0, "u": "https://radiomuseum.org/r/brook_22a22.html"},
   {"n": "Model 7", "k": "Preamplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.dk/2014/08/"}
+ ]},
+ "bruel-kjaer": {"site": null, "ended": false, "items": [
+  {"n": "4003", "k": "Microphone", "s": 0, "u": "https://gammaelectronics.xyz/audio_11-1984_bruel-kjaer.html"},
+  {"n": "4007", "k": "Microphone", "s": 0, "u": "https://gammaelectronics.xyz/audio_11-1984_bruel-kjaer.html"},
+  {"n": "2603 Microphone Amplifier", "k": "Power amplifier", "s": 0, "u": "https://radiomuseum.org/r/bruelkjae_microphone_amplifier_2603.html"},
+  {"n": "2606 Measuring Amplifier", "k": "Power amplifier", "s": 0, "u": "https://radiomuseum.org/r/bruelkjae_measuring_amplifier_2_200_000_hz_2606.html"},
+  {"n": "7005", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/bruelkjae_portable_instrumentation_tape_recorder_7005.html"}
  ]},
  "bryston": {"site": null, "ended": false, "items": [
   {"n": "10B", "k": "Accessory", "s": 0, "y": 2000, "u": "https://audio-database.com/BRYSTON/etc/10b.html"},
@@ -2657,6 +2795,12 @@
   {"n": "Silver Series", "k": "Interconnect", "u": "https://positive-feedback.com/Issue36/crl_silver.htm"},
   {"n": "Silver Reference", "k": "Interconnect Cable", "u": "https://www.audiogon.com/listings/lisb7h14-revelation-audio-labs-cryosilver-reference-umbilical-cable-gold-note-supratek-cary-tube"}
  ]},
+ "cable-talk": {"site": null, "ended": false, "items": [
+  {"n": "Cable Talk 3", "k": "Speaker cable", "s": 0, "u": "https://theartofsound.net/forum/archive/index.php/t-17926.html"},
+  {"n": "Cable Talk 3.1", "k": "Speaker cable", "s": 0, "u": "https://theartofsound.net/forum/archive/index.php/t-17926.html"},
+  {"n": "Cable Talk 4.1", "k": "Speaker cable", "s": 0, "u": "https://theartofsound.net/forum/archive/index.php/t-17926.html"},
+  {"n": "Theatre 2.1", "k": "Speaker cable", "s": 0, "u": "https://theartofsound.net/forum/archive/index.php/t-17926.html"}
+ ]},
  "cairn": {"site": null, "ended": true, "items": [
   {"n": "TORNADO", "k": "CD player", "s": 0, "y": 2008, "u": "https://audio-database.com/CAIRN/player/tornado.html"},
   {"n": "4808", "k": "Integrated Amplifier", "s": 0, "y": 1998, "u": "https://www.diyaudio.com/community/threads/cairn-4808-amplifier-repair-help.340605/page-3"}
@@ -2738,6 +2882,29 @@
   {"n": "Iridium", "k": "Interconnect", "u": "https://www.analogueseduction.net/mains-cables/cardas-iridium-mains-cable-uk-version.html"},
   {"n": "Parsec", "k": "Interconnect", "u": "https://www.analogueseduction.net/analogue-interconnects/cardas-parsec-analogue-interconnects.html"},
   {"n": "Crosslink", "k": "Speaker cable", "u": "https://hmmusic.ch/produkt/cardas-crosslink-interconnect-paar/"}
+ ]},
+ "carfrae": {"site": null, "ended": true, "items": [
+  {"n": "Big Horn", "k": "Loudspeaker", "s": 0, "u": "https://www.audiogon.com/listings/lis7c699"},
+  {"n": "Little Big Horn", "k": "Loudspeaker", "s": 0, "u": "https://www.diyaudio.com/community/threads/little-big-horn.146630/post-1866773"}
+ ]},
+ "carlsson": {"site": null, "ended": true, "items": [
+  {"n": "Carlsson OA-50", "k": "Loudspeaker", "s": 0, "y": 1984, "u": "https://carlssonplanet.com/en/speakers/produced/carlsson-oa-50/"},
+  {"n": "Carlsson OA-50.2", "k": "Loudspeaker", "s": 0, "y": 1996, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Carlsson OA-51", "k": "Loudspeaker", "s": 0, "y": 1983, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Carlsson OA-52", "k": "Loudspeaker", "s": 0, "y": 1984, "u": "https://carlssonplanet.com/en/?p=1462"},
+  {"n": "Carlsson OA-52.2", "k": "Loudspeaker", "s": 0, "y": 1996, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Carlsson OA-52.3", "k": "Loudspeaker", "s": 0, "y": 2002, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Carlsson OA-58", "k": "Loudspeaker", "s": 0, "y": 2003, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-116", "k": "Loudspeaker", "s": 0, "y": 1975, "u": "https://carlssonplanet.com/en/speakers/produced/sonab-oa-116/"},
+  {"n": "Sonab OA-12", "k": "Loudspeaker", "s": 0, "y": 1973, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-14", "k": "Loudspeaker", "s": 0, "y": 1973, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-2212", "k": "Loudspeaker", "s": 0, "y": 1976, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-4", "k": "Loudspeaker", "s": 0, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-5", "k": "Loudspeaker", "s": 0, "y": 1966, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-6", "k": "Loudspeaker", "s": 0, "y": 1966, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OA-6 Mk II", "k": "Loudspeaker", "s": 0, "y": 1970, "u": "https://carlssonplanet.com/en/speakers/history-of-the-carlsson-loudpeakers/"},
+  {"n": "Sonab OD-11", "k": "Loudspeaker", "s": 0, "y": 1974, "u": "https://carlssonplanet.com/en/speakers/produced/sonab-od-11/"},
+  {"n": "Sonab V-1", "k": "Loudspeaker", "s": 0, "u": "https://carlssonplanet.com/en/speakers/produced/sonab-v-1/"}
  ]},
  "carver": {"site": null, "ended": true, "items": [
   {"n": "M-200t", "k": "Power amplifier", "s": 0, "y": 1985, "u": "https://audio-database.com/CARVER/amp/m-200t.html"},
@@ -2916,6 +3083,10 @@
   {"n": "Reference Two", "k": "Cartridge", "u": "https://positive-feedback.com/reviews/hardware-reviews/charisma-reference-two-moving-coil-cartridge-honey-midrange/"},
   {"n": "Signature One", "k": "Cartridge", "u": "https://positive-feedback.com/hifi-statement/charisma-audio-signature-one-moving-coil-pickup/"}
  ]},
+ "chartwell": {"site": null, "ended": true, "items": [
+  {"n": "LS3/5 (Graham Audio)", "k": "Loudspeaker", "s": 0, "u": "https://www.soundonsound.com/reviews/graham-audio-chartwell-ls35"},
+  {"n": "LS6 (Graham Audio)", "k": "Loudspeaker", "s": 0, "u": "https://www.soundonsound.com/reviews/graham-audio-chartwell-ls6"}
+ ]},
  "chesky": {"site": null, "ended": false, "items": [
   {"n": "LC1", "k": "Loudspeaker", "u": "https://enjoythemusic.com/magazine/equipment/0725/Chesky_Audio_LC1_Bookshelf_Monitor_Loudspeaker_Review.htm"},
   {"n": "LC1.2", "k": "Loudspeaker", "u": "https://www.avnirvana.com/threads/chesky-audio-unveils-new-lc1-2-and-lc2-2-speakers-at-capital-audiofest-2026.17483/latest"},
@@ -3072,6 +3243,19 @@
   {"n": "PowerBRIDGE-8 Silver", "k": "Power conditioner", "u": "https://www.piyanas.com/product/4266/Powerbridge-8Silver20A"},
   {"n": "PowerBRIDGE-EX", "k": "Power conditioner", "u": "https://www.piyanas.com/product/7127/Powerbridge-EX"}
  ]},
+ "clements": {"site": null, "ended": true, "items": [
+  {"n": "103di", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "208di", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "308di", "k": "Loudspeaker", "s": 0, "u": "https://www.stereonet.com/forums/topic/420183-very-rare-clements-308di-speakers-in-almost-excellent-condition-only-380/"},
+  {"n": "600si", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "DI Pro 300EX", "k": "Loudspeaker", "s": 0, "u": "https://www.stereonet.com/forums/topic/464548-wts-clements-di-pro-300ex-floorstander-loudspeakers/"},
+  {"n": "GR-6", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "GR-8", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "IR8", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "Little D", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "Reference 1", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"},
+  {"n": "RT-7", "k": "Loudspeaker", "s": 0, "u": "https://forum.audiogon.com/discussions/clements-audio-speakers"}
+ ]},
  "clones-audio": {"site": null, "ended": false, "items": [
   {"n": "Asher", "k": "DAC", "u": "https://www.monoandstereo.com/?p=17249"},
   {"n": "Sheva", "k": "DAC", "u": "https://hifipig.com/clones-audio-sheva-dac"},
@@ -3095,6 +3279,14 @@
  "coincident": {"site": null, "ended": false, "items": [
   {"n": "Total Eclipse", "k": "Floorstanding loudspeaker", "y": 2000, "u": "https://www.stereonet.com/forums/topic/69113-sold-fs-coincident-speaker-technology-total-eclipse-loudspeaker-pair/#comment-1163805"},
   {"n": "Total Victory IV", "k": "Loudspeaker", "u": "https://www.dagogo.com/coincident-speaker-technology-total-victory-iv-floorstanding-speakers-review/"}
+ ]},
+ "coles": {"site": null, "ended": true, "items": [
+  {"n": "4030L", "k": "Microphone", "s": 0, "u": "https://www.canford.co.uk/Products/2020699/92-389_COLES-4030L-MICROPHONE-Ribbon"},
+  {"n": "4038", "k": "Microphone", "s": 0, "u": "https://www.canford.co.uk/Products/92-391_COLES-4038-MICROPHONE-Ribbon"},
+  {"n": "4040", "k": "Microphone", "s": 0, "u": "https://www.canford.co.uk/Products/2020699/92-368_COLES-4040-MICROPHONE-Ribbon"},
+  {"n": "4050", "k": "Microphone", "s": 0, "u": "https://www.canford.co.uk/Products/2020699/92-387_COLES-4050-MICROPHONE-Ribbon"},
+  {"n": "4104", "k": "Microphone", "s": 0, "u": "https://www.canford.co.uk/Products/92-392_COLES-4104-MICROPHONE-Lip"},
+  {"n": "4115", "k": "Microphone", "s": 0, "u": "https://www.canford.co.uk/Products/92-393_COLES-4115-MICROPHONE-Lip"}
  ]},
  "collaro": {"site": null, "ended": true, "items": [
   {"n": "4T200", "k": "Turntable", "s": 0, "u": "https://www.stereonet.com/forums/topic/325015-4t-200-collaro-transcription-turntable/"},
@@ -3258,6 +3450,15 @@
   {"n": "T-50", "k": "Tuner", "s": 0, "y": 1965, "u": "https://audio-database.com/CORAL/tuner/t-50-e.html"},
   {"n": "CP-301/CP-301u", "k": "Turntable", "s": 0, "y": 1960, "u": "https://audio-database.com/CORAL/player/cp-301.html"},
   {"n": "CP-701/CP-701u", "k": "Turntable", "s": 0, "u": "https://audio-database.com/CORAL/player/cp-700-e.html"}
+ ]},
+ "core-audio": {"site": null, "ended": false, "items": [
+  {"n": "AD-2", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"},
+  {"n": "MOD2 V.2", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"},
+  {"n": "MOD3 V.2", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"},
+  {"n": "plyKRAFT 3L", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"},
+  {"n": "plyKRAFT 4L", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"},
+  {"n": "Riser", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"},
+  {"n": "twiG", "k": "Accessory", "u": "https://audiogon.com/bluebook/brands/core-audio-designs"}
  ]},
  "cornered-audio": {"site": null, "ended": false, "items": [
   {"n": "C3", "k": "Loudspeaker", "u": "https://www.richersounds.com/cornered-audio-c3-single-black-1/"},
@@ -3470,7 +3671,15 @@
  ]},
  "davone": {"site": null, "ended": false, "items": [
   {"n": "Riva", "k": "Floorstanding Speaker", "y": 2016, "u": "https://www.riva-manufaktur.ch/%c3%bcber-uns"},
-  {"n": "Rithm", "k": "Loudspeaker", "u": "https://www.dagogo.com/davone-rithm-floorstanding-speakers-review/"}
+  {"n": "Mojo", "k": "Loudspeaker", "u": "https://www.hifipig.com/davone-mojo-loudspeakers/"},
+  {"n": "Ray", "k": "Loudspeaker", "u": "https://www.tonepublications.com/tag/ray/"},
+  {"n": "Reference One", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/davone-reference-one-floorstanding-loudspeaker/"},
+  {"n": "Reference Three", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/davone-reference-three/"},
+  {"n": "Rithm", "k": "Loudspeaker", "u": "https://www.dagogo.com/davone-rithm-floorstanding-speakers-review/"},
+  {"n": "Solo", "k": "Loudspeaker", "u": "https://www.sightandsoundgalleria.com.au/product/davone-solo-loudspeakers-walnut/"},
+  {"n": "Studio", "k": "Loudspeaker", "u": "https://hometechnologyreview.com/davone-studio-loudspeaker-reviewed/"},
+  {"n": "Twist", "k": "Loudspeaker", "u": "https://gcaudio.com/products/davone-twist-loudspeakers"},
+  {"n": "Meander", "k": "Streamer", "u": "https://hifiplus.com/articles/davone-meander-all-in-one-system/"}
  ]},
  "dayens": {"site": null, "ended": false, "items": [
   {"n": "Ampino", "k": "Integrated amplifier", "u": "http://www.6moons.com/audioreviews/dayens/ampino_2.html"},
@@ -3553,6 +3762,36 @@
   {"n": "ProCinema 600", "k": "Loudspeaker", "u": "https://en.wikipedia.org/wiki/Definitive_Technology"},
   {"n": "W Studio", "k": "Loudspeaker", "u": "https://www.likehifi.de/test/soundbars-2/test-definitive-technology-w-studio-micro-wenig-kabel-viel-sound/"},
   {"n": "W7", "k": "Loudspeaker", "u": "https://www.likehifi.de/test/bluetooth-mobil/definitive-technology-w7-w9-wadapt-wamp-kabellose-klangspieler/"}
+ ]},
+ "denafrips": {"site": null, "ended": false, "items": [
+  {"n": "Gaia 15th DDC", "k": "Accessory", "s": 1, "u": "https://www.denafrips.com/gaia"},
+  {"n": "Hermes 15th DDC", "k": "Accessory", "s": 1, "u": "https://www.denafrips.com/hermes"},
+  {"n": "Iris 15th DDC", "k": "Accessory", "s": 1, "u": "https://www.denafrips.com/iris15th"},
+  {"n": "Ares 12th", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/ares-12th"},
+  {"n": "Ares 12th-1", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/ares-12th-1"},
+  {"n": "Ares 15th", "k": "DAC", "s": 1, "u": "https://www.denafrips.com/ares15th"},
+  {"n": "Ares II", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/ares-ii"},
+  {"n": "Enyo 15th", "k": "DAC", "s": 1, "u": "https://www.denafrips.com/enyo"},
+  {"n": "Pontus", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/pontus"},
+  {"n": "Pontus 15th", "k": "DAC", "s": 1, "u": "https://www.denafrips.com/pontus"},
+  {"n": "Pontus II", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/pontus-ii"},
+  {"n": "Pontus II 12th", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/pontus-ii-12th"},
+  {"n": "Terminator 15th", "k": "DAC", "s": 1, "u": "https://www.denafrips.com/terminator"},
+  {"n": "Terminator Plus", "k": "DAC", "u": "https://hifiknights.com/reviews/sources/denafrips-terminator-plus/"},
+  {"n": "Terminator Plus 15th", "k": "DAC", "s": 1, "u": "https://www.denafrips.com/terminator-plus"},
+  {"n": "Venus", "k": "DAC", "s": 0, "u": "https://radar.stereonet.com/model/denafrips/venus"},
+  {"n": "Venus 15th", "k": "DAC", "s": 1, "u": "https://www.denafrips.com/venus"},
+  {"n": "Venus II", "k": "DAC", "s": 0, "u": "https://hifi-advice.com/blog/review/digital-reviews/spdif-dac-reviews/denafrips-ares-ii-pontus-ii-venus-ii-and-terminator-plus/3"},
+  {"n": "Apollo 12th", "k": "Headphone amplifier", "s": 1, "u": "https://www.denafrips.com/apollo"},
+  {"n": "Artemis", "k": "Headphone amplifier", "s": 1, "u": "https://www.denafrips.com/artemis"},
+  {"n": "BIC-1000", "k": "Power", "s": 1, "u": "https://www.denafrips.com/product-page/denafrips-bic-1000"},
+  {"n": "BIC-500", "k": "Power", "s": 1, "u": "https://www.denafrips.com/bic500"},
+  {"n": "Hyperion 12th", "k": "Power amplifier", "s": 1, "u": "https://www.denafrips.com/hyperion"},
+  {"n": "Thallo 12th", "k": "Power amplifier", "s": 1, "u": "https://www.denafrips.com/thallo"},
+  {"n": "Athena 15th", "k": "Preamplifier", "s": 1, "u": "https://www.denafrips.com/athena"},
+  {"n": "Hades 15th", "k": "Preamplifier", "s": 1, "u": "https://www.denafrips.com/hades"},
+  {"n": "Arcas", "k": "Streamer", "s": 1, "u": "https://www.denafrips.com/arcas"},
+  {"n": "Arce", "k": "Streamer", "s": 1, "u": "https://www.denafrips.com/arce"}
  ]},
  "denon": {"site": null, "ended": false, "items": [
   {"n": "ASD-1R", "k": "Accessory", "s": 0, "y": 2006, "u": "https://audio-database.com/DENON-COLUMBIA/etc/asd-1r.html"},
@@ -4412,9 +4651,21 @@
   {"n": "PA3", "k": "Power Amplifier", "u": "https://www.hifinews.com/content/dnm-pa3-s-power-amp-not-headbangers"},
   {"n": "3D Six", "k": "Preamplifier", "u": "https://stereophile.com/content/dnm-3d-six-preamplifier"}
  ]},
+ "dodd-audio": {"site": null, "ended": true, "items": [
+  {"n": "Dual Mono 50W", "k": "Power amplifier", "s": 0, "u": "https://forum.polkaudio.com/discussion/168837/dodd-dual-mono-50w-tube-amp"},
+  {"n": "Battery Powered Tube Buffer", "k": "Preamplifier", "s": 0, "u": "https://www.dagogo.com/dodd-audio-battery-powered-tube-buffer-preamplifier-review/"},
+  {"n": "Battery Powered Tube Preamplifier", "k": "Preamplifier", "s": 0, "u": "https://10audio.com/?p=908"},
+  {"n": "ELP", "k": "Preamplifier", "s": 0, "u": "https://forum.polkaudio.com/discussion/comment/397003/"}
+ ]},
+ "doxa": {"site": null, "ended": false, "items": [
+  {"n": "Doxa 61", "k": "Power amplifier", "s": 0, "u": "https://www.diyaudio.com/community/threads/doxa-61-amplifier.325070/"},
+  {"n": "Doxa 70 SE", "k": "Power amplifier", "s": 0, "u": "https://www.diyaudio.com/community/goto/post?id=1487157"}
+ ]},
  "dr-feickert-analogue": {"site": null, "ended": false, "items": [
   {"n": "Blackbird", "k": "Turntable", "u": "https://6moons.com/audioreviews/feickert3/blackbird.html"},
-  {"n": "Firebird", "k": "Turntable", "u": "https://positive-feedback.com/part-time-audiophile/dr-feickert-analogue-firebird-turntable/"}
+  {"n": "Firebird", "k": "Turntable", "u": "https://positive-feedback.com/part-time-audiophile/dr-feickert-analogue-firebird-turntable/"},
+  {"n": "Volare", "k": "Turntable", "u": "https://www.musicdirect.com/news-and-features/video-review-dr-feickert-turntables"},
+  {"n": "Woodpecker", "k": "Turntable", "u": "https://positive-feedback.com/reviews/hardware-reviews/dr-feickert-woodpecker-turntable/"}
  ]},
  "ds-audio": {"site": null, "ended": false, "items": [
   {"n": "HS-001", "k": "Accessory", "u": "https://www.analogueseduction.net/headshells/ds-audio-hs-001-solid-head-shell.html"},
@@ -4464,8 +4715,19 @@
   {"n": "Signature SC-VI", "k": "Loudspeaker", "s": 0, "u": "https://stereophile.com/content/dunlavy-audio-labs-signature-sc-vi-loudspeaker-page-5"}
  ]},
  "duntech": {"site": null, "ended": true, "items": [
+  {"n": "Crown Prince", "k": "Loudspeaker", "s": 0, "u": "https://www.diyaudio.com/community/threads/understanding-john-dunlavys-crossover-designs-crown-prince.215019/page-4"},
+  {"n": "DSM-15", "k": "Loudspeaker", "s": 0, "u": "https://6moons.com/audioreviews/duntech/dsm15.html"},
   {"n": "Princess", "k": "Loudspeaker", "s": 0, "u": "https://en.wikipedia.org/wiki/Duntech"},
   {"n": "Sovereign", "k": "Loudspeaker", "s": 0, "u": "https://en.wikipedia.org/wiki/Duntech"}
+ ]},
+ "duson": {"site": null, "ended": true, "items": [
+  {"n": "PA-100", "k": "Power amplifier", "s": 0, "u": "https://www.diyaudio.com/community/goto/post?id=5533548"},
+  {"n": "PA-75", "k": "Power amplifier", "s": 0, "u": "https://www.diyaudio.com/community/goto/post?id=5533548"}
+ ]},
+ "dutch-dutch": {"site": null, "ended": false, "items": [
+  {"n": "8c Stand", "k": "Accessory", "s": 1, "u": "https://dutchdutch.com/products/speaker-stands-per-pair"},
+  {"n": "6c", "k": "Loudspeaker", "s": 1, "u": "https://dutchdutch.com/pages/6c"},
+  {"n": "8c", "k": "Loudspeaker", "s": 1, "u": "https://dutchdutch.com/pages/8c"}
  ]},
  "dynaco": {"site": null, "ended": true, "items": [
   {"n": "QD-1", "k": "Accessory", "s": 0, "y": 1973, "u": "https://audio-database.com/DYNACO-SCANDYNA/etc/qd-1.html"},
@@ -4561,10 +4823,16 @@
  "ear-yoshino": {"site": null, "ended": false, "items": [
   {"n": "EAR859", "k": "Integrated amplifier", "s": 0, "y": 1996, "u": "https://audio-database.com/EAR/amp/ear859.html"},
   {"n": "509", "k": "Monoblock Power Amplifier", "s": 1, "y": 1976, "u": "https://www.avmk.kz/amplifiers/usilitel-moshchnosti-e-a-r-yoshino-ear-509"},
-  {"n": "M-100A", "k": "Monoblock Power Amplifier", "u": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier"}
+  {"n": "M-100A", "k": "Monoblock Power Amplifier", "u": "https://stereophile.com/content/earyoshino-m100a-monoblock-power-amplifier"},
+  {"n": "834P", "k": "Phono stage", "u": "https://www.stereophile.com/content/ear-834p-phono-preamplifier"},
+  {"n": "88PB", "k": "Phono stage", "u": "https://www.stoneaudio.co.uk/products/ear-88pb-valve-phono-amplifier"},
+  {"n": "PhonoBox", "k": "Phono stage", "u": "https://www.hifinews.com/content/ear-phonobox-phono-mmmc-preamplifier"},
+  {"n": "868", "k": "Preamplifier", "u": "https://enjoythemusic.com/superioraudio/equipment/1013/ear_yoshino_868.htm"}
  ]},
  "earthworks": {"site": null, "ended": false, "items": [
-  {"n": "Sigma 6.2", "k": "Loudspeaker", "u": "https://www.stereophile.com/content/earthworks-sigma-62-loudspeaker"}
+  {"n": "Sigma 6.2", "k": "Loudspeaker", "u": "https://www.stereophile.com/content/earthworks-sigma-62-loudspeaker"},
+  {"n": "M30", "k": "Microphone", "u": "https://www.sweetwater.com/store/detail/M30"},
+  {"n": "1022", "k": "Preamplifier", "u": "https://www.sweetwater.com/store/detail/1022Pre"}
  ]},
  "eastern-electric": {"site": null, "ended": false, "items": [
   {"n": "BBA", "k": "Accessory", "u": "https://www.dagogo.com/eastern-electric-minimax-bba-preamplifier-review/"},
@@ -4732,6 +5000,16 @@
   {"n": "Horus 6B", "k": "Loudspeaker", "u": "https://www.hifireport.com/elipson-horus-6b-bluesound-powernode-edge-review/"},
   {"n": "BS50 Tribute", "k": "Reflector Loudspeaker", "u": "https://en.elipson.com/enceintes/edition"}
  ]},
+ "emi": {"site": null, "ended": true, "items": [
+  {"n": "DLS529", "k": "Loudspeaker", "s": 0, "u": "https://audiokarma.org/forums/threads/emi-dls529x.170513/"},
+  {"n": "STD 373/DLS", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/emi_amplifier_std_373dls.html"},
+  {"n": "RS114 Limiter", "k": "Processor", "s": 0, "y": 1956, "u": "https://www.radiomuseum.org/r/emi_limiter_rs114.html"},
+  {"n": "BTR I/C", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/emi_studio_magnetophon_btr_ic.html"},
+  {"n": "L2C", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/emi_portable_tape_recorder_l2.html"},
+  {"n": "TR50", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/emi_portable_tape_recorder_tr.html"},
+  {"n": "TR50B", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/emi_portable_tape_recorder_tr50b.html"},
+  {"n": "TR52", "k": "Tape deck", "s": 0, "u": "https://www.radiomuseum.org/r/emi_2_track_tape_recorder_tr52.html"}
+ ]},
  "eminent-technology": {"site": null, "ended": false, "items": [
   {"n": "LFT-11", "k": "Loudspeaker", "u": "https://positive-feedback.com/nos/eminent-technology-lft-11-planar-magnetic-multimedia-loudspeakers/"},
   {"n": "LFT-8b", "k": "Loudspeaker", "u": "https://www.dagogo.com/eminent-technology-lft-8b-floorstanding-speaker-review/"},
@@ -4797,6 +5075,10 @@
   {"n": "Speaker Noise Filter", "k": "Speaker Noise Filter", "u": "https://stereophile.com/content/noise-speakers-ever-use-enacom-filters"}
  ]},
  "energy": {"site": null, "ended": false, "items": [
+  {"n": "Reference Connoisseur RC-70", "k": "Loudspeaker", "s": 0, "u": "https://www.soundandvision.com/content/energy-reference-connoisseur-rc-70-speaker-system"},
+  {"n": "Take Classic", "k": "Loudspeaker", "s": 0, "u": "https://www.soundandvision.com/content/energy-take-classic-speaker-system-glance"},
+  {"n": "Veritas V-6.3", "k": "Loudspeaker", "s": 0, "u": "https://hometheaterhifi.com/reviews/speaker/surround-sound-speaker-systems-reviews/energy-veritas-v28-speakers-51-system/"},
+  {"n": "Veritas v2.3i", "k": "Loudspeaker", "s": 0, "u": "https://www.theabsolutesound.com/articles/energy-veritas-v23i-loudspeaker/"},
   {"n": "Veritas v2.8", "k": "Loudspeaker", "u": "https://hometheaterhifi.com/reviews/speaker/surround-sound-speaker-systems-reviews/energy-veritas-v28-speakers-51-system/"}
  ]},
  "engstrom": {"site": "https://engstromsound.com/", "ended": false, "items": [
@@ -4818,7 +5100,63 @@
   {"n": "SW-1", "k": "Subwoofer", "s": 0, "u": "https://www.audiogon.com/listings/lis9fdfa"}
  ]},
  "epicure": {"site": null, "ended": true, "items": [
-  {"n": "EPI-100", "k": "Loudspeaker", "s": 0, "y": 1970, "u": "https://audio-database.com/EPI/speaker/epi-100.html"}
+  {"n": "EPI 101", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi101.htm"},
+  {"n": "EPI 105", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi105.htm"},
+  {"n": "EPI 110", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi110.htm"},
+  {"n": "EPI 120", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi120.htm"},
+  {"n": "EPI 140", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi140.htm"},
+  {"n": "EPI 180", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi180.htm"},
+  {"n": "EPI 200", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi200.htm"},
+  {"n": "EPI 240", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi240.htm"},
+  {"n": "EPI 500", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi500.htm"},
+  {"n": "EPI 70", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi70.htm"},
+  {"n": "EPI A110", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a110.htm"},
+  {"n": "EPI A120", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a120.htm"},
+  {"n": "EPI A140", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a140.htm"},
+  {"n": "EPI A200", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a200.htm"},
+  {"n": "EPI A240", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a240.htm"},
+  {"n": "EPI A300", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a300.htm"},
+  {"n": "EPI A500", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a500.htm"},
+  {"n": "EPI A70", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-a70.htm"},
+  {"n": "EPI M100", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi100.htm"},
+  {"n": "EPI M1000", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi1000.htm"},
+  {"n": "EPI M150", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi150.htm"},
+  {"n": "EPI M201", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi201.htm"},
+  {"n": "EPI M201A", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi201a.htm"},
+  {"n": "EPI M202", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi202.htm"},
+  {"n": "EPI M250", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi250.htm"},
+  {"n": "EPI M350", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi350.htm"},
+  {"n": "EPI M400", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi400.htm"},
+  {"n": "EPI M50", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi50.htm"},
+  {"n": "EPI M60", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi60.htm"},
+  {"n": "EPI M601", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi601.htm"},
+  {"n": "EPI M602", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi602.htm"},
+  {"n": "EPI M90", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi90.htm"},
+  {"n": "EPI-100", "k": "Loudspeaker", "s": 0, "y": 1970, "u": "https://audio-database.com/EPI/speaker/epi-100.html"},
+  {"n": "Epicure 10", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-10.htm"},
+  {"n": "Epicure 1000", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-1000.htm"},
+  {"n": "Epicure 11", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-11.htm"},
+  {"n": "Epicure 14", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-14.htm"},
+  {"n": "Epicure 15", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-15.htm"},
+  {"n": "Epicure 20", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-20.htm"},
+  {"n": "Epicure 3.0", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-3.0.htm"},
+  {"n": "Epicure 400+", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-400.htm"},
+  {"n": "Epicure 5", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-5.htm"},
+  {"n": "LS 81", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-ls81.htm"},
+  {"n": "Magnus 10", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-magnus-10.htm"},
+  {"n": "Magnus 11", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-magnus-11.htm"},
+  {"n": "Magnus 12", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-magnus-12.htm"},
+  {"n": "Microtower 1", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-mt1.htm"},
+  {"n": "Microtower 2", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-mt2.htm"},
+  {"n": "Microtower 3", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-mt3.htm"},
+  {"n": "Time/Energy 100", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-te100.htm"},
+  {"n": "Time/Energy 120", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-te120.htm"},
+  {"n": "Time/Energy 320", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-te320.htm"},
+  {"n": "Time/Energy 360", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-te360.htm"},
+  {"n": "Time/Energy 70", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-te70.htm"},
+  {"n": "VCS 2000", "k": "Loudspeaker", "s": 0, "u": "https://www.humanspeakers.com/e/epi-vcs2000.htm"},
+  {"n": "Epicure Model One", "k": "Power amplifier", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-M1.htm"},
+  {"n": "Epicure Model Four", "k": "Preamplifier", "s": 0, "u": "https://www.humanspeakers.com/e/epicure-M4.htm"}
  ]},
  "epos": {"site": null, "ended": false, "items": [
   {"n": "ES14", "k": "Loudspeaker", "u": "https://zstereo.co.uk/2013/05/14/epos-es14/"},
@@ -5004,13 +5342,27 @@
   {"n": "Super3", "k": "Linear Power Supply", "u": "https://faradpowersupplies.com/product/supply/super3-115vac-19vdc/"}
  ]},
  "feliks-audio": {"site": null, "ended": false, "items": [
-  {"n": "Envy", "k": "Accessory", "u": "https://hometheaterhifi.com/reviews/amplifier/feliks-audio-envy-pure-class-a-300b-tube-headphone-amplifier-and-hifiman-susvara-1-micron-membrane-headphones-review/"}
+  {"n": "Envy", "k": "Accessory", "u": "https://hometheaterhifi.com/reviews/amplifier/feliks-audio-envy-pure-class-a-300b-tube-headphone-amplifier-and-hifiman-susvara-1-micron-membrane-headphones-review/"},
+  {"n": "Bliss", "k": "Headphone amplifier", "u": "https://upscaleaudio.com/products/feliks-audio-bliss-balanced-electrostatic-headphone-amplifier"},
+  {"n": "Echo Vibe", "k": "Headphone amplifier", "u": "https://upscaleaudio.com/products/feliks-audio-echo-vibe-headphone-amplifier"},
+  {"n": "Elise Mk II", "k": "Headphone amplifier", "u": "https://upscaleaudio.com/products/feliks-audio-elise-mk-ii-headphone-amplifier"},
+  {"n": "Euforia EVO", "k": "Headphone amplifier", "u": "https://upscaleaudio.com/products/feliks-audio-euforia-evo-headphone-amplifier"},
+  {"n": "Arioso 300B", "k": "Integrated amplifier", "s": 1, "u": "https://upscaleaudio.com/products/feliks-audio-300b-integrated-amplifier"},
+  {"n": "Eos", "k": "Integrated amplifier", "s": 1, "u": "https://upscaleaudio.com/products/feliks-audio-eos-tube-integrated-amplifier"}
  ]},
  "ferguson-hill": {"site": null, "ended": false, "items": [
-  {"n": "FH007", "k": "Loudspeaker", "u": "https://positive-feedback.com/reviews/hardware-reviews/ferguson-hill-fh007-loudspeaker-system/"}
+  {"n": "FH001", "k": "Loudspeaker", "u": "https://www.stereonet.com/forums/topic/523371-fs-ferguson-hill-fh001-horn-loudspeakers-with-matching-fh002-subwoofers-and-fh003-sub-amp/"},
+  {"n": "FH002", "k": "Loudspeaker", "u": "https://www.stereonet.com/forums/topic/523371-fs-ferguson-hill-fh001-horn-loudspeakers-with-matching-fh002-subwoofers-and-fh003-sub-amp/"},
+  {"n": "FH007", "k": "Loudspeaker", "u": "https://positive-feedback.com/reviews/hardware-reviews/ferguson-hill-fh007-loudspeaker-system/"},
+  {"n": "FH009", "k": "Loudspeaker", "u": "https://www.whathifi.com/ferguson/hill-fh009/review"},
+  {"n": "Jetstream", "k": "Loudspeaker", "u": "https://www.hifichoice.com/content/ferguson-hill-introduces-jetstream-loudspeaker-system"}
  ]},
  "fern-roby": {"site": null, "ended": false, "items": [
-  {"n": "Montrose", "k": "Turntable", "u": "https://positive-feedback.com/audio-discourse/fern-roby-montrose-turntable/"}
+  {"n": "Amp No. 2", "k": "Integrated amplifier", "u": "https://parttimeaudiophile.com/2024/04/17/amp-no-2-from-fern-roby-axpona-2024/?amp"},
+  {"n": "Raven", "k": "Loudspeaker", "u": "https://parttimeaudiophile.com/2019/10/19/fern-roby-raven-loudspeakers-review/"},
+  {"n": "Raven II", "k": "Loudspeaker", "u": "https://hifihub.ai/products/fern-and-roby-raven-ii-speakers"},
+  {"n": "Montrose", "k": "Turntable", "u": "https://positive-feedback.com/audio-discourse/fern-roby-montrose-turntable/"},
+  {"n": "Tredegar", "k": "Turntable", "u": "https://parttimeaudiophile.com/2017/05/12/axpona-2017-fern-robys-tredegar-turntable-impacts-chicago/"}
  ]},
  "ferrograph": {"site": null, "ended": true, "items": [
   {"n": "S1", "k": "Loudspeaker", "s": 0, "y": 1972, "u": "https://audio-database.com/FERROGRAPH/speaker/s1-e.html"},
@@ -5060,6 +5412,19 @@
   {"n": "Music-4", "k": "Phono stage", "s": 0, "u": "https://www.stereophile.com/content/final-laboratory-music-4-phono-preamplifier-music-5-line-preamplifier-music-6-power-4"},
   {"n": "Music-6", "k": "Power amplifier", "s": 0, "u": "https://www.stereophile.com/content/final-laboratory-music-4-phono-preamplifier-music-5-line-preamplifier-music-6-power-4"},
   {"n": "Music-5", "k": "Preamplifier", "s": 0, "u": "https://www.stereophile.com/content/final-laboratory-music-4-phono-preamplifier-music-5-line-preamplifier-music-6-power-4"}
+ ]},
+ "final-sound": {"site": null, "ended": true, "items": [
+  {"n": "1.4", "k": "Loudspeaker", "s": 0, "u": "https://alpha-audio.net/review/review-final-model-5-hybrid-transparantie-ten-top"},
+  {"n": "1000i", "k": "Loudspeaker", "s": 0, "u": "https://www.enjoythemusic.com/superioraudio/equipment/1107/final_sound_1000i.htm"},
+  {"n": "400i", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Final_Sound_400i"},
+  {"n": "600i", "k": "Loudspeaker", "s": 0, "u": "https://theaterathome.blogspot.com/2005/08/final-sound-model-400i-and-600i.html"},
+  {"n": "700", "k": "Loudspeaker", "s": 0, "u": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2082503305-final-700-elektrostaat-speakers"},
+  {"n": "Model 12", "k": "Loudspeaker", "s": 0, "u": "https://alpha-audio.net/review/review-final-model-12-ultimate-insight"},
+  {"n": "Model 15", "k": "Loudspeaker", "s": 0, "u": "https://alpha-audio.net/review/review-final-model-5-hybrid-transparantie-ten-top"},
+  {"n": "Model 3", "k": "Loudspeaker", "s": 0, "u": "https://www.ecoustics.com/products/final-electrostatic-loudspeakers-2024/"},
+  {"n": "Model 35", "k": "Loudspeaker", "s": 0, "u": "https://www.ecoustics.com/products/final-electrostatic-loudspeakers-2024/"},
+  {"n": "Model 5 Hybrid", "k": "Loudspeaker", "s": 0, "u": "https://alpha-audio.net/review/review-final-model-5-hybrid-transparantie-ten-top"},
+  {"n": "Model 7", "k": "Loudspeaker", "s": 0, "u": "https://www.ecoustics.com/products/final-electrostatic-loudspeakers-2024/"}
  ]},
  "finkteam": {"site": null, "ended": false, "items": [
   {"n": "Borg", "k": "Loudspeaker", "u": "https://positive-feedback.com/reviews/hardware-reviews/finkteam-borg-loudspeakers/"},
@@ -5389,6 +5754,18 @@
   {"n": "Premier Modular J", "k": "Loudspeaker", "s": 0, "u": "https://www.diyaudio.com/community/threads/fulton-premier-modular-j-speakers.389169/"}
  ]},
  "furman": {"site": null, "ended": false, "items": [
+  {"n": "AC-215A", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/ac-215a"},
+  {"n": "Elite-10 E i", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/elite-10-e-i"},
+  {"n": "Elite-15 DM i", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/elite-15-dm-i"},
+  {"n": "Elite-15 PF i", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/elite-15-pf-i"},
+  {"n": "Elite-15i", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/elite-15i"},
+  {"n": "Elite-20 PF i", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/elite-20-pf-i"},
+  {"n": "IT-Reference 15i", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/it-ref-15i"},
+  {"n": "P-2400 IT", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/p-2400-it"},
+  {"n": "PL-8C", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/pl-8c"},
+  {"n": "PL-Pro DMC", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/pl-pro-dmc"},
+  {"n": "PST-8", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/pst-8"},
+  {"n": "PST-8D", "k": "Power", "s": 1, "u": "https://furmanpower.com/products/pst-8d"},
   {"n": "IT-Reference 20i", "k": "Power conditioner", "u": "https://hometheaterhifi.com/reviews/audio-accessory/power-conditioner/furman-it-reference-20i/"}
  ]},
  "furutech": {"site": null, "ended": false, "items": [
@@ -5438,7 +5815,11 @@
   {"n": "F7 15", "k": "Subwoofer", "u": "https://www.analogueseduction.net/all-speakers/fyne-audio-f7-15-subwoofer.html"}
  ]},
  "gale": {"site": null, "ended": true, "items": [
-  {"n": "GS401A", "k": "Loudspeaker", "s": 0, "u": "https://zstereo.co.uk/2014/01/19/gale-gs401a/"}
+  {"n": "GS401A", "k": "Loudspeaker", "s": 0, "u": "https://zstereo.co.uk/2014/01/19/gale-gs401a/"},
+  {"n": "GS401B", "k": "Loudspeaker", "s": 0, "u": "https://gale-electronics.github.io/GS401/speaker-models"},
+  {"n": "GS401C", "k": "Loudspeaker", "s": 0, "u": "https://gale-electronics.github.io/GS401/speaker-models"},
+  {"n": "GS402", "k": "Loudspeaker", "s": 0, "u": "https://stereophile.com/content/gale-gs402-loudspeaker-specifications"},
+  {"n": "GT2101", "k": "Turntable", "s": 0, "u": "https://gale-electronics.github.io/GT2101/"}
  ]},
  "gallo-acoustics": {"site": null, "ended": false, "items": [
   {"n": "Reference 3.5", "k": "Floorstanding Speaker", "s": 0, "u": "https://galloacoustics.com/wp-content/uploads/2019/08/reference-3-5-manual.pdf"},
@@ -5459,8 +5840,19 @@
  ]},
  "garrard": {"site": null, "ended": true, "items": [
   {"n": "301", "k": "Turntable", "s": 0, "u": "https://www.dagogo.com/artisan-fidelity-garrard-301-statement-review/"},
+  {"n": "301 Advanced", "k": "Turntable", "s": 0, "u": "https://hifinews.com/content/garrard-301-advanced"},
+  {"n": "401", "k": "Turntable", "s": 0, "u": "https://hembrow.eu/personal/garrard301-401.html"},
   {"n": "Lab 80", "k": "Turntable", "s": 0, "u": "https://hometheaterhifi.com/editorial/everything-old-new/attachment/hero-garrard-lab-80-turntable-top-view/"},
   {"n": "SP25", "k": "Turntable", "s": 0, "u": "https://zstereo.co.uk/2014/11/13/garrard-sp25/"}
+ ]},
+ "garrott-brothers": {"site": null, "ended": true, "items": [
+  {"n": "K1", "k": "Cartridge", "s": 0, "u": "https://www.stereonet.com/forums/topic/73157-garrott-brothers-cartridges/page/3/"},
+  {"n": "K2", "k": "Cartridge", "s": 0, "u": "https://www.stereonet.com/forums/topic/73157-garrott-brothers-cartridges/page/3/"},
+  {"n": "K3", "k": "Cartridge", "s": 0, "u": "https://www.stereonet.com/forums/topic/73157-garrott-brothers-cartridges/page/3/"},
+  {"n": "Optim", "k": "Cartridge", "s": 0, "u": "https://www.stereonet.com/forums/topic/73157-garrott-brothers-cartridges/page/3/"},
+  {"n": "P77", "k": "Cartridge", "s": 0, "u": "https://www.stereonet.com/forums/topic/109943-garrott-p77/"},
+  {"n": "P77i", "k": "Cartridge", "s": 0, "u": "https://www.theaudiotailor.com.au/products/garrott-brothers-p-77i-mm-phono-cartridge"},
+  {"n": "P77i Microscanner II", "k": "Cartridge", "s": 0, "u": "https://www.decibelhifi.com.au/p77i-with-microscanner-ii-stylus"}
  ]},
  "gato-audio": {"site": null, "ended": false, "items": [
   {"n": "AMP-150", "k": "Integrated Amplifier", "u": "https://www.gato-audio.com/pub/media/content/downloads/GAAMP-150MAN1,1_XXX.pdf"},
@@ -5484,6 +5876,17 @@
   {"n": "DARC 80 MK II", "k": "Loudspeaker", "s": 1, "u": "https://gauder-akustik.de/index.php/lautsprecher/darc-serie/modelle-darc-serie.html"},
   {"n": "Elargo 100", "k": "Loudspeaker", "s": 1, "u": "https://gauder-akustik.de/index.php/lautsprecher/elargo-serie/modelle-elargo-serie.html"},
   {"n": "Elargo 200", "k": "Loudspeaker", "s": 1, "u": "https://gauder-akustik.de/index.php/lautsprecher/elargo-serie/modelle-elargo-serie.html"}
+ ]},
+ "gauss": {"site": null, "ended": true, "items": [
+  {"n": "5831", "k": "Loudspeaker", "s": 0, "u": "https://www.skyfiaudio.com/products/cetec-gauss-15-loudspeaker-drivers-h5831-am"},
+  {"n": "5840", "k": "Loudspeaker", "s": 0, "u": "https://reverb.com/item/98314372-15-inch-gauss-5840-1980s-fresh-rebuild"},
+  {"n": "HF 4000", "k": "Loudspeaker", "s": 0, "u": "https://en.audiofanzine.com/tweeter-compression-driver/gauss/HF-4000-16-Ohms"}
+ ]},
+ "gec": {"site": null, "ended": true, "items": [
+  {"n": "Gecophone BC1790", "k": "Loudspeaker", "s": 0, "u": "https://radiomuseum.org/r/gec_gecophone_cone_speaker_bc1790.html"},
+  {"n": "Metal Cone Loudspeaker", "k": "Loudspeaker", "s": 0, "u": "https://hifinews.com/node/135086"},
+  {"n": "Plaque Speaker Junior", "k": "Loudspeaker", "s": 0, "u": "https://radiomuseum.org/r/gec_plaque_speaker_junior.html"},
+  {"n": "BCS 2434", "k": "Power amplifier", "s": 0, "u": "https://radiomuseum.org/r/gec_30_watt_amplifier_bcs_2434.html"}
  ]},
  "genelec": {"site": null, "ended": false, "items": [
   {"n": "8341A", "k": "Loudspeaker", "u": "https://theiabm.org/bamproducts/page/210"},
@@ -5569,7 +5972,11 @@
  "gobel": {"site": null, "ended": false, "items": [
   {"n": "Divin Marquis", "k": "Floorstanding", "u": "https://stereophile.com/content/g%C3%B6bel-high-end-divin-marquis-loudspeaker"},
   {"n": "Divin Noblesse", "k": "Floorstanding Speaker", "y": 2018, "u": "https://www.theabsolutesound.com/articles/gobel-high-end-divin-noblesse-loudspeaker-and-divin-sovereign-subwoofer/"},
-  {"n": "Lacorde Statement", "k": "Interconnect", "u": "https://positive-feedback.com/reviews/hardware-reviews/gobel-lacorde-statement-cables/"}
+  {"n": "Lacorde Statement", "k": "Interconnect", "u": "https://positive-feedback.com/reviews/hardware-reviews/gobel-lacorde-statement-cables/"},
+  {"n": "Divin Comtesse", "k": "Loudspeaker", "u": "https://hifistatement.net/tests/item/4033-goebel-high-end-divin-comtesse?start=4"},
+  {"n": "Epoque Aeon Fine", "k": "Loudspeaker", "u": "https://www.hifistatement.net/tests/item/2918-goebel-high-end-epoque-aeon-fine?start=0"},
+  {"n": "Epoque Fine", "k": "Loudspeaker", "u": "https://www.hifistatement.net/tests/item/1119-gbel-epoque-fine-1?start=3"},
+  {"n": "Divin Sovereign", "k": "Subwoofer", "u": "https://www.theabsolutesound.com/articles/gobel-high-end-divin-noblesse-loudspeaker-and-divin-sovereign-subwoofer/"}
  ]},
  "gold-note": {"site": null, "ended": false, "items": [
   {"n": "HP-10", "k": "Accessory", "u": "https://6moons.com/audioreview_articles/gold-note-hp-10/"},
@@ -5763,8 +6170,13 @@
  ]},
  "graham-audio": {"site": null, "ended": false, "items": [
   {"n": "LS5/9", "k": "Bookshelf Speaker", "s": 1, "u": "https://www.whathifi.com/speakers/hi-fi-speakers/graham-audio-ls5-9"},
+  {"n": "Chartwell LS3/5", "k": "Loudspeaker", "u": "https://www.soundonsound.com/reviews/graham-audio-chartwell-ls35"},
   {"n": "Chartwell LS6", "k": "Loudspeaker", "u": "https://positive-feedback.com/audio-discourse/graham-audio-chartwell-ls6-loudspeaker/"},
-  {"n": "LS6", "k": "Loudspeaker", "u": "https://positive-feedback.com/audio-discourse/graham-audio-chartwell-ls6-loudspeaker/"}
+  {"n": "LS5/8", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/graham-audio-ls5-8-standmount-loudspeaker/"},
+  {"n": "LS5/9f", "k": "Loudspeaker", "u": "https://www.stereophile.com/content/graham-audio-launches-ls59f-gig-harbor-audio-0"},
+  {"n": "LS6", "k": "Loudspeaker", "u": "https://positive-feedback.com/audio-discourse/graham-audio-chartwell-ls6-loudspeaker/"},
+  {"n": "VOTU", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/graham-audio-votu-floorstanding-loudspeaker/"},
+  {"n": "VOTU Mirama", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/graham-audio-votu-mirama/"}
  ]},
  "graham-engineering": {"site": null, "ended": false, "items": [
   {"n": "Phantom", "k": "Tonearm", "u": "https://canadianhifi.com/shop/analog/tonearms/graham-engineering-phantom-elite-10-with-sme-mount/"},
@@ -5778,7 +6190,9 @@
   {"n": "860.1", "k": "Power amplifier", "s": 0, "u": "https://forum.audiogon.com/posts/1068461"}
  ]},
  "great-american-sound": {"site": null, "ended": true, "items": [
-  {"n": "Son of Ampzilla", "k": "Power amplifier", "s": 0, "u": "https://auralhifi.com/products/gas-son-of-ampzilla-vintage-solid-state-amplifier"}
+  {"n": "Ampzilla", "k": "Power amplifier", "s": 0, "u": "https://audioinvestigations.blogspot.com/2016/10/great-american-sound.html"},
+  {"n": "Son of Ampzilla", "k": "Power amplifier", "s": 0, "u": "https://auralhifi.com/products/gas-son-of-ampzilla-vintage-solid-state-amplifier"},
+  {"n": "Thaedra", "k": "Preamplifier", "s": 0, "u": "https://audioinvestigations.blogspot.com/2016/10/great-american-sound.html"}
  ]},
  "great-plains-audio": {"site": null, "ended": false, "items": [
   {"n": "604", "k": "Loudspeaker", "u": "https://stereophile.com/content/great-plains-audio-altec-604"},
@@ -5794,6 +6208,237 @@
   {"n": "PW1", "k": "Integrated amplifier", "u": "https://www.analogueseduction.net/phono-stages-phono-boards/grimm-audio-pw1-mmmc-phono-stage.html"},
   {"n": "LS1", "k": "Loudspeaker", "u": "https://www.dagogo.com/grimm-audio-ls1-remote-software-update/"},
   {"n": "SB1", "k": "Subwoofer", "u": "https://6moons.com/audioreview_articles/grimm-sb1/"}
+ ]},
+ "grundig": {"site": null, "ended": true, "items": [
+  {"n": "CD 210", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_210"},
+  {"n": "CD 30", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_30"},
+  {"n": "CD 3000", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_3000"},
+  {"n": "CD 35", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_35"},
+  {"n": "CD 35 X", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_35_X"},
+  {"n": "CD 360", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_360"},
+  {"n": "CD 435", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_435"},
+  {"n": "CD 500 Prisma", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_500_Prisma"},
+  {"n": "CD 5500", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_5500"},
+  {"n": "CD 7500", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_7500"},
+  {"n": "CD 7550", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_7550"},
+  {"n": "CD 8100", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_8100"},
+  {"n": "CD 8150", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_8150"},
+  {"n": "CD 8200", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_8200"},
+  {"n": "CD 8300 AC", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_8300_AC"},
+  {"n": "CD 8400", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_8400"},
+  {"n": "CD 8400 II", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_CD_8400_II"},
+  {"n": "Fine Arts CD 1", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_1"},
+  {"n": "Fine Arts CD 1000", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_1000"},
+  {"n": "Fine Arts CD 2", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_2"},
+  {"n": "Fine Arts CD 21", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_21"},
+  {"n": "Fine Arts CD 22", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_22"},
+  {"n": "Fine Arts CD 23", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_23"},
+  {"n": "Fine Arts CD 3", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD_3"},
+  {"n": "Fine Arts CD-9000", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD-9000"},
+  {"n": "Fine Arts CD-9009", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD-9009"},
+  {"n": "Fine Arts CD-903", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD-903"},
+  {"n": "Fine Arts CD-904", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD-904"},
+  {"n": "Fine Arts CD-905", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_CD-905"},
+  {"n": "Fine Arts M-100 CD", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_M-100_CD"},
+  {"n": "Fine Arts M-100 CD II", "k": "CD player", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_M-100_CD_II"},
+  {"n": "Fine Arts A-9000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_A-9000"},
+  {"n": "Fine Arts A-9009", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_A-9009"},
+  {"n": "Fine Arts A-903", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_A-903"},
+  {"n": "Fine Arts A-904", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_A-904"},
+  {"n": "Fine Arts A-905", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_A-905"},
+  {"n": "Fine Arts V 1", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_1"},
+  {"n": "Fine Arts V 11", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_11"},
+  {"n": "Fine Arts V 12", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_12"},
+  {"n": "Fine Arts V 14", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_14"},
+  {"n": "Fine Arts V 2", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_2"},
+  {"n": "Fine Arts V 21", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_21"},
+  {"n": "Fine Arts V 23", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_23"},
+  {"n": "Fine Arts V 3", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_3"},
+  {"n": "Fine Arts V 4", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_V_4"},
+  {"n": "MV 100", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_MV_100"},
+  {"n": "SV 100", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_100"},
+  {"n": "SV 1000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_1000"},
+  {"n": "SV 140", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_140"},
+  {"n": "SV 200", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_200"},
+  {"n": "SV 2000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_2000"},
+  {"n": "SV 40", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_40"},
+  {"n": "SV 40 M", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_40_M"},
+  {"n": "SV 50", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_50"},
+  {"n": "SV 80", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_80"},
+  {"n": "SV 80 M", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_80_M"},
+  {"n": "SV 85", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SV_85"},
+  {"n": "V 1000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_1000"},
+  {"n": "V 101", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_101"},
+  {"n": "V 1700", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_1700"},
+  {"n": "V 1850", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_1850"},
+  {"n": "V 20", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_20"},
+  {"n": "V 2000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_2000"},
+  {"n": "V 30", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_30"},
+  {"n": "V 301", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_301"},
+  {"n": "V 303", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_303"},
+  {"n": "V 304", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_304"},
+  {"n": "V 310", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_310"},
+  {"n": "V 35", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_35"},
+  {"n": "V 4200", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_4200"},
+  {"n": "V 4200 MK II", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_4200_MK_II"},
+  {"n": "V 5000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_5000"},
+  {"n": "V 5500", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_5500"},
+  {"n": "V 7000", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_7000"},
+  {"n": "V 7150", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_7150"},
+  {"n": "V 7200", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_7200"},
+  {"n": "V 7500", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_7500"},
+  {"n": "V 8100", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8100"},
+  {"n": "V 8200", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8200"},
+  {"n": "V 8200 MK II", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8200_MK_II"},
+  {"n": "V 8300", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8300"},
+  {"n": "V 8300 MK II", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8300_MK_II"},
+  {"n": "V 8400", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8400"},
+  {"n": "V 8400 MK II", "k": "Integrated amplifier", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_V_8400_MK_II"},
+  {"n": "Audiorama 2000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Audiorama_2000"},
+  {"n": "Audiorama 4000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Audiorama_4000"},
+  {"n": "Audiorama 5000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Audiorama_5000"},
+  {"n": "Audiorama 7000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Audiorama_7000"},
+  {"n": "Audiorama 8000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Audiorama_8000"},
+  {"n": "Audiorama 9000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Audiorama_9000"},
+  {"n": "Box 1000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_1000"},
+  {"n": "Box 1500a", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_1500a"},
+  {"n": "Box 1600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_1600"},
+  {"n": "Box 303", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_303"},
+  {"n": "Box 304", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_304"},
+  {"n": "Box 306", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_306"},
+  {"n": "Box 312", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_312"},
+  {"n": "Box 320", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_320"},
+  {"n": "Box 360", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_360"},
+  {"n": "Box 3600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_3600"},
+  {"n": "Box 403 Compact", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_403_Compact"},
+  {"n": "Box 406", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_406"},
+  {"n": "Box 412", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_412"},
+  {"n": "Box 416 Compact", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_416_Compact"},
+  {"n": "Box 425", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_425"},
+  {"n": "Box 4400", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_4400"},
+  {"n": "Box 4600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_4600"},
+  {"n": "Box 4700", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_4700"},
+  {"n": "Box 500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_500"},
+  {"n": "Box 5000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_5000"},
+  {"n": "Box 503 Audioprisma", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_503_Audioprisma"},
+  {"n": "Box 506", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_506"},
+  {"n": "Box 506 Compact", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_506_Compact"},
+  {"n": "Box 510", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_510"},
+  {"n": "Box 525", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_525"},
+  {"n": "Box 550", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_550"},
+  {"n": "Box 5500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_5500"},
+  {"n": "Box 5600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_5600"},
+  {"n": "Box 5700", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_5700"},
+  {"n": "Box 600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_600"},
+  {"n": "Box 650", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_650"},
+  {"n": "Box 660", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_660"},
+  {"n": "Box 703 Audioprisma", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_703_Audioprisma"},
+  {"n": "Box 706 Audioprisma", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_706_Audioprisma"},
+  {"n": "Box 706 Compact", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_706_Compact"},
+  {"n": "Box 707 Audioprisma", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_707_Audioprisma"},
+  {"n": "Box 730", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_730"},
+  {"n": "Box 731", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_731"},
+  {"n": "Box 740", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_740"},
+  {"n": "Box 741", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_741"},
+  {"n": "Box 751", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_751"},
+  {"n": "Box 800", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_800"},
+  {"n": "Box 8000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_8000"},
+  {"n": "Box 8500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_8500"},
+  {"n": "Box 8500 MK II", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_8500_MK_II"},
+  {"n": "Box 850a", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_850a"},
+  {"n": "Box 860", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Box_860"},
+  {"n": "BX 1000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_BX_1000"},
+  {"n": "BX 2000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_BX_2000"},
+  {"n": "BX 3000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_BX_3000"},
+  {"n": "Fine Arts 10", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_10"},
+  {"n": "Fine Arts 20", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_20"},
+  {"n": "Fine Arts 30", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_30"},
+  {"n": "Fine Arts BX 1", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_BX_1"},
+  {"n": "Fine Arts BX 2", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_BX_2"},
+  {"n": "Fine Arts BX 3", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_BX_3"},
+  {"n": "Fine Arts FA 1", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_FA_1"},
+  {"n": "Fine Arts FA 2", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_FA_2"},
+  {"n": "Fine Arts FA 3", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_FA_3"},
+  {"n": "Fine Arts Five Active", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_Five_Active"},
+  {"n": "Fine Arts Four", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_Four"},
+  {"n": "Fine Arts Four MK II", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_Four_MK_II"},
+  {"n": "Fine Arts MBX-10", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_MBX-10"},
+  {"n": "Fine Arts MBX-100", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_MBX-100"},
+  {"n": "Fine Arts MBX-100 II", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_MBX-100_II"},
+  {"n": "Fine Arts One", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_One"},
+  {"n": "Fine Arts Three", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_Three"},
+  {"n": "Fine Arts Three MK II", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_Three_MK_II"},
+  {"n": "Fine Arts Two", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_Two"},
+  {"n": "M 1500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_M_1500"},
+  {"n": "M 300", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_M_300"},
+  {"n": "M 600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_M_600"},
+  {"n": "M 630", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_M_630"},
+  {"n": "M 800", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_M_800"},
+  {"n": "Monolith", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith"},
+  {"n": "Monolith 120", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_120"},
+  {"n": "Monolith 190", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_190"},
+  {"n": "Monolith 50", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_50"},
+  {"n": "Monolith 60", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_60"},
+  {"n": "Monolith 80", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_80"},
+  {"n": "Monolith 8500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_8500"},
+  {"n": "Monolith 8500 MK II", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_8500_MK_II"},
+  {"n": "Monolith 90", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Monolith_90"},
+  {"n": "SL 1000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SL_1000"},
+  {"n": "SL 1000a", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SL_1000a"},
+  {"n": "SM 2000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SM_2000"},
+  {"n": "SM 3000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SM_3000"},
+  {"n": "SM 500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_SM_500"},
+  {"n": "Super Hifi Active Box 20", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Super_Hifi_Active_Box_20"},
+  {"n": "Super Hifi Active Box 30", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Super_Hifi_Active_Box_30"},
+  {"n": "Super Hifi Active Box 40", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Super_Hifi_Active_Box_40"},
+  {"n": "Super Hifi Active Box 50", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Super_Hifi_Active_Box_50"},
+  {"n": "XM 1500", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_XM_1500"},
+  {"n": "XM 400", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_XM_400"},
+  {"n": "XM 600", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_XM_600"},
+  {"n": "XSM 2000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_XSM_2000"},
+  {"n": "XSM 3000", "k": "Loudspeaker", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_XSM_3000"},
+  {"n": "Fine Arts M-100 T", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_M-100_T"},
+  {"n": "Fine Arts ST-9000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_ST-9000"},
+  {"n": "Fine Arts T 1", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T_1"},
+  {"n": "Fine Arts T 2", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T_2"},
+  {"n": "Fine Arts T 22", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T_22"},
+  {"n": "Fine Arts T 4", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T_4"},
+  {"n": "Fine Arts T 6", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T_6"},
+  {"n": "Fine Arts T-9000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T-9000"},
+  {"n": "Fine Arts T-9009", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T-9009"},
+  {"n": "Fine Arts T-903", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T-903"},
+  {"n": "Fine Arts T-904", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T-904"},
+  {"n": "Fine Arts T-905", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T-905"},
+  {"n": "Fine Arts T-907", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_Fine_Arts_T-907"},
+  {"n": "MT 100", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_MT_100"},
+  {"n": "MT 200", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_MT_200"},
+  {"n": "RT 100", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_RT_100"},
+  {"n": "RT 200", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_RT_200"},
+  {"n": "RT 40", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_RT_40"},
+  {"n": "RT 40 M", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_RT_40_M"},
+  {"n": "RT 50", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_RT_50"},
+  {"n": "ST 1000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_ST_1000"},
+  {"n": "ST 1500", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_ST_1500"},
+  {"n": "ST 2000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_ST_2000"},
+  {"n": "ST 6000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_ST_6000"},
+  {"n": "ST 6500", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_ST_6500"},
+  {"n": "T 1000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_1000"},
+  {"n": "T 1700", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_1700"},
+  {"n": "T 1850", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_1850"},
+  {"n": "T 20", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_20"},
+  {"n": "T 30", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_30"},
+  {"n": "T 3000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_3000"},
+  {"n": "T 301", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_301"},
+  {"n": "T 35", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_35"},
+  {"n": "T 4200", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_4200"},
+  {"n": "T 5000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_5000"},
+  {"n": "T 5500", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_5500"},
+  {"n": "T 7000", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_7000"},
+  {"n": "T 7200", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_7200"},
+  {"n": "T 7500", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_7500"},
+  {"n": "T 8200", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_8200"},
+  {"n": "T 8200 MK II", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_8200_MK_II"},
+  {"n": "T 8300", "k": "Tuner", "s": 0, "u": "https://hifi-wiki.com/index.php/Grundig_T_8300"}
  ]},
  "gryphon": {"site": "https://gryphon-audio.dk/", "ended": false, "items": [
   {"n": "Ethos", "k": "CD player", "s": 1, "u": "https://gryphon-audio.dk/the-collection/cd-players/ethos/"},
@@ -6447,6 +7092,8 @@
   {"n": "RPM2 turntable", "k": "Turntable", "s": 0, "u": "https://www.stereophile.com/content/immedia-rpm2-turntable"}
  ]},
  "impulse": {"site": null, "ended": false, "items": [
+  {"n": "H2", "k": "Loudspeaker", "s": 0, "u": "https://pinkfishmedia.net/forum/threads/impulse-h2.308126/"},
+  {"n": "Kora", "k": "Loudspeaker", "s": 0, "u": "https://pinkfishmedia.net/forum/threads/impulse-kora.281617/"},
   {"n": "Ta'us", "k": "Loudspeaker", "s": 0, "u": "https://www.audioshark.org/threads/impulse-ta-us-speakers.14109"}
  ]},
  "in-akustik": {"site": null, "ended": false, "items": [
@@ -7134,7 +7781,14 @@
   {"n": "Capri S2 SC", "k": "Preamplifier", "u": "https://www.hifireport.com/jeff-rowland-capri-s2-sc-preamplifier-review-2/"}
  ]},
  "jelco": {"site": null, "ended": true, "items": [
-  {"n": "SA-750D", "k": "Tonearm", "s": 0, "u": "https://zstereo.co.uk/2014/05/11/jelco-sa-750d/"}
+  {"n": "SA-250ST", "k": "Tonearm", "s": 0, "u": "https://radiomuseum.org/r/jelco_tonearm_sa_250st.html"},
+  {"n": "SA-50T", "k": "Tonearm", "s": 0, "u": "https://hi-fiworld.co.uk/index.php/vinyl-lp/34-arms/160-jelco-sa-50t.html"},
+  {"n": "SA-750D", "k": "Tonearm", "s": 0, "u": "https://zstereo.co.uk/2014/05/11/jelco-sa-750d/"},
+  {"n": "SA-750L", "k": "Tonearm", "s": 0, "u": "https://audiokarma.org/forums/threads/jelco-sa-750l-12-tonearm.596653/"},
+  {"n": "TK-850L", "k": "Tonearm", "s": 0, "u": "https://forum.audiogon.com/discussions/jelco-tk-850l-review"},
+  {"n": "TK-850S MkII", "k": "Tonearm", "s": 0, "u": "https://hometheaterhifi.com/reviews/vinyl/turntable-accessories/jelco-tk-850s-mkii-tonearm-review/"},
+  {"n": "TK-950L", "k": "Tonearm", "s": 0, "u": "https://www.stereonet.com/forums/topic/490888-jelco-tk950s-tk-950l-knife-edge-tonearm/"},
+  {"n": "TK-950S", "k": "Tonearm", "s": 0, "u": "https://www.stereonet.com/forums/topic/490888-jelco-tk950s-tk-950l-knife-edge-tonearm/"}
  ]},
  "jensen": {"site": null, "ended": true, "items": [
   {"n": "G-600 Triax", "k": "Loudspeaker", "s": 0, "u": "https://stereonomono.blogspot.com/2024/12/jensen-g-600-triax-loudspeaker.html?m=1"},
@@ -7205,8 +7859,25 @@
   {"n": "Strato V", "k": "Streamer", "u": "https://hometheaterhifi.com/press-releases/new-kaleidescape-strato-v-movie-player-delivers-4k-dolby-vision-playback-with-lossless-audio/"}
  ]},
  "karan-acoustics": {"site": null, "ended": false, "items": [
+  {"n": "KA I 180", "k": "Integrated amplifier", "u": "https://soundstagehifi.com/index.php/equipment-reviews/129-karan-acoustics-ka-i-180-integrated-amplifier"},
   {"n": "KA M 2000", "k": "Monoblock Power Amplifier", "y": 2011, "u": "https://www.sydneyhificastlehill.com.au/product/karan-acoustics-ka-m-2000-monoblock-amplifers-pair/"},
-  {"n": "POWERa Stereo", "k": "Power amplifier", "u": "https://positive-feedback.com/reviews/hardware-reviews/karan-acoustics-master-collection-powera-stereo-amplifier/"}
+  {"n": "KA Phono Reference", "k": "Phono stage", "u": "https://hifiplus.com/articles/karan-acoustics-ka-phono-reference/"},
+  {"n": "PHONOa", "k": "Phono stage", "u": "https://hifiplus.com/articles/karan-acoustics-master-collection-phonoa-phono-stage/"},
+  {"n": "KA S 400", "k": "Power amplifier", "u": "https://enjoythemusic.com/superioraudio/equipment/0419/Karan_Acoustics_KA_S_400_Amplifier_KA_L_Mk3_Preamplifier_Review.htm"},
+  {"n": "POWERa Mono", "k": "Power amplifier", "u": "https://hifiplus.com/articles/karan-acoustics-master-collection-powera-mono/"},
+  {"n": "POWERa Stereo", "k": "Power amplifier", "u": "https://positive-feedback.com/reviews/hardware-reviews/karan-acoustics-master-collection-powera-stereo-amplifier/"},
+  {"n": "POWERb Stereo", "k": "Power amplifier", "u": "https://hifiplus.com/articles/karan-acoustics-master-collection-powerb-stereo/"},
+  {"n": "KA L Mk3", "k": "Preamplifier", "u": "https://enjoythemusic.com/superioraudio/equipment/0419/Karan_Acoustics_KA_S_400_Amplifier_KA_L_Mk3_Preamplifier_Review.htm"},
+  {"n": "LINEa", "k": "Preamplifier", "u": "https://hifiplus.com/articles/karan-acoustics-linea-preamplifier/"},
+  {"n": "LINEb", "k": "Preamplifier", "u": "https://hifiplus.com/articles/karan-acoustics-master-collection-lineb-preamplifier/"}
+ ]},
+ "karlson": {"site": null, "ended": true, "items": [
+  {"n": "K12", "k": "Loudspeaker", "s": 0, "y": 1954, "u": "https://www.diyaudio.com/forums/full-range/360655-karlson-compendium-approach-loudspeaker-enclosures.html"},
+  {"n": "K15", "k": "Loudspeaker", "s": 0, "y": 1952, "u": "https://www.diyaudio.com/forums/full-range/360655-karlson-compendium-approach-loudspeaker-enclosures.html"},
+  {"n": "K18", "k": "Loudspeaker", "s": 0, "u": "https://www.diyaudio.com/forums/full-range/360655-karlson-compendium-approach-loudspeaker-enclosures.html"},
+  {"n": "Karlson 8", "k": "Loudspeaker", "s": 0, "y": 1955, "u": "https://www.diyaudio.com/forums/full-range/360655-karlson-compendium-approach-loudspeaker-enclosures.html"},
+  {"n": "KR5 Rocket", "k": "Loudspeaker", "s": 0, "y": 1956, "u": "https://www.diyaudio.com/forums/full-range/360655-karlson-compendium-approach-loudspeaker-enclosures.html"},
+  {"n": "X15", "k": "Loudspeaker", "s": 0, "u": "https://www.diyaudio.com/forums/full-range/360655-karlson-compendium-approach-loudspeaker-enclosures.html"}
  ]},
  "kef": {"site": null, "ended": false, "items": [
   {"n": "102", "k": "Loudspeaker", "u": "https://canadianhifi.com/shop/brochures-and-manuals/kef-electronics-model-102-speaker-brochure/"},
@@ -7833,6 +8504,11 @@
   {"n": "T20U", "k": "Integrated amplifier", "u": "https://www.dagogo.com/kingrex-t20u-psu-mkii-system-with-john-blue-jb3-loudspeakers-review/"},
   {"n": "UD384", "k": "Streamer", "u": "https://www.dagogo.com/kingrex-ud-384-dac-u-power-dc-battery-power-supply-u-craft-usb-cable-review/"}
  ]},
+ "kinoshita": {"site": null, "ended": false, "items": [
+  {"n": "RM-5BC", "k": "Loudspeaker", "u": "https://www.diyaudio.com/community/goto/post?id=6700588"},
+  {"n": "RM-7V", "k": "Loudspeaker", "u": "https://www.diyaudio.com/community/goto/post?id=6700588"},
+  {"n": "RM-8", "k": "Loudspeaker", "u": "https://www.diyaudio.com/community/goto/post?id=6700588"}
+ ]},
  "klangfilm": {"site": null, "ended": true, "items": [
   {"n": "Biodyn KL-L9430", "k": "Loudspeaker", "s": 0, "u": "https://radiomuseum.org/r/klangfilm_biodyn_kl_l9430.html"},
   {"n": "Bionor KL-L433", "k": "Loudspeaker", "s": 0, "u": "https://radiomuseum.org/r/klangfilm_bionor_kl_l433.html"},
@@ -7974,10 +8650,19 @@
  ]},
  "kudos-audio": {"site": null, "ended": false, "items": [
   {"n": "Titan 808", "k": "Floorstanding Speaker", "u": "https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/"},
-  {"n": "Sigao Drive", "k": "Loudspeaker", "u": "https://www.analogueseduction.net/power-supplies/kudos-sigao-drive-crossover.html"}
+  {"n": "Cardea C10", "k": "Loudspeaker", "u": "https://hifichoice.com/content/kudos-cardea-c10"},
+  {"n": "Cardea C20", "k": "Loudspeaker", "u": "https://www.hifinews.com/content/kudos-audio-cardea-c20-loudspeaker"},
+  {"n": "Cardea Super 20A", "k": "Loudspeaker", "u": "https://alpha-audio.net/review/review-kudos-cardea-super-20a-straight-to-the-heart/"},
+  {"n": "Sigao Drive", "k": "Loudspeaker", "u": "https://www.analogueseduction.net/power-supplies/kudos-sigao-drive-crossover.html"},
+  {"n": "Titan 505", "k": "Loudspeaker", "u": "https://the-ear.net/review-hardware/kudos-titan-505-standmount-loudspeaker/"},
+  {"n": "Titan 606", "k": "Loudspeaker", "u": "https://the-ear.net/review-hardware/kudos-titan-606-speaker-review/"},
+  {"n": "Titan 707", "k": "Loudspeaker", "u": "https://hifiplus.com/articles/kudos-titan-707-floorstanding-loudspeaker/"}
  ]},
  "kuzma": {"site": null, "ended": false, "items": [
   {"n": "4Point", "k": "Tonearm", "u": "https://positive-feedback.com/reviews/hardware-reviews/kuzma-4point-tonearm/"},
+  {"n": "4Point 9", "k": "Tonearm", "u": "https://hifiplus.com/articles/kuzma-4point-9-tonearm/"},
+  {"n": "Safir 9", "k": "Tonearm", "s": 1, "u": "https://www.kuzma.si/safir.13.html"},
+  {"n": "Stogi", "k": "Tonearm", "u": "https://www.kuzma.si/stogi-tonearm-reviews.html"},
   {"n": "Stabi R", "k": "Turntable", "u": "https://positive-feedback.com/reviews/hardware-reviews/kuzma-stabi-r-turntable/"},
   {"n": "Stabi XL", "k": "Turntable", "y": 1999, "u": "http://stereophile.com/content/kuzma-stabi-xl-turntable-air-line-tonearm"}
  ]},
@@ -7990,7 +8675,9 @@
  ]},
  "kyron-audio": {"site": "https://kyronaudio.com.au/", "ended": false, "items": [
   {"n": "Gaia", "k": "Loudspeaker", "s": 1, "u": "https://kyronaudio.com.au/gaia.html"},
+  {"n": "Gaia Evolution", "k": "Loudspeaker", "u": "https://www.whathifi.com/features/is-kyrons-new-gaia-evolution-the-most-incredible-hi-fi-system-in-australia"},
   {"n": "Kronos", "k": "Loudspeaker", "s": 1, "u": "https://kyronaudio.com.au/kronos.html"},
+  {"n": "Palleon", "k": "Loudspeaker", "u": "https://www.whathifi.com/hi-fi/kyron-audio-shrinks-its-reference-speakers-to-desktop-palleon-system"},
   {"n": "Phoenix", "k": "Loudspeaker", "s": 1, "u": "https://kyronaudio.com.au/phoenix.html"}
  ]},
  "lamm": {"site": null, "ended": false, "items": [
@@ -8068,6 +8755,13 @@
   {"n": "Foundation", "k": "Subwoofer", "u": "https://hometheaterhifi.com/reviews/speaker/subwoofers/legacy-audio-foundation-subwoofer-review/"}
  ]},
  "lenco": {"site": null, "ended": true, "items": [
+  {"n": "GL75", "k": "Turntable", "s": 0, "u": "https://radiomuseum.org/r/lenco_goldring_lenco_gl75.html"},
+  {"n": "L 133", "k": "Turntable", "s": 0, "u": "https://hifi-wiki.com/index.php/Lenco_L_133"},
+  {"n": "L 236", "k": "Turntable", "s": 0, "u": "https://hifi-wiki.com/index.php/Lenco_L_236"},
+  {"n": "L 78", "k": "Turntable", "s": 0, "u": "https://hifi-wiki.com/index.php/Lenco_L_78"},
+  {"n": "L 84", "k": "Turntable", "s": 0, "u": "https://hifi-wiki.com/index.php/Lenco_L_84"},
+  {"n": "L 85", "k": "Turntable", "s": 0, "u": "https://hifi-wiki.com/index.php/Lenco_L_85"},
+  {"n": "L 90", "k": "Turntable", "s": 0, "u": "https://hifi-wiki.com/index.php/Lenco_L_90"},
   {"n": "L75", "k": "Turntable", "s": 0, "u": "https://positive-feedback.com/high-fidelity/nomos-lenco-l-75-modification/"}
  ]},
  "lenehan-audio": {"site": null, "ended": false, "items": [
@@ -9711,8 +10405,154 @@
   {"n": "REFERENCE TURNTABLE", "k": "Turntable", "s": 1, "u": "https://www.nagraaudio.com/product/nagra-reference-turntable/"}
  ]},
  "naim-audio": {"site": null, "ended": false, "items": [
+  {"n": "CD2", "k": "CD player", "s": 0, "y": 1995, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD3", "k": "CD player", "s": 0, "y": 1995, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD3.5", "k": "CD player", "s": 0, "y": 1997, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD5", "k": "CD player", "s": 0, "y": 2000, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD5 XS", "k": "CD player", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD555", "k": "CD player", "s": 0, "y": 2006, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD5i", "k": "CD player", "s": 0, "y": 2003, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD5si", "k": "CD player", "y": 2012, "u": "https://naimaudio.com/product-history"},
+  {"n": "CD5x", "k": "CD player", "s": 0, "y": 2004, "u": "https://naimaudio.com/product-history"},
+  {"n": "CDI", "k": "CD player", "s": 0, "y": 1992, "u": "https://naimaudio.com/product-history"},
+  {"n": "CDS", "k": "CD player", "s": 0, "y": 1991, "u": "https://naimaudio.com/product-history"},
+  {"n": "CDS2", "k": "CD player", "s": 0, "y": 1998, "u": "https://naimaudio.com/product-history"},
+  {"n": "CDS3", "k": "CD player", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "CDX", "k": "CD player", "s": 0, "y": 1998, "u": "https://naimaudio.com/product-history"},
+  {"n": "CDX2", "k": "CD player", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "DAC", "k": "DAC", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "DAC-V1", "k": "DAC", "y": 2013, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT", "k": "Integrated amplifier", "s": 0, "y": 1983, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT 3", "k": "Integrated amplifier", "s": 0, "y": 1993, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT 5", "k": "Integrated amplifier", "s": 0, "y": 2000, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT 5i", "k": "Integrated amplifier", "s": 0, "y": 2003, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT 5si", "k": "Integrated amplifier", "s": 1, "y": 2013, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT XS", "k": "Integrated amplifier", "s": 0, "y": 2008, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT XS 2", "k": "Integrated amplifier", "s": 0, "y": 2013, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAIT XS 3", "k": "Integrated amplifier", "s": 1, "y": 2019, "u": "https://naimaudio.com/product-history"},
   {"n": "NAIT2", "k": "Integrated amplifier", "s": 0, "y": 1988, "u": "https://audio-database.com/NAIMAUDIO/amp/nait2-e.html"},
-  {"n": "Statement NAP S1", "k": "Mono power amplifier", "s": 1, "y": 2014, "u": "https://www.enjoythemusic.com/superioraudio/equipment/0415/Naim_Statement_NAC_S1_Pre_NAP_S1_Amp_Review.htm"}
+  {"n": "SUPERNAIT", "k": "Integrated amplifier", "s": 0, "y": 2007, "u": "https://naimaudio.com/product-history"},
+  {"n": "SUPERNAIT 2", "k": "Integrated amplifier", "s": 0, "y": 2013, "u": "https://naimaudio.com/product-history"},
+  {"n": "SUPERNAIT 3", "k": "Integrated amplifier", "y": 2019, "u": "https://naimaudio.com/product-history"},
+  {"n": "Allae", "k": "Loudspeaker", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "Ariva", "k": "Loudspeaker", "s": 0, "y": 2004, "u": "https://naimaudio.com/product-history"},
+  {"n": "Axent", "k": "Loudspeaker", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "Axess", "k": "Loudspeaker", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "Credo", "k": "Loudspeaker", "s": 0, "y": 1996, "u": "https://naimaudio.com/product-history"},
+  {"n": "DBL", "k": "Loudspeaker", "s": 0, "y": 1991, "u": "https://naimaudio.com/product-history"},
+  {"n": "IBL", "k": "Loudspeaker", "s": 0, "y": 1987, "u": "https://naimaudio.com/product-history"},
+  {"n": "Intro", "k": "Loudspeaker", "s": 0, "y": 1996, "u": "https://naimaudio.com/product-history"},
+  {"n": "Intro2", "k": "Loudspeaker", "s": 0, "y": 1999, "u": "https://naimaudio.com/product-history"},
+  {"n": "n-CENT", "k": "Loudspeaker", "s": 0, "y": 2005, "u": "https://naimaudio.com/product-history"},
+  {"n": "n-SAT", "k": "Loudspeaker", "s": 0, "y": 2004, "u": "https://naimaudio.com/product-history"},
+  {"n": "NA 602", "k": "Loudspeaker", "s": 0, "y": 1976, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAS", "k": "Loudspeaker", "s": 0, "y": 1973, "u": "https://naimaudio.com/product-history"},
+  {"n": "NBL", "k": "Loudspeaker", "s": 0, "y": 1999, "u": "https://naimaudio.com/product-history"},
+  {"n": "Ovator S-400", "k": "Loudspeaker", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "Ovator S-600", "k": "Loudspeaker", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "Ovator S-800", "k": "Loudspeaker", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "SBL", "k": "Loudspeaker", "s": 0, "y": 1986, "u": "https://naimaudio.com/product-history"},
+  {"n": "SL2", "k": "Loudspeaker", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "Statement NAP S1", "k": "Mono power amplifier", "s": 1, "y": 2014, "u": "https://www.enjoythemusic.com/superioraudio/equipment/0415/Naim_Statement_NAC_S1_Pre_NAP_S1_Amp_Review.htm"},
+  {"n": "NAG", "k": "Phono stage", "s": 0, "y": 1975, "u": "https://naimaudio.com/product-history"},
+  {"n": "NVC TT", "k": "Phono stage", "s": 1, "u": "https://www.cymbiosis.com/wp-content/uploads/2016/11/Naim-2025-June-price-list.pdf"},
+  {"n": "Prefix", "k": "Phono stage", "s": 0, "y": 1995, "u": "https://naimaudio.com/product-history"},
+  {"n": "StageLine", "k": "Phono stage", "y": 2001, "u": "https://naimaudio.com/product-history"},
+  {"n": "SuperLine", "k": "Phono stage", "y": 2008, "u": "https://naimaudio.com/product-history"},
+  {"n": "52PS", "k": "Power", "s": 0, "y": 1990, "u": "https://naimaudio.com/product-history"},
+  {"n": "Armageddon", "k": "Power", "s": 0, "y": 1995, "u": "https://naimaudio.com/product-history"},
+  {"n": "FlatCap", "k": "Power", "s": 0, "y": 1994, "u": "https://naimaudio.com/product-history"},
+  {"n": "FlatCap XS", "k": "Power", "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "FlatCap2", "k": "Power", "s": 0, "y": 2000, "u": "https://naimaudio.com/product-history"},
+  {"n": "FlatCap2x", "k": "Power", "s": 0, "y": 2004, "u": "https://naimaudio.com/product-history"},
+  {"n": "HiCap", "k": "Power", "y": 1984, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAPSC", "k": "Power", "y": 1992, "u": "https://naimaudio.com/product-history"},
+  {"n": "NPX 300", "k": "Power", "s": 1, "u": "https://soundstageu.soundstagenetwork.com/index.php/equipment-menu/1228-naim-audio-nac-332-preamplifier-and-npx-300-power-supply"},
+  {"n": "SNAPS", "k": "Power", "s": 0, "y": 1978, "u": "https://naimaudio.com/product-history"},
+  {"n": "SuperCap", "k": "Power", "y": 1995, "u": "https://naimaudio.com/product-history"},
+  {"n": "XP5 XS", "k": "Power", "s": 0, "y": 2011, "u": "https://naimaudio.com/product-history"},
+  {"n": "XPS", "k": "Power", "y": 1998, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 100", "k": "Power amplifier", "y": 2013, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 110", "k": "Power amplifier", "s": 0, "y": 1979, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 120", "k": "Power amplifier", "s": 0, "y": 1978, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 135", "k": "Power amplifier", "s": 0, "y": 1984, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 140", "k": "Power amplifier", "s": 0, "y": 1986, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 150", "k": "Power amplifier", "s": 0, "y": 2001, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 150x", "k": "Power amplifier", "s": 0, "y": 2004, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 155 XS", "k": "Power amplifier", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 160", "k": "Power amplifier", "s": 0, "y": 1971, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 175", "k": "Power amplifier", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 180", "k": "Power amplifier", "s": 0, "y": 1992, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 200", "k": "Power amplifier", "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 250", "k": "Power amplifier", "s": 1, "y": 1975, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 300", "k": "Power amplifier", "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 350", "k": "Power amplifier", "s": 1, "u": "https://the-ear.net/review-hardware/naim-nss-333-nac-332-nap-350-dream-on/"},
+  {"n": "NAP 500", "k": "Power amplifier", "s": 1, "y": 2000, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 90", "k": "Power amplifier", "s": 0, "y": 1987, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 90/2", "k": "Power amplifier", "s": 0, "y": 1990, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAP 90/3", "k": "Power amplifier", "s": 0, "y": 1993, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 102", "k": "Preamplifier", "s": 0, "y": 1996, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 112", "k": "Preamplifier", "s": 0, "y": 2001, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 12", "k": "Preamplifier", "s": 0, "y": 1974, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 122x", "k": "Preamplifier", "s": 0, "y": 2006, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 152 XS", "k": "Preamplifier", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 172 XS", "k": "Preamplifier", "s": 0, "y": 2014, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 202", "k": "Preamplifier", "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 22", "k": "Preamplifier", "s": 0, "y": 1976, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 252", "k": "Preamplifier", "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 282", "k": "Preamplifier", "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 32", "k": "Preamplifier", "s": 0, "y": 1977, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 32.5", "k": "Preamplifier", "s": 0, "y": 1985, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 332", "k": "Preamplifier", "s": 1, "u": "https://soundstageu.soundstagenetwork.com/index.php/equipment-menu/1228-naim-audio-nac-332-preamplifier-and-npx-300-power-supply"},
+  {"n": "NAC 42", "k": "Preamplifier", "s": 0, "y": 1979, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 42.5", "k": "Preamplifier", "s": 0, "y": 1985, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 52", "k": "Preamplifier", "s": 0, "y": 1990, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 552", "k": "Preamplifier", "s": 1, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 62", "k": "Preamplifier", "s": 0, "y": 1988, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 72", "k": "Preamplifier", "s": 0, "y": 1989, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 82", "k": "Preamplifier", "s": 0, "y": 1992, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC 92", "k": "Preamplifier", "s": 0, "y": 1993, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC S1", "k": "Preamplifier", "s": 1, "y": 2014, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC-N 272", "k": "Preamplifier", "y": 2015, "u": "https://naimaudio.com/product-history"},
+  {"n": "AV1", "k": "Processor", "s": 0, "y": 1995, "u": "https://naimaudio.com/product-history"},
+  {"n": "AV2", "k": "Processor", "s": 0, "y": 2002, "u": "https://naimaudio.com/product-history"},
+  {"n": "n-Vi", "k": "Processor", "s": 0, "y": 2005, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC A4", "k": "Speaker cable", "s": 0, "y": 1981, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAC A5", "k": "Speaker cable", "y": 1989, "u": "https://naimaudio.com/product-history"},
+  {"n": "Super Lumina", "k": "Speaker cable", "y": 2014, "u": "https://naimaudio.com/product-history"},
+  {"n": "HDX", "k": "Streamer", "s": 0, "y": 2008, "u": "https://naimaudio.com/product-history"},
+  {"n": "Mu-so 1st Generation", "k": "Streamer", "s": 0, "y": 2014, "u": "https://naimaudio.com/product-history"},
+  {"n": "Mu-so 2nd Generation", "k": "Streamer", "s": 1, "y": 2019, "u": "https://naimaudio.com/product-history"},
+  {"n": "Mu-so Qb 2nd Generation", "k": "Streamer", "s": 1, "y": 2019, "u": "https://naimaudio.com/product-history"},
+  {"n": "NaimUniti", "k": "Streamer", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "NaimUniti 2", "k": "Streamer", "s": 0, "y": 2012, "u": "https://naimaudio.com/product-history"},
+  {"n": "ND 555", "k": "Streamer", "s": 1, "y": 2018, "u": "https://naimaudio.com/product-history"},
+  {"n": "ND5 XS", "k": "Streamer", "s": 0, "y": 2011, "u": "https://naimaudio.com/product-history"},
+  {"n": "ND5 XS 2", "k": "Streamer", "s": 1, "y": 2018, "u": "https://naimaudio.com/product-history"},
+  {"n": "NDS", "k": "Streamer", "s": 0, "y": 2012, "u": "https://naimaudio.com/product-history"},
+  {"n": "NDX", "k": "Streamer", "s": 0, "y": 2010, "u": "https://naimaudio.com/product-history"},
+  {"n": "NDX 2", "k": "Streamer", "y": 2018, "u": "https://naimaudio.com/product-history"},
+  {"n": "NSC 222", "k": "Streamer", "s": 1, "u": "https://www.sound-advice.online/product-reviews/naim-nsc-222-nap-250-review"},
+  {"n": "NSS 333", "k": "Streamer", "s": 1, "u": "https://hifinews.com/content/naim-audio-nss-333nac-332nap-350-dacprepower-system"},
+  {"n": "SuperUniti", "k": "Streamer", "s": 0, "y": 2011, "u": "https://naimaudio.com/product-history"},
+  {"n": "Uniti Atom", "k": "Streamer", "s": 1, "y": 2017, "u": "https://naimaudio.com/product-history"},
+  {"n": "Uniti Core", "k": "Streamer", "y": 2016, "u": "https://naimaudio.com/product-history"},
+  {"n": "Uniti Nova", "k": "Streamer", "s": 1, "y": 2017, "u": "https://naimaudio.com/product-history"},
+  {"n": "Uniti Nova PE", "k": "Streamer", "s": 1, "u": "https://gramophone.co.uk/features/article/review-naim-uniti-nova-pe"},
+  {"n": "Uniti Star", "k": "Streamer", "s": 1, "y": 2017, "u": "https://naimaudio.com/product-history"},
+  {"n": "UnitiLite", "k": "Streamer", "s": 0, "y": 2012, "u": "https://naimaudio.com/product-history"},
+  {"n": "UnitiQute", "k": "Streamer", "s": 0, "y": 2010, "u": "https://naimaudio.com/product-history"},
+  {"n": "UnitiQute 2", "k": "Streamer", "s": 0, "y": 2013, "u": "https://naimaudio.com/product-history"},
+  {"n": "UnitiServe", "k": "Streamer", "s": 0, "y": 2010, "u": "https://naimaudio.com/product-history"},
+  {"n": "n-SUB", "k": "Subwoofer", "s": 0, "y": 2005, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT 01", "k": "Tuner", "s": 0, "y": 1984, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT 02", "k": "Tuner", "s": 0, "y": 1989, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT 03", "k": "Tuner", "s": 0, "y": 1993, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT 05", "k": "Tuner", "s": 0, "y": 2001, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT 101", "k": "Tuner", "s": 0, "y": 1986, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT 301", "k": "Tuner", "s": 0, "y": 1981, "u": "https://naimaudio.com/product-history"},
+  {"n": "NAT05 XS", "k": "Tuner", "s": 0, "y": 2009, "u": "https://naimaudio.com/product-history"},
+  {"n": "Solstice Special Edition", "k": "Turntable", "y": 2021, "u": "https://naimaudio.com/product-history"}
  ]},
  "nakamichi": {"site": null, "ended": true, "items": [
   {"n": "CDPlayer2", "k": "CD player", "s": 0, "y": 1990, "u": "https://audio-database.com/NAKAMICHI/player/cdplayer2.html"},
@@ -9922,7 +10762,19 @@
   {"n": "White Lightning 3 Tonearm Cable", "k": "Tonearm cable", "s": 1, "u": "https://www.nordost.com/leif/white-lightning/white-lightning-3-tonearm-cable.php"}
  ]},
  "norma-audio": {"site": null, "ended": false, "items": [
-  {"n": "Revo Ipa 140", "k": "Integrated amplifier", "u": "https://www.hifireport.com/norma-revo-ipa-140-integrated-amplifier-review/"}
+  {"n": "Revo CDP-2", "k": "CD player", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-cdp-1br-reference-cd-player"},
+  {"n": "Revo DS-2", "k": "CD player", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-ds-2-reference-dac-cd-player"},
+  {"n": "HS-DA1", "k": "DAC", "s": 1, "u": "https://artetson.ca/products/norma-audio-hs-da1-dac"},
+  {"n": "Revo DAC-2", "k": "DAC", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-dac-2-reference-dac"},
+  {"n": "HS-IPA1", "k": "Integrated amplifier", "s": 1, "u": "https://artetson.ca/products/norma-hs-ipa1-integrated-amplifier"},
+  {"n": "Revo Ipa 140", "k": "Integrated amplifier", "u": "https://www.hifireport.com/norma-revo-ipa-140-integrated-amplifier-review/"},
+  {"n": "Revo IPA-140B", "k": "Integrated amplifier", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-ipa-140-integrated-amplifier"},
+  {"n": "Revo IPA-70B", "k": "Integrated amplifier", "u": "https://hifichoice.com/content/norma-audio-revo-ipa-70b"},
+  {"n": "Revo IPA-80", "k": "Integrated amplifier", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-ipa-80b-integrated-amplifier"},
+  {"n": "Revo PA-150", "k": "Power amplifier", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-pa-150-reference-stereo-amplifier"},
+  {"n": "Revo PA-160MR", "k": "Power amplifier", "u": "https://www.hifireport.com/norma-revo-sc-1-revo-pa-160mr-review/"},
+  {"n": "Revo SC-1", "k": "Preamplifier", "u": "https://www.hifireport.com/norma-revo-sc-1-revo-pa-160mr-review/"},
+  {"n": "Revo SC-2 LN", "k": "Preamplifier", "s": 1, "u": "https://artetson.ca/products/norma-audio-revo-sc-2-ln-reference-preamplifier"}
  ]},
  "north-star-design": {"site": null, "ended": true, "items": [
   {"n": "Model 192 CD Transport", "k": "CD player", "s": 0, "u": "https://www.stereotimes.com/post/north-star-design-model-192-cd-transport-and-usb-dac-32/"},
@@ -10009,7 +10861,9 @@
  "ocean-way-audio": {"site": null, "ended": false, "items": [
   {"n": "HR3.5", "k": "Loudspeaker", "u": "https://vintageking.com/products/ocean-way-audio-hr3-5"},
   {"n": "HR4", "k": "Loudspeaker", "u": "https://www.musiciansfriend.com/pro-audio/ocean-way-hr4-reference-monitor"},
-  {"n": "HR5", "k": "Loudspeaker", "u": "https://www.recordingmag.com/march-2021-ocean-way-audio-hr5/"}
+  {"n": "HR4S", "k": "Loudspeaker", "u": "https://www.prosoundweb.com/ocean-way-audio-now-shipping-new-pro2a-hr4-and-hr4s-monitors/"},
+  {"n": "HR5", "k": "Loudspeaker", "u": "https://www.recordingmag.com/march-2021-ocean-way-audio-hr5/"},
+  {"n": "Pro2A", "k": "Loudspeaker", "u": "https://www.prosoundweb.com/ocean-way-audio-now-shipping-new-pro2a-hr4-and-hr4s-monitors/"}
  ]},
  "octave": {"site": "https://octave.de/", "ended": false, "items": [
   {"n": "Integrated Amplifier V 110", "k": "Integrated amplifier", "s": 0, "u": "https://www.octave.de/en/archiv/v-110"},
@@ -10590,8 +11444,14 @@
   {"n": "Sovereign MkIV", "k": "Turntable", "u": "https://www.hifireport.com/origin-live-sovereign-mk4-turntable-review/"}
  ]},
  "orpheus-lab": {"site": null, "ended": false, "items": [
+  {"n": "Heritage Opus II H Zero PS", "k": "CD player", "u": "https://www.stereoindex.com/hifi/orpheus-lab-heritage-opus-ii-a-series-of-ultimate-electronic-components-from-switzerland/"},
   {"n": "Heritage DAC", "k": "DAC", "u": "https://6moons.com/audioreviews/orpheus/heritage.html"},
-  {"n": "Heritage Power Amplifier MkII", "k": "Power amplifier", "u": "https://www.hifireport.com/orpheus-heritage-power-amplifier-mkii-review/"}
+  {"n": "Absolute A Four I200", "k": "Integrated amplifier", "u": "https://reverb.com/item/102855123-orpheus-lab-absolute-a-four-i200"},
+  {"n": "Heritage Opus II H Three M1400", "k": "Power amplifier", "s": 1, "u": "https://www.hifipig.com/orpheus-lab-h-three-m1400-opus-ii-monoblocks-launch-at-high-end-vienna-2026/"},
+  {"n": "Heritage Opus II H Three M800", "k": "Power amplifier", "u": "https://www.stereoindex.com/hifi/orpheus-lab-heritage-opus-ii-a-series-of-ultimate-electronic-components-from-switzerland/"},
+  {"n": "Heritage Power Amplifier MkII", "k": "Power amplifier", "u": "https://www.hifireport.com/orpheus-heritage-power-amplifier-mkii-review/"},
+  {"n": "Heritage Opus II H Two 33BD", "k": "Preamplifier", "u": "https://www.stereoindex.com/hifi/orpheus-lab-heritage-opus-ii-a-series-of-ultimate-electronic-components-from-switzerland/"},
+  {"n": "Absolute Media Server", "k": "Streamer", "u": "https://www.6moons.com/audioreviews2/orpheus/1.html"}
  ]},
  "ortofon": {"site": null, "ended": false, "items": [
   {"n": "2M 78 78RPM", "k": "Cartridge", "u": "https://www.analogueseduction.net/cartridges2/ortofon-2m-78-78rpm-cartridge.html"},
@@ -10950,8 +11810,18 @@
   {"n": "TMicro", "k": "Subwoofer", "u": "https://www.analogueseduction.net/all-speakers/piega-tmicro-subwoofer.html"}
  ]},
  "pilium": {"site": null, "ended": false, "items": [
+  {"n": "Elektra", "k": "DAC", "u": "https://www.pressreader.com/australia/australian-hifi/20210201/281556588489889"},
   {"n": "Leonidas", "k": "Integrated amplifier", "u": "https://www.hifireport.com/pilium-leonidas-integrated-amplifier-review/"},
+  {"n": "Odysseus", "k": "Integrated amplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/integrated-amplifiers/pilium-audio-odysseus"},
   {"n": "Poseidon", "k": "Monoblock power amplifier", "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/power-stages/pilium-audio-poseidon"},
+  {"n": "Achilles", "k": "Power amplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/power-stages/pilium-audio-achilles"},
+  {"n": "Atlas", "k": "Power amplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/power-stages/pilium-audio-atlas"},
+  {"n": "Hercules", "k": "Power amplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/power-stages/pilium-audio-hercules"},
+  {"n": "Iasonas", "k": "Power amplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/power-stages/pilium-audio-iasonas"},
+  {"n": "Zeus", "k": "Power amplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/power-stages/pilium-audio-zeus"},
+  {"n": "Alexander", "k": "Preamplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/preamplifiers-preamp/pilium-audio-alexander"},
+  {"n": "Ares", "k": "Preamplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/preamplifiers-preamp/pilium-audio-ares"},
+  {"n": "Olympus", "k": "Preamplifier", "s": 1, "u": "https://www.audiohum.com/gb/hi-fi/amplifiers/preamplifiers-preamp/pilium-audio-olympus"},
   {"n": "Theseus", "k": "Stereo Power Amplifier", "u": "https://www.whatsbestforum.com/threads/new-pilium-gear.31131/page-4#post-731846"}
  ]},
  "pink-faun": {"site": "https://pinkfaun.com/", "ended": false, "items": [
@@ -11697,8 +12567,10 @@
   {"n": "XL-A800", "k": "Turntable", "s": 0, "y": 1979, "u": "https://audio-database.com/PIONEER-EXCLUSIVE/player/xl-a800.html"}
  ]},
  "pivetta": {"site": null, "ended": false, "items": [
+  {"n": "Oltre", "k": "Power amplifier", "u": "https://hifipig.com/andrea-pivetta-creates-oltre-amplifier"},
   {"n": "Opera One", "k": "Power amplifier", "u": "https://www.soundandvision.com/content/pivetta-opera-one-multichannel-power-amp"},
-  {"n": "Opera Only", "k": "Power amplifier", "u": "https://newatlas.com/pivetta-opera-only/29824"}
+  {"n": "Opera Only", "k": "Power amplifier", "u": "https://newatlas.com/pivetta-opera-only/29824"},
+  {"n": "Power One", "k": "Power amplifier", "u": "https://www.stereoindex.com/tech/hi-fi/powerone-muscle-power-amplifier-by-andrea-pivett/"}
  ]},
  "playback-designs": {"site": "https://www.playbackdesigns.com/", "ended": false, "items": [
   {"n": "Pinot ADC", "k": "A/D converter", "s": 1, "u": "https://www.playbackdesigns.com/"},
@@ -11757,8 +12629,15 @@
   {"n": "Prologue Premium", "k": "Preamplifier", "u": "https://hometheaterhifi.com/reviews/amplifier/preamplifier/primaluna-prologue-premium-stereo-tube-preamplifier166/"}
  ]},
  "primare": {"site": null, "ended": false, "items": [
+  {"n": "CD35 Prisma", "k": "CD player", "u": "https://primare.net/reviews/i35cd35-prisma-dream-couple-of-quality/"},
+  {"n": "DD35", "k": "CD player", "u": "https://primare.net/reviews/i25-prisma-dd35-on-the-must-hear-list/"},
   {"n": "Model302", "k": "CD player", "s": 0, "y": 1995, "u": "https://audio-database.com/PRIMARE/player/model302-e.html"},
+  {"n": "I15", "k": "Integrated amplifier", "u": "https://www.whathifi.com/news/primare-launches-i15-i35-amps-and-cd35-player"},
+  {"n": "I25 Prisma", "k": "Integrated amplifier", "u": "https://primare.net/reviews/i25-prisma-dd35-on-the-must-hear-list/"},
+  {"n": "I35", "k": "Integrated amplifier", "s": 1, "u": "https://primare.net/product/i35-modular-integrated-amplifier/"},
   {"n": "Model301L", "k": "Integrated amplifier", "s": 0, "y": 1994, "u": "https://audio-database.com/PRIMARE/amp/model301l.html"},
+  {"n": "A35.2", "k": "Power amplifier", "u": "https://primare.net/reviews/pre35-prisma-a35-2-primare-pre35-prisma-and-a35-2/"},
+  {"n": "PRE35 Prisma", "k": "Preamplifier", "u": "https://primare.net/reviews/pre35-prisma-a35-2-primare-pre35-prisma-and-a35-2/"},
   {"n": "PRE60", "k": "Preamplifier", "u": "http://www.primare.net/wp-content/uploads/2017/06/French-PRE60UserGuide.pdf"}
  ]},
  "pro-ject": {"site": null, "ended": false, "items": [
@@ -11818,6 +12697,20 @@
  ]},
  "proac": {"site": null, "ended": false, "items": [
   {"n": "Response D48R", "k": "Floorstanding Speaker", "u": "https://forum.audiogon.com/discussions/proac-response-d40r-or-d48r?sort_order=desc"},
+  {"n": "Centre Voice", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/centre-voice/"},
+  {"n": "K1", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/k1/"},
+  {"n": "K10", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/k10/"},
+  {"n": "K3", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/k3/"},
+  {"n": "K6", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/k6/"},
+  {"n": "K6 Signature", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/k6-signature/"},
+  {"n": "Response D2", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-d2-r-d/"},
+  {"n": "Response D20", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-d20-d-r/"},
+  {"n": "Response D30S", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-d30s/"},
+  {"n": "Response D48", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-d48/"},
+  {"n": "Response DB1", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-db1/"},
+  {"n": "Response DB3", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-db3/"},
+  {"n": "Response DT8", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/response-dt8/"},
+  {"n": "Studio SM100", "k": "Loudspeaker", "s": 1, "u": "https://www.proac-loudspeakers.com/products/studio-sm100/"},
   {"n": "Tablette 10 Signature", "k": "Loudspeaker", "u": "https://www.hifireport.com/proac-tablette-10-signature-bookshelf-speaker-review/"}
  ]},
  "ps-audio": {"site": null, "ended": false, "items": [
@@ -11942,11 +12835,36 @@
   {"n": "FM4", "k": "Tuner", "s": 0, "y": 1986, "u": "https://audio-database.com/QUAD/tuner/fm4-e.html"}
  ]},
  "quicksilver-audio": {"site": null, "ended": false, "items": [
+  {"n": "Horn Mono", "k": "Power amplifier", "u": "https://www.stereophile.com/content/quicksilver-audio-horn-mono-monoblock-power-amplifier"},
   {"n": "KT", "k": "Power amplifier", "u": "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/quicksilver-kt-mono-tube-amplifier-review/"},
+  {"n": "KT Mono", "k": "Power amplifier", "u": "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/quicksilver-kt-mono-tube-amplifier-review/"},
+  {"n": "Mid Mono", "k": "Power amplifier", "u": "https://www.gcaudio.com/products/quicksilver-mid-mono-monoblock-tube-amplifiers"},
+  {"n": "Silver 88 Mono", "k": "Power amplifier", "u": "https://www.lpgear.com/product/QUICKSILVERSIL88.html"},
+  {"n": "V4", "k": "Power amplifier", "u": "https://www.audioasylum.com/reviews/Amplifier-Tube/Quicksilver-Audio/V4/amp/20/204719.html"},
   {"n": "Silver Mono", "k": "Push-pull valve monoblocks", "y": 1991, "u": "https://www.audiogon.com/listings/lisa00ji-quicksilver-audio-silver-88-mono-tube-power-amplifier-pair-22871-tube"}
  ]},
  "radford": {"site": null, "ended": true, "items": [
-  {"n": "STA 25 Series 4", "k": "Power amplifier", "s": 0, "u": "https://www.audio-markt.de/news/detail/radford-sta-25-series-4-15407"}
+  {"n": "HD250", "k": "Integrated amplifier", "s": 0, "y": 1974, "u": "https://www.radiomuseum.org/r/radford_high_definition_stereo_control_amplifier_hd250.html"},
+  {"n": "Auditorium", "k": "Loudspeaker", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_auditorium.html"},
+  {"n": "Bookshelf", "k": "Loudspeaker", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_bookshelf.html"},
+  {"n": "Monitor", "k": "Loudspeaker", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_monitor.html"},
+  {"n": "Monitor 180/50", "k": "Loudspeaker", "s": 0, "u": "https://www.stereonet.com/forums/classifieds/item/20632-radford-monitor-18050-floorstanding-loudspeakers/"},
+  {"n": "Studio", "k": "Loudspeaker", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_studio.html"},
+  {"n": "MA15 Mk 1", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_monoblock_ma15_mk_1.html"},
+  {"n": "MA15 Mk 2", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_monoblock_ma15_mk_2_early.html"},
+  {"n": "STA 25 Series 4", "k": "Power amplifier", "s": 0, "u": "https://www.audio-markt.de/news/detail/radford-sta-25-series-4-15407"},
+  {"n": "STA100", "k": "Power amplifier", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_power_amplifier_sta_100.html"},
+  {"n": "STA12", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_stereo_amplifier_sta12.html"},
+  {"n": "STA15 Mk II", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_stereo_15_15_watt_amplifier_sta_15_mk_ii_2.html"},
+  {"n": "STA15 Series 3", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_power_amplifier_sta_15sta.html"},
+  {"n": "STA25", "k": "Power amplifier", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_power_amplifier_sta_25sta.html"},
+  {"n": "STA60", "k": "Power amplifier", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_power_amplifier_sta_60sta.html"},
+  {"n": "STA7", "k": "Power amplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_7_7_watt_stereo_amplifier_sta7.html"},
+  {"n": "Renaissance SC25", "k": "Preamplifier", "s": 0, "u": "https://www.radiomuseum.org/r/radford_sc25sc_2.html"},
+  {"n": "SC22", "k": "Preamplifier", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_pre_amplifier_sc_22sc2.html"},
+  {"n": "SC22P", "k": "Preamplifier", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_stereo_control_unit_sc22p.html"},
+  {"n": "FMT1", "k": "Tuner", "s": 0, "y": 1963, "u": "https://www.radiomuseum.org/r/radford_fm_tuner_fmt1.html"},
+  {"n": "FMT2", "k": "Tuner", "s": 0, "y": 1967, "u": "https://www.radiomuseum.org/r/radford_fm_tuner_fmt2.html"}
  ]},
  "raidho-acoustics": {"site": "https://raidho.dk/", "ended": false, "items": [
   {"n": "C-Centric", "k": "Loudspeaker", "s": 0, "u": "https://www.raidho.dk/legendary/c-centric"},
@@ -12114,7 +13032,13 @@
   {"n": "Studiomaster T700 Black Edition Schallplattenspieler", "k": "Turntable", "s": 0, "u": "https://www.likehifi.de/test/test-revox-studiomaster-t700-black-edition-schallplattenspieler/"}
  ]},
  "riviera-audio-laboratories": {"site": null, "ended": false, "items": [
-  {"n": "Levante", "k": "Integrated amplifier", "u": "https://6moons.com/audioreview_articles/riviera-levante/"}
+  {"n": "Levante", "k": "Integrated amplifier", "u": "https://6moons.com/audioreview_articles/riviera-levante/"},
+  {"n": "AFM-25", "k": "Power amplifier", "u": "https://www.tonepublications.com/review/review-the-riviera-labs-apl-10-and-afm-25/"},
+  {"n": "AFM100SE", "k": "Power amplifier", "u": "https://www.phileweb.com/review/article/202508/21/6167.html"},
+  {"n": "AFS32", "k": "Power amplifier", "u": "https://www.monoandstereo.com/?p=67752"},
+  {"n": "APL-10", "k": "Preamplifier", "u": "https://www.tonepublications.com/review/review-the-riviera-labs-apl-10-and-afm-25/"},
+  {"n": "APL01SE", "k": "Preamplifier", "u": "https://www.phileweb.com/review/article/202508/21/6167.html"},
+  {"n": "APL1", "k": "Preamplifier", "u": "https://www.monoandstereo.com/?p=67752"}
  ]},
  "robert-koda": {"site": "https://robert-koda.com/", "ended": false, "items": [
   {"n": "MC-One", "k": "Phono stage", "s": 1, "u": "https://robert-koda.com/cn3/mc-one.html"},
@@ -12140,8 +13064,14 @@
   {"n": "Taurus", "k": "Loudspeaker", "s": 1, "u": "https://rockporttechnologies.com/taurus/"}
  ]},
  "rogers": {"site": null, "ended": true, "items": [
+  {"n": "Ravensbourne Stereo", "k": "Integrated amplifier", "s": 0, "u": "https://www.hifinews.com/content/rogers-ravensbourne-stereo-lab-report"},
   {"n": "LS 35A Classic Mini Monitors", "k": "Loudspeaker", "s": 0, "u": "https://www.dagogo.com/rogers-ls-35a-classic-mini-monitors-review/"},
-  {"n": "LS 5 9 Classic", "k": "Loudspeaker", "s": 0, "u": "https://www.dagogo.com/rogers-ls-5-9-classic-speakers-review/"}
+  {"n": "LS 5 9 Classic", "k": "Loudspeaker", "s": 0, "u": "https://www.dagogo.com/rogers-ls-5-9-classic-speakers-review/"},
+  {"n": "LS3/5a", "k": "Loudspeaker", "s": 0, "u": "https://hifinews.com/content/rogers-ls35a-loudspeaker"},
+  {"n": "LS3/5a Classic", "k": "Loudspeaker", "s": 0, "u": "https://www.hifinews.com/content/rogers-ls35a-classic-loudspeaker"},
+  {"n": "LS5/9", "k": "Loudspeaker", "s": 0, "u": "https://www.whathifi.com/reviews/rogers-ls-59"},
+  {"n": "LS5/9 Classic SE", "k": "Loudspeaker", "s": 0, "u": "https://hifinews.com/content/rogers-ls59-classic-se-loudspeaker"},
+  {"n": "AB3a", "k": "Subwoofer", "s": 0, "u": "https://www.hifipig.com/?p=260564"}
  ]},
  "rogue-audio": {"site": null, "ended": false, "items": [
   {"n": "Sphinx", "k": "Integrated amplifier", "u": "https://www.dagogo.com/rogue-audio-sphinx-integrated-amplifier-review/"},
@@ -12877,7 +13807,13 @@
   {"n": "SM7B", "k": "Microphone", "u": "https://www.shure.com/en-US/products/microphones/sm7b"}
  ]},
  "siltech": {"site": null, "ended": false, "items": [
-  {"n": "Triple Crown", "k": "Interconnect", "u": "https://positive-feedback.com/high-fidelity/siltech-triple-crown-power-ac-cable/"}
+  {"n": "Classic Legend 880i", "k": "Interconnect", "u": "https://www.stereonet.com/reviews/siltech-classic-legend-680-880i-cable-review"},
+  {"n": "Master Crown", "k": "Interconnect", "u": "https://enjoythemusic.com/superioraudio/equipment/1124/Siltech_Master_Crown_Cables_Review.htm"},
+  {"n": "Royal Signature Series", "k": "Interconnect", "u": "https://enjoythemusic.com/superioraudio/equipment/0113/siltech_royal_signature_series.htm"},
+  {"n": "Triple Crown", "k": "Interconnect", "u": "https://positive-feedback.com/high-fidelity/siltech-triple-crown-power-ac-cable/"},
+  {"n": "Classic Legend 380L", "k": "Speaker cable", "u": "https://hifinews.com/content/siltech-classic-legend-380l-loudspeaker-cable"},
+  {"n": "Classic Legend 680L", "k": "Speaker cable", "u": "https://soundstageu.soundstagenetwork.com/index.php/equipment-menu/1045-siltech-classic-legend-680l-speaker-cables"},
+  {"n": "Classic Legend 880L", "k": "Speaker cable", "u": "https://parttimeaudiophile.com/2022/04/15/siltech-classic-legend-880-cables-review/"}
  ]},
  "simaudio-moon": {"site": null, "ended": false, "items": [
   {"n": "260DT", "k": "CD player", "u": "https://hmmusic.ch/produkt/moon-260dt-cd-transport/"},
@@ -12938,6 +13874,27 @@
   {"n": "Type A Reference", "k": "Loudspeaker", "s": 0, "u": "https://stereophile.com/content/snell-acoustics-type-reference-loudspeaker"},
   {"n": "XA 2900", "k": "Loudspeaker", "s": 0, "u": "https://www.soundandvision.com/content/snell-acoustics-xa-2900-surround-speaker-system"},
   {"n": "XA Reference Tower", "k": "Loudspeaker", "s": 0, "u": "https://stereophile.com/content/snell-acoustics-xa-reference-tower-loudspeaker"}
+ ]},
+ "sonic-frontiers": {"site": null, "ended": true, "items": [
+  {"n": "SFCD-1", "k": "CD player", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFT-1", "k": "CD player", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Transport 3", "k": "CD player", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Processor 3", "k": "DAC", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFD-1", "k": "DAC", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFD-2", "k": "DAC", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Anthem Integrated 1", "k": "Integrated amplifier", "s": 0, "u": "https://www.stereophile.com/content/sonic-frontiers-anthem-integrated-1-integrated-amplifier-specifications"},
+  {"n": "Power 1", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Power 2", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Power 3", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFS-160", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFS-40", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFS-50", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFS-80", "k": "Power amplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Line 1", "k": "Preamplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "Line 2", "k": "Preamplifier", "s": 0, "u": "https://www.stereophile.com/content/sonic-frontiers-line-2-line-preamplifier"},
+  {"n": "Line 3", "k": "Preamplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFL-1", "k": "Preamplifier", "s": 0, "u": "https://cheaptubeaudio.blogspot.com/2010/09/overview-sonic-frontier.html"},
+  {"n": "SFL-2", "k": "Preamplifier", "s": 0, "u": "https://cdn.shopify.com/s/files/1/0003/3275/9084/files/Sonic-Frontiers-SFL-2-Preamp.pdf"}
  ]},
  "sonics": {"site": null, "ended": false, "items": [
   {"n": "Allegra", "k": "Loudspeaker", "u": "https://stereophile.com/content/sonics-joachim-gerhard-allegra-loudspeaker"},
@@ -14656,7 +15613,9 @@
   {"n": "Platter Top", "k": "Turntable accessory", "s": 1, "u": "https://techdas.jp/2026/pages/techdas-platter-top/"}
  ]},
  "technical-brain": {"site": null, "ended": false, "items": [
-  {"n": "TBP-Zero EX", "k": "Power amplifier", "u": "https://www.monoandstereo.com/?p=12644"}
+  {"n": "TBP-Zero EX", "k": "Power amplifier", "u": "https://www.monoandstereo.com/?p=12644"},
+  {"n": "TBC-Zero", "k": "Preamplifier", "u": "https://www.monoandstereo.com/?p=12643"},
+  {"n": "TBC-Zero/C", "k": "Preamplifier", "u": "https://www.monoandstereo.com/technical-brain-tbc-zero-c-preamplifier/"}
  ]},
  "technics": {"site": null, "ended": false, "items": [
   {"n": "EPA-A250", "k": "Accessory", "s": 0, "y": 1981, "u": "https://audio-database.com/TechnicsPanasonic/etc/epa-a250.html"},
@@ -15576,13 +16535,27 @@
   {"n": "Blue II RCA", "k": "Tonearm", "u": "https://www.analogueseduction.net/analogue-interconnects/tellurium-q-blue-ii-rca-tonearm-interconnects.html"}
  ]},
  "thales": {"site": null, "ended": false, "items": [
+  {"n": "Levi-Base", "k": "Accessory", "u": "https://www.theaudiobeat.com/visits/thales.htm"},
   {"n": "Simplicity II", "k": "Tangential pivoted tonearm", "u": "https://www.monoandstereo.com/?p=11853"},
+  {"n": "Easy", "k": "Tonearm", "u": "https://www.analogplanet.com/content/thales-introduces-new-ttt-slim-turntable-and-easy-tone-arm"},
   {"n": "TTT-Compact", "k": "Turntable", "u": "https://positive-feedback.com/high-fidelity/thales-ttt-compact-turntable-levi-base-and-simplicity-mk2-tonearm/"},
-  {"n": "TTT-Slim", "k": "Turntable", "u": "https://www.dagogo.com/thales-ttt-slim-turntable-and-easy-tonearm-review/"}
+  {"n": "TTT-Compact II", "k": "Turntable", "u": "https://www.theaudiobeat.com/equipment/thales_ttt_compact_ii_simplicity_ii.htm"},
+  {"n": "TTT-Slim", "k": "Turntable", "u": "https://www.dagogo.com/thales-ttt-slim-turntable-and-easy-tonearm-review/"},
+  {"n": "TTT-Slim II", "k": "Turntable", "u": "https://hifiplus.com/articles/thales-ttt-slim-ii-simplicity-ii-x-quisite-ca/"}
  ]},
  "theta-digital": {"site": null, "ended": true, "items": [
   {"n": "Casablanca", "k": "AV Processor", "s": 0, "y": 1996, "u": "https://www.audiogon.com/listings/lis8gf1h-theta-digital-casablanca-iv-music-and-cinema-controller-processors"},
+  {"n": "DS Pro Basic", "k": "DAC", "s": 0, "u": "https://www.stereophile.com/digitalprocessors/theta_digital_dspro_basic_da_processor"},
+  {"n": "DS Pro Generation V", "k": "DAC", "s": 0, "u": "https://stereophile.com/content/theta-ds-pro-generation-v-digital-processor"},
+  {"n": "Generation VIII Series 2", "k": "DAC", "s": 0, "u": "https://hometheaterhifi.com/reviews/dac/theta-generation-viii-series-2-digital-to-analog-converterpreamp/"},
+  {"n": "Generation VIII Series 3", "k": "DAC", "s": 0, "u": "https://www.thetadigital.com/generationviii/"},
+  {"n": "Dreadnaught D", "k": "Power amplifier", "s": 0, "u": "https://www.thetadigital.com/dreadnaught/"},
+  {"n": "Prometheus", "k": "Power amplifier", "s": 0, "u": "https://www.thetadigital.com/prometheus/"},
   {"n": "Generation VIII", "k": "Preamplifier", "s": 0, "u": "https://hometheaterhifi.com/reviews/dac/theta-generation-viii-series-2-digital-to-analog-converterpreamp/"},
+  {"n": "Casablanca III HD", "k": "Processor", "s": 0, "u": "https://www.thetadigital.com/casablancaiii/"},
+  {"n": "Casablanca IVa", "k": "Processor", "s": 0, "u": "https://www.thetadigital.com/casablanca-iva/"},
+  {"n": "Casablanca V", "k": "Processor", "s": 0, "u": "https://www.thetadigital.com/casablanca-v/"},
+  {"n": "Casablanca Va", "k": "Processor", "s": 0, "u": "https://www.thetadigital.com/casablanca-va/"},
   {"n": "Casablanca IV", "k": "Receiver", "s": 0, "u": "https://hometheaterhifi.com/reviews/receiver-processor/processors/theta-casablanca-iv-surround-sound-processor-review/"}
  ]},
  "thiel-audio": {"site": null, "ended": true, "items": [
@@ -15674,11 +16647,21 @@
  ]},
  "transmission-audio": {"site": null, "ended": false, "items": [
   {"n": "M1i", "k": "Loudspeaker", "s": 0, "u": "https://parttimeaudiophile.com/2011/03/04/first-impressions-transmision-audio-m1i-monitors/"},
+  {"n": "M3 MkII", "k": "Loudspeaker", "u": "https://hifi-wiki.com/index.php/Transmission_Audio_M3_MkII"},
+  {"n": "The Ultimate", "k": "Loudspeaker", "u": "https://www.soundandvision.com/content/ne-plus-ultra"},
   {"n": "Ultimate", "k": "Loudspeaker", "s": 0, "u": "https://www.soundandvision.com/content/ne-plus-ultra"}
  ]},
  "transparent-audio": {"site": null, "ended": false, "items": [
+  {"n": "Actus", "k": "Interconnect", "u": "https://www.transparentcable.com/products/transparent-actus"},
+  {"n": "Magnum Opus Balanced Interconnect", "k": "Interconnect", "u": "https://www.definitive.com/collections/transparent/products/transparent-magnum-opus-balanced-interconnect"},
+  {"n": "Magnum Opus RCA Interconnect", "k": "Interconnect", "u": "https://www.definitive.com/collections/transparent/products/transparent-magnum-opus-rca-interconnect"},
+  {"n": "Opus Balanced Interconnect", "k": "Interconnect", "u": "https://www.definitive.com/collections/transparent/products/transparent-opus-balanced-interconnect"},
   {"n": "Reference", "k": "Interconnect", "u": "https://positive-feedback.com/reviews/hardware-reviews/centrance-cerene-db-transparent-reference-headphones/"},
-  {"n": "Opus", "k": "Speaker Cable", "u": "https://forum.audiogon.com/discussions/audioquest-dragon-zero-vs-transparent-opus/post?postid=2568148#2568148"}
+  {"n": "Opus", "k": "Speaker Cable", "u": "https://forum.audiogon.com/discussions/audioquest-dragon-zero-vs-transparent-opus/post?postid=2568148#2568148"},
+  {"n": "Magnum Opus Speaker Cable", "k": "Speaker cable", "u": "https://www.definitive.com/products/magnum-opus-speaker-cable"},
+  {"n": "Opus Speaker Cable", "k": "Speaker cable", "u": "https://www.definitive.com/collections/transparent/products/transparent-opus-speaker-cable"},
+  {"n": "Ultra Speaker Cable", "k": "Speaker cable", "u": "https://hifinews.com/content/transparent-ultra-loudspeaker-cable"},
+  {"n": "XL Speaker Cable", "k": "Speaker cable", "u": "https://www.definitive.com/collections/transparent/products/transparent-xl-speaker-cable"}
  ]},
  "transrotor": {"site": null, "ended": false, "items": [
   {"n": "Figaro", "k": "Cartridge", "u": "https://positive-feedback.com/hifi-statement/transrotor-figaro-pickup-in-german/"},
@@ -16548,8 +17531,20 @@
   {"n": "Bravo II", "k": "Stereo Power Amplifier", "y": 2003, "u": "https://tonepublications.com/?p=11220"}
  ]},
  "vitus-audio": {"site": null, "ended": false, "items": [
+  {"n": "SCD-025", "k": "CD player", "u": "https://shop.martinshifi.co.uk/products/vitus-scd-025"},
+  {"n": "SD-025 MkII", "k": "DAC", "u": "https://stereophile.com/content/vitus-premieres-impressive-sd-025-mkii-sm-103-mkii-munich"},
+  {"n": "RI-101", "k": "Integrated amplifier", "u": "https://hifiplus.com/articles/vitus-ri-101-integrated-amplifier/"},
+  {"n": "SIA-025 MkII", "k": "Integrated amplifier", "u": "https://enjoythemusic.com/superioraudio/equipment/0126/Vitus_Audio_SIA025_MkII_Integrated_Stereo_Amplifier_Review.htm"},
   {"n": "SIA-030", "k": "Integrated amplifier", "u": "https://positive-feedback.com/high-fidelity/vitus-audio-signature-series-sia-030-integrated-amplifier/"},
-  {"n": "MP-L201", "k": "Preamplifier", "y": 2012, "u": "https://www.vitusaudio.com/download/7558/?tmstv=1759642394"}
+  {"n": "SP-103", "k": "Phono stage", "u": "https://www.cepro.com/products/vitus-audio-sp-103-phono-preamplifier/117563"},
+  {"n": "MP-S201", "k": "Power amplifier", "u": "https://www.audiophil-online.com/tag/vitus-audio"},
+  {"n": "RS-101", "k": "Power amplifier", "u": "https://www.monoandstereo.com/vitus-audio-rl-102-rs-101/"},
+  {"n": "SM-103", "k": "Power amplifier", "u": "https://www.monoandstereo.com/?p=14170"},
+  {"n": "SM-103 MkII", "k": "Power amplifier", "u": "https://stereophile.com/content/vitus-premieres-impressive-sd-025-mkii-sm-103-mkii-munich"},
+  {"n": "SS-103", "k": "Power amplifier", "u": "https://hifiplus.com/articles/vitus-audio-ss-103-power-amplifier/"},
+  {"n": "MP-L201", "k": "Preamplifier", "y": 2012, "u": "https://www.vitusaudio.com/download/7558/?tmstv=1759642394"},
+  {"n": "RL-102", "k": "Preamplifier", "u": "https://www.monoandstereo.com/vitus-audio-rl-102-rs-101/"},
+  {"n": "SL-103", "k": "Preamplifier", "u": "https://www.overtureav.com/product/vitus-audio-sl-103-mki/"}
  ]},
  "viva-audio": {"site": "https://vivaaudio.com/", "ended": false, "items": [
   {"n": "Numerico Dac", "k": "DAC", "s": 1, "u": "https://vivaaudio.com/en/products/Numerico-DAC/"},
@@ -16688,7 +17683,16 @@
  "vtl": {"site": null, "ended": false, "items": [
   {"n": "TL-7.5 Series III", "k": "Hybrid line preamplifier", "y": 2010, "u": "https://www.audiogon.com/listings/lisb88ij-vtl-tl-7-5-series-iii-tube"},
   {"n": "IT 85", "k": "Integrated amplifier", "u": "https://www.hifireport.com/vtl-it-85-integrated-amplifier-review/"},
-  {"n": "S 400 II", "k": "Integrated amplifier", "u": "https://www.hifireport.com/vtl-s-400-ii-vacuum-tube-amplifier-review/"}
+  {"n": "S 400 II", "k": "Integrated amplifier", "u": "https://www.hifireport.com/vtl-s-400-ii-vacuum-tube-amplifier-review/"},
+  {"n": "MB-450 Series II Signature", "k": "Power amplifier", "s": 0, "u": "https://stereophile.com/content/vtl-mb-450-series-ii-signature-monoblock-power-amplifier-page-3"},
+  {"n": "MB-450 Series III Signature", "k": "Power amplifier", "u": "https://stereophile.com/content/vtl-mb-450-series-iii-signature-monoblock-power-amplifier"},
+  {"n": "S-200 Signature", "k": "Power amplifier", "u": "https://hifiplus.com/articles/vtl-tl-6-5-series-ii-signature-line-stage-and-s-200-signature-power-amplifier/"},
+  {"n": "S-400", "k": "Power amplifier", "u": "https://www.stereophile.com/content/vtl-s-400-reference-power-amplifier"},
+  {"n": "S-400 Series II", "k": "Power amplifier", "u": "https://theaudiobeat.com/equipment/vtl_s400_ii.htm"},
+  {"n": "Siegfried Series II", "k": "Power amplifier", "u": "https://theaudiobeat.com/equipment/vtl_siegfried_ii.htm"},
+  {"n": "ST-150", "k": "Power amplifier", "u": "https://www.theabsolutesound.com/articles/vtl-tl-55-series-ii-signature-preamplifier-and-st-150-power-amplifier/"},
+  {"n": "TL-5.5 Series II Signature", "k": "Preamplifier", "u": "https://www.theabsolutesound.com/articles/vtl-tl-55-series-ii-signature-preamplifier-and-st-150-power-amplifier/"},
+  {"n": "TL-6.5 Series II Signature", "k": "Preamplifier", "u": "https://hifiplus.com/articles/vtl-tl-6-5-series-ii-signature-line-stage-and-s-200-signature-power-amplifier/"}
  ]},
  "wadax": {"site": "https://wadax.eu/", "ended": false, "items": [
   {"n": "Atlantis DAC", "k": "DAC", "s": 1, "u": "https://wadax.eu/"},
