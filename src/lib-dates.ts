@@ -1,8 +1,7 @@
-// Two dates live in an article's front matter. `date` is its place in the running order (tools/shelve.py keeps two to four a day);
-// `updated` is the day it really went up. Readers and search engines are only ever told the second.
-// Pieces that went straight to the front (the daily edition) have no `updated`: there the two are the same day.
+// Two dates live in an article's front matter. `date` is the day shown everywhere: on the page, in the archive, in RSS and in the
+// structured data. tools/shelve.py keeps it to two to four pieces a day (owner's word, 2026-12-30).
+// `updated` is the day a piece from a bulk batch went on the site; only the sitemap's lastmod uses it.
+// The daily edition has no `updated`: there the two are the same day.
 type Dated = { date: Date; updated?: Date };
 export const wentUp = (d: Dated) => d.updated ?? d.date;
 export const isoDay = (d: Date) => d.toISOString().slice(0, 10);
-// Newest first, by the true day; pieces of the same day keep their running order.
-export const byTrueDay = (a: { data: Dated }, b: { data: Dated }) => isoDay(wentUp(b.data)).localeCompare(isoDay(wentUp(a.data))) || +b.data.date - +a.data.date;

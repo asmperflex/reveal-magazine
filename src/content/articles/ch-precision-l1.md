@@ -12,7 +12,7 @@ product: "CH Precision L1"
 stage: "studio"
 dek: "The single-chassis CH preamplifier: a current-mode R-2R volume control, per-input DC calibration, and now a successor called L1.5."
 summary: "CH Precision’s L1 line stage, £30,000 in the UK (2025), with the X1 external supply (£15,300) as its upgrade path. CH has since replaced it with the L1.5."
-date: "2026-12-01"
+date: "2026-06-17"
 updated: "2026-12-18"
 readMinutes: 2
 price: "£30,000; X1 supply £15,300, UK (2025)"

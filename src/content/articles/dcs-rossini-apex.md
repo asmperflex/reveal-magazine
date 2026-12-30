@@ -12,7 +12,7 @@ product: "dCS Rossini Apex"
 stage: "studio"
 dek: "The middle of the dCS family, rebuilt from the analogue board outward: the Apex Ring DAC shared with the Vivaldi."
 summary: "The dCS Rossini Apex DAC: a reconfigured Ring DAC board and a new analogue output stage, six PCM filters, four DSD filters, and an optional Rossini master clock ($10,200 in 2022)."
-date: "2026-12-01"
+date: "2026-05-11"
 updated: "2026-12-18"
 readMinutes: 2
 type: "D/A processor"

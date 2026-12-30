@@ -12,7 +12,7 @@ product: "MBL Noble Line N11"
 stage: "studio"
 dek: "A Berlin line stage that lets the owner switch most of its gain off: the case for Unity Gain, measured."
 summary: "The MBL N11, $17,700 in 2026: an all-analogue Noble Line preamplifier with a proximity-sensing display, seven inputs and a Unity Gain mode that turns it into a buffered volume control."
-date: "2026-12-01"
+date: "2026-04-07"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$17,700 (US, 2026); £11,500 (UK, 2022)"

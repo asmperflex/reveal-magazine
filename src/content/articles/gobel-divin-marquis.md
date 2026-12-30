@@ -12,7 +12,7 @@ product: "Göbel Divin Marquis"
 stage: "graphite"
 dek: "A German three-way of 330 lb a side: an AMT tweeter in a deep waveguide, an 8-inch midrange and a 12-inch woofer ringed by four triangular ports."
 summary: "The Göbel Divin Marquis, $109,995 a pair in standard finish: Oliver Göbel’s three-way floorstander, with a constrained-layer cabinet and an internal Helmholtz resonator."
-date: "2026-12-02"
+date: "2026-09-06"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$109,995 / pair (standard finish, 2026)"

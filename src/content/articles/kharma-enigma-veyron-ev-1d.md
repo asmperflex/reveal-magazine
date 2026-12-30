@@ -12,7 +12,7 @@ product: "Kharma Enigma Veyron EV-1D"
 stage: "graphite"
 dek: "Eight diamond tweeters, 97 dB and 2.27 metres: Kharma’s summit, larger still than the EV-2D."
 summary: "The Kharma EV-1D: a four-way virtual point source with eight diamond tweeters, fourteen drivers in all, a 2.3 Ω minimum and a maximum level of 127 dB."
-date: "2026-12-03"
+date: "2026-10-27"
 updated: "2026-12-18"
 readMinutes: 2
 price: "Price on application"

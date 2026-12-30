@@ -12,7 +12,7 @@ product: "McIntosh MC462"
 stage: "studio"
 dek: "A solid-state amplifier with an output transformer: why McIntosh can quote the same 450 watts into 2, 4 or 8 ohms, and what that costs in weight."
 summary: "The McIntosh MC462, $11,500 in 2026: a 52 kg stereo amplifier rated at 450 W per channel into 2, 4 or 8 Ω through its output Autoformers."
-date: "2026-12-01"
+date: "2026-06-30"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$11,500 (2026)"

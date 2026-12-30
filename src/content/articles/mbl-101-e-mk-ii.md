@@ -12,7 +12,7 @@ product: "MBL 101 E Mk II"
 stage: "graphite"
 dek: "Berlin’s omnidirectional loudspeaker: three pulsating ‘melon’ drivers above a bandpass 12-inch woofer, and a sensitivity of about 80 dB."
 summary: "The MBL 101 E Mk II, $91,000 a pair: Radialstrahler drivers radiating through 360 degrees, a shorter, stiffer bass cabinet and a demand for high-current amplification."
-date: "2026-12-03"
+date: "2026-11-24"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$91,000 / pair (2026)"

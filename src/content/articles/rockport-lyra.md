@@ -12,7 +12,7 @@ product: "Rockport Technologies Lyra"
 stage: "graphite"
 dek: "The flagship of a very small Maine company: a cast aluminium core, a machined outer shell and eleven gallons of polymer between them."
 summary: "The Rockport Lyra, $149,500 a pair as reported by The Absolute Sound and £229,000 in the UK per Hi-Fi News: a beryllium waveguide tweeter, carbon-sandwich cones and Rockport’s DAMSTIF cabinet."
-date: "2026-12-02"
+date: "2026-07-18"
 updated: "2026-12-18"
 readMinutes: 1
 price: "$149,500 / pair (as reported by The Absolute Sound); £229,000 / pair (UK, per Hi-Fi News)"

@@ -12,7 +12,7 @@ product: "Wilson Audio Alexx V"
 stage: "graphite"
 dek: "The open gantry of the WAMM and the XVX on a speaker barely larger than the 2016 original, and a minimum impedance raised from 1.5 to 2.0 Ω."
 summary: "Wilson’s third-largest loudspeaker: the Chronosonic gantry, a carbon CSC tweeter chamber and a QuadraMag midrange, for $164,800 a pair."
-date: "2026-12-03"
+date: "2026-10-01"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$164,800 / pair (2026)"

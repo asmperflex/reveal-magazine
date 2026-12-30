@@ -12,7 +12,7 @@ product: "Goldmund Telos 2800"
 stage: "graphite"
 dek: "A $290,000 Geneva monoblock that accepts a digital signal directly, and still sits one step below Goldmund’s flagship."
 summary: "The Telos 2800, $290,000 a pair in the US (2025): a class AB monoblock with an S/PDIF input and output for daisy-chaining, 109,600 µF per chassis and per-input gain trim."
-date: "2026-12-03"
+date: "2026-11-12"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$290,000 / pair, US (2025)"

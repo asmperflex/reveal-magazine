@@ -12,7 +12,7 @@ product: "Kronos Discovery"
 stage: "graphite"
 dek: "Montreal’s statement turntable: a wholly new machine built on the Kronos principle of a second platter turning the other way."
 summary: "The Kronos Discovery: Louis Desjardins’ flagship, sharing no parts with the Kronos Pro, with an exoskeleton chassis, super-capacitor power and a table of its own."
-date: "2026-12-02"
+date: "2026-10-29"
 updated: "2026-12-18"
 readMinutes: 2
 price: "Price on application"

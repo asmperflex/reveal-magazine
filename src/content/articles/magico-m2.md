@@ -12,7 +12,7 @@ product: "Magico M2"
 stage: "graphite"
 dek: "The smallest M-Series floorstander: a 3/8-inch carbon-fibre monocoque, two 7-inch woofers and the diamond-coated beryllium tweeter of the M3 and M6."
 summary: "Magico’s compact M-Series tower: three-way, four drivers, a carbon monocoque on a three-point MPOD stand, 88 dB and 4 Ω."
-date: "2026-12-02"
+date: "2026-08-04"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$76,500 / pair with MPOD bases (2026)"

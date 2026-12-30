@@ -12,7 +12,7 @@ product: "Magico M7"
 stage: "graphite"
 dek: "The M9’s research in an all-passive loudspeaker: four ways, six drivers, a carbon-fibre monocoque and 239 kg a side."
 summary: "Magico’s second-largest loudspeaker: the M9’s diamond-coated beryllium tweeter, Gen 8 Nano-Tec cones and a four-way passive crossover, 92 dB and 4 Ω."
-date: "2026-12-03"
+date: "2026-10-22"
 updated: "2026-12-18"
 readMinutes: 2
 price: "£450,000 / pair inc. VAT (UK, 2023)"

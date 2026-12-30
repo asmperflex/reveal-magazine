@@ -12,7 +12,7 @@ product: "Kharma Elegance dB11-S"
 stage: "studio"
 dek: "The largest Elegance: a beryllium tweeter, a 7-inch Omega midrange and two 11-inch aluminium woofers in a laminate cabinet that won a CES Innovations Award in 2014."
 summary: "Kharma’s Elegance dB11-S: a three-way floorstander reaching 21 Hz, 89 dB sensitive, 4 Ω nominal, 1,288 mm tall."
-date: "2026-12-01"
+date: "2026-05-19"
 updated: "2026-12-18"
 readMinutes: 2
 price: "Price on application"

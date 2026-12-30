@@ -12,7 +12,7 @@ product: "Audio Research Reference 330M"
 stage: "graphite"
 dek: "Six KT170s a side and a lab result past 400 watts: the valve monoblock built to drive loudspeakers that usually get solid state."
 summary: "Audio Research’s Reference 330M, £92,000 a pair in the UK (2025): a KT170 monoblock rated at 330 W into 4 or 8 Ω, with auto-bias, fan cooling and a valve-hour meter."
-date: "2026-12-02"
+date: "2026-10-07"
 updated: "2026-12-18"
 readMinutes: 2
 price: "£92,000 / pair, UK (2025)"

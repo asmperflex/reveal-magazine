@@ -12,7 +12,7 @@ product: "Magico A5"
 stage: "studio"
 dek: "The largest A-Series tower: three 9-inch woofers in a sealed box of 6061-T6 aluminium, and Magico’s first 5-inch midrange."
 summary: "Magico’s A-Series flagship: a three-way, five-driver sealed tower in brushed black anodised aluminium, 88 dB sensitive and 4 Ω nominal."
-date: "2026-12-01"
+date: "2026-04-25"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$30,800 / pair (2026)"

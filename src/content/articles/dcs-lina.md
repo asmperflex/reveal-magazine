@@ -12,7 +12,7 @@ product: "dCS Lina"
 stage: "studio"
 dek: "A three-box dCS built around headphones: streaming DAC, the company’s first all-analogue amplifier, and a master clock, each 22 cm wide."
 summary: "dCS Lina: Network DAC £11,750, Headphone Amplifier £8,400 and Master Clock £6,750 in the UK (2022). Each box also works alone."
-date: "2026-12-01"
+date: "2026-05-25"
 updated: "2026-12-18"
 readMinutes: 2
 price: "Network DAC £11,750; Headphone Amplifier £8,400; Master Clock £6,750, UK (2022)"

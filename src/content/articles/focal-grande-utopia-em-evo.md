@@ -12,7 +12,7 @@ product: "Focal Grande Utopia EM Evo"
 stage: "graphite"
 dek: "Two metres of Saint-Étienne craft, with a 16-inch woofer driven by an electromagnet instead of a permanent magnet."
 summary: "Focal’s flagship: a four-way, 2,012 mm column with a 40 cm electromagnet woofer, a beryllium tweeter, 94 dB sensitivity and 265 kg a side."
-date: "2026-12-03"
+date: "2026-11-15"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$120,000 / pair (US launch, 2018)"

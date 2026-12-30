@@ -4,7 +4,7 @@ seoTitle: "dCS Vivaldi Apex DAC review: owner reports and Hi-Fi News measurement
 brand: "dcs"
 kind: "review"
 layout: "gallery"
-ending: "debate"
+ending: "columns"
 next: "house"
 tier: "ultra"
 category: "digital"

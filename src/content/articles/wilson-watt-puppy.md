@@ -12,7 +12,7 @@ product: "Wilson Audio The WATT/Puppy"
 stage: "studio"
 dek: "A field monitor David Wilson carried to recording sessions, retired in 2011 after eight series, rebuilt thirteen years later with the drivers of the current range."
 summary: "The WATT/Puppy of 2024, from $41,500 a pair in 2026: a WATT head on a Puppy bass module, with the CSC tweeter, Alnico QuadraMag midrange and X-, S- and V-Material enclosures."
-date: "2026-12-02"
+date: "2026-04-15"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$41,500 / pair (standard, 2026)"

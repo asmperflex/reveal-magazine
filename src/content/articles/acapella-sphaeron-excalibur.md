@@ -4,7 +4,7 @@ seoTitle: "Acapella Sphäron Excalibur review: owners, room size, weight and pri
 brand: "acapella"
 kind: "review"
 layout: "poster"
-ending: "checklist"
+ending: "figures"
 next: "feature"
 framePinned: true
 tier: "ultra"

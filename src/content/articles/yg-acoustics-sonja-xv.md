@@ -12,7 +12,7 @@ product: "YG Acoustics Sonja XV"
 stage: "graphite"
 dek: "Twenty drivers, four towers and 840 kg of machined aluminium, designed by a founder who has since left the company."
 summary: "YG’s flagship: four towers, ten BilletCore drivers per side and 840 kg of machined aluminium, at $265,900 a pair."
-date: "2026-12-03"
+date: "2026-09-24"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$265,900 / pair"

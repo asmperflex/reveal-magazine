@@ -12,7 +12,7 @@ product: "Boulder 1151"
 stage: "graphite"
 dek: "Colorado engineering with a mountain on its face: Boulder’s smallest monoblock claims class A sound from bias that follows the music."
 summary: "The Boulder 1151, $47,000 a pair (2025): 250 W continuous into 8, 4 or 2 Ω, Smart Current biasing, 40 output transistors and 54 lb per chassis."
-date: "2026-12-02"
+date: "2026-09-11"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$47,000 / pair, US (2025)"

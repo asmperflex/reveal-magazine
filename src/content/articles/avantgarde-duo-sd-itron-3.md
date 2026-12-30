@@ -12,7 +12,7 @@ product: "Avantgarde Duo SD iTRON G3"
 stage: "graphite"
 dek: "Two spherical horns on a powered 12-inch bass column: a 107 dB loudspeaker that can also bring its own amplifiers."
 summary: "The Avantgarde Duo SD iTRON G3: $66,350 a pair fully active or $49,675 semi-active in the US (2024), 94 kg each, with an 18 Ω horn section above a 500 W class D subwoofer."
-date: "2026-12-02"
+date: "2026-08-25"
 updated: "2026-12-18"
 readMinutes: 2
 price: "$66,350 / pair active; $49,675 / pair semi-active, US (2024)"
