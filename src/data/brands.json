@@ -354,14 +354,15 @@
   "name": "Kronos Audio",
   "origin": "Québec, Canada",
   "dek": "Counter-rotating twin-platter turntables of hypnotic beauty, built in Canada for listeners who hear the groove as architecture.",
-  "tier": "high",
+  "tier": "ultra",
   "creed": "Two platters, no motion lost.",
   "philosophy": "Louis Desjardins designed Kronos turntables with two platters spinning in opposite directions, so that the forces of one cancel the other. The result is a famously stable, quiet base for the cartridge.",
   "hallmarks": [
    "Counter-rotating platters",
    "Suspended sub-chassis",
    "Hand-built in Canada"
-  ]
+  ],
+  "tierNote": "Ultra by the owner’s decision of 2026-12-30, over the list of houses."
  },
  {
   "id": "gobel",
@@ -424,14 +425,15 @@
   "name": "Stenheim",
   "origin": "Valais, Switzerland",
   "dek": "Swiss loudspeakers in machined aluminium, born from a band of young engineers and built for dynamic truth.",
-  "tier": "high",
+  "tier": "ultra",
   "creed": "Swiss craft, wide sound.",
   "philosophy": "Stenheim was founded by young engineers in the Swiss Valais. Its loudspeakers are built from aluminium and aim for high sensitivity, easy drive and the scale of live music.",
   "hallmarks": [
    "High-sensitivity designs",
    "Aluminium enclosures",
    "Hand-built in Switzerland"
-  ]
+  ],
+  "tierNote": "Ultra by the owner’s decision of 2026-12-30, over the list of houses."
  },
  {
   "id": "siltech",
@@ -914,14 +916,15 @@
   "name": "Oswalds Mill Audio",
   "origin": "Pennsylvania, USA",
   "dek": "American maker of horn loudspeakers in wood, slate and iron.",
-  "tier": "high",
+  "tier": "ultra",
   "creed": "Scale needs size.",
   "philosophy": "Jonathan Weiss's Oswalds Mill Audio works from a mill in Pennsylvania and a loft in Brooklyn. It builds large conical-horn loudspeakers from local hardwood, around theatre-grade drivers, and defends physical size as a condition of musical scale.",
   "hallmarks": [
    "Straight-sided conical horns",
    "Solid Pennsylvania hardwood",
    "Sensitivity for low-powered valves"
-  ]
+  ],
+  "tierNote": "Ultra by the owner’s decision of 2026-12-30, over the list of houses."
  },
  {
   "id": "marantz",
@@ -7743,10 +7746,11 @@
   "name": "Zellaton",
   "origin": "Germany",
   "dek": "Zellaton is a German maker of loudspeakers built around its proprietary foil-faced sandwich cones.",
-  "tier": "high",
+  "tier": "ultra",
   "creed": "First in Reveal: the Zellaton Reference.",
   "philosophy": "Reveal's first piece on this house looks at the Zellaton Reference.",
-  "hallmarks": []
+  "hallmarks": [],
+  "tierNote": "Ultra by the owner’s decision of 2026-12-30, over the list of houses."
  },
  {
   "id": "alphason",
