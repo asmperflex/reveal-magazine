@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { tr } from '../../lib';
+import { listedCount } from '../../lib-products';
 const all = (await getCollection('brands')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const groups = [
   { k: tr('The summit'), h: tr('Ultra high-end houses'), list: all.filter((b) => b.data.tier === 'ultra') },
@@ -27,12 +28,12 @@ const count = (id: string) => arts.filter((e) => e.data.brand === id || e.data.p
       {groups.map((g) => (<div class="bgroup">
       <div class="sh"><div><span class="kick">{g.k}</span><h2>{g.h}</h2></div></div>
       <ul class="brands">
-        {g.list.map((b) => { const n = count(b.id); return (
+        {g.list.map((b) => { const n = count(b.id), m = listedCount(b.id); return (
           <li><a href={`/brands/${b.id}/`}>
             <span class="bn">{b.data.name}</span>
             <span class="bo">{b.data.origin}{b.data.founded && ` · ${tr('since')} ${b.data.founded}`}</span>
             <span class="bcr">{b.data.creed}</span>
-            <span class="bc">{n ? `${n} ${n === 1 ? tr('piece') : tr('pieces')}` : tr('Coverage begins soon')}</span>
+            <span class="bc">{[n && `${n} ${n === 1 ? tr('piece') : tr('pieces')}`, m && `${m} ${m === 1 ? tr('model listed') : tr('models listed')}`].filter(Boolean).join(' · ')}</span>
           </a></li>); })}
       </ul></div>))}
     </div>

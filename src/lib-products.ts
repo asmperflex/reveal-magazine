@@ -1,0 +1,47 @@
+import { url, brandName } from './lib';
+import { CLASSES, classOf } from './lib-class';
+import data from './data/products.json';
+// Every component of a house, for the foot of its page. The rows come from src/data/products.json (tools/brand_products.py);
+// a component with a piece on Reveal opens that piece, found here at each build, so a new article takes its place in the list by itself.
+interface Row { n: string; k?: string; s?: number; y?: number; u?: string }
+interface Made extends Row { a?: string }
+const DATA = data as unknown as Record<string, { site: string | null; items: Row[] }>;
+export const listedCount = (id: string) => DATA[id]?.items.length ?? 0;
+export const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+// "Accuphase C-3900 Stereo Preamplifier" and "C-3900" are one component; "M9" and "M9 Mk II" are not.
+const COMMON = new Set('the a and stereo mono monoblock preamplifier preamp power amplifier amp integrated phono stage loudspeaker loudspeakers speaker speakers floorstanding turntable tonearm cartridge dac cd sacd player transport streamer converter cable'.split(' '));
+const words = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\bmark\b/g, 'mk').replace(/(?<=\d)[.,](?=\d)/g, 'p').replace(/['’]/g, '').split(/[^a-z0-9+]+/).filter(Boolean);
+export function key(name: string, brand: string) {
+  let w = words(name); const b = words(brand);
+  if (b.length && b.every((x, i) => w[i] === x)) w = w.slice(b.length);
+  const own = w.filter((x) => !COMMON.has(x));
+  return (own.length ? own : w).join('');
+}
+// The headings are those of the comparator, whatever words a source used; a kind it does not know keeps its own.
+const cls = (k?: string) => CLASSES.findIndex((c) => c.id === classOf(k));
+const heading = (k?: string) => CLASSES[cls(k)]?.name ?? k ?? '';
+const rank = (k?: string) => (!k ? 99 : cls(k) < 0 ? 50 : cls(k));
+type Art = { id: string; data: { brand?: string; kind: string; product?: string; type?: string; category: string; date: Date } };
+export function range(id: string, arts: Art[]) {
+  if (!DATA[id]) return { count: 0, parts: [], site: undefined };
+  const name = brandName(id) ?? '', rows: Made[] = (DATA[id]?.items ?? []).map((r) => ({ ...r }));
+  const at = new Map(rows.map((r) => [key(r.n, name), r]));
+  // A review before a profile, the first piece on a component before the one on its owners.
+  const order = (e: Art) => (e.id.endsWith('-owners') ? 2 : 0) + (e.data.kind === 'review' ? 0 : 1);
+  const mine = arts.filter((e) => e.data.brand === id && e.data.product && ['review', 'profile'].includes(e.data.kind)).sort((x, y) => order(x) - order(y));
+  for (const e of mine) {
+    const k = key(e.data.product!, name); let r = at.get(k);
+    if (!r) {
+      const p = e.data.product!;
+      r = { n: p.toLowerCase().startsWith(name.toLowerCase()) ? p.slice(name.length).trim() || p : p, k: e.data.type };
+      rows.push(r); at.set(k, r);
+    }
+    r.a ??= url(e);
+  }
+  const part = (title: string, list: Made[]) => {
+    const kinds = [...new Set([...list].sort((x, y) => rank(x.k) - rank(y.k) || (x.k ?? '').localeCompare(y.k ?? '')).map((r) => heading(r.k)))];
+    return { name: title, count: list.length, kinds: kinds.map((k) => ({ name: k, list: list.filter((r) => heading(r.k) === k).sort((x, y) => x.n.localeCompare(y.n, 'en', { numeric: true })) })) };
+  };
+  const parts = [part('In production', rows.filter((r) => r.s === 1)), part('Previously made', rows.filter((r) => r.s === 0)), part('Other models, status not confirmed', rows.filter((r) => r.s === undefined))].filter((p) => p.count);
+  return { site: DATA[id]?.site ?? undefined, count: rows.length, parts };
+}

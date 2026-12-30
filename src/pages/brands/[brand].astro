@@ -5,6 +5,7 @@ import Card from '../../components/Card.astro';
 import { ogOf } from '../../lib-og';
 import { about, isThin } from '../../lib-brands';
 import { trail } from '../../lib-ld';
+import { range, host } from '../../lib-products';
 import { CATS, tierFirst, url, tr } from '../../lib';
 export async function getStaticPaths() {
   return (await getCollection('brands')).map((b) => ({ params: { brand: b.id }, props: { b } }));
@@ -15,9 +16,10 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'philosop
 const groups = Object.entries(CATS).map(([k, c]) => ({ k, c, list: arts.filter((e) => e.data.category === k) })).filter((g) => g.list.length);
 // "Pass Labs reviews: amplification and digital": the name alone says nothing in a search result.
 const lc = groups.map((g) => g.c.name.toLowerCase().replace(' & ', ' and ')).slice(0, 2);
-const seo = groups.length ? `${b.data.name} reviews: ${lc.join(lc[0]?.includes(' and ') ? ', ' : ' and ')}` : b.data.name;
+const made = await range(b.id, arts);
+const seo = groups.length ? `${b.data.name} reviews: ${lc.join(lc[0]?.includes(' and ') ? ', ' : ' and ')}` : made.count ? `${b.data.name}: current and past models` : b.data.name;
 ---
-<Base title={seo} description={`${b.data.name} (${b.data.origin}): ${b.data.creed} ${b.data.dek} Reviews, comparisons and essays in Reveal.`} cat="brands" unlisted={isThin(b, arts.length)} share={ogOf(arts.find((e) => e.data.brand === b.id))}
+<Base title={seo} description={`${b.data.name} (${b.data.origin}): ${b.data.creed} ${b.data.dek} ${groups.length ? 'Reviews, comparisons and essays in Reveal.' : made.count ? `${made.count} components, in production and discontinued.` : ''}`} cat="brands" unlisted={isThin(b, arts.length)} share={ogOf(arts.find((e) => e.data.brand === b.id))}
   jsonld={[{ '@context': 'https://schema.org', '@type': 'Brand', name: b.data.name }, trail([[tr('Home'), '/'], [tr('Brands'), '/brands/'], [b.data.name, `/brands/${b.id}/`]], Astro.site!)]}>
   <section class="wrap">
     <div class="crumbs"><a href="/">{tr('Home')}</a> / <a href="/brands/">{tr('Brands')}</a> / {b.data.name}</div>
@@ -36,14 +38,27 @@ const seo = groups.length ? `${b.data.name} reviews: ${lc.join(lc[0]?.includes('
       {pieces.length > 0 && <p class="meta" style="margin:18px 0 0">{tr('Read more:')} {pieces.map((e, i) => <>{i > 0 && ' · '}<a href={url(e)}>{e.data.title}</a></>)}</p>}
     </div>}
   </section>
-  <section class="band" style="padding-top:8px">
+  {groups.length > 0 && <section class="band" style="padding-top:40px">
     <div class="wrap">
-      {groups.length ? groups.map((g) => (
+      {groups.map((g) => (
         <div class="bgroup">
           <div class="sh"><div><span class="kick">{b.data.name} · {g.c.name}</span><h2>{g.c.name}</h2></div><a class="more" href={`/${g.k}/`}>{tr('All')} {g.c.name.toLowerCase()}</a></div>
           <div class="grid">{g.list.map((e) => <Card e={e} />)}</div>
-        </div>)) : (
-        <div class="empty"><h3>{tr('Coverage begins soon')}</h3><p>{tr('Our first')} {b.data.name} {tr('pieces are being prepared by the editors.')}</p><p style="margin-top:18px"><a class="btn ghost" href="/brands/">{tr('All brands')}</a></p></div>)}
+        </div>))}
     </div>
-  </section>
+  </section>}
+  {made.count > 0 && <section class="band stone" id="components">
+    <div class="wrap">
+      <div class="sh"><div><span class="kick">{tr('The house, model by model')}</span><h2>{tr('Components by')} {b.data.name}</h2><p>{tr('Names in gold open our own piece; those with an arrow leave Reveal for the maker or a page we trust.')}</p></div>{made.site && <a class="more" href={made.site} rel="noopener">{tr('Official site')}</a>}</div>
+      {made.parts.map((p) => <div class="made">
+        <h3>{p.name} <small>{p.count}</small></h3>
+        <div class="kinds">{p.kinds.map((k) => <div class:list={["kind", k.list.length < 9 && "whole"]}>
+          {k.name && <h4>{k.name}</h4>}
+          <ul>{k.list.map((r) => <li>{r.a ? <a class="own" href={r.a}>{r.n} <b>{tr('Read in Reveal')}</b></a> : r.u ? <a class="out" href={r.u} rel="noopener" title={host(r.u)}>{r.n}</a> : <span>{r.n}</span>}{r.y && <i>{r.y}</i>}</li>)}</ul>
+        </div>)}</div>
+      </div>)}
+      <p class="meta made-note">{tr('Compiled from makers’ own pages and public references, for orientation only. A range changes without notice, and older models may be missing; the maker’s documents are the final word.')}</p>
+    </div>
+  </section>}
+  {!groups.length && <section class="band" style="padding-top:48px"><div class="wrap"><p style="text-align:center"><a class="btn ghost" href="/brands/">{tr('All brands')}</a></p></div></section>}
 </Base>

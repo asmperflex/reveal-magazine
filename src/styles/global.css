@@ -967,3 +967,20 @@ aside dd{overflow-wrap:anywhere}
 .pgs:hover{color:var(--ink)}
 .pgg li p{margin:0;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
 @media(max-width:640px){.pgs{display:block;width:fit-content;margin-left:0}.pgbar{grid-template-columns:1fr 1fr}.pgbar label:is(:first-child,:last-child){grid-column:1/-1}.pgg{margin-top:34px}.pgtry{display:grid;gap:0}.pgh{display:none}.pgg li{grid-template-columns:minmax(0,1fr);gap:0}.pgg li p{padding-left:106px}.pgl{position:static;display:block;width:auto;height:auto;clip:auto;font-size:13px;color:var(--mute)}}
+/* A house, model by model (brands/[brand].astro) */
+.made+.made{margin-top:clamp(36px,4vw,60px)}
+.made>h3{font-size:clamp(26px,2.6vw,34px);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.made>h3 small{font:600 14px/1 var(--sans);letter-spacing:0;color:var(--gold);margin-left:8px;vertical-align:.35em}
+.kinds{columns:3 260px;column-gap:44px;padding-top:22px}
+.kind{padding-bottom:26px}.kind.whole{break-inside:avoid}
+.kind h4{font:700 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 6px;break-after:avoid}
+.kind ul{list-style:none;margin:0;padding:0}
+.kind li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);break-inside:avoid}
+.kind li>a,.kind li>span{padding:9px 0;overflow-wrap:anywhere}
+.kind li>span{color:var(--mute)}
+.kind li>a{text-decoration:none}.kind li>a:hover{text-decoration:underline;text-underline-offset:4px}
+.kind li>a.own{color:var(--gold);font-weight:700}
+.kind li>a.own b{font:700 10.5px/1 var(--sans);letter-spacing:.04em;white-space:nowrap;border:1px solid currentColor;border-radius:2px;padding:3px 6px;margin-left:6px;vertical-align:.12em}
+.kind li>a.out::after{content:"\2197\FE0E" / "";margin-left:6px;font-size:12px;color:var(--mute)}
+.kind li i{flex:none;font-style:normal;font-size:13px;color:var(--mute)}
+.made-note{max-width:80ch;margin:34px 0 0}
