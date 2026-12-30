@@ -22,7 +22,7 @@ Work in this order. Use exactly these commands (from the project folder; no othe
    - `<!-- cut -->` on its own line, just before a `##` heading, after 25 to 40% of the words; at least 900 words; at least 3 `##` headings of the piece's own after it;
    - `title`: names the product, and has a different shape from these recent ones: {titles};
    - `price`: a short sum, then " / ", then the detail: "$5,050 / US, Dagogo, 2019". `priceUsd`: the number (convert if the price is in another currency, and leave the original in `price`);
-   - `tier`: "ultra" for the most extreme and expensive, otherwise "high";
+   - `tier`: the `tier` of its house in src/data/brands.json, never judged by price (the site reads it from the house anyway);
    - `pen`: {pens}. Choose the one that suits the piece; the last pieces used {recent_pens};
    - `sources`: at least 4 that you know exist and that bear on this product: at least 2 owner forums and 1 magazine from the lists FORUMS and PRESS in `tools/editorial_gate.py`. No "#1" at the end of an address;
    - at least 2 `pros` and 2 `cons`, real ones; `specs` in plain figures; `pull` a sentence that is in the text;

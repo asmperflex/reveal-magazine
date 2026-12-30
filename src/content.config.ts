@@ -1,6 +1,11 @@
 import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
+import houses from './data/brands.json';
+
+// A piece on a component stands in the tier of its house (brands.json, after Cheetah's list of 2026-12-30), whatever its price and
+// whatever its own `tier` line says. That line only counts for pieces that belong to no single house.
+const TIER = new Map((houses as { id: string; tier?: string }[]).map((b) => [b.id, b.tier === 'ultra' ? 'ultra' : 'high'] as const));
 
 const art = z.enum(['spk', 'spkF', 'spkM', 'amp', 'dac', 'tt', 'hp', 'room', 'cbl', 'spkK', 'spkM9', 'spkW', 'ampD', 'ampC', 'ttX', 'stack']);
 const link = z.object({ label: z.string(), url: z.string().url().optional() });
@@ -64,7 +69,7 @@ const articles = defineCollection({
     specRows: z.array(z.tuple([z.string(), z.array(z.string())])).optional(),
     choose: z.array(z.object({ title: z.string(), text: z.string() })).optional(),
     sources: z.array(link).default([]),
-  }),
+  }).transform((d) => ({ ...d, tier: (d.brand && TIER.get(d.brand)) || d.tier })),
 });
 
 const brands = defineCollection({
