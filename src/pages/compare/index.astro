@@ -2,18 +2,16 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import { tierFirst, tr } from '../../lib';
+import { tierFirst, tr, TODAY, dayNumber } from '../../lib';
+import { kindOf } from '../../lib-rotation';
 import { rows, classes, type Row } from '../../lib-compare';
 // The comparator sets like beside like: the first choice fixes the class, the other places then offer only its equals.
 // The list itself (/compare/data.json) loads after the page, so the page opens light.
 const list = await rows();
 const kinds = classes(list);
-// Ready-made comparisons: the costliest ultra high-end pieces of a class, from three different houses, with published figures; cut-out photographs first.
-const trios = ['loudspeakers', 'poweramps', 'dacs', 'turntables'].map((c) => {
-  const pick: Row[] = [];
-  for (const r of list.filter((r) => r.c === c && r.x && r.i && (r.sp?.length ?? 0) > 2).sort((a, b) => +b.f.includes('fx-cut') - +a.f.includes('fx-cut') || (b.usd ?? 0) - (a.usd ?? 0))) if (pick.length < 3 && !pick.some((o) => o.b === r.b)) pick.push(r);
-  return { kind: kinds.find((k) => k.id === c), pick };
-}).filter((t) => t.kind && t.pick.length > 1);
+// Ready-made comparisons, from the closed list of the rotation: each kind has its own trios, and shows the next one every day.
+const trios = ['loudspeakers', 'poweramps', 'dacs', 'turntables'].map((c) => ({ kind: kinds.find((k) => k.id === c)!, picks: kindOf('trio').map((r) => r.data.items.map((x) => list.find((o) => o.id === x.id)!)).filter((p) => p.every((r) => r?.c === c)) })).filter((t) => t.kind && t.picks.length);
+const day = dayNumber(TODAY);
 const pieces = (await getCollection('articles', (e) => e.data.kind === 'compare' || e.data.kind === 'segment')).sort(tierFirst);
 const places = [tr('First component'), tr('Second component'), tr('Third component')];
 ---
@@ -36,10 +34,14 @@ const places = [tr('First component'), tr('Second component'), tr('Third compone
       <div id="kOut"></div>
       <div class="ktrios" id="kTrios">
         <h2>{tr('Or begin with a trio')}</h2>
-        <div>{trios.map((t) => <a href={`/compare/?with=${t.pick.map((r) => r.id).join(',')}`} data-ids={t.pick.map((r) => r.id).join(',')}>
-          <span class="kpix">{t.pick.map((r) => <span class={`stage ph ${r.f}`}><img src={r.i} alt="" loading="lazy" decoding="async" /></span>)}</span>
-          <small>{t.kind!.name}</small><b>{t.pick.map((r) => r.b || r.n).join(' · ')}</b>
-        </a>)}</div>
+        <div>{trios.map((t) => t.picks.map((pick, i) => <a href={`/compare/?with=${pick.map((r) => r.id).join(',')}`} data-ids={pick.map((r) => r.id).join(',')} data-kind={t.kind.id} hidden={i !== day % t.picks.length}>
+          <span class="kpix">{pick.map((r) => <span class={`stage ph ${r.f}`}><img src={r.i} alt="" loading="lazy" decoding="async" /></span>)}</span>
+          <small>{t.kind.name}</small><b>{pick.map((r) => r.b || r.n).join(' · ')}</b>
+        </a>))}</div>
+        <script is:inline>
+          // The trio of the day in each kind, chosen before it is painted.
+          (() => { const day = Math.floor((Date.now() + 7 * 36e5) / 864e5), by = {}; document.querySelectorAll('#kTrios a').forEach((a) => (by[a.dataset.kind] ??= []).push(a)); for (const k in by) by[k].forEach((a, i) => { a.hidden = i !== day % by[k].length; }); })();
+        </script>
       </div>
       <noscript><p class="cite">The comparator needs JavaScript. Every component also has its own page in the sections above.</p></noscript>
       <p class="cite">{tr('Specifications as published by the manufacturers, for reference only: consult the manufacturer’s official documentation. All prices are reference prices and vary by market. Consensus ratings are the editors’ synthesis of owner reports and published reviews.')}</p>

@@ -183,9 +183,20 @@ p{margin:0 0 1em}
 .vs figcaption{padding:16px 4px 0;font-family:var(--display);font-size:clamp(17px,1.9vw,24px);line-height:1.15}
 .vs figcaption span{display:block;font-family:var(--sans);font-size:13px;color:var(--mute);margin-top:6px}
 @media(max-width:600px){.vs .stage{aspect-ratio:2/3}.vs figcaption{font-size:16px}}
+.vs figcaption p{margin:12px 0 0;max-width:52ch;font:400 15px/1.55 var(--sans);color:var(--mute);text-wrap:pretty}
+.vs a{display:block}
+/* across the tiers: two machines on one card */
+.turn{display:grid}
+/* the three of the day at the head of a section */
+.today{margin-bottom:clamp(30px,4vw,52px);padding-bottom:clamp(26px,3vw,40px);border-bottom:1px solid var(--line)}
+.today h2{font-size:clamp(24px,2.4vw,32px);margin-bottom:20px}
+.step .two{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.step .two .stage{aspect-ratio:2/3}
+.grid .step .two .stage img{padding-inline:6%}
+.step .two .fit-cover img{padding:0}
 
 /* editors' choice scroller */
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,calc((100% - 2*28px)/3));gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rail{overflow-anchor:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,calc((100% - 2*28px)/3));gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail>*{scroll-snap-align:start}
 .railnav{display:flex;gap:8px}
@@ -545,7 +556,7 @@ main{counter-reset:sec}
 .ktrios{margin:26px 0 34px;padding-top:26px;border-top:1px solid var(--line)}
 .ktrios h2{font-size:clamp(24px,2.4vw,32px);margin-bottom:22px}
 .ktrios>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 32px}
-.ktrios a{display:flex;flex-direction:column;gap:7px;text-decoration:none}
+.ktrios a:not([hidden]){display:flex;flex-direction:column;gap:7px;text-decoration:none}
 .ktrios a b{font:600 19px/1.25 var(--display);transition:color .2s}.ktrios a:hover b{color:var(--rose)}
 .kpix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}.kpix .stage{aspect-ratio:3/4}
 /* the collection: a dark drawer of names */

@@ -6,11 +6,13 @@ import Cover from '../components/Cover.astro';
 import Stage from '../components/Stage.astro';
 import { CATS, MAIN, KIND, url, byDate, plate, pic, TODAY, byTurn, dayNumber, fmtDay, tr, LANG } from '../lib';
 import { LOCALE } from '../i18n';
+import Versus from '../components/Versus.astro';
+import Step from '../components/Step.astro';
+import { kindOf, machine, listedPhoto, dayPlan, type Plan } from '../lib-rotation';
 import site from '../data/site.json';
 // The cover and the large cards are reserved for ultra high-end components; The brief takes the newest pieces of any tier.
 const all = (await getCollection('articles', (e) => CATS[e.data.category].main && e.data.tier === 'ultra' && e.data.kind !== 'profile')).sort(byDate);
 const everything = await getCollection('articles', (e) => CATS[e.data.category].main);
-const secPic = (k: string) => { const x = everything.filter((e) => e.data.category === k && pic(e.data)).sort((a, b) => (a.data.tier === 'ultra' ? -1 : 1) - (b.data.tier === 'ultra' ? -1 : 1))[0]; return x && pic(x.data); };
 // The cover changes every day at midnight, Vietnam time, without a new build: the page carries every cover, and the small
 // script beside it shows the one of the day. A piece takes the cover on the day it comes out and the day after;
 // on all other days the covers take turns.
@@ -36,30 +38,42 @@ const brief = everything.filter((e) => !shown.has(e.id) && !['profile', 'segment
 // then stay two days). The turns keep their numbers, so a new build does not change the cover of the day.
 brief.forEach((e) => shown.add(e.id));
 const turns = [...covers].sort(byTurn).map((e) => (shown.has(e.id) ? null : e));
-const freshUntil = fresh ? dayNumber(fresh.data.date) + 1 : 0;
-const turnOf = (day: number) => { const n = turns.length; for (let i = 0; i <= n; i++) { const e = turns[(day + (i && (n >> 1) + i - 1)) % n]; if (e) return e; } };
-const cover = fresh ?? turnOf(dayNumber(TODAY)) ?? all[0];
-const others = turns.filter((e) => e && e.id !== cover.id) as typeof covers;
-const plan = { shown: cover.id, fresh: fresh?.id, until: freshUntil, turns: turns.map((e) => e?.id ?? 0) };
+// What changes by day: the cover, Head to head, Across the tiers, the pictures of the sections and the opening of Editors' choice.
+// All of it follows from the number of the day (lib-rotation.ts), so it turns in the reader's browser without a new build.
+const byId = new Map((await getCollection('articles')).map((e) => [e.id, e]));
+const turnsOf = (k: 'pair' | 'step' | 'tile', cat?: string) => kindOf(k, cat).map((r) => ({ piece: r.data.piece && byId.get(r.data.piece), items: r.data.items.map((x) => ({ e: byId.get(x.id)!, img: k === 'tile' ? x.img : { ...x.img, tone: 'graphite' } })) }));
+const pairs = turnsOf('pair'), steps = turnsOf('step');
+const tiles = Object.fromEntries(MAIN.map(([k]) => [k, turnsOf('tile', k)]));
+const names = (l: { items: { e: { id: string } }[] }[]) => l.map((t) => t.items.map((x) => machine(x.e.id)));
+// The machine a guide shows in its picture, told by the file.
+const GUIDE: Record<string, string> = { 'loudspeakers-across-the-tiers': 'magico-m9', 'amplification-across-the-tiers': 'ch-precision-m1-1', 'digital-across-the-tiers': 'dcs-bartok-apex', 'analogue-across-the-tiers': 'techdas-air-force-zero', 'cables-across-the-tiers': 'nordost-odin-2', 'rooms-and-power-across-the-tiers': 'shunyata-everest-x' };
 const picks = all.filter((e) => e.data.kind === 'review').sort((a, b) => (b.data.score ?? 0) - (a.data.score ?? 0));
+// Only pieces with a photograph on the closed list may open the rail; the rest keep their order behind them.
+const openers = picks.filter((e) => listedPhoto(pic(e.data), false)).filter((e, i, l) => l.findIndex((x) => machine(x.id) === machine(e.id)) === i).sort(byTurn);
+const plan: Plan = {
+  still: [lead, ...seconds, ...brief].map((e) => machine(e.id)), fresh: fresh?.id, until: fresh ? dayNumber(fresh.data.date) + 1 : 0,
+  covers: turns.map((e) => e?.id ?? 0), coverOf: Object.fromEntries(covers.map((e) => [e.id, machine(e.id)])),
+  pairs: names(pairs), steps: names(steps), guides: segs.map((e) => (GUIDE[e.id] ? [GUIDE[e.id]] : [])),
+  tiles: Object.fromEntries(MAIN.map(([k]) => [k, names(tiles[k]).flat()])), picks: openers.map((e) => machine(e.id)),
+};
+const today = dayPlan(dayNumber(TODAY), plan);
+const cover = covers.find((e) => e.id === today.cover) ?? all[0];
+const others = turns.filter((e) => e && e.id !== cover.id) as typeof covers;
+// Runs beside each part before it is painted, so the reader never sees one turn into another.
+// The rail lets go of its snap point while cards move in front: a browser that had already laid it out would stay on the old first card.
+const turnScript = `(()=>{const P=${JSON.stringify(plan).replace(/</g, '\\u003c')},f=${dayPlan.toString()};const t=f(Math.floor((Date.now()+7*36e5)/864e5),P),b=${JSON.stringify(today)};
+const put=(n,i,was)=>{if(i===was)return;const x=document.querySelector('template[data-turn="'+n+'-'+i+'"]'),h=document.querySelector('[data-now="'+n+'"]');if(x&&h)h.replaceChildren(x.content.cloneNode(true))};
+window.__turn={cover:()=>put('cover',t.cover,b.cover),pair:()=>put('pair',t.pair,b.pair),steps:()=>{put('g0',t.guides[0],b.guides[0]);put('g1',t.guides[1],b.guides[1]);put('step',t.step,b.step)},tiles:()=>{for(const c in t.tiles)put('tile-'+c,t.tiles[c],b.tiles[c])},
+rail:()=>{const r=document.getElementById('rail');r.style.scrollSnapType='none';r.prepend(...t.rail.map(i=>r.querySelector('[data-machine="'+P.picks[i]+'"]')).filter(Boolean));r.scrollLeft=0;requestAnimationFrame(()=>{r.scrollLeft=0;r.style.scrollSnapType=''})}};__turn.cover()})()`;
 // Where coverage of NEW components begins: name, where the band opens on the bar (%), reference price.
 const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['Amplification', 25, '$5,000'], ['Digital', 15, '$3,000'], ['Analogue', 15, '$3,000']];
 ---
 <Base title="Reveal" masthead description="Reveal distils the world's finest audio reviews and the long experience of owners into one impartial, beautifully written verdict on high-end and ultra high-end hi-fi."
   jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Reveal', url: Astro.site?.href, potentialAction: { '@type': 'SearchAction', target: new URL('/search/', Astro.site).href + '?q={q}', 'query-input': 'required name=q' } }}>
 
-  <div class="coverband"><section class="wrap cover" id="cover"><Cover e={cover} vs={vs} /></section></div>
-  {others.map((e) => <template data-cover={e.id}><Cover e={e} vs={vs} /></template>)}
-  <script is:inline define:vars={{ plan }}>
-    // Runs before the page is painted, so the reader never sees one cover turn into another.
-    (() => {
-      const day = Math.floor((Date.now() + 7 * 36e5) / 864e5), n = plan.turns.length;
-      let id = plan.fresh && day <= plan.until ? plan.fresh : 0;
-      for (let i = 0; !id && i <= n; i++) id = plan.turns[(day + (i && (n >> 1) + i - 1)) % n]; // as turnOf above
-      const t = id && id !== plan.shown && document.querySelector(`template[data-cover="${id}"]`);
-      if (t) document.getElementById('cover').replaceChildren(t.content.cloneNode(true));
-    })();
-  </script>
+  <div class="coverband"><section class="wrap cover" id="cover" data-now="cover"><Cover e={cover} vs={vs} /></section></div>
+  {others.map((e) => <template data-turn={`cover-${e.id}`}><Cover e={e} vs={vs} /></template>)}
+  <script is:inline set:html={turnScript} />
   <div class="ticker"><div class="wrap scroll"><b>{tr('LATEST')}</b>{all.slice(0, 6).map((e) => <a href={url(e)}>{e.data.title}</a>)}</div></div>
   <section class="band" style="padding-top:clamp(36px,4vw,56px)">
     <div class="wrap">
@@ -75,14 +89,9 @@ const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['A
     </div>
   </section>
 
-  {vs && (
-  <section class="band night">
-    <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('Head to head')}</span><h2>{vs.data.title}</h2><p>{vs.data.summary}</p></div><a class="more" href={url(vs)}>{tr('Open the comparison')}</a></div>
-      <div class:list={['vs', `n${vs.data.products?.length}`]}>{vs.data.products?.map((p) => <figure><Stage img={p.image && (p.image.fit === 'contain' ? { ...p.image, tone: p.image.tone === 'graphite' ? 'studio' : p.image.tone } : p.image)} tone="graphite" top={p.short} name={p.name.replace(p.short, '').trim()} sizes="(max-width: 600px) 50vw, 33vw" /><figcaption>{p.name}<span>{p.price}</span></figcaption></figure>)}</div>
-      <a class="btn" href={url(vs)}>{tr('Compare side by side')}</a>
-    </div>
-  </section>)}
+  <section class="band night" data-now="pair"><Versus {...pairs[today.pair]} /></section>
+  {pairs.map((x, i) => i !== today.pair && <template data-turn={`pair-${i}`}><Versus {...x} /></template>)}
+  <script is:inline>__turn.pair()</script>
 
   <section class="band month">
     <div class="wrap">
@@ -94,21 +103,27 @@ const floors: [string, number, string][] = [['Loudspeakers', 50, '$10,000'], ['A
   <section class="band stone">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('Compare with ease')}</span><h2>{tr('Across the tiers')}</h2><p>{tr('Form, engineering and reference price side by side: from the finest hi-end to the summit, and what each step truly buys.')}</p></div><a class="btn" href="/compare/">{tr('Open the comparator')}</a></div>
-      <div class="grid">{segs.slice(0, 2).map((e) => <Card e={e} />)}{vs && <Card e={vs} />}</div>
+      <div class="grid">{today.guides.map((g, i) => <div class="turn" data-now={`g${i}`}><Card e={segs[g]} /></div>)}<div class="turn" data-now="step"><Step {...steps[today.step]} /></div></div>
+      {segs.map((e, i) => !today.guides.includes(i) && <template data-turn={`g${i % 2}-${i}`}><Card e={e} /></template>)}
+      {steps.map((x, i) => i !== today.step && <template data-turn={`step-${i}`}><Step {...x} /></template>)}
+      <script is:inline>__turn.steps()</script>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <div class="sh"><div><span class="kick">{tr('Editors’ choice')}</span><h2>{tr('The components we would live with')}</h2><p>{tr('The ultra high-end pieces with the highest consensus of owners and reviewers, ranked.')}</p></div><div class="railnav"><button type="button" id="rp" aria-label={tr('Previous')}>←</button><button type="button" id="rn" aria-label={tr('Next')}>→</button></div></div>
-      <div class="rail" id="rail" tabindex="0" aria-label={tr('Editors’ choice')}>{picks.map((e) => <Card e={e} />)}</div>
+      <div class="sh"><div><span class="kick">{tr('Editors’ choice')}</span><h2>{tr('The components we would live with')}</h2><p>{tr('Ultra high-end pieces our editors return to, opening with a different one each morning.')}</p></div><div class="railnav"><button type="button" id="rp" aria-label={tr('Previous')}>←</button><button type="button" id="rn" aria-label={tr('Next')}>→</button></div></div>
+      <div class="rail" id="rail" tabindex="0" aria-label={tr('Editors’ choice')}>{picks.map((e) => <Card e={e} machine={openers.includes(e) ? machine(e.id) : undefined} />)}</div>
+      <script is:inline>__turn.rail()</script>
     </div>
   </section>
 
   <section class="band stone">
     <div class="wrap">
       <div class="sh"><div><span class="kick">{tr('The sections')}</span><h2>{tr('Explore every section')}</h2><p>{tr('High-end and ultra high-end, side by side, in each section of the magazine.')}</p></div></div>
-      <div class="secs">{MAIN.map(([k, c]) => <a href={`/${k}/`}>{secPic(k) ? <Stage img={secPic(k)} sizes="(max-width: 520px) 50vw, 17vw" widths={[240, 480, 720]} /> : <Stage tone="graphite" top={tr('Section')} name={c.name} />}<span>{c.name}</span></a>)}</div>
+      <div class="secs">{MAIN.map(([k, c]) => <a href={`/${k}/`}><div data-now={`tile-${k}`}><Stage img={tiles[k][today.tiles[k]].items[0].img} sizes="(max-width: 520px) 50vw, 17vw" widths={[240, 480, 720]} /></div><span>{c.name}</span></a>)}</div>
+      {MAIN.map(([k]) => tiles[k].map((x, i) => i !== today.tiles[k] && <template data-turn={`tile-${k}-${i}`}><Stage img={x.items[0].img} sizes="(max-width: 520px) 50vw, 17vw" widths={[240, 480, 720]} /></template>))}
+      <script is:inline>__turn.tiles()</script>
     </div>
   </section>
 

@@ -1,0 +1,2280 @@
+[
+ {
+  "id": "pair-00",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "magico-m9",
+    "img": {
+     "src": "../assets/photos/magico-m9-cover.png",
+     "alt": "Magico M9 loudspeaker in graphite, front three-quarter view",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "marten-coltrane-quintet-extreme",
+    "img": {
+     "src": "../assets/photos/cut-marten-coltrane-quintet-extreme-1.webp",
+     "alt": "Floorstanding loudspeaker with walnut front baffle and black diagonal-weave side panel on a silver stand.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-01",
+  "kind": "pair",
+  "piece": "dartzeel-vs-ch-precision",
+  "items": [
+   {
+    "id": "dartzeel-nhb-468",
+    "img": {
+     "src": "../assets/photos/dartzeel-nhb468-pair.png",
+     "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "ch-precision-m1-1",
+    "img": {
+     "src": "../assets/photos/cut-ch-m11-front.webp",
+     "alt": "CH Precision M1.1 power amplifier in silver, its display reading 0.000 W",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-02",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "estelon-extreme",
+    "img": {
+     "src": "../assets/photos/cut-estelon-extreme-gold.webp",
+     "alt": "A pair of Estelon Extremes with gold lower bodies and gloss-black upper baffles: two woofers in the base, and the mid-woofer, midrange and tweeter above",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "wilson-chronosonic-xvx",
+    "img": {
+     "src": "../assets/photos/cut-wilson-xvx-front.webp",
+     "alt": "Wilson Audio Chronosonic XVX loudspeaker in a gold finish against a dark background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-03",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "ch-precision-c10",
+    "img": {
+     "src": "../assets/photos/cut-ch-c10-front.webp",
+     "alt": "CH Precision C10 converter and its power supply in anthracite, stacked against a dark gradient",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "msb-technology-cascade-dac",
+    "img": {
+     "src": "../assets/photos/cut-msb-technology-cascade-dac-1.webp",
+     "alt": "Open black chassis showing three toroidal transformers, rows of capacitors and blue circuit board.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-04",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "peak-consult-dragon",
+    "img": {
+     "src": "../assets/photos/cut-dragon-legacy.webp",
+     "alt": "The Peak Consult Dragon Legacy in dark wood with five drivers on a faceted grey baffle",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "bang-olufsen-beolab-90",
+    "img": {
+     "src": "../assets/photos/cut-bang-olufsen-beolab-90-pair.webp",
+     "alt": "A pair of Beolab 90s from the front, black fabric diamonds edged in metal over dark bronze bases",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-05",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "audio-note-uk-ongaku",
+    "img": {
+     "src": "../assets/photos/cut-audio-note-uk-ongaku-1.webp",
+     "alt": "Copper chassis, black knobs: two large output valves glow beside their smaller companions, the whole amplifier raised on metal feet.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "kondo-ongaku",
+    "img": {
+     "src": "../assets/photos/cut-kondo-ongaku-1.webp",
+     "alt": "The Ongaku's silver fascia and knobs, with exposed glass valves, black transformer covers and copper chassis",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-06",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "wilson-alexx-v-owners",
+    "img": {
+     "src": "../assets/photos/cut-wilson-alexx-v.webp",
+     "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "focal-grande-utopia-em-evo",
+    "img": {
+     "src": "../assets/photos/cut-focal-grande-utopia-em-evo-photo.webp",
+     "alt": "Focal Grande Utopia EM Evo loudspeakers in green",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-07",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "soulution-717",
+    "img": {
+     "src": "../assets/photos/cut-soulution-717-front.webp",
+     "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "goldmund-telos-2800",
+    "img": {
+     "src": "../assets/photos/cut-goldmund-telos-2800-angle.webp",
+     "alt": "Goldmund Telos 2800 monoblock in silver, three-quarter view with ribbed side, gold badge and black display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-08",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "burmester-reference-line-bc350",
+    "img": {
+     "src": "../assets/photos/cut-burmester-reference-line-bc350-1.webp",
+     "alt": "Two BC350 towers, with wood veneer panels, silver frames and black vertical slats, flank a silver equipment rack",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "kharma-enigma-veyron-ev-2",
+    "img": {
+     "src": "../assets/photos/kharma-ev2d.png",
+     "alt": "Kharma Enigma Veyron EV-2D loudspeaker in black lacquer and exotic wood",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-09",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "acoustic-signature-invictus",
+    "img": {
+     "src": "../assets/photos/cut-invictus.webp",
+     "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "acoustical-systems-a-stellar",
+    "img": {
+     "src": "../assets/photos/cut-a-stellar.webp",
+     "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-10",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "magico-s5-2024",
+    "img": {
+     "src": "../assets/photos/cut-magico-s5-2024-gloss.webp",
+     "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "focal-maestro-utopia-evo",
+    "img": {
+     "src": "../assets/photos/cut-focal-maestro-utopia-evo-photo.webp",
+     "alt": "Focal Maestro Utopia Evo in blue lacquer",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-11",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "accuphase-c-3900",
+    "img": {
+     "src": "../assets/photos/cut-accuphase-c-3900.webp",
+     "alt": "Accuphase C-3900 preamplifier from the front, champagne-gold panel with the lower flap open",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dartzeel-nhb-18ns",
+    "img": {
+     "src": "../assets/photos/cut-dartzeel-nhb18ns-pair.webp",
+     "alt": "darTZeel NHB-18NS preamplifier in red and gold beside its book-shaped power supply",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-12",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "raidho-acoustics-d-5-1",
+    "img": {
+     "src": "../assets/photos/cut-raidho-d-5-1-pair.webp",
+     "alt": "A pair of Raidho D-5.1 loudspeakers in reddish-brown burl with black baffles",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "rockport-lyra-owners",
+    "img": {
+     "src": "../assets/photos/cut-rockport-lyra-photo.webp",
+     "alt": "Rockport Technologies Lyra loudspeaker",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-13",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "audio-research-reference-330m",
+    "img": {
+     "src": "../assets/photos/cut-audio-research-reference-330m-front.webp",
+     "alt": "Audio Research Reference 330M monoblock, silver front panel with the GhostMeter window showing the KT170 valves",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dan-dagostino-momentum-m400-mxv",
+    "img": {
+     "src": "../assets/photos/cut-dan-dagostino-momentum-m400-mxv-front.webp",
+     "alt": "Dan D’Agostino Momentum M400 MxV monoblock: copper heatsink cheeks and green-lit power meter",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-14",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "vivid-audio-giya-g1-spirit",
+    "img": {
+     "src": "../assets/photos/cut-vivid-audio-giya-g1-spirit-2.webp",
+     "alt": "The curled crown and compact three-unit driver panel in yellow, with a woofer set into the lower cabinet",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "mbl-101-e-mk-ii",
+    "img": {
+     "src": "../assets/photos/cut-beyond-the-box-mbl-101e.webp",
+     "alt": "A pair of MBL 101 E Mk II Radialstrahler loudspeakers: striped ‘melon’ drivers above black lacquered bass cabinets with twin front ports",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-15",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "msb-select-dac",
+    "img": {
+     "src": "../assets/photos/cut-msb-select-dac-stack.webp",
+     "alt": "The MSB Select DAC on its two Powerbases: three brushed-silver tiers, vented at the corners, with a volume knob on top and a white dot-matrix display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "wadax-atlantis-reference-dac",
+    "img": {
+     "src": "../assets/photos/cut-wadax-atlantis-reference-dac-solid.webp",
+     "alt": "The complete Wadax Atlantis Reference DAC: a wide control unit with a round display between two power supplies",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-16",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "living-voice-vox-olympian",
+    "img": {
+     "src": "../assets/photos/cut-living-voice-vox-olympian-owners-open.webp",
+     "alt": "The Vox Olympian whole: a brass horn above burr-wood horn chambers and a dark ebony-veneer cabinet on a pale stone-like base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "pmc-bb5-xbd",
+    "img": {
+     "src": "../assets/photos/cut-pmc-bb5-xbd-walnut.webp",
+     "alt": "The PMC BB5-XBD in walnut veneer: two stacked cabinets, each with a large ribbed woofer, a dome midrange and a tweeter above",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-17",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "ch-precision-m10",
+    "img": {
+     "src": "../assets/photos/cut-ch-precision-m10-front.webp",
+     "alt": "CH Precision M10 in silver: amplifier chassis with power display stacked on its matching power-supply chassis",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "gryphon-apex",
+    "img": {
+     "src": "../assets/photos/cut-gryphon-apex-stereo.webp",
+     "alt": "Gryphon Apex Stereo amplifier in black, triangular glass display panel, ribbed heatsinks and spiked base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-18",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "gobel-divin-marquis",
+    "img": {
+     "src": "../assets/photos/cut-gobel-divin-marquis-photo.webp",
+     "alt": "Göbel Divin Marquis loudspeakers on a dark ground",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "odeon-audio-carnegie",
+    "img": {
+     "src": "../assets/photos/cut-odeon-audio-carnegie-3.webp",
+     "alt": "The sum in question: a horn tweeter, a horn midrange and a large black woofer in macassar veneer, on a black base plate.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-19",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "absolare-integrated-altius",
+    "img": {
+     "src": "../assets/photos/cut-absolare-altius.webp",
+     "alt": "An Absolare Integrated Altius in tan leather seen from the front, two small valves standing before the heatsink",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "pathos-acoustics-inpol",
+    "img": {
+     "src": "../assets/photos/cut-pathos-acoustics-inpol-3.webp",
+     "alt": "The InPoL Legacy: exposed valves and red capacitors between black vented covers, silver heatsinks and a wood front with a chrome knob reading 30",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-20",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "accuphase-a-300",
+    "img": {
+     "src": "../assets/photos/cut-accuphase-a-300-front.webp",
+     "alt": "Accuphase A-300 monoblock, champagne-gold front panel with power meter reading 125.00 W and Class A badge",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "boulder-1151",
+    "img": {
+     "src": "../assets/photos/cut-boulder-1151-angle.webp",
+     "alt": "Boulder 1151 monoblock in silver, three-quarter view showing the contoured front panel and machined heatsink side",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-21",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "sme-model-60",
+    "img": {
+     "src": "../assets/photos/cut-sme-model-60-top.webp",
+     "alt": "SME Model 60 turntable seen from above, with its four suspension towers and Series VA tonearm",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "transrotor-artus",
+    "img": {
+     "src": "../assets/photos/cut-transrotor-artus-1.webp",
+     "alt": "Two tonearms flank the layered platter in polished chrome and black, raised on chrome cylindrical feet.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-22",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "ch-precision-l10",
+    "img": {
+     "src": "../assets/photos/cut-ch-l10-stack.webp",
+     "alt": "The four-chassis CH Precision L10 stacked in silver against a dark background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "soulution-727",
+    "img": {
+     "src": "../assets/photos/cut-soulution-727-photo.webp",
+     "alt": "Front panel of the Soulution 727 preamplifier, a slim silver chassis with a central display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-23",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "linn-klimax-solo-800",
+    "img": {
+     "src": "../assets/photos/cut-linn-klimax-solo-800-photo.webp",
+     "alt": "Linn Klimax Solo 800 monoblock power amplifier",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "pilium-poseidon",
+    "img": {
+     "src": "../assets/photos/cut-pilium-poseidon.webp",
+     "alt": "Pilium Audio Poseidon monoblock amplifier in natural aluminium, seen from the front and above",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pair-24",
+  "kind": "pair",
+  "items": [
+   {
+    "id": "octave-jubilee-mono-se",
+    "img": {
+     "src": "../assets/photos/cut-octave-jubilee-mono-se-2.webp",
+     "alt": "Two towers, one vertical order: brushed aluminium, red-grey marble pattern and chrome valve tops.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "karan-acoustics-ka-m-2000",
+    "img": {
+     "src": "../assets/photos/cut-karan-acoustics-ka-m-2000-pair.webp",
+     "alt": "A pair of silver-grey KA M 2000 monoblocks with black heatsinks at the sides and a red logo on a black centre panel",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-00",
+  "kind": "step",
+  "items": [
+   {
+    "id": "magico-a5",
+    "img": {
+     "src": "../assets/photos/cut-magico-a5-tower.webp",
+     "alt": "Magico A5 loudspeaker in brushed black anodised aluminium, three-quarter view on a blue studio background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "magico-m9",
+    "img": {
+     "src": "../assets/photos/cut-magico-m9-owners-1.webp",
+     "alt": "The dependent party, seen from behind: a tall, tapered dark gray cabinet with carbon-textured panels, binding posts, a copper badge plate and a polished chrome base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-01",
+  "kind": "step",
+  "items": [
+   {
+    "id": "dcs-bartok-apex",
+    "img": {
+     "src": "../assets/photos/cut-dcs-bartok-apex-detail.webp",
+     "alt": "The dCS Bartók Apex front panel, lit from above",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dcs-varese",
+    "img": {
+     "src": "../assets/photos/cut-dcs-varese-stack.webp",
+     "alt": "dCS Varèse stack: User Interface with black display on top of the sculpted silver Mono DACs, Master Clock and Core",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-02",
+  "kind": "step",
+  "items": [
+   {
+    "id": "wilson-audio-sasha-v",
+    "img": {
+     "src": "../assets/photos/cut-wilson-sasha-v-grigio.webp",
+     "alt": "Wilson Audio Sasha V loudspeaker in grey paint with red grilles, three-quarter view on a light background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "wilson-alexia-v",
+    "img": {
+     "src": "../assets/photos/fade-wilson-alexia-v-modules.jpg",
+     "alt": "Upper modules of a Wilson Audio Alexia V in Chalk finish, showing the tweeter and midrange housings",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-03",
+  "kind": "step",
+  "items": [
+   {
+    "id": "mcintosh-mc462",
+    "img": {
+     "src": "../assets/photos/cut-mcintosh-mc462-photo.webp",
+     "alt": "McIntosh MC462 power amplifier with its blue output meters",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dan-dagostino-momentum-m400",
+    "img": {
+     "src": "../assets/photos/cut-dan-dagostino-momentum-m400-3.webp",
+     "alt": "Black-faced version with copper side panels, slotted top, green-tinted meter and dark spiked feet",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-04",
+  "kind": "step",
+  "items": [
+   {
+    "id": "avantgarde-acoustic-zero-1",
+    "img": {
+     "src": "../assets/photos/cut-avantgarde-acoustic-zero-1-1.webp",
+     "alt": "White floorstanding speaker front view with horn tweeter, dome midrange and round grey woofer grille.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "avantgarde-duo-sd-itron-3",
+    "img": {
+     "src": "../assets/photos/cut-avantgarde-duo-sd-itron-pair.webp",
+     "alt": "Pair of Avantgarde Duo SD loudspeakers with oxblood spherical horns on black columns, against a dark ground",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-05",
+  "kind": "step",
+  "items": [
+   {
+    "id": "dr-feickert-analogue-blackbird",
+    "img": {
+     "src": "../assets/photos/cut-dr-feickert-blackbird-wood.webp",
+     "alt": "The Blackbird with a wood-veneered plinth, eight brass weights set into its black platter, a record clamp and a tonearm carrying a red-tipped cartridge",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "techdas-air-force-zero-owners",
+    "img": {
+     "src": "../assets/photos/cut-techdas-air-force-zero-owners-2.webp",
+     "alt": "Gold-toned platter, gloss-black body and a pair of tonearms: the working face of the Zero, with its knobs and small display to the fore.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-06",
+  "kind": "step",
+  "items": [
+   {
+    "id": "fyne-audio-f1-12",
+    "img": {
+     "src": "../assets/photos/cut-fyne-audio-f1-12-walnut.webp",
+     "alt": "The Fyne Audio F1-12 in high-gloss walnut: a tall curved cabinet with one large coaxial driver, two control knobs and an aluminium plinth on spikes",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "marten-coltrane-quintet-extreme",
+    "img": {
+     "src": "../assets/photos/fade-marten-coltrane-quintet-extreme-2.webp",
+     "alt": "Green tall tapered floorstanding loudspeaker on chrome spikes in a bright room with wooden floor.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-07",
+  "kind": "step",
+  "items": [
+   {
+    "id": "burmester-077",
+    "img": {
+     "src": "../assets/photos/cut-burmester-077-1.webp",
+     "alt": "Front view of a silver Burmester 077 preamplifier with two large knobs, a central display and toggle switches.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dan-dagostino-relentless-preamplifier",
+    "img": {
+     "src": "../assets/photos/cut-dan-dagostino-relentless-preamplifier-stack.webp",
+     "alt": "Dan D’Agostino Relentless Preamplifier: three silver chassis with copper trim, two green-lit volume dials and the central control unit",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-08",
+  "kind": "step",
+  "items": [
+   {
+    "id": "magico-s3-2023",
+    "img": {
+     "src": "../assets/photos/cut-magico-s3-2023-pair.webp",
+     "alt": "A pair of Magico S3 (2023) loudspeakers in black M-Cast, front and rear views",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "magico-m7",
+    "img": {
+     "src": "../assets/photos/cut-magico-m7-side.webp",
+     "alt": "Magico M7 loudspeaker, three-quarter side view showing the carbon-fibre monocoque and six drivers on a polished base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-09",
+  "kind": "step",
+  "items": [
+   {
+    "id": "chord-electronics-dave",
+    "img": {
+     "src": "../assets/photos/cut-chord-dave-front.webp",
+     "alt": "The DAVE in silver: a round display behind a bolted window at the centre, control buttons above and to the right, and a headphone socket low on the front",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "ch-precision-c10",
+    "img": {
+     "src": "../assets/photos/fade-ch-c10-detail.jpg",
+     "alt": "The CH Precision C10 in silver, seen from above",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-10",
+  "kind": "step",
+  "items": [
+   {
+    "id": "wilson-watt-puppy",
+    "img": {
+     "src": "../assets/photos/cut-wilson-watt-puppy-blonde.webp",
+     "alt": "Wilson Audio The WATT/Puppy in Blonde Silver Satin, front three-quarter view without grilles",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "steinway-lyngdorf-model-d",
+    "img": {
+     "src": "../assets/photos/fade-steinway-lyngdorf-model-d-pair.webp",
+     "alt": "A pair of Model D loudspeakers: woofers and a gold-toned central panel on the right, the open rear with its exposed drivers on the left",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-11",
+  "kind": "step",
+  "items": [
+   {
+    "id": "ayon-audio-crossfire",
+    "img": {
+     "src": "../assets/photos/cut-ayon-crossfire-integrated.webp",
+     "alt": "The first Ayon Crossfire integrated amplifier, with two large output tubes in front of three chrome transformer covers",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "absolare-integrated-altius",
+    "img": {
+     "src": "../assets/photos/cut-absolare-integrated.webp",
+     "alt": "Absolare integrated amplifier in red leather, two valves glowing in front of a black heatsink",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-12",
+  "kind": "step",
+  "items": [
+   {
+    "id": "stenheim-alumine-two-five",
+    "img": {
+     "src": "../assets/photos/cut-stenheim-alumine-two-five-photo.webp",
+     "alt": "A pair of Stenheim Alumine Two.Five loudspeakers",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "kharma-exquisite-midi",
+    "img": {
+     "src": "../assets/photos/cut-kharma-exquisite-midi-1.webp",
+     "alt": "The Kharma Exquisite Midi 3.0 in gloss black with dark wood sides, tweeter above a midrange and two woofers",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-13",
+  "kind": "step",
+  "items": [
+   {
+    "id": "dcs-rossini-apex",
+    "img": {
+     "src": "../assets/photos/cut-dcs-rossini-apex-front.webp",
+     "alt": "dCS Rossini DAC in silver, front panel with display, buttons and volume knob",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "msb-select-dac",
+    "img": {
+     "src": "../assets/photos/fade-msb-select-dac-corner.webp",
+     "alt": "Rounded corners, a vented flank and a lone central control, set on dark wood: the enclosure presents far less to the eye than it does to the accountant",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-14",
+  "kind": "step",
+  "items": [
+   {
+    "id": "joseph-audio-pearl3",
+    "img": {
+     "src": "../assets/photos/cut-joseph-audio-pearl3-speaker.webp",
+     "alt": "The Pearl3 in gloss black: a tapered upper cabinet for tweeter and midrange, set on a separate woofer cabinet with outrigger feet",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "gauder-akustik-darc",
+    "img": {
+     "src": "../assets/photos/cut-gauder-akustik-darc-250.webp",
+     "alt": "The Gauder Akustik DARC 250 in black: five drivers on a dark front, and pale lines marking each aluminium rib of the curved cabinet",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-15",
+  "kind": "step",
+  "items": [
+   {
+    "id": "mbl-noble-line-n11",
+    "img": {
+     "src": "../assets/photos/cut-mbl-n11-front.webp",
+     "alt": "MBL Noble Line N11 preamplifier in gloss black with chrome feet and colour display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "ch-precision-l10",
+    "img": {
+     "src": "../assets/photos/cut-ch-l10-pair.webp",
+     "alt": "The two-chassis CH Precision L10 preamplifier in silver",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-16",
+  "kind": "step",
+  "items": [
+   {
+    "id": "lansche-audio-no-7-2",
+    "img": {
+     "src": "../assets/photos/cut-lansche-audio-no-7-2-tower.webp",
+     "alt": "One No. 7.2 in black gloss: two woofers at the ends of the baffle, two midrange cones inside them and the plasma tweeter in the centre",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "avalon-acoustics-tesseract",
+    "img": {
+     "src": "../assets/photos/cut-avalon-acoustics-tesseract-6.webp",
+     "alt": "A dark Avalon Tesseract loudspeaker seen whole from the front, flanked by large close views of its faceted cabinet and drivers.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-17",
+  "kind": "step",
+  "items": [
+   {
+    "id": "wilson-sabrina-v",
+    "img": {
+     "src": "../assets/photos/cut-wilson-sabrina-v-white.webp",
+     "alt": "A Wilson Audio Sabrina V loudspeaker in Ethereal White Satin without its grille",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "kharma-enigma-veyron-ev-1d",
+    "img": {
+     "src": "../assets/photos/cut-kharma-ev1d.webp",
+     "alt": "Kharma Enigma Veyron EV-1D loudspeaker in striped wood veneer and black lacquer, with the gold-framed cluster of eight diamond tweeters at its waist",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-18",
+  "kind": "step",
+  "items": [
+   {
+    "id": "berkeley-audio-design-alpha-dac-reference-series-3",
+    "img": {
+     "src": "../assets/photos/cut-berkeley-reference-3-angle.webp",
+     "alt": "The Alpha DAC Reference from the front corner: a black lid engraved with an alpha, silver edges and an orange display reading 192",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "msb-technology-cascade-dac",
+    "img": {
+     "src": "../assets/photos/fade-msb-technology-cascade-dac-3.webp",
+     "alt": "Two silver hi-fi units stacked on a glass shelf, with a black display showing software revision.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "step-19",
+  "kind": "step",
+  "items": [
+   {
+    "id": "vienna-acoustics-klimt-the-music",
+    "img": {
+     "src": "../assets/photos/cut-klimt-music-pair.webp",
+     "alt": "A pair of Vienna Acoustics The Music loudspeakers in reddish wood with black upper cabinets",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "odeon-audio-carnegie",
+    "img": {
+     "src": "../assets/photos/cut-odeon-audio-carnegie-1.webp",
+     "alt": "Walnut from behind: black circular rear panels carrying the terminals, above a black plinth.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-00",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "magico-m9",
+    "img": {
+     "src": "../assets/photos/magico-m9-cover.png",
+     "alt": "Magico M9 loudspeaker in graphite, front three-quarter view",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "kharma-enigma-veyron-ev-2",
+    "img": {
+     "src": "../assets/photos/kharma-ev2d.png",
+     "alt": "Kharma Enigma Veyron EV-2D loudspeaker in black lacquer and exotic wood",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "wilson-chronosonic-xvx",
+    "img": {
+     "src": "../assets/photos/cut-wilson-xvx-front.webp",
+     "alt": "Wilson Audio Chronosonic XVX loudspeaker in a gold finish against a dark background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-01",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "wilson-alexx-v-owners",
+    "img": {
+     "src": "../assets/photos/cut-wilson-alexx-v.webp",
+     "alt": "A pair of Wilson Audio Alexx V loudspeakers in orange, front and rear",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "focal-grande-utopia-em-evo",
+    "img": {
+     "src": "../assets/photos/cut-focal-grande-utopia-em-evo-photo.webp",
+     "alt": "Focal Grande Utopia EM Evo loudspeakers in green",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "mbl-101-e-mk-ii",
+    "img": {
+     "src": "../assets/photos/cut-beyond-the-box-mbl-101e.webp",
+     "alt": "A pair of MBL 101 E Mk II Radialstrahler loudspeakers: striped ‘melon’ drivers above black lacquered bass cabinets with twin front ports",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-02",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "estelon-extreme",
+    "img": {
+     "src": "../assets/photos/cut-estelon-extreme-gold.webp",
+     "alt": "A pair of Estelon Extremes with gold lower bodies and gloss-black upper baffles: two woofers in the base, and the mid-woofer, midrange and tweeter above",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "living-voice-vox-olympian",
+    "img": {
+     "src": "../assets/photos/cut-living-voice-vox-olympian-owners-open.webp",
+     "alt": "The Vox Olympian whole: a brass horn above burr-wood horn chambers and a dark ebony-veneer cabinet on a pale stone-like base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "magico-m7",
+    "img": {
+     "src": "../assets/photos/cut-magico-m7-side.webp",
+     "alt": "Magico M7 loudspeaker, three-quarter side view showing the carbon-fibre monocoque and six drivers on a polished base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-03",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "magico-s5-2024",
+    "img": {
+     "src": "../assets/photos/cut-magico-s5-2024-gloss.webp",
+     "alt": "Magico S5 (2024) loudspeaker in high-gloss silver with a black front baffle, on a grey studio background",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "focal-maestro-utopia-evo",
+    "img": {
+     "src": "../assets/photos/cut-focal-maestro-utopia-evo-photo.webp",
+     "alt": "Focal Maestro Utopia Evo in blue lacquer",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "avantgarde-duo-sd-itron-3",
+    "img": {
+     "src": "../assets/photos/cut-avantgarde-duo-sd-itron-pair.webp",
+     "alt": "Pair of Avantgarde Duo SD loudspeakers with oxblood spherical horns on black columns, against a dark ground",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-04",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "peak-consult-dragon",
+    "img": {
+     "src": "../assets/photos/cut-dragon-legacy.webp",
+     "alt": "The Peak Consult Dragon Legacy in dark wood with five drivers on a faceted grey baffle",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "raidho-acoustics-d-5-1",
+    "img": {
+     "src": "../assets/photos/cut-raidho-d-5-1-pair.webp",
+     "alt": "A pair of Raidho D-5.1 loudspeakers in reddish-brown burl with black baffles",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "rockport-lyra-owners",
+    "img": {
+     "src": "../assets/photos/cut-rockport-lyra-photo.webp",
+     "alt": "Rockport Technologies Lyra loudspeaker",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-05",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "goldmund-telos-2800",
+    "img": {
+     "src": "../assets/photos/cut-goldmund-telos-2800-angle.webp",
+     "alt": "Goldmund Telos 2800 monoblock in silver, three-quarter view with ribbed side, gold badge and black display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "soulution-717",
+    "img": {
+     "src": "../assets/photos/cut-soulution-717-front.webp",
+     "alt": "Soulution 717 stereo power amplifier in silver, front three-quarter view showing its black ribbed side heatsink and red front display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dartzeel-nhb-468",
+    "img": {
+     "src": "../assets/photos/dartzeel-nhb468-pair.png",
+     "alt": "A pair of darTZeel NHB-468 monoblocks in red and gold",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-06",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "audio-research-reference-330m",
+    "img": {
+     "src": "../assets/photos/cut-audio-research-reference-330m-front.webp",
+     "alt": "Audio Research Reference 330M monoblock, silver front panel with the GhostMeter window showing the KT170 valves",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dan-dagostino-momentum-m400-mxv",
+    "img": {
+     "src": "../assets/photos/cut-dan-dagostino-momentum-m400-mxv-front.webp",
+     "alt": "Dan D’Agostino Momentum M400 MxV monoblock: copper heatsink cheeks and green-lit power meter",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "ch-precision-m10",
+    "img": {
+     "src": "../assets/photos/cut-ch-precision-m10-front.webp",
+     "alt": "CH Precision M10 in silver: amplifier chassis with power display stacked on its matching power-supply chassis",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-07",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "ch-precision-m1-1",
+    "img": {
+     "src": "../assets/photos/cut-ch-m11-front.webp",
+     "alt": "CH Precision M1.1 power amplifier in silver, its display reading 0.000 W",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "gryphon-apex",
+    "img": {
+     "src": "../assets/photos/cut-gryphon-apex-stereo.webp",
+     "alt": "Gryphon Apex Stereo amplifier in black, triangular glass display panel, ribbed heatsinks and spiked base",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "linn-klimax-solo-800",
+    "img": {
+     "src": "../assets/photos/cut-linn-klimax-solo-800-photo.webp",
+     "alt": "Linn Klimax Solo 800 monoblock power amplifier",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-08",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "accuphase-a-300",
+    "img": {
+     "src": "../assets/photos/cut-accuphase-a-300-front.webp",
+     "alt": "Accuphase A-300 monoblock, champagne-gold front panel with power meter reading 125.00 W and Class A badge",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "boulder-1151",
+    "img": {
+     "src": "../assets/photos/cut-boulder-1151-angle.webp",
+     "alt": "Boulder 1151 monoblock in silver, three-quarter view showing the contoured front panel and machined heatsink side",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "pilium-poseidon",
+    "img": {
+     "src": "../assets/photos/cut-pilium-poseidon.webp",
+     "alt": "Pilium Audio Poseidon monoblock amplifier in natural aluminium, seen from the front and above",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-09",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "ch-precision-c10",
+    "img": {
+     "src": "../assets/photos/cut-ch-c10-front.webp",
+     "alt": "CH Precision C10 converter and its power supply in anthracite, stacked against a dark gradient",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "msb-technology-cascade-dac",
+    "img": {
+     "src": "../assets/photos/cut-msb-technology-cascade-dac-1.webp",
+     "alt": "Open black chassis showing three toroidal transformers, rows of capacitors and blue circuit board.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "dcs-varese",
+    "img": {
+     "src": "../assets/photos/cut-dcs-varese-stack.webp",
+     "alt": "dCS Varèse stack: User Interface with black display on top of the sculpted silver Mono DACs, Master Clock and Core",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-10",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "msb-select-dac",
+    "img": {
+     "src": "../assets/photos/cut-msb-select-dac-stack.webp",
+     "alt": "The MSB Select DAC on its two Powerbases: three brushed-silver tiers, vented at the corners, with a volume knob on top and a white dot-matrix display",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "wadax-atlantis-reference-dac",
+    "img": {
+     "src": "../assets/photos/cut-wadax-atlantis-reference-dac-solid.webp",
+     "alt": "The complete Wadax Atlantis Reference DAC: a wide control unit with a round display between two power supplies",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "nagra-hd-dac-x",
+    "img": {
+     "src": "../assets/photos/fade-nagra-hd-dac-x-front.webp",
+     "alt": "The Nagra HD DAC X with its orange modulometer, above its separate power supply",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-11",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "techdas-air-force-zero",
+    "img": {
+     "src": "../assets/photos/cut-techdas-afz.webp",
+     "alt": "TechDAS Air Force Zero turntable in black and polished metal, with two tonearms",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "acoustical-systems-a-stellar",
+    "img": {
+     "src": "../assets/photos/cut-a-stellar.webp",
+     "alt": "Acoustical Systems A*Stellar turntable in black with three tonearms fitted",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "transrotor-artus",
+    "img": {
+     "src": "../assets/photos/cut-transrotor-artus-1.webp",
+     "alt": "Two tonearms flank the layered platter in polished chrome and black, raised on chrome cylindrical feet.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "trio-12",
+  "kind": "trio",
+  "items": [
+   {
+    "id": "acoustic-signature-invictus",
+    "img": {
+     "src": "../assets/photos/cut-invictus.webp",
+     "alt": "The original Acoustic Signature Invictus turntable in silver, with two tonearms and a perforated leather mat",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "sme-model-60",
+    "img": {
+     "src": "../assets/photos/cut-sme-model-60-top.webp",
+     "alt": "SME Model 60 turntable seen from above, with its four suspension towers and Series VA tonearm",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   },
+   {
+    "id": "techdas-air-force-one-premium",
+    "img": {
+     "src": "../assets/photos/fade-techdas-af1p-arm.jpg",
+     "alt": "TechDAS Air Force One Premium with a record on the platter, tonearm and control panel, in shadow",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-00",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "acapella-sphaeron-excalibur",
+    "img": {
+     "src": "../assets/photos/fade-acapella-horns.webp",
+     "alt": "The red midrange horns and plasma tweeter of the Acapella Sphäron Excalibur beside its black bass column, seen from below",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-01",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "living-voice-vox-olympian-owners",
+    "img": {
+     "src": "../assets/photos/fade-living-voice-vox-olympian-owners-3.webp",
+     "alt": "Light inlay banding across the veneered top, a polished brass horn, a round brass badge and the striped veneer of the lower cabinet.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-02",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "avalon-acoustics-tesseract",
+    "img": {
+     "src": "../assets/photos/fade-avalon-acoustics-tesseract-3.webp",
+     "alt": "A pair of tall, dark, faceted Avalon Tesseract loudspeakers standing in a marble-columned hall with a chequered floor.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-03",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "wilson-alexx-v-owners",
+    "img": {
+     "src": "../assets/photos/fade-wilson-alexx-v-gantry.jpg",
+     "alt": "The upper modules of the Wilson Alexx V on their gantry: the tweeter and two midrange modules, finished in silver",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-04",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "vivid-audio-giya-g1-spirit",
+    "img": {
+     "src": "../assets/photos/fade-vivid-audio-giya-g1-spirit-1.webp",
+     "alt": "The family form in matt yellow, glossy silver and metallic gold",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-05",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "raidho-acoustics-d-5-1",
+    "img": {
+     "src": "../assets/photos/fade-raidho-d-5-1-drivers.webp",
+     "alt": "The drivers of a D-5.1 stacked in one vertical line in a dark grey baffle",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-06",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "wilson-chronosonic-xvx",
+    "img": {
+     "src": "../assets/photos/fade-wilson-xvx-gantry.jpg",
+     "alt": "The sculpted gantry of the Chronosonic XVX, lit in blue",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-07",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "burmester-reference-line-bc350",
+    "img": {
+     "src": "../assets/photos/fade-burmester-reference-line-bc350-2.webp",
+     "alt": "The front of a BC350 close up: a black-coned midrange driver with a chrome centre, the edge of the tweeter grille above it and black slats on the flank",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-08",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "magico-m9-owners",
+    "img": {
+     "src": "../assets/photos/fade-magico-m9-owners-2.webp",
+     "alt": "Angled view of the M9 in matte black, with its curved cabinet, carbon-look side panel, light vertical stripe and glossy base plate",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-loudspeakers-09",
+  "kind": "tile",
+  "cat": "loudspeakers",
+  "items": [
+   {
+    "id": "peak-consult-dragon",
+    "img": {
+     "src": "../assets/photos/fade-dragon-legacy-driver.webp",
+     "alt": "A black cone driver set in a leather-covered baffle with walnut at the edge",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-00",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "audio-note-uk-ongaku",
+    "img": {
+     "src": "../assets/photos/fade-audio-note-uk-ongaku-3.webp",
+     "alt": "Two large 211 valves and two small ones on the copper plate, black transformer covers behind the argument: here the music and the heat are made together.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-01",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "boulder-3050",
+    "img": {
+     "src": "../assets/photos/cut-boulder-3050-front.webp",
+     "alt": "A silver 3050 on its black base, with a faceted front and a pattern of openings cut in the side",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-02",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "mcintosh-mc275",
+    "img": {
+     "src": "../assets/photos/cut-mcintosh-mc275-1.webp",
+     "alt": "The accused, seen head-on: the Gordon J. Gow commemorative edition of the MC275, three black transformer covers and chrome-topped output tubes on a black chassis.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-03",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "dartzeel-nhb-468",
+    "img": {
+     "src": "../assets/photos/cut-dartzeel-nhb468-front.webp",
+     "alt": "The gold front panel of the darTZeel NHB-468",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-04",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "accuphase-c-3900",
+    "img": {
+     "src": "../assets/photos/cut-accuphase-c-3900-open.webp",
+     "alt": "The Accuphase C-3900 with its lid removed: two round transformers between gold-coloured amplifier modules",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-05",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "audia-flight-strumento-n1",
+    "img": {
+     "src": "../assets/photos/cut-audia-flight-strumento-n1-front.webp",
+     "alt": "The Strumento N°1 evo in silver: a sculpted front with a curved display slot, five small buttons and one large knob",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-06",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "audio-note-japan-gaku-on",
+    "img": {
+     "src": "../assets/photos/cut-audio-note-japan-gaku-on-front.webp",
+     "alt": "The Gaku-On from the front: two tall output valves and one small one on a copper deck, with three black covers behind",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-07",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "boulder-amplifiers-3060",
+    "img": {
+     "src": "../assets/photos/cut-boulder-amplifiers-3060-1.webp",
+     "alt": "Silver-grey amplifier with slotted perforated left side panel and faceted front, on white background.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-08",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "ypsilon-pst-100",
+    "img": {
+     "src": "../assets/photos/cut-ypsilon-pst-100-front.webp",
+     "alt": "The PST-100 in satin aluminium, its display reading Phono at volume 27, with not a knob in sight",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-09",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "pathos-acoustics-inpol",
+    "img": {
+     "src": "../assets/photos/fade-pathos-acoustics-inpol-1.webp",
+     "alt": "The InPoL Heritage again, warming up: twin blue-lit VU meters above a wooden base",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-amplification-10",
+  "kind": "tile",
+  "cat": "amplification",
+  "items": [
+   {
+    "id": "soulution-717",
+    "img": {
+     "src": "../assets/photos/fade-soulution-717-display.jpg",
+     "alt": "Close-up of the Soulution 717's red dot-matrix display reading \"Soulution 717, Nature of Sound\" on the silver front panel",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-digital-00",
+  "kind": "tile",
+  "cat": "digital",
+  "items": [
+   {
+    "id": "nagra-hd-dac-x",
+    "img": {
+     "src": "../assets/photos/fade-nagra-hd-dac-x-front.webp",
+     "alt": "The Nagra HD DAC X with its orange modulometer, above its separate power supply",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-digital-01",
+  "kind": "tile",
+  "cat": "digital",
+  "items": [
+   {
+    "id": "wadax-atlantis-reference-dac-owners",
+    "img": {
+     "src": "../assets/photos/fade-wadax-atlantis-reference-dac-owners-4.webp",
+     "alt": "Close view of the round display reading PCM 44.1 and OPTICAL, with a blue-ringed button",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-digital-02",
+  "kind": "tile",
+  "cat": "digital",
+  "items": [
+   {
+    "id": "pink-faun-2-16-ultra",
+    "img": {
+     "src": "../assets/photos/cut-pinkfaun-ultra-front.webp",
+     "alt": "The Pink Faun 2.16 Ultra in silver with a vented top and plain brushed front",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-digital-03",
+  "kind": "tile",
+  "cat": "digital",
+  "items": [
+   {
+    "id": "wadax-atlantis-reference-dac",
+    "img": {
+     "src": "../assets/photos/fade-wadax-atlantis-reference-dac-supplies.webp",
+     "alt": "The two separate power supply cabinets, black with silver tops",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-00",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "techdas-air-force-one-premium",
+    "img": {
+     "src": "../assets/photos/fade-techdas-af1p-arm.jpg",
+     "alt": "TechDAS Air Force One Premium with a record on the platter, tonearm and control panel, in shadow",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-01",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "garrard-301",
+    "img": {
+     "src": "../assets/photos/cut-garrard-301-bubinga.webp",
+     "alt": "Gloss dark wood, a black platter with white strobe markings and a gold-accented cartridge, raised on polished metal feet",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-02",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "acoustical-systems-a-stellar",
+    "img": {
+     "src": "../assets/photos/fade-a-stellar-top.webp",
+     "alt": "A silver Acoustical Systems A*Stellar from above, with three control buttons on the front",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-03",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "linn-klimax-lp12",
+    "img": {
+     "src": "../assets/photos/cut-linn-klimax-lp12-1.webp",
+     "alt": "The familiar outline: a fluted walnut plinth, silver platter and silver tonearm on black feet",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-04",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "techdas-air-force-zero-owners",
+    "img": {
+     "src": "../assets/photos/fade-techdas-air-force-zero-owners-1.webp",
+     "alt": "Black pods with white caps surround the polished platter and tonearm, while green-lit lettering on the front panel spells out the name: Zero.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-05",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "acoustic-signature-invictus",
+    "img": {
+     "src": "../assets/photos/cut-invictus-neo.webp",
+     "alt": "The Acoustic Signature Invictus NEO in black and gold with two tonearms",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-analogue-06",
+  "kind": "tile",
+  "cat": "analogue",
+  "items": [
+   {
+    "id": "transrotor-artus",
+    "img": {
+     "src": "../assets/photos/fade-transrotor-artus-2.webp",
+     "alt": "Chrome and gloss-black rings step up to a black platter, with two black tonearms and a visible cartridge completing the composition.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-00",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "siltech-triple-crown",
+    "img": {
+     "src": "../assets/photos/fade-siltech-triple-crown-1.webp",
+     "alt": "Gold hexagonal housings, blue inner cable and black braided sleeve of the Siltech Triple Crown on a dark blue ground",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-01",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "stromtank-s-5000",
+    "img": {
+     "src": "../assets/photos/fade-stromtank-s-5000.webp",
+     "alt": "The S 5000 in dark grey facets, with HIGH POWER running vertically, a green-backlit analogue meter and one small red lamp keeping its own counsel.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-02",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "cardas-audio-clear-beyond",
+    "img": {
+     "src": "../assets/photos/cut-cardas-audio-clear-beyond-1.webp",
+     "alt": "Two loops of blue, with gold-coloured XLR plugs, silver rings and white lettering along the jacket.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-03",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "audioquest-dragon",
+    "img": {
+     "src": "../assets/photos/fade-audioquest-dragon-xlr.webp",
+     "alt": "Two Dragon XLR plugs in polished silver, one with a red dragon and one with a black, on a dark reflecting surface",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-04",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "isotek-evo3-aquarius",
+    "img": {
+     "src": "../assets/photos/cut-isotek-aquarius.webp",
+     "alt": "IsoTek EVO3 Aquarius power conditioner in black, seen from the front at an angle",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-05",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "chord-company-sarum-t",
+    "img": {
+     "src": "../assets/photos/cut-chord-sarum-t-din-xlr.webp",
+     "alt": "A Chord Sarum T lead with a five-pin DIN plug at one end and XLR plugs at the other",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-06",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "transparent-audio-opus",
+    "img": {
+     "src": "../assets/photos/fade-transparent-audio-opus-1.webp",
+     "alt": "Drawn to terminate: two black braided Opus speaker cables, their gold-plated spades emerging from glossy carbon-fibre connector housings.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-07",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "shunyata-denali-6000-s-v2",
+    "img": {
+     "src": "../assets/photos/cut-denali-6000s-front.webp",
+     "alt": "The Shunyata Denali 6000/S v2, a low silver box with the word Denali embossed on its front",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-08",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "wireworld-platinum-eclipse-10",
+    "img": {
+     "src": "../assets/photos/cut-wireworld-platinum-eclipse-10-plugs.webp",
+     "alt": "Two Wireworld Platinum Eclipse 10 plugs on patterned grey cable: a black XLR connector and a carbon-weave RCA plug with gold lettering",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-09",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "siltech-triple-crown",
+    "img": {
+     "src": "../assets/photos/fade-siltech-triple-crown-2.webp",
+     "alt": "An XLR connector in gold finish at the end of the Siltech Triple Crown cable, against dark blue",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-cables-10",
+  "kind": "tile",
+  "cat": "cables",
+  "items": [
+   {
+    "id": "transparent-audio-opus",
+    "img": {
+     "src": "../assets/photos/fade-transparent-audio-opus-2.webp",
+     "alt": "The annexe: a sculpted, carbon-textured pod interrupts the black cable, with spade terminations at one end and gold-plated banana-style plugs at the other.",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-rooms-00",
+  "kind": "tile",
+  "cat": "rooms",
+  "items": [
+   {
+    "id": "bassocontinuo-accordeon-xl4",
+    "img": {
+     "src": "../assets/photos/fade-bassocontinuo-accordeon-xl4-1.webp",
+     "alt": "A Bassocontinuo Accordeon XL4 with three central tiers and two low side shelves, holding silver components in a grey stone room",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-rooms-01",
+  "kind": "tile",
+  "cat": "rooms",
+  "items": [
+   {
+    "id": "isoacoustics-gaia-ii",
+    "img": {
+     "src": "../assets/photos/cut-isoacoustics-gaia-ii-1.webp",
+     "alt": "A small cylinder with a job to do: threaded stud, hex lock nut and knurled collar above a black rubber base, with the GAIA II name engraved low on the body.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-rooms-02",
+  "kind": "tile",
+  "cat": "rooms",
+  "items": [
+   {
+    "id": "audiophile-base-equipment-rack",
+    "img": {
+     "src": "../assets/photos/cut-audiophile-base-equipment-rack-1.webp",
+     "alt": "Four black shelves with gently curved front edges, carried on rounded posts and standing on cone feet: the Audiophile Base as a full-height rack.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-rooms-03",
+  "kind": "tile",
+  "cat": "rooms",
+  "items": [
+   {
+    "id": "psi-audio-avaa-c20",
+    "img": {
+     "src": "../assets/photos/cut-psi-audio-avaa-c20.webp",
+     "alt": "A plain black face: rounded top and bottom edges, a perforated grille, a raised vertical centre panel and a small badge at upper left.",
+     "fit": "contain",
+     "tone": "studio"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tile-rooms-04",
+  "kind": "tile",
+  "cat": "rooms",
+  "items": [
+   {
+    "id": "andante-largo-silent-mount-sm-7x",
+    "img": {
+     "src": "../assets/photos/fade-andante-largo-silent-mount-sm-7x-under.webp",
+     "alt": "Beneath a black cabinet with a wooden top, four stainless-steel spikes take their places in round black plates",
+     "fit": "cover",
+     "tone": "studio"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+---
+// Across the tiers: one component of the finest hi-end beside one from the summit, of the same kind.
+import Stage from './Stage.astro';
+import { brandName, refPrice, tr } from '../lib';
+import { classOf, CLASSES } from '../lib-class';
+const { items } = Astro.props;
+const name = (d: any) => { const b = brandName(d.brand) ?? ''; const n = d.product ?? d.title; return !b || n.toLowerCase().includes(b.split(' ')[0].toLowerCase()) ? n : `${b} ${n}`; };
+const kind = CLASSES.find((c) => c.id === classOf(items[0].e.data.type))!;
+---
+<a class="card step" href={`/compare/?with=${items.map((x: any) => x.e.id).join(',')}`}>
+  <span class="two">{items.map((x: any) => <Stage img={x.img} tone="graphite" sizes="(max-width: 700px) 50vw, 17vw" widths={[240, 480, 720]} />)}</span>
+  <div class="tx">
+    <span class="kick">{tr('Across the tiers')} · {kind.name}</span>
+    <h3>From {name(items[0].e.data)} to {name(items[1].e.data)}</h3>
+    {items.map((x: any, i: number) => <p class="pp"><span class="rp">{i ? tr('Ultra high-end') : tr('High-end')}</span> {refPrice(x.e.data.price)}</p>)}
+    <div class="ft"><span>{tr('Compare side by side')}</span></div>
+  </div>
+</a>
