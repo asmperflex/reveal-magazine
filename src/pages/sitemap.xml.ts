@@ -4,14 +4,12 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { MAIN, url } from '../lib';
 import { archive } from '../lib-archive';
-import { thinBrands } from '../lib-brands';
 import { wentUp } from '../lib-dates';
 
 export const GET: APIRoute = async ({ site }) => {
   const base = (site?.href ?? 'https://revealacoustic.com/').replace(/\/$/, '');
   const arts = await getCollection('articles');
-  const thin = await thinBrands();
-  const brands = await getCollection('brands', (b) => !thin.has(b.id));
+  const brands = await getCollection('brands');
   const months = [...(await archive()).months.keys()].sort().reverse();
   const day = (d?: Date) => (d ? d.toISOString().slice(0, 10) : undefined);
   const newest = day(arts.map((e) => wentUp(e.data)).sort((a, b) => +b - +a)[0]);
