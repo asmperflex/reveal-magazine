@@ -7915,31 +7915,31 @@
  {
   "id": "aether-audio",
   "name": "Aether Audio",
-  "origin": "",
-  "dek": "",
+  "origin": "Origin not confirmed",
+  "dek": "Loudspeaker maker behind the Spirit-1SE.",
   "tier": "high",
-  "creed": "",
-  "philosophy": "",
+  "creed": "A loudspeaker house with few traces in print.",
+  "philosophy": "Loudspeaker maker behind the Spirit-1SE.",
   "hallmarks": []
  },
  {
   "id": "candeias",
   "name": "Candeias",
-  "origin": "",
-  "dek": "",
+  "origin": "Origin not confirmed",
+  "dek": "Maker of disc players, converters, preamplifiers and power amplifiers.",
   "tier": "high",
-  "creed": "",
-  "philosophy": "",
+  "creed": "A full chain of electronics under one name.",
+  "philosophy": "Maker of disc players, converters, preamplifiers and power amplifiers.",
   "hallmarks": []
  },
  {
   "id": "audio-interface",
   "name": "Audio Interface",
-  "origin": "",
-  "dek": "",
+  "origin": "Origin not confirmed",
+  "dek": "Maker of step-up transformers for moving-coil cartridges, the CST-80 among them.",
   "tier": "high",
-  "creed": "",
-  "philosophy": "",
+  "creed": "The first step after the needle.",
+  "philosophy": "Maker of step-up transformers for moving-coil cartridges, the CST-80 among them.",
   "hallmarks": []
  }
 ]

@@ -20,7 +20,9 @@ export function key(name: string, brand: string) {
 }
 // The headings are those of the comparator, whatever words a source used; a kind it does not know keeps its own.
 const cls = (k?: string) => CLASSES.findIndex((c) => c.id === classOf(k));
-const heading = (k?: string) => CLASSES[cls(k)]?.name ?? k ?? '';
+const NAMES: Record<string, string> = { 'MD deck': 'MiniDisc decks', 'LD player': 'LaserDisc players', Power: 'Mains & power', Amplifier: 'Amplifiers, other', Player: 'Players, other', Accessory: 'Accessories & other units' };
+const many = (k: string) => NAMES[k] ?? (/(s|ing|ion|ment)$/i.test(k) ? k : /[^aeiou]y$/i.test(k) ? k.slice(0, -1) + 'ies' : k + 's');
+const heading = (k?: string) => CLASSES[cls(k)]?.name ?? (k ? many(k) : '');
 const rank = (k?: string) => (!k ? 99 : cls(k) < 0 ? 50 : cls(k));
 type Art = { id: string; data: { brand?: string; kind: string; product?: string; type?: string; category: string; date: Date } };
 export function range(id: string, arts: Art[]) {

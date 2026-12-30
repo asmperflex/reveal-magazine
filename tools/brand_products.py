@@ -9,6 +9,8 @@ import glob, json, os, re, sys
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'src', 'data', 'products.json')
 SKIP = re.compile(r'head-?phone|earphone|in-ear|\biems?\b|earbud|headset', re.I)
+# Stax: the SR earspeakers and the units that only drive them.
+EARS = {'stax': re.compile(r'(SR|SRD|SRM)-')}
 norm = lambda s: re.sub(r'[^a-z0-9+]', '', s.lower())
 
 
@@ -25,6 +27,7 @@ def main(folder, mapping):
         if re.match(r'https?://[^\s"<>]+$', d.get('site') or ''): sites.setdefault(page, d['site'])
         for p in d.get('products') or []:
             name, kind = ' '.join((p.get('name') or '').split()), ' '.join((p.get('kind') or '').split())
+            if page in EARS and EARS[page].match(name): dropped.append(f'{page}: {name}'); continue
             if not name or SKIP.search(f'{name} {kind}') and 'amplifier' not in kind.lower(): dropped.append(f"{d['brand']}: {name} ({kind})"); continue
             u = (p.get('url') or '').strip().replace(' ', '%20')
             if u and not re.match(r'https?://[^\s"<>]+$', u): dropped.append(f"{d['brand']}: {name}, link left out: {u}"); u = ''
