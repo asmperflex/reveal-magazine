@@ -1,19 +1,20 @@
 import { url, brandName } from './lib';
 import { CLASSES, classOf } from './lib-class';
 import data from './data/products.json';
+import same from './data/product-links.json';
 // Every component of a house, for the foot of its page. The rows come from src/data/products.json (tools/brand_products.py);
 // a component with a piece on Reveal opens that piece, found here at each build, so a new article takes its place in the list by itself.
 interface Row { n: string; k?: string; s?: number; y?: number; u?: string }
 interface Made extends Row { a?: string }
-const DATA = data as unknown as Record<string, { site: string | null; items: Row[] }>;
+const DATA = data as unknown as Record<string, { site: string | null; ended: boolean; items: Row[] }>;
 export const listedCount = (id: string) => DATA[id]?.items.length ?? 0;
 export const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 // "Accuphase C-3900 Stereo Preamplifier" and "C-3900" are one component; "M9" and "M9 Mk II" are not.
-const COMMON = new Set('the a and stereo mono monoblock preamplifier preamp power amplifier amp integrated phono stage loudspeaker loudspeakers speaker speakers floorstanding turntable tonearm cartridge dac cd sacd player transport streamer converter cable'.split(' '));
+const COMMON = new Set('the a and stereo mono monoblock preamplifier preamp power amplifier amp integrated phono stage loudspeaker loudspeakers speaker speakers floorstanding turntable tonearm cartridge dac cd sacd player transport streamer converter cable model'.split(' '));
 const words = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\bmark\b/g, 'mk').replace(/(?<=\d)[.,](?=\d)/g, 'p').replace(/['’]/g, '').split(/[^a-z0-9+]+/).filter(Boolean);
 export function key(name: string, brand: string) {
-  let w = words(name); const b = words(brand);
-  if (b.length && b.every((x, i) => w[i] === x)) w = w.slice(b.length);
+  // Pieces and lists shorten the name of a house as they please ("Boulder 1151" by Boulder Amplifiers): whatever of it leads goes.
+  const b = new Set(words(brand)), all = words(name), i = all.findIndex((x) => !b.has(x)), w = i > 0 ? all.slice(i) : all;
   const own = w.filter((x) => !COMMON.has(x));
   return (own.length ? own : w).join('');
 }
@@ -30,13 +31,15 @@ export function range(id: string, arts: Art[]) {
   const order = (e: Art) => (e.id.endsWith('-owners') ? 2 : 0) + (e.data.kind === 'review' ? 0 : 1);
   const mine = arts.filter((e) => e.data.brand === id && e.data.product && ['review', 'profile'].includes(e.data.kind)).sort((x, y) => order(x) - order(y));
   for (const e of mine) {
-    const k = key(e.data.product!, name); let r = at.get(k);
+    // product-links.json names the row of a piece whose own name differs from the list's.
+    const k = key((same as Record<string, string>)[e.id] ?? e.data.product!, name); let r = at.get(k);
     if (!r) {
       const p = e.data.product!;
-      r = { n: p.toLowerCase().startsWith(name.toLowerCase()) ? p.slice(name.length).trim() || p : p, k: e.data.type };
+      r = { n: p.toLowerCase().startsWith(name.toLowerCase()) ? p.slice(name.length).trim() || p : p, k: e.data.type, ...(DATA[id].ended ? { s: 0 } : {}) };
       rows.push(r); at.set(k, r);
     }
     r.a ??= url(e);
+    if (/^(amplifier|source component|accessory)?$/i.test(r.k ?? '') && e.data.type) r.k = e.data.type; // the piece knows better
   }
   const part = (title: string, list: Made[]) => {
     const kinds = [...new Set([...list].sort((x, y) => rank(x.k) - rank(y.k) || (x.k ?? '').localeCompare(y.k ?? '')).map((r) => heading(r.k)))];

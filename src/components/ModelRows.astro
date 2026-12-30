@@ -1,0 +1,7 @@
+---
+// The models of one kind on the page of a house: our own piece, or a link out, or the name alone.
+import { host } from '../lib-products';
+import { tr } from '../lib';
+const { list } = Astro.props as { list: { n: string; a?: string; u?: string; y?: number }[] };
+---
+<ul>{list.map((r) => <li>{r.a ? <a class="own" href={r.a}>{r.n} <b>{tr('Read in Reveal')}</b></a> : r.u ? <a class="out" href={r.u} rel="noopener" title={host(r.u)}>{r.n}</a> : <span>{r.n}</span>}{r.y && <i>{r.y}</i>}</li>)}</ul>

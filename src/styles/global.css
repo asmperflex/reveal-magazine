@@ -983,4 +983,12 @@ aside dd{overflow-wrap:anywhere}
 .kind li>a.own b{font:700 10.5px/1 var(--sans);letter-spacing:.04em;white-space:nowrap;border:1px solid currentColor;border-radius:2px;padding:3px 6px;margin-left:6px;vertical-align:.12em}
 .kind li>a.out::after{content:"\2197\FE0E" / "";margin-left:6px;font-size:12px;color:var(--mute)}
 .kind li i{flex:none;font-style:normal;font-size:13px;color:var(--mute)}
+.kinds.folds{columns:auto;padding-top:0}
+.folds .kind{padding:0;border-bottom:1px solid var(--line)}
+.folds summary{cursor:pointer;display:flex;align-items:center;gap:10px;min-height:52px;font-weight:700;list-style:none}
+.folds summary::-webkit-details-marker{display:none}
+.folds summary::after{content:"+";margin-left:auto;font:400 24px/1 var(--sans);color:var(--gold)}
+.folds details[open] summary::after{content:"\2013"}
+.folds summary small{font-size:13px;color:var(--gold)}
+.folds ul{columns:3 260px;column-gap:44px;padding-bottom:26px}
 .made-note{max-width:80ch;margin:34px 0 0}

@@ -5,7 +5,8 @@ import Card from '../../components/Card.astro';
 import { ogOf } from '../../lib-og';
 import { about, isThin } from '../../lib-brands';
 import { trail } from '../../lib-ld';
-import { range, host } from '../../lib-products';
+import { range } from '../../lib-products';
+import Rows from '../../components/ModelRows.astro';
 import { CATS, tierFirst, url, tr } from '../../lib';
 export async function getStaticPaths() {
   return (await getCollection('brands')).map((b) => ({ params: { brand: b.id }, props: { b } }));
@@ -16,6 +17,7 @@ const pieces = (await getCollection('articles', (e) => e.data.kind === 'philosop
 const groups = Object.entries(CATS).map(([k, c]) => ({ k, c, list: arts.filter((e) => e.data.category === k) })).filter((g) => g.list.length);
 // "Pass Labs reviews: amplification and digital": the name alone says nothing in a search result.
 const lc = groups.map((g) => g.c.name.toLowerCase().replace(' & ', ' and ')).slice(0, 2);
+const LONG = 80;
 const made = await range(b.id, arts);
 const seo = groups.length ? `${b.data.name} reviews: ${lc.join(lc[0]?.includes(' and ') ? ', ' : ' and ')}` : made.count ? `${b.data.name}: current and past models` : b.data.name;
 ---
@@ -52,10 +54,10 @@ const seo = groups.length ? `${b.data.name} reviews: ${lc.join(lc[0]?.includes('
       <div class="sh"><div><span class="kick">{tr('The house, model by model')}</span><h2>{tr('Components by')} {b.data.name}</h2><p>{tr('Names in gold open our own piece; those with an arrow leave Reveal for the maker or a page we trust.')}</p></div>{made.site && <a class="more" href={made.site} rel="noopener">{tr('Official site')}</a>}</div>
       {made.parts.map((p) => <div class="made">
         <h3>{p.name} <small>{p.count}</small></h3>
-        <div class="kinds">{p.kinds.map((k) => <div class:list={["kind", k.list.length < 9 && "whole"]}>
-          {k.name && <h4>{k.name}</h4>}
-          <ul>{k.list.map((r) => <li>{r.a ? <a class="own" href={r.a}>{r.n} <b>{tr('Read in Reveal')}</b></a> : r.u ? <a class="out" href={r.u} rel="noopener" title={host(r.u)}>{r.n}</a> : <span>{r.n}</span>}{r.y && <i>{r.y}</i>}</li>)}</ul>
-        </div>)}</div>
+        {/* A long list (the Japanese houses made hundreds) folds under its headings; the rows stay in the page. */}
+        <div class:list={['kinds', p.count > LONG && 'folds']}>{p.kinds.map((k) => p.count > LONG
+          ? <details class="kind"><summary>{k.name || tr('Other')} <small>{k.list.length}</small></summary><Rows list={k.list} /></details>
+          : <div class:list={['kind', k.list.length < 9 && 'whole']}>{k.name && <h4>{k.name}</h4>}<Rows list={k.list} /></div>)}</div>
       </div>)}
       <p class="meta made-note">{tr('Compiled from makers’ own pages and public references, for orientation only. A range changes without notice, and older models may be missing; the maker’s documents are the final word.')}</p>
     </div>
