@@ -975,6 +975,7 @@ aside dd{overflow-wrap:anywhere}
 .kind li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);break-inside:avoid}
 .kind li>a,.kind li>span{padding:9px 0;overflow-wrap:anywhere}
 .kind li>span{color:var(--mute)}
+.kind li>a.out .hn{color:var(--mute)}.kind li>a.own .hn{font-weight:500}
 .kind li>a{text-decoration:none}.kind li>a:hover{text-decoration:underline;text-underline-offset:4px}
 .kind li>a.own{color:var(--gold);font-weight:700}
 .kind li>a.own b{font:700 10.5px/1 var(--sans);letter-spacing:.04em;white-space:nowrap;border:1px solid currentColor;border-radius:2px;padding:3px 6px;margin-left:6px;vertical-align:.12em}
