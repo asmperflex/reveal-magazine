@@ -46,10 +46,10 @@ const pairs = turnsOf('pair'), steps = turnsOf('step');
 const tiles = Object.fromEntries(MAIN.map(([k]) => [k, turnsOf('tile', k)]));
 const names = (l: { items: { e: { id: string } }[] }[]) => l.map((t) => t.items.map((x) => machine(x.e.id)));
 // The machine a guide shows in its picture, told by the file.
-const GUIDE: Record<string, string> = { 'loudspeakers-across-the-tiers': 'magico-m9', 'amplification-across-the-tiers': 'ch-precision-m1-1', 'digital-across-the-tiers': 'dcs-bartok-apex', 'analogue-across-the-tiers': 'techdas-air-force-one-premium', 'cables-across-the-tiers': 'nordost-odin-2', 'rooms-and-power-across-the-tiers': 'shunyata-everest-x' };
+const GUIDE: Record<string, string> = { 'loudspeakers-across-the-tiers': 'magico-m9', 'amplification-across-the-tiers': 'ch-precision-m1-1', 'digital-across-the-tiers': 'dcs-bartok-apex', 'analogue-across-the-tiers': 'techdas-air-force-zero', 'cables-across-the-tiers': 'nordost-odin-2', 'rooms-and-power-across-the-tiers': 'shunyata-everest-x' };
 const picks = all.filter((e) => e.data.kind === 'review').sort((a, b) => (b.data.score ?? 0) - (a.data.score ?? 0));
 // Only pieces with a photograph on the closed list may open the rail; the rest keep their order behind them.
-const openers = picks.filter((e) => listedPhoto(pic(e.data))).filter((e, i, l) => l.findIndex((x) => machine(x.id) === machine(e.id)) === i).sort(byTurn);
+const openers = picks.filter((e) => listedPhoto(pic(e.data), false)).filter((e, i, l) => l.findIndex((x) => machine(x.id) === machine(e.id)) === i).sort(byTurn);
 const plan: Plan = {
   still: [lead, ...seconds, ...brief].map((e) => machine(e.id)), fresh: fresh?.id, until: fresh ? dayNumber(fresh.data.date) + 1 : 0,
   covers: turns.map((e) => e?.id ?? 0), coverOf: Object.fromEntries(covers.map((e) => [e.id, machine(e.id)])),

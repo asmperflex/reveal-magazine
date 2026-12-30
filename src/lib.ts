@@ -31,6 +31,9 @@ export function plate(d: any): { top?: string; name: string } {
   if (d.kind === 'segment') return { top: tr('Across the tiers'), name: CATS[d.category as Cat].name };
   return { top: tr('Essay'), name: CATS[d.category as Cat].name };
 }
+// Summaries are plain text on a card: the asterisks that mark a title in italics go (A*Stellar keeps its own).
+export const plain = (s: string) => s.replace(/(?<![\w*])\*(\S[^*]*?)\*(?![\w*])/g, '$1');
+export const refPrice = (p: string) => (/^price/i.test(p) ? p : `${tr('Ref. price')} ${p}`);
 export const pic = (d: any) => d.thumb ?? d.image;
 export const tierFirst = (a: any, b: any) => (a.data.tier === b.data.tier ? +b.data.date - +a.data.date : a.data.tier === 'ultra' ? -1 : 1);
 

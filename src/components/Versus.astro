@@ -1,7 +1,7 @@
 ---
 // Head to head on the front page: the pair of the day. With a written comparison the band opens that piece, otherwise the comparator.
 import Stage from './Stage.astro';
-import { url, brandName, tr } from '../lib';
+import { url, brandName, plain, refPrice, tr } from '../lib';
 import { classOf, CLASSES } from '../lib-class';
 const { items, piece } = Astro.props;
 const name = (d: any) => { const b = brandName(d.brand) ?? ''; const n = d.product ?? d.title; return !b || n.toLowerCase().includes(b.split(' ')[0].toLowerCase()) ? n : `${b} ${n}`; };
@@ -10,6 +10,6 @@ const href = piece ? url(piece) : `/compare/?with=${items.map((x: any) => x.e.id
 ---
 <div class="wrap">
   <div class="sh"><div><span class="kick">{tr('Head to head')} · {kind.name}</span><h2>{piece ? piece.data.title : items.map((x: any) => name(x.e.data)).join(' or ')}</h2>{piece && <p>{piece.data.summary}</p>}</div><a class="more" href={href}>{tr('Open the comparison')}</a></div>
-  <div class="vs n2">{items.map((x: any) => <figure><a href={url(x.e)}><Stage img={x.img} tone="graphite" sizes="(max-width: 600px) 50vw, 45vw" widths={[360, 640, 960]} /></a><figcaption>{name(x.e.data)}{x.e.data.price && <span>{tr('Ref. price')} {x.e.data.price}</span>}<p>{x.e.data.summary}</p></figcaption></figure>)}</div>
+  <div class="vs n2">{items.map((x: any) => <figure><a href={url(x.e)}><Stage img={x.img} tone="graphite" sizes="(max-width: 600px) 50vw, 45vw" widths={[360, 640, 960]} /></a><figcaption>{name(x.e.data)}{x.e.data.price && <span>{refPrice(x.e.data.price)}</span>}<p>{plain(x.e.data.summary)}</p></figcaption></figure>)}</div>
   <a class="btn" href={href}>{tr('Compare side by side')}</a>
 </div>

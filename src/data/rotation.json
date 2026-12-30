@@ -1917,8 +1917,8 @@
    {
     "id": "techdas-air-force-one-premium",
     "img": {
-     "src": "../assets/photos/fade-techdas-af1p-motor.jpg",
-     "alt": "The machined motor housing of the TechDAS Air Force One",
+     "src": "../assets/photos/fade-techdas-af1p-arm.jpg",
+     "alt": "TechDAS Air Force One Premium with a record on the platter, tonearm and control panel, in shadow",
      "fit": "cover",
      "tone": "studio"
     }
@@ -1979,10 +1979,10 @@
   "cat": "analogue",
   "items": [
    {
-    "id": "techdas-air-force-zero",
+    "id": "techdas-air-force-zero-owners",
     "img": {
-     "src": "../assets/photos/fade-techdas-afz-platter.jpg",
-     "alt": "Detail of the Air Force Zero platter and tonearm",
+     "src": "../assets/photos/fade-techdas-air-force-zero-owners-1.webp",
+     "alt": "Black pods with white caps surround the polished platter and tonearm, while green-lit lettering on the front panel spells out the name: Zero.",
      "fit": "cover",
      "tone": "studio"
     }

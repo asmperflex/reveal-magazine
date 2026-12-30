@@ -1,6 +1,6 @@
 ---
 import Stage from './Stage.astro';
-import { CATS, KIND, url, plate, pic, tr } from '../lib';
+import { CATS, KIND, url, plate, pic, plain, tr } from '../lib';
 interface Props { e: any; class?: string; tone?: 'studio' | 'graphite' | 'rose'; sizes?: string; eager?: boolean; hero?: boolean; machine?: string }
 const { e, class: cls, tone, sizes, eager, hero, machine } = Astro.props;
 const d = e.data;
@@ -10,7 +10,7 @@ const d = e.data;
   <div class="tx">
     <span class="kick">{KIND[d.kind]} · {CATS[d.category].name}</span>
     <h3>{d.title}</h3>
-    <p>{d.summary}</p>
+    <p>{plain(d.summary)}</p>
     {d.price && <p class="pp"><span class="rp">{tr('Ref. price')}</span> {d.price}</p>}
     <div class="ft"><span>{d.readMinutes} {tr('min read')}</span>{d.score ? <b>{tr('Consensus rating')} {d.score} / 5</b> : <span>{KIND[d.kind]}</span>}</div>
   </div>
