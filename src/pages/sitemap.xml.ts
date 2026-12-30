@@ -10,7 +10,7 @@ import { listedCount } from '../lib-products';
 // Days on which pages really changed after they went up, for search engines only: readers keep the day a piece went up.
 // Google trusts lastmod as long as it is true: a new day here needs a real change to those pages (text, links or structured data).
 const REDECLARED = '2026-12-30'; // reviews and component pieces: no Product in the structured data any more (#94)
-const LISTED = '2026-12-30'; // house pages: the list of models (#91 to #93)
+const LISTED = '2026-12-31'; // house pages: the list of models, under full names since that day (#91 to #93, #99)
 
 export const GET: APIRoute = async ({ site }) => {
   const base = (site?.href ?? 'https://revealacoustic.com/').replace(/\/$/, '');
