@@ -4,7 +4,8 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import Stage from '../../components/Stage.astro';
 import { ogOf } from '../../lib-og';
-import { CATS, tierFirst, pic, tr, type Cat } from '../../lib';
+import { CATS, tierFirst, pic, tr, TODAY, dayNumber, byTurn, type Cat } from '../../lib';
+import { kindOf, machine, listedPhoto } from '../../lib-rotation';
 export function getStaticPaths() { return Object.keys(CATS).map((category) => ({ params: { category } })); }
 const cat = Astro.params.category as Cat;
 const c = CATS[cat];
@@ -12,17 +13,30 @@ const c = CATS[cat];
 const inCat = await getCollection('articles', (e) => e.data.category === cat);
 const list = [...inCat.filter((e) => e.data.kind !== 'profile').sort(tierFirst), ...inCat.filter((e) => e.data.kind === 'profile').sort(tierFirst)];
 const hp = list.map((e) => pic(e.data)).find(Boolean);
+// The picture at the head of the section takes turns by day, half a round away from the one on the front page.
+const heads = kindOf('tile', cat).map((r) => r.data.items[0].img);
+const headOf = (day: number) => (day + (heads.length >> 1)) % heads.length;
+const now = heads.length ? headOf(dayNumber(TODAY)) : -1;
+// Three machines a day stand first. Only those on the closed list of the rotation, and the cards are the list's own, moved, never copied.
+const seen = new Set<string>();
+const listed = list.filter((e) => (e.data.tier === 'ultra' || cat === 'cables' || cat === 'rooms') && ['review', 'profile'].includes(e.data.kind) && listedPhoto(pic(e.data)) && !seen.has(machine(e.id)) && seen.add(machine(e.id))).sort(byTurn).map((e) => e.id);
 ---
 <Base title={c.name} description={`${c.name}: ${c.dek}`} cat={cat} share={ogOf(list.find((e) => pic(e.data)))}>
   <section class="wrap">
     <div class="crumbs"><a href="/">{tr('Home')}</a> / {c.name}</div>
     <div class="lhead" style={hp ? undefined : 'grid-template-columns:minmax(0,1fr)'}>
       <div class="rise"><span class="kick">{c.main ? tr('Section') : tr('Occasional notes')}</span><h1>{c.name}</h1><p class="dek" style="max-width:36ch;margin:16px 0 0">{c.dek}</p></div>
-      {hp && <Stage img={hp} eager sizes="(max-width: 820px) 100vw, 45vw" />}
+      {hp && now < 0 && <Stage img={hp} eager sizes="(max-width: 820px) 100vw, 45vw" />}
+      {now >= 0 && <div id="cHead"><Stage img={heads[now]} eager sizes="(max-width: 820px) 100vw, 45vw" /></div>}
+      {heads.map((h, i) => i !== now && <template data-head={i}><Stage img={h} eager sizes="(max-width: 820px) 100vw, 45vw" /></template>)}
+      {now >= 0 && <script is:inline define:vars={{ now, n: heads.length }}>
+        (() => { const i = (Math.floor((Date.now() + 7 * 36e5) / 864e5) + (n >> 1)) % n, t = i !== now && document.querySelector(`template[data-head="${i}"]`); if (t) document.getElementById('cHead').replaceChildren(t.content.cloneNode(true)); })();
+      </script>}
     </div>
   </section>
   <section class="band" style="padding-top:8px">
     <div class="wrap">
+      {listed.length > 5 && <div class="today" id="cToday" data-list={listed.join(' ')} hidden><h2>{tr('Chosen for today')}</h2><div class="grid"></div></div>}
       <div class="ctrl">
         <div class="chips" id="cType" role="group" aria-label={tr('Filter by kind')}>
           <button type="button" data-t="all" aria-pressed="true">{tr('Everything')}</button><button type="button" data-t="review" aria-pressed="false">{tr('Reviews')}</button><button type="button" data-t="compare" aria-pressed="false">{tr('Head to head')}</button><button type="button" data-t="essay" aria-pressed="false">{tr('Essays')}</button><button type="button" data-t="profile" aria-pressed="false">{tr('Profiles')}</button>
@@ -30,7 +44,16 @@ const hp = list.map((e) => pic(e.data)).find(Boolean);
         <label class="sel" for="cSort">{tr('Order by')} <select id="cSort"><option value="date">{tr('Newest first')}</option><option value="score">{tr('Highest consensus')}</option><option value="price">{tr('Ref. price, highest first')}</option></select></label>
       </div>
       <p id="cCount" class="meta" style="margin:0 0 22px" data-name={c.name}>{list.length} {list.length === 1 ? tr('piece') : tr('pieces')} {tr('in')} {c.name}</p>
-      <div class="grid" id="cGrid">{list.map((e) => <Card e={e} />)}<div class="empty" id="cEmpty" hidden><h3>{tr('Nothing here yet')}</h3><p>{tr('New pieces for this section arrive each morning.')}</p></div></div>
+      <div class="grid" id="cGrid">{list.map((e) => <Card e={e} machine={listed.includes(e.id) ? e.id : undefined} />)}<div class="empty" id="cEmpty" hidden><h3>{tr('Nothing here yet')}</h3><p>{tr('New pieces for this section arrive each morning.')}</p></div></div>
+      <script is:inline>
+        // Three neighbours of the list a day; tomorrow the next three. Moved before they are painted.
+        (() => {
+          const box = document.getElementById('cToday'); if (!box) return;
+          const ids = box.dataset.list.split(' '), day = Math.floor((Date.now() + 7 * 36e5) / 864e5), to = box.querySelector('.grid');
+          [0, 1, 2].forEach((i) => { const c = document.querySelector(`#cGrid [data-machine="${ids[(day * 3 + i) % ids.length]}"]`); if (c) to.append(c); });
+          box.hidden = !to.children.length;
+        })();
+      </script>
       <p class="sample" style="margin-top:24px">{tr('All prices are reference prices only: they vary by market, date, finish and dealer, and are not offers of sale.')}</p>
     </div>
   </section>
@@ -43,7 +66,10 @@ const hp = list.map((e) => pic(e.data)).find(Boolean);
   const empty = document.getElementById('cEmpty')!;
   const chips = document.getElementById('cType')!;
   let kind = 'all';
+  const today = document.getElementById('cToday');
   const draw = () => {
+    // Once the reader filters or sorts, the three of the day go back to their places in the list.
+    if (today && !today.hidden) { grid.prepend(...today.querySelectorAll('.card')); today.hidden = true; }
     const cards = [...grid.querySelectorAll<HTMLElement>('.card')];
     const key = sel.value;
     cards.sort((a, b) => Number(b.dataset[key]) - Number(a.dataset[key])).forEach((c) => grid.insertBefore(c, empty));

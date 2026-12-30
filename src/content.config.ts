@@ -72,4 +72,16 @@ const brands = defineCollection({
   schema: z.object({ name: z.string(), origin: z.string(), founded: z.number().optional(), dek: z.string(), tier: z.enum(['ultra', 'high']).default('high'), creed: z.string(), philosophy: z.string(), hallmarks: z.array(z.string()) }),
 });
 
-export const collections = { articles, brands };
+// What takes turns day by day on the front page, in Compare and at the head of each section. A closed list: every photograph in it
+// was looked at first, and a new article never enters by itself. No photograph stands in two places (trios, on the Compare page, excepted).
+const rotation = defineCollection({
+  loader: file('src/data/rotation.json'),
+  schema: ({ image }) => z.object({
+    kind: z.enum(['pair', 'step', 'trio', 'tile']),
+    cat: z.string().optional(),
+    piece: z.string().optional(), // the written comparison of this pair, when there is one
+    items: z.array(z.object({ id: z.string(), img: z.object({ src: image(), alt: z.string(), fit: z.enum(['cover', 'contain']), tone: z.enum(['studio', 'graphite', 'white']) }) })),
+  }),
+});
+
+export const collections = { articles, brands, rotation };

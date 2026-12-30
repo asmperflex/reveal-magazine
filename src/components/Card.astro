@@ -1,11 +1,11 @@
 ---
 import Stage from './Stage.astro';
 import { CATS, KIND, url, plate, pic, tr } from '../lib';
-interface Props { e: any; class?: string; tone?: 'studio' | 'graphite' | 'rose'; sizes?: string; eager?: boolean; hero?: boolean }
-const { e, class: cls, tone, sizes, eager, hero } = Astro.props;
+interface Props { e: any; class?: string; tone?: 'studio' | 'graphite' | 'rose'; sizes?: string; eager?: boolean; hero?: boolean; machine?: string }
+const { e, class: cls, tone, sizes, eager, hero, machine } = Astro.props;
 const d = e.data;
 ---
-<a class:list={['card', cls, d.tier === 'ultra' && 'ultra']} href={url(e)} data-kind={d.kind === 'segment' ? 'compare' : d.kind === 'philosophy' ? 'essay' : d.kind} data-score={d.score ?? 0} data-price={d.priceUsd ?? 0} data-date={+d.date}>
+<a class:list={['card', cls, d.tier === 'ultra' && 'ultra']} href={url(e)} data-kind={d.kind === 'segment' ? 'compare' : d.kind === 'philosophy' ? 'essay' : d.kind} data-score={d.score ?? 0} data-price={d.priceUsd ?? 0} data-date={+d.date} data-machine={machine}>
   <Stage img={hero ? (d.image ?? d.thumb) : pic(d)} tone={tone ?? d.stage} seal={d.award} sizes={sizes} eager={eager} {...plate(d)} />
   <div class="tx">
     <span class="kick">{KIND[d.kind]} · {CATS[d.category].name}</span>
