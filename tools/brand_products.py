@@ -17,7 +17,8 @@ norm = lambda s: re.sub(r'[^a-z0-9+]', '', s.lower())
 def main(folder, mapping):
     pages, sites, dropped = {}, {}, []
     ids = json.load(open(mapping, encoding='utf-8'))
-    houses = {b['id'] for b in json.load(open(os.path.join(os.path.dirname(OUT), 'brands.json'), encoding='utf-8'))}
+    names = {b['id']: b['name'] for b in json.load(open(os.path.join(os.path.dirname(OUT), 'brands.json'), encoding='utf-8'))}
+    houses = set(names)
     for f in sorted(glob.glob(os.path.join(folder, '*.json')), key=lambda p: int(re.sub(r'\D', '', os.path.basename(p)) or 0)):
         d = json.load(open(f, encoding='utf-8'))
         own = os.path.basename(f)[:-5]  # a house outside the owner's list has a file named after its page
@@ -37,6 +38,16 @@ def main(folder, mapping):
             if isinstance(p.get('year'), int) and 1900 < p['year'] < 2028: row['y'] = p['year']
             if u: row['u'] = u
             rows.setdefault(norm(name), row)
+    # "Magnepan 3.7i" and "3.7i" are one component: the short name stays, with the status and link of whichever row knows the status.
+    for page, rows in pages.items():
+        lead = {norm(w) for w in names[page].split()}
+        for k, r in list(rows.items()):
+            w = r['n'].split()
+            while len(w) > 1 and norm(w[0]) in lead: w = w[1:]
+            short = rows.get(norm(' '.join(w)))
+            if short is None or short is r: continue
+            if 's' in r and 's' not in short: short.update({x: r[x] for x in ('s', 'u', 'y') if x in r})
+            del rows[k]
     # Of a house that has closed nothing is still in production, so an unknown status is settled.
     alive = {x['page'] for x in ids.values() if x['active']} | (houses - {x['page'] for x in ids.values()})
     for page, rows in pages.items():
