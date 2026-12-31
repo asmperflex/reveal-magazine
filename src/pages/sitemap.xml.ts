@@ -9,16 +9,17 @@ import { listedCount } from '../lib-products';
 
 // Days on which pages really changed after they went up, for search engines only: readers keep the day a piece went up.
 // Google trusts lastmod as long as it is true: a new day here needs a real change to those pages (text, links or structured data).
-const REDECLARED = '2026-12-30'; // reviews and component pieces: no Product in the structured data any more (#94)
+const REWORKED = '2026-12-30'; // every piece and the archive months: the day shown on the page (#97); reviews also lost Product in the structured data (#94)
 const LISTED = '2026-12-31'; // house pages: the list of models, under full names since that day (#91 to #93, #99)
 
 export const GET: APIRoute = async ({ site }) => {
   const base = (site?.href ?? 'https://revealacoustic.com/').replace(/\/$/, '');
   const arts = await getCollection('articles');
   const brands = await getCollection('brands');
-  const months = [...(await archive()).months.keys()].sort().reverse();
+  const months = [...(await archive()).months].sort(([a], [b]) => b.localeCompare(a));
   const day = (d?: Date) => (d ? d.toISOString().slice(0, 10) : undefined);
-  const changed = (e: (typeof arts)[number]) => { const up = day(wentUp(e.data))!; return (e.data.kind === 'review' || e.data.product) && up < REDECLARED ? REDECLARED : up; };
+  const since = (up: string) => (up < REWORKED ? REWORKED : up);
+  const changed = (e: (typeof arts)[number]) => since(day(wentUp(e.data))!);
   const newest = day(arts.map((e) => wentUp(e.data)).sort((a, b) => +b - +a)[0]);
   const rows: [string, string | undefined][] = [
     ['/', newest],
@@ -26,7 +27,7 @@ export const GET: APIRoute = async ({ site }) => {
     ...arts.sort((a, b) => url(a).localeCompare(url(b))).map((e) => [url(e), changed(e)] as [string, string | undefined]),
     ['/compare/', newest], ['/prices/', newest], ['/brands/', undefined],
     ...brands.sort((a, b) => a.id.localeCompare(b.id)).map((b) => [`/brands/${b.id}/`, listedCount(b.id) ? LISTED : undefined] as [string, string | undefined]),
-    ['/daily/', newest], ...months.map((m) => [`/daily/${m}/`, undefined] as [string, string | undefined]),
+    ['/daily/', newest], ...months.map(([m, list]) => [`/daily/${m}/`, since(list.map((e) => day(wentUp(e.data))!).sort().at(-1)!)] as [string, string | undefined]),
     ['/search/', undefined], ['/legal/', undefined], ...(process.env.REVEAL_MAIL === '1' ? [['/privacy/', undefined] as [string, undefined]] : []), ['/sitemap/', undefined],
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/css" href="/sitemap.css"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
