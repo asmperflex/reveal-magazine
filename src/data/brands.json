@@ -7941,5 +7941,25 @@
   "creed": "The first step after the needle.",
   "philosophy": "Maker of step-up transformers for moving-coil cartridges, the CST-80 among them.",
   "hallmarks": []
+ },
+ {
+  "id": "tad",
+  "name": "TAD",
+  "origin": "Japan",
+  "dek": "TAD makes high-end loudspeakers and electronics, including the Evolution series.",
+  "tier": "high",
+  "creed": "First in Reveal: the TAD ME-1.",
+  "philosophy": "Reveal's first piece on this house looks at the TAD ME-1.",
+  "hallmarks": []
+ },
+ {
+  "id": "clarisys",
+  "name": "Clarisys",
+  "origin": "Switzerland",
+  "dek": "Clarisys Audio makes full-range planar magnetic ribbon loudspeakers in Switzerland.",
+  "tier": "high",
+  "creed": "First in Reveal: the Clarisys Auditorium.",
+  "philosophy": "Reveal's first piece on this house looks at the Clarisys Auditorium.",
+  "hallmarks": []
  }
 ]
