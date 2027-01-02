@@ -7961,5 +7961,15 @@
   "creed": "First in Reveal: the Clarisys Auditorium.",
   "philosophy": "Reveal's first piece on this house looks at the Clarisys Auditorium.",
   "hallmarks": []
+ },
+ {
+  "id": "meitner",
+  "name": "Meitner",
+  "origin": "Canada",
+  "dek": "Meitner, part of EMM Labs, makes high-end digital audio converters and streaming DACs.",
+  "tier": "high",
+  "creed": "First in Reveal: the Meitner MA3i.",
+  "philosophy": "Reveal's first piece on this house looks at the Meitner MA3i.",
+  "hallmarks": []
  }
 ]
